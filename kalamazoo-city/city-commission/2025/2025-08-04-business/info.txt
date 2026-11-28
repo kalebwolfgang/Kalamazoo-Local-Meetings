@@ -1,0 +1,37 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Business Meeting
+Date: 2025-08-04
+Scheduled start: 7:00 PM
+Called to order: 7:01 PM (per minutes)
+Adjourned: 8:21 PM (per minutes)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=bHnijd9uq10
+Note: the meeting starts about 36 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/1268/files/agenda/4120
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/1268/files/agenda/4123
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/1268/files/agenda/4124
+Minutes document number: CC-2025-34
+Minutes approved: 2025-08-18 (consent item G19 at the August 18, 2025 Business Meeting, per the August 18 minutes); the posted copy is still the unsigned DRAFT
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 188 blocks, each sentence timestamped (522 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (scanned original, checked by hand)
+  public-comment.csv  one row per public comment speaker (13 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (39 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (21 rows): outcome, vote, mover, video times, minutes page, packet pages
+  packet/         full agenda packet split into 18 agenda items and 25 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Staff record issue: the Commission approved these minutes on 2025-08-18 (consent item G19 at the August 18, 2025 Business Meeting, per the August 18 minutes), but the copy posted on CivicClerk is still the unsigned DRAFT with a blank approval date (checked 2026-11-28).
+  Commissioner Praedel was absent and excused (motion by Commissioner Wilson, seconded by Commissioner Decker, voice vote), so votes are 6-0 (per minutes). There were no proclamations.
+  Public comment (per minutes): 13 speakers. Gwendolyn Hooker filed a document (2025-34-01); it is not posted.
+  The minutes spell one speaker "Tobi Hanah Davies" here; other 2025 minutes spell the name "Tobi Hanna-Davies". Each meeting keeps its own minutes' spelling.
+  At the adoption of the agenda, Vice Mayor Hess added a report on the City Manager search process under New Business (row "Added"); it set the August 11, 2025 special Committee of the Whole (per minutes).
+  The H1 packet includes Discover Kalamazoo's indoor sports facility slides (packet pages 53-73), scanned; their tables were typed in by hand (see packet/corrections.txt).
+
+Related meeting: 2025-08-04-committee-of-the-whole (5:00 PM, same day)

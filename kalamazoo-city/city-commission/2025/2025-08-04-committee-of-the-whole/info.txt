@@ -1,0 +1,36 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Committee of the Whole
+Date: 2025-08-04
+Scheduled start: 5:00 PM
+Called to order: 5:02 PM (per minutes)
+Adjourned: 5:58 PM (per minutes)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=vAodri1DH2Y
+Note: the meeting starts about 4 minutes and 39 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/1292/files/agenda/4118
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/1292/files/agenda/4119
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/1292/files/agenda/4127
+Minutes document number: CC-2025-33
+Minutes approved: 2025-08-18 (consent item G19 at the August 18, 2025 Business Meeting, per the August 18 minutes); the posted copy is still the DRAFT
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 120 blocks, each sentence timestamped (320 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (scanned original, checked by hand)
+  public-comment.csv  one row per public comment speaker (3 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (9 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (1 rows): outcome, vote, mover, video times, minutes page, packet pages
+  packet/         full agenda packet split into 1 agenda items and 1 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Staff record issue: the Commission approved these minutes on 2025-08-18 (consent item G19 at the August 18, 2025 Business Meeting, per the August 18 minutes), but the copy posted on CivicClerk is still stamped DRAFT, with a blank approval date (checked 2026-11-28). It carries the City Clerk's signature.
+  Possible staff record issue: the minutes say K spoke about KDPS "sweeps" "targeting the housed"; on video the speaker says "the sweeps against the unhoused" (captions, 0:05:48). This is only possible, because captions can mishear.
+  Commissioner Praedel was absent and excused (motion by Commissioner Decker, seconded by Vice Mayor Hess, voice vote) (per minutes).
+  Public comment (per minutes): 3 speakers.
+  The packet includes the Communications Plan slides.
+
+Related meeting: 2025-08-04-business (7:00 PM, same day)
