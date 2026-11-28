@@ -1,0 +1,38 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Business Meeting
+Date: 2025-09-02
+Scheduled start: 7:00 PM
+Called to order: 7:02 PM (per minutes)
+Adjourned: 9:06 PM (per minutes)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=984AnQD7-wc
+Note: the meeting starts about 2 minutes and 13 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/1269/files/agenda/4218
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/1269/files/agenda/4238
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/1269/files/agenda/4239
+Minutes document number: CC-2025-39
+Minutes approved: 2025-09-15 (consent item G10 at the September 15, 2025 Business Meeting, with a correction, per the September 15 minutes); the posted copy is still the unsigned DRAFT
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 319 blocks, each sentence timestamped (817 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (scanned original, checked by hand)
+  public-comment.csv  one row per public comment speaker (14 rows): 13 in general public comment, 1 in public hearing F2 (261 East Kalamazoo Avenue)
+  public-comment-topics.csv  one row per topic each speaker mentioned (50 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (19 rows): outcome, vote, mover, video times, minutes page, packet pages
+  packet/         full agenda packet split into 16 agenda items and 33 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Staff record issue: the Commission approved these minutes on 2025-09-15, with a correction to the spelling of "Katie Bloom" (consent item G10 at the September 15, 2025 Business Meeting, per the September 15 minutes), but the copy posted on CivicClerk is still the unsigned DRAFT with a blank approval date, and it still prints "Katie Bloo" (checked 2026-11-28).
+  Staff record issue: for F1, the agenda report (packet page 6) and the district map (packet page 10) call the district Commercial Redevelopment District No. 300, while the resolution (packet page 8), the notice letter (packet pages 11-14) and the minutes call it District No. 201.
+  Staff record issue: Development Manager McCarthy's slides for F1 and F2 were filed with the meeting papers (per minutes) but are not in the packet or posted on CivicClerk.
+  Possible staff record issue: CivicClerk lists the agenda packet as published on 2025-09-03, the day after the meeting (the agenda was published on 2025-08-28). This may be a re-upload date; the first posting date is not shown.
+  Possible staff record issue: for G6, the two permanent easement agreements (packet pages 60 and 76) say the easement is for the "Whites Road Improvements Project", while the rest of the item names the Pedestrian Safety Improvement Project. This is only possible, because the record does not show whether the wording was intended.
+  Commissioner Hoffman was absent and excused (motion by Commissioner Decker, seconded by Commissioner Cooney, voice vote), so votes are 6-0 (per minutes). There was no Committee of the Whole meeting that day.
+  Public comment (per minutes): 13 speakers in general public comment and 1 at the F2 hearing. Two are listed as anonymous speakers; each is counted as a separate person. Raina Skeels filed a document (2025-39-01); it is not posted.
+  The Commission went into closed session to discuss labor negotiations (N1) and did not return to open session (per minutes). The video ends with the Mayor's closing remarks right after that vote.
+  Commissioner Praedel noted what he called an error in the G1 memo (packet page 29) before the consent vote; the packet text reads "$66,400" for printing and mailing (on video).

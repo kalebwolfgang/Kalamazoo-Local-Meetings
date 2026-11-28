@@ -1,4 +1,6 @@
 date,government,board,meeting,folder,agenda_file_id,packet_file_id,minutes_file_id,video_id,notes
+2025-09-02,City of Kalamazoo,City Commission,Committee of the Whole,,,,,,Cancelled (per CivicClerk)
+2025-09-02,City of Kalamazoo,City Commission,Business Meeting,2025-09-02-business,4218,4238,4239,984AnQD7-wc,Minutes approved 2025-09-15 (with a correction) but posted only as an unsigned DRAFT (checked 2026-11-28). See info.txt and audit.csv for staff record issues.
 2025-09-15,City of Kalamazoo,City Commission,Committee of the Whole,2025-09-15-committee-of-the-whole,4263,4264,4302,Z2Ym1ynv85w,"Minutes approved 2025-10-06 but the posted copy is still stamped DRAFT, with a blank approval date (checked 2026-11-28). See info.txt and audit.csv for staff record issues."
 2025-09-15,City of Kalamazoo,City Commission,Business Meeting,2025-09-15-business,4260,4262,4304,Qb7GzLCTows,Minutes approved 2025-10-06 but posted only as an unsigned DRAFT (checked 2026-11-28). See info.txt and audit.csv for staff record issues.
 2025-10-06,City of Kalamazoo,City Commission,Committee of the Whole,2025-10-06-committee-of-the-whole,4344,4345,4399,lOXRmmCeIV4,Closed session only. Minutes approved 2025-11-17 but the posted copy is not signed (checked 2026-11-28). See info.txt and audit.csv for staff record issues.
