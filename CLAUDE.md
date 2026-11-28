@@ -144,3 +144,19 @@ Things to look for:
 - January to August 2026 were all audited on Nov 28, 2026. September 2026 on still needs it as each meeting is processed.
 - Mar 14, 2026 Planning Retreat: no minutes were ever posted. Video is on the Public Media Network channel. Names in it come from the video.
 - Before 2026: no meeting list yet. Check how far back CivicClerk goes and where older records live.
+
+## Names and counting people (Kaleb's rule, Nov 28, 2026)
+- No person IDs. Never merge two names into one person, even when they look like the same person (for example "Kaleb", "Caleb" and "Kaleb Beiter"). Each meeting keeps the name exactly as its minutes give it.
+- When asked about a person, show every possible match, including similar spellings (Kaleb, Caleb, Kaleb Beiter, Caleb Leonard), each with date, meeting, topic and video link. The person asking decides which ones are the same person. Do not imply anyone is someone else.
+- Count each anonymous or unnamed speaker as a separate person. Never add up "Anonymous speaker" rows as one speaker.
+- A row can say a speaker confirmed who they were (for example "Kaleb Beiter confirmed on 2026-11-28 that this speaker was him."). Only write this when the person tells us directly.
+
+## Plan for the research site (brainstorm, Nov 28, 2026; nothing built yet)
+- Order: collect the data first, design the site later. Scope order: City Commission back to 2020, then other governments, then city boards like the Planning Commission.
+- This archive is the one central place for the data. The site (its own site, not PublicSense) will only show what is here. Old site for reference: kalebwolfgang/kalamazoo-local-government (25 governments listed, a calendar page, data stopped Apr 2026).
+- The AI part answers only from these records, with source links (video moment, minutes page, packet page) every time. Anything AI-written is labeled as AI. Opinion questions get a short note that this is a research tool for objective questions, then the facts.
+- Each AI answer gets a rating ("Was this a good answer?", "Was this what you were looking for?") and a way to report a wrong source.
+- Open to anyone if searches cost cents; one site-wide monthly budget pauses it if spending runs over.
+- Screener: new agendas, topic alerts, rising topics in public comment, new policies and laws, housing, deadlines and hearings, using transcripts the day after each meeting. Output: a site feed and a weekly digest (recaps, upcoming votes). Public notices only if a reliable source is found.
+- Automation of caption copying is not decided. Do not use GitHub Actions for YouTube captions (see above).
+- Name not chosen yet.
