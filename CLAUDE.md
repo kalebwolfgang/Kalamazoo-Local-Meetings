@@ -23,7 +23,9 @@ Your workspace cannot reach CivicClerk or YouTube directly. Two side routes are 
 **1. PDFs (agenda, packet, minutes): the `raw-inputs` branch.**
 - That branch has a GitHub Actions job (`.github/workflows/fetch.yml`) that runs when `requests.csv` on that branch changes. It downloads each file from CivicClerk into `inputs/DATE-TYPE/` (agenda.pdf, packet.pdf, minutes.pdf) and commits them to the branch.
 - `requests.csv` columns: `date,type,event,agenda,packet,minutes,video` (CivicClerk file IDs). To fetch more, add rows, commit, push the branch, wait about 2 minutes, then `git fetch origin raw-inputs`.
-- Files over 95 MB are skipped and noted in `log.txt` (GitHub's limit is 100 MB). Known case: the Sep 8, 2026 Business Meeting packet (102 MB). Split it with `qpdf` or `pypdf` in the job, or fetch it in two halves.
+- Files over 95 MB are split into parts by the job (see the backlog notes below).
+- PDFs are only kept until a meeting is finished (checklist status "Done"). Kaleb's rule (Nov 28, 2026): once a meeting is fully logged, delete its PDFs from `raw-inputs` and add `inputs/FOLDER/done.txt`; keep PDFs for any meeting that is not finished, including "Done, waiting on minutes". The city hosts the originals, so no other copy is kept. The job skips folders with `done.txt` and files already downloaded. To get a deleted PDF back, remove that folder's `done.txt` and push a change to `requests.csv`.
+- On Nov 28, 2026 the branch was restarted as a single commit so the deleted PDFs stop taking space. If its history grows large again, it can be restarted the same way (with Kaleb's OK).
 - Never put PDFs on `main`. The README says originals are linked, not stored.
 - Do not try to get YouTube captions from GitHub Actions or work around YouTube's bot check. It was blocked as unauthorized access. Captions come from Chrome only.
 
@@ -132,12 +134,12 @@ Things to look for:
 
 ## Open items
 
-- Sep 8, 2026 Business Meeting packet is over 100 MB. The download job now saves it in two parts on raw-inputs (pages 1-268 and 269-536); it still needs processing.
+- Sep 8, 2026 Business Meeting packet is over 100 MB. The download job saves it in two parts on raw-inputs (pages 1-268 and 269-536); it still needs processing.
 - Oct 20, 2025 Business: the appraisal attached to H2 (packet pages 297-366) is the same as the Oct 6 G20 appraisal, but its photo captions, maps and zoning table were not typed in. Kaleb decided on Nov 28, 2026 to leave them as the software read them.
 - May 18, 2026: both sets of minutes were posted only as unsigned DRAFTs. Replace minutes.txt and the approval date when the approved version is posted. (The CoW had no packet because the whole meeting was a closed session.)
 - Minutes stamped DRAFT: process them and say so in the minutes.txt header, info.txt and meeting-list.csv notes. If a later meeting approved them, the approval date is that meeting's date and the posted DRAFT is a staff record issue; otherwise write "not yet (the posted minutes are a DRAFT)".
 - Minutes not posted yet (checked 2026-11-28): Jul 6, Aug 10 (both), Aug 17 (both), Sep 8 (both), Sep 21 Business. None of these has been on a Business Meeting agenda for approval through Nov 16, 2026.
-- Jun 15 CoW minutes: never posted; the text comes from the July 6, 2026 packet (G19). Those pages are saved on `raw-inputs` as `inputs/2026-06-15-committee-of-the-whole/minutes-from-2026-07-06-packet.pdf`.
+- Jun 15 CoW minutes: never posted; the text comes from the July 6, 2026 packet (G19). Those pages were saved on `raw-inputs` as `inputs/2026-06-15-committee-of-the-whole/minutes-from-2026-07-06-packet.pdf` (deleted Nov 28, 2026 after processing; the text is in minutes.txt).
 - Posted only as unsigned DRAFTs even though approved: May 18 (both, approved Jun 1), Jun 1 and Jun 15 Business (approved Jul 6), Jul 20 (both, approved Aug 10).
 - January to August 2026 were all audited on Nov 28, 2026. September 2026 on still needs it as each meeting is processed.
 - Mar 14, 2026 Planning Retreat: no minutes were ever posted. Video is on the Public Media Network channel. Names in it come from the video.
