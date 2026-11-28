@@ -4,7 +4,7 @@ Read this before doing any work here. Add to it whenever you learn something new
 
 ## The goal
 
-A public archive of City of Kalamazoo City Commission meetings, going back to January 2020. Current batch: January to September 2026 (not October yet). `checklist.md` shows what is done and what is left.
+A public archive of City of Kalamazoo City Commission meetings, going back to January 2020. Done so far: January to September 2026, and October 2025 back to July 2025 (backlog). `checklist.md` shows what is done and what is left.
 
 ## How Kaleb wants to work
 
@@ -161,6 +161,17 @@ Things to look for:
 - Automation of caption copying is not decided. Do not use GitHub Actions for YouTube captions (see above).
 - Name not chosen yet.
 
-## Next step (Nov 28, 2026)
-- Next backlog batch: July, August and September 2025 City Commission meetings, done together like the Oct to Dec 2025 batch. Then keep going back by about three months at a time toward Jan 2020.
+## Next step (updated Nov 28, 2026)
+- July to September 2025 is done (11 meetings, plus the cancelled Jul 21 and Sep 2 Committees of the Whole).
+- Next backlog batch: April, May and June 2025, done the same way. Then keep going back about three months at a time toward Jan 2020.
 - The September 2026 meetings are not the focus right now; leave them until Kaleb asks.
+
+## Learned in the Jul to Sep 2025 batch (Nov 28, 2026)
+- Clipboard: putting the transcript in a textarea and calling focus()/select() from JavaScript did NOT copy (the paste held an old link). What works: make the textarea at CSS left 100, top 100 (300x100) plus a second empty test textarea at top 250; click the first one with the mouse (screenshot coordinates about 230,130), press ctrl+a, ctrl+c, click the test box (about 230,270), press ctrl+v, and check in JavaScript that the test box value equals the transcript before going to GitHub. Pause the video first; a click on the video starts it.
+- Mid-2025 minutes are almost all posted only as DRAFTs even though the Commission approved them. Some carry the Clerk's signature but still say DRAFT; say which in the minutes.txt header.
+- When the Commission approves minutes "with a correction", check that the posted copy has it. On Jul 7 and Sep 2, 2025 it does not; log it with the "Minutes not finalized" row.
+- The July 7 and July 21, 2025 minutes are numbered from page 1; later 2025 minutes run on for the year (Aug 4 starts at 123). Logged as possible.
+- Minutes approval for earlier 2025 meetings: the July 21, 2025 consent item G5 approved 13 sets of minutes back to January 27, 2025, and the July 7, 2025 item G8 approved May 12 to June 23, 2025. Use those when filling in approval dates for the next batch.
+- The CivicClerk filter categoryName eq 'City Commission' also returns an Election Commission meeting (Aug 28, 2025). Skip it.
+- Some packets include the same scanned slides as another meeting (Discover Kalamazoo indoor sports slides: Jul 7 pages 86-106 and Aug 4 pages 53-73). Compare page images before typing them in again, and say in corrections.txt where the typed pages were copied from.
+- Committee of the Whole packets sometimes include the slides (Aug 4, Aug 18, Jul 7, 2025). Only log "Not posted" when the slides are really missing.
