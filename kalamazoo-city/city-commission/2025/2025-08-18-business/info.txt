@@ -1,0 +1,40 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Business Meeting
+Date: 2025-08-18
+Scheduled start: 7:00 PM
+Called to order: 7:00 PM (per minutes)
+Adjourned: 8:48 PM (per minutes)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=-BZkERuA2Jw
+Note: the meeting starts about 6 minutes and 46 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/1280/files/agenda/4160
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/1280/files/agenda/4230
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/1280/files/agenda/4215
+Minutes document number: CC-2025-37
+Minutes approved: 2025-09-02 (consent item G7 at the September 2, 2025 Business Meeting, per the September 2 minutes); the posted copy is still the unsigned DRAFT
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 273 blocks, each sentence timestamped (640 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (scanned original, checked by hand)
+  public-comment.csv  one row per public comment speaker (13 rows): 8 in general public comment, 4 in public hearing F1 (Porter Street NEZ), 1 in agenda item H1 (KNHS 2022 ARPA grant extension)
+  public-comment-topics.csv  one row per topic each speaker mentioned (40 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (27 rows): outcome, vote, mover, video times, minutes page, packet pages
+  packet/         full agenda packet split into 22 agenda items and 40 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Staff record issue: the Commission approved these minutes on 2025-09-02 (consent item G7 at the September 2, 2025 Business Meeting, per the September 2 minutes), but the copy posted on CivicClerk is still the unsigned DRAFT with a blank approval date (checked 2026-11-28).
+  Staff record issue: the F1 (Porter Street NEZ) slides were filed with the meeting papers (per minutes) but are not in the packet or posted on CivicClerk.
+  Possible staff record issue: CivicClerk lists the agenda packet as published on 2025-08-29, eleven days after the meeting (the agenda was published on 2025-08-14). This may be a re-upload date; the first posting date is not shown.
+  Possible staff record issue: for H1, the minutes say "Public Comments: none", but on video a person comes forward at 1:31:46, after the Mayor closed comment, and asks why City funds are not spent in the township; the Mayor answers. That person is listed in public-comment.csv without a name.
+  Possible staff record issue: the minutes list the sixth general public comment speaker as "Justin Suarez"; on video the captions hear the name as "Savano" (0:42:30), and the next speaker refers to "Savannah". Captions can mishear names, so this is only possible. The minutes' name is used.
+  Commissioner Decker was absent and excused (motion by Commissioner Cooney, seconded by Vice Mayor Hess, voice vote), so votes are 6-0 (per minutes).
+  Public comment (per minutes): 8 speakers in general public comment and 4 at the F1 hearing (Porter Street NEZ), plus the unnamed H1 speaker seen on video.
+  At the adoption of the agenda, Vice Mayor Hess added a report on the City Manager search process under New Business (row "Added"). Her motion to hold candidate interviews on October 14 was retracted because Commissioner Cooney would be out of the country (per minutes).
+  G20 (purchase of 808 Simpson Street) was postponed to September 2, 2025 as part of the consent agenda motion.
+
+Related meeting: 2025-08-18-committee-of-the-whole (5:00 PM, same day)

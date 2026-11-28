@@ -1,0 +1,4 @@
+agenda_item,item_title,attachment_no,attachment_title,text_file,table_file,packet_pages,scanned_pages,image_only_pages
+,Agenda (pages 1-2),,Agenda,../agenda.txt,,1-2,,
+F1,Can Do Kalamazoo Presentation,1,Can-Do Kalamazoo Slides,F01-can-do-kalamazoo--01-can-do-kalamazoo-slides.txt,,3-12,,
+F2,Kalamazoo County Health & Community Services Presentation,1,HCS Program Overview- City Presentation,F02-county-health-community-services--01-hcs-program-overview-city-presentation.txt,,13-21,16 17 18 20,
