@@ -160,3 +160,7 @@ Things to look for:
 - Screener: new agendas, topic alerts, rising topics in public comment, new policies and laws, housing, deadlines and hearings, using transcripts the day after each meeting. Output: a site feed and a weekly digest (recaps, upcoming votes). Public notices only if a reliable source is found.
 - Automation of caption copying is not decided. Do not use GitHub Actions for YouTube captions (see above).
 - Name not chosen yet.
+
+## Next step (Nov 28, 2026)
+- Next backlog batch: July, August and September 2025 City Commission meetings, done together like the Oct to Dec 2025 batch. Then keep going back by about three months at a time toward Jan 2020.
+- The September 2026 meetings are not the focus right now; leave them until Kaleb asks.
