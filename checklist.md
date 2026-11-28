@@ -6,10 +6,10 @@ Goal: every City of Kalamazoo City Commission meeting back to January 2020. So f
 
 ## Summary
 
-- Done: 45
+- Done: 46
 - Done, waiting on minutes: 6
 - Not started: 4
-- Cancelled: 3
+- Cancelled: 4
 
 ## Still needed
 
@@ -28,6 +28,8 @@ Goal: every City of Kalamazoo City Commission meeting back to January 2020. So f
 
 | Date | Meeting | Status | Transcript | Agenda | Packet | Minutes | Public comment | Agenda items | Notes |
 |---|---|---|---|---|---|---|---|---|---|
+| 2025-07-21 | Committee of the Whole | Cancelled | n/a | n/a | n/a | n/a | n/a | n/a | Cancelled (per CivicClerk) |
+| 2025-07-21 | Business Meeting | Done | yes | yes | yes | yes | yes | yes | Minutes approved 2025-08-04 but posted only as an unsigned DRAFT (checked 2026-11-28). See info.txt and audit.csv for staff record issues. |
 | 2025-08-04 | Committee of the Whole | Done | yes | yes | yes | yes | yes | yes | Minutes approved 2025-08-18 but the posted copy is still stamped DRAFT, with a blank approval date (checked 2026-11-28). See info.txt and audit.csv for staff record issues. |
 | 2025-08-04 | Business Meeting | Done | yes | yes | yes | yes | yes | yes | Minutes approved 2025-08-18 but posted only as an unsigned DRAFT (checked 2026-11-28). See info.txt and audit.csv for staff record issues. |
 | 2025-08-11 | Special Committee of the Whole | Done | yes | yes | same as agenda | yes | yes | yes | City Manager search presentation by Raftelis. Minutes approved 2025-09-02 but posted only as an unsigned DRAFT (checked 2026-11-28). See info.txt and audit.csv for staff record issues. |
