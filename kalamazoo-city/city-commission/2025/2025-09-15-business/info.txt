@@ -1,0 +1,43 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Business Meeting
+Date: 2025-09-15
+Scheduled start: 7:00 PM
+Called to order: 7:01 PM (per minutes)
+Adjourned: 9:47 PM (per minutes)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=Qb7GzLCTows
+Note: the video starts during the roll call, at the start of the meeting.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/1281/files/agenda/4260
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/1281/files/agenda/4262
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/1281/files/agenda/4304
+Minutes document number: CC-2025-41
+Minutes approved: 2025-10-06 (consent item G19 at the October 6, 2025 Business Meeting, per the October 6 minutes); the posted copy is still the unsigned DRAFT
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 373 blocks, each sentence timestamped (977 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (scanned original, checked by hand)
+  public-comment.csv  one row per public comment speaker (18 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (69 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (21 rows): outcome, vote, mover, video times, minutes page, packet pages
+  packet/         full agenda packet split into 13 agenda items and 23 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Staff record issue: the Commission approved these minutes on 2025-10-06 (consent item G19 at the October 6, 2025 Business Meeting, per the October 6 minutes), but the copy posted on CivicClerk is still the unsigned DRAFT with a blank approval date (checked 2026-11-28).
+  Staff record issue: two sets of slides were filed with the meeting papers (per minutes) but are not in the packet or posted on CivicClerk: Curt Aardema's Metro update slides and other documents (B3a), and the CAPER slides (F1).
+  Possible staff record issue: the 13th general public comment speaker gives a first name on video (captions, 1:31:38), but the minutes list this speaker as anonymous. The minutes are followed here.
+  Possible staff record issue: the minutes list the second speaker as "Evan"; on video the captions hear "Jun Simpson" (0:51:32). Captions can mishear names, so this is only possible.
+  Possible staff record issue: the minutes call Jess Thompson a member of the Downtown Development Authority and Downtown Economic Growth Authority Boards; on video the captions say "an executive director for the DDA board and the DEGA board" (1:43:30). Captions can mishear, so this is only possible.
+  All seven commissioners were present, with City Manager Jim Ritsema (per minutes).
+  The video starts during the roll call, so the call to order and the first names in the roll call are not on video.
+  Mayor Anderson moved the proclamations (B4) ahead of the Metro update (B3a) at the start of the meeting (per minutes).
+  F2 (Porter Street Neighborhood Enterprise Zone public hearing) was removed from the agenda at City Manager Ritsema's request, to be brought forward at a future date (per minutes). Its pages are still in the packet.
+  Public comment (per minutes): 18 speakers. Four are listed as anonymous speakers; each is counted as a separate person. Two speakers filed documents (2025-41-06, Canadiana Fest; 2025-41-07, Feeding Broncos petition); they are not posted.
+  G11 (purchase of 6086 E. Michigan Avenue) was postponed to October 6, 2025 as part of the consent agenda motion.
+  At the consent vote, Commissioner Praedel corrected the spelling of "Katie Bloom" in the September 2, 2025 minutes (packet page 66, where it is printed "Katie Bloo").
+
+Related meeting: 2025-09-15-committee-of-the-whole (5:00 PM, same day)

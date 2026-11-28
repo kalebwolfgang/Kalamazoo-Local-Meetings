@@ -6,7 +6,7 @@ Goal: every City of Kalamazoo City Commission meeting back to January 2020. So f
 
 ## Summary
 
-- Done: 37
+- Done: 39
 - Done, waiting on minutes: 6
 - Not started: 4
 - Cancelled: 2
@@ -28,6 +28,8 @@ Goal: every City of Kalamazoo City Commission meeting back to January 2020. So f
 
 | Date | Meeting | Status | Transcript | Agenda | Packet | Minutes | Public comment | Agenda items | Notes |
 |---|---|---|---|---|---|---|---|---|---|
+| 2025-09-15 | Committee of the Whole | Done | yes | yes | same as agenda | yes | yes | yes | Minutes approved 2025-10-06 but the posted copy is still stamped DRAFT, with a blank approval date (checked 2026-11-28). See info.txt and audit.csv for staff record issues. |
+| 2025-09-15 | Business Meeting | Done | yes | yes | yes | yes | yes | yes | Minutes approved 2025-10-06 but posted only as an unsigned DRAFT (checked 2026-11-28). See info.txt and audit.csv for staff record issues. |
 | 2025-10-06 | Committee of the Whole | Done | yes | yes | same as agenda | yes | yes | yes | Closed session only. Minutes approved 2025-11-17 but the posted copy is not signed (checked 2026-11-28). See info.txt and audit.csv for staff record issues. |
 | 2025-10-06 | Business Meeting | Done | yes | yes | yes | yes | yes | yes | Minutes approved 2025-11-17; the posted copy is signed. See info.txt and audit.csv for staff record issues. |
 | 2025-10-15 | Special Committee of the Whole | Done | yes | yes | yes | yes | yes | yes | City Manager candidate interviews. Recessed and finished on October 17, 2025 (second video GNuJmXzQFKI, "October 17, 2025 City Manager Interview"). Minutes approved 2025-11-17 but the posted copy is not signed (checked 2026-11-28). See info.txt and audit.csv for staff record issues. |
