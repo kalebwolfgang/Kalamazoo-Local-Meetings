@@ -1,0 +1,41 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Committee of the Whole
+Date: 2025-04-07
+Scheduled start: 5:00 PM
+Called to order: 5:03 PM (per minutes)
+Adjourned: 6:12 PM (per minutes)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video (first part): https://www.youtube.com/watch?v=DLwPIRQ-Br4
+Note: the meeting starts about 3 minutes and 39 seconds into this video.
+Video (second part): https://www.youtube.com/watch?v=ECzThP25dTc
+Note: this video starts during the F1 questions; part of the meeting is not on either video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/1288/files/agenda/3808
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/1288/files/agenda/3809
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/1288/files/agenda/4026
+Minutes document number: CC-2025-15
+Minutes approved: 2025-07-21 (consent item G5 at the July 21, 2025 Business Meeting, per the July 21 minutes); the posted copy is still stamped DRAFT, with a blank approval date
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions for the second video; 94 blocks, each sentence timestamped (333 timestamps)
+  transcript-part1.txt  cleaned YouTube automatic captions for the first video; 26 blocks, each sentence timestamped (89 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (scanned original, checked by hand)
+  public-comment.csv  one row per public comment speaker (0 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (0 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (2 rows): outcome, vote, mover, video times, minutes page, packet pages
+  packet/         agenda packet pages 1-24 (of 48) split into 1 agenda item and 2 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Staff record issue: the Commission approved these minutes on 2025-07-21 (consent item G5 at the July 21, 2025 Business Meeting, per the July 21 minutes), but the copy posted on CivicClerk is still stamped DRAFT with a blank approval date (checked 2026-11-28). It carries the City Clerk's signature.
+  The agenda packet is not complete in this folder yet: pages 25-48 (F2, the Social Equity Cannabis Chamber year-end report) were too large to download with the current setup. Pages 1-24 are here. See packet/corrections.txt.
+  The meeting was streamed as two videos. The first is https://www.youtube.com/watch?v=DLwPIRQ-Br4 (transcript-part1.txt; the meeting starts about 3 minutes and 39 seconds in). It holds the call to order, roll call, public comment and the start of F1, and ends at 0:16:30 during the F1 presentations. The second is https://www.youtube.com/watch?v=ECzThP25dTc (transcript.txt); it starts during the F1 questions and holds F2, commissioner comments and the adjournment. Part of F1 is not on either video. Both are titled "April 7, 2025 Kalamazoo City Commission Committee of the Whole". Video times in the tables are on the second video unless a note says otherwise.
+  Commissioner Decker was absent and excused (motion by Vice Mayor Hess, seconded by Commissioner Hoffman, voice vote, per minutes).
+  No one spoke at public comment (per minutes; on the first video at 0:04:36).
+  Vice Mayor Hess was the only commissioner to comment (per minutes; on video at 0:50:42).
+  A copy of these minutes is also in the July 21, 2025 Business Meeting packet (pages 58-59).
+
+Related meeting: 2025-04-07-business (7:00 PM, same day)

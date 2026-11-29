@@ -6,7 +6,7 @@ Goal: every City of Kalamazoo City Commission meeting back to January 2020. So f
 
 ## Summary
 
-- Done: 59
+- Done: 61
 - Done, waiting on minutes: 6
 - Not started: 4
 - Cancelled: 4
@@ -28,6 +28,8 @@ Goal: every City of Kalamazoo City Commission meeting back to January 2020. So f
 
 | Date | Meeting | Status | Transcript | Agenda | Packet | Minutes | Public comment | Agenda items | Notes |
 |---|---|---|---|---|---|---|---|---|---|
+| 2025-04-07 | Committee of the Whole | Done | yes | yes | yes | yes | yes | yes | Sustainability update and Social Equity Cannabis Chamber report. Streamed as two videos (first part: DLwPIRQ-Br4). Packet pages 25-48 (F2 report) not yet in the folder: too large to download. Minutes approved 2025-07-21 but the posted copy is still stamped DRAFT, with a blank approval date (checked 2026-11-28). See info.txt and audit.csv for staff record issues. |
+| 2025-04-07 | Business Meeting | Done | yes | yes | yes | yes | yes | yes | Streamed as two videos (second part: OCXNFwDdm4E). Minutes approved 2025-07-21 but posted only as an unsigned DRAFT (checked 2026-11-28). See info.txt and audit.csv for staff record issues. |
 | 2025-04-21 | Committee of the Whole | Done | yes | yes | yes | yes | yes | yes | City Commission retreat report out (2026 priorities, Home Share, Imagine Kalamazoo 2035). Minutes approved 2025-07-21 but the posted copy is still stamped DRAFT, unsigned, with a blank approval date (checked 2026-11-28). See info.txt and audit.csv for staff record issues. |
 | 2025-04-21 | Business Meeting | Done | yes | yes | yes | yes | yes | yes | Consolidated Plan hearing, vehicle impoundment first reading, biosolids project plan (619-page packet). Minutes approved 2025-07-21 but the posted copy is unsigned, with a blank approval date (checked 2026-11-28). See info.txt and audit.csv for staff record issues. |
 | 2025-05-12 | Committee of the Whole | Done | yes | yes | same as agenda | yes | yes | yes | Civil Rights Board enforcement presentation. Minutes approved 2025-07-07 but the posted copy is still stamped DRAFT, with a blank approval date (checked 2026-11-28). See info.txt and audit.csv for staff record issues. |

@@ -1,0 +1,43 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Business Meeting
+Date: 2025-04-07
+Scheduled start: 7:00 PM
+Called to order: 7:01 PM (per minutes)
+Adjourned: 8:12 PM (per minutes)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video (first part): https://www.youtube.com/watch?v=7eE1cwb1Weo
+Note: the meeting starts about 1 minute and 11 seconds into this video.
+Video (second part): https://www.youtube.com/watch?v=OCXNFwDdm4E
+Note: this video starts during commissioner comments; part of the comments is not on either video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/1264/files/agenda/3810
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/1264/files/agenda/3812
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/1264/files/agenda/4077
+Minutes document number: CC-2025-16
+Minutes approved: 2025-07-21 (consent item G5 at the July 21, 2025 Business Meeting, per the July 21 minutes); the posted copy is still the unsigned DRAFT, with a blank approval date
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions for the first video; 119 blocks, each sentence timestamped (384 timestamps)
+  transcript-part2.txt  cleaned YouTube automatic captions for the second video; 7 blocks, each sentence timestamped (23 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (scanned original, checked by hand)
+  public-comment.csv  one row per public comment speaker (12 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (43 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (18 rows): outcome, vote, mover, video times, minutes page, packet pages
+  packet/         full agenda packet split into 15 agenda items and 33 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Staff record issue: the Commission approved these minutes on 2025-07-21 (consent item G5 at the July 21, 2025 Business Meeting, per the July 21 minutes), but the copy posted on CivicClerk is still the unsigned DRAFT with a blank approval date (checked 2026-11-28).
+  Possible staff record issue: the minutes say Tina McClinton filed a document at public comment (document 2025-16-01). No copy is posted on CivicClerk (checked 2026-11-28). The record does not show whether it was meant to be posted.
+  The meeting was streamed as two videos, both titled "April 7, 2025 Kalamazoo City Commission Regular Business Meeting". The first is https://www.youtube.com/watch?v=7eE1cwb1Weo (transcript.txt; the meeting starts about 1 minute and 11 seconds in) and holds everything up to the start of commissioner comments; it ends at 1:02:37 as Commissioner Cooney begins. The second is https://www.youtube.com/watch?v=OCXNFwDdm4E (transcript-part2.txt); it starts as City Manager Ritsema conveys Commissioner Decker's remarks and runs to the adjournment. Most of Commissioner Cooney's and Commissioner Hoffman's comments are not on either video. Video times in the tables are on the first video.
+  Commissioner Decker was absent and excused (motion by Commissioner Wilson, seconded by Commissioner Cooney, voice vote, per minutes).
+  No proclamations were read.
+  Public comment (per minutes): 12 speakers. Tina McClinton and K do not say a name in the captions; they are matched by speaking order and topic. Wyatt gives a full name on video that the minutes do not use; the minutes' first name is used. Cathy Phason is listed as a non-resident in the minutes. Topic tags are AI-assigned.
+  Commissioner Praedel abstained on G9 (setting the Consolidated Plan hearing) because of his employer (per minutes).
+  The G14 attachment holds copies of the minutes of the January 27, February 3, March 3 and March 17, 2025 Business Meetings and the March 31, 2025 Special Business Meeting (packet pages 103-132).
+  A copy of these minutes is also in the July 21, 2025 Business Meeting packet (pages 60-63).
+
+Related meeting: 2025-04-07-committee-of-the-whole (5:00 PM, same day)
