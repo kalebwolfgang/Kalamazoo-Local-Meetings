@@ -1,0 +1,51 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Business Meeting
+Date: 2025-04-21
+Scheduled start: 7:00 PM
+Called to order: 7:00 PM (per minutes)
+Adjourned: 10:36 PM (per minutes)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=sd73NSxb99o
+Note: the meeting starts about 3 minutes and 40 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/1276/files/agenda/3849
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/1276/files/agenda/3850
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/1276/files/agenda/4079
+Minutes document number: CC-2025-18
+Minutes approved: 2025-07-21 (consent item G5 at the July 21, 2025 Business Meeting, per the July 21 minutes); the posted copy is unsigned, with a blank approval date
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 404 blocks, each sentence timestamped (1234 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (scanned original, checked by hand)
+  public-comment.csv  one row per public comment speaker (24 rows): 19 in general public comment, 4 in public hearing F1 (2025-2029 Consolidated Plan), 1 in agenda item H1 (vehicle impoundment ordinance)
+  public-comment-topics.csv  one row per topic each speaker mentioned (60 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (27 rows): outcome, vote, mover, video times, minutes page, packet pages
+  packet/         full agenda packet split into 20 agenda items and 50 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Staff record issue: the Commission approved these minutes on 2025-07-21 (consent item G5 at the July 21, 2025 Business Meeting, per the July 21 minutes), but the copy posted on CivicClerk is not signed (only the Deputy City Clerk's typed name) and has a blank approval date (checked 2026-11-28). It is not stamped DRAFT.
+  Staff record issue: the minutes say "Commissioner Willson proclaimed" Architecture Week (B4a); the same minutes list the commissioner as Alonzo Wilson in the roll call and votes.
+  Staff record issue: the minutes say three sets of slides were filed with the papers for this meeting: Compliance Specialist Julie Johnston's "Public Hearing: 2025-2029 Consolidated Plan" (F1), Chief Boysen and Assistant City Attorney Van Hyfte's "Kalamazoo City Commission April 21, 2025" (H1), and Director Baker's "Kalamazoo Residual Biosolids Sustainable Alternatives" (H2). None of them is in the agenda packet or posted on CivicClerk (checked 2026-11-28).
+  Staff record issue: the H2 agenda report (packet page 134) says the project plan hearing "was held on 3-18-2024", and the H2 resolution (packet page 136, Resolution 25-26) says it was held on March 18, 2025. The notice, flyer and hearing transcript in the packet date the hearing March 25, 2025, and Director Baker says March 25th on video (2:44:29).
+  Possible staff record issue: the H2 hearing notice (packet pages 501 to 503) says written comments received before the hearing record "is closed on March 18, 2025" will get responses, a week before the March 25 hearing.
+  Possible staff record issue: CivicClerk lists the agenda and the agenda packet as published on 2025-04-21, the day of the meeting (checked 2026-11-28). This may be a re-upload date; the first posting date is not shown.
+  Possible staff record issue: the minutes give document number 2025-18-19 to both G10 (Natural Features Protection Review Board appointments) and G11 (Authentix easement); every other item has its own number.
+  Possible staff record issue: on video (automatic captions, 2:16:12) the Mayor says the consent agenda motion was made by Commissioner Wilson and supported by Commissioner Praedel; the minutes say Commissioner Praedel moved and Commissioner Wilson seconded. The minutes are followed.
+  Possible staff record issue: in G11 the easement text (packet page 90) gives the property as 5295 Voyager Lane, Texas Township, while the survey drawing (packet pages 98 and 99) gives the site address as 6179 W N Ave. These may be two addresses for the same land; the record does not say.
+  Possible staff record issue: the G12 easement sketch (packet page 107) describes the subject parcel as in "SECTION 13 (T1N, R10W)", while the rest of that sketch and the other Richland Township sketches use T1S, R10W. The same sketch is in the May 12, 2025 packet.
+  Commissioner Hoffman was absent and excused (motion by Vice Mayor Hess, seconded by Commissioner Cooney, voice vote, per minutes). Deputy City Clerk Shelby Moss served as clerk.
+  Five proclamations were read; the Mayor moved the WMU hockey proclamation (B4e) to the front.
+  G12, G13 and G14 (Richland Township easements) were removed at the adoption of the agenda; the minutes still give them document numbers 2025-18-06 to 2025-18-08. They were approved on May 12, 2025.
+  Commissioner Praedel abstained on F1 (Consolidated Plan) because of his employment (per minutes).
+  Public comment (per minutes): 18 entries in general public comment. Matt Zwart and Samuel Noakes are listed together in one entry and spoke together, so there are 19 rows. Kaleb Beiter and Tina McClinton do not say a name in the captions (the captions have a gap); they are matched by speaking order and topic. The minutes describe Kayla and Angela as "an unhoused person"; the residency column says "unhoused". Cathy Phason and Beth McCann have no residency in the minutes and say on video that they live in a township; their residency is "not stated" per the minutes. 4 speakers at the F1 hearing and 1 on H1 (Amanda Charbonneau, who also spoke in general public comment and at the F1 hearing).
+  These minutes spell one speaker "Charlae Davis"; the May 12, 2025 Committee of the Whole minutes spell the same name "Sharlae".
+  Topic tags are AI-assigned. 4 speakers (Matt Zwart, Samuel Noakes, Amanda Charbonneau in general public comment, and Zack Bauer at the F1 hearing) have no topic tags because they only gave thanks or described themselves.
+  The H2 attachment (project plan binder, packet pages 137 to 581) has many pictures and slides; photo slides were described and title slides typed in. Two handwritten hearing sign-in sheets (packet pages 505 and 506) are not typed in beyond their headings, because the handwriting is the attendees' names and home addresses. See packet/corrections.txt.
+  The Richland Township easement sketches (packet pages 107, 115 and 123) were read by software; their legal descriptions are readable but the drawing labels are partly garbled and were not retyped.
+  A copy of these minutes is also in the July 21, 2025 Business Meeting packet (pages 66-71).
+
+Related meeting: 2025-04-21-committee-of-the-whole (5:00 PM, same day)
