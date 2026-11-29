@@ -1,0 +1,32 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Committee of the Whole
+Date: 2024-12-02
+Scheduled start: 5:00 PM
+Called to order: not recorded (minutes not posted yet)
+Adjourned: not recorded (minutes not posted yet)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=z02bN35dPHY
+Note: the meeting starts about 1 minute and 19 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/1025/files/agenda/3394
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/1025/files/agenda/3395 (same as the agenda, no attachments; not stored separately)
+Minutes: none posted on CivicClerk (checked 2026-11-29). Add them if they are posted.
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 678 blocks, each sentence timestamped (679 timestamps)
+  agenda.txt      full agenda text
+  public-comment.csv  one row per public comment speaker (0 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (0 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (2 rows): outcome, vote, mover, video times, minutes page, packet pages
+
+Notes:
+  Staff record issue: no minutes are posted on CivicClerk (checked 2026-11-29), and none of the 113 City Commission agendas for meetings from October 7, 2024 through November 23, 2026 has an item to approve them.
+  No minutes have been posted, so attendance and everything else here come from the video and the agenda.
+  Commissioner Praedel did not answer the roll call and was excused by motion (Commissioner Hoffman, supported by Commissioner Decker, voice vote, on video at 0:01:53). He asks questions from 1:02:01, so he arrived during the meeting.
+  No one spoke at public comment (the Mayor says "seeing no one" at 0:02:43). The Mayor noted that public comment at the Business Meeting is now four minutes.
+  The packet is the agenda only, so there is no packet folder; no presentation materials are posted for F1 or F2.
+  The captions have almost no punctuation, so each caption line has its own timestamp.
+
+Related meeting: 2024-12-02-business (7:00 PM, same day)

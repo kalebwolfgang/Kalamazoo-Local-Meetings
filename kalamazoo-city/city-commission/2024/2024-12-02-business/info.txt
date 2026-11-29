@@ -1,0 +1,38 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Business Meeting
+Date: 2024-12-02
+Scheduled start: 7:00 PM
+Called to order: 7:00 PM (per minutes)
+Adjourned: 9:12 PM (per minutes)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=W4IJWj6BMEY
+Note: the video starts partway through the roll call; the call to order is not on video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/899/files/agenda/3388
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/899/files/agenda/3393
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/899/files/agenda/3470
+Minutes document number: none (action minutes)
+Minutes approved: not approved (no approval item found on any City Commission agenda through November 23, 2026)
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 971 blocks, each sentence timestamped (977 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (13 rows): 11 in general public comment, 2 in agenda item H1 (Blueprint for Peace grant)
+  public-comment-topics.csv  one row per topic each speaker mentioned (22 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (14 rows): outcome, vote, mover, video times, minutes page, packet pages
+  packet/         full agenda packet split into 12 agenda items and 25 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Staff record issue: the only minutes posted are "Action Minutes" (a summary of the actions taken, signed by the City Clerk, with no document number, no approval date and no record of public comment), published on CivicClerk on 2024-12-16. None of the 113 City Commission agendas for meetings from October 7, 2024 through November 23, 2026 has an item to approve minutes for this meeting (checked 2026-11-29).
+  The video starts partway through the roll call, so the call to order is not on video. Times in the tables are from this video.
+  The action minutes give attendance, motions and votes, but not public comment, staff present or reports. Public comment names and residency come from the video. Residency: "City resident" is used only when a speaker said they live in the city or named a city neighborhood they live in.
+  13 public comment rows: 11 in general public comment and 2 on agenda item H1. 3 rows are "Unnamed speaker" with a short description; 8 names were heard only in the captions (5 of them first names or initials only) and may be misspelled; time_note says where each name comes from. Shona Espinoza and Alfonso Harris follow the spelling of later minutes.
+  In general public comment (11 speakers), 4 were tagged Streets and Traffic Safety (3 of them about keeping the Michigan Avenue two-way bike lane) and 4 Homelessness. Topic tags are AI-assigned.
+  All seven commissioners were present (per minutes). Public comment was four minutes per speaker under the rule adopted on November 12, 2024.
+  The captions have almost no punctuation, so each caption line has its own timestamp.
+
+Related meeting: 2024-12-02-committee-of-the-whole (5:00 PM, same day)
