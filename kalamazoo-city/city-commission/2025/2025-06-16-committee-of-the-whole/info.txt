@@ -1,0 +1,40 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Committee of the Whole
+Date: 2025-06-16
+Scheduled start: 4:00 PM
+Called to order: 4:02 PM (per minutes)
+Adjourned: 6:47 PM (per minutes)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=5daLfjBohII
+Note: the meeting starts about 2 minutes and 40 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/1302/files/agenda/3971
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/1302/files/agenda/3973
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/1302/files/agenda/4030
+Minutes document number: CC-2025-26
+Minutes approved: 2025-07-07 (consent item G8 at the July 7, 2025 Business Meeting, per the July 7 minutes); the posted copy is still stamped DRAFT, with a blank approval date
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 330 blocks, each sentence timestamped (943 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (scanned original, checked by hand)
+  public-comment.csv  one row per public comment speaker (3 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (8 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (1 rows): outcome, vote, mover, video times, minutes page, packet pages
+  packet/         full agenda packet split into 1 agenda items and 4 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Staff record issue: the Commission approved these minutes on 2025-07-07 (consent item G8 at the July 7, 2025 Business Meeting, per the July 7 minutes), but the copy posted on CivicClerk is still stamped DRAFT with a blank approval date (checked 2026-11-28). It carries the City Clerk's signature.
+  Staff record issue: the posted minutes are not the same as the copy the Commission approved. The copy in the July 7, 2025 agenda packet (packet pages 47-48) lists the speaker "Charlae Davis"; the posted copy, published on CivicClerk on 2025-06-27, says "Sharlae Davis". Every other word matches. The public comment table uses the posted spelling.
+  Possible staff record issue: the minutes say materials provided during the firms' presentations were filed with the papers for this meeting. The packet (published 2025-06-12) holds only the three firms' proposals, and no presentation materials were found on CivicClerk (checked 2026-11-28). The record does not show whether the materials differed from the proposals, so this is only possible.
+  This meeting started at 4:00 PM, an hour earlier than usual, to fit the three search firm interviews (per the agenda).
+  Commissioner Decker was absent at the roll call and excused (motion by Commissioner Cooney, seconded by Commissioner Wilson, voice vote); she arrived at 4:54 p.m. (per minutes).
+  Public comment (per minutes): 3 speakers, all about the City Manager search. Cathy Phason does not say a name on video.
+  The Commission interviewed Strategic Government Resources (SGR), CPS HR Consulting and Raftelis. The interview times differed: on video SGR runs from about 0:17:06 to 1:08:27, CPS HR from about 1:08:27 to 2:11:03 and Raftelis from about 2:11:13 to 2:38:31. Speakers at the June 23 special meeting raised this.
+  The packet is the City Clerk's June 12 memo and the three proposals; the same pages were posted again as the June 23, 2025 Special Business Meeting packet.
+  A copy of these minutes is also in the July 7, 2025 Business Meeting packet (pages 47-48).
+
+Related meeting: 2025-06-16-business (7:00 PM, same day)

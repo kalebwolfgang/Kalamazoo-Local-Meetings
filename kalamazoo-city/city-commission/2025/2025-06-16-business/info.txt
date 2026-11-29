@@ -1,0 +1,43 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Business Meeting
+Date: 2025-06-16
+Scheduled start: 7:00 PM
+Called to order: 7:03 PM (per minutes)
+Adjourned: 8:25 PM (per minutes)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=VWM1p2qOCC0
+Note: the meeting starts about 3 minutes and 45 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/1278/files/agenda/3965
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/1278/files/agenda/3982
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/1278/files/agenda/4037
+Minutes document number: CC-2025-27
+Minutes approved: 2025-07-07 (consent item G8 at the July 7, 2025 Business Meeting, per the July 7 minutes); the posted copy is still the unsigned DRAFT
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 199 blocks, each sentence timestamped (526 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (scanned original, checked by hand)
+  public-comment.csv  one row per public comment speaker (9 rows): 7 in general public comment, 1 in agenda item H6 (510 Lawrence Street purchase), 1 in agenda item H7 (formerly G9, DDA tax levy)
+  public-comment-topics.csv  one row per topic each speaker mentioned (31 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (22 rows): outcome, vote, mover, video times, minutes page, packet pages
+  packet/         full agenda packet split into 20 agenda items and 42 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Staff record issue: the Commission approved these minutes on 2025-07-07 (consent item G8 at the July 7, 2025 Business Meeting, per the July 7 minutes), but the copy posted on CivicClerk is still the unsigned DRAFT with a blank approval date (checked 2026-11-28).
+  Staff record issue: the minutes say the invocation was given by Reverend Dr. Sanchita Kisku, First Baptist Church. The agenda lists Sr. Sue McCrery, Congregation of St Joseph, and on video (0:04:26) the Mayor introduces "Sister Sue" from the Congregation of St. Joseph, who gives the invocation.
+  Staff record issue: the minutes say a copy of Public Services Director James Baker's slides for H1 to H5 ("2025 Water Infrastructure Improvements") was filed with the papers for this meeting. The slides are not in the agenda packet or posted on CivicClerk (checked 2026-11-28).
+  Possible staff record issue: the minutes say Jeff Messer's written remarks were filed (document 2025-27-02). No copy is posted on CivicClerk (checked 2026-11-28). The record does not show whether the remarks were meant to be posted.
+  Possible staff record issue: G11 (Reed Street bridge) adopts a RESOLUTION, but the minutes give it no resolution number; the other resolutions at this meeting are numbered 25-32 to 25-35.
+  All seven commissioners were present, with City Manager Jim Ritsema, City Attorney Aaron Leal and City Clerk Scott Borling (per minutes).
+  When the agenda was adopted, G9 (DDA tax levy) was moved to the regular agenda (taken up as H7) and J1 (search firm proposals for the City Manager) was removed, to be decided at the June 23, 2025 special meeting.
+  Commissioner Wilson abstained on G12 (KRVT easement release) and H3 (CD Arena Arcadia Creek Phase Zero agreement) because of a conflict through his employer (per minutes).
+  Public comment (per minutes): 7 people at general public comment, 1 on H6 and 1 on H7. David Elias does not say a name on video. The minutes list one speaker by the single letter "K".
+  The video ends at 1:25:59, during the Mayor's closing words; the minutes give the adjournment time as 8:25 p.m.
+  The J1 packet pages (122-242) are the three search firms' proposals, the same pages as the June 16, 2025 Committee of the Whole packet.
+  A copy of these minutes is also in the July 7, 2025 Business Meeting packet (pages 49-54).
+
+Related meeting: 2025-06-16-committee-of-the-whole (4:00 PM, same day)
