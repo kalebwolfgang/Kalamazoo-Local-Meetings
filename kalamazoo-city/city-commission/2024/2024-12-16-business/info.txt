@@ -1,0 +1,40 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Business Meeting
+Date: 2024-12-16
+Scheduled start: 7:00 PM
+Called to order: 7:00 PM (per minutes)
+Adjourned: 9:05 PM (per minutes)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=Eq8dL0eHFBQ
+Note: the meeting starts about 2 minutes and 41 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/923/files/agenda/3449
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/923/files/agenda/3450
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/923/files/agenda/3747
+Minutes document number: CC-2024-50
+Minutes approved: 2025-03-03 (consent item G13 at the March 3, 2025 Business Meeting, per the March 3 minutes); the posted copy is not signed and has a blank approval date
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 917 blocks, each sentence timestamped (919 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (16 rows): 13 in general public comment, 1 in public hearing F1 (FY2025 budget), 2 in agenda item H4 (RX Kids ARPA grant)
+  public-comment-topics.csv  one row per topic each speaker mentioned (32 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (20 rows): outcome, vote, mover, video times, minutes page, packet pages
+  packet/         full agenda packet split into 18 agenda items and 33 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Staff record issue: the Commission approved these minutes on 2025-03-03 (consent item G13 at the March 3, 2025 Business Meeting, per the March 3 minutes), but the copy posted on CivicClerk is not signed and its "Approved by the City Commission on" line is blank (checked 2026-11-29).
+  Staff record issue: H3: the DDA loan agreement in the packet says the note "is considered to have commenced on December 31, 2026" (packet page 123). Per the minutes, CFO Vicenzi said this was incorrect and should be December 31, 2024, and the Commission approved the agreement with that amendment. The DEGA agreement (page 116) says December 31, 2024.
+  Possible staff record issue: Jody Dozeman's document on patents was filed with the meeting papers (per minutes, document 2024-50-01), but no copy is in the packet or posted on CivicClerk. This is only possible: "filed with the papers" may mean the Clerk's paper file, so it is not clear it was meant to be posted online.
+  Possible staff record issue: G13: the item says the fireworks would be on "Tuesday, December 31, 2024 at midnight". Zach Lassiter said during comment on H4 that this would technically be 24 hours before the New Year (the minutes say "an incorrect time"). The record does not show which time was meant, so this is only possible.
+  Possible staff record issue: the minutes were approved on 2025-03-03, but CivicClerk lists them as published on 2025-03-27, the same day as full minutes for eight Business Meetings from January to May 2024. This may be a re-upload date; the first posting date is not shown.
+  These are full minutes with public comment names and residency, unlike the action minutes posted for October 7 to December 2, 2024. A copy of these minutes is in the March 3, 2025 packet (pages 111-118); its text matches the posted copy apart from line breaks.
+  The video starts about 2 minutes 41 seconds in. The Mayor notes there was no Committee of the Whole that day; CivicClerk lists the December 16 Committee of the Whole as cancelled.
+  16 public comment rows: 13 in general public comment, 1 at the F1 budget hearing and 2 on item H4. Gwendolyn Hooker spoke twice. Names and residency follow the minutes; the minutes give first names only for Daniel, Margie, Morgan and Charles. Where the captions give a different or fuller name, time_note says so (not confirmed).
+  In general public comment (13 speakers), 6 were tagged Homelessness. Topic tags are AI-assigned.
+  All seven commissioners were present (per minutes). Commissioner Decker abstained on H4 (per minutes).
+  The captions have almost no punctuation, so each caption line has its own timestamp.

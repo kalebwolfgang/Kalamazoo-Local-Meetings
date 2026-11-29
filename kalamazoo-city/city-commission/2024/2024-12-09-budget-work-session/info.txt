@@ -1,0 +1,34 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Budget Work Session
+Date: 2024-12-09
+Scheduled start: 5:00 PM
+Called to order: not recorded (minutes not posted yet)
+Adjourned: not recorded (minutes not posted yet)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video (rebroadcast, start through most of the presentation): https://www.youtube.com/watch?v=-a1kkRpChYQ
+Note: the meeting starts about 28 seconds into this video.
+Video (second live video, end of the meeting): https://www.youtube.com/watch?v=_2pbMfJijh0
+Note: this video starts partway through the budget presentation and runs to the adjournment.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/1312/files/agenda/3417
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/1312/files/agenda/3418 (same as the agenda, no attachments; not stored separately)
+Minutes: none posted on CivicClerk (checked 2026-11-29). Add them if they are posted.
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions for the rebroadcast; 359 blocks, each sentence timestamped (359 timestamps)
+  transcript-part2.txt  cleaned YouTube automatic captions for the second live video; 458 blocks, each sentence timestamped (461 timestamps)
+  agenda.txt      full agenda text
+  public-comment.csv  one row per public comment speaker (6 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (13 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (1 rows): outcome, vote, mover, video times, minutes page, packet pages
+
+Notes:
+  Staff record issue: no minutes are posted on CivicClerk (checked 2026-11-29), and none of the 113 City Commission agendas for meetings from October 7, 2024 through November 23, 2026 has an item to approve them.
+  Videos: the city channel has this meeting as two live videos and a rebroadcast, all titled "December 9, 2024 Kalamazoo City Commission 2025 Budget Review". The first live video (I0hkz3qStDQ, 32 minutes) stops in the middle of the budget presentation, and the second (_2pbMfJijh0, 1 hour 2 minutes) starts about 6 minutes later, so part of the presentation is missing from the live videos. The 50-minute rebroadcast (-a1kkRpChYQ) covers the start of the meeting through that gap but not the end. transcript.txt is the rebroadcast and transcript-part2.txt is the second live video; together they cover the whole meeting, with about 12 minutes of overlap. Times in the tables are from the rebroadcast. Two short rebroadcast entries (eKpb6J2wQ8o and VD1jfuiF9xo, about 1 minute each) and the first live video were not used.
+  The agenda and the Mayor on video call this a Committee of the Whole meeting (the Mayor says "special Committee of the Whole"); CivicClerk lists it as a Budget Work Session, the name used here.
+  No minutes have been posted, so attendance, public comment names and residency come from the video.
+  On video, Commissioners Cooney, Wilson and Praedel were excused by motion at the start (Vice Mayor Hess, supported by Commissioner Decker, voice vote, 0:01:07). Commissioner Cooney speaks during commissioner comments near the end (second video, 0:58:52), so he arrived during the meeting.
+  6 people spoke at public comment. 2 are "Unnamed speaker" with a short description; Angela Manning is a name heard only in the captions; Chase Platte follows the December 16, 2024 minutes; Shona Espinoza and Tobi Hanna-Davies follow the spelling of later minutes. 5 of the 6 were tagged Homelessness. Topic tags are AI-assigned.
+  The captions have almost no punctuation, so each caption line has its own timestamp. The rebroadcast captions include some decimal numbers, which made the standard cleaning script treat them as punctuated; a copy of the script that ignores decimal points was used for this meeting.
