@@ -26,12 +26,12 @@ Files in this folder:
   public-comment.csv  one row per public comment speaker (0 rows)
   public-comment-topics.csv  one row per topic each speaker mentioned (0 rows), with time and exact quote
   agenda-items.csv    one row per agenda item (2 rows): outcome, vote, mover, video times, minutes page, packet pages
-  packet/         agenda packet pages 1-24 (of 48) split into 1 agenda item and 2 attachments; see packet/index.csv
+  packet/         full agenda packet split into 2 agenda items and 3 attachments; see packet/index.csv
                   packet/corrections.txt lists pages whose text was typed in or fixed by hand
 
 Notes:
   Staff record issue: the Commission approved these minutes on 2025-07-21 (consent item G5 at the July 21, 2025 Business Meeting, per the July 21 minutes), but the copy posted on CivicClerk is still stamped DRAFT with a blank approval date (checked 2026-11-28). It carries the City Clerk's signature.
-  The agenda packet is not complete in this folder yet: pages 25-48 (F2, the Social Equity Cannabis Chamber year-end report) were too large to download with the current setup. Pages 1-24 are here. See packet/corrections.txt.
+  The agenda packet (about 100 MB) was downloaded in two parts (pages 1-46 and 47-48) and joined before splitting.
   The meeting was streamed as two videos. The first is https://www.youtube.com/watch?v=DLwPIRQ-Br4 (transcript-part1.txt; the meeting starts about 3 minutes and 39 seconds in). It holds the call to order, roll call, public comment and the start of F1, and ends at 0:16:30 during the F1 presentations. The second is https://www.youtube.com/watch?v=ECzThP25dTc (transcript.txt); it starts during the F1 questions and holds F2, commissioner comments and the adjournment. Part of F1 is not on either video. Both are titled "April 7, 2025 Kalamazoo City Commission Committee of the Whole". Video times in the tables are on the second video unless a note says otherwise.
   Commissioner Decker was absent and excused (motion by Vice Mayor Hess, seconded by Commissioner Hoffman, voice vote, per minutes).
   No one spoke at public comment (per minutes; on the first video at 0:04:36).

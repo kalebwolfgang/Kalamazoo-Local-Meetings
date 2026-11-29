@@ -23,7 +23,7 @@ Your workspace cannot reach CivicClerk or YouTube directly. Two side routes are 
 **1. PDFs (agenda, packet, minutes): the `raw-inputs` branch.**
 - That branch has a GitHub Actions job (`.github/workflows/fetch.yml`) that runs when `requests.csv` on that branch changes. It downloads each file from CivicClerk into `inputs/DATE-TYPE/` (agenda.pdf, packet.pdf, minutes.pdf) and commits them to the branch.
 - `requests.csv` columns: `date,type,event,agenda,packet,minutes,video` (CivicClerk file IDs). To fetch more, add rows, commit, push the branch, wait about 2 minutes, then `git fetch origin raw-inputs`.
-- Files over 95 MB are split into parts by the job (see the backlog notes below).
+- Files over 95 MB are split into parts by the job (see the backlog notes below). Since Nov 28, 2026 (Kaleb's OK) the job measures each page and groups neighbouring pages into parts under about 90 MB, so a part is only lost if a single page is over the limit; if that happens, Kaleb will download and upload the file himself.
 - PDFs are only kept until a meeting is finished (checklist status "Done"). Kaleb's rule (Nov 28, 2026): once a meeting is fully logged, delete its PDFs from `raw-inputs` and add `inputs/FOLDER/done.txt`; keep PDFs for any meeting that is not finished, including "Done, waiting on minutes". The city hosts the originals, so no other copy is kept. The job skips folders with `done.txt` and files already downloaded. To get a deleted PDF back, remove that folder's `done.txt` and push a change to `requests.csv`.
 - On Nov 28, 2026 the branch was restarted as a single commit so the deleted PDFs stop taking space. If its history grows large again, it can be restarted the same way (with Kaleb's OK).
 - Never put PDFs on `main`. The README says originals are linked, not stored.
@@ -135,7 +135,6 @@ Things to look for:
 ## Open items
 
 - Sep 8, 2026 Business Meeting packet is over 100 MB. The download job saves it in two parts on raw-inputs (pages 1-268 and 269-536); it still needs processing.
-- Apr 7, 2025 CoW: the packet download came in two parts and part 2 (pages 25-48, the F2 Social Equity Cannabis Chamber report, about 98 MB) was deleted by the job as still too big. Pages 1-24 are processed; F2's text is missing. Its PDFs stay on raw-inputs (no done.txt). Fetching it in Chrome with a script from a CDN was blocked as unsafe on Nov 28; ask Kaleb how he wants to get it (for example, let the job split into more parts).
 - Oct 20, 2025 Business: the appraisal attached to H2 (packet pages 297-366) is the same as the Oct 6 G20 appraisal, but its photo captions, maps and zoning table were not typed in. Kaleb decided on Nov 28, 2026 to leave them as the software read them.
 - May 18, 2026: both sets of minutes were posted only as unsigned DRAFTs. Replace minutes.txt and the approval date when the approved version is posted. (The CoW had no packet because the whole meeting was a closed session.)
 - Minutes stamped DRAFT: process them and say so in the minutes.txt header, info.txt and meeting-list.csv notes. If a later meeting approved them, the approval date is that meeting's date and the posted DRAFT is a staff record issue; otherwise write "not yet (the posted minutes are a DRAFT)".
@@ -164,7 +163,7 @@ Things to look for:
 
 ## Next step (updated Nov 28, 2026)
 - July to September 2025 is done (11 meetings, plus the cancelled Jul 21 and Sep 2 Committees of the Whole).
-- April to June 2025 is done (13 meetings), except the missing pages 25-48 of the Apr 7 CoW packet (see Open items).
+- April to June 2025 is done (13 meetings).
 - Next backlog batch: January to March 2025, including the Mar 31, 2025 Special Business Meeting (CivicClerk event 2509). The Apr 21, 2025 CoW says the Commission retreat was on Saturday, March 8, 2025; check whether it has its own records. Then keep going back about three months at a time toward Jan 2020.
 - The September 2026 meetings are not the focus right now; leave them until Kaleb asks.
 
