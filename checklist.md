@@ -6,8 +6,8 @@ Goal: every City of Kalamazoo City Commission meeting back to January 2020. So f
 
 ## Summary
 
-- Done: 78
-- Done, waiting on minutes: 9
+- Done: 79
+- Done, waiting on minutes: 10
 - Not started: 4
 - Cancelled: 4
 
@@ -16,6 +16,7 @@ Goal: every City of Kalamazoo City Commission meeting back to January 2020. So f
 - 2024-10-07 Committee of the Whole: add minutes once the city posts them
 - 2024-10-21 Committee of the Whole: add minutes once the city posts them
 - 2024-11-12 Committee of the Whole: add minutes once the city posts them
+- 2024-11-18 Committee of the Whole: add minutes once the city posts them
 - 2026-03-14 Planning Retreat: add minutes once the city posts them
 - 2026-07-06 Business Meeting: add minutes once the city posts them
 - 2026-08-10 Committee of the Whole: add minutes once the city posts them
@@ -37,6 +38,8 @@ Goal: every City of Kalamazoo City Commission meeting back to January 2020. So f
 | 2024-10-21 | Business Meeting | Done | yes | yes | yes | yes | yes | yes | 18 public comment rows (12 general, 6 on agenda items); 9 of the 12 general speakers were tagged Homelessness (AI-assigned). Four housing PILOTs and grants approved; Social District sunset ordinance adopted. Only action minutes posted, never approved (checked 2026-11-29). See info.txt and audit.csv for staff record issues. |
 | 2024-11-12 | Committee of the Whole | Done, waiting on minutes | yes | yes | yes | not posted yet | yes | yes | Proposed 2025 water and wastewater rates. Video is the rebroadcast. No minutes posted. See info.txt and audit.csv for staff record issues. |
 | 2024-11-12 | Business Meeting | Done | yes | yes | yes | yes | yes | yes | Video is the rebroadcast. Commission voted 6-1 to end public removal of consent agenda items and raise public comment to four minutes. Only action minutes posted, never approved (checked 2026-11-29). See info.txt and audit.csv for staff record issues. |
+| 2024-11-18 | Committee of the Whole | Done, waiting on minutes | yes | yes | same as agenda | not posted yet | yes | yes | Transportation safety update. No minutes posted. See info.txt and audit.csv for staff record issues. |
+| 2024-11-18 | Business Meeting | Done | yes | yes | yes | yes | yes | yes | Water rate ordinance offered for first reading; budget hearing set for December 16. Only action minutes posted, never approved (checked 2026-11-29). See info.txt and audit.csv for staff record issues. |
 | 2025-01-06 | Committee of the Whole | Done | yes | yes | same as agenda | yes | yes | yes | Sustainability year in review. Final minutes posted (approved 2025-03-03). YouTube title says 2024. See info.txt and audit.csv for staff record issues. |
 | 2025-01-06 | Business Meeting | Done | yes | yes | yes | yes | yes | yes | FY2025 budget adopted. Final minutes posted (approved 2025-03-03). YouTube title says 2024. See info.txt and audit.csv for staff record issues. |
 | 2025-01-27 | Committee of the Whole | Done | yes | yes | same as agenda | yes | yes | yes | Discover! Kalamazoo annual report. Minutes approved 2025-07-21 but the posted copy is still stamped DRAFT, with a blank approval date (checked 2026-11-28). See info.txt and audit.csv for staff record issues. |
