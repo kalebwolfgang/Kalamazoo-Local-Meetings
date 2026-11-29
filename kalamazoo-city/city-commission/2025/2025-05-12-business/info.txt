@@ -1,0 +1,40 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Business Meeting
+Date: 2025-05-12
+Scheduled start: 7:00 PM
+Called to order: 7:02 PM (per minutes)
+Adjourned: 8:57 PM (per minutes)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=XCB9ZIFV4_U
+Note: the meeting starts about 2 minutes and 18 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/1265/files/agenda/3878
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/1265/files/agenda/3879
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/1265/files/agenda/4057
+Minutes document number: CC-2025-20
+Minutes approved: 2025-07-07 (consent item G8 at the July 7, 2025 Business Meeting, per the July 7 minutes); the posted copy is still the unsigned DRAFT
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 221 blocks, each sentence timestamped (650 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (scanned original, checked by hand)
+  public-comment.csv  one row per public comment speaker (7 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (15 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (17 rows): outcome, vote, mover, video times, minutes page, packet pages
+  packet/         full agenda packet split into 12 agenda items and 22 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Staff record issue: the Commission approved these minutes on 2025-07-07 (consent item G8 at the July 7, 2025 Business Meeting, per the July 7 minutes), but the copy posted on CivicClerk is still the unsigned DRAFT with a blank approval date (checked 2026-11-28).
+  Staff record issue: the minutes say a copy of Public Services Director James Baker's slides on the Arcadia Creek Phase 0 project (I1, City Manager's report) was filed with the papers for this meeting. They are not in the agenda packet or posted on CivicClerk (checked 2026-11-28).
+  Possible staff record issue: the minutes say Jeff Messer filed a document at public comment (document 2025-20-04). No copy is posted on CivicClerk (checked 2026-11-28). The record does not show whether it was meant to be posted.
+  All seven commissioners were present, with City Manager Jim Ritsema, City Attorney Aaron Leal and City Clerk Scott Borling (per minutes).
+  Three proclamations were read; the Mayor moved Norwegian Constitution Day (B4c) ahead of Period Poverty Awareness Week (B4b).
+  Public comment (per minutes): 7 speakers. K does not say a name on video; the minutes give the name as the letter "K".
+  Commissioner Praedel abstained on two of the board appointments in G7 (Kyle Gulau and Eddie Warr) because they serve on the board of his employer (per minutes).
+  The Richland Township easement sketches (packet pages 50, 58 and 66) were read by software; their legal descriptions are readable but the labels on the drawings came out garbled and were not retyped.
+  A copy of these minutes is also in the July 7, 2025 Business Meeting packet (pages 25-30).
+
+Related meeting: 2025-05-12-committee-of-the-whole (5:00 PM, same day)

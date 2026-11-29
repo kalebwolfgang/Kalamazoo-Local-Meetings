@@ -1,0 +1,36 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Committee of the Whole
+Date: 2025-05-12
+Scheduled start: 5:00 PM
+Called to order: 5:02 PM (per minutes)
+Adjourned: 5:53 PM (per minutes)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=OQUyF8UB9Hk
+Note: the meeting starts about 2 minutes and 50 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/1289/files/agenda/3880
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/1289/files/agenda/3881 (same as the agenda, no attachments; not stored separately)
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/1289/files/agenda/4027
+Minutes document number: CC-2025-19
+Minutes approved: 2025-07-07 (consent item G8 at the July 7, 2025 Business Meeting, per the July 7 minutes); the posted copy is still stamped DRAFT, with a blank approval date
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 104 blocks, each sentence timestamped (265 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (scanned original, checked by hand)
+  public-comment.csv  one row per public comment speaker (2 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (3 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (1 rows): outcome, vote, mover, video times, minutes page, packet pages
+
+Notes:
+  Staff record issue: the Commission approved these minutes on 2025-07-07 (consent item G8 at the July 7, 2025 Business Meeting, per the July 7 minutes), but the copy posted on CivicClerk is still stamped DRAFT with a blank approval date (checked 2026-11-28). It carries the City Clerk's signature.
+  Staff record issue: the minutes say a copy of City Attorney Aaron Leal's slides ("Enforcement of Civil Rights, May 12, 2025") was filed with the papers for this meeting. The agenda packet is only the agenda, and the slides are not posted on CivicClerk (checked 2026-11-28).
+  Commissioner Decker was absent at the roll call and excused (motion by Commissioner Praedel, seconded by Commissioner Cooney, voice vote); she arrived at 5:11 p.m. (per minutes).
+  Public comment (per minutes): 2 speakers. These minutes spell one speaker "Sharlae Davis"; the June 2, 2025 minutes spell the same name "Charlae Davis".
+  The video begins with about a minute and a half of informal conversation picked up by the microphones before the meeting is called to order; it is in the transcript as captioned.
+  YouTube titles this video "May 12 Committee of the Whole" (no year); the video page says it was streamed live on May 12, 2025.
+  A copy of these minutes is also in the July 7, 2025 Business Meeting packet (pages 23-24).
+
+Related meeting: 2025-05-12-business (7:00 PM, same day)
