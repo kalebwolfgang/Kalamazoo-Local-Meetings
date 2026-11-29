@@ -21,7 +21,7 @@ Files in this folder:
   transcript.txt  cleaned YouTube automatic captions; 368 blocks, each sentence timestamped (987 timestamps)
   transcript-2025-10-17.txt  cleaned YouTube automatic captions for the October 17 continuation; 102 blocks, each sentence timestamped (255 timestamps)
   agenda.txt      full agenda text
-  minutes.txt     full minutes text (scanned original, checked by hand)
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
   public-comment.csv  one row per public comment speaker (8 rows)
   public-comment-topics.csv  one row per topic each speaker mentioned (12 rows), with time and exact quote
   agenda-items.csv    one row per agenda item (2 rows): outcome, vote, mover, video times, minutes page, packet pages

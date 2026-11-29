@@ -19,7 +19,7 @@ Minutes approved: 2025-09-15 (consent item G10 at the September 15, 2025 Busines
 Files in this folder:
   transcript.txt  cleaned YouTube automatic captions; 319 blocks, each sentence timestamped (817 timestamps)
   agenda.txt      full agenda text
-  minutes.txt     full minutes text (scanned original, checked by hand)
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
   public-comment.csv  one row per public comment speaker (14 rows): 13 in general public comment, 1 in public hearing F2 (261 East Kalamazoo Avenue)
   public-comment-topics.csv  one row per topic each speaker mentioned (50 rows), with time and exact quote
   agenda-items.csv    one row per agenda item (19 rows): outcome, vote, mover, video times, minutes page, packet pages

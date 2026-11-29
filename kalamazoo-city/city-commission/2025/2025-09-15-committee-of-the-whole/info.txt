@@ -19,7 +19,7 @@ Minutes approved: 2025-10-06 (consent item G19 at the October 6, 2025 Business M
 Files in this folder:
   transcript.txt  cleaned YouTube automatic captions; 134 blocks, each sentence timestamped (372 timestamps)
   agenda.txt      full agenda text
-  minutes.txt     full minutes text (scanned original, checked by hand)
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
   public-comment.csv  one row per public comment speaker (0 rows)
   public-comment-topics.csv  one row per topic each speaker mentioned (0 rows), with time and exact quote
   agenda-items.csv    one row per agenda item (2 rows): outcome, vote, mover, video times, minutes page, packet pages

@@ -19,7 +19,7 @@ Minutes approved: 2025-07-07 (consent item G8 at the July 7, 2025 Business Meeti
 Files in this folder:
   transcript.txt  cleaned YouTube automatic captions; 12 blocks, each sentence timestamped (26 timestamps)
   agenda.txt      full agenda text
-  minutes.txt     full minutes text (scanned original, checked by hand)
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
   public-comment.csv  one row per public comment speaker (0 rows)
   public-comment-topics.csv  one row per topic each speaker mentioned (0 rows), with time and exact quote
   agenda-items.csv    one row per agenda item (1 rows): outcome, vote, mover, video times, minutes page, packet pages

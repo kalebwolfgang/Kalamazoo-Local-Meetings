@@ -19,7 +19,7 @@ Minutes approved: 2025-07-21 (consent item G5 at the July 21, 2025 Business Meet
 Files in this folder:
   transcript.txt  cleaned YouTube automatic captions; 404 blocks, each sentence timestamped (1234 timestamps)
   agenda.txt      full agenda text
-  minutes.txt     full minutes text (scanned original, checked by hand)
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
   public-comment.csv  one row per public comment speaker (24 rows): 19 in general public comment, 4 in public hearing F1 (2025-2029 Consolidated Plan), 1 in agenda item H1 (vehicle impoundment ordinance)
   public-comment-topics.csv  one row per topic each speaker mentioned (60 rows), with time and exact quote
   agenda-items.csv    one row per agenda item (27 rows): outcome, vote, mover, video times, minutes page, packet pages

@@ -19,7 +19,7 @@ Minutes approved: 2025-08-04 (consent item G16 at the August 4, 2025 Business Me
 Files in this folder:
   transcript.txt  cleaned YouTube automatic captions; 187 blocks, each sentence timestamped (482 timestamps)
   agenda.txt      full agenda text
-  minutes.txt     full minutes text (scanned original, checked by hand)
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
   public-comment.csv  one row per public comment speaker (11 rows)
   public-comment-topics.csv  one row per topic each speaker mentioned (27 rows), with time and exact quote
   agenda-items.csv    one row per agenda item (9 rows): outcome, vote, mover, video times, minutes page, packet pages
@@ -27,7 +27,6 @@ Files in this folder:
 
 Notes:
   Staff record issue: the Commission approved these minutes on 2025-08-04 (consent item G16 at the August 4, 2025 Business Meeting, per the August 4 minutes), but the copy posted on CivicClerk is still the unsigned DRAFT with a blank approval date (checked 2026-11-28).
-  Possible staff record issue: these minutes are numbered pages 1-4, while the other 2025 minutes checked so far carry running page numbers for the year (for example, the August 4, 2025 Committee of the Whole minutes are pages 123-124). Only possible, because the record does not show why.
   Commissioners Decker and Wilson were absent and excused (motion by Vice Mayor Hess, seconded by Commissioner Hoffman, voice vote), so votes are 5-0. Chief Operating Officer Laura Lam attended in place of the City Manager (per minutes). The Mayor said on video that two commissioners were on a trip representing Kalamazoo in its sister city.
   There was no Committee of the Whole meeting that day (cancelled, per CivicClerk).
   Public comment (per minutes): 11 speakers. Jeff Messer filed a document (2025-32-02); it is not posted.

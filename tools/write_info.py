@@ -29,7 +29,10 @@ if os.path.exists(f'{d}/transcript.txt'):
     t=open(f'{d}/transcript.txt').read()
     L.append(f"  transcript.txt  cleaned YouTube automatic captions; {len(re.findall(r'^--- ',t,re.M))} blocks, each sentence timestamped ({len(re.findall(r'\[\d+:\d\d:\d\d\]',t))} timestamps)")
 L.append("  agenda.txt      full agenda text")
-if os.path.exists(f'{d}/minutes.txt'): L.append("  minutes.txt     full minutes text (scanned original, checked by hand)")
+if os.path.exists(f'{d}/minutes.txt'):
+    src=next((l for l in open(f'{d}/minutes.txt',encoding='utf-8').read().splitlines()[:10] if l.startswith('# Source')),'')
+    if 'text layer' in src: L.append("  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)")
+    else: L.append("  minutes.txt     full minutes text (scanned original, checked by hand)")
 if os.path.exists(f'{d}/public-comment.csv'):
     P=list(csv.DictReader(open(f'{d}/public-comment.csv',encoding='utf-8')))
     per={}

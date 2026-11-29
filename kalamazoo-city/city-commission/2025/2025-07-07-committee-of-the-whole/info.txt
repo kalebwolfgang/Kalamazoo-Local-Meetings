@@ -19,7 +19,7 @@ Minutes approved: 2025-07-21 (consent item G5 at the July 21, 2025 Business Meet
 Files in this folder:
   transcript.txt  cleaned YouTube automatic captions; 200 blocks, each sentence timestamped (532 timestamps)
   agenda.txt      full agenda text
-  minutes.txt     full minutes text (scanned original, checked by hand)
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
   public-comment.csv  one row per public comment speaker (0 rows)
   public-comment-topics.csv  one row per topic each speaker mentioned (0 rows), with time and exact quote
   agenda-items.csv    one row per agenda item (2 rows): outcome, vote, mover, video times, minutes page, packet pages
@@ -29,7 +29,6 @@ Files in this folder:
 Notes:
   Staff record issue: the Commission approved these minutes on 2025-07-21 (consent item G5 at the July 21, 2025 Business Meeting, per the July 21 minutes), but the copy posted on CivicClerk is still stamped DRAFT, with a blank approval date (checked 2026-11-28). It carries the City Clerk's signature.
   Possible staff record issue: the minutes say slides titled "Turning Plans Into Place: 2025 Project Updates" were filed with the meeting papers for F1 and F2. The packet has two differently titled presentations (a June 4, 2025 Arcadia Creek open house presentation and a Stockbridge Development presentation dated June 18, 2025). Whether these are the slides shown is not stated, so this is only possible.
-  Possible staff record issue: these minutes are numbered pages 1-2, while later 2025 minutes carry running page numbers for the year. The record does not show why.
   Commissioner Cooney was absent and excused (motion by Vice Mayor Hess, seconded by Commissioner Decker, voice vote). Chief Operating Officer Laura Lam attended in place of the City Manager (per minutes).
   No one spoke during public comment (per minutes).
 

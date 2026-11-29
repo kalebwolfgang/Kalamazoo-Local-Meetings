@@ -19,7 +19,7 @@ Minutes approved: 2025-11-17 (item B1 at the November 17, 2025 5:00 PM meeting, 
 Files in this folder:
   transcript.txt  cleaned YouTube automatic captions; 567 blocks, each sentence timestamped (1338 timestamps)
   agenda.txt      full agenda text
-  minutes.txt     full minutes text (scanned original, checked by hand)
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
   public-comment.csv  one row per public comment speaker (21 rows): 20 in general public comment, 1 in public hearing F1 (2025 Action Plan Substantial Amendment)
   public-comment-topics.csv  one row per topic each speaker mentioned (36 rows), with time and exact quote
   agenda-items.csv    one row per agenda item (48 rows): outcome, vote, mover, video times, minutes page, packet pages
