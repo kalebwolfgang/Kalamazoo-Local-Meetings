@@ -1,0 +1,7 @@
+packet_page,row_type,line,2023 Actuals,2024 Adopted Budget,2024 Amended Budget,2025 Proposed Budget
+86,group,Revenues,0,10858,10858,20000
+86,detail,TAXES,0,10858,10858,20000
+86,group,Expenses,0,10858,10858,17900
+86,detail,OTHER SERVICES AND CHARGES,0,10458,10458,17500
+86,detail,SUPPLIES,0,400,400,400
+86,,Revenues Less Expenses,0,0,0,2100

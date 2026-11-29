@@ -1,0 +1,45 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Business Meeting
+Date: 2025-01-06
+Scheduled start: 7:00 PM
+Called to order: 7:00 PM (per minutes)
+Adjourned: 8:01 PM (per minutes)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=0JBsgNHzST0
+Note: the meeting starts about 15 minutes and 14 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/1258/files/agenda/3507
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/1258/files/agenda/3514
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/1258/files/agenda/3759
+Minutes document number: CC-2025-02
+Minutes approved: 2025-03-03 (consent item G13 at the March 3, 2025 Business Meeting, per the March 3 minutes); the posted copy is the final version
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 464 blocks, each sentence timestamped (465 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (2 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (5 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (23 rows): outcome, vote, mover, video times, minutes page, packet pages
+  packet/         full agenda packet split into 21 agenda items and 47 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Staff record issue: in H5 the minutes name the seconder "Vice Mayor Cooney" (Jeanne Hess was Vice Mayor; on video Commissioner Cooney seconds at 0:59:16), and they list Commissioner Praedel both among the AYES and as abstaining while saying the motion passed 6-0 with one abstention (minutes page 9). The vote is recorded here as 6-0 with 1 abstaining.
+  Staff record issue: the minutes spell Commissioner Praedel's name "Pradel" twice (H1 seconder, page 6; Commissioner comments, page 10).
+  Staff record issue: the G6 agenda title and the minutes say "Bella Meade Condominium Association" and then "Belle Meade Condominium Association" in the same item; the easement in the packet says "Belle Meade".
+  Staff record issue: the minutes contain typos: "sole source purchased with Ferguson" (H2), "Cemetery fees and changes" (H4i; the agenda says "fees and charges"), "though Ibex Insurance Agency" (H1; the agenda says "through"), and "a balance budget" (City Manager's report).
+  Staff record issue: on minutes page 5 the margin headings sit one paragraph off: "Adoption of the Agenda" is beside the public comment paragraph, and the agenda adoption sentence is under "Invocation/Pledge".
+  Staff record issue: YouTube titles this video "January 6, 2024 Regular Business Meeting"; the meeting was January 6, 2025 (the video page gives a stream start of January 6, 2025, 23:46 UTC; checked 2026-11-28).
+  Possible staff record issue: CivicClerk lists the agenda packet as published on 2025-01-06, the day of the meeting (the agenda was published 2025-01-02). This may be a re-upload date; the first posting date is not shown.
+  Possible staff record issue: the minutes say Tina McClinton's pictures were filed with the papers (document 2025-02-01); no copy was found on CivicClerk. The record does not show whether they were meant to be posted.
+  The posted minutes are the final version (no DRAFT stamp, approval date March 3, 2025), with the Deputy City Clerk's typed name and no signature.
+  All seven Commissioners were present; all votes were 7-0 except H5 (6-0, 1 abstaining). The minutes list Chief Operating Officer Laura Lam among the staff present (the City Manager is not listed).
+  H4 and H4a to H4i (the FY2025 budget, component unit budgets and fee schedules) were adopted in one motion (per minutes).
+  Public comment (per minutes): 2 speakers. The minutes call the second speaker "Pastor Zomer" and the invocation speaker "Reverend David Zomer". Topic tags are AI-assigned.
+  The old captions have almost no punctuation, so the transcript keeps one timestamp per caption line. The video starts with about 15 minutes of silence before the meeting is called to order.
+  A copy of these minutes (stamped Draft) is in the March 3, 2025 Business Meeting packet (pages 123-128); it has the same words.
+
+Related meeting: 2025-01-06-committee-of-the-whole (5:00 PM, same day)
