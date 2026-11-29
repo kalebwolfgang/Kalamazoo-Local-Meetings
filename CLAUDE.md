@@ -4,7 +4,7 @@ Read this before doing any work here. Add to it whenever you learn something new
 
 ## The goal
 
-A public archive of City of Kalamazoo City Commission meetings, going back to January 2020. Done so far: January to September 2026, and October 2025 back to January 2025 (backlog), so all of 2025 is done. `checklist.md` shows what is done and what is left.
+A public archive of City of Kalamazoo City Commission meetings, going back to January 2020. Done so far: January to September 2026, all of 2025, and October to December 2024 (backlog). `checklist.md` shows what is done and what is left.
 
 ## How Kaleb wants to work
 
@@ -172,7 +172,8 @@ Things to look for:
 - July to September 2025 is done (11 meetings, plus the cancelled Jul 21 and Sep 2 Committees of the Whole).
 - April to June 2025 is done (13 meetings).
 - January to March 2025 is done (14 meetings, including the Mar 8 retreat with no video and the Mar 31 Special Business Meeting). All of 2025 is now done.
-- Next backlog batch: October to December 2024. 2024 folders go in `kalamazoo-city/city-commission/2024/`. Then keep going back about three months at a time toward Jan 2020. For approval dates: the Mar 3, 2025 consent item G13 approved the Dec 16, 2024 Business minutes (a copy is in that packet, pages 111-118); check the Jan 6, Jan 27 and Feb 2025 agendas for the other late-2024 approvals.
+- October to December 2024 is done (12 meetings plus the cancelled Dec 16 CoW), Nov 29, 2026.
+- Next backlog batch: July to September 2024 (was: October to December 2024). 2024 folders go in `kalamazoo-city/city-commission/2024/`. Then keep going back about three months at a time toward Jan 2020. For approval dates: the Nov 12, 2024 consent item G21 approved the Dec 4, Dec 11 and Dec 18, 2023 and Jan 2, 2024 minutes (copies in that packet, pages 354-391). Full minutes for eight Business Meetings from Jan to May 2024 were posted on CivicClerk on 2025-03-27; search the 2024 agendas (plainText=true) for their approvals. Most 2024 CoW minutes are not posted.
 - The September 2026 meetings are not the focus right now; leave them until Kaleb asks.
 
 ## Decided after the flag recheck (Nov 28, 2026)
@@ -214,3 +215,14 @@ Things to look for:
 - Handwritten sign-in sheets with private home addresses (Apr 21 Business H2, pages 505-506): headings typed in, names and addresses not typed in. Kaleb approved this and the other Apr to Jun judgment calls on Nov 28, 2026.
 - info.txt now says where minutes.txt came from: "from the PDF's text layer" or "scanned original" (write_info.py reads the `# Source` line in minutes.txt).
 
+
+## Learned in the Oct to Dec 2024 batch (Nov 29, 2026)
+- Business minutes for Oct 7 to Dec 2, 2024 are only "Action Minutes": a signed summary of motions and votes, with no public comment, staff list, document number or approval date. No City Commission agenda from Oct 7, 2024 to Nov 23, 2026 (113 agendas, checked with plainText=true) approves them, so each is a confirmed "Minutes not finalized" row. Public comment names and residency come from the video, as for meetings with no minutes. Dec 16, 2024 has full minutes (CC-2024-50, approved Mar 3, 2025).
+- Committee of the Whole minutes for 2024 were never posted (most 2024 CoWs on CivicClerk have none); each is a confirmed "Minutes not posted or approved" row.
+- The text layer of the action minutes drops the Clerk's signature: always look at the page image before calling minutes unsigned. `/home/claude/w/bin` scripts are scratch only; the action minutes were turned into minutes.txt with a small reflow script (inline headings in capitals, page 1 has no printed number).
+- Videos: Oct 7, 2024 CoW is titled "Regular Business Meeting" (Video title mistake). Nov 12, 2024: use the "(rebroadcast)" videos; the 11-hour live entry has no captions. Dec 9, 2024: two live videos with a 6-minute gap, plus a rebroadcast covering the start and the gap; transcript.txt is the rebroadcast and transcript-part2.txt the second live video. Dec 2, 2024 Business video starts mid roll call.
+- clean_transcript.py: its "no punctuation" fallback counts any "." so a budget transcript with decimals ($23.5) was treated as punctuated and came out as 2 giant paragraphs. For Dec 9, 2024 a scratch copy that ignores decimal points was used (noted in info.txt). Ask Kaleb before changing the tool.
+- finish_tables.py places each quote at its first match in the transcript (no time hint), so short quotes can land in another speaker's turn. After finish_tables, check that every topic time falls inside the speaker's turn (a 15-line script in the scratch folder did this) and lengthen any quote that lands outside.
+- Speakers with no minutes but a name in later minutes use the minutes spelling, with the caption spelling in time_note (Tobi Hanna-Davies, Shona Espinoza, Charles Hannah, Gwendolyn Hooker, Jeff Messer, K, Alfonso Harris, Chase Platte). Chase Platte (Dec 16, 2024 minutes) appears in captions as Patty, Platty, PTY, clatty.
+- Nov 12, 2024: the Commission voted 6-1 to end the public's option to remove consent items and to raise public comment to four minutes (logged as "Added").
+- update_roster.py with a JSON row for someone already in the roster adds a duplicate. Pass existing people in the names list instead.
