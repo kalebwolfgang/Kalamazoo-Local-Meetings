@@ -25,7 +25,7 @@ Files in this folder:
   agenda-items.csv    one row per agenda item (1 rows): outcome, vote, mover, video times, minutes page, packet pages
 
 Notes:
-  Staff record issue: the Childcare Coalition slides were filed with the meeting papers (per minutes) but are not in the packet or posted on CivicClerk.
+  Possible staff record issue: the Childcare Coalition slides were filed with the meeting papers (per minutes) but are not in the packet or posted on CivicClerk. This is only possible: "filed with the papers" may mean the Clerk's paper file, so it is not clear it was meant to be posted online.
   Commissioner Praedel was absent at the start and excused; he arrived at 5:30 PM (per minutes).
   No one spoke during public comment (per minutes), so public-comment.csv and public-comment-topics.csv have headers only.
 

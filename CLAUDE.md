@@ -175,6 +175,10 @@ Things to look for:
 - Next backlog batch: October to December 2024. 2024 folders go in `kalamazoo-city/city-commission/2024/`. Then keep going back about three months at a time toward Jan 2020. For approval dates: the Mar 3, 2025 consent item G13 approved the Dec 16, 2024 Business minutes (a copy is in that packet, pages 111-118); check the Jan 6, Jan 27 and Feb 2025 agendas for the other late-2024 approvals.
 - The September 2026 meetings are not the focus right now; leave them until Kaleb asks.
 
+## Decided after the flag recheck (Nov 28, 2026)
+- "Filed with the papers" but not in the packet or on CivicClerk: always a `Possible staff record issue` (category "Not posted"), never confirmed, because it may mean the Clerk's paper file. Add: This is only possible: "filed with the papers" may mean the Clerk's paper file, so it is not clear it was meant to be posted online. (All 45 earlier rows were changed on Nov 28, 2026.)
+- An anonymous speaker who says a name on video: keep "Anonymous speaker" as the minutes give it, and put the name in `time_note` as `Name heard on video: "NAME" (captions, not confirmed)`. Do not add it to `name-variants.csv`. Log it as a possible "Minutes and video differ" issue. Only two so far (Jan 26, 2026 third speaker; Sep 15, 2025 13th speaker), after a caption scan of every anonymous row.
+
 ## Learned in the Jan to Mar 2025 batch (Nov 28, 2026)
 - Captions on early 2025 videos have almost no punctuation. `clean_transcript.py` now falls back to one timestamp per caption line when fewer than 5% of lines have punctuation. Say so in info.txt.
 - The download job's push can clash with transcript commits made at the same time ("cannot lock ref"). Rerun it with `gh run rerun ID -R kalebwolfgang/Kalamazoo-Local-Meetings`.
