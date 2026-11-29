@@ -84,11 +84,12 @@ Things to look for:
 - An item added during the meeting with no printed number is listed as "Added".
 - `vote_at` is the time of the first "yes" in the roll call. `introduced_at` is when the item is read or announced.
 - Consent items share one vote. If someone abstained on some items, the vote is "5-0, 1 abstaining" with a note.
-- Tagging: count every topic a speaker says something about. Greetings, thanks, congratulations and describing themselves do not count. If the captions are too garbled to tell the topic, leave it out. Other always needs a note.
+- Votes always show who was not there (Kaleb, Nov 28, 2026): yes-no, then abstaining, then absent, for example "6-0, 1 absent" or "5-0, 1 abstaining, 1 absent". The Commission has 7 members, so absent = 7 minus (yes + no + abstaining). Someone who left before the vote counts as absent for that vote.
+- Tagging: count every topic a speaker says something about. Every speaker gets at least one label (Kaleb, Nov 28, 2026: "always keep speakers but just label, if it was short and brief so be it"). A short comment of thanks, an introduction or an announcement is tagged with the subject it is about (thanks for a grant vote is the grant's topic), or Other with a note saying what it was. If the captions are too garbled to tell the topic, use Other with a note saying so. Other always needs a note.
 - Keep names exactly as the minutes spell them, even when another meeting spells the same person differently. Mention it in the notes.
 - The CoW packet is usually the agenda plus page footers. When it is, say "same as the agenda" in info.txt and do not make a packet folder.
 - Residency labels: use only "City resident", "Non-resident" or "not stated". Never leave it blank, and never use lowercase "non-resident". If the minutes give something else (for example "unhoused"), copy it as written.
-- A speaker with nothing to tag (only greetings or thanks, or unclear captions) gets no topic rows, a note in `other_notes` saying why, and a line in info.txt. `finish_tables.py` keeps that note and adds a default one if it is missing.
+- No speaker is left without a topic row (see Tagging). On Nov 28, 2026 the 10 speakers who had none were labeled (Apr 21 and Jun 2, 2025; Apr 6, Jun 1, Jul 20 both, Aug 10, 2026).
 - Minutes often group general public comment speakers by topic. The table still follows the video order. If the minutes list one person twice but they spoke once, use one row and explain it in `time_note`.
 - A meeting with no public comment still gets `public-comment.csv` and `public-comment-topics.csv`, with headers only.
 - Actions taken after a closed session (for example a labor contract) get their own row, named like `N1a`, with a note.
@@ -144,6 +145,9 @@ Things to look for:
 - January to August 2026 were all audited on Nov 28, 2026. September 2026 on still needs it as each meeting is processed.
 - Mar 14, 2026 Planning Retreat: no minutes were ever posted. Video is on the Public Media Network channel. Names in it come from the video.
 - Before 2026: no meeting list yet. Check how far back CivicClerk goes and where older records live.
+
+## Topics list
+- Kaleb (Nov 28, 2026): update `topics.csv` as more data comes in and it is clear what comes up often. Kinds of Other seen more than once so far (25 Other tags on Nov 28, 2026): community event announcements (5), pets and animal welfare (3), parking (2), food assistance (2), foreign policy (2). Bring these up with Kaleb when the counts grow; do not add topics without his OK.
 
 ## Names and counting people (Kaleb's rule, Nov 28, 2026)
 - No person IDs. Never merge two names into one person, even when they look like the same person (for example "Kaleb", "Caleb" and "Kaleb Beiter"). Each meeting keeps the name exactly as its minutes give it.

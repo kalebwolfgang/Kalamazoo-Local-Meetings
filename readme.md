@@ -13,6 +13,7 @@ kalamazoo-city/                     <- one folder per government
       2026-01-05-business/          <- one folder per meeting (date first, then type)
         info.txt                    <- date, type, links to video and original documents
         transcript.txt              <- cleaned YouTube transcript with [h:mm:ss] timestamps
+        transcript-part1.txt        <- only when a meeting was streamed as two videos (info.txt says which is which)
         agenda.txt                  <- full text of the agenda
         minutes.txt                 <- full text of the minutes (info.txt says if they are approved, a draft, or a copy from a later packet)
         public-comment.csv          <- one row per public comment speaker
@@ -26,6 +27,7 @@ kalamazoo-city/                     <- one folder per government
           H01-short-item-name--03-fee-schedule.csv    <- tables saved as spreadsheets
 rosters/
   kalamazoo-city-commission.csv     <- official names, when each person served, and common transcript misspellings
+  name-variants.csv                 <- names that are probably the same person spelled differently in different records (a search aid, not a merge)
 topics.csv                          <- the shared topic list used to tag every government's meetings
 audit.csv                           <- problems found in the official records, one row per problem
 ```
@@ -34,7 +36,7 @@ Future governments go next to `kalamazoo-city/`, for example `kalamazoo-county/`
 
 ## Naming rules
 
-- Meeting folders: `YYYY-MM-DD-type`, where type is `business`, `committee-of-the-whole`, `special`, `work-session`, or `retreat`.
+- Meeting folders: `YYYY-MM-DD-type`, where type is `business`, `committee-of-the-whole`, `special-business`, `special-committee-of-the-whole`, `budget-work-session`, `oath-of-office` (a Business Meeting with an Oath of Office Ceremony), or `retreat`.
 - If two meetings of the same type happen on one day, add `-2`.
 - Packet files all sit in one `packet` folder. Each name starts with the agenda letter and number, like `G01` or `H02`, then a short item name, then `--` and the attachment. They sort in agenda order.
 - All names are lowercase with dashes, no spaces.
@@ -50,6 +52,8 @@ Taken from YouTube's automatic captions. Cleaned for format only:
 - Sounds like `[snorts]` are removed.
 - Words are never reworded. Automatic captions contain errors, so always check the video before quoting.
 
+Some meetings were streamed as two videos. The second transcript is saved as `transcript-part1.txt` or `transcript-part2.txt` (numbered by video order), or by date when a meeting continued on another day. `info.txt` lists both videos and says which one the spreadsheet times use.
+
 **agenda.txt and minutes.txt**
 Full text. Minutes are often scanned, so the text was read by software and checked by hand for names, numbers, and votes. The minutes are the official record. Some posted minutes are unsigned drafts, and some were found only inside a later meeting's packet; the top of `minutes.txt` and the meeting's `info.txt` say which. When no minutes have been posted, there is no `minutes.txt`.
 
@@ -60,14 +64,14 @@ The full agenda packet, split into one file per attachment, all in one folder. N
 One row per speaker, in the order they spoke. The speaker's name, residency, affiliation, and what they spoke about are copied from the minutes, because the minutes are the official record. When no minutes have been posted, names and residency come from the video instead, `spoke_about` says "(no minutes posted)", and `time_note` says where each name comes from (the captions, or an earlier meeting's minutes). Names heard only in the captions may be misspelled. Speakers who gave no name are listed as "Unnamed speaker" with a short description. The video time comes from the transcript. `comment_period` says whether it was general public comment or comment on a specific agenda item.
 
 **agenda-items.csv**
-One row per agenda item: the outcome, the vote count, who voted no, who made and seconded the motion, the resolution number, the video time when the item was introduced and when the vote was taken, the minutes page, and the packet pages. When no minutes have been posted, the outcome, vote and movers come from the video, and the meeting's `info.txt` says so.
+One row per agenda item: the outcome, the vote count (yes-no, then how many abstained and how many were absent, for example "5-0, 1 abstaining, 1 absent"; the Commission has 7 members), who voted no, who made and seconded the motion, the resolution number, the video time when the item was introduced and when the vote was taken, the minutes page, and the packet pages. When no minutes have been posted, the outcome, vote and movers come from the video, and the meeting's `info.txt` says so.
 
 **Topics and categories**
 `topics.csv` is the one shared list used for every government, so meetings can be compared. Each topic belongs to a broader category (for example, Policing is in Public Safety and Justice). A few topics belong to two categories, like Streets and Traffic Safety, which is in both Transportation and Public Safety and Justice.
 
 Tagging rules:
 - **Every topic that was mentioned gets counted.** There is no limit and no "main" topic. If a speaker talks about 15 things, all 15 count.
-- A topic counts when the speaker says something about it. Greetings, welcomes, and describing themselves do not count.
+- A topic counts when the speaker says something about it. Every speaker gets at least one label: a short comment (thanks, an introduction, an announcement) is tagged with what it was about, or Other with a note saying what it was.
 - Public comment topics come from what was actually said in the transcript, not only from the short summary in the minutes, because the minutes often leave topics out.
 - `categories` is filled in automatically from the topics, so a row can fall under many categories.
 - When a topic is Other, a note says what it is. Other is reviewed regularly. If the same kind keeps showing up, it becomes a new topic.
@@ -96,6 +100,8 @@ Each board has a roster file listing officials and staff who appear in its meeti
 - Every new meeting is checked against the roster. New people are added, and missing people are flagged.
 - Public commenters are not in the roster. Their names come from each meeting's minutes, or from the video when no minutes have been posted.
 
+`name-variants.csv` lists names that are probably the same person spelled differently in different records (for example "Charlae Davis" and "Sharlae Davis"), one row per spelling, grouped under `name_group`. It is there so a search for one spelling finds the others. It does not merge anyone: each meeting keeps the spelling its own record uses, and the `note` column says when a match is less certain. Nobody is assigned an ID, and only the person themselves can confirm who they are.
+
 ## How to cite
 
 Every fact should point to the most specific place it came from. Use these formats:
@@ -117,7 +123,7 @@ Rules:
 
 ## Original PDFs
 
-Original PDFs are not stored on the main branch because they are too large. Copies downloaded for processing are kept on this repo's `raw-inputs` branch, but they are working copies, not an official backup. Each `info.txt` links to the official copy on the city's CivicClerk portal, which is the source for every document.
+Original PDFs are not stored on the main branch because they are too large. Copies are downloaded to this repo's `raw-inputs` branch only while a meeting is being processed, and are deleted once it is finished. They are working copies, not a backup. Each `info.txt` links to the official copy on the city's CivicClerk portal, which is the source for every document.
 
 ## Accuracy
 
