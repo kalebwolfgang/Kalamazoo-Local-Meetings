@@ -6,7 +6,7 @@ Goal: every City of Kalamazoo City Commission meeting back to January 2020. So f
 
 ## Summary
 
-- Done: 64
+- Done: 65
 - Done, waiting on minutes: 6
 - Not started: 4
 - Cancelled: 4
@@ -28,6 +28,7 @@ Goal: every City of Kalamazoo City Commission meeting back to January 2020. So f
 
 | Date | Meeting | Status | Transcript | Agenda | Packet | Minutes | Public comment | Agenda items | Notes |
 |---|---|---|---|---|---|---|---|---|---|
+| 2025-03-08 | Planning Retreat | Done | no video | yes | same as agenda | yes | yes | yes | Planning retreat at The Foundry. No video found. Minutes approved 2025-07-21 but posted only as an unsigned DRAFT (checked 2026-11-28). See info.txt and audit.csv for staff record issues. |
 | 2025-03-17 | Committee of the Whole | Done | yes | yes | same as agenda | yes | yes | yes | Biosolids presentation. Minutes approved 2025-07-21 but the posted copy is still stamped DRAFT, with a blank approval date (checked 2026-11-28). See info.txt and audit.csv for staff record issues. |
 | 2025-03-17 | Business Meeting | Done | yes | yes | yes | yes | yes | yes | City Manager search subcommittee formed. Minutes approved 2025-04-07 but posted only as an unsigned DRAFT (checked 2026-11-28). See info.txt and audit.csv for staff record issues. |
 | 2025-03-31 | Special Business Meeting | Done | yes | yes | yes | yes | yes | yes | Re-approval of the ARPA loan for the Legacy Senior Housing Development. Minutes approved 2025-04-07 but posted only as an unsigned DRAFT (checked 2026-11-28). See info.txt and audit.csv for staff record issues. |

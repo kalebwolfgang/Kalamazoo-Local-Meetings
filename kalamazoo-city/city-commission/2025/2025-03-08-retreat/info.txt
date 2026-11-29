@@ -1,0 +1,34 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Planning Retreat
+Date: 2025-03-08
+Scheduled start: 8:30 AM
+Called to order: 8:36 AM (per minutes)
+Adjourned: 2:54 PM (per minutes)
+Location: The Foundry, 600 East Michigan Avenue
+
+Video: none found on the City of Kalamazoo or Public Media Network YouTube channels (checked 2026-11-28)
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/1310/files/agenda/3687
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/1310/files/agenda/3688 (same as the agenda, no attachments; not stored separately)
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/1310/files/agenda/4046
+Minutes document number: CC-2025-11
+Minutes approved: 2025-07-21 (consent item G5 at the July 21, 2025 Business Meeting, per the July 21 minutes); the posted copy is still the unsigned DRAFT, with a blank approval date
+
+Files in this folder:
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (0 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (0 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (1 rows): outcome, vote, mover, video times, minutes page, packet pages
+
+Notes:
+  Staff record issue: the Commission approved these minutes on 2025-07-21 (consent item G5 at the July 21, 2025 Business Meeting, per the July 21 minutes, which call them the March 8, 2025 Committee of the Whole minutes), but the copy posted on CivicClerk is still the unsigned DRAFT with a blank approval date (checked 2026-11-28).
+  Staff record issue: the minutes say five sets of slides and several strategy documents were filed with the papers for this meeting (see F1 in agenda-items.csv). The agenda packet is only the agenda, and none of them are posted on CivicClerk (checked 2026-11-28).
+  Staff record issue: the roll call in the minutes spells two Commissioners' names "Quiana Decker" and "Alonso Wilson"; other 2025 minutes spell them "Qianna Decker" and "Alonzo Wilson".
+  No video of this meeting was found on the City of Kalamazoo or Public Media Network YouTube channels (checked 2026-11-28), so there is no transcript and no video times. Everything here comes from the agenda and the minutes.
+  This is the annual planning retreat, held on a Saturday at The Foundry, 600 East Michigan Avenue. The agenda and the minutes call it a Committee of the Whole meeting. The April 21, 2025 Committee of the Whole minutes also mention the March 8 retreat.
+  Commissioner Cooney was absent at the roll call and excused (motion by Commissioner Hoffman, seconded by Commissioner Praedel, voice vote); he arrived at 8:40 a.m. (per minutes).
+  No public comment was offered.
+  The meeting recessed from 9:29 to 9:45 a.m. and from 11:57 a.m. to 12:35 p.m. (per minutes).
+  A copy of these minutes is also in the July 21, 2025 Business Meeting packet (pages 50-55).
