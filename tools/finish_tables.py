@@ -6,6 +6,7 @@ for a meeting. It:
 - checks every quote in public-comment-topics.csv appears word for word in the
   transcript, and sets mentioned_at to the time of the sentence it is in
 - fills in categories, video links, topics_mentioned, and other_notes
+- adds the absent count to every vote (7 members) and stops if any speaker has no topic row
 Stops with an error if anything fails, so nothing unverified gets uploaded.
 
 usage: finish_tables.py MEETING_DIR VIDEO_ID TOPICS.csv
@@ -94,6 +95,7 @@ write("public-comment-topics.csv", tcols, trows)
 # public-comment.csv
 pcols, prows = read("public-comment.csv")
 TM = "topics_mentioned (AI-assigned)"
+missing_labels = []
 for p in prows:
     mine = [r for r in trows if r["comment_period"] == p["comment_period"] and r["speaker_order"] == p["order"]]
     topics = list(dict.fromkeys(r["topic"] for r in mine))
@@ -101,14 +103,24 @@ for p in prows:
     p["categories"] = "; ".join(cats_for(topics))
     if mine:
         p["other_notes"] = "; ".join(dict.fromkeys(r["other_note"] for r in mine if r["other_note"]))
-    elif not p["other_notes"]:
-        p["other_notes"] = "No topics tagged: only greetings or thanks, or the captions were too unclear to tell."
+    else:
+        missing_labels.append(f'{p["comment_period"]} #{p["order"]} {p["speaker"]}')
     p["video_link"] = link(p["video_time"])
+assert not missing_labels, "every speaker needs at least one topic row (use Other with a note for a short comment): " + "; ".join(missing_labels)
 write("public-comment.csv", pcols, prows)
 
 # agenda-items.csv
 acols, arows = read("agenda-items.csv")
+import re as _re
 for a in arows:
+    v = a["vote"].strip()
+    if v and v != "voice vote":
+        m = _re.fullmatch(r"(\d+)-(\d+)(?:, (\d+) abstaining)?(?:, (\d+) absent)?", v)
+        assert m, f'vote must look like "6-0", "5-0, 1 abstaining" or "6-0, 1 absent": {a["item"]} {v}'
+        y, n, ab, _ = [int(x or 0) for x in m.groups()]
+        absent = 7 - (y + n + ab)   # the City Commission has 7 members
+        assert absent >= 0, f'vote adds up to more than 7: {a["item"]} {v}'
+        a["vote"] = f"{y}-{n}" + (f", {ab} abstaining" if ab else "") + (f", {absent} absent" if absent else "")
     a["categories"] = "; ".join(cats_for(a["topics (AI-assigned)"].split("; ")))
     a["introduced_link"] = link(a["introduced_at"])
     a["vote_link"] = link(a["vote_at"])

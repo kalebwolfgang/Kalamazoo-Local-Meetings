@@ -1,0 +1,97 @@
+"""Check the whole archive for problems before a commit. Run from the repo root:  python3 tools/check_site.py
+
+Prints PROBLEM lines (fix before committing), NOTE lines (worth a look), and
+NAME lines: speaker names that look like a spelling of another name but are not
+yet in rosters/name-variants.csv (add them to a group there) or in
+rosters/name-pairs-checked.csv (add them there if they are different people).
+Exits with status 1 if there are any PROBLEM lines.
+"""
+import csv, glob, os, re, collections, difflib, sys
+os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+EM = "—"
+problems, notes = [], []
+def bad(m): problems.append(m)
+def note(m): notes.append(m)
+rd = lambda p: list(csv.DictReader(open(p, encoding="utf-8")))
+ml = rd("meeting-list.csv"); mlf = {r["folder"]: r for r in ml}
+audit = rd("audit.csv")
+topics = {r["topic"] for r in rd("topics.csv")}
+folders = sorted(glob.glob("kalamazoo-city/*/*/*/"))
+names = {os.path.basename(f.rstrip("/")) for f in folders}
+for r in ml:
+    if r["folder"] not in names and "Cancelled" not in r["notes"]:
+        note(f"meeting-list.csv: {r['folder']} has no folder yet (not started)")
+for x in audit:
+    if x["folder"] not in names: bad(f"audit.csv: folder {x['folder']} does not exist")
+    if x["status"] not in ("confirmed", "possible"): bad(f"audit.csv: status {x['status']!r} for {x['folder']}")
+VOTE = re.compile(r"(\d+)-(\d+)(?:, (\d+) abstaining)?(?:, (\d+) absent)?")
+def sec(t):
+    h, m, s = map(int, t.split(":")); return h * 3600 + m * 60 + s
+for f in folders:
+    n = os.path.basename(f.rstrip("/")); m = mlf.get(n)
+    if not m: bad(f"{n}: folder is not in meeting-list.csv"); continue
+    for p in glob.glob(f + "*.csv") + glob.glob(f + "packet/*.csv"):
+        raw = open(p, "rb").read()
+        if raw.count(b"\n") != raw.count(b"\r\n"): bad(f"{p}: not Windows line endings (CRLF)")
+    for p in glob.glob(f + "*.csv") + [f + "info.txt", f + "minutes.txt", f + "packet/corrections.txt"]:
+        if os.path.exists(p) and EM in open(p, encoding="utf-8").read(): bad(f"{p}: contains an em dash")
+    if os.path.exists(f + "packet/needs-review.txt"): bad(f"{n}: packet/needs-review.txt was not deleted")
+    if os.path.exists(f + "packet/index.csv"):
+        for r in rd(f + "packet/index.csv"):
+            if r["text_file"] and not os.path.exists(os.path.normpath(f + "packet/" + r["text_file"])): bad(f"{n}: index.csv lists missing file {r['text_file']}")
+    for need in ("info.txt", "agenda.txt", "transcript.txt", "public-comment.csv", "public-comment-topics.csv", "agenda-items.csv"):
+        if not os.path.exists(f + need): bad(f"{n}: missing {need}")
+    if not os.path.exists(f + "info.txt"): continue
+    info = open(f + "info.txt", encoding="utf-8").read()
+    for k in ("agenda_file_id", "packet_file_id", "minutes_file_id"):
+        if m[k] and f"/{m[k]}" not in info and "none posted" not in info: bad(f"{n}: {k} {m[k]} is not linked in info.txt")
+    if m["video_id"] and m["video_id"] not in info: bad(f"{n}: video {m['video_id']} is not in info.txt")
+    a = [x for x in audit if x["folder"] == n]
+    if a and "Staff record issue" not in info and "Possible staff record issue" not in info: bad(f"{n}: audit.csv has rows but info.txt lists no staff record issues")
+    if "staff record issue" in info.lower() and not a: bad(f"{n}: info.txt lists staff record issues but audit.csv has no rows")
+    if a and "See info.txt and audit.csv" not in m["notes"]: bad(f"{n}: meeting-list.csv notes should say 'See info.txt and audit.csv for staff record issues.'")
+    if os.path.exists(f + "public-comment.csv"):
+        for r in rd(f + "public-comment.csv"):
+            if not r["topics_mentioned (AI-assigned)"].strip(): bad(f"{n}: speaker {r['speaker']} has no topic label")
+            if r["residency"] not in ("City resident", "Non-resident", "not stated"): note(f"{n}: residency {r['residency']!r} for {r['speaker']} (fine if the minutes say it)")
+            if r["video_time"] and f"t={sec(r['video_time'])}s" not in r["video_link"]: bad(f"{n}: {r['speaker']} video link does not match the time")
+    if os.path.exists(f + "public-comment-topics.csv"):
+        for r in rd(f + "public-comment-topics.csv"):
+            if r["topic"] not in topics: bad(f"{n}: unknown topic {r['topic']!r}")
+            if r["topic"] == "Other" and not r["other_note"].strip(): bad(f"{n}: Other without a note")
+    if os.path.exists(f + "agenda-items.csv"):
+        for r in rd(f + "agenda-items.csv"):
+            v = r["vote"]
+            if v and v != "voice vote":
+                mm = VOTE.fullmatch(v)
+                if not mm: bad(f"{n} {r['item']}: vote {v!r} is not in the usual form"); continue
+                y, no, ab, ad = [int(x or 0) for x in mm.groups()]
+                if y + no + ab + ad != 7: bad(f"{n} {r['item']}: vote {v!r} does not add up to 7 members")
+            for k, l in (("introduced_at", "introduced_link"), ("vote_at", "vote_link")):
+                if r[k] and f"t={sec(r[k])}s" not in r[l]: bad(f"{n} {r['item']}: {k} link does not match the time")
+# possible new spelling variants (item 5)
+spk = collections.defaultdict(set)
+for f in folders:
+    if os.path.exists(f + "public-comment.csv"):
+        for r in rd(f + "public-comment.csv"):
+            s = r["speaker"].strip()
+            if s and not re.match(r"(?i)(anonymous|unnamed|an anonymous)", s): spk[s].add(r["meeting_date"])
+group = {r["spelling"]: r["name_group"] for r in rd("rosters/name-variants.csv")}
+root = lambda s: group.get(s, s)
+checked = {frozenset((root(r["name_a"]), root(r["name_b"]))) for r in rd("rosters/name-pairs-checked.csv")}
+key = lambda s: re.sub(r"[^a-z ]", "", s.lower()).split()
+ns = sorted(spk)
+for i, x in enumerate(ns):
+    for y in ns[i + 1:]:
+        if group.get(x) and group.get(x) == group.get(y): continue
+        if frozenset((root(x), root(y))) in checked: continue
+        kx, ky = key(x), key(y)
+        if not kx or not ky: continue
+        whole = difflib.SequenceMatcher(None, " ".join(kx), " ".join(ky)).ratio()
+        same_last = len(kx) > 1 and len(ky) > 1 and kx[-1] == ky[-1] and difflib.SequenceMatcher(None, kx[0], ky[0]).ratio() > 0.6
+        if whole >= 0.8 or same_last:
+            print(f"NAME: {x!r} ({', '.join(sorted(spk[x]))}) looks like {y!r} ({', '.join(sorted(spk[y]))})")
+for m in notes: print("NOTE:", m)
+for m in problems: print("PROBLEM:", m)
+print(f"{len(problems)} problems, {len(notes)} notes")
+sys.exit(1 if problems else 0)

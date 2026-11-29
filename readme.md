@@ -28,6 +28,7 @@ kalamazoo-city/                     <- one folder per government
 rosters/
   kalamazoo-city-commission.csv     <- official names, when each person served, and common transcript misspellings
   name-variants.csv                 <- names that are probably the same person spelled differently in different records (a search aid, not a merge)
+  name-pairs-checked.csv            <- similar-looking names that were checked and are different people
 topics.csv                          <- the shared topic list used to tag every government's meetings
 audit.csv                           <- problems found in the official records, one row per problem
 ```

@@ -55,9 +55,9 @@ Work in a scratch folder (for example `/home/claude/w/DATE/TYPE/`) with `raw/` (
    - `tools/write_public_comment.py` (pipe-separated rows on stdin). Names, residency and topics come from the minutes. The order follows the video. Add a `time_note` when a speaker starts partway through someone else's caption line, or when a speaker never says their name on video.
    - `tools/speaker_text.py` to read each comment in full, then `tools/write_topics.py` with exact short quotes.
    - `tools/write_agenda_items.py` takes exactly 16 fields per row and stops if a row has more or fewer. Build the rows with a short Python `row()` helper instead of typing pipes. (Title `*` takes the full agenda title, `*G11` borrows another item's title for an item moved to the regular agenda.)
-   - `tools/finish_tables.py` must print `ok`. It checks every quote against the transcript.
+   - `tools/finish_tables.py` must print `ok`. It checks every quote against the transcript, adds the absent count to every vote, and stops if any speaker has no topic row.
 6. **info.txt.** `tools/write_info.py` with a notes file. Notes cover absences, items moved or withdrawn, abstentions, and anything where the video and the minutes differ (the minutes win).
-7. **Commit.** Copy `out/` into the meeting folder, add the date to `meeting-list.csv` if it is missing, run `tools/build_checklist.py`, commit, push, and check GitHub.
+7. **Commit.** Copy `out/` into the meeting folder, add the date to `meeting-list.csv` if it is missing, run `tools/build_checklist.py`, then `python3 tools/check_site.py` (it must say 0 problems), commit, push, and check GitHub. For each `NAME:` line it prints, either add the spelling to its group in `rosters/name-variants.csv` or, if they are different people, add the pair to `rosters/name-pairs-checked.csv`.
 
 ## Audit: mark every staff record issue
 
@@ -104,6 +104,8 @@ Things to look for:
 - `tools/checkq.py MEETING_OUT_DIR` lists topic quotes that `finish_tables.py` will not find, so you can fix them first.
 - `tools/minfmt.py minutes.pdf` drafts minutes.txt from a minutes PDF that has a text layer (margin headings in brackets). Still check it against the page images.
 - `tools/rebookmark.py IN OUT` fixes packets whose bookmarks are flat ("Item: G1: Title" with no section or Agenda Report bookmarks; the June 1, 2026 packet). Split the fixed working copy, never change the original, and note it in corrections.txt.
+
+- `tools/check_site.py` (added Nov 28, 2026, Kaleb's OK) checks the whole archive: CRLF, em dashes, missing files and links, votes that do not add up to 7, unlabeled speakers, info.txt and audit.csv out of step, and speaker names that look like new spellings of someone already in the archive.
 
 ## Other traps
 
