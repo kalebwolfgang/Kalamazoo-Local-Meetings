@@ -1,0 +1,41 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Business Meeting
+Date: 2024-11-12
+Scheduled start: 7:00 PM
+Called to order: 7:00 PM (per minutes)
+Adjourned: 8:53 PM (per minutes)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=zy7B9bL2-9g
+Note: the meeting starts about 2 minutes and 12 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/898/files/agenda/3318
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/898/files/agenda/3327
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/898/files/agenda/3364
+Minutes document number: none (action minutes)
+Minutes approved: not approved (no approval item found on any City Commission agenda through November 23, 2026)
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 816 blocks, each sentence timestamped (819 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (9 rows): 8 in general public comment, 1 in agenda item H1 (Xylem Vue contract extension)
+  public-comment-topics.csv  one row per topic each speaker mentioned (24 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (27 rows): outcome, vote, mover, video times, minutes page, packet pages
+  packet/         full agenda packet split into 24 agenda items and 45 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Staff record issue: the only minutes posted are "Action Minutes" (a summary of the actions taken, signed by the City Clerk, with no document number, no approval date and no record of public comment), published on CivicClerk on 2024-11-18. None of the 113 City Commission agendas for meetings from October 7, 2024 through November 23, 2026 has an item to approve minutes for this meeting (checked 2026-11-29).
+  Staff record issue: G21: the packet bookmarks for the December 18 Committee of the Whole and Business Meeting minutes (packet pages 370 and 374) say "December 18, 2024"; the minutes on those pages say December 18, 2023.
+  Video: the full meeting is on the city channel only as "November 12, 2024 Kalamazoo City Commission Regular Business Meeting (rebroadcast)" (zy7B9bL2-9g), which is used here. Other entries: "November 12, 2024 Regular Business Meeting" (0v3f-n7Hazw, 11 hours 53 minutes, no captions) and a 1-second video with the same title (_KbEpPARNO8); a 3-minute video titled "January 6, 2024 Committee of the Whole" (COEM43XL15Y) holds the start of this meeting (see the January 6, 2025 Committee of the Whole audit row). None of these was used.
+  The action minutes give attendance, motions and votes, but not public comment, staff present or reports. Public comment names and residency come from the video. Residency: "City resident" is used only when a speaker said they live in the city or named a city neighborhood they live in.
+  9 public comment rows: 8 in general public comment and 1 on agenda item H1. 4 rows are "Unnamed speaker" with a short description; 3 names were heard only in the captions and may be misspelled; time_note says where each name comes from. Charles Hannah follows the spelling of later minutes.
+  In general public comment (8 speakers), 5 were tagged Homelessness and 3 each Housing and Policing. Topic tags are AI-assigned.
+  All seven commissioners were present (per minutes; Commissioner Cooney had been excused from the Committee of the Whole earlier that day).
+  G1, G2, G15, G17 (moved at the request of a member of the public) and G18 (moved at Commissioner Praedel's request) were taken up after H3.
+  New business: after the City Manager's report raised it, the Commission voted 6-1 (Commissioner Praedel voting no) to end the public's option to remove items from the consent agenda and to increase public comment time to four minutes. This item is listed as "Added".
+  The captions have almost no punctuation, so each caption line has its own timestamp.
+
+Related meeting: 2024-11-12-committee-of-the-whole (5:00 PM, same day)

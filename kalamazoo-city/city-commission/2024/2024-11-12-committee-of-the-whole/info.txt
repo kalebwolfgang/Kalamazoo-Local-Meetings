@@ -1,0 +1,35 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Committee of the Whole
+Date: 2024-11-12
+Scheduled start: 5:00 PM
+Called to order: not recorded (minutes not posted yet)
+Adjourned: not recorded (minutes not posted yet)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=A3cuRO9z7Kc
+Note: the meeting starts about 3 minutes and 21 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/1024/files/agenda/3314
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/1024/files/agenda/3362
+Minutes: none posted on CivicClerk (checked 2026-11-29). Add them if they are posted.
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 800 blocks, each sentence timestamped (802 timestamps)
+  agenda.txt      full agenda text
+  public-comment.csv  one row per public comment speaker (0 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (0 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (1 rows): outcome, vote, mover, video times, minutes page, packet pages
+  packet/         full agenda packet split into 1 agenda items and 1 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Staff record issue: no minutes are posted on CivicClerk (checked 2026-11-29), and none of the 113 City Commission agendas for meetings from October 7, 2024 through November 23, 2026 has an item to approve them.
+  Possible staff record issue: CivicClerk lists the agenda packet (the rate presentation slides) as published on 2024-11-15, three days after the meeting (agenda published 2024-11-07). This may be a re-upload date; the first posting date is not shown.
+  Video: the city channel has this meeting only as "November 12, 2024 Committee of the Whole meeting (rebroadcast)" (A3cuRO9z7Kc), which is used here; it starts about 3 minutes into the video. The channel also has an 11 hour 53 minute video titled "November 12, 2024 Regular Business Meeting" (0v3f-n7Hazw) with no captions and a 1-second video with the same title (_KbEpPARNO8); neither was used.
+  No minutes have been posted, so attendance and everything else here come from the video and the agenda.
+  Commissioner Cooney did not answer the roll call and was excused by motion (Commissioner Hoffman, supported by Vice Mayor Hess, voice vote, on video at 0:03:54). Six commissioners were present.
+  No one spoke at public comment (the Mayor says "seeing no one" at 0:04:39).
+  The captions have almost no punctuation, so each caption line has its own timestamp.
+
+Related meeting: 2024-11-12-business (7:00 PM, same day)

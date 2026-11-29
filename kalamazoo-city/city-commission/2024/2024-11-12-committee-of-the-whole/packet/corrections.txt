@@ -1,0 +1,8 @@
+Pages whose text was typed in or fixed by hand, checked against the page images:
+
+pages 5 and 7 (F1, water and wastewater service area maps): map pages; titles and readable township names typed in by hand.
+pages 22 and 23 (F1, shutoff heat maps): map pages; titles and a short description typed in by hand.
+page 42 (F1, MDHHS poverty income guidelines): the table was not read by the software; the page was typed in by hand.
+pages 47, 49 and 50 (F1, monthly bill comparison charts): chart pages; titles, notes and readable labels typed in by hand. The bars have no printed values, so no amounts are typed in.
+
+Other picture-heavy slides (for example the Community Action flyers on pages 24, 33 and 39) were read by software and checked against the page images; the main text reads correctly, with small errors in decorative text. Section title slides (pages 4, 18, 27, 44, 55) have only their titles.
