@@ -179,7 +179,11 @@ Things to look for:
 - Captions on early 2025 videos have almost no punctuation. `clean_transcript.py` now falls back to one timestamp per caption line when fewer than 5% of lines have punctuation. Say so in info.txt.
 - The download job's push can clash with transcript commits made at the same time ("cannot lock ref"). Rerun it with `gh run rerun ID -R kalebwolfgang/Kalamazoo-Local-Meetings`.
 - Some YouTube entries are not meetings: a "standby for test stream" video (Mar 31, 2025) and a 3-minute video titled "January 6, 2024 Committee of the Whole" that holds the start of the Nov 12, 2024 Business Meeting. Check the content before using a video, and note unused ones in info.txt.
-- YouTube titles for Jan 6, 2025 say 2024. Logged as "Video title mistake" in audit.csv (a new category; ask Kaleb if he wants it kept).
+- YouTube titles for Jan 6, 2025 say 2024. Logged as "Video title mistake" in audit.csv (Kaleb approved this category on Nov 28, 2026).
+- No video found for a meeting: flag it as a possible staff record issue ("Video not posted"), since the record does not show whether it was recorded (Kaleb, Nov 28, 2026).
+- Kaleb (Nov 28, 2026): include every public comment in full in the topic tags, even very personal remarks. What the public site lets people search is decided later.
+- Kaleb (Nov 28, 2026): when the minutes give only a first name, or the captions give a different name, add the other names to `rosters/name-variants.csv` (kind "captions only" for names heard only in captions) so a search for the full name still finds the row. Mark them not confirmed.
+- Before locking in record issue notes, recheck each one against the page images (OCR the image, not only the text layer) and look for a plain reading that would make it not a mistake (Kaleb asked for this on Nov 28, 2026).
 - A meeting with no video (Mar 8, 2025 retreat): no transcript.txt, info.txt says "Video: none found ...", and `check_site.py` accepts that. `finish_tables.py` needs a transcript, so run it with a temporary empty one and delete it after.
 - Early 2025 minutes: the Jan 6, 2025 minutes are the only final (non-DRAFT) copies in this batch; they are numbered on from the CoW (Business starts at page 5). Several sets have "FEBUARY" in alternate page headers.
 - Minutes with first names only ("Angela", "Tina", "Jesse", "Ian"): keep them as the minutes give them; note what the captions say, marked not confirmed.
