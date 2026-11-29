@@ -1,0 +1,39 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Business Meeting
+Date: 2025-02-03
+Scheduled start: 7:00 PM
+Called to order: 7:01 PM (per minutes)
+Adjourned: 8:58 PM (per minutes)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=2sRrUbWxPfE
+Note: the meeting starts about 2 minutes and 41 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/1262/files/agenda/3560
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/1262/files/agenda/3561
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/1262/files/agenda/3813
+Minutes document number: CC-2025-06
+Minutes approved: 2025-04-07 (consent item G14 at the April 7, 2025 Business Meeting, per the April 7 minutes); the posted copy is still the unsigned DRAFT, with a blank approval date
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 861 blocks, each sentence timestamped (865 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (9 rows): 8 in general public comment, 1 in k1 public comment
+  public-comment-topics.csv  one row per topic each speaker mentioned (23 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (9 rows): outcome, vote, mover, video times, minutes page, packet pages
+  packet/         full agenda packet split into 5 agenda items and 7 attachments; see packet/index.csv
+
+Notes:
+  Staff record issue: the Commission approved these minutes on 2025-04-07 (consent item G14 at the April 7, 2025 Business Meeting, per the April 7 minutes), but the copy posted on CivicClerk is still the unsigned DRAFT with a blank approval date (checked 2026-11-28).
+  Staff record issue: the page headers on minutes pages 1, 3, 5 and 7 read "REGULAR BUSINESS MEETING OF FEBUARY 3, 2025".
+  Staff record issue: the minutes say Public Services Director James Baker's biosolids slides (H1) were filed with the papers for this meeting. The packet holds only the agenda report, and the slides are not posted on CivicClerk (checked 2026-11-28).
+  Possible staff record issue: the minutes say the Housing Resources, Inc. warming center would be open Mondays and Wednesdays "from 1-4 p.m."; on video Jeff Messer twice says 8:00 a.m. to 4:00 p.m. (captions at 0:33:08 and 0:33:40). The minutes are followed.
+  Commissioner Wilson was absent and excused (motion by Vice Mayor Hess, seconded by Commissioner Decker, voice vote). All votes were 6-0 with 1 absent.
+  K1 (Purchasing Policy amendments) was not voted on; a Purchasing/Consent Agenda subcommittee was formed instead (per minutes).
+  Public comment (per minutes): 8 speakers in general public comment and 1 on K1. The minutes give only first names for "Angela" and "Tina", and no residency for Angela or Jeremy Herman. The February 17, 2025 minutes spell a co-chair of the Democratic Socialists of America "Jerry Herman"; this meeting's minutes say "Jeremy Herman". Topic tags are AI-assigned: 8 of the 8 general public comment speakers were tagged Homelessness.
+  The old captions have almost no punctuation, so the transcript keeps one timestamp per caption line.
+  A copy of these minutes is also in the April 7, 2025 Business Meeting packet (pages 109-116).
+
+Related meeting: 2025-02-03-committee-of-the-whole (5:00 PM, same day)
