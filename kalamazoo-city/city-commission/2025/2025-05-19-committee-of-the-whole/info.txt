@@ -1,0 +1,36 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Committee of the Whole
+Date: 2025-05-19
+Scheduled start: 5:00 PM
+Called to order: 5:02 PM (per minutes)
+Adjourned: 5:05 PM (per minutes)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=cCbJ1oRT4iM
+Note: the meeting starts about 3 minutes and 25 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/1301/files/agenda/3902
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/1301/files/agenda/3903 (same as the agenda, no attachments; not stored separately)
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/1301/files/agenda/4028
+Minutes document number: CC-2025-21
+Minutes approved: 2025-07-07 (consent item G8 at the July 7, 2025 Business Meeting, per the July 7 minutes); the posted copy is still stamped DRAFT, with a blank approval date
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 12 blocks, each sentence timestamped (26 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (scanned original, checked by hand)
+  public-comment.csv  one row per public comment speaker (0 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (0 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (1 rows): outcome, vote, mover, video times, minutes page, packet pages
+
+Notes:
+  Staff record issue: the Commission approved these minutes on 2025-07-07 (consent item G8 at the July 7, 2025 Business Meeting, per the July 7 minutes), but the copy posted on CivicClerk is still stamped DRAFT with a blank approval date (checked 2026-11-28). It carries the City Clerk's signature.
+  Possible staff record issue: the minutes record an opportunity for commissioner comments with none offered. On video the Mayor adjourns the public part of the meeting right after the closed session vote and no call for commissioner comments is heard. The record does not show whether one was given off camera.
+  Commissioner Decker was excused at the roll call (motion by Commissioner Hoffman, seconded by Commissioner Cooney, voice vote) and arrived at 5:03 p.m. (per minutes); she voted on the closed session motion.
+  No one spoke during public comment (per minutes).
+  The whole meeting was the motion to go into closed session (D1, 7-0). The Commission did not return to open session.
+  Page 2 of the posted minutes says "This page was left blank intentionally."
+  A copy of these minutes is also in the July 7, 2025 Business Meeting packet (pages 31-32).
+
+Related meeting: 2025-05-19-business (7:00 PM, same day)
