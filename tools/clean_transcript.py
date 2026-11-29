@@ -105,6 +105,12 @@ for t, x in segments:
             buf, buf_t = "", None
 if buf:
     sentences.append((buf_t, buf, segments[-1][0]))
+# Older YouTube captions (early 2025 and before) have no punctuation, so the loop above
+# makes a few huge "sentences" with one timestamp each. In that case keep each caption
+# line as its own unit, so every caption line keeps its own timestamp.
+punct = sum(1 for _, x in segments if re.search(r"[.?!]", x))
+if segments and punct / len(segments) < 0.05:
+    sentences = [(t, x, t) for t, x in segments if x.strip()]
 
 # ---------- 5. paragraphs (every sentence keeps its own timestamp) ----------
 def ts(sec):

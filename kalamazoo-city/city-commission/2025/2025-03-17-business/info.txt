@@ -1,0 +1,41 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Business Meeting
+Date: 2025-03-17
+Scheduled start: 7:00 PM
+Called to order: 7:02 PM (per minutes)
+Adjourned: 8:43 PM (per minutes)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=h7y5lAgnWjc
+Note: the meeting starts about 2 minutes and 35 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/1275/files/agenda/3713
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/1275/files/agenda/3714
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/1275/files/agenda/3758
+Minutes document number: CC-2025-13
+Minutes approved: 2025-04-07 (consent item G14 at the April 7, 2025 Business Meeting, per the April 7 minutes); the posted copy is still the unsigned DRAFT, with a blank approval date
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 745 blocks, each sentence timestamped (751 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (12 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (41 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (24 rows): outcome, vote, mover, video times, minutes page, packet pages
+  packet/         full agenda packet split into 19 agenda items and 39 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Staff record issue: the Commission approved these minutes on 2025-04-07 (consent item G14 at the April 7, 2025 Business Meeting, per the April 7 minutes), but the copy posted on CivicClerk is still the unsigned DRAFT with a blank approval date (checked 2026-11-28).
+  Staff record issue: the agenda title of G14 says "Foundation of Excellence Board of Directors"; the agenda report (packet page 56) and the minutes say "Foundation for Excellence".
+  Staff record issue: the minutes spell two speakers' names two ways: "Amanda Charbonneau" and "Ms. Charboneau", and "Tobi Hannah-Davies" and "Ms. Hanah-Davies" (minutes page 2). The tables use the first spelling of each.
+  Possible staff record issue: CivicClerk lists the agenda and the agenda packet as published on 2025-03-17, the day of the meeting. This may be a re-upload date; the first posting date is not shown. On video the Mayor says the City Manager search item (L1) "did just get added to the agenda" (1:18:48).
+  Commissioner Hoffman was absent and excused (motion by Commissioner Praedel, seconded by Commissioner Cooney, voice vote). Votes show 1 absent.
+  Commissioner Praedel abstained on G12 (Community Homeworks, his employer), so the consent vote was 6-0 with 1 absent for every item except G12 (5-0, 1 abstaining, 1 absent).
+  L1 and L2 were decided by consensus with no vote: a subcommittee of Vice Mayor Hess, Commissioner Wilson and Commissioner Praedel for the City Manager search process, and use of the Commission travel budget for Commissioners' airfare to Numazu, Japan.
+  Public comment (per minutes): 12 speakers. The anonymous speaker does not say a name on video. Several names are spelled differently in other meetings' minutes (for example "Charles Hanna" on April 21, 2025 and "Tobi Hanna-Davies" in most meetings); each meeting keeps its own minutes' spelling. Topic tags are AI-assigned.
+  The old captions have almost no punctuation, so the transcript keeps one timestamp per caption line. The video starts with about 2 minutes of silence and room sound before the meeting is called to order.
+  A copy of these minutes is also in the April 7, 2025 Business Meeting packet (pages 123-130).
+
+Related meeting: 2025-03-17-committee-of-the-whole (5:00 PM, same day)

@@ -1,0 +1,1664 @@
+# Agenda item G18: Adoption of the following actuarial assumptions for the City of Kalamazoo Pension and Other Post Employment Benefit Plan (OPEB) plans: 1) Investment Return: 7.25%; 2) Administrative Expenses: 0.75% of payroll; 3) Wage Inflation: 3.50%; 4) Price Inflation: 2.25%; 5) Update proposed demographic assumption changes and 6) Amortization Period: No Change.
+# Attachment: Kalamazoo Employees Ret. Sys., City of 2019-2023 Experience Study
+# Packet pages 86-134 of the City Commission Business Meeting, March 17, 2025 agenda packet. Full text, not summarized.
+
+--- packet page 86 ---
+
+City of Kalamazoo
+Employees Retirement System and
+Postretirement Welfare Benefits Plan
+Review of System Experience
+January 1, 2019 through December 31, 2023
+
+                                            Page 86 of 137
+
+--- packet page 87 ---
+
+January 15, 2025
+
+Retirement Investment Committee
+Board of Trustees
+City of Kalamazoo
+Kalamazoo, Michigan
+
+Dear Committee Members:
+
+Presented in this report are the results of a review of Retirement System experience. The investigation
+was conducted for the purpose of updating the actuarial assumptions used in valuing the City of
+Kalamazoo Employees Retirement System actuarial liabilities, assets, and actuarially determined employer
+contribution rates.
+
+In addition, this report investigates select assumptions related to the City of Kalamazoo Postretirement
+Welfare Benefits Plan (“OPEB”), for use in computing Plan actuarial liabilities and establishing employer
+contribution rates.
+
+The investigation was based upon the data furnished for the annual actuarial valuations during the period
+January 1, 2019 through December 31, 2023.
+
+We believe that the actuarial assumptions recommended in this experience study report represent,
+individually and in the aggregate, reasonable estimates of future experience of the City of Kalamazoo
+Employees Retirement System and the City of Kalamazoo Postretirement Welfare Benefits Plan.
+
+This report should not be relied on for any purpose other than that described above. It was prepared at the
+request of Board of Trustees and is intended for use by the Trustees and those designated or approved by
+the Trustees. This report may be provided to parties other than the Trustees only in its entirety and only
+with the permission of the Trustees. GRS is not responsible for unauthorized use of this report.
+
+This report has been prepared by actuaries who have substantial experience valuing public employee
+retirement systems. We certify that, to the best of our knowledge, this report is complete and accurate and
+was made in accordance with standards of practice promulgated by the Actuarial Standards Board.
+
+The signing actuaries are independent of the plan sponsor.
+
+                                                                                                        Page 87 of 137
+
+--- packet page 88 ---
+
+Retirement Investment Committee
+Board of Trustees
+City of Kalamazoo
+January 15, 2025
+Page 2
+
+James D. Anderson and Michael D. Kosciuk are independent of the plan sponsor and are Members of the
+American Academy of Actuaries (MAAA) and meet the Qualification Standards of the American Academy of
+Actuaries to render the actuarial opinions contained herein.
+
+We show the expected impact of the proposed changes on City contribution rates using the finalized
+December 31, 2023 valuation. This information is shown in Section D of this report.
+
+Respectfully submitted,
+Gabriel, Roeder, Smith & Company
+
+James D. Anderson, FSA, EA, FCA, MAAA
+
+Michael D. Kosciuk, FSA, EA, FCA, MAAA
+
+JDA/MDK:dj
+
+cc: Mark Buis, GRS
+
+C0172
+
+                                                                                                 Page 88 of 137
+
+--- packet page 89 ---
+
+                  Table of Contents
+Section   Page
+
+           1      Executive Summary
+           2      Introduction
+
+  A               Demographic Assumptions
+
+           3-4    Retirement/Retirement Rates
+           5-6    Turnover/Turnover Rates
+           7-8    Disability/Disability Rates
+          9-12    Mortality
+          13-15   Merit and Longevity Portion of Pay Increases
+
+  B               Economic Assumptions
+
+          16-24   Investment Return and Inflation
+
+  C               Miscellaneous Assumptions and Methods, Including
+                  OPEB-Specific Assumptions
+
+           25     Option Factors
+           26     Amortization Policy/Asset Valuation Method/Loads
+          27-28   OPEB-Specific Assumptions
+           29     Summary of Current and Proposed Assumptions
+
+  D               Contribution Rates Based on Proposed Changes
+
+                  Effects of Recommended Changes in Actuarial Assumptions
+           30         Pension Contribution and Funded Percent
+           31         OPEB Contribution and Funded Percent
+
+  E               Complete Listing of Recommended Assumptions
+
+           32     Proposed Retirement Rates
+           33     Proposed Mortality Rates
+           34     Proposed Merit and Longevity Rates
+
+  F               Actuarial Funding Policy
+
+          35-39   Actuarial Funding Policy
+
+                                      City of Kalamazoo Employees Retirement System
+                                              and Postretirement Welfare Benefits Plan
+
+                                                                                    Page 89 of 137
+
+--- packet page 90 ---
+
+                                     Executive Summary
+In this report, we review the current actuarial assumptions and methods and compare them to the actual
+experience of the Retirement System and the OPEB Plan for the period from January 1, 2019 to
+December 31, 2023. Section D of this report shows the illustrative cost impact of the changes below on
+the Retirement System and Retiree Health Care Plan. Section E shows complete versions of the proposed
+decrement assumptions. Section F contains a draft funding policy for consideration.
+
+The table below lists each of the primary assumptions and methods that we analyzed, including our
+recommendations for each item, and the impact of any recommended changes on average liabilities and
+contribution rates.
+
+                   Assumption                          Recommendation                  Financial Impact
+
+Retirement Rates                                             Various                       Decrease
+Turnover Rates                                             No Change                          N/A
+Disability Rates                                           No Change                          N/A
+Pre- and Post-Retirement Mortality Rates                  Lower Rates                       Increase
+Pay Increases Due to Seniority                              Increase                        Increase
+Price Inflation                                            No Change                          N/A
+Wage Inflation                                             No Change                          N/A
+Interest Rate                                              No Change                          N/A
+Amortization Method                                     Lengthen Period             Increase Contribution
+Health Care Coverage at Retirement                          Decrease                       Decrease
+Health Care Cost Trend Rates                               No Change                          N/A
+Total                                                        Various                        Increase
+
+The overall impact on the Retirement System contribution rate was an increase in Normal Cost of 0.53%
+of payroll (note that the actual employer contribution remains $0 due to the plan’s funded status), which
+is primarily attributable to updating the mortality assumption. Note that if the System were less than
+100% funded, lengthening the amortization period would decrease the Employer contribution.
+
+The overall impact on the Postretirement Welfare Benefits Plan of making the demographic and OPEB-
+only changes is a decrease in computed contribution of $34,000. We note that contributions shown in this
+report are well below the current annual policy OPEB contribution of $3.5 million.
+
+                                                         City of Kalamazoo Employees Retirement System      1
+                                                                 and Postretirement Welfare Benefits Plan
+
+                                                                                                       Page 90 of 137
+
+--- packet page 91 ---
+
+                                           Introduction
+Each year, as of December 31st, the actuarial liabilities of the City of Kalamazoo Employees Retirement
+System and the City of Kalamazoo Postretirement Welfare Benefits Plan are valued. In order to perform
+the valuations, assumptions must be made regarding the future experience relating to the following risk
+areas:
+
+   ▪   Rates of termination of active members;
+   ▪   Rates of disability among active members;
+   ▪   Rates of retirement among active members;
+   ▪   Rates of mortality among active members, retirants, and beneficiaries;
+   ▪   Long-term rates of investment return to be generated by the assets of the System; and
+   ▪   Patterns of salary increases to active members.
+
+Assumptions should be carefully chosen and continually monitored. Continued use of outdated
+assumptions can lead to:
+
+   ▪   Understated costs resulting in either an inability to pay benefits when due or sharp increases
+       in required contributions at some point in the future; and
+
+   ▪   Overstated costs resulting in either benefit levels that are kept below the level that could be
+       supported by the computed rate or an unnecessarily large burden on the current generation of
+       members, employers, and taxpayers.
+
+A single set of assumptions will not be suitable indefinitely. Things change, and our understanding of
+things also changes. In recognition of this, assumptions used to value the liabilities of the Retirement
+System and the OPEB plan should be reviewed and adjusted periodically to recognize changes in
+experience trends, a changing economic environment (or changing perceptions of the economic
+environment), and to maintain consistency within the universe of public employee retirement systems.
+
+A common practice among public employee retirement systems is that the actuary recommends a set of
+demographic assumptions and suggests a range of reasonable alternate economic assumptions. Following
+discussion involving the actuary, the plan governing body, and other professionals, the plan governing
+body makes a final choice from the various alternatives.
+
+                                                           City of Kalamazoo Employees Retirement System      2
+                                                                   and Postretirement Welfare Benefits Plan
+
+                                                                                                         Page 91 of 137
+
+--- packet page 92 ---
+
+SECTION A
+  DEMOGRAPHIC ASSUMPTIONS
+
+                            Page 92 of 137
+
+--- packet page 93 ---
+
+                                            Retirement
+Discussion: Rates of retirement are used to measure the probabilities of an eligible member retiring from
+City employment during the next year. During the study period, actual rates of retirement have been
+higher than expected for Public Safety groups, and lower than expected for the other groups.
+
+The data shows that 21 of the Public Safety retirements occurred during 2020, highly influenced by the
+pandemic, and not likely to occur at such rates in the future. Indeed, Public Safety retirement experience
+for the other years investigated in this study are in line with current assumptions.
+
+For non-Safety groups, rates of normal retirement consistently lagged the assumed rates, while rates of
+early retirement were in line with expectations.
+
+Summary of Experience: The experience during the study period is summarized below:
+
+                        Number of Retirements Among Eligible System Members
+                                                                  Early (Reduced)
+                                         Normal Retirement          Retirement)
+                       Department        Actual    Expected      Actual     Expected
+                 AFSCME                       22          30.82          2            2.71
+                 KMEA                          5          18.90          4            1.23
+                 General Exempt / CSO         27          38.85          6            3.50
+                 Public Safety                56         41.65           0            4.12
+                 Total                       110        130.22          12           11.56
+
+Proposal: We recommend decreasing rates of retirement for AFSCME, KMEA and General Exempt/CSO
+and maintaining the current retirement rates for Public Safety. This change will have a minor impact on
+overall liabilities. The tables on the next page provide the current and proposed rates of retirement.
+
+                                                           City of Kalamazoo Employees Retirement System      3
+                                                                   and Postretirement Welfare Benefits Plan
+
+                                                                                                         Page 93 of 137
+
+--- packet page 94 ---
+
+                           Current Rates of Retirement
+ Retirement                                             Non-Sworn                 Years of       Public
+    Ages         KMEA        AFSCME       Exempt       Public Safety              Service       Safety*
+
+     55              2%            5%          7%              7%                     20             2%
+     56              2             5           7               7                      21             2
+     57              5             8          20              20                      22             2
+     58              5             5          20              20                      23             2
+     59             10             5          15              15                      24             2
+
+     60             20            25          20              20                      25            80
+     61             20            20          20              20                      26            30
+     62             50            55          25              25                      27            45
+     63             15            25          15              15                      28            25
+     64             10            25          15              15                      29            25
+
+     65            100           100         100             100                      30           100
+
+ * 100% retirement probability is assumed at age 60 with 10 years of service.
+
+                          Proposed Rates of Retirement
+Retirement                                             Non-Sworn                  Years of        Public
+   Ages        KMEA         AFSCME       Exempt       Public Safety               Service        Safety*
+
+    55              2%            5%           7%              7%                    20               2%
+    56              2             5            7               7                     21               2
+    57              5             8           20              20                     22               2
+    58              5             5           20              20                     23               2
+    59             10             5           15              15                     24               2
+
+    60             10            20           25              25                     25              80
+    61             10            15           15              15                     26              30
+    62             40            50           20              20                     27              45
+    63             10            20           10              10                     28              25
+    64             10            20           10              10                     29              25
+
+    65            100           100         100             100                      30             100
+
+ * 100% retirement probability is assumed at age 60 with 10 years of service.
+
+                                                           City of Kalamazoo Employees Retirement System        4
+                                                                   and Postretirement Welfare Benefits Plan
+
+                                                                                                           Page 94 of 137
+
+--- packet page 95 ---
+
+                                              Turnover
+Discussion: During the study period, actual rates of vested termination have been lower than expected
+for non-Public Safety groups, and in line with expectations for Public Safety. Conversely, actual non-vested
+termination experience was higher than expected for all groups.
+
+Summary of Experience: The experience during the study period is summarized below:
+
+                        Number of Employee Terminations from City Employment
+                                                                     Non-Vested
+                                        Vested Terminations         Terminations
+                       Department        Actual    Expected      Actual    Expected
+                 Non-Public Safety            18          23.35        112          103.94
+                 Public Safety                 4           4.37         24           16.44
+                 Total                        22          27.72        136          120.38
+
+Proposal: Overall, termination experience was greatly impacted during the period by the COVID
+pandemic and, accordingly, we recommend no change in the rates of turnover. This will result in
+unchanged computed liabilities and contributions. The tables on the following page show the current and
+proposed rates of termination.
+
+                                                           City of Kalamazoo Employees Retirement System      5
+                                                                   and Postretirement Welfare Benefits Plan
+
+                                                                                                         Page 95 of 137
+
+--- packet page 96 ---
+
+         Current and Proposed Turnover Rates
+                       % of Active Members Separating within Next Year
+Sample   Years of                           All     Non-Sworn       Public
+ Ages    Service     KMEA      AFSCME    Exempt Public Safety Safety
+
+             0        16.0%      16.0%       16.0%            16.0%         7.5%
+             1        15.0       15.0        15.0             15.0          5.0
+             2        12.0       12.0        12.0             12.0          3.8
+             3        10.0       10.0        10.0             10.0          3.0
+             4         8.0        8.0         8.0              8.0          3.0
+
+  25     5 or Over     8.0         8.0         8.0              8.0         2.5
+  30                   7.0         7.0         7.0              7.0         2.2
+  35                   6.0         6.0         6.0              6.0         1.4
+  40                   5.0         5.0         5.0              5.0         1.1
+
+  45                   4.0         4.0         4.0              4.0         0.8
+  50                   3.0         3.0         3.0              3.0         0.6
+  55                   2.4         2.4         2.4              2.4         0.4
+  60                   2.4         2.4         2.4              2.4         0.4
+
+                                         City of Kalamazoo Employees Retirement System      6
+                                                 and Postretirement Welfare Benefits Plan
+
+                                                                                       Page 96 of 137
+
+--- packet page 97 ---
+
+                                             Disability
+Discussion: The actual number of disability retirements was close to those expected during the study
+period.
+
+Summary of Experience: The experience during the study period is summarized below:
+
+                   Number of Employees Becoming Disabled While Actively Employed
+                                                                   Disabilities
+                                Department                     Actual      Expected
+                 Public Safety and AFSCME                              4            4.94
+                 KMEA, General Exempt, and CSO                         0            0.93
+                 Total                                                 4            5.87
+
+Proposal: We recommend no change in the disability rates. This will result in unchanged computed
+liabilities and contributions.
+
+                                                         City of Kalamazoo Employees Retirement System      7
+                                                                 and Postretirement Welfare Benefits Plan
+
+                                                                                                       Page 97 of 137
+
+--- packet page 98 ---
+
+Current and Proposed Rates of Disability
+              % of Active Members Becoming
+                Disabled within Next Year
+                                   KMEA
+    Sample   Public Safety        Exempt
+     Ages      AFSCME                CSO
+
+      20          0.23%               0.04%
+      25          0.27                0.04
+      30          0.32                0.04
+      35          0.40                0.04
+      40          0.55                0.10
+
+      45          0.76                0.13
+      50          1.45                0.25
+      55          2.84                0.45
+      60          0.00                0.71
+
+                           City of Kalamazoo Employees Retirement System      8
+                                   and Postretirement Welfare Benefits Plan
+
+                                                                         Page 98 of 137
+
+--- packet page 99 ---
+
+                                              Mortality
+Mortality Experience
+Post-retirement mortality is an important component in cost calculations and should be updated from
+time to time to reflect current and expected future longevity improvements. Pre-retirement mortality is a
+relatively minor component in cost calculations. The frequency of pre-retirement deaths is so low that
+mortality assumptions based on actual experience can only be produced for very large retirement
+systems, if at all.
+
+Actuarial Standards of Practice
+Actuarial Standards of Practice (ASOP) No. 35 Disclosure Section 4.1.1 states, “The disclosure of the
+mortality assumption should contain sufficient detail to permit another qualified actuary to understand
+the provision made for future mortality improvement. If the actuary assumes zero mortality improvement
+after the measurement date, the actuary should state that no provision was made for future mortality
+improvement.” The current mortality rates used in the valuation include a provision for future mortality
+improvement.
+
+Mortality Tables and Projection Scale
+In 2019, the Society of Actuaries (SOA) published the “Pub-2010 Public Retirement Plans Mortality Tables
+Report,” a mortality study specific to public sector retirement systems. This very comprehensive study
+includes numerous mortality tables created for each classification of employee (General members,
+Public Safety, Teachers, Survivors, Juvenile, headcount-weighted, benefit-weighted, above median, below
+median). In addition, the SOA released updated mortality projection scales annually through the release
+of the MP-2021 Projection Scale – the latest published table – which account for future improvements in
+mortality that are expected to occur.
+
+Discussion: The mortality assumption used in the annual valuations of the Retirement System and the
+Postretirement Welfare Benefits Plan measures the probabilities of members dying before retirement and
+the probability of each benefit payment being made after retirement. While there were more deaths than
+expected (161 actual vs. 111.1 expected) among retirees over the experience period, the number of
+actual deaths is very likely inflated by the COVID pandemic and, importantly, the membership in this
+group is not sufficiently large to set mortality expectations for the future. The mortality tables currently
+used in the annual valuation of the Retirement System are the Pub-2010 amount-weighted General tables
+for the General group valuations (including non-sworn Public Safety) and the Pub-2010 amount-weighted
+Safety tables for the Public Safety groups, with mortality improvements projected to 2025 using the
+MP-2019 Projection Scale.
+
+We recommend continuing the use of the Pub-2010 amount-weighted General tables for the General
+group valuations (including non-sworn Public Safety) and the Pub-2010 amount-weighted Safety tables for
+the Public Safety groups, but updating to the use of fully generational mortality projection using the
+MP-2021 Projection Scale.
+
+                                                           City of Kalamazoo Employees Retirement System      9
+                                                                   and Postretirement Welfare Benefits Plan
+
+                                                                                                         Page 99 of 137
+
+--- packet page 100 ---
+
+                                  Mortality (Continued)
+Proposal: We recommend the following mortality tables for use in future valuations of the Retirement
+System and Postretirement Welfare Benefits Plan. This change will increase measured liabilities:
+
+                                      Non-Public Safety Groups
+
+   ▪   Healthy Pre-Retirement: The Pub-2010 Amount-Weighted, General, Employee, Male and Female
+       tables, projected with mortality improvements using the fully generational MP-2021 projection
+       scale from a base year of 2010.
+   ▪   Healthy Post-Retirement: The Pub-2010 Amount-Weighted, General, Healthy Retiree, Male and
+       Female tables, projected with mortality improvements using the fully generational MP-2021
+       projection scale from a base year of 2010.
+   ▪   Disability Retirement: The Pub-2010 Amount-Weighted, General, Disabled Retiree, Male and
+       Female, projected with mortality improvements using the fully generational MP-2021 projection
+       scale from a base year of 2010.
+
+                                            Public Safety
+
+   ▪   Healthy Pre-Retirement: The Pub-2010 Amount-Weighted, Safety, Employee, Male and Female
+       tables, projected with mortality improvements using the fully generational MP-2021 projection
+       scale from a base year of 2010.
+   ▪   Healthy Post-Retirement: The Pub-2010 Amount-Weighted, Safety, Healthy Retiree, Male and
+       Female tables, projected with mortality improvements using the fully generational MP-2021
+       projection scale from a base year of 2010.
+   ▪   Disability Retirement: The Pub-2010 Amount-Weighted, Safety, Disabled Retiree, Male and
+       Female, projected with mortality improvements using the fully generational MP-2021 projection
+       scale from a base year of 2010.
+
+                                                        City of Kalamazoo Employees Retirement System      10
+                                                                and Postretirement Welfare Benefits Plan
+
+                                                                                                     Page 100 of 137
+
+--- packet page 101 ---
+
+                           Mortality (Continued)
+           Summary of Life Expectancies under the Current Tables
+
+                            Non-Public Safety Groups
+
+            Healthy Pre-Retirement      Healthy Post-Retirement       Disabled Retirement
+Sample            Future Life                 Future Life                  Future Life
+Attained      Expectancy (Years)          Expectancy (Years)           Expectancy (Years)
+  Ages        Men         Women           Men         Women            Men         Women
+   55        32.90         34.92         29.19         31.95          21.41         23.96
+   60        28.28         30.17         24.84         27.44          18.65         21.11
+   65        23.77         25.48         20.67         23.03          16.03         18.18
+
+  70         19.34         20.87         16.67         18.76          13.44         15.08
+  75         14.99         16.36         12.94         14.75          10.86         12.04
+  80         10.73         11.98          9.63         11.12           8.43          9.29
+
+                                   Public Safety Groups
+
+            Healthy Pre-Retirement      Healthy Post-Retirement       Disabled Retirement
+Sample            Future Life                 Future Life                  Future Life
+Attained      Expectancy (Years)          Expectancy (Years)           Expectancy (Years)
+  Ages        Men         Women           Men         Women            Men         Women
+   55        32.15         34.54         29.07         30.90          27.84         29.83
+   60        27.45         29.78         24.56         26.38          23.55         25.62
+   65        22.85         25.04         20.27         22.06          19.52         21.61
+
+  70         18.37         20.36         16.25         17.95          15.74         17.75
+  75         14.09         15.83         12.54         14.12          12.23         14.09
+  80         10.08         11.56          9.28         10.71           9.16         10.71
+
+                                                    City of Kalamazoo Employees Retirement System      11
+                                                            and Postretirement Welfare Benefits Plan
+
+                                                                                                 Page 101 of 137
+
+--- packet page 102 ---
+
+                                     Mortality (Concluded)
+                 Summary of Life Expectancies under the Proposed Tables
+
+                                       Non-Public Safety Groups
+                  Healthy Pre-Retirement           Healthy Post-Retirement             Disabled Retirement
+    Sample              Future Life                      Future Life                        Future Life
+   Attained        Expectancy (Years)*                Expectancy (Years)*             Expectancy (Years)*
+     Ages           Men         Women                 Men          Women               Men         Women
+      55           34.13        36.20                30.63         33.48              22.79        25.64
+      60           29.23        31.17                25.91         28.61              19.62        22.31
+      65           24.47        26.24                21.42         23.88              16.69        19.04
+
+       70          19.82            21.41            17.16            19.34           13.88            15.67
+       75          15.28            16.69            13.23            15.09           11.12            12.37
+       80          10.86            12.14             9.75            11.27            8.53             9.43
+
+* Based on retirements in 2023. Retirements in future years will reflect improvements in life expectancy.
+
+                                             Public Safety Groups
+                    Healthy Pre-Retirement         Healthy Post-Retirement           Disabled Retirement
+       Sample             Future Life                    Future Life                      Future Life
+      Attained       Expectancy (Years)*              Expectancy (Years)*            Expectancy (Years)*
+        Ages          Men         Women               Men          Women              Men         Women
+         55          33.43        35.86              30.51         32.50             29.31        31.45
+         60          28.44        30.82              25.62         27.58             24.62        26.82
+         65          23.57        25.83              21.02         22.93             20.26        22.47
+
+            70       18.86           20.91           16.73           18.54           16.22           18.34
+            75       14.38           16.17           12.82           14.46           12.50           14.43
+            80       10.20           11.72            9.40           10.85            9.27           10.85
+
+    * Based on retirements in 2023. Retirements in future years will reflect improvements in life expectancy.
+
+                                                                 City of Kalamazoo Employees Retirement System       12
+                                                                         and Postretirement Welfare Benefits Plan
+
+                                                                                                                Page 102 of 137
+
+--- packet page 103 ---
+
+                 Merit and Longevity Portion of Pay Increases
+Discussion: Pay increases granted to individual active members consist in principle of two parts. The first
+part is an across-the-board economic type of increase related to inflation or cost-of-living changes. The
+second part, merit and/or longevity increases, relates to the performance of individual active members
+during a given year. Merit and longevity may include promotions and pay increases related to years of
+experience. Overall, merit and longevity pay increases were close to the expected values during the
+experience period for all groups other than the KMEA, Exempt, and Public Safety groups.
+
+Summary of Experience: The experience for the KMEA, Exempt, and Public Safety groups during the
+study period is summarized below:
+
+              Merit/Seniority % Increase     Merit/Seniority % Increase     Merit/Seniority % Increase
+                       Sample Values                  Sample Values                  Sample Values
+                           KMEA                          Exempt                       Public Safety
+   Svc Number Actual Current Proposed Number Actual Current Proposed Number Actual Current Proposed
+    1     66   19.8%    6.0%    7.0%      65   15.4%    6.0%    6.0%       86    30.2%    12.0%    15.0%
+    2     57    6.8%    5.0%    6.0%      68    4.5%    6.0%    6.0%       84     9.2%    12.0%    12.0%
+    3     42    5.7%    4.0%    5.0%      47    1.6%    1.0%    3.0%       84     4.9%     5.5%     5.5%
+    4     32    2.3%    2.0%    2.0%      44    4.1%    1.0%    3.0%       70     3.5%     4.5%     4.5%
+    5     25    6.1%    1.0%    1.0%      43    5.5%    1.0%    3.0%       63     3.6%     4.5%     4.5%
+    6     17    1.9%    1.0%    1.0%      39    2.9%    1.0%    3.0%       46     5.0%     4.0%     4.0%
+    7     24    1.6%    1.0%    1.0%      38    0.8%    0.5%    2.0%       51     5.6%     4.0%     4.0%
+    8     22    0.2%    1.0%    1.0%      36    3.2%    0.5%    1.5%       48     2.5%     4.0%     4.0%
+    9     19    1.9%    0.0%    0.0%      31    0.4%    0.5%    1.0%       38     0.1%     1.5%     1.5%
+   10     12    0.0%    0.0%    0.0%      26    4.0%    0.5%    1.0%       39    (0.0)%    1.3%     1.3%
+   11     9    (1.6)%   0.0%    0.0%      21    2.7%    0.3%    1.0%       33     1.2%     1.0%     1.0%
+   12     3    (4.4)%   0.0%    0.0%      7    (0.5)%   0.3%    1.0%       30    (2.0)%    1.0%     1.0%
+   13     2    11.7%    0.0%    0.0%      7     6.5%    0.3%    0.5%       31    (0.0)%    0.5%     0.5%
+   14     1    (2.1)%   0.0%    0.0%      8    (0.6)%   0.3%    0.5%       40    (0.5)%    0.5%     0.5%
+   15+   100   (0.8)%   0.0%    0.0%     187    1.3%    0.3%    0.0%      347    (0.8)%    0.5%     0.0%
+
+Proposal: We recommend changes to KMEA, Exempt, and Public Safety merit and longevity rates. The
+current and proposed rates are shown on the following page. This change will put slight upward pressure
+on liabilities for the affected groups.
+
+                                                           City of Kalamazoo Employees Retirement System      13
+                                                                   and Postretirement Welfare Benefits Plan
+
+                                                                                                        Page 103 of 137
+
+--- packet page 104 ---
+
+                     Current Rates
+ Years of                                Non-Sworn         Public
+ Service     KMEA    AFSCME   Exempt    Public Safety      Safety
+
+      1       6.0%     8.0%     6.0%            8.0%         12.0%
+      2       5.0      3.0      6.0             7.0          12.0
+      3       4.0      3.0      1.0             6.0           5.5
+      4       2.0      2.0      1.0             4.0           4.5
+      5       1.0      2.0      1.0             3.0           4.5
+
+      6       1.0      1.0      1.0             1.5           4.0
+      7       1.0      0.0      0.5             1.5           4.0
+      8       1.0      0.0      0.5             1.5           4.0
+      9       0.0      0.0      0.5             1.5           1.5
+     10       0.0      0.0      0.5             1.5           1.3
+
+     11       0.0      0.0      0.3             0.5           1.0
+     12       0.0      0.0      0.3             0.3           1.0
+     13       0.0      0.0      0.3             0.3           0.5
+     14       0.0      0.0      0.3             0.3           0.5
+
+thereafter    0.0      0.0      0.3             0.3           0.5
+
+                                  City of Kalamazoo Employees Retirement System      14
+                                          and Postretirement Welfare Benefits Plan
+
+                                                                               Page 104 of 137
+
+--- packet page 105 ---
+
+                     Proposed Rates
+ Years of                                Non-Sworn          Public
+ Service     KMEA    AFSCME   Exempt    Public Safety       Safety
+
+      1       7.0%     8.0%     6.0%            8.0%          15.0%
+      2       6.0      3.0      6.0             7.0           12.0
+      3       5.0      3.0      3.0             6.0            5.5
+      4       2.0      2.0      3.0             4.0            4.5
+      5       1.0      2.0      3.0             3.0            4.5
+
+      6       1.0      1.0      3.0              1.5            4.0
+      7       1.0      0.0      2.0              1.5            4.0
+      8       1.0      0.0      1.5              1.5            4.0
+      9       0.0      0.0      1.0              1.5            1.5
+     10       0.0      0.0      1.0              1.5            1.3
+
+     11       0.0      0.0      1.0              0.5            1.0
+     12       0.0      0.0      1.0              0.3            1.0
+     13       0.0      0.0      0.5              0.3            0.5
+     14       0.0      0.0      0.5              0.3            0.5
+
+thereafter    0.0      0.0      0.0              0.3            0.0
+
+                                  City of Kalamazoo Employees Retirement System      15
+                                          and Postretirement Welfare Benefits Plan
+
+                                                                               Page 105 of 137
+
+--- packet page 106 ---
+[scanned page, text read by software: may contain small errors]
+
+SECTION B
+
+ECONOMIC ASSUMPTIONS
+
+Page 106 of 137
+
+--- packet page 107 ---
+
+                Summary of Findings – Economic Assumptions
+Economic assumptions include long-term rates of investment return (net of administrative and
+investment expenses), wage inflation (the across-the-board portion of salary increases), and pay
+increases due to merit and seniority. Unlike demographic activities, economic activities do not lend
+themselves to analysis solely on the basis of internal historical patterns because both salary increases and
+investment return are affected more by external forces; namely inflation (both wage and price), general
+productivity changes, and the local economic environment which defy accurate long-term prediction.
+Estimates of economic activities are generally selected on the basis of the expectations in an inflation-free
+environment and then both long-term rates of investment return and wage inflation are increased by
+some provision for long-term inflation.
+
+If inflation and/or productivity increases are lower than expected, it will probably result in both actual
+rates of salary increases and investment return below the assumed rates. Salaries increasing at rates less
+than expected produce lower liabilities. However, actual investment return below the assumed rate of
+investment return (whether due to manager performance, change in the mix of assets, or general market
+conditions) results in lower than expected asset amounts.
+
+Sources considered in the analysis of the economic assumptions included:
+   ▪   Actual System experience over the last 5 years (i.e., merit and seniority pay increases);
+   ▪   Future expectations of various investment firms;
+   ▪   2024 Social Security Trustees Report; and
+   ▪   Historical observations of inflation statistics (both price and wage) and investment returns.
+
+Current economic assumptions for the System and OPEB Plan are as follows:
+
+                 Investment Return                                                      7.25%
+                 Wage Inflation                                                         3.50%
+                 Price Inflation                                                        2.25%
+                 Spread Between Investment Return and Wage Inflation                    3.75%
+                 Spread Between Investment Return and Price Inflation                   5.00%
+
+The remainder of this section addresses the economic assumptions other than pay increases due to
+merit and seniority. Pay increases due to merit and seniority are addressed on pages 13 – 15.
+
+                                                            City of Kalamazoo Employees Retirement System      16
+                                                                    and Postretirement Welfare Benefits Plan
+
+                                                                                                         Page 107 of 137
+
+--- packet page 108 ---
+
+                        Economic Assumptions – ASOP No. 27
+Guidance regarding the selection of economic assumptions for measuring pension obligations is provided
+by Actuarial Standards of Practice (ASOP) No. 27. The standard requires that the selected economic
+assumptions be consistent with each other. That is, the selection of the investment return assumption
+should be consistent with the selection of the wage inflation and price inflation assumptions.
+
+ASOP No. 27, which is applicable to valuation dates on or after September 30, 2014, defines a reasonable
+economic assumption as an assumption that has the following characteristics:
+
+   (a) It is appropriate for the purpose of the measurement;
+   (b) It reflects the actuary’s professional judgment;
+   (c) It takes into account historical and current economic data that is relevant as of the valuation date;
+   (d) It reflects the actuary’s estimate of future experience, the actuary’s observation of the estimates
+       inherent in market data, or a combination thereof; and
+   (e) It has no significant bias (i.e., it is not significantly optimistic or pessimistic), except when
+       provisions for adverse deviation or plan provisions that are difficult to measure are included and
+       disclosed under Section 3.5.1, or when alternative assumptions are used for the assessment of
+       risk.
+
+Public Act 202. Under Public Act 202 of the State of Michigan, Michigan municipalities will be required to
+report liabilities under new uniform assumption guidelines. While the current guidelines are currently
+only for reporting purposes (and not funding), city governments will be encouraged to use these new
+assumptions for funding. The recommendations for fiscal years ending in 2024 include the following:
+
+   ▪   Investment return no higher than 6.90%;
+   ▪   Assumed wage inflation no lower than 3.25%*;
+   ▪   Mortality assumption that uses a version of the Pub-2010 table in conjunction with the MP-2021
+       Projection Scale*; and
+   ▪   Amortization period no longer than 15 years for Pension Plans and 25 years for Retiree Health
+       Plans.
+
+   * Or based on an actuarial experience study conducted within the last five years.
+
+                                                                  City of Kalamazoo Employees Retirement System      17
+                                                                          and Postretirement Welfare Benefits Plan
+
+                                                                                                               Page 108 of 137
+
+--- packet page 109 ---
+
+                Summary of Findings – Economic Assumptions
+                               (Continued)
+Price Inflation. While no specific price inflation assumption is necessary in order to perform the actuarial
+valuation, price inflation is a key component of the underlying wage inflation and interest rate
+assumptions. The chart on the following page shows forward-looking inflation expectations from various
+published sources. One page further, we see that over the past 50 years, price inflation has averaged
+3.9%, but due to recent inflationary pressures, 3- and 5-year averages exceed 4%. During the past decade,
+price inflation averaged 2.8%. Most investment firms expect inflation to be between 2.0% and 2.5%, and
+the 2024 annual report of the Social Security Trustees uses 2.4% as the intermediate assumption. Based
+upon the reviewed data, we suggest the Board maintain the current price inflation assumption of
+2.25%.
+
+                                                           City of Kalamazoo Employees Retirement System      18
+                                                                   and Postretirement Welfare Benefits Plan
+
+                                                                                                        Page 109 of 137
+
+--- packet page 110 ---
+
+                                      Forward-Looking Price Inflation Forecasts a
+
+                                        b
+     Congressional Budget Office
+
+       5-Year Annual Average                                                                                 2.44%
+       10-Year Annual Average                                                                                2.32%
+
+     Federal Reserve Bank of Philadelphia c
+
+       5-Year Annual Average                                                                                 2.40%
+       10-Year Annual Average                                                                                2.30%
+
+     Federal Reserve Bank of Cleveland d
+
+       10-Year Expectation                                                                                   2.12%
+       20-Year Expectation                                                                                   2.23%
+       30-Year Expectation                                                                                   2.32%
+
+     Federal Reserve Bank of St. Louise
+
+       10-Year Breakeven Inflation                                                                           2.11%
+       20-Year Breakeven Inflation                                                                           2.30%
+       30-Year Breakeven Inflation                                                                           2.11%
+
+     U.S. Department of the Treasury f
+
+       10-Year Breakeven Inflation                                                                           2.03%
+       20-Year Breakeven Inflation                                                                           2.32%
+       30-Year Breakeven Inflation                                                                           2.21%
+       50-Year Breakeven Inflation                                                                           2.32%
+       100-Year Breakeven Inflation                                                                          2.40%
+
+     Social Security Trusteesg
+       Ultimate Intermediate Assumption                                                                      2.40%
+
+a
+    End of the Third Quarter, 2024. Version 2024-10-14 by Gabriel, Roeder, Smith & Company
+b
+ An Update to the Budget and Economic Outlook: 2024 to 2034 , Release Date: June 2024, Consumer Price Index (CPI-U), Percentage
+Change from Year to Year, 5-Year Annual Average (2024 - 2028), 10-Year Annual Average (2024 - 2033).
+c
+ Third Quarter 2024 Survey of Professional Forecasters , Release Date: Augustr 9, 2024, Headline CPI, Annualized Percentage Points, 5-
+Year Annual Average (2024 - 2028), 10-Year Annual Average (2024 - 2033).
+d
+    Inflation Expectations, Model output date: September 1, 2024.
+e
+ The breakeven inflation rate represents a measure of expected inflation derived from X-Year Treasury Constant Maturity Securities
+and X-Year Treasury Inflation-Indexed Constant Maturity Securities. Observation date: September, 2024.
+f
+    The Treasury Breakeven Inflation (TBI) Curve, Monthly Average Rates, September, 2024.
+g
+ The 2024 Annual Report of The Board of Trustees of The Federal Old-Age And Survivors Insurance and Federal Disability Insurance
+Trust Funds , May 6, 2024, p. 10, Key Assumptions and Summary Measures for Long-Range (75-year) Projections, Intermediate,
+Consumer Price Index (CPI-W).
+
+                                                                            City of Kalamazoo Employees Retirement System                19
+                                                                                    and Postretirement Welfare Benefits Plan
+
+                                                                                                                               Page 110 of 137
+
+--- packet page 111 ---
+
+                 Summary of Findings – Economic Assumptions
+                                (Continued)
+Wage Inflation. Wage inflation consists of two components: 1) a portion due to pure price inflation (i.e.,
+increases due to changes in the CPI); and 2) increases in average salary levels in excess of pure price
+inflation (i.e., increases due to changes in productivity levels, supply and demand in the labor market and
+other macroeconomic factors). The long-term rate of increase in National Average Earnings over the last
+50 years is higher than the current assumption, and shorter-term averages reflect a temporary spike in
+price inflation. It is expected that, in the long run, salary increases in all parts of the country will be close
+to the national averages. Given our recommendation for a 2.25% price inflation assumption, we believe a
+reasonable range for this assumption is from 3.0% to 3.5% a year. We recommend no change to the
+current wage inflation assumption of 3.50%.
+
+                                                    Annual Increase in
+                         Year         Prices (CPI-U) Wages (NAE)       Difference
+                     3-Year Avg.            5.6 %              5.9 %              0.3 %
+                     5-Year Avg.            4.1 %              4.9 %              0.8 %
+                     10-Year Avg.           2.8 %              4.0 %              1.2 %
+                     20-Year Avg.           2.6 %              3.4 %              0.8 %
+                     30-Year Avg.           2.5 %              3.6 %              1.1 %
+                     50-Year Avg.           3.9 %              4.4 %              0.5 %
+
+                                                              City of Kalamazoo Employees Retirement System      20
+                                                                      and Postretirement Welfare Benefits Plan
+
+                                                                                                           Page 111 of 137
+
+--- packet page 112 ---
+
+                Summary of Findings – Economic Assumptions
+                               (Continued)
+Investment Return. The investment return assumption is the actuarial assumption that has the largest
+impact on actuarial valuation results. As more of the actuarial accrued liabilities are related to non-active
+members, the nominal (as opposed to real) investment return assumption becomes a more prominent
+factor. Since one of Kalamazoo’s fundamental financial objectives is the receipt of level contributions over
+time, the discount rate assumption is set equal to the investment return assumption (with perhaps an
+adjustment for conservatism).
+
+Analysis
+The assumed rate of investment return generally depends on factors such as plan’s investment policy and
+capital market expectations.
+
+Our analysis is based on the GRS Capital Market Assumption Modeler (CMAM). Because GRS is a benefits
+consulting firm and does not develop or maintain capital market expectations, we request and monitor
+forward-looking expectations developed by several major investment consulting firms. We update our
+CMAM on an annual basis. The capital market assumptions in the 2024 CMAM are from the following
+investment consultants (in alphabetical order): Aon Hewitt, Blackrock, BNY Mellon, Callan, Cambridge,
+JPMorgan, Meketa, Mercer, NEPC, RVK, Verus, and Wilshire. We believe the benefit of performing this
+analysis using multiple investment consulting firms is to recognize the uncertain nature of the items
+affecting the selection of the investment return assumption.
+
+While there may be differences in asset classes, investment horizons, inflation assumptions, treatment of
+investment expenses, excess manager performance (i.e., alpha), etc., we have attempted to align the
+various assumption sets from the different investment consultants to be as consistent as possible.
+In the following charts, all returns are net of investment expenses and have no assumption for excess
+manager performance (alpha) in excess of active management fees.
+
+For purposes of this analysis, we have reviewed the following investment allocation as summarized
+below:
+
+                                Asset Class                   Target Allocation
+                       US Small Cap (Manager 1)                     5.00%
+                       US Small Cap (Manager 2)                      10.00%
+                       Int'l Developed Equity                        10.00%
+                       US Large Cap (Manager 1)                      30.00%
+                       US Large Cap (Manager 2)                       5.00%
+                       Emerging Markets                              10.00%
+                       Domestic Fixed Income                         25.00%
+                       Real Estate (Manager 1)                        2.50%
+                       Real Estate (Manager 2)                        2.50%
+                       Total                                       100.00%
+
+                                                            City of Kalamazoo Employees Retirement System      21
+                                                                    and Postretirement Welfare Benefits Plan
+
+                                                                                                         Page 112 of 137
+
+--- packet page 113 ---
+
+                 Summary of Findings – Economic Assumptions
+                                (Continued)
+Based upon the approximate target asset allocation, future expectations of various investment consultants
+were analyzed. The next few exhibits show the results of this analysis. Final expected nominal investment
+return results are based upon a 2.25% price inflation assumption. We used the actuarial assumption for price
+inflation rather than the consultant assumption, in order to be consistent with the calculation of liabilities.
+Investment results presented are net of expenses.
+
+The arithmetic expected return developed from this asset allocation is shown in the table below. Note
+that the arithmetic return is in general higher than the median return due to compounding effect of
+random returns. In general, the difference between the arithmetic and median return will be larger for
+larger standard deviation of returns. We have shown the standard deviation of returns as the investment
+risk in Column 9.
+
+ASOP No. 27 acknowledges that for any given economic assumption, there is a reasonable range of
+opinions on that assumption. This is evident from the summaries we show from CMAM.
+
+              Investment Return Expectations of Various Investment Consultants
+
+                                                                                                Expected       Standard
+    Capital       CMA                                                 Expected                   Nominal      Deviation
+   Market       Expected                  Expected       Actuary      Nominal                  Return Net    of Expected
+ Assumption     Nominal    CMA Inflation Real Return    Inflation      Return       Investment of Expenses      Return
+  Set (CMA)      Return     Assumption     (2)–(3)     Assumption      (4)+(5)       Expenses     (6)-(7)      (1-Year)
+      (1)           (2)          (3)         (4)            (5)           (6)            (7)        (8)           (9)
+       1          6.10%        2.60%       3.50%          2.25%         5.75%          0.00%      5.75%         13.11%
+       2          6.48%        2.25%       4.23%          2.25%         6.48%          0.00%      6.48%         13.14%
+       3          6.97%        2.70%       4.27%          2.25%         6.52%          0.00%      6.52%         13.25%
+       4          6.99%        2.40%       4.59%          2.25%         6.84%          0.00%      6.84%         11.91%
+       5          7.11%        2.21%       4.90%          2.25%         7.15%          0.00%      7.15%         14.02%
+       6          7.56%        2.50%       5.06%          2.25%         7.31%          0.00%      7.31%         13.21%
+       7          7.37%        2.21%       5.15%          2.25%         7.40%          0.00%      7.40%         13.90%
+       8          7.46%        2.44%       5.02%          2.25%         7.27%          0.00%      7.27%         12.55%
+       9          7.55%        2.20%       5.35%          2.25%         7.60%          0.00%      7.60%         12.75%
+      10          8.20%        2.51%       5.68%          2.25%         7.93%          0.00%      7.93%         13.86%
+      11          7.83%        2.13%       5.70%          2.25%         7.95%          0.00%      7.95%         12.94%
+      12          8.25%        2.51%       5.74%          2.25%         7.99%          0.00%      7.99%         13.03%
+   Average        7.32%        2.39%       4.93%          2.25%         7.18%          0.00%      7.18%         13.14%
+                                                                     Average from last 3 CMAMs    6.81%         13.15%
+
+The average expected nominal return from Column 8 is 7.18%. This is the average arithmetic rate of
+return. Note that the arithmetic rate of return represents the average future expected return, which is
+higher than the median future expected. Setting the valuation assumption at the arithmetic expected
+return means that over time the average accumulated assets are expected to grow at this rate. However,
+in any given year it is less than 50% likely that this return will be achieved. From the perspective of the
+Actuarial Standards of Practice, this may be considered a reasonable assumption. Adjusting to the median
+return (as noted on the following page) is also a reasonable assumption.
+
+                                                                    City of Kalamazoo Employees Retirement System      22
+                                                                            and Postretirement Welfare Benefits Plan
+
+                                                                                                                 Page 113 of 137
+
+--- packet page 114 ---
+
+                Summary of Findings – Economic Assumptions
+                               (Continued)
+Next, we compare the probabilities of achieving returns over a 20-year horizon. We compute the 40th,
+50th, and 60th percentiles of returns as well as the probability of achieving the current assumption of
+7.25% over a 20-year horizon. Note that the investment horizon for most of the capital market
+assumption sets is between 5 and 10 years. For purposes of this analysis, no adjustment has been made
+to return expectations for 20 years. This implies that the second 10 years are expected to have the same
+distribution of returns as the first 10 years. A different assumption would result in a different distribution
+of returns.
+
+           Investment Return Expectations of Various Investment Consultants
+
+                                          GRS 2024 CMAM
+                                Distribution of 10-Year Average Geometric       Probability of
+                Capital Market
+                                            Net Nominal Return                    exceeding
+                 Assumption
+                  Set (CMA)          40th           50th          60th               7.25%
+                      (1)             (2)            (3)           (4)                 (5)
+                       1            3.92%          4.95%         5.99%              28.93%
+                       2            4.64%          5.68%         6.72%              35.21%
+                       3            4.66%          5.70%         6.76%              35.52%
+                       4            5.24%          6.19%         7.14%              38.83%
+                       5            5.14%          6.24%         7.35%              40.92%
+                       6            5.47%          6.51%         7.56%              42.91%
+                       7            5.42%          6.52%         7.62%              43.32%
+                       8            5.56%          6.55%         7.55%              42.92%
+                       9            5.84%          6.85%         7.87%              46.02%
+                      10            5.96%          7.06%         8.16%              48.21%
+                      11            6.16%          7.18%         8.21%              49.32%
+                      12            6.19%          7.21%         8.25%              49.65%
+                   Average          5.35%          6.39%         7.43%              41.81%
+                 Average from last 3 CMAMs         6.01%
+
+The 50th percentile return is also related to the geometric average return. The geometric average of a
+sequence of returns over a number of years is the compound average of those returns over the number
+of years compounded. As the number of years in the geometric average increases and if the distributions
+of returns each year are independent and identically distributed, then the geometric average will
+converge to the median return. The median return is a reasonable rate of return for purposes of the
+valuation. The average of 50th percentile returns is 6.39% per year.
+
+                                                             City of Kalamazoo Employees Retirement System      23
+                                                                     and Postretirement Welfare Benefits Plan
+
+                                                                                                         Page 114 of 137
+
+--- packet page 115 ---
+
+                Summary of Findings – Economic Assumptions
+                               (Concluded)
+The current version of ASOP No. 27 suggests that either the expected geometric return (i.e., 50 th
+percentile) or the expected arithmetic return is suitable for use as a reasonable investment return
+assumption. Based on the average of each of the investment consultants’ expectations, this would result
+in a range of 6.39% to 7.18%. Note that these results are based on a 10-year horizon, but some of the
+investment consulting firms also provided results over a longer horizon, varying from 20 to 30 years,
+showing expected geometric returns of 7.50%-8.73%.
+
+Summary Recommendation:
+
+Forward-looking investment return expectations have rebounded since the prior experience study (and
+since 2022), stopping movement among nearly all Public Sector Retirement Systems to reduce this
+assumption. It is important to remember that this assumption should not drive the asset allocation or
+investment goals of the investment managers. Rather, it is intended to reflect the expected return of the
+portfolio based upon the given asset allocation. Based upon this data, in our opinion, the assumed rate
+of return of 7.25% remains a reasonable assumption.
+
+                                                          City of Kalamazoo Employees Retirement System      24
+                                                                  and Postretirement Welfare Benefits Plan
+
+                                                                                                      Page 115 of 137
+
+--- packet page 116 ---
+
+SECTION C
+  MISCELLANEOUS ASSUMPTIONS AND METHODS, INCLUDING
+  OPEB-SPECIFIC ASSUMPTIONS
+
+                                                Page 116 of 137
+
+--- packet page 117 ---
+
+                          Retirement System Option Factors
+Option factors are calculated using the current interest assumption and the assumed rates of mortality. If a
+retiring member elects an optional form of benefit, the assumed benefit is multiplied by the appropriate
+option factor to produce the benefit actually payable. As a matter of common practice, option factors are
+usually revised to correspond to the new interest and mortality assumptions adopted with an experience
+study.
+
+Currently, option factors for survivor benefits are calculated using a 7.25% interest rate assumption and an
+80%/20% unisex blend of the Pub-2010 Amount-Weighted, General, Healthy Retiree, Male and Female
+tables, with future mortality improvements projected to 2025 using scale MP-2019. Examples of option
+factors calculated using the current and one alternate assumption sets are shown below. After the new
+demographic assumptions are adopted, we recommend the actuarial factors as shown under “Proposed”
+be adopted for retirements on or after January 1, 2026 to allow time for administrative changes. We
+would also recommend that any such change be reviewed by legal counsel.
+
+                                      Option Factor Comparison
+
+              Retiring Participants’ Ages      50% Joint & Survivor       100% Joint & Survivor
+               Retiree        Beneficiary      Current Proposed           Current Proposed
+                  50               45          0.95852     0.95964        0.92035     0.92241
+                  55               50          0.94728     0.94876        0.89985     0.90251
+                  60               55          0.93316     0.93487        0.87469     0.87770
+                  65               60          0.91537     0.91727        0.84395     0.84718
+
+▪   Current – 7.25% interest rate assumption and an 80%/20% unisex blend of the Pub-2010 Amount-
+    Weighted, General, Healthy Retiree, Male and Female tables, with future mortality improvements
+    projected to 2025 using scale MP-2019.
+
+▪   Proposed – 7.25% interest rate assumption and an 80%/20% unisex blend of the Pub-2010 Amount-
+    Weighted, General, Healthy Retiree, Male and Female tables, with future mortality improvements
+    projected to 2030 using scale MP-2021.
+
+                                                            City of Kalamazoo Employees Retirement System      25
+                                                                    and Postretirement Welfare Benefits Plan
+
+                                                                                                         Page 117 of 137
+
+--- packet page 118 ---
+
+                                       Amortization Policy
+The current Retirement System actuarial valuation report computes contribution amounts using a 10-year
+open amortization period. This method will result in contribution volatility when the System emerges from
+an overfunded state. We recommend that the amortization policy be lengthened to a 20-year open period
+for overfunded liabilities, and a 20-year closed period for unfunded liabilities (except those additional
+liabilities arising from any type of Early Retirement Incentive, which will be amortized over a shorter period
+of time). This method will result in a more level contribution rate should the plan become less than 120%
+funded.
+
+                                   Asset Valuation Method
+The City of Kalamazoo Employees Retirement System currently uses a 5-year asset smoothing method
+with no corridor. The Funding Value of Assets recognizes assumed investment income fully each year.
+Differences between actual and assumed investment income are phased-in over a closed 5-year period.
+This is a very common method among public retirement systems. Most systems use an averaging period
+between 3 and 10 years with 5 being the most common. We do not recommend any changes at this time.
+
+                                  Retirement System Loads
+Administrative Expenses. Over the study period administrative expenses expressed as a percent of
+payroll averaged 1.37% of payroll. As such, we propose increasing the current administrative expense
+assumption from 0.75% of payroll to 1.00% of payroll. This will continue being added to the Normal Cost.
+
+                                    Marriage Assumptions
+Joint and Survivor annuity benefit amounts are determined based on the member’s and survivor’s ages.
+Currently, the valuation assumes that male members have a beneficiary three years younger and female
+members have a beneficiary three years older. This assumption is used to predict the length of expected
+payments payable to a future survivor. Based on System experience, we recommend changing the assumed
+age difference between members and their spouses to two years.
+
+                                                             City of Kalamazoo Employees Retirement System      26
+                                                                     and Postretirement Welfare Benefits Plan
+
+                                                                                                          Page 118 of 137
+
+--- packet page 119 ---
+
+                               OPEB-Specific Assumptions
+The OPEB population represents a subset of the Retirement System population due to the closure of the
+OPEB plan. The demographic assumptions developed earlier in this report are best estimates for the
+remaining OPEB population. The assumptions investigated below relate only to the City of Kalamazoo
+Postretirement Welfare Benefits Plan.
+
+                        Health Care Coverage at Retirement
+Future retirees are assumed to elect one-person or two-person/family coverage at retirement or opt-out
+of coverage entirely. The table below shows the actual and expected elections for the period from
+January 1, 2023 to December 31, 2023.
+
+                          Election        Actual       Expected        Proposed
+                          1-Person         31.7%         25.0%           25.0%
+                          2-Person         56.1%         70.0%           65.0%
+                          Opt-Out          12.2%         5.0%            10.0%
+                            Total         100.0%        100.0%          100.0%
+Current plan provisions allow surviving beneficiaries of deceased retirees to remain in the Plan for only
+one year, after which time the beneficiary is responsible for 100% of the cost of coverage. As a result,
+many surviving beneficiaries choose not to remain covered by the Plan. However, recent trends suggest
+that fewer new retirees are electing coverage at retirement and, in particular, fewer are electing
+2-person coverage. Taking both of these factors into consideration, we recommend slightly reducing the
+assumed percentage of retirees electing 2-person coverage at retirement and offsetting that decrease
+with an increase in the assumed percentage of retirees opting out of coverage.
+
+                                        OPEB Plan Load
+Administrative Expenses. Over the study period administrative expenses averaged approximately
+$124,000 per year. As such, we propose updating the administrative expense allowance from $100,000 to
+$120,000, which will continue being added to the Normal Cost.
+
+                             OPEB Asset Valuation Method
+The City of Kalamazoo Postretirement Welfare Benefits Plan currently uses a 5-year asset smoothing
+method with no corridor. The Funding Value of Assets recognizes assumed investment income fully each
+year. Differences between actual and assumed investment income are phased-in over a closed 5-year
+period. This is becoming a more common method among Funded OPEB plans. We do not recommend any
+changes at this time.
+
+                                OPEB Amortization Policy
+The current OPEB actuarial valuation report computes contribution amounts using an 18-year closed
+amortization period. While we do not recommend changing the period at this time, we note that under
+Public Act 202, the maximum allowed amortization period is 25 years for OPEB plan 2024 reporting.
+
+                                                           City of Kalamazoo Employees Retirement System      27
+                                                                   and Postretirement Welfare Benefits Plan
+
+                                                                                                        Page 119 of 137
+
+--- packet page 120 ---
+
+                     OPEB-Specific Assumptions (Concluded)
+                              Health Care Cost Trend Rates
+                                        Medical and Drug Trend Rates
+                                 Current / Proposed               PA 202
+                      Year      Pre-65        Post-65        Pre-65      Post-65
+                      2024      7.25%          6.50%         7.25%        5.50%
+                      2025      7.00%          6.25%         7.00%        5.25%
+                      2026      6.75%          6.00%         6.75%        5.00%
+                      2027      6.50%          5.75%         6.50%        4.75%
+                      2028      6.25%          5.75%         6.25%        4.50%
+                      2029      6.00%          5.50%         6.00%        4.50%
+                      2030      5.75%          5.25%         5.75%        4.50%
+                      2031      5.50%          5.00%         5.50%        4.50%
+                      2032      5.00%          4.75%         5.25%        4.50%
+                      2033      4.75%          4.50%         5.00%        4.50%
+                      2034      4.50%          4.25%         4.75%        4.50%
+                      2035      4.25%          4.25%         4.50%        4.50%
+                      2036      4.00%          4.00%         4.50%        4.50%
+                      2037      3.75%          3.75%         4.50%        4.50%
+                      2038+     3.50%          3.50%         4.50%        4.50%
+Trend rates are used to project results from the experience period to the rating period. While experience
+is often the best starting point for future costs, we do not rely on a group’s experience in setting trend
+assumptions since trends vary significantly from year-to-year and are not credible for most groups.
+Therefore, professional judgment and industry benchmarks are used in conjunction with historical
+experience in setting the trend assumptions. Various benefit segments of the healthcare environment are
+studied including non-Medicare medical, Medicare medical, prescription drug, dental, and vision.
+
+The current health care trend assumption begins at 7.25% for pre-65 members and at 6.50% for post-65
+members and decreases each year until reaching the ultimate health care trend of 3.50%. We do not
+recommend changing the health care cost trend rates at this time. Please note that this assumption is
+reviewed for each annual valuation of the Plan.
+
+Also shown is the trend assumption stipulated under the current reporting requirements of Public Act 202
+(PA 202). This trend assumption could be adopted in the valuation for compliance with the Act.
+
+                                                          City of Kalamazoo Employees Retirement System      28
+                                                                  and Postretirement Welfare Benefits Plan
+
+                                                                                                       Page 120 of 137
+
+--- packet page 121 ---
+
+                 Summary of Current and Proposed Assumptions
+                                     Retirement System
+                                  Economic Assumptions              Non-Economic Assumptions
+                          Net Rate of                              Amortization
+                          Investment        Rate of Inflation         Period
+      Assumption Set        Return        Wage           Spread      (Years)       Demographic
+A. Baseline                  7.25%         3.50%         3.75%    10 Years, Open             Current
+B. Proposed Demographic      7.25          3.50          3.75     10 Years, Open            Proposed
+C. Alternate I               7.25          3.50          3.75     20 Years, Open            Proposed
+
+                                          OPEB Plan
+                                  Economic Assumptions              Non-Economic Assumptions
+                          Net Rate of                              Amortization
+                          Investment        Rate of Inflation         Period
+      Assumption Set        Return        Wage           Spread      (Years)       Demographic
+A. Baseline                  7.25%         3.50%         3.75%    18 Years, Closed           Current
+B. Proposed Demographic      7.25          3.50          3.75     18 Years, Closed          Proposed
+
+                                                                     City of Kalamazoo Employees Retirement System      29
+                                                                             and Postretirement Welfare Benefits Plan
+
+                                                                                                                  Page 121 of 137
+
+--- packet page 122 ---
+
+SECTION D
+  CONTRIBUTION RATES BASED ON PROPOSED CHANGES
+
+                                                 Page 122 of 137
+
+--- packet page 123 ---
+
+   Effects of Recommended Changes in Actuarial Assumptions on
+        Retirement System Contribution and Funded Percent
+                  Results as of December 31, 2023#
+
+                                                           A                    B                    C
+                                                                                                Alternate
+                                                                     New Demographic           Amortization
+                                                       Baseline        Assumptions                Period
+        Amortization Period                            10 years          10 years                20 years
+        Actuarial Value of Assets                  $    755,536,571 $     755,536,571        $    755,536,571
+        Actuarial Accrued Liability                     568,443,650       576,546,350             576,546,350
+        Unfunded Accrued Liability                 $   (187,092,921) $ (178,990,221)         $ (178,990,221)
+
+        Funded Percent                                   132.9 %               131.0 %              131.0 %
+
+        Contributions as a Percent of Payroll
+        Total Normal Cost                                18.45 %               18.70 %              18.70 %
+        Administrative Expense Allowance                  0.75 %                1.00 %               1.00 %
+         Less: Member Contributions*                      3.18 %                3.15 %               3.15 %
+        Employer Normal Cost                             16.02 %               16.55 %              16.55 %
+
+        Amortization Amount                              (47.99)%             (45.91)%             (27.00)%
+        Employer Contribution Requirement @              (31.97)%             (29.36)%             (10.45)%
+
+        Contribution Dollars
+        Total Normal Cost                          $       8,695,046 $          8,812,865 $          8,812,865
+        Administrative Expense Allowance                     353,457              471,276              471,276
+         Less: Member Contributions*                       1,498,658            1,484,520            1,484,520
+        Employer Normal Cost                               7,549,845            7,799,621            7,799,621
+
+        Amortization Amount                              (22,616,545)         (21,636,290)         (12,724,457)
+        Employer Contribution Requirement @^ $           (15,066,700) $       (13,836,669) $        (4,924,836)
+
+    #
+      Illustrative impact. New assumptions will first be effective for the next actuarial valuation.
+    * Weighted average of various contribution rates.
+    @ As the System cannot contribute back to the employer, no employer contribution is required in cases where
+      the Employer Contribution Requirement is negative.
+    ^ Based on valuation payroll of $45,533,932.
+
+A change in assumptions will not change the long-term cost of the plan – only the timing of contributions
+to support the promised benefits.
+
+Recommendation: The actuary also recommends that consideration also be given to establishing a
+minimum contribution (such as a portion of the normal cost).
+
+                                                             City of Kalamazoo Employees Retirement System         30
+                                                                     and Postretirement Welfare Benefits Plan
+
+                                                                                                                Page 123 of 137
+
+--- packet page 124 ---
+
+   Effects of Recommended Changes in Actuarial Assumptions on
+             OPEB Plan Contribution and Funded Percent
+                  Results as of December 31, 2023*
+
+                                                                      A                     B
+
+                                                                                New Demographic
+                                                                  Baseline        Assumptions
+                Amortization Period                               18 years          18 years
+                Actuarial Value of Assets                   $      115,790,495 $      115,790,495
+                Actuarial Accrued Liability                        113,454,919        113,617,943
+                Unfunded Accrued Liability                  $       (2,335,576) $      (2,172,552)
+
+                Funded Percent                                       102.1 %                101.9 %
+
+                Employer Normal Cost $                      $           693,672 $                643,368
+                Administrative Expense Allowance                        100,000                  100,000
+                Amortization Amount                                    (228,216)                (212,286)
+                Estimated Dollar Contribution               $           565,456 $                531,082
+
+              * Illustrative impact. New assumptions will first be effective for the next actuarial valuation.
+
+A change in assumptions will not change the long-term cost of the plan – only the timing of contributions
+to support the promised benefits.
+
+                                                                City of Kalamazoo Employees Retirement System         31
+                                                                        and Postretirement Welfare Benefits Plan
+
+                                                                                                                   Page 124 of 137
+
+--- packet page 125 ---
+
+SECTION E
+  COMPLETE LISTING OF RECOMMENDED ASSUMPTIONS
+
+                                                Page 125 of 137
+
+--- packet page 126 ---
+
+                             Proposed Retirement Rates
+Retirement                                              Non-Sworn                  Years of        Public
+   Ages          KMEA        AFSCME        Exempt      Public Safety               Service        Safety*
+
+    55               2%            5%           7%              7%                    20               2%
+    56               2             5            7               7                     21               2
+    57               5             8           20              20                     22               2
+    58               5             5           20              20                     23               2
+    59              10             5           15              15                     24               2
+
+    60              10            20           25              25                     25              80
+    61              10            15           15              15                     26              30
+    62              40            50           20              20                     27              45
+    63              10            20           10              10                     28              25
+    64              10            20           10              10                     29              25
+
+    65             100           100          100             100                     30             100
+
+* 100% retirement probability is assumed at age 60 with 10 years of service.
+
+                                                            City of Kalamazoo Employees Retirement System      32
+                                                                    and Postretirement Welfare Benefits Plan
+
+                                                                                                         Page 126 of 137
+
+--- packet page 127 ---
+
+                                                   Proposed Mortality Rates
+          Pre-Retirement Mortality Rates 1                Healthy Post-Retirement Mortality Rates 1              Disabled Post-Retirement Mortality Rates 1
+
+           % Dying Next Year2     % Dying Next Year2            % Dying Next Year2      % Dying Next Year2             % Dying Next Year2      % Dying Next Year2
+            Non-Public Safety        Public Safety               Non-Public Safety         Public Safety                Non-Public Safety         Public Safety
+    Age     Male       Female      Male        Female   Age     Male        Female       Male        Female    Age      Male       Female       Male        Female
+     20   0.0370%      0.0130%   0.0410%      0.0160%    50    0.2980%      0.2220%    0.1490%       0.2980%    50    1.6050%      1.4830%    0.3530%       0.3040%
+     21   0.0360%      0.0120%   0.0410%      0.0170%    51    0.3210%      0.2330%    0.1670%       0.3210%    51    1.7120%      1.5350%    0.3730%       0.3300%
+     22   0.0330%      0.0110%   0.0400%      0.0170%    52    0.3460%      0.2460%    0.1860%       0.3460%    52    1.8180%      1.5870%    0.3950%       0.3590%
+     23   0.0310%      0.0100%   0.0390%      0.0180%    53    0.3720%      0.2590%    0.2070%       0.3720%    53    1.9210%      1.6400%    0.4200%       0.3900%
+     24   0.0290%      0.0090%   0.0380%      0.0190%    54    0.4010%      0.2720%    0.2310%       0.4010%    54    2.0200%      1.6920%    0.4480%       0.4240%
+     25   0.0280%      0.0090%   0.0370%      0.0200%    55    0.4310%      0.2860%    0.2580%       0.4310%    55    2.1140%      1.7420%    0.4800%       0.4610%
+     26   0.0300%      0.0100%   0.0380%      0.0210%    56    0.4630%      0.3010%    0.2880%       0.4630%    56    2.2010%      1.7890%    0.5170%       0.5010%
+     27   0.0310%      0.0110%   0.0390%      0.0220%    57    0.4970%      0.3180%    0.3210%       0.4970%    57    2.2800%      1.8330%    0.5610%       0.5440%
+     28   0.0330%      0.0120%   0.0400%      0.0240%    58    0.5330%      0.3360%    0.3580%       0.5330%    58    2.3550%      1.8740%    0.6120%       0.5920%
+     29   0.0340%      0.0130%   0.0410%      0.0250%    59    0.5730%      0.3580%    0.3990%       0.5730%    59    2.4280%      1.9140%    0.6700%       0.6430%
+     30   0.0360%      0.0150%   0.0410%      0.0270%    60    0.6150%      0.3840%    0.4460%       0.6150%    60    2.5030%      1.9560%    0.7350%       0.6990%
+     31   0.0380%      0.0160%   0.0420%      0.0280%    61    0.6610%      0.4160%    0.4970%       0.6610%    61    2.5840%      2.0000%    0.8090%       0.7600%
+     32   0.0400%      0.0180%   0.0430%      0.0300%    62    0.7130%      0.4540%    0.5540%       0.7130%    62    2.6770%      2.0510%    0.8900%       0.8260%
+     33   0.0420%      0.0190%   0.0440%      0.0320%    63    0.7700%      0.5000%    0.6180%       0.7700%    63    2.7850%      2.1100%    0.9800%       0.8980%
+     34   0.0440%      0.0210%   0.0450%      0.0340%    64    0.8360%      0.5520%    0.6900%       0.8360%    64    2.9080%      2.1780%    1.0780%       0.9760%
+     35   0.0470%      0.0230%   0.0470%      0.0360%    65    0.9130%      0.6130%    0.7700%       0.9130%    65    3.0440%      2.2560%    1.1860%       1.0610%
+     36   0.0500%      0.0250%   0.0490%      0.0380%    66    1.0030%      0.6820%    0.8580%       1.0030%    66    3.1930%      2.3460%    1.3040%       1.1530%
+     37   0.0530%      0.0280%   0.0500%      0.0410%    67    1.1080%      0.7600%    0.9570%       1.1080%    67    3.3530%      2.4500%    1.4340%       1.2540%
+     38   0.0570%      0.0300%   0.0530%      0.0430%    68    1.2290%      0.8490%    1.0680%       1.2290%    68    3.5240%      2.5690%    1.5760%       1.3630%
+     39   0.0610%      0.0330%   0.0560%      0.0460%    69    1.3680%      0.9500%    1.1910%       1.3680%    69    3.7060%      2.7060%    1.7320%       1.4810%
+     40   0.0660%      0.0360%   0.0590%      0.0490%    70    1.5260%      1.0630%    1.3290%       1.5260%    70    3.9010%      2.8620%    1.9070%       1.6100%
+     41   0.0710%      0.0400%   0.0620%      0.0520%    71    1.7030%      1.1910%    1.4820%       1.7030%    71    4.1130%      3.0390%    2.1030%       1.7500%
+     42   0.0770%      0.0430%   0.0670%      0.0560%    72    1.9040%      1.3350%    1.6530%       1.9040%    72    4.3440%      3.2390%    2.3290%       1.9020%
+     43   0.0830%      0.0470%   0.0710%      0.0590%    73    2.1290%      1.4970%    1.8440%       2.1290%    73    4.5990%      3.4640%    2.5900%       2.0680%
+     44   0.0900%      0.0510%   0.0760%      0.0630%    74    2.3840%      1.6790%    2.0570%       2.3840%    74    4.8800%      3.7180%    2.8930%       2.2480%
+     45   0.0980%      0.0560%   0.0820%      0.0670%    75    2.6710%      1.8830%    2.2950%       2.6710%    75    5.1920%      4.0030%    3.2410%       2.4430%
+     46   0.1070%      0.0610%   0.0880%      0.0710%    76    2.9950%      2.1110%    2.5600%       2.9950%    76    5.5370%      4.3220%    3.6340%       2.6580%
+     47   0.1160%      0.0660%   0.0950%      0.0760%    77    3.3610%      2.3680%    2.8550%       3.3610%    77    5.9210%      4.6780%    4.0720%       2.8960%
+     48   0.1270%      0.0710%   0.1020%      0.0800%    78    3.7750%      2.6580%    3.1850%       3.7750%    78    6.3470%      5.0750%    4.5480%       3.1850%
+     49   0.1380%      0.0770%   0.1110%      0.0850%    79    4.2430%      2.9860%    3.5520%       4.2430%    79    6.8220%      5.5170%    5.0570%       3.5520%
+     50   0.1490%      0.0830%   0.1200%      0.0910%    80    4.7740%      3.3600%    3.9620%       4.7740%    80    7.3480%      6.0070%    5.5980%       3.9620%
+     51   0.1620%      0.0900%   0.1290%      0.0970%    81    5.3740%      3.7870%    4.4200%       5.3740%    81    7.9290%      6.5500%    6.1790%       4.4200%
+     52   0.1750%      0.0970%   0.1400%      0.1030%    82    6.0520%      4.2760%    4.9300%       6.0520%    82    8.5650%      7.1500%    6.8130%       4.9300%
+     53   0.1890%      0.1050%   0.1510%      0.1090%    83    6.8110%      4.8340%    5.4990%       6.8110%    83    9.2590%      7.8110%    7.5160%       5.4990%
+     54   0.2030%      0.1130%   0.1620%      0.1160%    84    7.6560%      5.4740%    6.1340%       7.6560%    84   10.0100%      8.5360%    8.3080%       6.1340%
+     55   0.2190%      0.1230%   0.1750%      0.1230%    85    8.5910%      6.2050%    6.8420%       8.5910%    85   10.8150%      9.3310%    9.2130%       6.8420%
+     56   0.2360%      0.1330%   0.1900%      0.1310%    86    9.6150%      7.0410%    7.6320%       9.6150%    86   11.6780%     10.1630%   10.2270%       7.6320%
+     57   0.2550%      0.1440%   0.2050%      0.1400%    87   10.7330%      7.9870%    8.5130%      10.7330%    87   12.6050%     11.0140%   11.4340%       8.5130%
+     58   0.2750%      0.1560%   0.2230%      0.1480%    88   11.9470%      9.0460%    9.4960%      11.9470%    88   13.6030%     11.8780%   12.7670%       9.4960%
+     59   0.2960%      0.1700%   0.2430%      0.1580%    89   13.2600%     10.2160%   10.5920%      13.2600%    89   14.8610%     12.7570%   14.2380%      10.5920%
+     60   0.3190%      0.1860%   0.2640%      0.1680%    90   14.6720%     11.4870%   11.8150%      14.6720%    90   16.2530%     13.6650%   15.8600%      11.8150%
+     61   0.3440%      0.2030%   0.2880%      0.1780%    91   16.1700%     12.8330%   13.1230%      16.1700%    91   17.6810%     14.6170%   17.5210%      13.1230%
+     62   0.3710%      0.2220%   0.3150%      0.1900%    92   17.7450%     14.2390%   14.4940%      17.7450%    92   19.1260%     15.6350%   19.1590%      14.4940%
+     63   0.4010%      0.2440%   0.3440%      0.2020%    93   19.3920%     15.7020%   15.9190%      19.3920%    93   20.5880%     16.7400%   20.7520%      15.9190%
+     64   0.4330%      0.2690%   0.3750%      0.2150%    94   21.1070%     17.2280%   17.4030%      21.1070%    94   22.0780%     17.9550%   22.3060%      17.4030%
+     65   0.4680%      0.2960%   0.4100%      0.2280%    95   22.8880%     18.8250%   18.9570%      22.8880%    95   23.6170%     19.2980%   23.8480%      18.9570%
+                                                         96   24.7310%     20.5050%   20.5950%      24.7310%    96   25.2260%     20.7840%   25.4170%      20.5950%
+                                                         97   26.6340%     22.2780%   22.3310%      26.6340%    97   26.9240%     22.4440%   27.0530%      22.3310%
+                                                         98   28.5890%     24.1470%   24.1720%      28.5890%    98   28.7230%     24.2260%   28.7910%      24.1720%
+                                                         99   30.5860%     26.1130%   26.1200%      30.5860%    99   30.6240%     26.1350%   30.6450%      26.1200%
+                                                        100   32.6090%     28.1600%   28.1600%      32.6090%   100   32.6090%     28.1600%   32.6090%      28.1600%
+                                                        101   34.6360%     30.2650%   30.2650%      34.6360%   101   34.6360%     30.2650%   34.6360%      30.2650%
+                                                        102   36.6400%     32.3820%   32.3820%      36.6400%   102   36.6400%     32.3820%   36.6400%      32.3820%
+                                                        103   38.6040%     34.4940%   34.4940%      38.6040%   103   38.6040%     34.4940%   38.6040%      34.4940%
+                                                        104   40.5120%     36.5810%   36.5810%      40.5120%   104   40.5120%     36.5810%   40.5120%      36.5810%
+                                                        105   42.3520%     38.6250%   38.6250%      42.3520%   105   42.3520%     38.6250%   42.3520%      38.6250%
+                                                        106   44.1130%     40.6090%   40.6090%      44.1130%   106   44.1130%     40.6090%   44.1130%      40.6090%
+                                                        107   45.7860%     42.5190%   42.5190%      45.7860%   107   45.7860%     42.5190%   45.7860%      42.5190%
+                                                        108   47.3640%     44.3410%   44.3410%      47.3640%   108   47.3640%     44.3410%   47.3640%      44.3410%
+                                                        109   48.8430%     46.0670%   46.0670%      48.8430%   109   48.8430%     46.0670%   48.8430%      46.0670%
+                                                        110   50.0000%     47.6900%   47.6900%      50.0000%   110   50.0000%     47.6900%   50.0000%      47.6900%
+
+1
+      Tables based on Pub-2010 tables without projection.
+2
+      Actual table extends further than sample ages shown.
+
+                                                                                          City of Kalamazoo Employees Retirement System                               33
+                                                                                                  and Postretirement Welfare Benefits Plan
+
+                                                                                                                                                          Page 127 of 137
+
+--- packet page 128 ---
+
+             Proposed Merit and Longevity Rates
+ Years of                                   Non-Sworn            Public
+ Service       KMEA    AFSCME   Exempt     Public Safety         Safety
+
+      1         7.0%     8.0%     6.0%              8.0%          15.0%
+      2         6.0      3.0      6.0               7.0           12.0
+      3         5.0      3.0      3.0               6.0            5.5
+      4         2.0      2.0      3.0               4.0            4.5
+      5         1.0      2.0      3.0               3.0            4.5
+
+      6         1.0      1.0      3.0               1.5             4.0
+      7         1.0      0.0      2.0               1.5             4.0
+      8         1.0      0.0      1.5               1.5             4.0
+      9         0.0      0.0      1.0               1.5             1.5
+     10         0.0      0.0      1.0               1.5             1.3
+
+     11         0.0      0.0      1.0               0.5             1.0
+     12         0.0      0.0      1.0               0.3             1.0
+     13         0.0      0.0      0.5               0.3             0.5
+     14         0.0      0.0      0.5               0.3             0.5
+
+thereafter      0.0      0.0      0.0               0.3             0.0
+
+                                    City of Kalamazoo Employees Retirement System      34
+                                            and Postretirement Welfare Benefits Plan
+
+                                                                                 Page 128 of 137
+
+--- packet page 129 ---
+
+SECTION F
+  DRAFT ACTUARIAL FUNDING POLICY
+
+                                   Page 129 of 137
+
+--- packet page 130 ---
+
+                             Draft Actuarial Funding Policy
+Introduction
+
+The purpose of this Actuarial Funding Policy is to record the funding objectives and policy set by the Board
+for the City of Kalamazoo Employees Retirement System. The Board establishes this Funding Policy to help
+ensure the systematic funding of future benefit payments for members of the Retirement System.
+
+In 2012, the Governmental Accounting Standards Board (GASB) approved two new financial reporting
+standards. GASB Statement No. 67, “Financial Reporting for Pension Plans” replaces the requirements of
+Statement No. 25. GASB Statement No. 68, “Accounting and Financial Reporting for Pensions” replaces
+the requirements of Statements No. 27 and No. 50. Prior to the changes, the Annual Required
+Contribution (ARC) rate was used as a basis for funding decisions. The new GASB statements separate
+accounting cost (expense) from funding cost (contributions), necessitating the creation of this funding
+policy.
+
+This funding policy shall be reviewed by the Board annually for several years following initial adoption
+until the next experience study. Subsequently, it shall be reviewed every five years in conjunction with the
+experience study.
+
+Funding Objectives
+
+1. Maintain adequate assets so that current plan assets plus future contributions and investment
+   earnings are sufficient to fund all benefits expected to be paid to members and their beneficiaries.
+2. Maintain stability of employer contribution rates, consistent with other funding objectives.
+3. Maintain public policy goals of accountability and transparency. Each policy element is clear in intent
+   and effect, and each should allow an assessment of whether, how and when the funding
+   requirements of the plan will be met.
+4. Promote intergenerational equity. Each generation of members and employers should incur the cost
+   of benefits for the employees who provide services to them, rather than deferring those costs to
+   future members and employers.
+5. Provide a reasonable margin for adverse experience to help offset risks.
+6. Continue progress of systematic reduction of the Unfunded Actuarial Accrued Liabilities (UAAL).
+
+                                                           City of Kalamazoo Employees Retirement System      35
+                                                                   and Postretirement Welfare Benefits Plan
+
+                                                                                                        Page 130 of 137
+
+--- packet page 131 ---
+
+                            Draft Actuarial Funding Policy
+Elements of Actuarial Funding Policy
+
+1. Actuarial Cost Method
+   a. The Individual Entry Age Normal level percent-of-pay actuarial cost method of valuation shall be
+      used in determining Actuarial Accrued Liability (AAL) and Normal Cost. Differences in the past
+      between assumed experience and actual experience (“actuarial gains and losses”) shall become
+      part of the AAL. The Normal Cost shall be determined on an individual basis for each active
+      member.
+
+2. Asset Smoothing Method
+   a. The investment gains or losses of each valuation period, resulting from the difference between
+      actual investment return and assumed investment return, shall be recognized annually in level
+      amounts over 5 years in calculating the Funding Value of Assets.
+
+3. Amortization Method
+   a. The Funding Value of Assets are subtracted from the computed AAL. If the Funding Value of
+      Assets is less than the AAL, the underfunding is amortized over a closed period of no more than
+      25 years. If the Funding Value of Assets exceeds the AAL, the excess is amortized over a closed
+      period of 20 years and applied as a credit to reduce the Normal Cost otherwise payable.
+
+4. Funding Target
+   a. The targeted funded ratio shall be 100%.
+   b. The maximum amortization period shall be 25 years.
+   c. If the funded ratio is between 100% and 120%, a minimum contribution equal to the Normal Cost
+      will be considered.
+
+                                                         City of Kalamazoo Employees Retirement System      36
+                                                                 and Postretirement Welfare Benefits Plan
+
+                                                                                                      Page 131 of 137
+
+--- packet page 132 ---
+
+                              Draft Actuarial Funding Policy
+Elements of Actuarial Funding Policy
+
+5. Risk Management
+   a. Assumption Changes
+      ▪   The actuarial assumptions used shall be those last adopted by the Board based on the most
+          recent experience study and upon the advice and recommendation of the actuary. In
+          accordance with best practices, the actuary shall conduct an experience study every five years.
+          The results of the study shall be the basis for the actuarial assumption changes recommended
+          to the Board.
+      ▪   The actuarial assumptions can be updated during the 5-year period if significant plan design
+          changes or other significant events occur, as advised by the actuary.
+   b. Amortization Method
+      ▪   The amortization method, Level Percent Closed, will ensure full payment of the UAAL over a
+          finite, systematically decreasing period not to exceed 25 years. The amortization period will be
+          reviewed once the period reaches 15 years.
+   c. Risk Measures
+      ▪   The following risk measures will be annually determined to provide quantifiable
+          measurements of risk and their movement over time.
+          (i) Classic measures currently determined
+              −   Funded ratio (assets/liability)
+          (ii) UAAL/Total Payroll
+              −   Measures the risk associated with contribution decreases relative impact on the ability
+                  to fund the UAAL. An increase in this measure indicates an increase in contribution
+                  risk.
+          (iii) Total Liability/Total Payroll
+              −   Measures the risk associated with the ability to respond to liability experience through
+                  adjustments in contributions. An increase in this measure indicates an increase in
+                  experience risk.
+
+                                                         City of Kalamazoo Employees Retirement System      37
+                                                                 and Postretirement Welfare Benefits Plan
+
+                                                                                                      Page 132 of 137
+
+--- packet page 133 ---
+
+                                  Actuarial Funding Policy
+Glossary
+
+1. Actuarial Accrued Liability (AAL): The difference between (i) the actuarial present value of future plan
+   benefits, and (ii) the actuarial present value of future normal cost. Sometimes referred to as “accrued
+   liability” or “past service liability.”
+2. Actuarial Assumptions: Estimates of future plan experience with respect to rates of mortality,
+   disability, turnover, retirement, rate or rates of investment income and salary increases. Decrement
+   assumptions (rates of mortality, disability, turnover and retirement) are generally based on past
+   experience, often modified for projected changes in conditions. Economic assumptions (salary
+   increases and investment income) consist of an underlying rate in an inflation-free environment plus a
+   provision for a long-term average rate of inflation.
+3. Actuarial Cost Method: A mathematical budgeting procedure for allocating the dollar amount of the
+   “actuarial present value of future plan benefits” between the actuarial present value of future normal
+   cost and the actuarial accrued liability. Sometimes referred to as the “actuarial funding method.”
+4. Actuarial Gain (Loss): A measure of the difference between actual experience and that expected
+   based upon a set of actuarial assumptions during the period between two actuarial valuation dates, in
+   accordance with the actuarial cost method being used. For example, if during a given year the assets
+   earn more than the investment return assumption, the amount of earnings above the assumption will
+   cause an unexpected reduction in UAAL, or “actuarial gain” as of the next valuation. These include
+   contribution gains and losses that result from actual contributions made being greater or less than the
+   level determined under the policy.
+5. Actuary: A person who is trained in the applications of probability and compound interest to
+   problems in business and finance that involve payment of money in the future, contingent upon the
+   occurrence of future events. Most actuaries in the United States are Members of the American
+   Academy of Actuaries (MAAA). The Society of Actuaries (SOA) is an international research, education
+   and membership organization for actuaries in the life and health insurance, employee benefits, and
+   pension fields. The SOA administers a series of examinations leading initially to Associateship and the
+   designation ASA and ultimately to Fellowship with the designation FSA.
+6. Amortization: Paying off an interest-bearing liability by means of periodic payments of interest and
+   principal, as opposed to paying it off with a lump sum payment.
+7. Entry Age Normal Actuarial Cost Method: A funding method that calculates the Normal Cost as a
+   level percentage-of-pay over the working lifetime of the plan’s members.
+8. Experience Study: An actuarial investigation of demographic and economic experiences of the system
+   during the period studied. The investigation is made for the purpose of updating the actuarial
+   assumptions used in valuing the actuarial liabilities.
+
+                                                           City of Kalamazoo Employees Retirement System      38
+                                                                   and Postretirement Welfare Benefits Plan
+
+                                                                                                        Page 133 of 137
+
+--- packet page 134 ---
+
+                                     Actuarial Funding Policy
+Glossary
+
+9. Funding Value of Assets: The value of current plan assets recognized for valuation purposes.
+   Generally based on a phased-in recognition of all or a portion of market related investment return.
+   Sometimes referred to as “Actuarial Value of Assets.”
+10. Market Value of Assets: The fair value of plan assets as reported in the plan’s audited financial
+    statements.
+11. Normal Cost (NC): The annual cost assigned, under the actuarial funding method, to current and
+    subsequent plan years. Sometimes referred to as “current service cost.” Any payment toward the
+    unfunded actuarial accrued liability is not part of the normal cost.
+12. Unfunded Actuarial Accrued Liability (UAAL): The positive difference, if any, between the actuarial
+    accrued liability and valuation assets. Sometimes referred to as “unfunded accrued liability.”
+
+                                                            City of Kalamazoo Employees Retirement System      39
+                                                                    and Postretirement Welfare Benefits Plan
+
+                                                                                                         Page 134 of 137

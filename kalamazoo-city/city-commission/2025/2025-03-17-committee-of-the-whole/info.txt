@@ -1,0 +1,36 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Committee of the Whole
+Date: 2025-03-17
+Scheduled start: 5:00 PM
+Called to order: 5:02 PM (per minutes)
+Adjourned: 5:52 PM (per minutes)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=PRH3tkXh23Q
+Note: the meeting starts about 9 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/1299/files/agenda/3701
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/1299/files/agenda/3702 (same as the agenda, no attachments; not stored separately)
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/1299/files/agenda/4034
+Minutes document number: CC-2025-12
+Minutes approved: 2025-07-21 (consent item G5 at the July 21, 2025 Business Meeting, per the July 21 minutes); the posted copy is still stamped DRAFT, with a blank approval date
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 375 blocks, each sentence timestamped (375 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (0 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (0 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (1 rows): outcome, vote, mover, video times, minutes page, packet pages
+
+Notes:
+  Staff record issue: the Commission approved these minutes on 2025-07-21 (consent item G5 at the July 21, 2025 Business Meeting, per the July 21 minutes), but the copy posted on CivicClerk is still stamped DRAFT with a blank approval date (checked 2026-11-28). It carries the City Clerk's signature.
+  Staff record issue: the minutes say a copy of Public Services Director James Baker's slides ("Kalamazoo Residual Biosolids Sustainable Alternatives: The Future of Solids Handling at KWRP") was filed with the papers for this meeting. The agenda packet is only the agenda, and the slides are not posted on CivicClerk (checked 2026-11-28).
+  Staff record issue: the minutes put the F1 presentation under the margin heading "Presentation re: the 2025 Consolidated Plan", but the agenda (F1) and the minutes text both say it was the biosolids update by Director Baker.
+  Commissioners Praedel and Hoffman were absent at the roll call and excused (motion by Vice Mayor Hess, seconded by Commissioner Decker, voice vote); Commissioner Praedel arrived at 5:03 p.m. (per minutes).
+  No public comment was offered.
+  The old captions have almost no punctuation, so the transcript keeps one timestamp per caption line.
+  A copy of these minutes is also in the July 21, 2025 Business Meeting packet (pages 56-57).
+
+Related meeting: 2025-03-17-business (7:00 PM, same day)
