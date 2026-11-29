@@ -3,3 +3,4 @@
 # No pages in this packet were typed in by hand.
 
 Scanned pages (the Riverview Drive construction agreement, pages 11-13; the three Richland Township easements, pages 45-50, 53-58 and 61-66; and the Burdick Crosstown purchase agreement, pages 69-72) were read by the software and are marked as such. On the easement sketches (pages 50, 58 and 66) the legal descriptions are readable, but the labels on the drawings came out garbled and were not retyped.
+G10-richland-easement-dart--02-public-utility-easement-form-richland-twp-parcel-5.txt, packet page 66: the software read "(T1N, R10W)" as "(TIN, R10W)"; corrected from the page image on 2026-11-28 while rechecking the audit flag.

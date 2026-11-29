@@ -29,7 +29,6 @@ Files in this folder:
 Notes:
   Staff record issue: item G8 in the minutes gives the date "September 31, 2026", which does not exist. It is kept as printed.
   Possible staff record issue: CivicClerk lists the agenda packet as published on the day of the meeting. This may be a re-upload date; the first posting date is not shown.
-  Possible staff record issue: item F1: the minutes say Compliance Specialist Julie Johnston gave the presentation, but on video the Mayor introduces Community Development Manager Sharilyn Parsons. The tables follow the minutes.
   Possible staff record issue: the minutes print consent item G6's document number as 2026-16-012, with three digits at the end where the others have two. agenda-items.csv uses 2026-16-12.
   Possible staff record issue: the minutes use both "Kalamazoo Metal Recycling" and "Kalamazoo Metal Recyclers". Both are kept as printed.
   Possible staff record issue: the F1 (PY 2026 Action Plan) slides were filed with the meeting papers (per minutes); no slide deck was found in the packet (it has only a two-page funding table) or on CivicClerk.
