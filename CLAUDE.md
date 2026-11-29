@@ -4,7 +4,7 @@ Read this before doing any work here. Add to it whenever you learn something new
 
 ## The goal
 
-A public archive of City of Kalamazoo City Commission meetings, going back to January 2020. Done so far: January to September 2026, and October 2025 back to July 2025 (backlog). `checklist.md` shows what is done and what is left.
+A public archive of City of Kalamazoo City Commission meetings, going back to January 2020. Done so far: January to September 2026, and October 2025 back to April 2025 (backlog). `checklist.md` shows what is done and what is left.
 
 ## How Kaleb wants to work
 
@@ -135,6 +135,7 @@ Things to look for:
 ## Open items
 
 - Sep 8, 2026 Business Meeting packet is over 100 MB. The download job saves it in two parts on raw-inputs (pages 1-268 and 269-536); it still needs processing.
+- Apr 7, 2025 CoW: the packet download came in two parts and part 2 (pages 25-48, the F2 Social Equity Cannabis Chamber report, about 98 MB) was deleted by the job as still too big. Pages 1-24 are processed; F2's text is missing. Its PDFs stay on raw-inputs (no done.txt). Fetching it in Chrome with a script from a CDN was blocked as unsafe on Nov 28; ask Kaleb how he wants to get it (for example, let the job split into more parts).
 - Oct 20, 2025 Business: the appraisal attached to H2 (packet pages 297-366) is the same as the Oct 6 G20 appraisal, but its photo captions, maps and zoning table were not typed in. Kaleb decided on Nov 28, 2026 to leave them as the software read them.
 - May 18, 2026: both sets of minutes were posted only as unsigned DRAFTs. Replace minutes.txt and the approval date when the approved version is posted. (The CoW had no packet because the whole meeting was a closed session.)
 - Minutes stamped DRAFT: process them and say so in the minutes.txt header, info.txt and meeting-list.csv notes. If a later meeting approved them, the approval date is that meeting's date and the posted DRAFT is a staff record issue; otherwise write "not yet (the posted minutes are a DRAFT)".
@@ -163,7 +164,8 @@ Things to look for:
 
 ## Next step (updated Nov 28, 2026)
 - July to September 2025 is done (11 meetings, plus the cancelled Jul 21 and Sep 2 Committees of the Whole).
-- Next backlog batch: April, May and June 2025, done the same way. Then keep going back about three months at a time toward Jan 2020.
+- April to June 2025 is done (13 meetings), except the missing pages 25-48 of the Apr 7 CoW packet (see Open items).
+- Next backlog batch: January to March 2025, including the Mar 31, 2025 Special Business Meeting (CivicClerk event 2509). The Apr 21, 2025 CoW says the Commission retreat was on Saturday, March 8, 2025; check whether it has its own records. Then keep going back about three months at a time toward Jan 2020.
 - The September 2026 meetings are not the focus right now; leave them until Kaleb asks.
 
 ## Learned in the Jul to Sep 2025 batch (Nov 28, 2026)
@@ -175,3 +177,15 @@ Things to look for:
 - The CivicClerk filter categoryName eq 'City Commission' also returns an Election Commission meeting (Aug 28, 2025). Skip it.
 - Some packets include the same scanned slides as another meeting (Discover Kalamazoo indoor sports slides: Jul 7 pages 86-106 and Aug 4 pages 53-73). Compare page images before typing them in again, and say in corrections.txt where the typed pages were copied from.
 - Committee of the Whole packets sometimes include the slides (Aug 4, Aug 18, Jul 7, 2025). Only log "Not posted" when the slides are really missing.
+
+## Learned in the Apr to Jun 2025 batch (Nov 28, 2026)
+- Clipboard copy in Chrome: put the two test textareas in the right sidebar (CSS left 950, top 300 and 450), click about (1100,350), ctrl+a, ctrl+c, click about (1100,500), ctrl+v, and wait a second between steps. Over the video player the clicks start the video instead. In the GitHub editor, wait about 4 seconds, check the page title, then click about (800,400) before ctrl+v.
+- Two-video meetings (Apr 7 CoW and Business, Jun 23 Special): name the transcripts by video order, transcript.txt for the main one plus transcript-part1.txt or transcript-part2.txt for the other; clean the second one with clean_transcript.py by hand. Edit info.txt by hand to list both videos and both transcripts, and say which video the table times use. Items on the other video get a blank time and a note with that video's link and times. Say when part of the meeting is on neither video.
+- Same attachments in several packets: Jun 16 CoW and Jun 23 Special; May 19 rezoning and Jun 2; Jun 2 Business proposals. Compare text or page images and copy typed pages with the page offset; say so in corrections.txt.
+- The posted minutes can differ from the copy the Commission approved (Jun 16 CoW and Jun 23: "Sharlae" posted, "Charlae" in the approval packet). Compare each posted set with the later packet copy (scripts/mincmp2.py style word diff) and log any difference.
+- April to June 2025 minutes are numbered from page 1 (like Jul 7 and Jul 21), so page numbering from 1 is normal for early 2025; the "possible" page-number rows for Jul 7 and Jul 21 may need another look.
+- update_roster.py once moved Drew Duncan (a 2025 public speaker, later a commissioner) back to 2025-05-19. Pass only staff and commissioners, and check the diff after each run.
+- A packet bookmark that points to pages that are not there (a missing download part) stops split_packet.py. Make a working copy without that bookmark (pypdf), split that, and say so in corrections.txt.
+- The Apr 7, 2025 Business packet (G14) holds the minutes of the Jan 27, Feb 3, Mar 3 and Mar 17, 2025 Business Meetings and the Mar 31, 2025 Special Business Meeting; the Jul 21, 2025 packet (G5) holds many early 2025 minutes. Use them in the Jan to Mar 2025 batch.
+- Handwritten sign-in sheets with private home addresses (Apr 21 Business H2, pages 505-506): headings typed in, names and addresses not typed in (a judgment call reported to Kaleb).
+
