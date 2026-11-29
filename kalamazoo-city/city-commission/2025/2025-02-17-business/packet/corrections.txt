@@ -1,0 +1,5 @@
+# Hand corrections to software-read pages in this packet
+# The G5 goals tables (packet pages 18-19) were read by the software from the text layer and were not retyped.
+# The pages below were typed in or re-read by hand from the page images.
+
+H02-city-center-nez--04-resolution-attachment-map.txt, packet page 46: NEZ parcel map, legend and main street names typed in (the software text was garbled).

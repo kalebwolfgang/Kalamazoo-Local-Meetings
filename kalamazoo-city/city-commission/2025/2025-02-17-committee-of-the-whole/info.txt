@@ -1,0 +1,38 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Committee of the Whole
+Date: 2025-02-17
+Scheduled start: 5:00 PM
+Called to order: 5:02 PM (per minutes)
+Adjourned: 6:15 PM (per minutes)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=tBej4wc-kRA
+Note: the meeting starts about 2 minutes and 49 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/1298/files/agenda/3601
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/1298/files/agenda/3602
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/1298/files/agenda/4024
+Minutes document number: CC-2025-07
+Minutes approved: 2025-07-21 (consent item G5 at the July 21, 2025 Business Meeting, per the July 21 minutes); the posted copy is still stamped DRAFT, with a blank approval date
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 559 blocks, each sentence timestamped (559 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (1 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (3 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (1 rows): outcome, vote, mover, video times, minutes page, packet pages
+  packet/         full agenda packet split into 1 agenda items and 1 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Staff record issue: the Commission approved these minutes on 2025-07-21 (consent item G5 at the July 21, 2025 Business Meeting, per the July 21 minutes), but the copy posted on CivicClerk is still stamped DRAFT with a blank approval date (checked 2026-11-28). It carries the City Clerk's signature.
+  All seven Commissioners were present.
+  On video the City Manager introduces the presenters with different job titles from the minutes (for example Jaime McCarthy as sustainable development coordinator and PJ Thuringer as economic development supervisor, 0:06:21). The minutes are followed.
+  Commissioner Praedel said he would ask to move item G1 (Westnedge Avenue engineering contract) from the consent agenda at the Business Meeting that evening (per minutes).
+  Public comment (per minutes): 1 speaker. Topic tags are AI-assigned.
+  The old captions have almost no punctuation, so the transcript keeps one timestamp per caption line. The video starts with about 2 and a half minutes of silence before the meeting is called to order.
+  A copy of these minutes is also in the July 21, 2025 Business Meeting packet (pages 40-41).
+
+Related meeting: 2025-02-17-business (7:00 PM, same day)
