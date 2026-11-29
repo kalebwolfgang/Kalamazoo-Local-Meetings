@@ -1,0 +1,38 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Committee of the Whole
+Date: 2025-06-02
+Scheduled start: 5:00 PM
+Called to order: 5:02 PM (per minutes)
+Adjourned: 6:24 PM (per minutes)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=EjAT7snUeK8
+Note: the meeting starts about 1 minute and 59 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/1290/files/agenda/3946
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/1290/files/agenda/3947
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/1290/files/agenda/4029
+Minutes document number: CC-2025-23
+Minutes approved: 2025-07-07 (consent item G8 at the July 7, 2025 Business Meeting, per the July 7 minutes); the posted copy is still stamped DRAFT, with a blank approval date
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 154 blocks, each sentence timestamped (504 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (scanned original, checked by hand)
+  public-comment.csv  one row per public comment speaker (3 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (9 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (2 rows): outcome, vote, mover, video times, minutes page, packet pages
+  packet/         full agenda packet split into 1 agenda items and 1 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Staff record issue: the Commission approved these minutes on 2025-07-07 (consent item G8 at the July 7, 2025 Business Meeting, per the July 7 minutes), but the copy posted on CivicClerk is still stamped DRAFT with a blank approval date (checked 2026-11-28). It carries the City Clerk's signature.
+  Staff record issue: the minutes say a copy of the Transformational Brownfield Project slides (F2) was filed with the papers for this meeting. They are not in the agenda packet or posted on CivicClerk (checked 2026-11-28). The packet has only the parking slides (F1).
+  Possible staff record issue: the minutes say Mattie Jordan-Woods filed a document (document 2025-23-01; on video she says she printed copies of the Northside Cultural Business District priorities). No copy is posted on CivicClerk (checked 2026-11-28). The record does not show whether it was meant to be posted.
+  Commissioner Decker was absent and excused (motion by Commissioner Hoffman, seconded by Vice Mayor Hess, voice vote) (per minutes).
+  Public comment (per minutes): 3 speakers. Nate Ross does not say a name on video.
+  The video begins with about two minutes of informal talk among commissioners before the meeting is called to order.
+  A copy of these minutes is also in the July 7, 2025 Business Meeting packet (pages 39-40).
+
+Related meeting: 2025-06-02-business (7:00 PM, same day)
