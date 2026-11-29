@@ -1,0 +1,12 @@
+Pages whose text was typed in or fixed by hand, checked against the page images:
+
+page 31 (G12, DEGA resolution, page 2): the text layer held only the typed-in board member names; the whole page was typed in by hand, including the e-signature stamps.
+page 40 (G13, Consumers Energy drawing, sheet 1): map or drawing page printed sideways; title, street names and main labels typed in by hand. Small labels and pole numbers are not typed in.
+page 45 (G13, Consumers Energy drawing, sheet 2): same as page 40.
+page 54 (G14, maintenance agreement signature page): typed in by hand; handwritten dates shown in brackets; the notary's name is a signature and is not typed in.
+page 57 (G14, Exhibit B drawing, Westnedge to Cooley): drawing labels, seal and title block typed in by hand; the printed legal description is not typed again (its distances and area match the typed description on page 55).
+page 58 (G14, Exhibit drawing, Cooley to Park): same as page 57 (matches page 56).
+page 65 (G15, signature page): the text layer held only the City Manager's name and title; the page was typed in by hand.
+page 67 (G15, sample envelope): picture page; layout described from the page image.
+
+Other scanned pages (G12 page 30, G13 pages 36, 39, 41, 44, G14 pages 48-53, 55-56, G15 pages 61-64, 66, 68-74) were read by software and checked against the page images; they read correctly apart from small character errors (for example "l." for "1." and "SLVWA" for "SLWA"). Pages 68-74 are sample marketing mailers with placeholder text (<<City of City>> and filler "lorem ipsum"-style text), read as printed.

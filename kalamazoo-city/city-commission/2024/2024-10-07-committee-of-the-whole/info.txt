@@ -1,0 +1,35 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Committee of the Whole
+Date: 2024-10-07
+Scheduled start: 5:00 PM
+Called to order: not recorded (minutes not posted yet)
+Adjourned: not recorded (minutes not posted yet)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=rM4Q9KdEip8
+Note: the meeting starts about 2 minutes and 46 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/1023/files/agenda/3210
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/1023/files/agenda/3211
+Minutes: none posted on CivicClerk (checked 2026-11-29). Add them if they are posted.
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 643 blocks, each sentence timestamped (645 timestamps)
+  agenda.txt      full agenda text
+  public-comment.csv  one row per public comment speaker (0 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (0 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (2 rows): outcome, vote, mover, video times, minutes page, packet pages
+  packet/         full agenda packet split into 1 agenda items and 3 attachments; see packet/index.csv
+
+Notes:
+  Staff record issue: no minutes are posted on CivicClerk (checked 2026-11-29), and none of the 113 City Commission agendas for meetings from October 7, 2024 through November 23, 2026 has an item to approve them.
+  Staff record issue: the YouTube title says "October 7, 2024 Kalamazoo City Commission Regular Business Meeting", but this video is the Committee of the Whole (the Mayor calls the Committee of the Whole to order at 0:02:46). The Business Meeting is a separate video (yfaPKVP7ghM) with the same title.
+  No minutes have been posted, so attendance and everything else here come from the video and the agenda.
+  At roll call Commissioner Cooney did not answer. The Mayor began to ask for a motion to excuse him, then dropped it (0:03:17). Commissioner Cooney asks questions at 0:43:39, so he arrived during the meeting; the captions do not show when.
+  No one spoke at public comment (the Mayor says "seeing no one" at 0:03:56).
+  F1: the packet holds the final Economic Development Strategy (October 2024) and its two appendices. The Commission approved the strategy at the Business Meeting the same evening.
+  F2: the Foundation for Excellence presentation has no attachment in the packet.
+  The captions have almost no punctuation, so each caption line has its own timestamp.
+
+Related meeting: 2024-10-07-business (7:00 PM, same day)
