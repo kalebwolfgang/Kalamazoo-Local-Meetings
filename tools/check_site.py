@@ -8,7 +8,7 @@ Exits with status 1 if there are any PROBLEM lines.
 """
 import csv, glob, os, re, collections, difflib, sys
 os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-EM = "—"
+EM = chr(0x2014)  # the em dash character
 problems, notes = [], []
 def bad(m): problems.append(m)
 def note(m): notes.append(m)
