@@ -1,0 +1,32 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Committee of the Whole
+Date: 2024-10-21
+Scheduled start: 5:00 PM
+Called to order: not recorded (minutes not posted yet)
+Adjourned: not recorded (minutes not posted yet)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=2URNk97ueFI
+Note: the meeting starts about 4 minutes and 1 second into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/1035/files/agenda/3277
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/1035/files/agenda/3278 (same as the agenda, no attachments; not stored separately)
+Minutes: none posted on CivicClerk (checked 2026-11-29). Add them if they are posted.
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 429 blocks, each sentence timestamped (431 timestamps)
+  agenda.txt      full agenda text
+  public-comment.csv  one row per public comment speaker (1 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (3 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (1 rows): outcome, vote, mover, video times, minutes page, packet pages
+
+Notes:
+  Staff record issue: no minutes are posted on CivicClerk (checked 2026-11-29), and none of the 113 City Commission agendas for meetings from October 7, 2024 through November 23, 2026 has an item to approve them.
+  No minutes have been posted, so attendance, the public comment name and residency come from the video.
+  All seven commissioners answered the roll call (on video at 0:04:16).
+  One person spoke at public comment, about non-fiat currency such as Bitcoin and about voting in the November election. The Mayor had first said "seeing no one", then the speaker came forward, saying they had arrived late.
+  F1: no presentation materials for the HUD 5-Year Consolidated Plan update are in the packet; the packet is the agenda only, so there is no packet folder.
+  The captions have almost no punctuation, so each caption line has its own timestamp.
+
+Related meeting: 2024-10-21-business (7:00 PM, same day)
