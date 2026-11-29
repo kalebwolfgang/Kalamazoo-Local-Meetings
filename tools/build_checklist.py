@@ -70,12 +70,16 @@ for r in rows:
     status_count[status] += 1
     lines.append(f"| {r['date']} | {r['meeting']} | {status} | " + " | ".join(cells) + f" | {r['notes']} |")
 
+_months = sorted(r["date"][:7] for r in rows)
+_name = lambda ym: date(int(ym[:4]), int(ym[5:7]), 1).strftime("%B %Y")
+first_month, last_month = _name(_months[0]), _name(_months[-1])
+
 out = [
     "# Checklist",
     "",
     f"What has been collected and uploaded for each meeting, and what is still needed. Rebuilt by `tools/build_checklist.py` from `meeting-list.csv` and the meeting folders. Last rebuilt {date.today().isoformat()}.",
     "",
-    "Goal: every City of Kalamazoo City Commission meeting back to January 2020. So far the meeting list covers October 2025 to September 2026. Earlier years are added to `meeting-list.csv` as we get to them.",
+    f"Goal: every City of Kalamazoo City Commission meeting back to January 2020. So far the meeting list covers {first_month} to {last_month}. Earlier years are added to `meeting-list.csv` as we get to them.",
     "",
     "## Summary",
     "",

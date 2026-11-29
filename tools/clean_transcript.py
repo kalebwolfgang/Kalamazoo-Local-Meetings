@@ -108,7 +108,9 @@ if buf:
 # Older YouTube captions (early 2025 and before) have no punctuation, so the loop above
 # makes a few huge "sentences" with one timestamp each. In that case keep each caption
 # line as its own unit, so every caption line keeps its own timestamp.
-punct = sum(1 for _, x in segments if re.search(r"[.?!]", x))
+# A "." followed by a digit is a decimal point ($23.5), not the end of a sentence, so it
+# does not count (added Nov 29, 2026, after the Dec 9, 2024 budget session).
+punct = sum(1 for _, x in segments if re.search(r"[.?!](?!\d)", x))
 if segments and punct / len(segments) < 0.05:
     sentences = [(t, x, t) for t, x in segments if x.strip()]
 
