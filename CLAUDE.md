@@ -4,7 +4,7 @@ Read this before doing any work here. Add to it whenever you learn something new
 
 ## The goal
 
-A public archive of City of Kalamazoo City Commission meetings, going back to January 2020. Done so far: January to September 2026, and October 2025 back to April 2025 (backlog). `checklist.md` shows what is done and what is left.
+A public archive of City of Kalamazoo City Commission meetings, going back to January 2020. Done so far: January to September 2026, and October 2025 back to January 2025 (backlog), so all of 2025 is done. `checklist.md` shows what is done and what is left.
 
 ## How Kaleb wants to work
 
@@ -171,8 +171,18 @@ Things to look for:
 ## Next step (updated Nov 28, 2026)
 - July to September 2025 is done (11 meetings, plus the cancelled Jul 21 and Sep 2 Committees of the Whole).
 - April to June 2025 is done (13 meetings).
-- Next backlog batch: January to March 2025, including the Mar 31, 2025 Special Business Meeting (CivicClerk event 2509). The Apr 21, 2025 CoW says the Commission retreat was on Saturday, March 8, 2025; check whether it has its own records. Then keep going back about three months at a time toward Jan 2020.
+- January to March 2025 is done (14 meetings, including the Mar 8 retreat with no video and the Mar 31 Special Business Meeting). All of 2025 is now done.
+- Next backlog batch: October to December 2024. 2024 folders go in `kalamazoo-city/city-commission/2024/`. Then keep going back about three months at a time toward Jan 2020. For approval dates: the Mar 3, 2025 consent item G13 approved the Dec 16, 2024 Business minutes (a copy is in that packet, pages 111-118); check the Jan 6, Jan 27 and Feb 2025 agendas for the other late-2024 approvals.
 - The September 2026 meetings are not the focus right now; leave them until Kaleb asks.
+
+## Learned in the Jan to Mar 2025 batch (Nov 28, 2026)
+- Captions on early 2025 videos have almost no punctuation. `clean_transcript.py` now falls back to one timestamp per caption line when fewer than 5% of lines have punctuation. Say so in info.txt.
+- The download job's push can clash with transcript commits made at the same time ("cannot lock ref"). Rerun it with `gh run rerun ID -R kalebwolfgang/Kalamazoo-Local-Meetings`.
+- Some YouTube entries are not meetings: a "standby for test stream" video (Mar 31, 2025) and a 3-minute video titled "January 6, 2024 Committee of the Whole" that holds the start of the Nov 12, 2024 Business Meeting. Check the content before using a video, and note unused ones in info.txt.
+- YouTube titles for Jan 6, 2025 say 2024. Logged as "Video title mistake" in audit.csv (a new category; ask Kaleb if he wants it kept).
+- A meeting with no video (Mar 8, 2025 retreat): no transcript.txt, info.txt says "Video: none found ...", and `check_site.py` accepts that. `finish_tables.py` needs a transcript, so run it with a temporary empty one and delete it after.
+- Early 2025 minutes: the Jan 6, 2025 minutes are the only final (non-DRAFT) copies in this batch; they are numbered on from the CoW (Business starts at page 5). Several sets have "FEBUARY" in alternate page headers.
+- Minutes with first names only ("Angela", "Tina", "Jesse", "Ian"): keep them as the minutes give them; note what the captions say, marked not confirmed.
 
 ## Learned in the Jul to Sep 2025 batch (Nov 28, 2026)
 - Clipboard: putting the transcript in a textarea and calling focus()/select() from JavaScript did NOT copy (the paste held an old link). What works: make the textarea at CSS left 100, top 100 (300x100) plus a second empty test textarea at top 250; click the first one with the mouse (screenshot coordinates about 230,130), press ctrl+a, ctrl+c, click the test box (about 230,270), press ctrl+v, and check in JavaScript that the test box value equals the transcript before going to GitHub. Pause the video first; a click on the video starts it.
