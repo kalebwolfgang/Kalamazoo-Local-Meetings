@@ -1,0 +1,35 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Committee of the Whole
+Date: 2025-01-27
+Scheduled start: 5:00 PM
+Called to order: 5:03 PM (per minutes)
+Adjourned: 5:51 PM (per minutes)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=gjdcEdYI7EY
+Note: the meeting starts about 2 minutes and 6 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/1261/files/agenda/3541
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/1261/files/agenda/3542 (same as the agenda, no attachments; not stored separately)
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/1261/files/agenda/4022
+Minutes document number: CC-2025-03
+Minutes approved: 2025-07-21 (consent item G5 at the July 21, 2025 Business Meeting, per the July 21 minutes); the posted copy is still stamped DRAFT, with a blank approval date
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 371 blocks, each sentence timestamped (372 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (0 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (0 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (1 rows): outcome, vote, mover, video times, minutes page, packet pages
+
+Notes:
+  Staff record issue: the Commission approved these minutes on 2025-07-21 (consent item G5 at the July 21, 2025 Business Meeting, per the July 21 minutes), but the copy posted on CivicClerk is still stamped DRAFT with a blank approval date (checked 2026-11-28). It carries the City Clerk's signature.
+  Staff record issue: the minutes say a copy of the Discover! Kalamazoo slides was filed with the papers for this meeting. The agenda packet is only the agenda, and the slides are not posted on CivicClerk (checked 2026-11-28).
+  Commissioners Hoffman and Wilson were absent and excused (motion by Commissioner Praedel, seconded by Commissioner Decker, voice vote).
+  No public comment was offered.
+  The old captions have almost no punctuation, so the transcript keeps one timestamp per caption line. The video starts with about 2 minutes of room sound before the meeting is called to order.
+  A copy of these minutes is also in the July 21, 2025 Business Meeting packet (pages 36-37).
+
+Related meeting: 2025-01-27-business (7:00 PM, same day)

@@ -1,0 +1,40 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Business Meeting
+Date: 2025-01-27
+Scheduled start: 7:00 PM
+Called to order: 7:01 PM (per minutes)
+Adjourned: 8:27 PM (per minutes)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=jTBZ1Gg0Ifk
+Note: the meeting starts about 2 minutes and 16 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/1260/files/agenda/3545
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/1260/files/agenda/3547
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/1260/files/agenda/3805
+Minutes document number: CC-2025-04
+Minutes approved: 2025-04-07 (consent item G14 at the April 7, 2025 Business Meeting, per the April 7 minutes); the posted copy is still the unsigned DRAFT, with a blank approval date
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 614 blocks, each sentence timestamped (630 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (6 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (12 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (19 rows): outcome, vote, mover, video times, minutes page, packet pages
+  packet/         full agenda packet split into 16 agenda items and 25 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Staff record issue: the Commission approved these minutes on 2025-04-07 (consent item G14 at the April 7, 2025 Business Meeting, per the April 7 minutes), but the copy posted on CivicClerk is still the unsigned DRAFT with a blank approval date (checked 2026-11-28).
+  Staff record issue: the minutes say a transcript of the remarks made at the Social Justice Youth Awards was filed with the papers for this meeting. It is not in the packet or posted on CivicClerk (checked 2026-11-28).
+  Staff record issue: the minutes contain a typo in Tobi Hannah-Davies' entry: "interact with the unhoused and the see the situation firsthand" (minutes page 2).
+  Possible staff record issue: the minutes say Jennifer Hudson-Prinkert's flyer was filed with the papers (document 2025-04-02); no copy was found on CivicClerk. The record does not show whether it was meant to be posted.
+  Commissioners Hoffman and Wilson were absent and excused (motion by Vice Mayor Hess, seconded by Commissioner Cooney, voice vote). The consent vote was 5-0 with 2 absent.
+  The F1 public hearing on the City Center Neighborhood Enterprise Zone was held with no action; the Commission adopted the NEZ on February 17, 2025.
+  Public comment (per minutes): 6 speakers. These minutes spell two names differently from other meetings: "Shona Espinosa" (most minutes say "Espinoza") and "Jeremy Hernandez-Hermann" (the February 3 and 17, 2025 minutes say "Jeremy Herman" and "Jerry Herman"). Topic tags are AI-assigned.
+  The old captions have almost no punctuation, so the transcript keeps one timestamp per caption line.
+  A copy of these minutes is also in the April 7, 2025 Business Meeting packet (pages 103-108).
+
+Related meeting: 2025-01-27-committee-of-the-whole (5:00 PM, same day)
