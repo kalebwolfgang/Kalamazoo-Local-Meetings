@@ -1,0 +1,37 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Committee of the Whole
+Date: 2025-03-03
+Scheduled start: 5:00 PM
+Called to order: 5:01 PM (per minutes)
+Adjourned: 6:00 PM (per minutes)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=fAvHm8Liyxg
+Note: the meeting starts about 2 minutes into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/1287/files/agenda/3673
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/1287/files/agenda/3674
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/1287/files/agenda/4025
+Minutes document number: CC-2025-09
+Minutes approved: 2025-07-21 (consent item G5 at the July 21, 2025 Business Meeting, per the July 21 minutes); the posted copy is still stamped DRAFT, with a blank approval date
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 446 blocks, each sentence timestamped (446 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (1 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (2 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (1 rows): outcome, vote, mover, video times, minutes page, packet pages
+  packet/         full agenda packet split into 1 agenda items and 1 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Staff record issue: the Commission approved these minutes on 2025-07-21 (consent item G5 at the July 21, 2025 Business Meeting, per the July 21 minutes), but the copy posted on CivicClerk is still stamped DRAFT with a blank approval date (checked 2026-11-28). It carries the City Clerk's signature.
+  Possible staff record issue: the Streets for All slides in the agenda packet have a cover page dated "October 17, 2024" (packet page 2), while the minutes name the presentation "Streets for All: City of Kalamazoo, March 3, 2025". The record does not show whether the packet holds an earlier version of the slides.
+  Commissioner Decker was absent and excused (motion by Commissioner Hoffman, seconded by Commissioner Cooney, voice vote).
+  Public comment (per minutes): 1 speaker, listed as "An anonymous speaker". Topic tags are AI-assigned.
+  The old captions have almost no punctuation, so the transcript keeps one timestamp per caption line. The video starts with about 2 minutes of silence before the meeting is called to order.
+  A copy of these minutes is also in the July 21, 2025 Business Meeting packet (pages 48-49).
+
+Related meeting: 2025-03-03-business (7:00 PM, same day)
