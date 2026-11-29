@@ -6,7 +6,7 @@ Goal: every City of Kalamazoo City Commission meeting back to January 2020. So f
 
 ## Summary
 
-- Done: 48
+- Done: 49
 - Done, waiting on minutes: 6
 - Not started: 4
 - Cancelled: 4
@@ -28,6 +28,7 @@ Goal: every City of Kalamazoo City Commission meeting back to January 2020. So f
 
 | Date | Meeting | Status | Transcript | Agenda | Packet | Minutes | Public comment | Agenda items | Notes |
 |---|---|---|---|---|---|---|---|---|---|
+| 2025-06-23 | Special Business Meeting | Done | yes | yes | yes | yes | yes | yes | City Manager search firm chosen (Raftelis). Streamed as two videos; the first is tZaW90TaurU. Minutes approved 2025-07-07 but posted only as an unsigned DRAFT, and the posted copy differs from the approved packet copy by one name (checked 2026-11-28). See info.txt and audit.csv for staff record issues. |
 | 2025-07-07 | Committee of the Whole | Done | yes | yes | yes | yes | yes | yes | Minutes approved 2025-07-21 but the posted copy is still stamped DRAFT, with a blank approval date (checked 2026-11-28). See info.txt and audit.csv for staff record issues. |
 | 2025-07-07 | Business Meeting | Done | yes | yes | yes | yes | yes | yes | Minutes approved 2025-07-21 (with a correction) but posted only as an unsigned DRAFT (checked 2026-11-28). See info.txt and audit.csv for staff record issues. |
 | 2025-07-21 | Committee of the Whole | Cancelled | n/a | n/a | n/a | n/a | n/a | n/a | Cancelled (per CivicClerk) |
