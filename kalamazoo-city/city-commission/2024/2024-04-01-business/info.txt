@@ -1,0 +1,41 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Business Meeting
+Date: 2024-04-01
+Scheduled start: 7:00 PM
+Called to order: 7:02 PM (per minutes)
+Adjourned: 9:26 PM (per minutes)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=tXbQdZyX-wQ
+Note: the meeting starts about 1 minute and 58 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/903/files/agenda/2758
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/903/files/agenda/2759
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/903/files/agenda/3875
+Minutes document number: none (action minutes)
+Minutes approved: not approved (no approval item found on any City Commission agenda through November 23, 2026)
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 1076 blocks, each sentence timestamped (1087 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (scanned original, checked by hand)
+  public-comment.csv  one row per public comment speaker (16 rows): 15 in general public comment, 1 in agenda item H4 (Michigan Avenue two-way conversion design contract)
+  public-comment-topics.csv  one row per topic each speaker mentioned (41 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (20 rows): outcome, vote, mover, video times, minutes page, packet pages
+  packet/         full agenda packet split into 16 agenda items and 34 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Staff record issue: the only minutes posted are "Action Minutes" (a summary of the actions taken, signed by Deputy City Clerk Shelby Moss, with no document number, no approval date and no record of public comment), published on CivicClerk on 2025-05-05 (the scan is dated May 5, 2025). None of the 134 City Commission agendas for meetings from April 15, 2024 through November 23, 2026 has an item to approve minutes for this meeting (checked 2026-11-30).
+  Staff record issue: N1: the minutes list Commissioner Hoffman, who was absent (minutes page 1), among the AYES on the closed session vote and leave out Commissioner Decker (minutes page 4, page image). On video all six commissioners present, including Commissioner Decker, vote yes: https://www.youtube.com/watch?v=tXbQdZyX-wQ&t=8771s (2:26:11).
+  Possible staff record issue: G11: the agenda, the minutes and the agenda report's recommendation give the plaintiff as "Biance Wilson", but the subject line of the same agenda report says "Bianca Wilson" (packet page 110, page image). Only possible: the record does not show which spelling is right.
+  Possible staff record issue: CivicClerk lists the agenda and the agenda packet as published on 2024-04-01, the day of the meeting. This may be a re-upload date; the first posting date is not shown.
+  Commissioner Hoffman was absent and excused (motion by Commissioner Praedel, seconded by Commissioner Decker, voice vote), so votes are 6-0 (per minutes).
+  Public comment: the action minutes do not record public comment, so names and residency come from the video. 15 people spoke in general public comment (2 of them unnamed on video) and 1 on H4 (Dean, probably the same person as the 15th general speaker; not confirmed). 12 of the 15 general speakers were tagged Streets and Traffic Safety, 11 of them speaking about the Michigan Avenue redesign or two-way conversion (H4). Topic tags are AI-assigned.
+  G5 (purchase of 232 and 310 Balch Street) was moved to the regular agenda at a citizen's request (per minutes) and approved 6-0 after H4. G12 (W Water Street vacation) was postponed to April 15, 2024 as part of the consent vote. Commissioner Wilson abstained on G11 and G12.
+  H4 (Michigan Avenue two-way conversion design contract with Wightman) passed 5-1, Commissioner Cooney voting no.
+  N1: the Commission went into closed session at 9:26 p.m. and did not return to open session; the meeting adjourned at 9:26 p.m. (per minutes).
+  The captions have almost no punctuation, so each caption line has its own timestamp.
+
+Related meeting: 2024-04-01-committee-of-the-whole (5:00 PM, same day)

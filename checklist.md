@@ -2,17 +2,18 @@
 
 What has been collected and uploaded for each meeting, and what is still needed. Rebuilt by `tools/build_checklist.py` from `meeting-list.csv` and the meeting folders. Last rebuilt 2026-11-30.
 
-Goal: every City of Kalamazoo City Commission meeting back to January 2020. So far the meeting list covers July 2024 to September 2026. Earlier years are added to `meeting-list.csv` as we get to them.
+Goal: every City of Kalamazoo City Commission meeting back to January 2020. So far the meeting list covers April 2024 to September 2026. Earlier years are added to `meeting-list.csv` as we get to them.
 
 ## Summary
 
-- Done: 88
-- Done, waiting on minutes: 17
+- Done: 89
+- Done, waiting on minutes: 18
 - Not started: 4
 - Cancelled: 5
 
 ## Still needed
 
+- 2024-04-01 Committee of the Whole: add minutes once the city posts them
 - 2024-07-01 Committee of the Whole: add minutes once the city posts them
 - 2024-07-15 Committee of the Whole: add minutes once the city posts them
 - 2024-08-19 Committee of the Whole: add minutes once the city posts them
@@ -39,6 +40,8 @@ Goal: every City of Kalamazoo City Commission meeting back to January 2020. So f
 
 | Date | Meeting | Status | Transcript | Agenda | Packet | Minutes | Public comment | Agenda items | Notes |
 |---|---|---|---|---|---|---|---|---|---|
+| 2024-04-01 | Committee of the Whole | Done, waiting on minutes | yes | yes | same as agenda | not posted yet | yes | yes | Follow up on the February 17, 2024 retreat (budget strategies) and the City Commission Initiative Fund. No minutes posted. See info.txt and audit.csv for staff record issues. |
+| 2024-04-01 | Business Meeting | Done | yes | yes | yes | yes | yes | yes | 16 public comment rows (15 general, 1 on H4); 12 of the 15 general speakers were tagged Streets and Traffic Safety (AI-assigned). Michigan Avenue two-way conversion design contract approved 5-1; GPI wastewater items approved. Only action minutes posted (2025-05-05), never approved (checked 2026-11-30). See info.txt and audit.csv for staff record issues. |
 | 2024-07-01 | Committee of the Whole | Done, waiting on minutes | yes | yes | same as agenda | not posted yet | yes | yes | Flood mitigation projects update by Public Services Director Baker. No minutes posted. See info.txt and audit.csv for staff record issues. |
 | 2024-07-01 | Business Meeting | Done | yes | yes | yes | yes | yes | yes | 11 public comment rows (10 general, 1 on H4). Floodplain and downtown parking ordinances offered for first reading; $306,763.76 settlement approved after a closed session. Only DRAFT minutes posted, never approved (checked 2026-11-30). See info.txt and audit.csv for staff record issues. |
 | 2024-07-15 | Committee of the Whole | Done, waiting on minutes | yes | yes | yes | not posted yet | yes | yes | Economic Development Strategy draft framework (Camoin Associates). Sidewalk snow clearing update moved to August 12. No minutes posted. See info.txt and audit.csv for staff record issues. |
