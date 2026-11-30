@@ -1,0 +1,6 @@
+Pages whose text was typed in or fixed by hand, checked against the page images (2026-11-30):
+
+pages 27 and 29 (G4, Brownfield Plan figure dividers): the software found no text, so the titles were typed in by hand from the page images. Note that these dividers say "Figure 1 Site Plan" and "Figure 2 Location Map", but the figures after them are Figure 1 Location Map (page 28) and Figure 2 Site Plan (page 30); see info.txt.
+The other pages have a usable text layer. Pages 31, 33, 35 and 37 (G4 Brownfield Plan) are divider pages with only a title. Page 19 is the plan cover.
+
+Map summaries (added 2026-11-30): pages 28 and 30 (G4, Brownfield Plan figures) have a "Summary:" line written by hand from the page image, saying what the map is and what it shows.

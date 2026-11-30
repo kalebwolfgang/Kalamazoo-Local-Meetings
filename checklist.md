@@ -6,7 +6,7 @@ Goal: every City of Kalamazoo City Commission meeting back to January 2020. So f
 
 ## Summary
 
-- Done: 93
+- Done: 95
 - Done, waiting on minutes: 21
 - Not started: 4
 - Cancelled: 5
@@ -52,6 +52,8 @@ Goal: every City of Kalamazoo City Commission meeting back to January 2020. So f
 | 2024-05-20 | Business Meeting | Done | yes | yes | yes | yes | yes | yes | 8 public comment rows (7 general, 1 on G2); 6 of the 7 general speakers tagged Housing (AI-assigned). Proclamation supporting local autonomy for rent control; FY2025 DWSRF project plan adopted; WMU downtown study approved. Only action minutes posted (2025-03-27), never approved (checked 2026-11-30). See info.txt and audit.csv for staff record issues. |
 | 2024-06-03 | Committee of the Whole | Done, waiting on minutes | yes | yes | same as agenda | not posted yet | yes | yes | 2 public comment rows from the video. Kalamazoo Foundation for Excellence endowment presentation. No minutes posted. See info.txt and audit.csv for staff record issues. |
 | 2024-06-03 | Business Meeting | Done | yes | yes | yes | yes | yes | yes | 13 public comment rows (10 general, 3 on G8). $12.3 million Reconnecting Communities grant accepted; Peake Road and Circle Street play street decertified; parking ordinance (H3) removed; $300,000 offer of judgement after closed session. Only action minutes posted (2024-06-06), never approved (checked 2026-11-30). See info.txt and audit.csv for staff record issues. |
+| 2024-06-17 | Committee of the Whole | Done | yes | yes | same as agenda | yes | yes | yes | No public comment. Portage Road corridor (Residence Inn at 5135 and 5147 Portage Road) Brownfield and incentives presentation. Minutes approved 2024-07-15 but posted only as a DRAFT. See info.txt and audit.csv for staff record issues. |
+| 2024-06-17 | Business Meeting | Done | yes | yes | yes | yes | yes | yes | 5 public comment rows. Freedom Summer 1964, House Bill 5430 and Kalamazoo Central track proclamations; Portage Road Brownfield plan, River's Edge PILOT and loan, and crisis response grant approved on consent. Minutes approved 2024-07-15 but posted only as a DRAFT that differs from the approved copy. See info.txt and audit.csv for staff record issues. |
 | 2024-07-01 | Committee of the Whole | Done, waiting on minutes | yes | yes | same as agenda | not posted yet | yes | yes | Flood mitigation projects update by Public Services Director Baker. No minutes posted. See info.txt and audit.csv for staff record issues. |
 | 2024-07-01 | Business Meeting | Done | yes | yes | yes | yes | yes | yes | 11 public comment rows (10 general, 1 on H4). Floodplain and downtown parking ordinances offered for first reading; $306,763.76 settlement approved after a closed session. Only DRAFT minutes posted, never approved (checked 2026-11-30). See info.txt and audit.csv for staff record issues. |
 | 2024-07-15 | Committee of the Whole | Done, waiting on minutes | yes | yes | yes | not posted yet | yes | yes | Economic Development Strategy draft framework (Camoin Associates). Sidewalk snow clearing update moved to August 12. No minutes posted. See info.txt and audit.csv for staff record issues. |

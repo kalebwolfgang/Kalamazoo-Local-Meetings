@@ -1,0 +1,40 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Business Meeting
+Date: 2024-06-17
+Scheduled start: 7:00 PM
+Called to order: 7:00 PM (per minutes)
+Adjourned: 8:12 PM (per minutes)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=Y_UWVM83JlM
+Note: the meeting starts about 1 minute and 50 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/917/files/agenda/2945
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/917/files/agenda/2946
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/917/files/agenda/2979
+Minutes document number: CC-2024-25
+Minutes approved: 2024-07-15 (consent item G9 at the July 15, 2024 Business Meeting, per its action minutes; the posted copy is still a DRAFT)
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 502 blocks, each sentence timestamped (507 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (5 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (11 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (14 rows): outcome, vote, mover, video times, minutes page, packet pages
+  packet/         full agenda packet split into 8 agenda items and 20 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Staff record issue: the Commission approved these minutes on July 15, 2024 (consent item G9, per the July 15, 2024 action minutes), but the copy posted on CivicClerk is still stamped DRAFT with a blank approval date (checked 2026-11-30). It carries the City Clerk's signature.
+  Staff record issue: the posted minutes (published 2024-07-01) differ from the copy the Commission approved (July 15, 2024 agenda packet, pages 224-227, page images checked). The approved copy adds that pictures provided by Tina McClinton were filed with the papers (document 2024-25-05), so its later document numbers are one higher (consent items 2024-25-06 to 2024-25-12, H1 2024-25-13); it also changes some wording (for example Mr. Elias "suggested the City take enforcement action" instead of "questioned whether the City could take"). The posted copy and its numbers are used in this folder.
+  Staff record issue: in the G4 Brownfield Plan (prepared by Fishbeck for the Brownfield Redevelopment Authority), the divider pages say "Figure 1 Site Plan" (packet page 27) and "Figure 2 Location Map" (page 29), but Figure 1 is the Location Map (page 28) and Figure 2 the Site Plan (page 30), as the plan's list of figures says (page 21).
+  Possible staff record issue: H1 (HUD Action Plan amendments): the minutes list Commissioner Praedel as voting yes, but on video Commissioner Praedel appears to step out of the vote because of an employer that receives CDBG funds (captions: "clerk I'm uping from this one because of uh my employer being a recipient of cdbg funds"), and no vote from Commissioner Praedel is heard: https://www.youtube.com/watch?v=Y_UWVM83JlM&t=3183s (0:53:03 to 0:53:19). The minutes' vote (6-0, 1 absent) is used until the clip is checked.
+  Possible staff record issue: Dale Hein's information (document 2024-25-04) and, per the approved copy of the minutes, Tina McClinton's pictures were filed with the papers for this meeting, but neither is posted on CivicClerk. This is only possible: "filed with the papers" may mean the Clerk's paper file, so it is not clear it was meant to be posted online.
+  Commissioner Decker was absent and excused (motion by Commissioner Wilson, seconded by Vice Mayor Hess, voice vote; per minutes and on video at 0:02:13, where Commissioner Praedel first moved and the Mayor then named Commissioner Wilson).
+  Public comment: 5 people spoke in general public comment, with names and residency from the minutes. No topic was tagged for more than one of the 5 speakers (topics included scooters, storm drains and flooding, the senior millage, small business grants for African immigrants, and Free Park Day). Topic tags are AI-assigned. Joshua Kibezi, who also gave the invocation, does not say a name during public comment on video.
+  G4 (Brownfield Plan for 5135 and 5147 Portage Road) was presented at the Committee of the Whole that afternoon.
+  The captions have almost no punctuation, so each caption line has its own timestamp.
+
+Related meeting: 2024-06-17-committee-of-the-whole (5:00 PM, same day)
