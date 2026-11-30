@@ -37,6 +37,8 @@ Do not pull a whole transcript into the chat. It is far too big. Copy it in the 
 4. Go to `https://github.com/kalebwolfgang/Kalamazoo-Local-Meetings/new/raw-inputs?filename=inputs/DATE-TYPE/transcript-paste.txt`, click in the editor, press `ctrl+v`, then commit. This JavaScript clicks both buttons (wait about 2 seconds after loading and after pasting first): find the button whose text starts with "Commit changes", click it, wait about 1 second, then click the `[role=dialog]` button whose text is exactly "Commit changes".
 5. Check the file size on the branch afterwards.
 
+**On Kaleb's Mac (Nov 30, 2026):** the same steps work with cmd instead of ctrl (cmd+a, cmd+c, cmd+v). The screen there is about 1456x824: the two test textareas at CSS left 950, top 300 and 450 are clicked at about (1100,350) and (1100,500), and the GitHub editor at about (800,400). Wait 1 second between each click and key press; without the waits the copy sometimes came up empty. Captions can be missing on a video (Aug 12, 2024 CoW): check `captionTracks` in the watch page HTML before copying.
+
 **Finding the IDs**
 - CivicClerk event list: open `https://kalamazoomi.portal.civicclerk.com/` in Chrome and fetch `https://kalamazoomi.api.civicclerk.com/v1/Events?$filter=startDateTime ge ... and startswith(eventName,'City Commission')&$orderby=startDateTime` with JavaScript. Follow `@odata.nextLink`. Each event's `publishedFiles` has the Agenda, Agenda Packet and Minutes file IDs.
 - PDF link: `https://kalamazoomi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=ID,plainText=false)`. Portal link for info.txt: `https://kalamazoomi.portal.civicclerk.com/event/EVENT/files/agenda/FILE`.

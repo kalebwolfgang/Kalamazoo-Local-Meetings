@@ -1,16 +1,16 @@
 type,official_name,title,first_seen,last_seen,fix_only_after,wrong_spellings,verified_from,notes
-member,David Anderson,Mayor,2024-10-07,2026-08-17,Mayor,,2026-01-05 minutes,Not the same person as Christina Anderson (staff)
+member,David Anderson,Mayor,2024-07-01,2026-08-17,Mayor,,2026-01-05 minutes,Not the same person as Christina Anderson (staff)
 member,Drew Duncan,Vice Mayor,2025-11-17,2026-08-17,Vice Mayor|Commissioner,Beckin,2026-01-05 minutes,"Vice Mayor from 2025-11-17. A different Drew Duncan, a city resident, spoke at public comment on 2025-11-17."
-member,Jeanne Hess,Commissioner,2024-10-07,2026-08-17,Vice Mayor|Commissioner,Hes|Hus|Hessa,2026-01-05 minutes,"""Commissioner H"" is left alone because it could be Hess or Hoffman Vice Mayor until 2025-11-17 (55th Commission)"
-member,Stephanie Hoffman,Commissioner,2024-10-07,2026-08-17,Commissioner,Huffman,2026-01-05 minutes,
-member,Chris Praedel,Commissioner,2024-10-07,2026-08-17,Commissioner,Pradle|Pradell|Prao|Pradoor|Prado|Ple|Bra|Po|Pedle|Prle|Fredo|Cradle|Pral|Poo|Prel|Pradal,2026-01-05 minutes,
+member,Jeanne Hess,Commissioner,2024-07-01,2026-08-17,Vice Mayor|Commissioner,Hes|Hus|Hessa,2026-01-05 minutes,"""Commissioner H"" is left alone because it could be Hess or Hoffman Vice Mayor until 2025-11-17 (55th Commission)"
+member,Stephanie Hoffman,Commissioner,2024-07-01,2026-08-17,Commissioner,Huffman,2026-01-05 minutes,
+member,Chris Praedel,Commissioner,2024-07-01,2026-08-17,Commissioner,Pradle|Pradell|Prao|Pradoor|Prado|Ple|Bra|Po|Pedle|Prle|Fredo|Cradle|Pral|Poo|Prel|Pradal,2026-01-05 minutes,
 member,Jacqueline Slaby,Commissioner,2025-11-17,2026-08-17,Commissioner,Sley|Slay|Slayby|Slaybe|Slayy|Sllayy|Slavy|Slavey|Slave|Sbe|Sy|Slabby|Slavyy|Slate,2026-01-05 minutes,
-member,Alonzo Wilson,Commissioner,2024-10-07,2026-08-17,Commissioner,,2026-01-05 minutes,
+member,Alonzo Wilson,Commissioner,2024-07-01,2026-08-17,Commissioner,,2026-01-05 minutes,
 staff,Malcolm Hankins,City Manager,2026-01-05,2026-08-17,Manager|City Manager|Mr.|Malcolm,Henkins|Hengins|Henens|Higgins|Hanken|Hen|Hanks,2026-01-05 minutes,Started as City Manager 2026-01-05
-staff,Aaron Leal,City Attorney,2024-10-07,2026-08-17,Attorney|City Attorney,Leo|Leel|Le,2026-01-05 minutes,
-staff,Scott Borling,City Clerk,2024-10-07,2026-08-17,Clerk|City Clerk,Bowling|Boling|Boring|Booring|Boing|Borley|Berling|Barley|Borland|Florane|Porley|Bing|Burling|Burley,2026-01-05 minutes,
+staff,Aaron Leal,City Attorney,2024-07-01,2026-08-17,Attorney|City Attorney,Leo|Leel|Le,2026-01-05 minutes,
+staff,Scott Borling,City Clerk,2024-07-01,2026-08-17,Clerk|City Clerk,Bowling|Boling|Boring|Booring|Boing|Borley|Berling|Barley|Borland|Florane|Porley|Bing|Burling|Burley,2026-01-05 minutes,
 staff,Steve Vicenzi,Chief Financial Officer,2025-05-19,2026-06-15,CFO|Steve,Vicencies|Vasensei|Vensei|Vencies,2026-01-05 minutes,Also Management Services Director
-staff,Christina Anderson,Deputy Director of Community Planning and Economic Development,2025-10-20,2026-02-16,Christina|Christine|Planner|Director,,2026-01-05 minutes,"Transcripts often say ""Christine"""
+staff,Christina Anderson,Deputy Director of Community Planning and Economic Development,2024-07-01,2026-02-16,Christina|Christine|Planner|Director,,2026-01-05 minutes,"Transcripts often say ""Christine"""
 staff,Charlie Bear,Assistant City Attorney,2026-01-05,2026-01-26,Attorney|Charlie|Charles,Bearer,2026-01-05 minutes,
 staff,Nolan Bergstrom,Community Planner,2026-01-05,2026-01-05,Nolan|Planner,Burkstrom,2026-01-05 minutes,
 staff,Dennis Randolph,Public Works Division Manager,2024-11-18,2026-03-02,Dennis,Randall,2026-01-05 minutes,
@@ -22,11 +22,11 @@ staff,Sarah Van Hyfte,Assistant City Attorney,2025-04-21,2026-02-16,Attorney|Sar
 staff,Jamie McCarthy,Development Manager,2024-12-02,2026-03-16,Manager|Jamie,,2026-02-16 minutes,
 staff,Justin Gish,Sustainability Planner,2025-04-07,2026-04-20,Planner|Justin,,2026-02-16 minutes,
 staff,Chris Broadbent,Solid Waste Coordinator,2026-02-16,2026-02-16,Coordinator|Chris,,2026-02-16 minutes,
-staff,James Baker,Public Services Director,2024-10-07,2026-07-20,Director|James,,2026-02-16 minutes,
+staff,James Baker,Public Services Director,2024-07-01,2026-07-20,Director|James,,2026-02-16 minutes,
 staff,Bobby Boyd,Economic Development Supervisor,2025-12-01,2026-07-20,Supervisor|Bobby,,2026-03-02 minutes,
 staff,Shelby Moss,Deputy City Clerk,2025-04-21,2026-07-06,Clerk|Deputy Clerk|Shelby,,2026-04-06 minutes,
 staff,Julie Johnston,Compliance Specialist,2024-10-21,2026-04-20,,,2026-04-20 minutes,
-staff,Laura Lam,Chief Operating Officer,2024-11-12,2026-04-20,,,2026-04-20 minutes,
+staff,Laura Lam,Chief Operating Officer,2024-07-01,2026-04-20,,,2026-04-20 minutes,
 staff,Antonio Mitchell,Community Planning and Economic Development Director,2024-10-21,2026-06-01,,,2026-05-18 minutes,
 staff,Kevin Ford,Shared Prosperity Coordinator,2026-05-18,2026-05-18,,,2026-05-18 minutes,
 guest,Jamauri Bogan,"CEO, Bogan Developments",2025-06-02,2026-05-18,,,2026-05-18 minutes,
@@ -38,9 +38,9 @@ staff,Rebekah Kik,Deputy City Manager,2025-04-21,2025-12-08,Manager|Deputy City 
 staff,David Marquardt,Deputy City Manager,2025-07-07,2025-12-08,Manager|Deputy City Manager|David,Marquart|Markhart|Markert,2025-12-08 minutes,
 guest,Laura Jones,"Assistant Director of Development and Supportive Services, Community Action",2025-12-01,2025-12-01,,,2025-12-01 minutes,Presented on water bill assistance
 guest,Tom Wheat,"Member, Utility Policy Committee",2025-12-01,2025-12-01,,,2025-12-01 minutes,
-member,Don Cooney,Commissioner,2024-10-07,2025-11-17,Commissioner,Cooley|Coony|Kuni|Cooni|Cony,2025-11-17 minutes,55th Commission; term ended 2025-11-17
-member,Qianna Decker,Commissioner,2024-10-07,2025-11-17,Commissioner,Deckard|Deer,2025-11-17 minutes,55th Commission; term ended 2025-11-17. Captions often say Kiana
-staff,Jim Ritsema,City Manager,2024-10-07,2025-11-17,Manager|City Manager,Ritzma|Risma|Ritsma|Rittsema|Ritma|RMA|Ritzman|Risa|Itma|Isma,2025-11-17 minutes,City Manager until 2025-11-17; full name James K. Ritsema
+member,Don Cooney,Commissioner,2024-07-01,2025-11-17,Commissioner,Cooley|Coony|Kuni|Cooni|Cony,2025-11-17 minutes,55th Commission; term ended 2025-11-17
+member,Qianna Decker,Commissioner,2024-07-01,2025-11-17,Commissioner,Deckard|Deer,2025-11-17 minutes,55th Commission; term ended 2025-11-17. Captions often say Kiana
+staff,Jim Ritsema,City Manager,2024-07-01,2025-11-17,Manager|City Manager,Ritzma|Risma|Ritsma|Rittsema|Ritma|RMA|Ritzman|Risa|Itma|Isma,2025-11-17 minutes,City Manager until 2025-11-17; full name James K. Ritsema
 guest,Patrese Griffin,"Executive Director, Kalamazoo County Continuum of Care",2025-11-17,2025-11-17,,,2025-11-17 minutes,
 guest,Pamela Wideman,Raftelis (City Manager search firm),2025-06-16,2025-10-15,,,2025-10-15 minutes,
 guest,Russell Kavalhuna,"President, Western Michigan University",2025-09-15,2025-09-15,President,Kavaluna|Cavaluna,2025-09-15 minutes,

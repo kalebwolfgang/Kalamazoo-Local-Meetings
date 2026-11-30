@@ -1,0 +1,41 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Business Meeting
+Date: 2024-07-01
+Scheduled start: 7:00 PM
+Called to order: 7:00 PM (per minutes)
+Adjourned: 10:05 PM (per minutes)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=YHMPhm3NmCQ
+Note: the meeting starts about 1 minute and 59 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/906/files/agenda/2975
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/906/files/agenda/2976
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/906/files/agenda/3038
+Minutes document number: CC-2024-27
+Minutes approved: not approved (no approval item found on any City Commission agenda through November 23, 2026); the posted copy is a DRAFT
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 955 blocks, each sentence timestamped (958 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (11 rows): 10 in general public comment, 1 in agenda item H4 (parking and traffic code ordinance)
+  public-comment-topics.csv  one row per topic each speaker mentioned (32 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (23 rows): outcome, vote, mover, video times, minutes page, packet pages
+  packet/         full agenda packet split into 19 agenda items and 39 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Staff record issue: the only minutes posted are a DRAFT (stamped DRAFT on every page, signed by the City Clerk, approval date blank), published on CivicClerk on 2024-07-23. None of the 123 City Commission agendas for meetings from July 15, 2024 through November 23, 2026 has an item to approve these minutes (checked 2026-11-30).
+  Staff record issue: the minutes call Chief Operating Officer Lam "Chief Operating Office Lam" in the Kelly Doyle paragraph (page 2, page image).
+  Possible staff record issue: G14: the agenda, the agenda report and the minutes give the address as 2203 South Burdick Street, but the developer agreement in the packet says 2230 South Burdick Street (packet page 59, page image). Only possible: the record does not show which number is right.
+  Possible staff record issue: G15: the agenda and the agenda report name the seller as "Douglas Alexander Nabors", but the purchase agreement in the packet names two sellers, Douglass Merrill Nabors and David Alexander Nabors (packet pages 95 and 97, page images). Only possible: the record does not show who holds title.
+  Possible staff record issue: three documents were filed with the papers for this meeting (per minutes) but are not in the packet or on CivicClerk: Angelique Camfield's campaign materials (2024-27-01), Scott Keeling's letter for Georgia-Pacific (2024-27-02) and the H4 parking presentation slides (2024-27-21). This is only possible: "filed with the papers" may mean the Clerk's paper file, so it is not clear they were meant to be posted online.
+  Commissioner Decker was absent and excused (motion by Commissioner Hoffman, seconded by Commissioner Praedel, voice vote), so votes are 6-0 (per minutes). There were no proclamations.
+  Public comment (per minutes): 10 speakers in general public comment and 1 on H4 (Jeff Messer, who also spoke in general public comment), so 10 different people. 3 of the 10 general speakers were tagged Public Health (public restrooms downtown) and 3 Homelessness. Topic tags are AI-assigned.
+  G15 (purchase of 731 and 737 Pioneer Street) was postponed to July 15, 2024 as part of the consent vote.
+  N1 and N1a: the Commission went into closed session at 8:48 p.m. and returned at 10:03 p.m., then approved a $306,763.76 settlement in Lakisha McMillon v City of Kalamazoo (per minutes). The video shows a standby screen during the closed session.
+  The captions have almost no punctuation, so each caption line has its own timestamp.
+
+Related meeting: 2024-07-01-committee-of-the-whole (5:00 PM, same day)

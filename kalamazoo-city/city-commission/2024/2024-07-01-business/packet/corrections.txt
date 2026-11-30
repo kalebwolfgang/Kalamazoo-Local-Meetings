@@ -1,0 +1,12 @@
+Pages whose text was typed in or fixed by hand, checked against the page images:
+
+page 40 (G13, Exhibit B legal description): scanned page; one software reading error fixed ("sd 1/4 11578.9ft" is "sd 1/4 li 578.9ft" on the page image).
+page 42 (G13, easement exhibit drawing, sheet 1 of 2): map or drawing page; title, street names, parcel labels, bearings, seal and title block typed in by hand. Small labels are not typed in.
+page 43 (G13, easement exhibit description, sheet 2 of 2): the text layer held only the headings; the easement description, note, seal and title block were typed in by hand.
+page 79 (G14, developer agreement signature page): scanned page; typed in by hand, with handwritten dates in brackets. The City Manager's signature line is blank on this copy.
+page 97 (G15, purchase agreement page 3): scanned page; typed in by hand (the software read "15." as "16." and missed the initials and signature dates), handwritten entries in brackets.
+page 98 (G15, purchase agreement buyer signature page): scanned page; typed in by hand. The City Manager's signature line is blank on this copy.
+page 126 and 127 (H4, Strategic Blueprint parking occupancy maps): map legends typed in by hand; street names are not typed in.
+page 155 (H4, overnight on-street residential permit map and rates): map page; title, rate table and main map labels typed in by hand. Small labels are not typed in. The software's table file for this page was not usable and was removed.
+
+Other scanned pages (G13 page 39, G14 pages 59-92, G15 pages 95-96) were read by software and checked against the page images; they read correctly apart from small character errors. Pages 80-86 and 88-92 of G14 are blank forms (draw request, quarterly report, certifications). Signatures and initials on these pages are not typed in. Page 154 (H4, Fiscal Impact Rate Survey) is blank apart from the page number. The other picture pages in the H4 Strategic Blueprint (pages 112, 119, 120, 143: a cover and photos) keep the text in the PDF's text layer (titles and captions).

@@ -1,18 +1,19 @@
 # Checklist
 
-What has been collected and uploaded for each meeting, and what is still needed. Rebuilt by `tools/build_checklist.py` from `meeting-list.csv` and the meeting folders. Last rebuilt 2026-11-29.
+What has been collected and uploaded for each meeting, and what is still needed. Rebuilt by `tools/build_checklist.py` from `meeting-list.csv` and the meeting folders. Last rebuilt 2026-11-30.
 
-Goal: every City of Kalamazoo City Commission meeting back to January 2020. So far the meeting list covers October 2024 to September 2026. Earlier years are added to `meeting-list.csv` as we get to them.
+Goal: every City of Kalamazoo City Commission meeting back to January 2020. So far the meeting list covers July 2024 to September 2026. Earlier years are added to `meeting-list.csv` as we get to them.
 
 ## Summary
 
-- Done: 81
-- Done, waiting on minutes: 12
+- Done: 82
+- Done, waiting on minutes: 13
 - Not started: 4
 - Cancelled: 5
 
 ## Still needed
 
+- 2024-07-01 Committee of the Whole: add minutes once the city posts them
 - 2024-10-07 Committee of the Whole: add minutes once the city posts them
 - 2024-10-21 Committee of the Whole: add minutes once the city posts them
 - 2024-11-12 Committee of the Whole: add minutes once the city posts them
@@ -34,6 +35,8 @@ Goal: every City of Kalamazoo City Commission meeting back to January 2020. So f
 
 | Date | Meeting | Status | Transcript | Agenda | Packet | Minutes | Public comment | Agenda items | Notes |
 |---|---|---|---|---|---|---|---|---|---|
+| 2024-07-01 | Committee of the Whole | Done, waiting on minutes | yes | yes | same as agenda | not posted yet | yes | yes | Flood mitigation projects update by Public Services Director Baker. No minutes posted. See info.txt and audit.csv for staff record issues. |
+| 2024-07-01 | Business Meeting | Done | yes | yes | yes | yes | yes | yes | 11 public comment rows (10 general, 1 on H4). Floodplain and downtown parking ordinances offered for first reading; $306,763.76 settlement approved after a closed session. Only DRAFT minutes posted, never approved (checked 2026-11-30). See info.txt and audit.csv for staff record issues. |
 | 2024-10-07 | Committee of the Whole | Done, waiting on minutes | yes | yes | yes | not posted yet | yes | yes | Economic Development Strategy and Foundation for Excellence budget presentations. No minutes posted. YouTube title says Regular Business Meeting. See info.txt and audit.csv for staff record issues. |
 | 2024-10-07 | Business Meeting | Done | yes | yes | yes | yes | yes | yes | 19 public comment rows (9 general, 10 on agenda items). Work zone and impeding passage ordinances adopted; Economic Development Strategy approved. Only action minutes posted, never approved (checked 2026-11-29). See info.txt and audit.csv for staff record issues. |
 | 2024-10-21 | Committee of the Whole | Done, waiting on minutes | yes | yes | same as agenda | not posted yet | yes | yes | HUD 5-Year Consolidated Plan progress presentation. No minutes posted. See info.txt and audit.csv for staff record issues. |
