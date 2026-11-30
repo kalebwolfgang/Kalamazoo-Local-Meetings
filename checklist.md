@@ -6,8 +6,8 @@ Goal: every City of Kalamazoo City Commission meeting back to January 2020. So f
 
 ## Summary
 
-- Done: 85
-- Done, waiting on minutes: 14
+- Done: 86
+- Done, waiting on minutes: 15
 - Not started: 4
 - Cancelled: 5
 
@@ -15,6 +15,7 @@ Goal: every City of Kalamazoo City Commission meeting back to January 2020. So f
 
 - 2024-07-01 Committee of the Whole: add minutes once the city posts them
 - 2024-07-15 Committee of the Whole: add minutes once the city posts them
+- 2024-08-19 Committee of the Whole: add minutes once the city posts them
 - 2024-10-07 Committee of the Whole: add minutes once the city posts them
 - 2024-10-21 Committee of the Whole: add minutes once the city posts them
 - 2024-11-12 Committee of the Whole: add minutes once the city posts them
@@ -42,6 +43,8 @@ Goal: every City of Kalamazoo City Commission meeting back to January 2020. So f
 | 2024-07-15 | Business Meeting | Done | yes | yes | yes | yes | yes | yes | 22 public comment rows (17 general, 5 on H6); 13 of the 17 general speakers were tagged Streets and Traffic Safety (AI-assigned), mostly about construction detours. Westwood Neighborhood Plan adopted; downtown parking ordinances postponed 4-3; four bond items adopted. Only action minutes posted, never approved (checked 2026-11-30). See info.txt and audit.csv for staff record issues. |
 | 2024-08-12 | Committee of the Whole | Done | yes | yes | same as agenda | yes | yes | yes | Closed session (attorney-client communication). Video has no captions, so no transcript. Only DRAFT minutes posted, never approved; roll call errors in the minutes (checked 2026-11-30). See info.txt and audit.csv for staff record issues. |
 | 2024-08-12 | Business Meeting | Done | yes | yes | yes | yes | yes | yes | Video is the rebroadcast (live stream split in two: 2PJ7w-31IWY and ThlyJaeNOnQ). 14 public comment rows (10 general, 4 on agenda items). 5135 and 5147 Portage Road district created; downtown parking ordinances and fees adopted (J2 and J3 5-1). Only action minutes posted, never approved (checked 2026-11-30). See info.txt and audit.csv for staff record issues. |
+| 2024-08-19 | Committee of the Whole | Done, waiting on minutes | yes | yes | same as agenda | not posted yet | yes | yes | Neighborhood plans update. No public comment. No minutes posted. See info.txt and audit.csv for staff record issues. |
+| 2024-08-19 | Business Meeting | Done | yes | yes | yes | yes | yes | yes | 6 public comment rows (4 general, 2 on agenda items). Sidewalk snow clearing ordinance adopted; Friendship Village PUD amendment offered for first reading; $1.2 million ARPA shelter agreement with Kalamazoo County approved. Only action minutes posted, never approved (checked 2026-11-30). See info.txt and audit.csv for staff record issues. |
 | 2024-10-07 | Committee of the Whole | Done, waiting on minutes | yes | yes | yes | not posted yet | yes | yes | Economic Development Strategy and Foundation for Excellence budget presentations. No minutes posted. YouTube title says Regular Business Meeting. See info.txt and audit.csv for staff record issues. |
 | 2024-10-07 | Business Meeting | Done | yes | yes | yes | yes | yes | yes | 19 public comment rows (9 general, 10 on agenda items). Work zone and impeding passage ordinances adopted; Economic Development Strategy approved. Only action minutes posted, never approved (checked 2026-11-29). See info.txt and audit.csv for staff record issues. |
 | 2024-10-21 | Committee of the Whole | Done, waiting on minutes | yes | yes | same as agenda | not posted yet | yes | yes | HUD 5-Year Consolidated Plan progress presentation. No minutes posted. See info.txt and audit.csv for staff record issues. |
