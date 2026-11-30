@@ -1,0 +1,32 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Committee of the Whole
+Date: 2024-01-22
+Scheduled start: 5:00 PM
+Called to order: not recorded (minutes not posted yet)
+Adjourned: not recorded (minutes not posted yet)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=BtNOGxd9nvY
+Note: the meeting starts about 3 minutes and 8 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/1040/files/agenda/2550
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/1040/files/agenda/2551 (same as the agenda, no attachments; not stored separately)
+Minutes: none posted on CivicClerk (checked 2026-11-30). Add them if they are posted.
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 339 blocks, each sentence timestamped (340 timestamps)
+  agenda.txt      full agenda text
+  public-comment.csv  one row per public comment speaker (1 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (2 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (1 rows): outcome, vote, mover, video times, minutes page, packet pages
+
+Notes:
+  Staff record issue: no minutes are posted on CivicClerk (checked 2026-11-30), and none of the City Commission agendas for meetings from February 5, 2024 through November 23, 2026 has an item to approve them.
+  No minutes have been posted, so attendance, the speaker's name and the work session summary come from the video. At the roll call (0:03:27) Commissioner Cooney's answer is not in the captions and Commissioner Praedel arrived as the roll was called; Commissioner Cooney speaks later in the meeting (0:25:50), so all seven commissioners took part.
+  The YouTube title is "January 22, 2024 Kalamazoo City Commission"; the video starts at 4:59 p.m. and holds this Committee of the Whole.
+  Public comment: 1 person spoke in person, presenting a neighborhood petition to remove the pilot roundabouts in the Winchell neighborhood; no one called in (on video at 0:07:30). The Mayor said this was the last meeting with call-in public comment. Topic tags are AI-assigned.
+  F1: no presentation materials are in the packet; the packet is the agenda only, so there is no packet folder.
+  The captions have almost no punctuation, so each caption line has its own timestamp.
+
+Related meeting: 2024-01-22-business (7:00 PM, same day)

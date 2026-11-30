@@ -6,13 +6,14 @@ Goal: every City of Kalamazoo City Commission meeting back to January 2020. So f
 
 ## Summary
 
-- Done: 97
-- Done, waiting on minutes: 21
+- Done: 98
+- Done, waiting on minutes: 22
 - Not started: 4
 - Cancelled: 5
 
 ## Still needed
 
+- 2024-01-22 Committee of the Whole: add minutes once the city posts them
 - 2024-04-01 Committee of the Whole: add minutes once the city posts them
 - 2024-04-15 Committee of the Whole: add minutes once the city posts them
 - 2024-05-13 Committee of the Whole: add minutes once the city posts them
@@ -45,6 +46,8 @@ Goal: every City of Kalamazoo City Commission meeting back to January 2020. So f
 |---|---|---|---|---|---|---|---|---|---|
 | 2024-01-02 | Committee of the Whole | Done | yes | yes | yes | yes | yes | yes | Draft 5-year Parks and Recreation Master Plan presentation (OHM Advisors). No public comment (call-in not working). Minutes approved 2024-11-12 but posted only as a DRAFT. See info.txt and audit.csv for staff record issues. |
 | 2024-01-02 | Business Meeting | Done | yes | yes | yes | yes | yes | yes | 2 public comment rows; both tagged Homelessness (AI-assigned). FY2024 budget hearing (no action); pension ordinance §2-237 (minutes say first reading, video says adopted); call-in public comment to end February 5, 2024. Minutes approved 2024-11-12 but posted only as a DRAFT. See info.txt and audit.csv for staff record issues. |
+| 2024-01-22 | Committee of the Whole | Done, waiting on minutes | yes | yes | same as agenda | not posted yet | yes | yes | City Commission Initiatives Fund work session. 1 public comment row (Winchell roundabout petition). No minutes posted. See info.txt and audit.csv for staff record issues. |
+| 2024-01-22 | Business Meeting | Done | yes | yes | yes | yes | yes | yes | 16 public comment rows (10 general, 6 on agenda items); 5 of the 10 general speakers spoke against ARPA funds for Arcadia Creek Festival Place, 8 of 10 tagged Homelessness (AI-assigned). FY2024 budget adopted 7-0 without the $1.65 million Arcadia ARPA allocation; Traffic Tech contract 6-1. Social Justice Youth Awards. Only action minutes posted (2024-02-01), never approved (checked 2026-11-30). See info.txt and audit.csv for staff record issues. |
 | 2024-04-01 | Committee of the Whole | Done, waiting on minutes | yes | yes | same as agenda | not posted yet | yes | yes | Follow up on the February 17, 2024 retreat (budget strategies) and the City Commission Initiative Fund. No minutes posted. See info.txt and audit.csv for staff record issues. |
 | 2024-04-01 | Business Meeting | Done | yes | yes | yes | yes | yes | yes | 16 public comment rows (15 general, 1 on H4); 12 of the 15 general speakers were tagged Streets and Traffic Safety (AI-assigned). Michigan Avenue two-way conversion design contract approved 5-1; GPI wastewater items approved. Only action minutes posted (2025-05-05), never approved (checked 2026-11-30). See info.txt and audit.csv for staff record issues. |
 | 2024-04-15 | Committee of the Whole | Done, waiting on minutes | yes | yes | same as agenda | not posted yet | yes | yes | Imagine Kalamazoo 2035 and Safe Streets for All presentations. 13 public comment rows from the video; 9 tagged Homelessness (proposed pod community; AI-assigned). The video starts partway through public comment. No minutes posted. See info.txt and audit.csv for staff record issues. |

@@ -1,0 +1,46 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Business Meeting
+Date: 2024-01-22
+Scheduled start: 7:00 PM
+Called to order: 7:00 PM (per minutes)
+Adjourned: 10:21 PM (per minutes)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=Ljey1qDCYzI
+Note: the meeting starts about 2 minutes and 40 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/912/files/agenda/2558
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/912/files/agenda/2559
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/912/files/agenda/2574
+Minutes document number: none (action minutes)
+Minutes approved: not approved (action minutes; no later agenda approves them, checked 2026-11-30)
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 1436 blocks, each sentence timestamped (1444 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (scanned original, checked by hand)
+  public-comment.csv  one row per public comment speaker (16 rows): 10 in general public comment, 3 in agenda item H1 (FY2024 budget), 1 in agenda item H5 (MMRMA insurance renewal), 1 in agenda item G1 (Traffic Tech Services contract), 1 in agenda item G3 (Epic Center ramp security cameras)
+  public-comment-topics.csv  one row per topic each speaker mentioned (52 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (29 rows): outcome, vote, mover, video times, minutes page, packet pages
+  packet/         full agenda packet split into 24 agenda items and 52 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Staff record issue: the only minutes posted are "Action Minutes" (a summary of the actions taken, signed by City Clerk Scott A. Borling, with no document number, no approval date and no record of public comment), published on CivicClerk on 2024-02-01. None of the City Commission agendas for meetings from February 5, 2024 through November 23, 2026 has an item to approve minutes for this meeting (checked 2026-11-30).
+  Staff record issue: G10: the agenda, the agenda report (packet page 143), the City Manager on video (1:33:01) and the minutes give James Lippincott's reappointment to the Board of Review a term expiring January 31, 2024, nine days after this meeting; the City Assessor's nomination report (packet page 145) recommends a three-year term expiring January 31, 2027.
+  Staff record issue: G10: the agenda report spells Richard Skalski "Skalaki" once (packet page 144).
+  Staff record issue: G9: the P&S Property Management easement description (Exhibit A, packet page 142) gives a bearing as "S89°51'074"W", with an extra digit; the drawing on the same page labels it S89°51'07"W.
+  Staff record issue: the minutes call Vice Mayor Hess "Commissioner Hess" (consent agenda seconder, page 2) and Commissioner Wilson "Commission Wilson" (H2 seconder, page 3).
+  Possible staff record issue: G9: on the 5380 International Drive easement (Exhibit B, packet page 136) the drawing labels the easement's sides 54.03' and 54.08' and its south line S90°00'W, while the written description on the same page gives 54.06 feet for both sides and S89°51'07"W. This is only possible: the record does not show which is meant.
+  Possible staff record issue: H2: in the CFO's request letter to the Foundation for Excellence (packet page 221), the budget stabilization request is $4,739,921, but the proposed endowment draws for budget stabilization are $2,369,960 (September 2) and $2,969,961 (December 2), which add up to $5,339,921. This is only possible: the record does not show which figure is meant.
+  All seven commissioners were present (per minutes and on video).
+  The action minutes leave out the opening awards, the proclamation, the changes to the agenda and public comment; those come from the video. At the start a Commissioner moved G1 to the regular agenda, City Manager Ritsema withdrew the Drew Duncan appointment from G10, and John Allen, a member of the audience, moved G3 to the regular agenda. G1 and G3 were taken up after H5.
+  Public comment: 10 people spoke in general public comment (8 in person and 2 by phone; this was the last meeting with call-in comment). No minutes record public comment, so names and residency come from the video or from later minutes, as each row's time_note says. 5 of the 10 spoke against the planned $1.65 million in ARPA funds for Arcadia Creek Festival Place, and 8 of the 10 were tagged Homelessness (AI-assigned). 6 more comments were on agenda items: 3 on H1 (the budget), 1 on H5, 1 on G1 and 1 on G3. Topic tags are AI-assigned.
+  H1: the budget passed 7-0 without the $1.65 million ARPA allocation for the Arcadia Festival Place renovation (per minutes).
+  G1 (Traffic Tech Services) passed 6-1, with Commissioner Cooney voting no (per minutes and on video).
+  The opening (0:05:38 to about 0:51:42) was the 2024 Social Justice Youth Awards; the Commission then paused so guests could leave and resumed at 0:54:39.
+  On video the Mayor said there would be no action after the closed session, so Commissioner comments came before the vote to go into closed session.
+  The captions have almost no punctuation, so each caption line has its own timestamp.
+
+Related meeting: 2024-01-22-committee-of-the-whole (5:00 PM, same day)
