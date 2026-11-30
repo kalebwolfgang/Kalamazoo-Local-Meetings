@@ -1,0 +1,42 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Business Meeting
+Date: 2024-09-03
+Scheduled start: 7:00 PM
+Called to order: 7:00 PM (per minutes)
+Adjourned: 8:42 PM (per minutes)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=TZu4gflLyC4
+Note: the meeting starts about 5 minutes and 43 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/908/files/agenda/3124
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/908/files/agenda/3125
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/908/files/agenda/3466
+Minutes document number: none (action minutes)
+Minutes approved: not approved (no approval item found on any City Commission agenda through November 23, 2026)
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 725 blocks, each sentence timestamped (727 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (8 rows): 6 in general public comment, 1 in agenda item F2 (Friendship Village PUD public hearing), 1 in agenda item G5 (Santiago Services contract)
+  public-comment-topics.csv  one row per topic each speaker mentioned (19 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (22 rows): outcome, vote, mover, video times, minutes page, packet pages
+  packet/         full agenda packet split into 20 agenda items and 42 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Staff record issue: the only minutes posted are "Action Minutes" (a summary of the actions taken, signed by the City Clerk, with no document number, no approval date and no record of public comment), published on CivicClerk on 2024-12-16. None of the 115 City Commission agendas for meetings from September 16, 2024 through November 23, 2026 has an item to approve minutes for this meeting (checked 2026-11-30).
+  Staff record issue: F1: the minutes record the motion as adopting a resolution "approving an application for a Commercial Redevelopment District at 5135 and 5147 Portage Road"; the hearing, the agenda and the motion on video (0:44:06) are about the Commercial Redevelopment Exemption Certificate (the district was created on August 12, 2024).
+  Staff record issue: F2: the minutes say the second hearing was "on an ordinance and resolution approving an application for a Commercial Redevelopment Exemption Certificate at 5135 and 5147 Portage Road" (the F1 subject); the agenda and the video show it was the Friendship Village PUD hearing. The F2 motion also reads "approving an approving an amendment" (minutes page 2, page image).
+  Staff record issue: the minutes say the agenda was adopted "as presented" and list the Santiago Services contract (G5) among the consent items, but on video (0:23:43) G5 was moved to the regular agenda, the consent recommendation in the minutes is for "items 1-4 and 6-17", and the minutes record a separate vote on G5 later (page 4).
+  Staff record issue: H1: the minutes spell the mover "Commissioner Hoffmann" (page 3).
+  The action minutes give attendance, motions and votes, but not public comment, staff present or the City Manager's report. Public comment names and residency come from the video. Residency: "City resident" is used only when a speaker said they live in the city or named a city neighborhood they live in, or (for K) from later minutes, as time_note says.
+  8 public comment rows: 6 in general public comment, 1 at the F2 hearing and 1 on G5. K spoke twice, so the rows are 7 different speakers (the unnamed speaker counted as a separate person). 2 of the 8 rows (Rick Fryman, Ben Brown) have names heard only in the captions; Beth van den Hombergh is spelled as in the Planning Commission draft minutes in the packet (page 35), and K and Tina McClinton as in later minutes. Topic tags are AI-assigned.
+  All seven commissioners were present (per minutes). The meeting was on Tuesday because Monday was Labor Day. There were no proclamations.
+  G10 (YWCA grants): Commissioner Decker abstained (per minutes), so it shows "6-0, 1 abstaining". The minutes say the consent motion "passed 7-0, with Commissioner Decker abstaining on Item G.10".
+  G17 (purchase of 502 Lawrence Street) was postponed from August 19, 2024 and approved on the consent agenda.
+  The captions have almost no punctuation, so each caption line has its own timestamp.
+
+Related meeting: 2024-09-03-committee-of-the-whole (5:00 PM, same day)

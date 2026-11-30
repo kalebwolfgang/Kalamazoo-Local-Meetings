@@ -1,0 +1,32 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Committee of the Whole
+Date: 2024-09-03
+Scheduled start: 5:00 PM
+Called to order: not recorded (minutes not posted yet)
+Adjourned: not recorded (minutes not posted yet)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=I36rNnTxaBE
+Note: the meeting starts about 1 minute and 38 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/1022/files/agenda/3120
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/1022/files/agenda/3121 (same as the agenda, no attachments; not stored separately)
+Minutes: none posted on CivicClerk (checked 2026-11-30). Add them if they are posted.
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 582 blocks, each sentence timestamped (582 timestamps)
+  agenda.txt      full agenda text
+  public-comment.csv  one row per public comment speaker (8 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (14 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (1 rows): outcome, vote, mover, video times, minutes page, packet pages
+
+Notes:
+  Staff record issue: no minutes are posted on CivicClerk (checked 2026-11-30), and none of the 115 City Commission agendas for meetings from September 16, 2024 through November 23, 2026 has an item to approve them.
+  No minutes have been posted, so attendance, the public comment names and residency come from the video.
+  On video (0:02:19) six commissioners answered the roll call; Commissioner Cooney was excused (motion by Vice Mayor Hess, supported by Commissioner Decker, voice vote). The meeting was on Tuesday because Monday was Labor Day.
+  8 people spoke at public comment; 7 of them were tagged Environment and Climate (about the Consumers Energy renewable energy program on the agenda) and 1 introduced the community lead organization for Rx Kids. All 8 names were heard only in the captions and may be misspelled. Topic tags are AI-assigned.
+  F1: no presentation materials for the Consumers Energy renewable energy program are in the packet; the packet is the agenda only, so there is no packet folder.
+  The captions have almost no punctuation, so each caption line has its own timestamp.
+
+Related meeting: 2024-09-03-business (7:00 PM, same day)
