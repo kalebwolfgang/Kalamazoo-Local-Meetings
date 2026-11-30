@@ -233,7 +233,7 @@ Things to look for:
 
 ## Learned in the Jul to Sep 2024 batch (Nov 30, 2026)
 - Minutes: Jul 1, 2024 Business has full minutes (CC-2024-27) posted only as a signed DRAFT; Jul 15 to Sep 16 Business have only action minutes (Sep ones published 2024-12-16), none ever approved. Aug 12 CoW has DRAFT minutes; the other 2024 CoWs in this batch have none. Before Oct 7, 2024 the public could still move consent items (Sep 16: nine items moved at a member of the public's request).
-- Action minutes can disagree with the video on votes (Sep 16 H2: Hoffman says "no" on video, minutes say 6-0). Log it as a possible "Minutes and video differ" row and keep the minutes' vote.
+- Action minutes can disagree with the video on votes (Sep 16 H2: minutes say 6-0, Hoffman votes no on video). Keep the minutes' vote in the table and log a possible "Minutes and video differ" row; Kaleb watches the clip, and once he confirms it becomes a confirmed "Minutes mistake" row that says he checked it (done for Sep 16 H2 on Nov 30, 2026).
 - Aug 12, 2024 CoW video has no captions: transcript.txt holds only the header and a line saying so (check_site.py needs the file when there is a video).
 - Spellings from later minutes for 2024 speakers and staff: Ray Sweany, Zachary Lassiter, Mattie Jordan-Woods, Beth van den Hombergh (Planning Commission draft minutes in the Aug 19 and Sep 3 packets), Jane Ghosh (Discover Kalamazoo), Sarah Van Hyfte (Assistant City Attorney).
 - Write notes without he or she for anyone (speakers, commissioners, staff): use the name or role again.
