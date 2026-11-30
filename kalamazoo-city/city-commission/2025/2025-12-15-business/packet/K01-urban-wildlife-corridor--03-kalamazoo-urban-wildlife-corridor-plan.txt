@@ -667,6 +667,9 @@ Water trail signage   along the river                                           
 --- packet page 345 ---
 
 [map or picture page: the software text was not usable, so the readable labels were typed in by hand from the page image. The title, legend and main place names are typed in; small street and drain labels and the source notes are not.]
+
+Summary: Map 1, "Specific Project Locations" (December 17, 2024), from the "2025 Envisioning Our River: Kalamazoo River Urban Wildlife Corridor Plan". The study area is the Kalamazoo River corridor from north of Parchment (D Ave) south through the City of Kalamazoo and east through Comstock Township, with township and city lines, main roads and rail lines shown. Numbered dots mark current, future and inspirational projects, colored by goal (improve recreational assets, preserve high-quality habitats, redevelop contaminated sites, restore habitats), and park lands are shaded by type.
+
 Map 1: Specific Project Locations
 Base Layer: Water; River Corridor; Township; City; Major Road; Railroad
 Project Preservation Goals: Improve Recreational Assets; Preserve High-quality Habitats; Redevelop Contaminated Sites; Restore Habitats Collaboratively
@@ -846,6 +849,9 @@ valuable natural resources that warrant further investigation for potential pres
 --- packet page 350 ---
 
 [map or picture page: the software text was not usable, so the readable labels were typed in by hand from the page image. The title, legend and main place names are typed in; small street and drain labels and the source notes are not.]
+
+Summary: Map 2, "Potential Preservation and Restoration Areas" (March 28, 2025), from the "2025 Envisioning Our River: Kalamazoo River Urban Wildlife Corridor Plan". The study area is the Kalamazoo River corridor from north of Parchment (D Ave) south through the City of Kalamazoo and east through Comstock Township, with township and city lines, main roads and rail lines shown. Undeveloped areas are ranked for preservation and restoration (highest, high, medium-high and medium, in shades of red), with parks and preserves in green; a note explains the ranking used a GIS method called Multi-Criteria Decision Analysis.
+
 Map 2 Potential Preservation and Restoration Areas
 Potential Preservation and Restoration Areas* Ranking: Highest; High; Medium-High; Medium
 Non-motorized Trail
@@ -924,6 +930,10 @@ and discussion of key plan elements. Further information from this meeting is in
 
 --- packet page 353 ---
 
+[map page: the summary below was written by hand from the page image; the text after it is from the PDF.]
+
+Summary: Two location maps from the "2025 Envisioning Our River: Kalamazoo River Urban Wildlife Corridor Plan". The study area is the Kalamazoo River corridor from north of Parchment (D Ave) south through the City of Kalamazoo and east through Comstock Township, with township and city lines, main roads and rail lines shown.: a map of Michigan with the Kalamazoo River watershed and a close-up of Kalamazoo County showing the Kalamazoo River Urban Corridor (orange) inside the watershed.
+
 Existing Conditions
 The Kalamazoo River is located entirely within the state of Michigan and is the seventh largest
 river in Michigan, draining over 2,000 square miles and spanning over eight counties. The South
@@ -990,6 +1000,9 @@ Table 2 Miles of the Kalamazoo River in the Corridor
 --- packet page 355 ---
 
 [map or picture page: the software text was not usable, so the readable labels were typed in by hand from the page image. The title, legend and main place names are typed in; small street and drain labels and the source notes are not.]
+
+Summary: Map 3, "Rivers, Streams and Drains" (October 20, 2023), from the "2025 Envisioning Our River: Kalamazoo River Urban Wildlife Corridor Plan". The study area is the Kalamazoo River corridor from north of Parchment (D Ave) south through the City of Kalamazoo and east through Comstock Township, with township and city lines, main roads and rail lines shown. Rivers, creeks and county drains are drawn in blue, with dams marked.
+
 Map 3. Rivers, Streams and Drains
 Legend: Dam; Water; River Corridor; Township; City; Major Road; Railroad
 Scale: 0, 0.5, 1 Miles
@@ -1027,6 +1040,9 @@ from the river.
 --- packet page 357 ---
 
 [map or picture page: the software text was not usable, so the readable labels were typed in by hand from the page image. The title, legend and main place names are typed in; small street and drain labels and the source notes are not.]
+
+Summary: Map 4, "Digital Elevation Model", from the "2025 Envisioning Our River: Kalamazoo River Urban Wildlife Corridor Plan". The study area is the Kalamazoo River corridor from north of Parchment (D Ave) south through the City of Kalamazoo and east through Comstock Township, with township and city lines, main roads and rail lines shown. Elevation is shaded from low (dark blue, 211 meters, along the river valley) to high (yellow-green, 320 meters, on the higher ground to the east and west).
+
 Map 4. Digital Elevation Model
 Elevation (meters): High: 320; Low: 211
 Base Layers: River Corridor; City; Water; Township; Major Road; Railroad
@@ -1076,6 +1092,9 @@ Table 3 Municipalities in the Kalamazoo Urban Wildlife Corridor
 --- packet page 359 ---
 
 [map or picture page: the software text was not usable, so the readable labels were typed in by hand from the page image. The title, legend and main place names are typed in; small street and drain labels and the source notes are not.]
+
+Summary: Map 5, "Kalamazoo River Urban Wildlife Corridor Municipalities" (October 18, 2023), from the "2025 Envisioning Our River: Kalamazoo River Urban Wildlife Corridor Plan". The study area is the Kalamazoo River corridor from north of Parchment (D Ave) south through the City of Kalamazoo and east through Comstock Township, with township and city lines, main roads and rail lines shown. The corridor is shaded by municipality: the City of Kalamazoo (brown), the City of Parchment (orange) and the townships (Cooper, Kalamazoo, Richland and Comstock).
+
 Map 5. Kalamazoo River Urban Wildlife Corridor Municipalities
 Kalamazoo River Urban Corridor: River Corridor; Water; Township; City of Kalamazoo; City of Parchment; Major Road; Railroad
 Scale: 0, 0.5, 1 Miles
@@ -1125,6 +1144,9 @@ Source: 2020 Decennial Census
 --- packet page 361 ---
 
 [map or picture page: the software text was not usable, so the readable labels were typed in by hand from the page image. The title, legend and main place names are typed in; small street and drain labels and the source notes are not.]
+
+Summary: Map 6, "Population Density" (2020 census, by census block), from the "2025 Envisioning Our River: Kalamazoo River Urban Wildlife Corridor Plan". The study area is the Kalamazoo River corridor from north of Parchment (D Ave) south through the City of Kalamazoo and east through Comstock Township, with township and city lines, main roads and rail lines shown. Blocks are shaded by population, from 0 to 501-1,945 people; the most populated blocks are in Kalamazoo, Parchment and parts of Kalamazoo Township.
+
 Map 6 Population Density
 Population (by Census Block): 0; 1 - 25; 26 - 50; 51 - 100; 101 - 500; 501 - 1945
 Base Layers: River Corridor; Kalamazoo River; City; Township; Major Road; Railroad
@@ -1182,6 +1204,9 @@ Table 5 Zoning District Classifications
 --- packet page 363 ---
 
 [map or picture page: the software text was not usable, so the readable labels were typed in by hand from the page image. The title, legend and main place names are typed in; small street and drain labels and the source notes are not.]
+
+Summary: Map 7, "Municipal Zoning Districts", from the "2025 Envisioning Our River: Kalamazoo River Urban Wildlife Corridor Plan". The study area is the Kalamazoo River corridor from north of Parchment (D Ave) south through the City of Kalamazoo and east through Comstock Township, with township and city lines, main roads and rail lines shown. Land is colored by zoning: agriculture/rural residential, single-family, multi-family, mobile home, residential/commercial mixed use, commercial, industrial, conservation/recreation and public.
+
 Map 7 Municipal Zoning Districts
 Zoning: Agriculture/Rural Residential; Single Family Residential; Multi-family Residential; Mobile Home Residential; Residential/Commercial Mixed Use; Commercial; Industrial; Conservation/Recreation; Public
 Base Layers: River Corridor; Water; City; Major Road; Township; Railroad
@@ -1218,6 +1243,9 @@ and opportunity for the community.
 --- packet page 365 ---
 
 [map or picture page: the software text was not usable, so the readable labels were typed in by hand from the page image. The title, legend and main place names are typed in; small street and drain labels and the source notes are not.]
+
+Summary: Map 8, "School Districts" (October 19, 2023), from the "2025 Envisioning Our River: Kalamazoo River Urban Wildlife Corridor Plan". The study area is the Kalamazoo River corridor from north of Parchment (D Ave) south through the City of Kalamazoo and east through Comstock Township, with township and city lines, main roads and rail lines shown. The corridor is shaded by school district (Comstock, Gull Lake, Kalamazoo, Parchment, Plainwell and Portage), with schools marked.
+
 Map 8 School Districts
 Base Layers: River Corridor; Other Water; Township; City; Major Road; Railroad
 Scale: 0, 0.5, 1 Miles
@@ -1281,6 +1309,9 @@ loss in wetlands.                      Grassland/Pasture                   594  
 --- packet page 367 ---
 
 [map or picture page: the software text was not usable, so the readable labels were typed in by hand from the page image. The title, legend and main place names are typed in; small street and drain labels and the source notes are not.]
+
+Summary: Map 9, "Land Cover/Land Use" (USDA NASS 2023), from the "2025 Envisioning Our River: Kalamazoo River Urban Wildlife Corridor Plan". The study area is the Kalamazoo River corridor from north of Parchment (D Ave) south through the City of Kalamazoo and east through Comstock Township, with township and city lines, main roads and rail lines shown. Land is colored by cover: developed (gray, most of central Kalamazoo), developed open space, agricultural, forest, wetlands and water.
+
 Map 9 Land Cover/Land Use
 Land Cover/Land Use: Developed; Developed-Open Space; Agricultural; Forest; Wetlands; Water
 Base Layers: River Corridor; City; Township; Water; Major Road; Railroad
@@ -1378,6 +1409,9 @@ Table 7 Impervious Surface Percent by Municipality
 --- packet page 370 ---
 
 [map or picture page: the software text was not usable, so the readable labels were typed in by hand from the page image. The title, legend and main place names are typed in; small street and drain labels and the source notes are not.]
+
+Summary: Map 10, "Impervious Surfaces" (2019), from the "2025 Envisioning Our River: Kalamazoo River Urban Wildlife Corridor Plan". The study area is the Kalamazoo River corridor from north of Parchment (D Ave) south through the City of Kalamazoo and east through Comstock Township, with township and city lines, main roads and rail lines shown. Areas are shaded by the share of hard surfaces such as roofs and pavement, from 0-10% to 76-100%; the highest shares are in central Kalamazoo and along the main roads.
+
 Map 10 Impervious Surfaces
 Impervious Surface* 2019: 0% - 10%; 11% - 25%; 26% - 50%; 51% - 75%; 76% - 100%
 Base Layers: River Corridor; City; Township; Water; Major Road; Railroad
@@ -1439,6 +1473,9 @@ through sustainable development.
 --- packet page 372 ---
 
 [map or picture page: the software text was not usable, so the readable labels were typed in by hand from the page image. The title, legend and main place names are typed in; small street and drain labels and the source notes are not.]
+
+Summary: Map 11, "Pollution Sites" ("Environmental Management Sites", EGLE 2023), from the "2025 Envisioning Our River: Kalamazoo River Urban Wildlife Corridor Plan". The study area is the Kalamazoo River corridor from north of Parchment (D Ave) south through the City of Kalamazoo and east through Comstock Township, with township and city lines, main roads and rail lines shown. Brownfields, PFAS sites, leaking underground storage tanks and Superfund sites are marked, with the Kalamazoo River and Portage Creek Superfund site drawn in red; most sites are in central Kalamazoo and along the river.
+
 Map 11 Pollution Sites
 Pollution Sites: Brownfield; PFAS Sites; Leaking Underground Storage Tanks (LUST); Superfund Site; Super Fund Sites-Kalamazoo River & Portage Creek
 Base Layers: River Corridor; City; Township; Water; Major Road; Railroad
@@ -1490,6 +1527,9 @@ Table 9 Wellhead Protections Areas
 --- packet page 374 ---
 
 [map or picture page: the software text was not usable, so the readable labels were typed in by hand from the page image. The title, legend and main place names are typed in; small street and drain labels and the source notes are not.]
+
+Summary: Map 12, "Wellhead Protection Areas" (January 25, 2024), from the "2025 Envisioning Our River: Kalamazoo River Urban Wildlife Corridor Plan". The study area is the Kalamazoo River corridor from north of Parchment (D Ave) south through the City of Kalamazoo and east through Comstock Township, with township and city lines, main roads and rail lines shown. Type 1 and Type 2 provisional wellhead protection areas and traditional wellhead protection areas are shaded, including areas near Parchment, west of downtown and south along Westnedge Ave.
+
 Map 12 Wellhead Protection Areas
 Base Layer: Water; River Corridor; Township; City; Major Road; Railroad
 Wellhead Protection Areas: Type 1 Provisional Wellhead Protection Area (Community public water supplies); Type 2 Provisional Wellhead Protection Area (not a community water system, but is a system that regularly serves at least 25 of the same people); Traditional Wellhead Protection Area Delineation (Identified via ground water study in and around the well or well field)
@@ -1538,6 +1578,9 @@ Totals             49% 7595      46% 1135      59% 2556      42% 2363      44% 1
 --- packet page 376 ---
 
 [map or picture page: the software text was not usable, so the readable labels were typed in by hand from the page image. The title, legend and main place names are typed in; small street and drain labels and the source notes are not.]
+
+Summary: Map 13, "Tree Canopy Coverage" (March 21, 2024), from the "2025 Envisioning Our River: Kalamazoo River Urban Wildlife Corridor Plan". The study area is the Kalamazoo River corridor from north of Parchment (D Ave) south through the City of Kalamazoo and east through Comstock Township, with township and city lines, main roads and rail lines shown. Upland trees (forest) are shown in dark green and scrub/shrub in light green over the whole corridor.
+
 Map 13 Tree Canopy Coverage
 Tree Canopy: Upland Tree (Forest); Scrub/Shrub; Background
 Base Layers: Water; River Corridor; Township; City; Major Road; Railroad
@@ -1574,6 +1617,9 @@ term ecological resilience and improving the coexistence of urban development wi
 --- packet page 378 ---
 
 [map or picture page: the software text was not usable, so the readable labels were typed in by hand from the page image. The title, legend and main place names are typed in; small street and drain labels and the source notes are not.]
+
+Summary: Map 14, "Intact Habitat Core" (October 16, 2023), from the "2025 Envisioning Our River: Kalamazoo River Urban Wildlife Corridor Plan". The study area is the Kalamazoo River corridor from north of Parchment (D Ave) south through the City of Kalamazoo and east through Comstock Township, with township and city lines, main roads and rail lines shown. Intact habitat cores are shaded by quality (high, medium, low), with habitat connectors and habitat fragments; most cores are north of Parchment and in Comstock Township.
+
 Map 14 Intact Habitat Core
 Intact Habitat Core: High; Medium; Low
 Habitat Connectors; Habitat Fragments
@@ -1622,6 +1668,9 @@ Table 11 Biorarity Index
 --- packet page 380 ---
 
 [map or picture page: the software text was not usable, so the readable labels were typed in by hand from the page image. The title, legend and main place names are typed in; small street and drain labels and the source notes are not.]
+
+Summary: Map 15, "Biorarity Index", from the "2025 Envisioning Our River: Kalamazoo River Urban Wildlife Corridor Plan". The study area is the Kalamazoo River corridor from north of Parchment (D Ave) south through the City of Kalamazoo and east through Comstock Township, with township and city lines, main roads and rail lines shown. Public Land Survey sections are shaded high, moderate or low by the probability of known rare species or high-quality natural communities; the highest are along the river north of Kalamazoo and in Comstock Township.
+
 Map 15 Biorarity Index
 Biorarity Index*: High; Moderate; Low
 Base Layers: River Corridor; City; Township; Water; Major Road; Railroad
@@ -1682,6 +1731,9 @@ conservation, the region can create a more sustainable and climate-resilient lan
 --- packet page 382 ---
 
 [map or picture page: the software text was not usable, so the readable labels were typed in by hand from the page image. The title, legend and main place names are typed in; small street and drain labels and the source notes are not.]
+
+Summary: Map 16, "Floodplain" (FEMA 2024, January 16, 2025), from the "2025 Envisioning Our River: Kalamazoo River Urban Wildlife Corridor Plan". The study area is the Kalamazoo River corridor from north of Parchment (D Ave) south through the City of Kalamazoo and east through Comstock Township, with township and city lines, main roads and rail lines shown. Areas with a 1% annual chance of flooding are hatched along the Kalamazoo River, Portage Creek and other streams.
+
 Map 16 Floodplain
 Flood Hazard Areas: 1% Annual Chance of Flooding
 Water; River Corridor; Township; City; Major Road; Railroad
@@ -1745,6 +1797,9 @@ absorption capacity, expand high-quality habitats, and create safer recreational
 --- packet page 384 ---
 
 [map or picture page: the software text was not usable, so the readable labels were typed in by hand from the page image. The title, legend and main place names are typed in; small street and drain labels and the source notes are not.]
+
+Summary: Map 17, "Existing Wetlands" (October 16, 2023), from the "2025 Envisioning Our River: Kalamazoo River Urban Wildlife Corridor Plan". The study area is the Kalamazoo River corridor from north of Parchment (D Ave) south through the City of Kalamazoo and east through Comstock Township, with township and city lines, main roads and rail lines shown. Existing wetlands are shaded green and "lost wetlands" (areas with wet soils that may have been filled or drained) are hatched red, mostly near the river and in Comstock Township.
+
 Map 17 Existing Wetlands
 Wetlands: Existing Wetland; Lost Wetland*
 Base Layers: River Corridor; City; Township; Water; Railroad; Major Road
@@ -1755,6 +1810,9 @@ Places: City of Kalamazoo; City of Parchment; Cooper Township; Kalamazoo Townshi
 --- packet page 385 ---
 
 [map or picture page: the software text was not usable, so the readable labels were typed in by hand from the page image. The title, legend and main place names are typed in; small street and drain labels and the source notes are not.]
+
+Summary: Map 18, "Wetland Function Habitat" (April 23, 2024), from the "2025 Envisioning Our River: Kalamazoo River Urban Wildlife Corridor Plan". The study area is the Kalamazoo River corridor from north of Parchment (D Ave) south through the City of Kalamazoo and east through Comstock Township, with township and city lines, main roads and rail lines shown. Wetlands are colored by how many of 6 habitat functions they serve (water fowl, shorebird, interior forest bird, amphibian, rare wetland species, fish), from 1 (lowest) to 6 (highest).
+
 Map 18 Wetland Function Habitat
 Wetland Function* - Habitat: Highest 6; 5; 4; 3; 2; Lowest 1
 Existing Wetland: Wetlands without a habitat function criteria.
@@ -1765,6 +1823,9 @@ Places: City of Kalamazoo; City of Parchment; Cooper Township; Kalamazoo Townshi
 --- packet page 386 ---
 
 [map or picture page: the software text was not usable, so the readable labels were typed in by hand from the page image. The title, legend and main place names are typed in; small street and drain labels and the source notes are not.]
+
+Summary: Map 19, "Wetland Function Water Quality" (April 23, 2024), from the "2025 Envisioning Our River: Kalamazoo River Urban Wildlife Corridor Plan". The study area is the Kalamazoo River corridor from north of Parchment (D Ave) south through the City of Kalamazoo and east through Comstock Township, with township and city lines, main roads and rail lines shown. Wetlands are colored by how many of 7 water quality functions they serve (such as sediment retention, stream shading and flood water storage), from 1 to 5.
+
 Map 19 Wetland Function Water Quality
 Wetland Function* Water Quality: Highest 5; 4; 3; 2; Lowest 1
 Existing Wetland: Wetlands without a habitat function criteria.
@@ -1824,6 +1885,9 @@ enhance habitat quality, and strengthen the resilience of the Kalamazoo River sy
 --- packet page 388 ---
 
 [map or picture page: the software text was not usable, so the readable labels were typed in by hand from the page image. The title, legend and main place names are typed in; small street and drain labels and the source notes are not.]
+
+Summary: Map 20, "Wetland Function Overall", from the "2025 Envisioning Our River: Kalamazoo River Urban Wildlife Corridor Plan". The study area is the Kalamazoo River corridor from north of Parchment (D Ave) south through the City of Kalamazoo and east through Comstock Township, with township and city lines, main roads and rail lines shown. Wetlands are colored by their combined score across 14 functions, from 1-3 to 12-14; the highest scores are along the river north of Kalamazoo and in Comstock Township.
+
 Map 20 Wetland Function Overall
 Wetland Function*: 1 - 3; 4 - 6; 7 - 9; 10 - 11; 12 - 14
 Base Layers: River Corridor; City; Township; Water; Railroad; Major Road
@@ -1867,6 +1931,9 @@ protect and restore the watershed.
 --- packet page 390 ---
 
 [map or picture page: the software text was not usable, so the readable labels were typed in by hand from the page image. The title, legend and main place names are typed in; small street and drain labels and the source notes are not.]
+
+Summary: Map 21, "Water Trails" (October 17, 2023), from the "2025 Envisioning Our River: Kalamazoo River Urban Wildlife Corridor Plan". The study area is the Kalamazoo River corridor from north of Parchment (D Ave) south through the City of Kalamazoo and east through Comstock Township, with township and city lines, main roads and rail lines shown. The water trail on the Kalamazoo River and Portage Creek is drawn in light blue, with boat launch sites and parks marked.
+
 Map 21 Water Trails
 Water Trails: Water Trail; Launch Site*
 Base Layers: River Corridor; Park; Other Water; Township; City; Major Road; Railroad
@@ -1911,6 +1978,9 @@ waterways.
 --- packet page 392 ---
 
 [map or picture page: the software text was not usable, so the readable labels were typed in by hand from the page image. The title, legend and main place names are typed in; small street and drain labels and the source notes are not.]
+
+Summary: Map 22, "Rivers and Stream Designation" (October 19, 2023), from the "2025 Envisioning Our River: Kalamazoo River Urban Wildlife Corridor Plan". The study area is the Kalamazoo River corridor from north of Parchment (D Ave) south through the City of Kalamazoo and east through Comstock Township, with township and city lines, main roads and rail lines shown. Rivers and streams are colored by temperature designation (cold water, cold transitional, cool water, warm water), with dams marked; the Kalamazoo River is warm water.
+
 Map 22 Rivers and Stream Designation
 River and Stream Designation: Cold Water; Cold Transitional; Cool Water; Warm Water
 Dam
@@ -1998,6 +2068,9 @@ Credit - Bekah Schrag
 --- packet page 395 ---
 
 [map or picture page: the software text was not usable, so the readable labels were typed in by hand from the page image. The title, legend and main place names are typed in; small street and drain labels and the source notes are not.]
+
+Summary: Map 23, "Parks, Preserves and Public Spaces" (March 18, 2025), from the "2025 Envisioning Our River: Kalamazoo River Urban Wildlife Corridor Plan". The study area is the Kalamazoo River corridor from north of Parchment (D Ave) south through the City of Kalamazoo and east through Comstock Township, with township and city lines, main roads and rail lines shown. Park land is shaded by type (municipal park, county park, nature preserve, greenspace, special use, cemetery), with schools and non-motorized trails marked.
+
 Map 23 Parks, Preserves and Public Spaces
 Park Land: Municipal Park; County Park; Nature Preserve; Greenspace; Special Use; Cemetery
 School; Non-motorized Trail
@@ -2409,6 +2482,9 @@ as forested. A 50-foot buffer along railroad tracks and trails will be excluded 
 --- packet page 405 ---
 
 [map or picture page: the software text was not usable, so the readable labels were typed in by hand from the page image. The title, legend and main place names are typed in; small street and drain labels and the source notes are not.]
+
+Summary: Map 24, "Water & Wetland Sub-Group" (March 10, 2025), from the "2025 Envisioning Our River: Kalamazoo River Urban Wildlife Corridor Plan". The study area is the Kalamazoo River corridor from north of Parchment (D Ave) south through the City of Kalamazoo and east through Comstock Township, with township and city lines, main roads and rail lines shown. Potential preservation areas in undeveloped land are scored using water and wetland features (from 15 to 40.1-50), in tan to blue along the river and streams.
+
 Map 24 Water & Wetland Sub-Group
 Potential Preservation Areas* Water & Wetlands Sub-Group**: 15; 15.1 - 35; 35.1 - 40; 40.1 - 50
 Non-motorized Trail
@@ -2419,6 +2495,9 @@ Places: City of Kalamazoo; City of Parchment; Cooper Township; Kalamazoo Townshi
 --- packet page 406 ---
 
 [map or picture page: the software text was not usable, so the readable labels were typed in by hand from the page image. The title, legend and main place names are typed in; small street and drain labels and the source notes are not.]
+
+Summary: Map 25, "Designated Sub-Group" (March 10, 2025), from the "2025 Envisioning Our River: Kalamazoo River Urban Wildlife Corridor Plan". The study area is the Kalamazoo River corridor from north of Parchment (D Ave) south through the City of Kalamazoo and east through Comstock Township, with township and city lines, main roads and rail lines shown. Potential preservation areas are scored using designated features (from 10 to 35.1-60), shaded from tan to dark purple, highest along the river and Portage Creek.
+
 Map 25 Designated Sub-Group
 Potential Preservation Areas* Designated Sub-Group**: 10; 10.1 - 15; 15.1 - 25; 25.1 - 35; 35.1 - 60
 Non-motorized Trail
@@ -2429,6 +2508,9 @@ Places: City of Kalamazoo; City of Parchment; Cooper Township; Kalamazoo Townshi
 --- packet page 407 ---
 
 [map or picture page: the software text was not usable, so the readable labels were typed in by hand from the page image. The title, legend and main place names are typed in; small street and drain labels and the source notes are not.]
+
+Summary: Map 26, "Land Sub-Group" (March 10, 2025), from the "2025 Envisioning Our River: Kalamazoo River Urban Wildlife Corridor Plan". The study area is the Kalamazoo River corridor from north of Parchment (D Ave) south through the City of Kalamazoo and east through Comstock Township, with township and city lines, main roads and rail lines shown. Potential preservation areas are scored using land features (from 5 to 30.1-55), shaded yellow to dark brown, mostly north of Parchment and in Comstock Township.
+
 Map 26 Land Sub-Group
 Potential Preservation Areas* Land Sub-Group**: 5; 5.1 - 20; 20.1 - 25; 25.1 - 30; 30.1 - 55
 Non-motorized Trail
