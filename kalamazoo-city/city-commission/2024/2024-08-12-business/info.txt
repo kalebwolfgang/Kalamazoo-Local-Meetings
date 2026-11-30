@@ -1,0 +1,41 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Business Meeting
+Date: 2024-08-12
+Scheduled start: 7:00 PM
+Called to order: 7:00 PM (per minutes)
+Adjourned: 9:51 PM (per minutes)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=7qQWYoiKLHE
+Note: the meeting starts about 41 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/907/files/agenda/3057
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/907/files/agenda/3063
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/907/files/agenda/3103
+Minutes document number: none (action minutes)
+Minutes approved: not approved (no approval item found on any City Commission agenda through November 23, 2026)
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 1267 blocks, each sentence timestamped (1270 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (14 rows): 10 in general public comment, 2 in agenda item F1 (5135 and 5147 Portage Road public hearing), 1 in agenda item H1 (sidewalk snow clearing ordinance), 1 in agenda item J1 (overnight parking ordinances)
+  public-comment-topics.csv  one row per topic each speaker mentioned (35 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (19 rows): outcome, vote, mover, video times, minutes page, packet pages
+  packet/         full agenda packet split into 17 agenda items and 42 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Staff record issue: the only minutes posted are "Action Minutes" (a summary of the actions taken, signed by the City Clerk, with no document number, no approval date and no record of public comment), published on CivicClerk on 2024-08-21. None of the 119 City Commission agendas for meetings from August 19, 2024 through November 23, 2026 has an item to approve minutes for this meeting (checked 2026-11-30).
+  Staff record issue: G8: the signature page of the CD Arena construction agreement names the City as "CITY OF KALMAZOO" (packet page 31, page image).
+  Video: this is the rebroadcast (7qQWYoiKLHE). The live stream was split into two videos, 2PJ7w-31IWY (1 hour 40 minutes) and ThlyJaeNOnQ (1 hour 12 minutes); the rebroadcast covers the whole meeting in one video, so it is used for the transcript and times.
+  The action minutes give attendance, motions and votes, but not public comment, staff present or the City Manager's report. Public comment names and residency come from the video. Residency: "City resident" is used only when a speaker said they live in the city or named a city neighborhood they live in, or (for K) from later minutes, as time_note says.
+  14 public comment rows: 10 in general public comment, 2 at the F1 public hearing, 1 on H1 and 1 on J1. Jeff Messer spoke three times, so the rows are 12 different speakers. 8 of the 14 rows have names heard only in the captions, which may be misspelled; K, Shona Espinoza and Chase Platte follow the spelling of later minutes. In general public comment, 5 of the 10 speakers were tagged Streets and Traffic Safety (4 of them about the downtown parking plan) and 4 Housing. Topic tags are AI-assigned.
+  Commissioner Hoffman was absent and excused (motion by Commissioner Praedel, seconded by Vice Mayor Hess, voice vote), so votes are 6-0 (per minutes). There were no proclamations.
+  F1 and G7: the address is 5135 and 5147 Portage Road; the July 15, 2024 agenda and minutes had said 5137 (see that meeting's notes).
+  G8: Commissioner Wilson abstained because of a conflict of interest (per minutes), so it shows "5-0, 1 abstaining".
+  J1 to J3 (downtown parking): the ordinances postponed on July 15, 2024 came back split into three items. J1 (overnight parking) passed 6-0; J2 (meter technology and hours) and J3 (parking fee schedule) passed 5-1, with Commissioner Cooney voting no.
+  The captions have almost no punctuation, so each caption line has its own timestamp.
+
+Related meeting: 2024-08-12-committee-of-the-whole (5:00 PM, same day)

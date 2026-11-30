@@ -1,0 +1,7 @@
+Pages whose text was typed in or fixed by hand, checked against the page images:
+
+page 31 (G8, CD Arena construction agreement signature page): scanned page; typed in by hand. The City's signature lines are blank on this copy. "CITY OF KALMAZOO" is spelled that way on the page (see the Notes in info.txt).
+pages 86 and 87 (J1, Strategic Blueprint parking occupancy maps): map legends typed in by hand, copied from July 1, 2024 packet pages 126 and 127 (same pages).
+page 112 (J1, overnight on-street residential permit map and rates): the same page as July 1, 2024 packet page 155; the typed-in title, rate table and map labels were copied from there. The software's table file for this page was not usable and was removed.
+
+Other scanned pages (G8 pages 28-30, G10 pages 42-43) were read by software and checked against the page images; they read correctly apart from small character errors. Signatures are not typed in.
