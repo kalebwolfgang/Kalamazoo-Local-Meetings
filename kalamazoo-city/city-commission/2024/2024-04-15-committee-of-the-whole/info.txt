@@ -1,0 +1,32 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Committee of the Whole
+Date: 2024-04-15
+Scheduled start: 5:00 PM
+Called to order: not recorded (minutes not posted yet)
+Adjourned: not recorded (minutes not posted yet)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=Im9-PojnPSE
+Note: the video starts partway through public comment; the start of the meeting is not on video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/1029/files/agenda/2779
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/1029/files/agenda/2780 (same as the agenda, no attachments; not stored separately)
+Minutes: none posted on CivicClerk (checked 2026-11-30). Add them if they are posted.
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 664 blocks, each sentence timestamped (664 timestamps)
+  agenda.txt      full agenda text
+  public-comment.csv  one row per public comment speaker (13 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (35 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (2 rows): outcome, vote, mover, video times, minutes page, packet pages
+
+Notes:
+  Staff record issue: no minutes are posted on CivicClerk (checked 2026-11-30), and none of the 132 City Commission agendas for meetings from May 13, 2024 through November 23, 2026 has an item to approve them.
+  Possible staff record issue: the video starts partway through public comment, in the middle of a speaker's comment. The call to order, the roll call and the start of public comment are not on the city's YouTube video or on the KZOOTV copy (https://www.youtube.com/watch?v=a70Cz1bZXY4, which starts at the same point). Only possible: the record does not show whether the start of the meeting was recorded.
+  No minutes have been posted and the roll call is not on video, so attendance is not known. The same evening's Business Meeting minutes list all seven commissioners present.
+  Public comment: 13 people speak on video (the first was already speaking when the video starts), with names and residency from the video. 9 of the 13 were tagged Homelessness, about the proposed pod community near Julianne's restaurant and CJ's Pub; 4 were tagged Streets and Traffic Safety. Topic tags are AI-assigned. After public comment the Mayor said there was nothing about the pods on that evening's agendas (on video at 0:19:51).
+  F1 and F2: no presentation materials are in the packet; the packet is the agenda only, so there is no packet folder.
+  The captions have almost no punctuation, so each caption line has its own timestamp.
+
+Related meeting: 2024-04-15-business (7:00 PM, same day)

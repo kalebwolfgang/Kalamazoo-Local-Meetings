@@ -1,0 +1,39 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Business Meeting
+Date: 2024-04-15
+Scheduled start: 7:00 PM
+Called to order: 7:00 PM (per minutes)
+Adjourned: 9:08 PM (per minutes)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=YRlCHYqDTYI
+Note: the meeting starts about 4 minutes and 18 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/915/files/agenda/2789
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/915/files/agenda/2790
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/915/files/agenda/3754
+Minutes document number: none (action minutes)
+Minutes approved: not approved (no approval item found on any City Commission agenda through November 23, 2026)
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 926 blocks, each sentence timestamped (939 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (36 rows): 34 in general public comment, 2 in agenda item G4 (Rathco pilot cycle track contract)
+  public-comment-topics.csv  one row per topic each speaker mentioned (79 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (28 rows): outcome, vote, mover, video times, minutes page, packet pages
+  packet/         full agenda packet split into 22 agenda items and 51 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Staff record issue: the only minutes posted are "Action Minutes" (a summary of the actions taken, signed by City Clerk Scott A. Borling, with no document number, no approval date and no record of public comment), published on CivicClerk on 2025-03-27. None of the 132 City Commission agendas for meetings from May 13, 2024 through November 23, 2026 has an item to approve minutes for this meeting (checked 2026-11-30).
+  Staff record issue: G14: the agenda and the agenda report's recommendation list the appointees whose salaries are set as "City Manager, City Clerk, and the Internal Auditor", leaving out the City Attorney, but the agenda report's own figures, the resolution in the packet (packet pages 936 and 938) and the minutes include the City Attorney. Vice Mayor Hess pointed this out during the roll call (on video at 1:36:41).
+  All seven commissioners were present (per minutes).
+  Public comment: the action minutes do not record public comment, so names and residency come from the video. 34 people spoke in general public comment (5 of them unnamed on video, one of them a CJ's Pub employee speaking during the owner's turn) and 2 on G4. 18 of the 34 general speakers were tagged Streets and Traffic Safety (Safe Streets for All projects, the Lovell Street cycle track and an e-scooter proposal from Western Michigan University students) and 15 were tagged Homelessness (the proposed pod community near Julianne's restaurant and CJ's Pub). Topic tags are AI-assigned. After public comment the Mayor said nothing about the pods was on the agenda (on video at 1:30:54).
+  G4 (Rathco pilot cycle track contract) was moved to the regular agenda at the request of a member of the audience and approved 7-0 after H2. Commissioner Praedel abstained on G12, and Commissioner Wilson on G8 and G16 (per minutes and on video).
+  The agenda lists an invocation by Pastor Bret Laird of Calvary Bible Church; on video Commissioner Cooney gave the invocation (0:06:08).
+  N1: the Commission went into closed session and did not return to open session; the meeting adjourned at 9:08 p.m. (per minutes).
+  The captions have almost no punctuation, so each caption line has its own timestamp.
+
+Related meeting: 2024-04-15-committee-of-the-whole (5:00 PM, same day)
