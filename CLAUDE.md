@@ -179,7 +179,8 @@ Things to look for:
 - October to December 2024 is done (12 meetings plus the cancelled Dec 16 CoW), Nov 29, 2026.
 - July to September 2024 is done (12 meetings), Nov 30, 2026.
 - April to June 2024 is done (11 meetings; no Committee of the Whole on May 20), Nov 30, 2026.
-- Next backlog batch: January to March 2024 (was: April to June 2024). 2024 folders go in `kalamazoo-city/city-commission/2024/`. Then keep going back about three months at a time toward Jan 2020. For approval dates: the Nov 12, 2024 consent item G21 approved the Dec 4, Dec 11 and Dec 18, 2023 and Jan 2, 2024 minutes (copies in that packet, pages 354-391). Eight sets of Business Meeting minutes from Jan to May 2024 were posted on CivicClerk on 2025-03-27; the April and May ones turned out to be action minutes that were never approved, so check whether the January to March ones are full minutes, and search the 2024 agendas (plainText=true) for their approvals. Most 2024 CoW minutes are not posted.
+- January to March 2024 is done (13 meetings, including the Feb 17 retreat with no video), Nov 30, 2026. All of 2024 is now done.
+- Next backlog batch: October to December 2023. 2023 folders go in `kalamazoo-city/city-commission/2023/` (new year folder; check that build_checklist.py and check_site.py pick it up). Then keep going back about three months at a time toward Jan 2020. For approval dates: the Nov 12, 2024 consent item G21 approved the Dec 4, Dec 11 and Dec 18, 2023 minutes (copies in that packet, pages 354-391, which also hold the Jan 2, 2024 minutes; compare them with the posted copies word by word). Search the late 2023 and 2024 agendas (plainText=true) for other approvals.
 - The September 2026 meetings are not the focus right now; leave them until Kaleb asks.
 
 ## Decided after the flag recheck (Nov 28, 2026)
@@ -247,3 +248,13 @@ Things to look for:
 - Packets can repeat whole attachments from a later meeting (Jun 3 H3 = Jul 1 H4, pages 86-131 vs 112-155). Compare page text with the page numbers stripped and copy the typed pages and map summaries across, changing the page numbers.
 - Check that lengths and totals in resolution titles add up (Jun 3 G9 said 4,192 feet, the G7 total; its own streets add to 2,950).
 - update_roster.py can move staff first_seen back (Steve Vicenzi was CFO by Jun 3, 2024). name-pairs-checked.csv uses CRLF: append with \r\n and do not run sed over it.
+
+## Learned in the Jan to Mar 2024 batch (Nov 30, 2026)
+- Minutes: Jan 2 (both) are full minutes posted as unsigned DRAFTs, approved Nov 12, 2024 (G21). Jan 22 to Mar 18 Business are action minutes, never approved (Jan 22 is a scan). The Feb 17 retreat has full DRAFT minutes (CC-2024-07), never approved. No CoW from Jan 22 to Mar 18 has minutes.
+- Feb 17, 2024 retreat: no video on the City or Public Media Network channels (PMN's YouTube does not go back that far). With public speakers but no video, topic rows have a blank quote and time and a note saying the topic comes from the minutes; finish_tables.py needs a quote, so run it with a temporary one-line transcript and a placeholder quote, then blank the quote, time and link columns.
+- Feb 19, 2024 Business video has no captions and the action minutes have no public comment, so its public comment files have headers only.
+- Clipboard: one paste committed unrelated text from Kaleb's Mac clipboard to raw-inputs. Before committing a GitHub paste, read the editor content with `document.querySelector('.cm-content').cmTile.view.state.doc` and check its length and line count.
+- Packets repeat attachments across meetings when items are postponed or come back (Feb 5 G19/G20 = Feb 19 G8/G7; Feb 19 H1/H2 = Mar 4 F1/F2; Mar 4 G8 = Mar 18 G19). Compare scanned pages as images too, and copy typed pages and map summaries with the page numbers changed (including the "Page N of M" footer).
+- When the video shows a Commissioner reading packet text that the posted packet does not have, and the packet was published on the meeting day, log a possible "Packet posting date" issue (Mar 18, 2024 G5).
+- A speaker's home street address said on video is not recorded; say only that an address in the city was given.
+- Mar 18, 2024 CoW speaker "Doug Lesto" and Apr 15, 2024 "Doug Lisso" are grouped in name-variants.csv (captions only); Westwood is treated as a city neighborhood, as in the Apr 15 row.
