@@ -1,0 +1,12 @@
+Pages whose text was typed in or fixed by hand, checked against the page images:
+
+page 28 (G7, Potential Grade Crossing Closures Map): map page; the three "Potential Closure" marks and the main street names typed in by hand. Small labels are not typed in.
+page 64 (G14, amendment signature page): scanned page; the signature block was typed in by hand, with the handwritten date in brackets (the software also read "In all" as "Inall"). The City's date and signature lines are blank on this copy.
+page 69 (G14, original 2023 agreement signature page): scanned page; the signature block was typed in by hand, with the handwritten date in brackets.
+pages 70 and 71 (G14, 802 N. Westnedge "Billboard Picture" and "Aerial View"): the same parcel map (page 70 drawn, page 71 scanned); title, arrow label, parcel and street labels and legend typed in by hand. Small labels and map sources are not typed in. See the Notes in info.txt.
+page 72 (G14, Railroad Parcel billboard picture): photo with no text; described by hand.
+page 73 (G14, 4124 Manchester Road): screenshot of the City's GIS map; title, arrow label and parcel labels typed in by hand.
+page 88 (H1, Consumers Energy slide 4, chart): scanned slide; the notes and chart typed in by hand, with chart values read by eye.
+page 89 (H1, Consumers Energy slide 5, table): scanned slide; the table typed in by hand as rows. Each column's credits minus its payments equals its net savings.
+
+Other scanned pages (G8 pages 36-38, G12 pages 52-54, G13 pages 58-60, G14 pages 65-68, H1 pages 85-87 and 90-94) were read by software and checked against the page images; they read correctly apart from small character errors. Signatures and initials are not typed in. On page 90 the software kept the yearly table's numbers but some column headings are garbled; the summary rows match page 89.
