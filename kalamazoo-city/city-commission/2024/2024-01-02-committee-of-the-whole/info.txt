@@ -1,0 +1,39 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Committee of the Whole
+Date: 2024-01-02
+Scheduled start: 5:00 PM
+Called to order: 5:03 PM (per minutes)
+Adjourned: 5:59 PM (per minutes)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=4oZcmLS2VMY
+Note: the meeting starts about 4 minutes and 29 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/1039/files/agenda/2496
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/1039/files/agenda/2497
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/1039/files/agenda/3326
+Minutes document number: CC-2024-01
+Minutes approved: 2024-11-12 (consent item G21 at the November 12, 2024 Business Meeting, per its action minutes); the posted copy is still the unsigned DRAFT
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 426 blocks, each sentence timestamped (427 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (0 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (0 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (1 rows): outcome, vote, mover, video times, minutes page, packet pages
+  packet/         full agenda packet split into 1 agenda items and 1 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Staff record issue: the Commission approved these minutes on November 12, 2024 (consent item G21, per the November 12, 2024 action minutes), but the copy posted on CivicClerk (published 2024-11-11) is still the unsigned DRAFT with a blank approval date (checked 2026-11-30). The copy in the November 12, 2024 agenda packet (pages 384-385) has the same words.
+  Possible staff record issue: the minutes say a copy of the slides from the parks master plan presentation was filed with the papers for this meeting, but the slides are not in the packet (which holds the full draft plan instead) or on CivicClerk (checked 2026-11-30). This is only possible: "filed with the papers" may mean the Clerk's paper file, so it is not clear it was meant to be posted online.
+  Possible staff record issue: in the draft parks master plan (F1), the Henderson Park page (packet page 150, West Main Hill neighborhood) gives the same address as the Hays Park page (page 148, Edison neighborhood): 2001 Miller Road. This is only possible: the record does not show Henderson Park's address, and the plan is a consultant's draft.
+  All seven commissioners were present (per minutes and on video).
+  No one spoke at public comment. The minutes note that technical difficulties kept call-in comments from coming through; on video (0:05:40) the Deputy City Manager (named "Chamberlain" in the captions) said they were having trouble connecting, and the Mayor asked callers to call in at the 7:00 p.m. meeting.
+  F1: the packet holds the full draft Kalamazoo Parks and Recreation Master Plan 2024-2028 (229 pages). On video Director McVerry said a resolution to adopt it would come back on January 22, 2024.
+  On video (1:00:00) the Mayor said the Commission was adjourning to go into a training in the chambers.
+  The captions have almost no punctuation, so each caption line has its own timestamp.
+
+Related meeting: 2024-01-02-business (7:00 PM, same day)

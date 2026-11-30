@@ -1,0 +1,40 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Business Meeting
+Date: 2024-01-02
+Scheduled start: 7:00 PM
+Called to order: 7:02 PM (per minutes)
+Adjourned: 8:03 PM (per minutes)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=EZMc5Kg1vw8
+Note: the meeting starts about 3 minutes and 41 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/888/files/agenda/2500
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/888/files/agenda/2501
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/888/files/agenda/3746
+Minutes document number: CC-2024-02
+Minutes approved: 2024-11-12 (consent item G21 at the November 12, 2024 Business Meeting, per its action minutes); the posted copy is still the unsigned DRAFT
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 450 blocks, each sentence timestamped (454 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (2 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (7 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (9 rows): outcome, vote, mover, video times, minutes page, packet pages
+  packet/         full agenda packet split into 7 agenda items and 12 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Staff record issue: the Commission approved these minutes on November 12, 2024 (consent item G21, per the November 12, 2024 action minutes), but the copy posted on CivicClerk (published 2025-03-27) is still the unsigned DRAFT with a blank approval date (checked 2026-11-30). The copy in the November 12, 2024 agenda packet (pages 386-391) has the same words.
+  Possible staff record issue: H1 (pension ordinance, §2-237): the minutes say the Commission moved "to offer for first reading" the ordinance, but the agenda and the agenda report call for adoption, and on video the Mayor asks for "a motion to adopt" (0:32:40) and after the 7-0 roll call says "the ordinance is adopted" (0:34:27; https://www.youtube.com/watch?v=EZMc5Kg1vw8&t=1960s). No later City Commission agenda (145 agendas from January 2, 2024 to November 23, 2026, checked 2026-11-30) has a second reading of a §2-237 ordinance. This is only possible until the video is checked; the table follows the minutes.
+  Possible staff record issue: H1: the minutes say the ordinance "would increase the Normal Cost by $8.2 million per year", but on video CFO Vicenzi calls $8.2 million the overall cost (0:31:56), and the agenda report (packet page 30) gives a cost to the system of $3,856,725 and an increased normal cost of $202,974 a year. This is only possible: the captions are garbled at this point.
+  All seven commissioners were present (per minutes and on video).
+  Public comment: 2 people spoke in person; no one called in (per minutes; on video at 0:17:27). Names and residency are from the minutes. Topic tags are AI-assigned. Both speakers were tagged Homelessness.
+  F1 (FY2024 budget hearing, no action): no one spoke. The budget was set to come back for adoption on January 22, 2024.
+  I1: City Manager Ritsema announced that call-in public comment would end with the February 5, 2024 meetings.
+  I2: the Local Officers Compensation Commission's pay determination took effect January 11, 2024 without a Commission vote (per minutes).
+  The captions have almost no punctuation, so each caption line has its own timestamp.
+
+Related meeting: 2024-01-02-committee-of-the-whole (5:00 PM, same day)

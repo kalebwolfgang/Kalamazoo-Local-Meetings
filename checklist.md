@@ -2,11 +2,11 @@
 
 What has been collected and uploaded for each meeting, and what is still needed. Rebuilt by `tools/build_checklist.py` from `meeting-list.csv` and the meeting folders. Last rebuilt 2026-11-30.
 
-Goal: every City of Kalamazoo City Commission meeting back to January 2020. So far the meeting list covers April 2024 to September 2026. Earlier years are added to `meeting-list.csv` as we get to them.
+Goal: every City of Kalamazoo City Commission meeting back to January 2020. So far the meeting list covers January 2024 to September 2026. Earlier years are added to `meeting-list.csv` as we get to them.
 
 ## Summary
 
-- Done: 95
+- Done: 97
 - Done, waiting on minutes: 21
 - Not started: 4
 - Cancelled: 5
@@ -43,6 +43,8 @@ Goal: every City of Kalamazoo City Commission meeting back to January 2020. So f
 
 | Date | Meeting | Status | Transcript | Agenda | Packet | Minutes | Public comment | Agenda items | Notes |
 |---|---|---|---|---|---|---|---|---|---|
+| 2024-01-02 | Committee of the Whole | Done | yes | yes | yes | yes | yes | yes | Draft 5-year Parks and Recreation Master Plan presentation (OHM Advisors). No public comment (call-in not working). Minutes approved 2024-11-12 but posted only as a DRAFT. See info.txt and audit.csv for staff record issues. |
+| 2024-01-02 | Business Meeting | Done | yes | yes | yes | yes | yes | yes | 2 public comment rows; both tagged Homelessness (AI-assigned). FY2024 budget hearing (no action); pension ordinance §2-237 (minutes say first reading, video says adopted); call-in public comment to end February 5, 2024. Minutes approved 2024-11-12 but posted only as a DRAFT. See info.txt and audit.csv for staff record issues. |
 | 2024-04-01 | Committee of the Whole | Done, waiting on minutes | yes | yes | same as agenda | not posted yet | yes | yes | Follow up on the February 17, 2024 retreat (budget strategies) and the City Commission Initiative Fund. No minutes posted. See info.txt and audit.csv for staff record issues. |
 | 2024-04-01 | Business Meeting | Done | yes | yes | yes | yes | yes | yes | 16 public comment rows (15 general, 1 on H4); 12 of the 15 general speakers were tagged Streets and Traffic Safety (AI-assigned). Michigan Avenue two-way conversion design contract approved 5-1; GPI wastewater items approved. Only action minutes posted (2025-05-05), never approved (checked 2026-11-30). See info.txt and audit.csv for staff record issues. |
 | 2024-04-15 | Committee of the Whole | Done, waiting on minutes | yes | yes | same as agenda | not posted yet | yes | yes | Imagine Kalamazoo 2035 and Safe Streets for All presentations. 13 public comment rows from the video; 9 tagged Homelessness (proposed pod community; AI-assigned). The video starts partway through public comment. No minutes posted. See info.txt and audit.csv for staff record issues. |
