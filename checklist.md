@@ -6,8 +6,8 @@ Goal: every City of Kalamazoo City Commission meeting back to January 2020. So f
 
 ## Summary
 
-- Done: 102
-- Done, waiting on minutes: 25
+- Done: 103
+- Done, waiting on minutes: 26
 - Not started: 4
 - Cancelled: 5
 
@@ -17,6 +17,7 @@ Goal: every City of Kalamazoo City Commission meeting back to January 2020. So f
 - 2024-02-05 Committee of the Whole: add minutes once the city posts them
 - 2024-02-19 Committee of the Whole: add minutes once the city posts them
 - 2024-03-04 Committee of the Whole: add minutes once the city posts them
+- 2024-03-18 Committee of the Whole: add minutes once the city posts them
 - 2024-04-01 Committee of the Whole: add minutes once the city posts them
 - 2024-04-15 Committee of the Whole: add minutes once the city posts them
 - 2024-05-13 Committee of the Whole: add minutes once the city posts them
@@ -58,6 +59,8 @@ Goal: every City of Kalamazoo City Commission meeting back to January 2020. So f
 | 2024-02-19 | Business Meeting | Done | yes | yes | yes | yes | yes | yes | Arcadia Creek Festival Place ARPA allocation approved 5-2; bond notices of intent; West Street and alley vacations. Video has no captions; action minutes only, never approved. See info.txt and audit.csv for staff record issues. |
 | 2024-03-04 | Committee of the Whole | Done, waiting on minutes | yes | yes | same as agenda | not posted yet | yes | yes | Housing Development Fund programs presentation. No minutes posted. See info.txt and audit.csv for staff record issues. |
 | 2024-03-04 | Business Meeting | Done | yes | yes | yes | yes | yes | yes | Rezonings of 1316 S. Park Street and 107 Reed Avenue adopted; DEGA plan amendment hearing; Aunt Millie's Southside Park license; non-copper water service contract. Action minutes only, never approved. See info.txt and audit.csv for staff record issues. |
+| 2024-03-18 | Committee of the Whole | Done, waiting on minutes | yes | yes | same as agenda | not posted yet | yes | yes | Presentations by the presidents of Kalamazoo College, KVCC and WMU. No minutes posted. See info.txt and audit.csv for staff record issues. |
+| 2024-03-18 | Business Meeting | Done | yes | yes | yes | yes | yes | yes | Canine Sledge recognition; six consent items moved to the regular agenda by the public; DEGA plan amendment adopted; 322 E. Stockbridge demolition agreement; closed session. Packet published on the meeting day. Action minutes only, never approved. See info.txt and audit.csv for staff record issues. |
 | 2024-04-01 | Committee of the Whole | Done, waiting on minutes | yes | yes | same as agenda | not posted yet | yes | yes | Follow up on the February 17, 2024 retreat (budget strategies) and the City Commission Initiative Fund. No minutes posted. See info.txt and audit.csv for staff record issues. |
 | 2024-04-01 | Business Meeting | Done | yes | yes | yes | yes | yes | yes | 16 public comment rows (15 general, 1 on H4); 12 of the 15 general speakers were tagged Streets and Traffic Safety (AI-assigned). Michigan Avenue two-way conversion design contract approved 5-1; GPI wastewater items approved. Only action minutes posted (2025-05-05), never approved (checked 2026-11-30). See info.txt and audit.csv for staff record issues. |
 | 2024-04-15 | Committee of the Whole | Done, waiting on minutes | yes | yes | same as agenda | not posted yet | yes | yes | Imagine Kalamazoo 2035 and Safe Streets for All presentations. 13 public comment rows from the video; 9 tagged Homelessness (proposed pod community; AI-assigned). The video starts partway through public comment. No minutes posted. See info.txt and audit.csv for staff record issues. |
