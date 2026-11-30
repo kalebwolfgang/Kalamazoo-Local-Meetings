@@ -4,7 +4,7 @@ Read this before doing any work here. Add to it whenever you learn something new
 
 ## The goal
 
-A public archive of City of Kalamazoo City Commission meetings, going back to January 2020. Done so far: January to September 2026, all of 2025, and October to December 2024 (backlog). `checklist.md` shows what is done and what is left.
+A public archive of City of Kalamazoo City Commission meetings, going back to January 2020. Done so far: January to September 2026, all of 2025, and July to December 2024 (backlog). `checklist.md` shows what is done and what is left.
 
 ## How Kaleb wants to work
 
@@ -176,7 +176,8 @@ Things to look for:
 - April to June 2025 is done (13 meetings).
 - January to March 2025 is done (14 meetings, including the Mar 8 retreat with no video and the Mar 31 Special Business Meeting). All of 2025 is now done.
 - October to December 2024 is done (12 meetings plus the cancelled Dec 16 CoW), Nov 29, 2026.
-- Next backlog batch: July to September 2024 (was: October to December 2024). 2024 folders go in `kalamazoo-city/city-commission/2024/`. Then keep going back about three months at a time toward Jan 2020. For approval dates: the Nov 12, 2024 consent item G21 approved the Dec 4, Dec 11 and Dec 18, 2023 and Jan 2, 2024 minutes (copies in that packet, pages 354-391). Full minutes for eight Business Meetings from Jan to May 2024 were posted on CivicClerk on 2025-03-27; search the 2024 agendas (plainText=true) for their approvals. Most 2024 CoW minutes are not posted.
+- July to September 2024 is done (12 meetings), Nov 30, 2026.
+- Next backlog batch: April to June 2024 (was: July to September 2024). 2024 folders go in `kalamazoo-city/city-commission/2024/`. Then keep going back about three months at a time toward Jan 2020. For approval dates: the Nov 12, 2024 consent item G21 approved the Dec 4, Dec 11 and Dec 18, 2023 and Jan 2, 2024 minutes (copies in that packet, pages 354-391). Full minutes for eight Business Meetings from Jan to May 2024 were posted on CivicClerk on 2025-03-27; search the 2024 agendas (plainText=true) for their approvals. Most 2024 CoW minutes are not posted.
 - The September 2026 meetings are not the focus right now; leave them until Kaleb asks.
 
 ## Decided after the flag recheck (Nov 28, 2026)
@@ -229,3 +230,10 @@ Things to look for:
 - Speakers with no minutes but a name in later minutes use the minutes spelling, with the caption spelling in time_note (Tobi Hanna-Davies, Shona Espinoza, Charles Hannah, Gwendolyn Hooker, Jeff Messer, K, Alfonso Harris, Chase Platte). Chase Platte (Dec 16, 2024 minutes) appears in captions as Patty, Platty, PTY, clatty.
 - Nov 12, 2024: the Commission voted 6-1 to end the public's option to remove consent items and to raise public comment to four minutes (logged as "Added").
 - update_roster.py with a JSON row for someone already in the roster adds a duplicate. Pass existing people in the names list instead.
+
+## Learned in the Jul to Sep 2024 batch (Nov 30, 2026)
+- Minutes: Jul 1, 2024 Business has full minutes (CC-2024-27) posted only as a signed DRAFT; Jul 15 to Sep 16 Business have only action minutes (Sep ones published 2024-12-16), none ever approved. Aug 12 CoW has DRAFT minutes; the other 2024 CoWs in this batch have none. Before Oct 7, 2024 the public could still move consent items (Sep 16: nine items moved at a member of the public's request).
+- Action minutes can disagree with the video on votes (Sep 16 H2: Hoffman says "no" on video, minutes say 6-0). Log it as a possible "Minutes and video differ" row and keep the minutes' vote.
+- Aug 12, 2024 CoW video has no captions: transcript.txt holds only the header and a line saying so (check_site.py needs the file when there is a video).
+- Spellings from later minutes for 2024 speakers and staff: Ray Sweany, Zachary Lassiter, Mattie Jordan-Woods, Beth van den Hombergh (Planning Commission draft minutes in the Aug 19 and Sep 3 packets), Jane Ghosh (Discover Kalamazoo), Sarah Van Hyfte (Assistant City Attorney).
+- Write notes without he or she for anyone (speakers, commissioners, staff): use the name or role again.
