@@ -257,4 +257,4 @@ Things to look for:
 - Packets repeat attachments across meetings when items are postponed or come back (Feb 5 G19/G20 = Feb 19 G8/G7; Feb 19 H1/H2 = Mar 4 F1/F2; Mar 4 G8 = Mar 18 G19). Compare scanned pages as images too, and copy typed pages and map summaries with the page numbers changed (including the "Page N of M" footer).
 - When the video shows a Commissioner reading packet text that the posted packet does not have, and the packet was published on the meeting day, log a possible "Packet posting date" issue (Mar 18, 2024 G5).
 - A speaker's home street address said on video is not recorded; say only that an address in the city was given.
-- Mar 18, 2024 CoW speaker "Doug Lesto" and Apr 15, 2024 "Doug Lisso" are grouped in name-variants.csv (captions only); Westwood is treated as a city neighborhood, as in the Apr 15 row.
+- Mar 18, 2024 CoW speaker "Doug Lesto" and Apr 15, 2024 "Doug Lisso" are grouped in name-variants.csv (captions only); Kaleb confirmed on Nov 30, 2026 from both clips that they are the same person (spelling still unconfirmed). Westwood is treated as a city neighborhood, as in the Apr 15 row.
