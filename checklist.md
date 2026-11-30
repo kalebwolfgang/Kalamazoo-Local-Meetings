@@ -6,8 +6,8 @@ Goal: every City of Kalamazoo City Commission meeting back to January 2020. So f
 
 ## Summary
 
-- Done: 92
-- Done, waiting on minutes: 20
+- Done: 93
+- Done, waiting on minutes: 21
 - Not started: 4
 - Cancelled: 5
 
@@ -16,6 +16,7 @@ Goal: every City of Kalamazoo City Commission meeting back to January 2020. So f
 - 2024-04-01 Committee of the Whole: add minutes once the city posts them
 - 2024-04-15 Committee of the Whole: add minutes once the city posts them
 - 2024-05-13 Committee of the Whole: add minutes once the city posts them
+- 2024-06-03 Committee of the Whole: add minutes once the city posts them
 - 2024-07-01 Committee of the Whole: add minutes once the city posts them
 - 2024-07-15 Committee of the Whole: add minutes once the city posts them
 - 2024-08-19 Committee of the Whole: add minutes once the city posts them
@@ -49,6 +50,8 @@ Goal: every City of Kalamazoo City Commission meeting back to January 2020. So f
 | 2024-05-13 | Committee of the Whole | Done, waiting on minutes | yes | yes | same as agenda | not posted yet | yes | yes | 7 public comment rows from the video. City Commission Initiatives Fund: on video the Commission voted 6-0 to fund a YWCA reproductive health fund, a human trafficking fund and water bill assistance. No minutes posted. See info.txt and audit.csv for staff record issues. |
 | 2024-05-13 | Business Meeting | Done | yes | yes | yes | yes | yes | yes | 5 public comment rows (3 general, 2 on G23). PY2024 HUD Action Plan approved after a public hearing; Tiny Houses of Hope grant moved to HOPE Thru Navigation; Gilmore crime analyst grant accepted. Only action minutes posted (2025-03-27), never approved (checked 2026-11-30). See info.txt and audit.csv for staff record issues. |
 | 2024-05-20 | Business Meeting | Done | yes | yes | yes | yes | yes | yes | 8 public comment rows (7 general, 1 on G2); 6 of the 7 general speakers tagged Housing (AI-assigned). Proclamation supporting local autonomy for rent control; FY2025 DWSRF project plan adopted; WMU downtown study approved. Only action minutes posted (2025-03-27), never approved (checked 2026-11-30). See info.txt and audit.csv for staff record issues. |
+| 2024-06-03 | Committee of the Whole | Done, waiting on minutes | yes | yes | same as agenda | not posted yet | yes | yes | 2 public comment rows from the video. Kalamazoo Foundation for Excellence endowment presentation. No minutes posted. See info.txt and audit.csv for staff record issues. |
+| 2024-06-03 | Business Meeting | Done | yes | yes | yes | yes | yes | yes | 13 public comment rows (10 general, 3 on G8). $12.3 million Reconnecting Communities grant accepted; Peake Road and Circle Street play street decertified; parking ordinance (H3) removed; $300,000 offer of judgement after closed session. Only action minutes posted (2024-06-06), never approved (checked 2026-11-30). See info.txt and audit.csv for staff record issues. |
 | 2024-07-01 | Committee of the Whole | Done, waiting on minutes | yes | yes | same as agenda | not posted yet | yes | yes | Flood mitigation projects update by Public Services Director Baker. No minutes posted. See info.txt and audit.csv for staff record issues. |
 | 2024-07-01 | Business Meeting | Done | yes | yes | yes | yes | yes | yes | 11 public comment rows (10 general, 1 on H4). Floodplain and downtown parking ordinances offered for first reading; $306,763.76 settlement approved after a closed session. Only DRAFT minutes posted, never approved (checked 2026-11-30). See info.txt and audit.csv for staff record issues. |
 | 2024-07-15 | Committee of the Whole | Done, waiting on minutes | yes | yes | yes | not posted yet | yes | yes | Economic Development Strategy draft framework (Camoin Associates). Sidewalk snow clearing update moved to August 12. No minutes posted. See info.txt and audit.csv for staff record issues. |
