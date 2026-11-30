@@ -1,0 +1,32 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Committee of the Whole
+Date: 2024-03-04
+Scheduled start: 5:00 PM
+Called to order: not recorded (minutes not posted yet)
+Adjourned: not recorded (minutes not posted yet)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=_oKpCtqjpSw
+Note: the meeting starts about 58 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/1016/files/agenda/2668
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/1016/files/agenda/2669 (same as the agenda, no attachments; not stored separately)
+Minutes: none posted on CivicClerk (checked 2026-11-30). Add them if they are posted.
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 572 blocks, each sentence timestamped (572 timestamps)
+  agenda.txt      full agenda text
+  public-comment.csv  one row per public comment speaker (3 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (11 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (1 rows): outcome, vote, mover, video times, minutes page, packet pages
+
+Notes:
+  Staff record issue: no minutes are posted on CivicClerk (checked 2026-11-30), and none of the City Commission agendas for meetings from March 18, 2024 through November 23, 2026 has an item to approve them.
+  No minutes have been posted, so attendance, speaker names and the work session summary come from the video. At the roll call (0:01:15) the captions show no answer from Commissioners Cooney and Decker; the Commission excused Commissioner Decker by voice vote (0:01:32; moved by Vice Mayor Hess, supported by Commissioner Hoffman). Commissioner Cooney took part later in the meeting (1:07:02), so the captions do not show when Commissioner Cooney arrived.
+  Public comment: 3 people spoke, with names as said on video and spelled as in other records. Topic tags are AI-assigned.
+  F1: the slides shown on screen are not in the packet, which is only the agenda.
+  No Commissioner comments were offered (1:16:12).
+  The captions have almost no punctuation, so each caption line has its own timestamp.
+
+Related meeting: 2024-03-04-business (7:00 PM, same day)

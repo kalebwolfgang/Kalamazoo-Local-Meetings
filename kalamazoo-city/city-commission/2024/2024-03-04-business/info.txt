@@ -1,0 +1,42 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Business Meeting
+Date: 2024-03-04
+Scheduled start: 7:00 PM
+Called to order: 7:00 PM (per minutes)
+Adjourned: 8:21 PM (per minutes)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=x8ORzNUW1_Y
+Note: the meeting starts about 2 minutes and 57 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/902/files/agenda/2673
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/902/files/agenda/2674
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/902/files/agenda/3752
+Minutes document number: none (action minutes)
+Minutes approved: not approved (action minutes; no later agenda approves them, checked 2026-11-30)
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 595 blocks, each sentence timestamped (595 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (8 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (25 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (15 rows): outcome, vote, mover, video times, minutes page, packet pages
+  packet/         full agenda packet split into 13 agenda items and 36 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Staff record issue: the only minutes posted are "Action Minutes" (a summary of the actions taken, signed by City Clerk Scott A. Borling, with no document number, no approval date and no record of public comment), published on CivicClerk on 2025-03-27. None of the City Commission agendas for meetings from March 18, 2024 through November 23, 2026 has an item to approve minutes for this meeting (checked 2026-11-30).
+  Staff record issue: the letters to the property owners attached to F1 and F2 (packet pages 8 and 23, the same letters as in the February 19, 2024 packet) are dated "January, 8 2023" and refer to "the February 1, 2023 Planning Commission meeting", but they describe the City Commission's November 2023 rezoning, and the Planning Commission minutes in the F1 attachments (pages 13-18) are from February 1, 2024 (checked on the page images).
+  Possible staff record issue: for G5, the agenda report and the license agreement place Southside Park at 2100 Race Street and license "the westerly 200 feet" of the park, while the attached plan set gives the project address as 2156 Race Street and the Exhibit A parking diagram (page 76) shows the area as 132'-3" wide. This is only possible: the park may have more than one address, and the diagram may show only the parking area.
+  Possible staff record issue: for G7, the easement agreement places the land in Texas Township, but the CESO easement exhibit and description (pages 103-104) say "City of Kalamazoo, County of Kalamazoo". This is only possible: the record does not show which is right.
+  The action minutes do not record public comment, so speaker names and residency come from the video (8 people spoke; names as heard in the captions or as spelled in other records, see time_note). Topic tags are AI-assigned.
+  Commissioner Decker was absent and excused (motion by Commissioner Hoffman, supported by Commissioner Praedel, voice vote, on video at 0:03:29); the Mayor said Commissioner Decker had family responsibilities (1:21:31).
+  Consent agenda: G1 to G7 approved and G8 postponed to March 18, 2024, 6-0 (per minutes and on video).
+  F1 and F2 repeat the rezoning attachments from the February 19, 2024 packet; the typed-in map pages were copied from there (see packet/corrections.txt).
+  I2: the City Clerk's report holds a petition from City residents about quality-of-life policing (packet pages 114-115).
+  The meeting adjourned at 8:21 p.m. (per minutes).
+  The captions have almost no punctuation, so each caption line has its own timestamp.
+
+Related meeting: 2024-03-04-committee-of-the-whole (5:00 PM, same day)
