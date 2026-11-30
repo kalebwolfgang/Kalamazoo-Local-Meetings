@@ -1,0 +1,48 @@
+name: fetch-meeting-inputs
+on:
+  push:
+    branches: [raw-inputs]
+    paths: [requests.csv]
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install qpdf
+        run: sudo apt-get install -y -q qpdf
+      - name: Download agendas, packets, minutes
+        run: |
+          tail -n +2 requests.csv | while IFS=, read -r date type event agenda packet minutes video; do
+            d="inputs/$date-$type"
+            [ -f "$d/done.txt" ] && continue  # finished meeting, PDFs deleted on purpose
+            mkdir -p "$d"
+            for pair in "agenda:$agenda" "packet:$packet" "minutes:$minutes"; do
+              name=${pair%%:*}; id=${pair##*:}
+              [ -z "$id" ] && continue
+              if [ -f "$d/$name.pdf" ] || compgen -G "$d/$name-part*.pdf" >/dev/null; then continue; fi  # already downloaded
+              curl -sSfL --retry 3 -o "$d/$name.pdf" "https://kalamazoomi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=$id,plainText=false)" || echo "FAILED $name" >> "$d/log.txt"
+            done
+            find "$d" -name '*.pdf' -size +95M | while read -r big; do
+              # Split into parts of whole pages, each under about 90 MB: measure each page alone, then group neighbours.
+              mb=$(du -m "$big" | cut -f1); n=$(qpdf --show-npages "$big"); t=$(mktemp -d); limit=$(( 90 * 1024 * 1024 ))
+              qpdf --warning-exit-0 --split-pages "$big" "$t/p-%d.pdf"
+              s=1; i=1; size=0
+              for p in $(seq 1 $n); do
+                f=$(ls "$t"/p-*.pdf | sort -t- -k2 -n | sed -n "${p}p"); ps=$(stat -c %s "$f")
+                if [ $p -gt $s ] && [ $(( size + ps )) -gt $limit ]; then
+                  qpdf --warning-exit-0 "$big" --pages . $s-$(( p - 1 )) -- "${big%.pdf}-part$i-pages-$s-$(( p - 1 )).pdf"; i=$(( i + 1 )); s=$p; size=0
+                fi
+                size=$(( size + ps ))
+              done
+              qpdf --warning-exit-0 "$big" --pages . $s-$n -- "${big%.pdf}-part$i-pages-$s-$n.pdf"
+              rm -rf "$t"
+              echo "SPLIT $(basename "$big") ($mb MB, $n pages) into $i parts" >> "$d/log.txt"; rm "$big"
+              find "$d" -name '*-part*.pdf' -size +95M | while read -r p2; do echo "PART STILL TOO BIG $(basename "$p2")" >> "$d/log.txt"; rm "$p2"; done
+            done
+          done
+      - name: Save to branch
+        run: |
+          git config user.name "fetch-bot"; git config user.email "fetch-bot@users.noreply.github.com"
+          git add inputs; git commit -qm "Fetched inputs" || echo nothing; git pull --rebase -q; git push
