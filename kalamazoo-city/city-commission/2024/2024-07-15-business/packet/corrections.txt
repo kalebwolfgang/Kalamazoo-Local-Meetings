@@ -1,0 +1,10 @@
+Pages whose text was typed in or fixed by hand, checked against the page images:
+
+pages 28, 38, 42, 47, 51, 54, 57, 62, 67, 72, 76, 83, 90, 93, 96, 101, 104, 108, 112, 118, 122, 126, 130, 134, 138, 142, 146, 150, 154, 158, 164, 168, 172, 176, 180, 185, 189, 194, 198, 202 and 206 (G6, Brownfield Plan site maps): scanned map pages; the software text was not usable, so each map's title was typed in by hand. Street names, parcel labels and acreages on the maps are not typed in.
+page 29 (G6): scanned page whose only text is "***INSERT UPDATED DEGA MAP***"; the software read it correctly (see the Notes in info.txt).
+pages 220 and 221 (G8, purchase agreement pages 3 and 4): the same pages as July 1, 2024 packet pages 97 and 98 (same page images); the typed-in text was copied from there.
+pages 236, 240, 245, 248, 254 and 298 (H1, Westwood Neighborhood Plan): picture pages; section titles typed in by hand and the photos described.
+pages 396 and 397 (H6, Strategic Blueprint parking occupancy maps): map legends typed in by hand, copied from July 1, 2024 packet pages 126 and 127 (same pages).
+page 425 (H6, overnight on-street residential permit map and rates): the same page as July 1, 2024 packet page 155; the typed-in title, rate table and map labels were copied from there. The software's table file for this page was not usable and was removed.
+
+Other scanned pages (G8 pages 218-219) were read by software and checked against the page images; they read correctly apart from small character errors. Signatures and initials are not typed in. Page 424 (H6, Fiscal Impact Rate Survey) is blank apart from the page number, as on July 1. Pages 239, 247, 253, 264, 284, 292 and 297 (H1) say "This page is intentionally left blank."
