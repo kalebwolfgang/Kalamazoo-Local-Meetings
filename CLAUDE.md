@@ -118,7 +118,8 @@ Commit as "Claude" and end the message with the session attribution lines. To pu
 - Check that lengths and totals in titles add up (Jun 3, 2024 G9 said 4,192 feet, the G7 total; its own streets add to 2,950).
 - Committee of the Whole packets sometimes include the slides; only log "Not posted" when the slides are really missing.
 - Helpers: `tools/sheet.py` and `tools/thumbs.py` make contact sheets of page images to look at many pages at once.
-- Scanned pages: the software often drops list numbers and letters ("1." becomes "." or "1,"), misreads names, and can silently fix a typo that is in the original. Read each scanned page against its image, put back what was lost, keep the original's own typos, and start the page note with "[scanned page, text read by software, then checked against the page image on DATE ...]".
+- Scanned pages (Kaleb's rule, Nov 30, 2026: read every scanned text page against its image): the software often drops list numbers and letters ("1." becomes "." or "1,"), misreads names, and can silently fix a typo that is in the original. Read each scanned page against its image, put back what was lost, keep the original's own typos, and start the page note with "[scanned page, text read by software, then checked against the page image on DATE ...]". A meeting is not done while any packet page still says "may contain small errors".
+- Copying checked text to a repeated page: only when both the page images and the original software text match (word diff of the text at an earlier commit). A low-resolution image check alone missed a changed dollar amount and contract number (Sep 8, 2026 H3 and H4 Exhibit 1).
 
 ## Public comment, names and residency
 
