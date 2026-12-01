@@ -4,7 +4,7 @@ Read this before doing any work here. Add to it whenever you learn something new
 
 ## The goal
 
-A public archive of City of Kalamazoo City Commission meetings, going back to January 2020. Done so far: January 2024 to August 2026. `checklist.md` shows what is done and what is left; `meeting-list.csv` lists every meeting expected from January 2024 on.
+A public archive of City of Kalamazoo City Commission meetings, going back to January 2020. Done so far: January 2024 to November 23, 2026 (current as of Nov 30, 2026). `checklist.md` shows what is done and what is left; `meeting-list.csv` lists every meeting expected from January 2024 on.
 
 ## How Kaleb wants to work
 
@@ -25,7 +25,7 @@ Your workspace cannot reach CivicClerk or YouTube directly. Two side routes are 
 - That branch has a GitHub Actions job (`.github/workflows/fetch.yml`) that runs when `requests.csv` on that branch changes. It downloads each file from CivicClerk into `inputs/DATE-TYPE/` (agenda.pdf, packet.pdf, minutes.pdf) and commits them to the branch.
 - `requests.csv` columns: `date,type,event,agenda,packet,minutes,video` (CivicClerk file IDs). To fetch more, add rows, commit, push the branch, wait about 2 minutes, then `git fetch origin raw-inputs`.
 - The job's push can clash with transcript commits made at the same time ("cannot lock ref"). Rerun it with `gh run rerun ID -R kalebwolfgang/Kalamazoo-Local-Meetings`.
-- Files over 95 MB are split into parts with qpdf (`packet-part1-pages-1-268.pdf` and so on). Since Nov 28, 2026 (Kaleb's OK) the job measures each page and groups neighbouring pages into parts under about 90 MB, so a part is only lost if a single page is over the limit; if that happens, Kaleb will download and upload the file. Join the parts before splitting by bookmarks, and say in info.txt that the packet came in parts.
+- Files over 95 MB are split into parts with qpdf (`packet-part1-pages-1-268.pdf` and so on). Since Nov 28, 2026 (Kaleb's OK) the job measures each page and groups neighbouring pages into parts under about 90 MB, so a part is only lost if a single page is over the limit; if that happens, Kaleb will download and upload the file. Join the parts before splitting by bookmarks, and say in info.txt that the packet came in parts. Join with `qpdf part1.pdf --pages . part2.pdf -- joined.pdf`: `qpdf --empty` drops the bookmarks that split_packet.py needs. If they are lost, rebuild them from both parts' outlines, adding the first part's page count to the second part's page numbers (done for Sep 8, 2026).
 - PDFs are only kept until a meeting is finished (checklist status "Done"). Kaleb's rule (Nov 28, 2026): once a meeting is fully logged, delete its PDFs from `raw-inputs` and add `inputs/FOLDER/done.txt`; keep PDFs for any meeting that is not finished, including "Done, waiting on minutes". The city hosts the originals, so no other copy is kept. The job skips folders with `done.txt` and files already downloaded. To get a deleted PDF back, remove that folder's `done.txt` and push a change to `requests.csv`.
 - The branch was restarted as a single commit on Nov 28 and again on Nov 30, 2026 (Kaleb's OK) so deleted PDFs stop taking space. It can be restarted the same way again, with Kaleb's OK.
 - Never put PDFs on `main`. The README says originals are linked, not stored.
@@ -68,7 +68,7 @@ Work in a scratch folder (for example `/home/claude/w/DATE/TYPE/`) with `raw/` (
    - `tools/finish_tables.py DIR VIDEO topics.csv` must print `ok`. It checks every quote against the transcript, adds the absent count to every vote, fills `outcome_type`, `amounts` and `other_party`, and stops if any speaker has no topic row. `tools/checkq.py` lists quotes it will not find, so you can fix them first.
    - Then `tools/check_turns.py out` must print `ok`. It lists topic quotes that landed outside their speaker's turn (quotes are placed at their first match); lengthen those quotes and rerun finish_tables.
 6. **Votes and appointments.** `tools/build_votes.py out` writes attendance.csv and votes.csv; if it stops, settle the vote in `rosters/vote-overrides/FOLDER.json` (format in the script) and say why in the notes. Update `rosters/commission-seats.csv` when the Commission changes. `tools/appointments.py out` writes appointments.csv; read its rows.
-7. **info.txt.** `tools/write_info.py` with a notes file. Notes cover absences, items moved or withdrawn, abstentions, and anything where the video and the minutes differ (the minutes win). Staff record issues go first (see "Audit").
+7. **info.txt.** `tools/write_info.py` with a notes file (it writes "Scheduled start: 5:00 PM" for every special Business Meeting; fix the line by hand when the agenda gives another time, as on Nov 23, 2026). Notes cover absences, items moved or withdrawn, abstentions, and anything where the video and the minutes differ (the minutes win). Staff record issues go first (see "Audit").
 8. **Commit.** `tools/install_meeting.py out DATE TYPE`, add the date to `meeting-list.csv` if it is missing, add its files to `civicclerk-files.csv`, run `tools/link_items.py`, `tools/meeting_fields.py`, `tools/build_checklist.py`, `tools/add_chapters.py DIR` (the chapter list at the top of each transcript), `tools/build_tables.py`, then `python3 tools/check_site.py` (it must say 0 problems), commit, push, and check GitHub. For each `NAME:` line check_site prints, either add the spelling to its group in `rosters/name-variants.csv` or, if they are different people, add the pair to `rosters/name-pairs-checked.csv` (CRLF: append with \r\n, do not run sed over it).
 9. **Wrap up.** Delete the meeting's PDFs from `raw-inputs` and add `done.txt` once it is "Done".
 
@@ -130,6 +130,7 @@ Commit as "Claude" and end the message with the session attribution lines. To pu
 - An anonymous speaker who says a name on video: keep "Anonymous speaker" as the minutes give it, and put the name in `time_note` as `Name heard on video: "NAME" (captions, not confirmed)`. Do not add it to `name-variants.csv`. Log it as a possible "Minutes and video differ" issue.
 - Keep names exactly as the minutes spell them, even when another meeting spells the same person differently. Mention it in the notes.
 - A meeting with no public comment still gets `public-comment.csv` and `public-comment-topics.csv`, with headers only.
+- Very long public comment (Nov 23, 2026: 100 comments in five hours): split the captions into turns at "next please", read every turn in full, and watch for a new speaker who starts without one. Do not quote personal stories about a family member held by immigration authorities; tag the topic and say so in the note.
 - Write notes without he or she for anyone (speakers, commissioners, staff): use the name or role again. check_site.py checks this.
 
 ### Names and counting people (Kaleb's rule, Nov 28, 2026)
@@ -138,7 +139,7 @@ Commit as "Claude" and end the message with the session attribution lines. To pu
 - Count each anonymous or unnamed speaker as a separate person.
 - `rosters/name-variants.csv` lists names that are probably the same person spelled differently in different records, one row per spelling, grouped by `name_group`. It is a search aid, not a merge. When a new spelling shows up, add it to the group (or start a group) and say how sure it is in `note`. When the minutes give only a first name, or the captions give a different name, add the other names (kind "captions only") so a search for the full name still finds the row; mark them not confirmed.
 - A row can say a speaker confirmed who they were. Only write this when the person tells us directly. Kaleb has confirmed some from video clips (Doug Lisso and Doug Lesto, Nov 30, 2026: same person, spelling still unconfirmed).
-- Staff in the roster: Patsy Moore was Interim City Manager in late 2025 (Malcolm Hankins started 2026-01-05); Steve Vicenzi was CFO by Jun 3, 2024. `update_roster.py` can move `first_seen` back for older meetings.
+- Staff in the roster: Patsy Moore was Interim City Manager in late 2025 (Malcolm Hankins started 2026-01-05); Steve Vicenzi was CFO by Jun 3, 2024. David Marquardt is Deputy City Manager (captioned "David marwat" on Nov 9, 2026). Check the roster before writing a staff name heard only in the captions. `update_roster.py` can move `first_seen` back for older meetings.
 - Spellings from later records used so far: Tobi Hanna-Davies, Shona Espinoza, Charles Hannah, Gwendolyn Hooker, Jeff Messer, K, Alfonso Harris, Chase Platte (captions: Patty, Platty, PTY, clatty), Ray Sweany, Zachary Lassiter, Mattie Jordan-Woods, Beth van den Hombergh, Jane Ghosh, Sarah Van Hyfte (Assistant City Attorney).
 
 ## Tagging and topics
@@ -187,11 +188,13 @@ Things to look for:
 - `llms.txt` is a one-page map for AI tools (Kaleb's OK, Nov 30, 2026). Update its coverage dates and "what is missing" list when a batch of meetings is added.
 - `columns.csv` explains every column of every table. A new column needs a row there (check_site.py checks).
 - `/home/claude/w/` is scratch only; anything worth keeping goes in `tools/`.
+- Do not edit a CSV with a plain text replace when the new text has quote marks (it breaks the quoting and build_tables.py fails). Change the scratch tables script and rerun it and finish_tables.py, or use the csv module.
 
 ## Open items
 
-- Sep 8 and Sep 21, 2026 are not processed yet (leave them until Kaleb asks). The Sep 8, 2026 Business packet is over 100 MB and is saved in two parts on raw-inputs (pages 1-268 and 269-536).
-- Minutes not posted yet (checked 2026-11-28): Jul 6, Aug 10 (both), Aug 17 (both), Sep 8 (both), Sep 21 Business, 2026. None of these has been on a Business Meeting agenda for approval through Nov 16, 2026.
+- Minutes not posted yet (checked 2026-11-30): Jul 6, Aug 10 (both), Aug 17 (both), Sep 8 (both), Sep 21 Business, Oct 5 Business, Oct 19 (both), Nov 9 (both), Nov 16 (both) and the Nov 23 special meeting, 2026. Sep 21 and Oct 5 CoW minutes are posted only as unsigned DRAFTs. None of these has been on an agenda for approval through Nov 23, 2026.
+- Nov 16, 2026 G10 (taken up as H2): the roll call answer for Commissioner Slaby is captioned "Slaby here"; it is recorded as a no (5-2), a labeled judgment call. Check it against the minutes when they are posted.
+- Nov 23, 2026 special meeting: 100 public comments, names mostly from the captions. Two general public comment speakers said they were children or high school students; their names are recorded as given (as on Aug 17, 2026) but not their ages. Kaleb has not yet decided whether children's names should be withheld.
 - May 18, 2026: both sets of minutes were posted only as unsigned DRAFTs. Replace minutes.txt and the approval date when the approved version is posted. (The CoW had no packet because the whole meeting was a closed session.)
 - Posted only as unsigned DRAFTs even though approved: May 18 (both, approved Jun 1), Jun 1 and Jun 15 Business (approved Jul 6), Jul 20 (both, approved Aug 10), 2026.
 - Jun 15, 2026 CoW minutes: never posted; the text comes from the July 6, 2026 packet (G19).
@@ -204,9 +207,9 @@ Things to look for:
 
 ## Next step (updated Nov 30, 2026)
 
-- Done: January 2024 to August 2026 (all of 2024 and 2025).
+- Done: January 2024 to November 23, 2026 (all City Commission meetings held through Nov 30, 2026).
 - Order Kaleb agreed on Nov 30, 2026:
-  1. Get the City Commission current: Sep 8 and Sep 21, 2026, then every meeting after that up to today. Check CivicClerk for the full list (special meetings too) and add any missing rows to meeting-list.csv. Update llms.txt coverage when done.
+  1. Done Nov 30, 2026: the City Commission is current. Keep it current: add each new meeting (the next is Dec 7, 2026, with the FY2027 budget vote) and replace "waiting on minutes" rows as minutes are posted.
   2. Add the city's Planning Commission and Civil Rights Board, from January 2024 on. Same CivicClerk portal; first check whether their meetings are on video with captions. Ask Kaleb about folder names before starting (for example `kalamazoo-city/planning-commission/`).
   3. Other municipalities (Kalamazoo County, Portage, Oshtemo and so on).
   4. The older City Commission backlog toward January 2020, in between the other work: October to December 2023 first, in `kalamazoo-city/city-commission/2023/` (new year folder; check that build_checklist.py, build_tables.py and check_site.py pick it up). CivicClerk has the Dec 4, 11 (budget work session) and 18, 2023 meetings; their minutes were approved Nov 12, 2024 (G21; compare with the posted copies word by word).
