@@ -23,6 +23,9 @@ Files in this folder:
   public-comment.csv  one row per public comment speaker (0 rows)
   public-comment-topics.csv  one row per topic each speaker mentioned (0 rows), with time and exact quote
   agenda-items.csv    one row per agenda item (1 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
+  votes.csv           one row per Commissioner per vote (7 rows), worked out from the counts and names in agenda-items.csv
+  appointments.csv    one row per board appointment or reappointment (0 rows), from the agenda item titles
 
 Notes:
   Staff record issue: the only minutes posted are a DRAFT (stamped DRAFT, signed by the City Clerk, approval date blank), published on CivicClerk on 2024-08-12. None of the 119 City Commission agendas for meetings from August 19, 2024 through November 23, 2026 has an item to approve these minutes (checked 2026-11-30).

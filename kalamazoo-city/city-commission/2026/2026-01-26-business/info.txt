@@ -24,6 +24,9 @@ Files in this folder:
   public-comment.csv  one row per public comment speaker (106 rows): 39 in general public comment, 67 at the public hearing on 4301 Stadium Drive (57 in person, 10 by phone)
   public-comment-topics.csv  one row per topic each speaker mentioned (372 rows), with time and exact quote
   agenda-items.csv    one row per agenda item (15 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
+  votes.csv           one row per Commissioner per vote (70 rows), worked out from the counts and names in agenda-items.csv
+  appointments.csv    one row per board appointment or reappointment (2 rows), from the agenda item titles
   packet/         full agenda packet split into 11 agenda items and 30 attachments; see packet/index.csv
                   packet/corrections.txt lists 9 map and picture pages whose text was typed in by hand
 

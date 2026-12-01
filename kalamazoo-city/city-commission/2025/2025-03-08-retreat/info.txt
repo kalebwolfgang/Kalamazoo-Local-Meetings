@@ -21,6 +21,9 @@ Files in this folder:
   public-comment.csv  one row per public comment speaker (0 rows)
   public-comment-topics.csv  one row per topic each speaker mentioned (0 rows), with time and exact quote
   agenda-items.csv    one row per agenda item (1 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
+  votes.csv           one row per Commissioner per vote (0 rows), worked out from the counts and names in agenda-items.csv
+  appointments.csv    one row per board appointment or reappointment (0 rows), from the agenda item titles
 
 Notes:
   Staff record issue: the Commission approved these minutes on 2025-07-21 (consent item G5 at the July 21, 2025 Business Meeting, per the July 21 minutes, which call them the March 8, 2025 Committee of the Whole minutes), but the copy posted on CivicClerk is still the unsigned DRAFT with a blank approval date (checked 2026-11-28).

@@ -23,6 +23,9 @@ Files in this folder:
   public-comment.csv  one row per public comment speaker (15 rows): 14 in general public comment, 1 in agenda item H1 (winter shelter agreement)
   public-comment-topics.csv  one row per topic each speaker mentioned (25 rows), with time and exact quote
   agenda-items.csv    one row per agenda item (17 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
+  votes.csv           one row per Commissioner per vote (77 rows), worked out from the counts and names in agenda-items.csv
+  appointments.csv    one row per board appointment or reappointment (4 rows), from the agenda item titles
   packet/         full agenda packet split into 12 agenda items and 23 attachments; see packet/index.csv
 
 Notes:

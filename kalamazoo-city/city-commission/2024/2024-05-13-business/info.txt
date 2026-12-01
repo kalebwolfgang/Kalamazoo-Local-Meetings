@@ -23,11 +23,15 @@ Files in this folder:
   public-comment.csv  one row per public comment speaker (5 rows): 3 in general public comment, 2 in agenda item G23 (Gilmore Foundation crime analyst grant)
   public-comment-topics.csv  one row per topic each speaker mentioned (11 rows), with time and exact quote
   agenda-items.csv    one row per agenda item (34 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
+  votes.csv           one row per Commissioner per vote (203 rows), worked out from the counts and names in agenda-items.csv
+  appointments.csv    one row per board appointment or reappointment (5 rows), from the agenda item titles
   packet/         full agenda packet split into 28 agenda items and 50 attachments; see packet/index.csv
                   packet/corrections.txt lists pages whose text was typed in or fixed by hand
 
 Notes:
   Staff record issue: the only minutes posted are "Action Minutes" (a summary of the actions taken, signed by City Clerk Scott A. Borling, with no document number, no approval date and no record of public comment), published on CivicClerk on 2025-03-27. None of the 130 City Commission agendas for meetings from May 20, 2024 through November 23, 2026 has an item to approve minutes for this meeting (checked 2026-11-30).
+  Possible staff record issue: CivicClerk lists the agenda and the agenda packet as published on 2024-05-13, the day of the meeting (checked 2026-11-30). This may be a re-upload date; the first posting date is not shown.
   Possible staff record issue: G6: the agenda, the agenda report and the minutes spell the contractor "Reith Riley" or "Reith-Riley" (packet pages 25-26), while the April 15, 2024 agenda, agenda report and minutes spell the same company "Rieth-Riley". Only possible: the record does not show which spelling is right.
   Possible staff record issue: H2: the agenda and the minutes call the street "Michikal Avenue", but the agenda report calls it the "Michikal Streets For All" project and its budget line "Michikal St-Parklet" (packet pages 204-205). Only possible: the record does not say which name is right.
   All seven commissioners were present (per minutes).

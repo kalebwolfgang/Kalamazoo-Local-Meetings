@@ -23,6 +23,9 @@ Files in this folder:
   public-comment.csv  one row per public comment speaker (8 rows): 7 in general public comment, 1 in agenda item G2 (WMU downtown economic vitality study)
   public-comment-topics.csv  one row per topic each speaker mentioned (19 rows), with time and exact quote
   agenda-items.csv    one row per agenda item (11 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
+  votes.csv           one row per Commissioner per vote (42 rows), worked out from the counts and names in agenda-items.csv
+  appointments.csv    one row per board appointment or reappointment (0 rows), from the agenda item titles
   packet/         full agenda packet split into 5 agenda items and 11 attachments; see packet/index.csv
                   packet/corrections.txt lists pages whose text was typed in or fixed by hand
 

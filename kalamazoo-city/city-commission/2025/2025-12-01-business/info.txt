@@ -23,6 +23,9 @@ Files in this folder:
   public-comment.csv  one row per public comment speaker (18 rows): 10 in general public comment, 2 in agenda item G22 (Winstons EIF loan, moved to regular agenda), 2 in agenda item G23 (Country Club fireworks, moved to regular agenda), 3 in agenda item H1 (Arcadia Creek design), 1 in agenda item H4 (4301 Stadium Drive rezoning first reading)
   public-comment-topics.csv  one row per topic each speaker mentioned (56 rows), with time and exact quote
   agenda-items.csv    one row per agenda item (33 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
+  votes.csv           one row per Commissioner per vote (203 rows), worked out from the counts and names in agenda-items.csv
+  appointments.csv    one row per board appointment or reappointment (2 rows), from the agenda item titles
   packet/         full agenda packet split into 29 agenda items and 53 attachments; see packet/index.csv
                   packet/corrections.txt lists pages whose text was typed in or fixed by hand
 

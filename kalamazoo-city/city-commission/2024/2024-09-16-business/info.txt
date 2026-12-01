@@ -23,6 +23,9 @@ Files in this folder:
   public-comment.csv  one row per public comment speaker (31 rows): 14 in general public comment, 3 in agenda item H1 (Consumers Energy renewable energy contract), 3 in agenda item H2 (Farmers Market multipurpose building), 3 in agenda item H4 (impeding passage ordinance), 3 in agenda item G5 (Axon police records management contract), 1 in agenda item G9 (Perpetual Care Trust investments), 3 in agenda item G10 (ARPA budget amendment), 1 in agenda item G12 (Foundation for Excellence bylaws)
   public-comment-topics.csv  one row per topic each speaker mentioned (60 rows), with time and exact quote
   agenda-items.csv    one row per agenda item (22 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
+  votes.csv           one row per Commissioner per vote (140 rows), worked out from the counts and names in agenda-items.csv
+  appointments.csv    one row per board appointment or reappointment (2 rows), from the agenda item titles
   packet/         full agenda packet split into 20 agenda items and 44 attachments; see packet/index.csv
                   packet/corrections.txt lists pages whose text was typed in or fixed by hand
 

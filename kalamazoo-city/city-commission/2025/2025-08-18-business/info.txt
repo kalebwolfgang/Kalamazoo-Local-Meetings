@@ -23,6 +23,9 @@ Files in this folder:
   public-comment.csv  one row per public comment speaker (13 rows): 8 in general public comment, 4 in public hearing F1 (Porter Street NEZ), 1 in agenda item H1 (KNHS 2022 ARPA grant extension)
   public-comment-topics.csv  one row per topic each speaker mentioned (40 rows), with time and exact quote
   agenda-items.csv    one row per agenda item (27 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
+  votes.csv           one row per Commissioner per vote (147 rows), worked out from the counts and names in agenda-items.csv
+  appointments.csv    one row per board appointment or reappointment (2 rows), from the agenda item titles
   packet/         full agenda packet split into 22 agenda items and 40 attachments; see packet/index.csv
                   packet/corrections.txt lists pages whose text was typed in or fixed by hand
 

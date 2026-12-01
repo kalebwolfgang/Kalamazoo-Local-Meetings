@@ -41,6 +41,7 @@ if os.path.exists(f'{d}/public-comment.csv'):
     L.append(f"  public-comment.csv  one row per public comment speaker ({len(P)} rows){': '+detail if len(per)>1 else ''}")
     L.append(f"  public-comment-topics.csv  one row per topic each speaker mentioned ({cnt('public-comment-topics.csv')} rows), with time and exact quote")
 L.append(f"  agenda-items.csv    one row per agenda item ({cnt('agenda-items.csv')} rows): outcome, vote, mover, video times, minutes page, packet pages")
+import extra_files; L += extra_files.lines(d, cnt)
 if haspk:
     I=list(csv.DictReader(open(f'{d}/packet/index.csv',encoding='utf-8')))
     items=len({r['agenda_item'] for r in I if r['agenda_item']}); att=sum(1 for r in I if r['agenda_item'])
