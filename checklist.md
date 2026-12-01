@@ -2,13 +2,13 @@
 
 What has been collected and uploaded for each meeting, and what is still needed. Rebuilt by `tools/build_checklist.py` from `meeting-list.csv` and the meeting folders. Last rebuilt 2026-11-30.
 
-Goal: every City of Kalamazoo City Commission meeting back to January 2020. So far the meeting list covers January 2024 to September 2026. Earlier years are added to `meeting-list.csv` as we get to them.
+Goal: every City of Kalamazoo City Commission meeting back to January 2020. So far the meeting list covers January 2024 to November 2026. Earlier years are added to `meeting-list.csv` as we get to them.
 
 ## Summary
 
 - Done: 103
-- Done, waiting on minutes: 26
-- Not started: 4
+- Done, waiting on minutes: 28
+- Not started: 11
 - Cancelled: 5
 
 ## Still needed
@@ -39,10 +39,19 @@ Goal: every City of Kalamazoo City Commission meeting back to January 2020. So f
 - 2026-08-10 Business Meeting: add minutes once the city posts them
 - 2026-08-17 Committee of the Whole: add minutes once the city posts them
 - 2026-08-17 Business Meeting: add minutes once the city posts them
-- 2026-09-08 Committee of the Whole: not started (Minutes not posted on CivicClerk yet (checked 2026-11-27))
-- 2026-09-08 Business Meeting: not started (Minutes not posted on CivicClerk yet (checked 2026-11-27))
+- 2026-09-08 Committee of the Whole: add minutes once the city posts them
+- 2026-09-08 Business Meeting: add minutes once the city posts them
 - 2026-09-21 Committee of the Whole: not started
 - 2026-09-21 Business Meeting: not started (Minutes not posted on CivicClerk yet (checked 2026-11-27))
+- 2026-10-05 Committee of the Whole: not started
+- 2026-10-05 Business Meeting: not started (Minutes not posted on CivicClerk yet (checked 2026-11-30))
+- 2026-10-19 Committee of the Whole: not started (Minutes not posted on CivicClerk yet (checked 2026-11-30))
+- 2026-10-19 Business Meeting: not started (Minutes not posted on CivicClerk yet (checked 2026-11-30))
+- 2026-11-09 Committee of the Whole: not started (Minutes not posted on CivicClerk yet (checked 2026-11-30))
+- 2026-11-09 Business Meeting: not started (Minutes not posted on CivicClerk yet (checked 2026-11-30))
+- 2026-11-16 Committee of the Whole: not started (Minutes not posted on CivicClerk yet (checked 2026-11-30))
+- 2026-11-16 Business Meeting: not started (Minutes not posted on CivicClerk yet (checked 2026-11-30))
+- 2026-11-23 Special Business Meeting: not started (Minutes not posted on CivicClerk yet (checked 2026-11-30))
 
 ## Every meeting
 
@@ -182,7 +191,16 @@ Goal: every City of Kalamazoo City Commission meeting back to January 2020. So f
 | 2026-08-10 | Business Meeting | Done, waiting on minutes | yes | yes | yes | not posted yet | yes | yes | Minutes not posted on CivicClerk and not yet on any agenda for approval (checked 2026-11-28). See info.txt and audit.csv for staff record issues. |
 | 2026-08-17 | Committee of the Whole | Done, waiting on minutes | yes | yes | same as agenda | not posted yet | yes | yes | Minutes not posted on CivicClerk and not yet on any agenda for approval (checked 2026-11-28). See info.txt and audit.csv for staff record issues. |
 | 2026-08-17 | Business Meeting | Done, waiting on minutes | yes | yes | yes | not posted yet | yes | yes | Minutes not posted on CivicClerk and not yet on any agenda for approval (checked 2026-11-28). See info.txt and audit.csv for staff record issues. |
-| 2026-09-08 | Committee of the Whole | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | Minutes not posted on CivicClerk yet (checked 2026-11-27) |
-| 2026-09-08 | Business Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | Minutes not posted on CivicClerk yet (checked 2026-11-27) |
+| 2026-09-08 | Committee of the Whole | Done, waiting on minutes | yes | yes | yes | not posted yet | yes | yes | Minutes not posted on CivicClerk and not yet on any agenda for approval (checked 2026-11-30). See info.txt and audit.csv for staff record issues. |
+| 2026-09-08 | Business Meeting | Done, waiting on minutes | yes | yes | yes | not posted yet | yes | yes | Minutes not posted on CivicClerk and not yet on any agenda for approval (checked 2026-11-30). See info.txt and audit.csv for staff record issues. |
 | 2026-09-21 | Committee of the Whole | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
 | 2026-09-21 | Business Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | Minutes not posted on CivicClerk yet (checked 2026-11-27) |
+| 2026-10-05 | Committee of the Whole | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
+| 2026-10-05 | Business Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | Minutes not posted on CivicClerk yet (checked 2026-11-30) |
+| 2026-10-19 | Committee of the Whole | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | Minutes not posted on CivicClerk yet (checked 2026-11-30) |
+| 2026-10-19 | Business Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | Minutes not posted on CivicClerk yet (checked 2026-11-30) |
+| 2026-11-09 | Committee of the Whole | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | Minutes not posted on CivicClerk yet (checked 2026-11-30) |
+| 2026-11-09 | Business Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | Minutes not posted on CivicClerk yet (checked 2026-11-30) |
+| 2026-11-16 | Committee of the Whole | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | Minutes not posted on CivicClerk yet (checked 2026-11-30) |
+| 2026-11-16 | Business Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | Minutes not posted on CivicClerk yet (checked 2026-11-30) |
+| 2026-11-23 | Special Business Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | Minutes not posted on CivicClerk yet (checked 2026-11-30) |

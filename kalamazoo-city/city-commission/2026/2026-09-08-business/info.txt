@@ -1,0 +1,46 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Business Meeting
+Date: 2026-09-08
+Scheduled start: 7:00 PM
+Called to order: not recorded (minutes not posted yet)
+Adjourned: not recorded (minutes not posted yet)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=_ZIgkiQQS0k
+Note: the meeting starts about 1 minute and 41 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/2538/files/agenda/5375
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/2538/files/agenda/5376
+Minutes: not posted on CivicClerk yet (checked 2026-11-30). Add them when they are posted.
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 772 blocks, each sentence timestamped (1532 timestamps)
+  agenda.txt      full agenda text
+  public-comment.csv  one row per public comment speaker (14 rows): 10 in general public comment, 3 in agenda item K1 (license plate reader contracts), 1 in agenda item K2 (City Commission rules and call-ins)
+  public-comment-topics.csv  one row per topic each speaker mentioned (48 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (27 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
+  votes.csv           one row per Commissioner per vote (154 rows), worked out from the counts and names in agenda-items.csv
+  appointments.csv    one row per board appointment or reappointment (1 rows), from the agenda item titles
+  commissioner-comments.csvone row per topic in commissioner comments (16 rows), with time and exact quote
+  packet/         full agenda packet split into 24 agenda items and 46 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Staff record issue: no minutes are posted on CivicClerk (checked 2026-11-30), and no Business Meeting agenda from September 8 through November 23, 2026 has an item to approve them.
+  Staff record issue: G8: the agenda report and the resolution in the packet say 28 units at or below 80% AMI; at agenda adoption (0:14:14) staff said this was listed incorrectly and handed out an updated resolution with 30 units, and the unit table in the NEZ application (packet page 30) also adds up to 30. The Commission approved the updated resolution.
+  Staff record issue: K2: the agenda calls the item City Commission Policy 10.0, but the agenda report and the policy are No. 10.1; Commissioner Slaby pointed out the typo at 2:12:26.
+  Possible staff record issue: G8: the updated resolution handed out at the meeting is not in the posted packet or on CivicClerk (checked 2026-11-30). This is only possible: handouts at the meeting may be kept in the Clerk's paper file.
+  Possible staff record issue: CivicClerk lists both the agenda and the agenda packet as published on the day of the meeting (2026-09-08). This may be a re-upload date; the first posting date is not shown.
+  Possible staff record issue: G13: the agenda and agenda report say two permanent easements and one temporary grading permit, but the packet holds three temporary grading easement forms (Van Laan Holdings, WMU Board of Trustees and Walden Woods Association) and two permanent easements. This is only possible: the report may count the easements in a way the packet does not show.
+  Possible staff record issue: G8: the NEZ resolution gives the parcel number for 433 S Rose St as 06-22-130-011, while the brownfield plan for the same project (G9) gives 06-22-130-001. This is only possible: it is not clear from the packet which number is current.
+  Possible staff record issue: G16: the agenda report says the project has 72 residential units, while the G8 NEZ resolution and the Committee of the Whole slides say 71. Its title also names only 116 West Cedar Street and 433 South Rose Street, while the September 21, 2026 title for the same agreement (H1) names 427, 431 and 433 South Rose Street. This is only possible: the unit count may have changed, and the right-of-way strip may not touch every Rose Street parcel.
+  No minutes have been posted, so attendance, votes, movers, public comment names and residency come from the video. Times, outcomes and votes should be checked against the minutes once they are posted.
+  All seven commissioners were present (on video). All recorded votes were 7-0 except the K1 postponement (6-1, Vice Mayor Duncan voting no).
+  K1 (license plate reader contracts in the purchasing policy) was postponed to September 21, 2026 so the City Attorney could bring back wording options. K2 brought back call-in public comment at Business Meetings starting with the first meeting in October 2026.
+  Residency: "City resident" is used when a speaker said they live in the city or named a city neighborhood they live in. For speakers who also appear in earlier 2026 minutes, names follow those minutes, and residency does too when the speaker did not state it on video.
+  14 public comment rows in all: 10 in general public comment, 3 on K1 and 1 on K2. 5 of the 14 rows are unnamed speakers. In general public comment, 5 of the 10 speakers were tagged Homelessness and 5 Policing. Topic tags are AI-assigned.
+  The agenda packet is over 100 MB, so it came from CivicClerk in two parts (pages 1-268 and 269-536); the parts were joined before the packet was split.
+
+Related meeting: 2026-09-08-committee-of-the-whole (5:00 PM, same day)

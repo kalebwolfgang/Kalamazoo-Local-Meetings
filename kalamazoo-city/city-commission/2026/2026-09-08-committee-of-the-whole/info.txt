@@ -1,0 +1,37 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Committee of the Whole
+Date: 2026-09-08
+Scheduled start: 5:00 PM
+Called to order: not recorded (minutes not posted yet)
+Adjourned: not recorded (minutes not posted yet)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=fi4zAMi9f8g
+Note: the meeting starts about 4 minutes and 57 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/2550/files/agenda/5368
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/2550/files/agenda/5369
+Minutes: not posted on CivicClerk yet (checked 2026-11-30). Add them when they are posted.
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 244 blocks, each sentence timestamped (420 timestamps)
+  agenda.txt      full agenda text
+  public-comment.csv  one row per public comment speaker (1 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (1 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (1 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
+  votes.csv           one row per Commissioner per vote (0 rows), worked out from the counts and names in agenda-items.csv
+  appointments.csv    one row per board appointment or reappointment (0 rows), from the agenda item titles
+  commissioner-comments.csvone row per topic in commissioner comments (4 rows), with time and exact quote
+  packet/         full agenda packet split into 1 agenda items and 1 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Staff record issue: no minutes are posted on CivicClerk (checked 2026-11-30), and no Business Meeting agenda from September 8 through November 23, 2026 has an item to approve them.
+  No minutes have been posted, so attendance and public comment names and residency come from the video.
+  All seven commissioners were present (on video).
+  F1 was a briefing on the Rose III project (116 West Cedar Street and 427, 431 and 433 Rose Street) before the related Business Meeting items that evening (G8 NEZ certificate, G9 brownfield plan, G16 right-of-way agreement). Commissioner Praedel and Mayor Anderson said a clarifying memo corrected the number of units at or below 80% AMI from 28 (as in the packet) to 30. The memo is not in either packet; see the Business Meeting info.txt and audit.csv.
+  One public comment: Jane Ghosh of Discover Kalamazoo asked the Commission to fill in a survey for the county tourism master plan. Topic tags are AI-assigned.
+
+Related meeting: 2026-09-08-business (7:00 PM, same day)
