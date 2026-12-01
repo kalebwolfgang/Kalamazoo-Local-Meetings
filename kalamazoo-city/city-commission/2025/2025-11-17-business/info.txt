@@ -27,6 +27,7 @@ Files in this folder:
   votes.csv           one row per Commissioner per vote (77 rows), worked out from the counts and names in agenda-items.csv
   appointments.csv    one row per board appointment or reappointment (4 rows), from the agenda item titles
   commissioner-comments.csvone row per topic in commissioner comments (23 rows), with time and exact quote
+  commissioner-comments.csvone row per topic in commissioner comments (23 rows), with time and exact quote
   packet/         full agenda packet split into 12 agenda items and 23 attachments; see packet/index.csv
 
 Notes:
