@@ -27,6 +27,7 @@ Files in this folder:
   votes.csv           one row per Commissioner per vote (0 rows), worked out from the counts and names in agenda-items.csv
   appointments.csv    one row per board appointment or reappointment (0 rows), from the agenda item titles
   commissioner-comments.csvone row per topic in commissioner comments (1 rows), with time and exact quote
+  commissioner-comments.csvone row per topic in commissioner comments (1 rows), with time and exact quote
 
 Notes:
   Staff record issue: the Commission approved these minutes on 2025-07-21 (consent item G5 at the July 21, 2025 Business Meeting, per the July 21 minutes), but the copy posted on CivicClerk is still stamped DRAFT with a blank approval date (checked 2026-11-28). It carries the City Clerk's signature.
