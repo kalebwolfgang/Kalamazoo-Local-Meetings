@@ -118,6 +118,7 @@ Commit as "Claude" and end the message with the session attribution lines. To pu
 - Check that lengths and totals in titles add up (Jun 3, 2024 G9 said 4,192 feet, the G7 total; its own streets add to 2,950).
 - Committee of the Whole packets sometimes include the slides; only log "Not posted" when the slides are really missing.
 - Helpers: `tools/sheet.py` and `tools/thumbs.py` make contact sheets of page images to look at many pages at once.
+- Scanned pages: the software often drops list numbers and letters ("1." becomes "." or "1,"), misreads names, and can silently fix a typo that is in the original. Read each scanned page against its image, put back what was lost, keep the original's own typos, and start the page note with "[scanned page, text read by software, then checked against the page image on DATE ...]".
 
 ## Public comment, names and residency
 
@@ -194,7 +195,7 @@ Things to look for:
 - Jun 15, 2026 CoW minutes: never posted; the text comes from the July 6, 2026 packet (G19).
 - Mar 14, 2026 Planning Retreat: no minutes were ever posted. Video is on the Public Media Network channel. Names come from the video.
 - Oct 20, 2025 Business: the appraisal attached to H2 (packet pages 297-366) is the same as the Oct 6 G20 appraisal, but its photo captions, maps and zoning table were not typed in. Kaleb decided on Nov 28, 2026 to leave them as the software read them.
-- Seven packets had no corrections log; on Nov 30, 2026 one was added from the text files. Their scanned pages were not rechecked against the page images (2025-10-30, 2025-11-17 Business and Oath of Office, 2026-03-16); the 2025-11-17 Business H1 pages 89-96 may need typing in.
+- The scanned pages of the 2025-10-30, 2025-11-17 (both) and 2026-03-16 Business packets were rechecked against the page images on Nov 30, 2026 (Kaleb asked). The same check found lost list numbers, misread names ("Schiack" for Schlack) and silently corrected typos, so scanned pages are worth reading against the image, not only skimming. The Dec 1, 2025 packet (H2, pages 151-162) repeats the Nov 17 G8 purchase agreement; its scanned pages have not been rechecked.
 - January to August 2026 were audited on Nov 28, 2026; each new meeting is audited as it is processed.
 - Commissioner comments are tagged for meetings processed from Nov 30, 2026 on. Earlier meetings do not have commissioner-comments.csv yet; ask Kaleb before a backfill.
 - Jan 2, 2024 H1 (§2-237 pension ordinance): the minutes say "first reading", but on video it was adopted (Kaleb confirmed on Nov 30, 2026). When December 2023 is processed, check whether the first reading was then; if so, update the Jan 2 H1 row (info.txt, agenda-items.csv, audit.csv) to say the minutes are wrong, not out of date. Kaleb wants it flagged as possible until then.
