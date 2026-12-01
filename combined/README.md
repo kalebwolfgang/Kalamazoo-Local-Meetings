@@ -1,0 +1,78 @@
+# Combined tables
+
+Every meeting's tables joined into one file per table per year, so the archive can be searched or counted
+without opening each meeting folder. Each row starts with `folder`, the meeting folder it came from; the other
+columns are the same as in that meeting's own table (see `columns.csv` at the top of the repo).
+A year is split into parts by meeting date when one file would be too big for GitHub to show as a table.
+These files are rebuilt from the meeting folders with `tools/build_tables.py`; the meeting folders are the source.
+
+## agenda-items
+
+Every agenda item: outcome, vote, movers, amounts, video times, pages.
+
+| File | Meetings from | to | Rows |
+|---|---|---|---|
+| [2024/agenda-items.csv](2024/agenda-items.csv) | 2024-01-02 | 2024-12-16 | 540 |
+| [2025/agenda-items.csv](2025/agenda-items.csv) | 2025-01-06 | 2025-12-15 | 536 |
+| [2026/agenda-items.csv](2026/agenda-items.csv) | 2026-01-05 | 2026-08-17 | 352 |
+
+## public-comment
+
+Every public comment speaker.
+
+| File | Meetings from | to | Rows |
+|---|---|---|---|
+| [2024/public-comment.csv](2024/public-comment.csv) | 2024-01-02 | 2024-12-16 | 368 |
+| [2025/public-comment.csv](2025/public-comment.csv) | 2025-01-06 | 2025-12-15 | 363 |
+| [2026/public-comment.csv](2026/public-comment.csv) | 2026-01-05 | 2026-08-17 | 510 |
+
+## public-comment-topics
+
+Every topic each public comment speaker mentioned, with time and quote.
+
+| File | Meetings from | to | Rows |
+|---|---|---|---|
+| [2024/public-comment-topics.csv](2024/public-comment-topics.csv) | 2024-01-02 | 2024-12-16 | 920 |
+| [2025/public-comment-topics.csv](2025/public-comment-topics.csv) | 2025-01-06 | 2025-12-15 | 976 |
+| [2026/public-comment-topics-part1.csv](2026/public-comment-topics-part1.csv) | 2026-01-05 | 2026-07-20 | 1506 |
+| [2026/public-comment-topics-part2.csv](2026/public-comment-topics-part2.csv) | 2026-08-10 | 2026-08-17 | 294 |
+
+## commissioner-comments
+
+Every topic each Commissioner raised in commissioner comments, with time and quote.
+
+| File | Meetings from | to | Rows |
+|---|---|---|---|
+| [2024/commissioner-comments.csv](2024/commissioner-comments.csv) | 2024-01-02 | 2024-12-16 | 320 |
+| [2025/commissioner-comments.csv](2025/commissioner-comments.csv) | 2025-01-06 | 2025-12-15 | 343 |
+| [2026/commissioner-comments.csv](2026/commissioner-comments.csv) | 2026-01-05 | 2026-08-17 | 236 |
+
+## votes
+
+Every Commissioner's vote on every item.
+
+| File | Meetings from | to | Rows |
+|---|---|---|---|
+| [2024/votes.csv](2024/votes.csv) | 2024-01-02 | 2024-12-16 | 3045 |
+| [2025/votes.csv](2025/votes.csv) | 2025-01-06 | 2025-12-15 | 2779 |
+| [2026/votes.csv](2026/votes.csv) | 2026-01-05 | 2026-08-17 | 1848 |
+
+## attendance
+
+Every Commissioner at every meeting: present, absent, late or left early.
+
+| File | Meetings from | to | Rows |
+|---|---|---|---|
+| [2024/attendance.csv](2024/attendance.csv) | 2024-01-02 | 2024-12-16 | 336 |
+| [2025/attendance.csv](2025/attendance.csv) | 2025-01-06 | 2025-12-15 | 357 |
+| [2026/attendance.csv](2026/attendance.csv) | 2026-01-05 | 2026-08-17 | 210 |
+
+## appointments
+
+Every board appointment or reappointment.
+
+| File | Meetings from | to | Rows |
+|---|---|---|---|
+| [2024/appointments.csv](2024/appointments.csv) | 2024-01-02 | 2024-12-16 | 44 |
+| [2025/appointments.csv](2025/appointments.csv) | 2025-01-06 | 2025-12-15 | 65 |
+| [2026/appointments.csv](2026/appointments.csv) | 2026-01-05 | 2026-08-17 | 35 |

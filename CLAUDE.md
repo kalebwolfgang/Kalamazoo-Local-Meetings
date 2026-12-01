@@ -183,7 +183,8 @@ Things to look for:
 - CSV files use Windows line endings (CRLF), except `meeting-list.csv` (LF). The tools already write them that way.
 - No em dashes anywhere. No he or she in notes. check_site.py checks both.
 - Fixed word lists (sections, outcome types, placeholders, residency, audit categories, minutes status) are in `tools/vocab.py`.
-- `tools/build_tables.py` joins every meeting's tables into `combined/` (committed since Nov 30, 2026, Kaleb's OK, so an AI can search the whole archive in one file). Rebuild it before every commit; check_site.py reports it when it is out of date.
+- `tools/build_tables.py` joins every meeting's tables into `combined/YEAR/TABLE.csv` (committed since Nov 30, 2026, Kaleb's OK, so an AI can search the archive without opening every folder). Split by year, and into parts when a file would be over about 450 KB, so GitHub shows it as a table and AI tools read it whole (Kaleb, Nov 30, 2026). Rebuild it before every commit; check_site.py reports it when it is out of date.
+- `llms.txt` is a one-page map for AI tools (Kaleb's OK, Nov 30, 2026). Update its coverage dates and "what is missing" list when a batch of meetings is added.
 - `columns.csv` explains every column of every table. A new column needs a row there (check_site.py checks).
 - `/home/claude/w/` is scratch only; anything worth keeping goes in `tools/`.
 

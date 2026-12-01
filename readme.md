@@ -35,7 +35,8 @@ rosters/
   kalamazoo-city-commission.csv     <- official names, when each person served, and common transcript misspellings
   name-variants.csv                 <- names that are probably the same person spelled differently in different records (a search aid, not a merge)
   name-pairs-checked.csv            <- similar-looking names that were checked and are different people
-combined/                           <- every meeting's tables joined into one file per table (all-agenda-items.csv, all-votes.csv, ...)
+llms.txt                            <- a short map of the archive for AI tools and new readers
+combined/                           <- every meeting's tables joined into one file per table per year (2025/votes.csv, ...; README.md lists them)
 columns.csv                         <- what every column in every table means
 topics.csv                          <- the shared topic list used to tag every government's meetings
 audit.csv                           <- problems found in the official records, one row per problem
@@ -45,7 +46,7 @@ checklist.md                        <- what is done and what is left
 tools/                              <- the scripts used to process meetings (see tools/README.md)
 ```
 
-`combined/` joins every meeting's tables into one file per table (for example `combined/all-votes.csv` has every vote by every Commissioner), so the whole archive can be searched or counted in one file. Each row has a `folder` column saying which meeting it came from. The meeting folders are the source; `combined/` is rebuilt from them with `tools/build_tables.py`.
+`combined/` joins every meeting's tables into one file per table per year (for example `combined/2025/votes.csv` has every vote by every Commissioner in 2025), so the archive can be searched or counted without opening each meeting folder. Each row has a `folder` column saying which meeting it came from. Files are kept small enough for GitHub to show as a table; a bigger year is split into parts by date. `combined/README.md` lists every file with its dates and row count. The meeting folders are the source; `combined/` is rebuilt from them with `tools/build_tables.py`.
 
 `columns.csv` explains every column in every table: what it means, where it comes from, and the values it can hold.
 

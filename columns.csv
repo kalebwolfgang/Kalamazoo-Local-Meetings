@@ -3,7 +3,7 @@ file,column,meaning,filled_from,allowed_values
 (every meeting table),government,Government that held the meeting.,set when processing,City of Kalamazoo
 (every meeting table),board,Board that met.,set when processing,City Commission
 (every meeting table),meeting,"Type of meeting, matching the folder name ending.",agenda,Business Meeting; Committee of the Whole; Special Business Meeting; Special Committee of the Whole; Budget Work Session; Business Meeting and Oath of Office Ceremony; Planning Retreat
-combined/all-*.csv,folder,Meeting folder the row came from (YYYY-MM-DD-type). Every other column is the same as in that meeting's own table.,tools/build_tables.py,
+combined/YEAR/*.csv,folder,Meeting folder the row came from (YYYY-MM-DD-type). Every other column is the same as in that meeting's own table.,tools/build_tables.py,
 agenda-items.csv,item,"Agenda item number as printed (for example G12, H2, B4a). 'Added' for an item added at the meeting with no number; a letter after the number (N1a) marks an action taken after a closed session.",agenda,
 agenda-items.csv,title,Full item title as printed on the agenda.,agenda,
 agenda-items.csv,section,"Agenda heading the item sits under. A note in brackets may follow, for example (moved to after public comments).",agenda,the list in tools/vocab.py SECTIONS

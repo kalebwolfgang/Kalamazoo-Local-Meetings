@@ -131,9 +131,11 @@ for p in [x for x in glob.glob("*.csv") if x != "columns.csv"] + glob.glob("rost
 import tempfile, subprocess, filecmp
 with tempfile.TemporaryDirectory() as tmp:
     subprocess.run([sys.executable, "tools/build_tables.py", tmp], check=True, capture_output=True)
-    for p in sorted(glob.glob(os.path.join(tmp, "*.csv"))):
-        q = os.path.join("combined", os.path.basename(p))
-        if not os.path.exists(q) or not filecmp.cmp(p, q, shallow=False): bad(f"{q} is out of date (run tools/build_tables.py)")
+    new = {os.path.relpath(p, tmp) for p in glob.glob(os.path.join(tmp, "**", "*.*"), recursive=True)}
+    old = {os.path.relpath(p, "combined") for p in glob.glob(os.path.join("combined", "**", "*.*"), recursive=True)}
+    for x in sorted(new | old):
+        if x not in new or x not in old or not filecmp.cmp(os.path.join(tmp, x), os.path.join("combined", x), shallow=False):
+            bad(f"combined/{x} is out of date (run tools/build_tables.py)")
 # possible new spelling variants (item 5)
 spk = collections.defaultdict(set)
 for f in folders:
