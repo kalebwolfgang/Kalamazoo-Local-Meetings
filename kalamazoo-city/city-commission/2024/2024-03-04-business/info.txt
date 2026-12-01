@@ -26,6 +26,7 @@ Files in this folder:
   attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
   votes.csv           one row per Commissioner per vote (77 rows), worked out from the counts and names in agenda-items.csv
   appointments.csv    one row per board appointment or reappointment (0 rows), from the agenda item titles
+  commissioner-comments.csvone row per topic in commissioner comments (20 rows), with time and exact quote
   packet/         full agenda packet split into 13 agenda items and 36 attachments; see packet/index.csv
                   packet/corrections.txt lists pages whose text was typed in or fixed by hand
 

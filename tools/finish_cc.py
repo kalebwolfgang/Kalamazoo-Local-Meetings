@@ -1,0 +1,50 @@
+"""finish_cc.py MEETING_DIR [TRANSCRIPT] : check and fill commissioner-comments.csv for one meeting, like
+finish_tables.py does for the public comment topic file: every topic is in topics.csv, Other has a note, every
+quote is found word for word in the transcript (the time is set from it), links and categories are filled,
+and rows are sorted by time. TRANSCRIPT defaults to transcript.txt; pass transcript-part2.txt (and so on) when
+commissioner comments are on another video. A meeting with no transcript may have rows from the minutes with
+a blank quote and time; their note must say they come from the minutes. Prints ok and the row count."""
+import csv, os, re, sys
+T = os.path.dirname(os.path.abspath(__file__))
+d = sys.argv[1].rstrip("/")
+tp = sys.argv[2] if len(sys.argv) > 2 else os.path.join(d, "transcript.txt")
+CATS = {r["topic"]: r["category"].split("; ") for r in csv.DictReader(open(os.path.join(T, "..", "topics.csv"), encoding="utf-8"))}
+p = os.path.join(d, "commissioner-comments.csv")
+rows = list(csv.DictReader(open(p, encoding="utf-8"))); cols = list(csv.DictReader(open(p, encoding="utf-8")).fieldnames)
+seats = {r["member"] for r in csv.DictReader(open(os.path.join(d, "attendance.csv"), encoding="utf-8"))}
+plain, times, vid = "", [], ""
+if os.path.exists(tp) and os.path.getsize(tp) > 0:
+    cur, sp = 0, False
+    for line in open(tp, encoding="utf-8").read().splitlines():
+        m = re.search(r"watch\?v=([\w-]+)", line) if line.startswith("#") else None
+        if m and not vid: vid = m.group(1)
+        if line.startswith(("#", "---")) or not line.strip(): continue
+        for part in re.split(r"(\[\d+:\d{2}:\d{2}\] )", line + " "):
+            mm = re.match(r"\[(\d+):(\d{2}):(\d{2})\] ", part)
+            if mm: cur = int(mm[1]) * 3600 + int(mm[2]) * 60 + int(mm[3]); continue
+            for ch in part:
+                if ch.isspace():
+                    if sp: continue
+                    ch, sp = " ", True
+                else: sp = False
+                plain += ch; times.append(cur)
+sec = lambda t: sum(int(x) * k for x, k in zip(t.split(":"), (3600, 60, 1)))
+ts = lambda n: f"{n // 3600}:{n % 3600 // 60:02d}:{n % 60:02d}"
+Q = "quote (exact words from transcript)"
+for r in rows:
+    assert r["member"] in seats, f"{r['member']} did not hold a seat at this meeting (attendance.csv)"
+    assert r["topic"] in CATS, f"topic not in topics.csv: {r['topic']}"
+    assert r["topic"] != "Other" or r["note"], f"Other needs a note: {r[Q]}"
+    r["categories"] = "; ".join(dict.fromkeys(c for c in CATS[r["topic"]]))
+    if not r[Q]:
+        assert "minutes" in r["note"], f"a row with no quote must say it comes from the minutes: {r}"
+        r["mentioned_at"] = r["video_link"] = ""; continue
+    hits = [m.start() for m in re.finditer(re.escape(r[Q]), plain)]
+    assert hits, f"quote not found in {os.path.basename(tp)}: {r[Q]}"
+    g = sec(r["mentioned_at"]) if r["mentioned_at"] else 0
+    r["mentioned_at"] = ts(times[min(hits, key=lambda h: abs(times[h] - g))])
+    r["video_link"] = f"https://www.youtube.com/watch?v={vid}&t={sec(r['mentioned_at'])}s"
+rows.sort(key=lambda r: sec(r["mentioned_at"]) if r["mentioned_at"] else 0)
+with open(p, "w", newline="", encoding="utf-8") as fh:
+    w = csv.DictWriter(fh, fieldnames=cols, lineterminator="\r\n"); w.writeheader(); w.writerows(rows)
+print("ok", len(rows))
