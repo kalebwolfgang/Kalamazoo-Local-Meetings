@@ -1,0 +1,40 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Business Meeting
+Date: 2026-11-16
+Scheduled start: 7:00 PM
+Called to order: not recorded (minutes not posted yet)
+Adjourned: not recorded (minutes not posted yet)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=uvZPfCuFX90
+Note: the meeting starts about 5 minutes and 15 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/2564/files/agenda/5581
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/2564/files/agenda/5600
+Minutes: not posted on CivicClerk yet (checked 2026-11-30). Add them when they are posted.
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 744 blocks, each sentence timestamped (1461 timestamps)
+  agenda.txt      full agenda text
+  public-comment.csv  one row per public comment speaker (14 rows): 8 in general public comment, 4 in public hearing F1 (FY2027 proposed budget), 2 in agenda item G10 (federal patrol vehicle grant, taken up as H2)
+  public-comment-topics.csv  one row per topic each speaker mentioned (38 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (15 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
+  votes.csv           one row per Commissioner per vote (77 rows), worked out from the counts and names in agenda-items.csv
+  appointments.csv    one row per board appointment or reappointment (0 rows), from the agenda item titles
+  commissioner-comments.csvone row per topic in commissioner comments (11 rows), with time and exact quote
+  packet/         full agenda packet split into 13 agenda items and 18 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Staff record issue: no minutes are posted on CivicClerk (checked 2026-11-30), and the only later Business Meeting agenda (November 23, 2026) has no item to approve them.
+  Possible staff record issue: CivicClerk lists the agenda packet as published on the day of the meeting (2026-11-16); the agenda was published 2026-11-12. This may be a re-upload date; the first posting date is not shown.
+  No minutes have been posted, so attendance, votes, movers, public comment names and residency come from the video. Times, outcomes and votes should be checked against the minutes once they are posted.
+  All seven Commissioners were present.
+  Judgment call: G10 (taken up as H2) is recorded as 5-2 with Vice Mayor Duncan and Commissioner Slaby voting no. Vice Mayor Duncan's "No" is clear in the captions; Commissioner Slaby's answer is captioned "Slaby here" (1:58:28), and Commissioner Slaby had just said Slaby would not support the motion without a sunset provision. Not confirmed; the motion passes either way.
+  Two movers or seconders are not clear in the captions: the consent agenda seconder ("Commissioner he", recorded as Commissioner Hess) and the H1 mover ("Commissioner provost", recorded as Commissioner Praedel). Neither is confirmed.
+  14 public comments: 7 in general public comment in the chambers, 1 call-in (Jonathan Yarbrough), 4 at the budget public hearing (F1) and 2 on G10. Mattie Jordan-Woods and Matt Griffith each spoke twice. Topic tags are AI-assigned.
+  Commissioner comments: names come from the captions, where the Mayor calls on each speaker.
+
+Related meeting: 2026-11-16-committee-of-the-whole (5:00 PM, same day)
