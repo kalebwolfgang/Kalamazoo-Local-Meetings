@@ -81,6 +81,12 @@ for f in folders:
         for r in rd(f + "public-comment-topics.csv"):
             if r["topic"] not in topics: bad(f"{n}: unknown topic {r['topic']!r}")
             if r["topic"] == "Other" and not r["other_note"].strip(): bad(f"{n}: Other without a note")
+    if os.path.exists(f + "commissioner-comments.csv"):
+        for r in rd(f + "commissioner-comments.csv"):
+            if r["topic"] not in topics: bad(f"{n} commissioner-comments.csv: unknown topic {r['topic']!r}")
+            if r["topic"] == "Other" and not r["note"].strip(): bad(f"{n} commissioner-comments.csv: Other without a note")
+            if not r["quote (exact words from transcript)"] and "minutes" not in r["note"]: bad(f"{n} commissioner-comments.csv: a row with no quote must say it comes from the minutes")
+            if r["mentioned_at"] and f"t={sec(r['mentioned_at'])}s" not in r["video_link"]: bad(f"{n} commissioner-comments.csv: {r['member']} link does not match the time")
     if os.path.exists(f + "agenda-items.csv"):
         for r in rd(f + "agenda-items.csv"):
             if r["section"].split(" (")[0] not in vocab.SECTIONS: bad(f"{n} {r['item']}: section {r['section']!r} is not in tools/vocab.py")

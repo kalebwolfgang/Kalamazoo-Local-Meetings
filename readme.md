@@ -22,7 +22,7 @@ kalamazoo-city/                     <- one folder per government
         attendance.csv              <- one row per Commissioner: present, absent, arrived late or left early
         votes.csv                   <- one row per Commissioner per vote
         appointments.csv            <- one row per board appointment or reappointment
-        commissioner-comments.csv   <- one row per topic in commissioner comments (meetings processed from now on)
+        commissioner-comments.csv   <- one row per topic in commissioner comments
         packet/
           index.csv                 <- every agenda item, its attachments, and original page numbers
           corrections.txt           <- pages typed in or numbers fixed by hand where software could not read them
@@ -94,7 +94,7 @@ Worked out from the records already in the folder: who held each seat (`rosters/
 One row per person appointed or reappointed to a board or commission, taken from the agenda item titles: the person, the board, the role and term when the title gives them, and whether the item was approved.
 
 **commissioner-comments.csv**
-One row per topic a Commissioner raises during commissioner comments, with the time and exact words, tagged like public comment. Added for meetings processed from November 30, 2026 on; earlier meetings do not have it yet.
+One row per topic a Commissioner raises during commissioner comments, with the time and exact words, tagged like public comment. Every meeting has this file except the February 19, 2024 Business Meeting (its video has no captions and its action minutes do not list commissioner comments). A meeting where no comments were made has a file with headers only. Where there is no video, rows come from the minutes, with no quote or time. Where no minutes were posted, the speaker names come from the captions and the note says so; names the captions do not give are marked "not confirmed". Topics are AI-assigned.
 
 **Topics and categories**
 `topics.csv` is the one shared list used for every government, so meetings can be compared. Each topic belongs to a broader category (for example, Policing is in Public Safety and Justice). A few topics belong to two categories, like Streets and Traffic Safety, which is in both Transportation and Public Safety and Justice.

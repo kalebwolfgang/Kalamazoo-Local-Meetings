@@ -39,7 +39,9 @@ Names in the minutes' roll call and staff list are compared with the roster. New
 **7. Votes, attendance, appointments and links**
 - `build_votes.py MEETING_DIR` writes attendance.csv and votes.csv from the roll call, the vote counts and the names in agenda-items.csv. It stops and lists any vote it cannot settle; put the setting in `rosters/vote-overrides/FOLDER.json`.
 - `appointments.py MEETING_DIR` writes appointments.csv from the agenda item titles.
-- `write_commissioner_comments.py OUTDIR DATE MEETING` writes commissioner-comments.csv (one line per topic: member|topic|time|quote|note); `finish_tables.py` checks its quotes.
+- `write_commissioner_comments.py OUTDIR DATE MEETING` writes commissioner-comments.csv (one line per topic: member|topic|time|quote|note).
+- `cc_segment.py MEETING_DIR [TRANSCRIPT] [N]` prints the minutes' commissioner comments section and the matching stretch of the transcript, to read before writing the rows. The start can land on an earlier mention of "commissioner comments"; if the text does not look like the comment period, search the transcript for the last mention.
+- `finish_cc.py MEETING_DIR [TRANSCRIPT]` checks and fills commissioner-comments.csv: members must be in attendance.csv (or sworn in that day at an Oath of Office meeting), topics in topics.csv, Other needs a note, and each quote must be found word for word (it also looks in the other transcript-*.txt files and links that video). It sets the time to the match nearest the time given, fills categories and links, and sorts the rows. Prints ok.
 - `link_items.py` refreshes `related_items` in every agenda-items.csv (run after the meeting is installed).
 
 **8. info.txt and upload**

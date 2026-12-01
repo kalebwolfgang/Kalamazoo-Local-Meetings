@@ -28,6 +28,7 @@ Files in this folder:
   appointments.csv    one row per board appointment or reappointment (0 rows), from the agenda item titles
   commissioner-comments.csvone row per topic in commissioner comments (0 rows), with time and exact quote
   commissioner-comments.csvone row per topic in commissioner comments (0 rows), with time and exact quote
+  commissioner-comments.csvone row per topic in commissioner comments (0 rows), with time and exact quote
 
 Notes:
   Staff record issue: the Commission approved these minutes on 2025-11-17 (item B1 at the November 17, 2025 5:00 PM meeting, voice vote, per the November 17 minutes), but the copy posted on CivicClerk is not signed and has a blank approval date (checked 2026-11-28).
