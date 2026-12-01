@@ -3,6 +3,13 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:05:46  D2  Consideration of proposals for executive search services for the City Manager search process.  https://www.youtube.com/watch?v=VlYrHmvXi-g&t=346s
+#   0:13:48  Public comment: Agenda item D2 (City Manager search firm) (7 speakers, first speaker)  https://www.youtube.com/watch?v=VlYrHmvXi-g&t=828s
+#   0:41:30  Added  Motion to go back into closed session to discuss an attorney-client privileged communication, continuing th...  https://www.youtube.com/watch?v=VlYrHmvXi-g&t=2490s
+# End of chapters
 
 --- 0:02:35 | https://www.youtube.com/watch?v=VlYrHmvXi-g&t=155s
 [0:02:35] [Applause] That's pretty [Applause] Yeah.

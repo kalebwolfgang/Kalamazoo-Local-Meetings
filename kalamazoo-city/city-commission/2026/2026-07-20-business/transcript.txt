@@ -3,6 +3,33 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:03:38  B4a  Proclamation: Northside Day, August 8, 2026  https://www.youtube.com/watch?v=U08BKv2Pc7A&t=218s
+#   0:08:54  C  Adoption of formal agenda  https://www.youtube.com/watch?v=U08BKv2Pc7A&t=534s
+#   0:10:08  Public comment: General public comment (26 speakers, first speaker)  https://www.youtube.com/watch?v=U08BKv2Pc7A&t=608s
+#   1:33:27  G1  Approval of a one-year contract extension with Gabriel, Roeder, Smith & Company for the purchase of actuari...  https://www.youtube.com/watch?v=U08BKv2Pc7A&t=5607s
+#   1:33:41  G2  Approval of a professional service agreement with HDR Michigan Inc for the City of Kalamazoo Water Reclamat...  https://www.youtube.com/watch?v=U08BKv2Pc7A&t=5621s
+#   1:33:54  G3  Approval of a contract supplemental and change order with Monoform LLC for manhole rehabilitation in the am...  https://www.youtube.com/watch?v=U08BKv2Pc7A&t=5634s
+#   1:34:07  G4  Approval of a 17-month contract extension with Blu Cleaning for custodial services at various city properti...  https://www.youtube.com/watch?v=U08BKv2Pc7A&t=5647s
+#   1:34:19  G5  Approval of a contract with L D Docsa Associates Inc for Kalamazoo Water Reclamation Plant Secondary Clarif...  https://www.youtube.com/watch?v=U08BKv2Pc7A&t=5659s
+#   1:34:36  G6  Approval of a professional service agreement supplemental and change order with Tetra Tech, Inc. for the Wa...  https://www.youtube.com/watch?v=U08BKv2Pc7A&t=5676s
+#   1:34:52  G7  Approval of a utility easement with Kalamazoo Community Courtyard for water main installed as part of the D...  https://www.youtube.com/watch?v=U08BKv2Pc7A&t=5692s
+#   1:34:58  G8  Approval of the Mayor's reappointment of Daniel Kastner to the Historic Preservation Commission for a term...  https://www.youtube.com/watch?v=U08BKv2Pc7A&t=5698s
+#   1:35:02  G9  First reading of a Buy/Sell Agreement with Parktowne, LLC for the purchase of 1517 South Park Street, in th...  https://www.youtube.com/watch?v=U08BKv2Pc7A&t=5702s
+#   1:36:10  H1  Approval of a professional service agreement with Tetra Tech Inc., for design engineering services for seco...  https://www.youtube.com/watch?v=U08BKv2Pc7A&t=5770s
+#   1:41:08  H2  Approval of a contract with SWT Excavating, Inc for the Burdick Street (Emerson to Stockbridge) Water Main...  https://www.youtube.com/watch?v=U08BKv2Pc7A&t=6068s
+#   1:42:35  H3  Approval of a contract with Utility Metering Solutions, LLC for the 2026 Water Meter Replacement Project in...  https://www.youtube.com/watch?v=U08BKv2Pc7A&t=6155s
+#   1:46:30  Public comment: Agenda item H3 (water meter replacement) (2 speakers, first speaker)  https://www.youtube.com/watch?v=U08BKv2Pc7A&t=6390s
+#   1:50:16  H4  Approval of a contract with LD Docsa Associates, Inc. for the Treatment Plant No. 25 Electrical Reliability...  https://www.youtube.com/watch?v=U08BKv2Pc7A&t=6616s
+#   1:59:58  Added  Approval of a settlement agreement in the federal and state cases, both titled Dirk Adam v City of Kalamazo...  https://www.youtube.com/watch?v=U08BKv2Pc7A&t=7198s
+#   2:02:58  I1  City Manager’s Report  https://www.youtube.com/watch?v=U08BKv2Pc7A&t=7378s
+#   2:04:52  K1  Discussion regarding call-in public comments.  https://www.youtube.com/watch?v=U08BKv2Pc7A&t=7492s
+#   2:19:29  Public comment: Agenda item K1 (call-in public comments) (7 speakers, first speaker)  https://www.youtube.com/watch?v=U08BKv2Pc7A&t=8369s
+#   2:28:22  L1  Discussion regarding a moratorium on data centers.  https://www.youtube.com/watch?v=U08BKv2Pc7A&t=8902s
+#   2:39:19  Commissioner comments (4 members, first topic)  https://www.youtube.com/watch?v=U08BKv2Pc7A&t=9559s
+# End of chapters
 
 --- 0:01:11 | https://www.youtube.com/watch?v=U08BKv2Pc7A&t=71s
 [0:01:11] do you have.

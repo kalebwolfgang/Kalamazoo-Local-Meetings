@@ -3,6 +3,22 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:09:44  B4a  Proclamation: Wear Red Day  https://www.youtube.com/watch?v=8XYsqV-bIlc&t=584s
+#   0:13:39  C  Adoption of formal agenda  https://www.youtube.com/watch?v=8XYsqV-bIlc&t=819s
+#   0:14:29  Public comment: General public comment (16 speakers, first speaker)  https://www.youtube.com/watch?v=8XYsqV-bIlc&t=869s
+#   1:03:58  F1  Public hearing to receive comments on the establishment of a Neighborhood Enterprise Zone (NEZ) at the sout...  https://www.youtube.com/watch?v=8XYsqV-bIlc&t=3838s
+#   1:25:04  Public comment: Agenda item F1 (B NEZ at Vine and Burdick) (3 speakers, first speaker)  https://www.youtube.com/watch?v=8XYsqV-bIlc&t=5104s
+#   1:30:30  G1  Approval of a contract with Balkema Excavating, Inc. for the Kalamazoo Airport Water Main Looping Project i...  https://www.youtube.com/watch?v=8XYsqV-bIlc&t=5430s
+#   1:30:41  G2  Approval of a cooperative purchase with Sportsfield Specialties for the Homer Stryker Field safety netting...  https://www.youtube.com/watch?v=8XYsqV-bIlc&t=5441s
+#   1:30:54  G3  Approval of a sole source purchase with Interkal for new seating at Homer Stryker Field in the amount of $1...  https://www.youtube.com/watch?v=8XYsqV-bIlc&t=5454s
+#   1:31:03  G4  Approval of a contract with Playcore Wisconsin Inc, DBA Gametime for the purchase of materials and labor to...  https://www.youtube.com/watch?v=8XYsqV-bIlc&t=5463s
+#   1:31:20  G5  Approval of an amendment to the lease agreement with the Northwoods League/Kalamazoo Growlers for two addit...  https://www.youtube.com/watch?v=8XYsqV-bIlc&t=5480s
+#   1:32:14  I1  City Manager's Report  https://www.youtube.com/watch?v=8XYsqV-bIlc&t=5534s
+#   1:42:20  Commissioner comments (3 members, first topic)  https://www.youtube.com/watch?v=8XYsqV-bIlc&t=6140s
+# End of chapters
 
 --- 0:05:08 | https://www.youtube.com/watch?v=8XYsqV-bIlc&t=308s
 [0:05:08] Yes, I don't see Caleb Williams again. [0:05:18] Everybody not up here.

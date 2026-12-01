@@ -3,6 +3,29 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:05:14  B4  Proclamations  https://www.youtube.com/watch?v=7eE1cwb1Weo&t=314s
+#   0:05:14  C  Adoption of formal agenda  https://www.youtube.com/watch?v=7eE1cwb1Weo&t=314s
+#   0:06:14  Public comment: General public comment (12 speakers, first speaker)  https://www.youtube.com/watch?v=7eE1cwb1Weo&t=374s
+#   0:52:18  G1  Approval of a contract with Enterprise Fleet Management for the lease of two vehicles for Public Safety in...  https://www.youtube.com/watch?v=7eE1cwb1Weo&t=3138s
+#   0:52:38  G2  Approval of a contract supplemental and extension with Fisher Scientific for laboratory supplies in the amo...  https://www.youtube.com/watch?v=7eE1cwb1Weo&t=3158s
+#   0:52:55  G3  Approval of an agreement with Gull Lake Sewer & Water Authority to install smart water meters in Richland T...  https://www.youtube.com/watch?v=7eE1cwb1Weo&t=3175s
+#   0:53:08  G4  Approval of a contract supplemental and change order with Graphic Packaging International for the Kalamazoo...  https://www.youtube.com/watch?v=7eE1cwb1Weo&t=3188s
+#   0:53:24  G5  Approval of a contract extension with Republic Services to perform quarterly bulk trash removal in the amou...  https://www.youtube.com/watch?v=7eE1cwb1Weo&t=3204s
+#   0:53:38  G6  Approval of a contract with Ferguson Waterworks for 2025 miscellaneous water inventory in the amount of $94...  https://www.youtube.com/watch?v=7eE1cwb1Weo&t=3218s
+#   0:53:46  G7  Adoption of a RESOLUTION to petition the Kalamazoo County Drain Commission for maintenance and improvement...  https://www.youtube.com/watch?v=7eE1cwb1Weo&t=3226s
+#   0:54:02  G8  Adoption of a RESOLUTION approving contract 24-5514 with the Michigan Department of Transportation (MDOT) f...  https://www.youtube.com/watch?v=7eE1cwb1Weo&t=3242s
+#   0:54:26  G9  Adoption of a RESOLUTION setting a public hearing for April 21, 2025 to adopt the draft 2025-2029 Consolida...  https://www.youtube.com/watch?v=7eE1cwb1Weo&t=3266s
+#   0:54:41  G10  Approval of a revenue contract with Northwest Hardwood, Inc. for a second timber harvest on City-owned prop...  https://www.youtube.com/watch?v=7eE1cwb1Weo&t=3281s
+#   0:55:04  G11  Approval of an Economic Initiative Fund Loan for Kalamazoo Candle Company in the amount of $86,000 as recom...  https://www.youtube.com/watch?v=7eE1cwb1Weo&t=3304s
+#   0:55:12  G12  Approval of the following reappointment to boards and commissions: - the reappointment of Nathan Browning t...  https://www.youtube.com/watch?v=7eE1cwb1Weo&t=3312s
+#   0:55:43  G13  Approval of a public utility easement with DT3 Properties, LLC for water main that is being installed as pa...  https://www.youtube.com/watch?v=7eE1cwb1Weo&t=3343s
+#   0:56:55  H1  Approval of a contract extension with J & H Oil Inc. for gasoline, diesel, and biodiesel fuel in the amount...  https://www.youtube.com/watch?v=7eE1cwb1Weo&t=3415s
+#   1:00:04  I1  City Manager's Report  https://www.youtube.com/watch?v=7eE1cwb1Weo&t=3604s
+#   1:02:30  Commissioner comments (1 member, first topic)  https://www.youtube.com/watch?v=7eE1cwb1Weo&t=3750s
+# End of chapters
 
 --- 0:00:57 | https://www.youtube.com/watch?v=7eE1cwb1Weo&t=57s
 [0:00:57] I don't have a dog. [0:01:00] I kind of [Applause] Okay, I think we're all settled up here, right, commissioners? [0:01:11] It is 7 o'clock. [0:01:16] Uh, so nice to see commissioners back here. We did have our committee of the whole meeting at 5:00 today, and it's so nice to see everybody here in the chambers with us this evening. [0:01:23] Uh, so first order of business is to call this business meeting for the Kazoo City Commission to order for Monday, April 7th, 2025. [0:01:31] Clerk Borling, please call the role.

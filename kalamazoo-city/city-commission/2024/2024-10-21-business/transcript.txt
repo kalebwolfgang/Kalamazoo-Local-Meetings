@@ -3,6 +3,49 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:20:09  C  Adoption of formal agenda  https://www.youtube.com/watch?v=fI-lOO1CmDI&t=1209s
+#   0:21:02  Public comment: General public comment (12 speakers, first speaker)  https://www.youtube.com/watch?v=fI-lOO1CmDI&t=1262s
+#   0:56:51  G1  Approval of a contract with Plante Moran Realpoint for real estate underwriting consulting services in the...  https://www.youtube.com/watch?v=fI-lOO1CmDI&t=3411s
+#   0:56:51  G2  Approval of a contract with SME for specialized geotechnical and testing services in the amount of $126,150.  https://www.youtube.com/watch?v=fI-lOO1CmDI&t=3411s
+#   0:56:51  G3  Approval of a contract supplemental/change order with Robert Half for temporary election staffing in the am...  https://www.youtube.com/watch?v=fI-lOO1CmDI&t=3411s
+#   0:56:51  G4  Approval of a contract extension with High Grade for miscellaneous aggregates and road gravel in the amount...  https://www.youtube.com/watch?v=fI-lOO1CmDI&t=3411s
+#   0:56:51  G5  Approval of a 12-month cooperative MIDEAL purchase with Oracle for Oracle Cloud Migration Services in an am...  https://www.youtube.com/watch?v=fI-lOO1CmDI&t=3411s
+#   0:56:51  G6  Approval of the purchase of playground equipment for the Farmer's Market through a cooperative purchase wit...  https://www.youtube.com/watch?v=fI-lOO1CmDI&t=3411s
+#   0:56:51  G7  Approval of a contract supplemental/change order with Ferguson Waterworks for ductile iron water main and a...  https://www.youtube.com/watch?v=fI-lOO1CmDI&t=3411s
+#   0:56:51  G9  Approval of a two-year contract extension with Best Way Disposal, Inc. for monthly residential brush collec...  https://www.youtube.com/watch?v=fI-lOO1CmDI&t=3411s
+#   0:56:51  G10  Approval of a 2025 contract with Rowell Chemical to provide sodium hypochlorite for wastewater treatment in...  https://www.youtube.com/watch?v=fI-lOO1CmDI&t=3411s
+#   0:56:51  G18  Approval of an amendment to the 2023 ARPA grant agreement with Kalamazoo Neighborhood Housing Services for...  https://www.youtube.com/watch?v=fI-lOO1CmDI&t=3411s
+#   0:56:51  G19  Approval of an agreement with Kalamazoo Neighborhood Housing Services for an additional ARPA grant in the a...  https://www.youtube.com/watch?v=fI-lOO1CmDI&t=3411s
+#   0:56:51  G20  Approval of the Kalamazoo Valley Intergovernmental Ambulance Agreement for the period of November 1, 2024 –...  https://www.youtube.com/watch?v=fI-lOO1CmDI&t=3411s
+#   0:56:51  G21  Acceptance of a $15,000 grant increase to the Memorandum of Agreement with Dunlap and Associates, Inc. to c...  https://www.youtube.com/watch?v=fI-lOO1CmDI&t=3411s
+#   0:56:51  G22  Approval of the allocation of one Full-Time Equivalent (1 FTE) staff position in the Management Services De...  https://www.youtube.com/watch?v=fI-lOO1CmDI&t=3411s
+#   0:56:51  G23  Acceptance of a Michigan Department of Transportation Local Agency Safety Program Fiscal Year 2026 Highway...  https://www.youtube.com/watch?v=fI-lOO1CmDI&t=3411s
+#   0:56:51  G24  Acceptance of a Michigan Department of Transportation Local Agency Safety Program Fiscal Year 2026 Highway...  https://www.youtube.com/watch?v=fI-lOO1CmDI&t=3411s
+#   0:56:51  G25  Approval of a public utility easement with JLI-MI Oshtemo-1 LLC for water main installed as part of the 980...  https://www.youtube.com/watch?v=fI-lOO1CmDI&t=3411s
+#   0:56:51  G26  Approval of a public utility easement with Westview Capital, LLC for water main installed as part of the Gi...  https://www.youtube.com/watch?v=fI-lOO1CmDI&t=3411s
+#   0:56:51  G27  Approval of the Mayor's appointments to the Historic Preservation Commission: • the appointment of Dusti Mo...  https://www.youtube.com/watch?v=fI-lOO1CmDI&t=3411s
+#   0:56:51  G28  Approval of the appointment of Karen Wellman to the Parks and Recreation Advisory Board for a term expiring...  https://www.youtube.com/watch?v=fI-lOO1CmDI&t=3411s
+#   1:02:39  H1  Approval of a 2024-2025 contract extension with SNR Technologies to provide powder activated carbon for was...  https://www.youtube.com/watch?v=fI-lOO1CmDI&t=3759s
+#   1:03:51  H2  Adoption of an ORDINANCE to amend Section 4A-6, Social Districts and Commons Area, to eliminate the sunset...  https://www.youtube.com/watch?v=fI-lOO1CmDI&t=3831s
+#   1:06:28  G8  Approval of a contract extension with Student Haulers for the removal and disposal of trash, nuisances, and...  https://www.youtube.com/watch?v=fI-lOO1CmDI&t=3988s
+#   1:07:00  Public comment: Agenda item G8 (Student Haulers contract) (1 speaker, first speaker)  https://www.youtube.com/watch?v=fI-lOO1CmDI&t=4020s
+#   1:12:19  G11  Adoption of a RESOLUTION approving a 10-year 5% Payment in Lieu of Taxes (PILOT) to ANR Kalamazoo Limited D...  https://www.youtube.com/watch?v=fI-lOO1CmDI&t=4339s
+#   1:12:58  Public comment: Agenda item G11 (ANR Kalamazoo PILOT, 1500 E. Kilgore) (2 speakers, first speaker)  https://www.youtube.com/watch?v=fI-lOO1CmDI&t=4378s
+#   1:19:24  G12  Approval of a developer agreement with ANR Kalamazoo Limited Development Housing Association, LLC for a HOM...  https://www.youtube.com/watch?v=fI-lOO1CmDI&t=4764s
+#   1:19:58  Public comment: Agenda item G12 (ANR Kalamazoo HOME loan) (1 speaker, first speaker)  https://www.youtube.com/watch?v=fI-lOO1CmDI&t=4798s
+#   1:23:23  G13  Adoption of a RESOLUTION approving a 35-year 4% PILOT to Kalamazoo Community Courtyard Limited Dividend Hou...  https://www.youtube.com/watch?v=fI-lOO1CmDI&t=5003s
+#   1:23:59  Public comment: Agenda item G13 (Kalamazoo Community Courtyard PILOT) (1 speaker, first speaker)  https://www.youtube.com/watch?v=fI-lOO1CmDI&t=5039s
+#   1:27:35  G14  Approval of an agreement with Zero Day for a grant of ARPA funds in the amount of $700,000 to support the c...  https://www.youtube.com/watch?v=fI-lOO1CmDI&t=5255s
+#   1:28:42  G15  Adoption of a RESOLUTION approving a 50-year 4% PILOT for Kalrecovery I Limited Dividend Housing Associatio...  https://www.youtube.com/watch?v=fI-lOO1CmDI&t=5322s
+#   1:30:09  G16  Approval of an agreement with Kalrecovery Limited Dividend Housing Association Limited Partnership for a gr...  https://www.youtube.com/watch?v=fI-lOO1CmDI&t=5409s
+#   1:30:41  Public comment: Agenda item G16 (Kalrecovery ARPA grant) (1 speaker, first speaker)  https://www.youtube.com/watch?v=fI-lOO1CmDI&t=5441s
+#   1:34:34  G17  Approval of an amendment to the 2023 Housing Development Fund loan agreement with 530 Rose Limited Dividend...  https://www.youtube.com/watch?v=fI-lOO1CmDI&t=5674s
+#   1:36:20  I1  City Manager’s Report  https://www.youtube.com/watch?v=fI-lOO1CmDI&t=5780s
+#   1:48:15  Commissioner comments (5 members, first topic)  https://www.youtube.com/watch?v=fI-lOO1CmDI&t=6495s
+# End of chapters
 
 --- 0:00:00 | https://www.youtube.com/watch?v=fI-lOO1CmDI&t=0s
 [0:00:00] e

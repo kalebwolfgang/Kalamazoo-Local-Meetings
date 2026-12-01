@@ -3,6 +3,12 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:04:00  Public comment: General public comment (2 speakers, first speaker)  https://www.youtube.com/watch?v=OQUyF8UB9Hk&t=240s
+#   0:07:53  F1  Response to Request to Amend City Code Chapters 18 (Nondiscrimination) and 18A (Fair Housing)  https://www.youtube.com/watch?v=OQUyF8UB9Hk&t=473s
+# End of chapters
 
 --- 0:01:25 | https://www.youtube.com/watch?v=OQUyF8UB9Hk&t=85s
 [0:01:25] ridiculous. Like they're being oppressed. Give me a break. That's so ridiculous. I do with my pen.

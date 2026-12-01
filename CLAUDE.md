@@ -69,7 +69,7 @@ Work in a scratch folder (for example `/home/claude/w/DATE/TYPE/`) with `raw/` (
    - Then `tools/check_turns.py out` must print `ok`. It lists topic quotes that landed outside their speaker's turn (quotes are placed at their first match); lengthen those quotes and rerun finish_tables.
 6. **Votes and appointments.** `tools/build_votes.py out` writes attendance.csv and votes.csv; if it stops, settle the vote in `rosters/vote-overrides/FOLDER.json` (format in the script) and say why in the notes. Update `rosters/commission-seats.csv` when the Commission changes. `tools/appointments.py out` writes appointments.csv; read its rows.
 7. **info.txt.** `tools/write_info.py` with a notes file. Notes cover absences, items moved or withdrawn, abstentions, and anything where the video and the minutes differ (the minutes win). Staff record issues go first (see "Audit").
-8. **Commit.** `tools/install_meeting.py out DATE TYPE`, add the date to `meeting-list.csv` if it is missing, add its files to `civicclerk-files.csv`, run `tools/link_items.py`, `tools/meeting_fields.py`, `tools/build_checklist.py`, then `python3 tools/check_site.py` (it must say 0 problems), commit, push, and check GitHub. For each `NAME:` line check_site prints, either add the spelling to its group in `rosters/name-variants.csv` or, if they are different people, add the pair to `rosters/name-pairs-checked.csv` (CRLF: append with \r\n, do not run sed over it).
+8. **Commit.** `tools/install_meeting.py out DATE TYPE`, add the date to `meeting-list.csv` if it is missing, add its files to `civicclerk-files.csv`, run `tools/link_items.py`, `tools/meeting_fields.py`, `tools/build_checklist.py`, `tools/add_chapters.py DIR` (the chapter list at the top of each transcript), `tools/build_tables.py`, then `python3 tools/check_site.py` (it must say 0 problems), commit, push, and check GitHub. For each `NAME:` line check_site prints, either add the spelling to its group in `rosters/name-variants.csv` or, if they are different people, add the pair to `rosters/name-pairs-checked.csv` (CRLF: append with \r\n, do not run sed over it).
 9. **Wrap up.** Delete the meeting's PDFs from `raw-inputs` and add `done.txt` once it is "Done".
 
 Commit as "Claude" and end the message with the session attribution lines. To push from this workspace, the repo must be added with push access first. The repo is `kalebwolfgang/Kalamazoo-Local-Meetings` (capital letters).
@@ -183,7 +183,8 @@ Things to look for:
 - CSV files use Windows line endings (CRLF), except `meeting-list.csv` (LF). The tools already write them that way.
 - No em dashes anywhere. No he or she in notes. check_site.py checks both.
 - Fixed word lists (sections, outcome types, placeholders, residency, audit categories, minutes status) are in `tools/vocab.py`.
-- `tools/build_tables.py` joins every meeting's tables into `combined/` (not committed) for counting across the archive.
+- `tools/build_tables.py` joins every meeting's tables into `combined/` (committed since Nov 30, 2026, Kaleb's OK, so an AI can search the whole archive in one file). Rebuild it before every commit; check_site.py reports it when it is out of date.
+- `columns.csv` explains every column of every table. A new column needs a row there (check_site.py checks).
 - `/home/claude/w/` is scratch only; anything worth keeping goes in `tools/`.
 
 ## Open items

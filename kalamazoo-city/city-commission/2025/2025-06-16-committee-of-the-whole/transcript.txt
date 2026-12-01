@@ -3,6 +3,12 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:04:17  Public comment: General public comment (3 speakers, first speaker)  https://www.youtube.com/watch?v=5daLfjBohII&t=257s
+#   0:10:31  F1  Executive Search Firm Presentations for the City Manager Search Process  https://www.youtube.com/watch?v=5daLfjBohII&t=631s
+# End of chapters
 
 --- 0:02:40 | https://www.youtube.com/watch?v=5daLfjBohII&t=160s
 [0:02:40] Thank you, Scott. It's nice to see everybody here and everyone in a good mood. I appreciate that. Uh and nice to see my colleagues here for an earlier than usual committee of the whole meeting. [0:02:48] I appreciate making that special effort uh to do that. So, at this point, I'm going to call to order our Monday, June 16th committee of the whole meeting of the Kazoo City Commission. [0:03:06] Clerk Burling, please call the role. Commissioner Cooney, present. [0:03:11] Commissioner Ducker. Commissioner Hoffman, present. Commissioner Praedel, present. Commissioner Wilson, present. [0:03:16] Vice Mayor Hess, present. Mayor Anderson, here. Thank you. Uh, clerk Borling, may I have a motion to excuse Commissioner Decker?

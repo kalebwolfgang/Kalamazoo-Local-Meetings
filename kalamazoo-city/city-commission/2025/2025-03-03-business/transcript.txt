@@ -3,6 +3,32 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:03:25  B4a  March for Meals Month  https://www.youtube.com/watch?v=LEY0J3mSRWc&t=205s
+#   0:08:12  C  Adoption of formal agenda  https://www.youtube.com/watch?v=LEY0J3mSRWc&t=492s
+#   0:09:21  Public comment: General public comment (5 speakers, first speaker)  https://www.youtube.com/watch?v=LEY0J3mSRWc&t=561s
+#   0:29:22  G1  Approval of a sole source consulting contract with Main & Meridian, LLC, which is owned by Jeff Chamberlain...  https://www.youtube.com/watch?v=LEY0J3mSRWc&t=1762s
+#   0:29:47  G2  Approval of a contract supplemental and change order with Trace Analytical Laboratories, Inc for 2025 IPP C...  https://www.youtube.com/watch?v=LEY0J3mSRWc&t=1787s
+#   0:30:11  G3  Approval of a contract supplemental and change order with RK Davis Inc for various scope of work modificati...  https://www.youtube.com/watch?v=LEY0J3mSRWc&t=1811s
+#   0:30:37  G4  Approval of a contract with Olsen Contracting to remodel four restrooms at 415 Stockbridge in the amount of...  https://www.youtube.com/watch?v=LEY0J3mSRWc&t=1837s
+#   0:30:46  G5  Approval of a one-year contract extension with Blu Cleaning for custodial services at various city properti...  https://www.youtube.com/watch?v=LEY0J3mSRWc&t=1846s
+#   0:31:00  G6  Approval of a contract with Falcon Demolition LLC for the asbestos abatement and demolition of 322 E Stockb...  https://www.youtube.com/watch?v=LEY0J3mSRWc&t=1860s
+#   0:31:09  G7  Approval of a contract with A1 Asphalt, Inc. for the 2025 asphalt patch repair project in the amount of $31...  https://www.youtube.com/watch?v=LEY0J3mSRWc&t=1869s
+#   0:31:18  G8  Adoption of a RESOLUTION setting forth the salaries of the City Commission appointees (City Manager, City C...  https://www.youtube.com/watch?v=LEY0J3mSRWc&t=1878s
+#   0:31:27  G9  Adoption of a RESOLUTION approving a Brownfield Plan for the project located at 447 W North Street and 707...  https://www.youtube.com/watch?v=LEY0J3mSRWc&t=1887s
+#   0:31:45  G10  Acceptance of a grant in the amount of $50,000 from the Irving S. Gilmore Foundation in support of the 2025...  https://www.youtube.com/watch?v=LEY0J3mSRWc&t=1905s
+#   0:31:52  G11  Approval of the appointment of Jeff Chamberlain to the Utility Policy Committee as an outside consultant.  https://www.youtube.com/watch?v=LEY0J3mSRWc&t=1912s
+#   0:32:00  G12  Approval of the following reappointments to the Zoning Board of Appeals: - the reappointment of Beth van de...  https://www.youtube.com/watch?v=LEY0J3mSRWc&t=1920s
+#   0:32:17  G13  Approval of minutes from the City Commission meetings on December 16, 2024 and January 6, 2025.  https://www.youtube.com/watch?v=LEY0J3mSRWc&t=1937s
+#   0:33:04  H1  Adoption of a Notice of Intent RESOLUTION for 2025 Wastewater System Revenue Bonds in an amount not to exce...  https://www.youtube.com/watch?v=LEY0J3mSRWc&t=1984s
+#   0:38:47  H2  Adoption of a Notice of Intent RESOLUTION for the issuance of 2025 Capital Improvement Bonds in an amount n...  https://www.youtube.com/watch?v=LEY0J3mSRWc&t=2327s
+#   0:39:47  H3  Adoption of a Notice of Intent RESOLUTION for the issuance of 2025 Water Supply System Revenue Bonds in an...  https://www.youtube.com/watch?v=LEY0J3mSRWc&t=2387s
+#   0:45:55  I1  City Manager's Report  https://www.youtube.com/watch?v=LEY0J3mSRWc&t=2755s
+#   0:48:40  Commissioner comments (5 members, first topic)  https://www.youtube.com/watch?v=LEY0J3mSRWc&t=2920s
+#   1:00:09  N1  Closed session to discuss an attorney-client privileged communication.  https://www.youtube.com/watch?v=LEY0J3mSRWc&t=3609s
+# End of chapters
 
 --- 0:00:28 | https://www.youtube.com/watch?v=LEY0J3mSRWc&t=28s
 [0:00:28] right e

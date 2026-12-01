@@ -3,6 +3,36 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:05:05  B3a  Kalamazoo Metro Update  https://www.youtube.com/watch?v=GtBl9smWUZI&t=305s
+#   0:19:16  C  Adoption of formal agenda  https://www.youtube.com/watch?v=GtBl9smWUZI&t=1156s
+#   0:19:37  D  Communications: statement on data centers  https://www.youtube.com/watch?v=GtBl9smWUZI&t=1177s
+#   0:20:58  Public comment: General public comment (14 speakers, first speaker)  https://www.youtube.com/watch?v=GtBl9smWUZI&t=1258s
+#   1:08:25  G1  Approval of a Contract Extension with Fishbeck for Brownfield Redevelopment Consulting Services (Bid Refere...  https://www.youtube.com/watch?v=GtBl9smWUZI&t=4105s
+#   1:08:37  G2  Approval of a contract supplemental/change order with the Michigan Department of Transportation for the Sta...  https://www.youtube.com/watch?v=GtBl9smWUZI&t=4117s
+#   1:08:51  G3  Approval of a contract with Davey Resource Group, Inc. for 2026 tree planting in the amount of $112,759.70.  https://www.youtube.com/watch?v=GtBl9smWUZI&t=4131s
+#   1:09:01  G4  Approval of a contract supplemental and change order with RW LaPine for the galvanized water pipe project a...  https://www.youtube.com/watch?v=GtBl9smWUZI&t=4141s
+#   1:09:14  G5  Approval of a sole source agreement with MJM America Inc. for professional and technical engineering servic...  https://www.youtube.com/watch?v=GtBl9smWUZI&t=4154s
+#   1:09:29  G6  Approval of a one-year license renewal for DarkTrace cybersecurity software from SHI International through...  https://www.youtube.com/watch?v=GtBl9smWUZI&t=4169s
+#   1:09:44  G7  Approval of a contract supplemental and change order with Tetra Tech Inc. for the Water Treatment Plant No....  https://www.youtube.com/watch?v=GtBl9smWUZI&t=4184s
+#   1:09:55  G8  Approval of a contract with Division 7 Building Contractors for the roof replacement of Section 4 of the ad...  https://www.youtube.com/watch?v=GtBl9smWUZI&t=4195s
+#   1:10:16  G9  Approval of a Professional Services Agreement with Elite Companies for construction management services of...  https://www.youtube.com/watch?v=GtBl9smWUZI&t=4216s
+#   1:10:31  G10  Adoption of a RESOLUTION approving amendments to the FY 2026 Budget.  https://www.youtube.com/watch?v=GtBl9smWUZI&t=4231s
+#   1:10:35  G11  Adoption of a RESOLUTION authorizing the Community Development Manager as the City's official representativ...  https://www.youtube.com/watch?v=GtBl9smWUZI&t=4235s
+#   1:10:50  G12  Adoption of a RESOLUTION establishing the Zone 32 NEZ District at 825 Porter Street and 810 N Pitcher Stree...  https://www.youtube.com/watch?v=GtBl9smWUZI&t=4250s
+#   1:11:03  G13  Adoption of a RESOLUTION approving the Act 381 Brownfield Plan for the Zone 32 Phase 2 Project located at 8...  https://www.youtube.com/watch?v=GtBl9smWUZI&t=4263s
+#   1:11:22  G14  Approval of a Housing Development Fund loan in the amount of $350,000 to Zone 32 Phase Two, LLC for gap fin...  https://www.youtube.com/watch?v=GtBl9smWUZI&t=4282s
+#   1:11:41  G15  Approval of the 3rd Amendment to the Subrecipient Agreement with the Local Initiatives Support Corporation...  https://www.youtube.com/watch?v=GtBl9smWUZI&t=4301s
+#   1:11:46  G16  Approval of the Mayor's appointments and reappointments to the following boards and commissions: • the reap...  https://www.youtube.com/watch?v=GtBl9smWUZI&t=4306s
+#   1:13:42  H1  Approval of a contract with SWT Excavating, Inc. for the FY 2026 Non-Copper Service Line Replacements in th...  https://www.youtube.com/watch?v=GtBl9smWUZI&t=4422s
+#   1:15:02  H2  Approval of an 18-month contract extension with Waste Management for the loading, transport, and disposal o...  https://www.youtube.com/watch?v=GtBl9smWUZI&t=4502s
+#   1:21:36  H3  Adoption of a Notice of Intent RESOLUTION for the issuance of 2026 Capital Improvement Bonds in an amount n...  https://www.youtube.com/watch?v=GtBl9smWUZI&t=4896s
+#   1:24:43  H4  Adoption of a Notice of Intent RESOLUTION for the issuance of 2026 Water Supply System Revenue Bonds in an...  https://www.youtube.com/watch?v=GtBl9smWUZI&t=5083s
+#   1:25:53  I1  City Manager’s Report  https://www.youtube.com/watch?v=GtBl9smWUZI&t=5153s
+#   1:28:55  Commissioner comments (4 members, first topic)  https://www.youtube.com/watch?v=GtBl9smWUZI&t=5335s
+# End of chapters
 
 --- 0:00:02 | https://www.youtube.com/watch?v=GtBl9smWUZI&t=2s
 [0:00:02] I don't believe it. I don't believe it. Okay.

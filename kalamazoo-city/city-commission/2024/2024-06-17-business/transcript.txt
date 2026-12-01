@@ -3,6 +3,26 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:05:16  B4a  Honoring Kalamazoo Residents Who Participated in the Struggle for Civil Rights During Freedom Summer, 1964  https://www.youtube.com/watch?v=Y_UWVM83JlM&t=316s
+#   0:14:24  B4b  Supporting State Historic Preservation Tax Credits  https://www.youtube.com/watch?v=Y_UWVM83JlM&t=864s
+#   0:22:13  B4c  Recognizing Kalamazoo Central High School Men's Track & Field Team  https://www.youtube.com/watch?v=Y_UWVM83JlM&t=1333s
+#   0:33:27  C  Adoption of formal agenda  https://www.youtube.com/watch?v=Y_UWVM83JlM&t=2007s
+#   0:33:54  D  Communications  https://www.youtube.com/watch?v=Y_UWVM83JlM&t=2034s
+#   0:34:37  Public comment: General public comment (5 speakers, first speaker)  https://www.youtube.com/watch?v=Y_UWVM83JlM&t=2077s
+#   0:49:11  G1  Approval of a professional service agreement with Peerless-Midwest for well rehabilitation in the amount of...  https://www.youtube.com/watch?v=Y_UWVM83JlM&t=2951s
+#   0:49:11  G2  Approval of a contract with Balkema Site Work & Development for the Springfield Avenue water main replaceme...  https://www.youtube.com/watch?v=Y_UWVM83JlM&t=2951s
+#   0:49:11  G3  Approval of a three-year contract with CDWG through the MiDeal cooperative purchasing program for the purch...  https://www.youtube.com/watch?v=Y_UWVM83JlM&t=2951s
+#   0:49:11  G4  Adoption of a RESOLUTION approving an Act 381 Brownfield Plan for the redevelopment project at 5135 and 514...  https://www.youtube.com/watch?v=Y_UWVM83JlM&t=2951s
+#   0:49:11  G5  Adoption of a RESOLUTION approving a 5% Payment in Lieu of Taxes (PILOT) for Standard Caddis 4 Limited Divi...  https://www.youtube.com/watch?v=Y_UWVM83JlM&t=2951s
+#   0:49:11  G6  Approval of a housing development loan agreement with River Caddis Development, LLC for the creation of 228...  https://www.youtube.com/watch?v=Y_UWVM83JlM&t=2951s
+#   0:49:11  G7  Acceptance of a grant in the amount of $483,000 from the Michigan State Police, Grants and Community Servic...  https://www.youtube.com/watch?v=Y_UWVM83JlM&t=2951s
+#   0:51:38  H1  Approval of Substantial Amendments to the 2019 and 2023 Annual Action Plans for the allocation of Community...  https://www.youtube.com/watch?v=Y_UWVM83JlM&t=3098s
+#   0:53:41  I1  City Manager’s Report  https://www.youtube.com/watch?v=Y_UWVM83JlM&t=3221s
+#   1:04:08  Commissioner comments (4 members, first topic)  https://www.youtube.com/watch?v=Y_UWVM83JlM&t=3848s
+# End of chapters
 
 --- 0:00:28 | https://www.youtube.com/watch?v=Y_UWVM83JlM&t=28s
 [0:00:28] e for

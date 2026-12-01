@@ -3,6 +3,12 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:03:15  Public comment: General public comment (2 speakers, first speaker)  https://www.youtube.com/watch?v=wyD7_IUUtbQ&t=195s
+#   0:08:19  D1  Closed session to discuss an attorney/client privileged communication.  https://www.youtube.com/watch?v=wyD7_IUUtbQ&t=499s
+# End of chapters
 
 --- 0:01:47 | https://www.youtube.com/watch?v=wyD7_IUUtbQ&t=107s
 [0:01:47] My dear colleagues, it is 501 and this is how we party.

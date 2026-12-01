@@ -3,6 +3,36 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:23:29  C  Adoption of formal agenda  https://www.youtube.com/watch?v=TZu4gflLyC4&t=1409s
+#   0:25:03  Public comment: General public comment (6 speakers, first speaker)  https://www.youtube.com/watch?v=TZu4gflLyC4&t=1503s
+#   0:42:55  F1  Public hearing to receive comments on a RESOLUTION approving an application for a Commercial Redevelopment...  https://www.youtube.com/watch?v=TZu4gflLyC4&t=2575s
+#   0:44:38  F2  Public Hearing to receive comments on an ORDINANCE and RESOLUTION approving an amendment to the final devel...  https://www.youtube.com/watch?v=TZu4gflLyC4&t=2678s
+#   0:57:24  Public comment: Agenda item F2 (Friendship Village PUD public hearing) (1 speaker, first speaker)  https://www.youtube.com/watch?v=TZu4gflLyC4&t=3444s
+#   1:02:35  G1  Approval of a contract supplemental and change order with Alexander Chemical Corp for the purchase of sodiu...  https://www.youtube.com/watch?v=TZu4gflLyC4&t=3755s
+#   1:02:35  G2  Approval of a contract with Detroit Salt Company LC through the MiDEAL Cooperative Purchasing Program for s...  https://www.youtube.com/watch?v=TZu4gflLyC4&t=3755s
+#   1:02:35  G3  Approval of a contract extension with Taplin Group for transportation and disposal of plant screenings in t...  https://www.youtube.com/watch?v=TZu4gflLyC4&t=3755s
+#   1:02:35  G4  Approval of a contract with Waste Management of Michigan for the rental, placement and removal of roll-off...  https://www.youtube.com/watch?v=TZu4gflLyC4&t=3755s
+#   1:02:35  G6  Approval of a sole source contract with Pure Air for carbon filtration unit carbon replacement in the amoun...  https://www.youtube.com/watch?v=TZu4gflLyC4&t=3755s
+#   1:02:35  G7  Approval of a professional service agreement with Prein & Newhof for the design of a proposed expansion of...  https://www.youtube.com/watch?v=TZu4gflLyC4&t=3755s
+#   1:02:35  G8  Adoption of a RESOLUTION approving a change in the street lighting contract with Consumers Energy for 234 W...  https://www.youtube.com/watch?v=TZu4gflLyC4&t=3755s
+#   1:02:35  G9  Approval of the allocation of one Full-Time Equivalent (1 FTE) staff position in the Community Planning and...  https://www.youtube.com/watch?v=TZu4gflLyC4&t=3755s
+#   1:02:35  G10  Approval of agreements with the YWCA for use of the City Commission Initiatives budget to provide grants in...  https://www.youtube.com/watch?v=TZu4gflLyC4&t=3755s
+#   1:02:35  G11  Authorization to execute a bilateral permit with Level 3 Telecommunications pursuant to the Metropolitan Ex...  https://www.youtube.com/watch?v=TZu4gflLyC4&t=3755s
+#   1:02:35  G12  Approval of a grant agreement to provide ARPA funds to the Boys and Girls Club for the Bridging Opportuniti...  https://www.youtube.com/watch?v=TZu4gflLyC4&t=3755s
+#   1:02:35  G13  Acceptance of a Match on Main grant from the Michigan Strategic Fund and approval of a grant agreement to s...  https://www.youtube.com/watch?v=TZu4gflLyC4&t=3755s
+#   1:02:35  G14  Acceptance of a grant from the Michigan State Police - Emergency Management and Homeland Security Division...  https://www.youtube.com/watch?v=TZu4gflLyC4&t=3755s
+#   1:02:35  G15  Approval of the nomination of Adrian Vazquez-Alatorre for appointment to the Foundation for Excellence Boar...  https://www.youtube.com/watch?v=TZu4gflLyC4&t=3755s
+#   1:02:35  G16  Approval of a recommendation to the Kalamazoo County Board of Commissioners that Greg Rosine be reappointed...  https://www.youtube.com/watch?v=TZu4gflLyC4&t=3755s
+#   1:02:35  G17  Approval of a purchase agreement with Donovan Martin for the purchase of 502 Lawrence Street.  https://www.youtube.com/watch?v=TZu4gflLyC4&t=3755s
+#   1:07:05  H1  Approval of a professional service agreement with Tetra Tech, Inc. for the Water Treatment Plant No. 14 & 5...  https://www.youtube.com/watch?v=TZu4gflLyC4&t=4025s
+#   1:08:38  G5  Approval of a contract extension with Santiago Services for nuisance trash and debris handling in the amoun...  https://www.youtube.com/watch?v=TZu4gflLyC4&t=4118s
+#   1:15:38  Public comment: Agenda item G5 (Santiago Services contract) (1 speaker, first speaker)  https://www.youtube.com/watch?v=TZu4gflLyC4&t=4538s
+#   1:26:32  I1  City Manager’s Report  https://www.youtube.com/watch?v=TZu4gflLyC4&t=5192s
+#   1:28:35  Commissioner comments (4 members, first topic)  https://www.youtube.com/watch?v=TZu4gflLyC4&t=5315s
+# End of chapters
 
 --- 0:00:28 | https://www.youtube.com/watch?v=TZu4gflLyC4&t=28s
 [0:00:28] e

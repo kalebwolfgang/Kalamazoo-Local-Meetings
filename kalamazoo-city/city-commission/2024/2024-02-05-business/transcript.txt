@@ -3,6 +3,39 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:05:06  B4a  National 2-1-1 Day  https://www.youtube.com/watch?v=9kze4u_ZbUc&t=306s
+#   0:08:55  C  Adoption of formal agenda  https://www.youtube.com/watch?v=9kze4u_ZbUc&t=535s
+#   0:10:41  Public comment: General public comment (11 speakers, first speaker)  https://www.youtube.com/watch?v=9kze4u_ZbUc&t=641s
+#   0:40:37  G1  Approval of a one-year contract extension with PVS Technologies to purchase 100 dry tons of ferric chloride...  https://www.youtube.com/watch?v=9kze4u_ZbUc&t=2437s
+#   0:40:37  G2  Approval of a sole source purchase with Rezatec Global, Inc. for Water System Modeling in the amount of $30...  https://www.youtube.com/watch?v=9kze4u_ZbUc&t=2437s
+#   0:40:37  G3  Approval of a cooperative purchase of twelve (12) Public Safety fleet vehicles from Lafontaine Dodge throug...  https://www.youtube.com/watch?v=9kze4u_ZbUc&t=2437s
+#   0:40:37  G5  Adoption of a RESOLUTION approving the First Amendment to the Brownfield Plan for 266 E. Michigan Avenue.  https://www.youtube.com/watch?v=9kze4u_ZbUc&t=2437s
+#   0:40:37  G6  Approval of the First Amendment to the City Attorney Employment Agreement.  https://www.youtube.com/watch?v=9kze4u_ZbUc&t=2437s
+#   0:40:37  G7  Acceptance of a 2023 Bulletproof Vest Program Grant award in the amount of $25,025 from the United States D...  https://www.youtube.com/watch?v=9kze4u_ZbUc&t=2437s
+#   0:40:37  G8  Acceptance of a 2023 Justice Assistance Grant (JAG) award in the amount of $127,797 from the U.S. Departmen...  https://www.youtube.com/watch?v=9kze4u_ZbUc&t=2437s
+#   0:40:37  G9  Acceptance of a 2023-2024 grant award in the amount of $25,000 from the Office of Highway Safety Planning f...  https://www.youtube.com/watch?v=9kze4u_ZbUc&t=2437s
+#   0:40:37  G10  Approval of updated bylaws for the Community Development Act Advisory Committee.  https://www.youtube.com/watch?v=9kze4u_ZbUc&t=2437s
+#   0:40:37  G11  Approval of the reappointment of Bobby Glasser to the Environmental Concerns Committee for a term expiring...  https://www.youtube.com/watch?v=9kze4u_ZbUc&t=2437s
+#   0:40:37  G12  Approval of the Mayor's appointment of Kaila Akina to the Historic Preservation Commission for a term expir...  https://www.youtube.com/watch?v=9kze4u_ZbUc&t=2437s
+#   0:40:37  G13  Approval and acceptance of an easement from Redwood Comstock Gull Road MI P1, LLC for water main installed...  https://www.youtube.com/watch?v=9kze4u_ZbUc&t=2437s
+#   0:40:37  G14  Approval and acceptance of an easement from Hinkle Properties, LLC for water main installed as part of the...  https://www.youtube.com/watch?v=9kze4u_ZbUc&t=2437s
+#   0:40:37  G15  Approval and acceptance of an easement from HCD Properties, LLC for water main installed as part of the 368...  https://www.youtube.com/watch?v=9kze4u_ZbUc&t=2437s
+#   0:40:37  G16  Approval and acceptance of an easement with JLI-MI Oshtemo-1, LLC for water main installed as part of the 9...  https://www.youtube.com/watch?v=9kze4u_ZbUc&t=2437s
+#   0:40:37  G17  Approval and acceptance of an easement from Meijer, Inc. for water main installed on 6660 West Main as part...  https://www.youtube.com/watch?v=9kze4u_ZbUc&t=2437s
+#   0:40:37  G18  Approval of an easement agreement with Consumers Energy for oil and gas service to 4015 Emerald Drive.  https://www.youtube.com/watch?v=9kze4u_ZbUc&t=2437s
+#   0:40:37  G19  Adoption of a resolution vacating an unimproved segment of West Street (as platted) lying east of the North...  https://www.youtube.com/watch?v=9kze4u_ZbUc&t=2437s
+#   0:40:37  G20  Adoption of a resolution vacating a 234-foot-long segment of unimproved platted alley between West Street a...  https://www.youtube.com/watch?v=9kze4u_ZbUc&t=2437s
+#   0:45:15  H1  Approval of a contract with LD Docsa Associates, Inc. for Water System Corrosion Control Improvements in th...  https://www.youtube.com/watch?v=9kze4u_ZbUc&t=2715s
+#   0:56:36  H2  Approval of a cooperative ten-year agreement with AXON Enterprises through the Sourcewell cooperative purch...  https://www.youtube.com/watch?v=9kze4u_ZbUc&t=3396s
+#   1:17:53  Public comment: Agenda item H2 (AXON body camera agreement) (2 speakers, first speaker)  https://www.youtube.com/watch?v=9kze4u_ZbUc&t=4673s
+#   1:22:55  G4  Approval of a three-year contract with Detroit Cannabis Project, LLC for establishing and administering a s...  https://www.youtube.com/watch?v=9kze4u_ZbUc&t=4975s
+#   1:47:14  Public comment: Agenda item G4 (Detroit Cannabis Project contract) (2 speakers, first speaker)  https://www.youtube.com/watch?v=9kze4u_ZbUc&t=6434s
+#   2:01:13  I1  City Manager’s Report  https://www.youtube.com/watch?v=9kze4u_ZbUc&t=7273s
+#   2:07:03  Commissioner comments (4 members, first topic)  https://www.youtube.com/watch?v=9kze4u_ZbUc&t=7623s
+# End of chapters
 
 --- 0:01:29 | https://www.youtube.com/watch?v=9kze4u_ZbUc&t=89s
 [0:01:29] mer I think we should still have

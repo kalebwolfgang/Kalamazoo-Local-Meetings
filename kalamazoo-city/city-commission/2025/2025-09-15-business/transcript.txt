@@ -3,6 +3,32 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:04:10  B4a  September as Big Brothers Big Sisters Month  https://www.youtube.com/watch?v=Qb7GzLCTows&t=250s
+#   0:07:35  B4b  Diaper Need Awareness Week  https://www.youtube.com/watch?v=Qb7GzLCTows&t=455s
+#   0:12:03  B4c  Honoring Pastor Michael L. Brown  https://www.youtube.com/watch?v=Qb7GzLCTows&t=723s
+#   0:18:52  B3a  Metro Update (Curt Aardema, Chair of the Kalamazoo County Transportation Authority and Central County Trans...  https://www.youtube.com/watch?v=Qb7GzLCTows&t=1132s
+#   0:46:01  C  Adoption of formal agenda  https://www.youtube.com/watch?v=Qb7GzLCTows&t=2761s
+#   0:46:59  D  Communications  https://www.youtube.com/watch?v=Qb7GzLCTows&t=2819s
+#   0:49:55  Public comment: General public comment (18 speakers, first speaker)  https://www.youtube.com/watch?v=Qb7GzLCTows&t=2995s
+#   1:52:28  F1  Public hearing to receive comments on the Program Year 2024 Consolidated Annual Performance and Evaluation...  https://www.youtube.com/watch?v=Qb7GzLCTows&t=6748s
+#   2:05:07  G1  Approval of a sole source purchase agreement with Westwind Construction for the Abbey 42 Private Water Filt...  https://www.youtube.com/watch?v=Qb7GzLCTows&t=7507s
+#   2:05:23  G2  Approval of a contract with Buist Electric for the Water Station 26 Electrical and Controls Upgrade Project...  https://www.youtube.com/watch?v=Qb7GzLCTows&t=7523s
+#   2:05:34  G3  Approval of a 12-month purchase with Oracle for Oracle Cloud Migration services through the MiDEAL cooperat...  https://www.youtube.com/watch?v=Qb7GzLCTows&t=7534s
+#   2:05:46  G4  Approval of a contract with Ace Excavating for the removal and disposal of trash, nuisances, and garbage co...  https://www.youtube.com/watch?v=Qb7GzLCTows&t=7546s
+#   2:06:00  G5  Adoption of a RESOLUTION approving a change in the standard street lighting contract with Consumers Energy...  https://www.youtube.com/watch?v=Qb7GzLCTows&t=7560s
+#   2:06:09  G6  Adoption of a RESOLUTION recommending approval of a Social District and Commons Area Permit for Winston's...  https://www.youtube.com/watch?v=Qb7GzLCTows&t=7569s
+#   2:06:28  G7  Approval of an amendment to the contract between the City of Kalamazoo and the Kalamazoo County Land Bank t...  https://www.youtube.com/watch?v=Qb7GzLCTows&t=7588s
+#   2:06:37  G8  Approval of a post-award amendment to the bidding and contract documents between Falcon Demolition LLC and...  https://www.youtube.com/watch?v=Qb7GzLCTows&t=7597s
+#   2:06:47  G9  Approval of the Mayor's appointments to boards, commissions, and committees: - the appointment of Cheng Kid...  https://www.youtube.com/watch?v=Qb7GzLCTows&t=7607s
+#   2:07:05  G10  Approval of the minutes from the City Commission meeting on September 2, 2025.  https://www.youtube.com/watch?v=Qb7GzLCTows&t=7625s
+#   2:07:14  G11  Approval of the purchase of 6086 E. Michigan Avenue from Scott Smelker and Serih Smelker for the amount of...  https://www.youtube.com/watch?v=Qb7GzLCTows&t=7634s
+#   2:08:46  I1  City Manager’s Report  https://www.youtube.com/watch?v=Qb7GzLCTows&t=7726s
+#   2:10:17  J1  Update on the City Manager Search Process  https://www.youtube.com/watch?v=Qb7GzLCTows&t=7817s
+#   2:28:08  Commissioner comments (7 members, first topic)  https://www.youtube.com/watch?v=Qb7GzLCTows&t=8888s
+# End of chapters
 
 --- 0:00:00 | https://www.youtube.com/watch?v=Qb7GzLCTows&t=0s
 [0:00:00] Commissioner Decker, present. [0:00:02] Commissioner Hoffman, present. [0:00:03] Commissioner Praedel, present. [0:00:04] Commissioner Wilson, present. Vice Mayor Hess, present. [0:00:07] Mayor Anderson, here. Thank you very much, Clerk Borling. [0:00:10] Uh, just a little point of order. Uh, I'm going to adjust our agenda here just a little bit. Uh, we are, uh, lucky enough to have folks from uh, from Metrotransit to provide an update to us this evening. [0:00:19] Uh, that comes under introduction of guests. [0:00:26] And then we have three very important proclamations that would come after that. So I touch base with Kurt Artemma. I I think you're okay with this. [0:00:35] I'm going to adjust our agenda that you hopefully have a copy of in your hand. There's a stack out there on the wall if you haven't. And I'm going to have the Metro Transit update come after our proclamation. [0:00:44] So we'll just be swapping those items uh the order of those items on our agenda.

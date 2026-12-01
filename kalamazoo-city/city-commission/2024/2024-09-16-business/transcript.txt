@@ -3,6 +3,41 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:39:12  C  Adoption of formal agenda  https://www.youtube.com/watch?v=FwpBVvaSZHc&t=2352s
+#   0:41:09  Public comment: General public comment (14 speakers, first speaker)  https://www.youtube.com/watch?v=FwpBVvaSZHc&t=2469s
+#   1:18:36  G2  Approval of a professional service agreement with Tetra Tech for the development of a Stormwater Utility Bu...  https://www.youtube.com/watch?v=FwpBVvaSZHc&t=4716s
+#   1:18:36  G4  Approve a contract supplemental/change order with SWT Excavating, Inc. for the FY 23 DWRF Contract 1 - Wate...  https://www.youtube.com/watch?v=FwpBVvaSZHc&t=4716s
+#   1:18:36  G6  Adoption of a RESOLUTION recommending approval of a Social District permit for Crafted Copper Partners LLC...  https://www.youtube.com/watch?v=FwpBVvaSZHc&t=4716s
+#   1:18:36  G13  Approval of a second amendment to the lease agreement with 19 Props LLC for Community Planning and Economic...  https://www.youtube.com/watch?v=FwpBVvaSZHc&t=4716s
+#   1:18:36  G14  Approval of an Amendment to the Off-Premises Sign Agreement with Adams Outdoor Advertising approved on Octo...  https://www.youtube.com/watch?v=FwpBVvaSZHc&t=4716s
+#   1:18:36  G15  Approval of the appointment of Bonnie Pfingst as a City of Kalamazoo representative on the Public Media Net...  https://www.youtube.com/watch?v=FwpBVvaSZHc&t=4716s
+#   1:18:36  G16  Approval of the Mayor's appointment of Katie Boertman to the Historic District Commission for a term expiri...  https://www.youtube.com/watch?v=FwpBVvaSZHc&t=4716s
+#   1:21:14  H1  Approval of a 20-year renewable energy contract with Consumers Energy to provide 100% renewable energy and...  https://www.youtube.com/watch?v=FwpBVvaSZHc&t=4874s
+#   1:47:19  Public comment: Agenda item H1 (Consumers Energy renewable energy contract) (3 speakers, first speaker)  https://www.youtube.com/watch?v=FwpBVvaSZHc&t=6439s
+#   1:54:50  H2  Approval of a contract with Owen-Ames Kimball for the construction of the Farmers Market multipurpose build...  https://www.youtube.com/watch?v=FwpBVvaSZHc&t=6890s
+#   2:02:22  Public comment: Agenda item H2 (Farmers Market multipurpose building) (3 speakers, first speaker)  https://www.youtube.com/watch?v=FwpBVvaSZHc&t=7342s
+#   2:12:24  H3  First reading of an ordinance to amend Chapter 36, Article X to add new section 36-290, Pedestrians in Work...  https://www.youtube.com/watch?v=FwpBVvaSZHc&t=7944s
+#   2:14:02  H4  First reading of an ordinance to amend Section 22-19, Impeding Pedestrian or Vehicular Passage  https://www.youtube.com/watch?v=FwpBVvaSZHc&t=8042s
+#   2:17:49  Public comment: Agenda item H4 (impeding passage ordinance) (3 speakers, first speaker)  https://www.youtube.com/watch?v=FwpBVvaSZHc&t=8269s
+#   2:25:47  G1  Approval of purchase of voice routers with Trace3 through the MiDEAL Cooperative Purchasing Program in the...  https://www.youtube.com/watch?v=FwpBVvaSZHc&t=8747s
+#   2:26:51  G3  Approval of a contract supplemental/change order with Balkema Site Work & Development for the Brookfield Av...  https://www.youtube.com/watch?v=FwpBVvaSZHc&t=8811s
+#   2:27:37  G5  Approval of a cooperative contract with AXON Enterprises through Sourcewell Contract #101233-AXN for Police...  https://www.youtube.com/watch?v=FwpBVvaSZHc&t=8857s
+#   2:28:02  Public comment: Agenda item G5 (Axon police records management contract) (3 speakers, first speaker)  https://www.youtube.com/watch?v=FwpBVvaSZHc&t=8882s
+#   2:33:16  G7  Adoption of a RESOLUTION to enter into negotiations with the Michigan Department of Transportation to poten...  https://www.youtube.com/watch?v=FwpBVvaSZHc&t=9196s
+#   2:34:28  G8  Approval of the reallocation of Community Homeworks CDBG funds from the Code Enforcement Repair Program to...  https://www.youtube.com/watch?v=FwpBVvaSZHc&t=9268s
+#   2:35:26  G9  Approval of updated investment allocations for the Perpetual Care Trust.  https://www.youtube.com/watch?v=FwpBVvaSZHc&t=9326s
+#   2:35:51  Public comment: Agenda item G9 (Perpetual Care Trust investments) (1 speaker, first speaker)  https://www.youtube.com/watch?v=FwpBVvaSZHc&t=9351s
+#   2:37:01  G10  Approval of a budget amendment for the American Rescue Plan Act to reallocate funds for various projects.  https://www.youtube.com/watch?v=FwpBVvaSZHc&t=9421s
+#   2:37:25  Public comment: Agenda item G10 (ARPA budget amendment) (3 speakers, first speaker)  https://www.youtube.com/watch?v=FwpBVvaSZHc&t=9445s
+#   2:47:25  G11  Approval of budget amendments for the FY 2024 budget, increasing revenues by $900,000 and expenditures by $...  https://www.youtube.com/watch?v=FwpBVvaSZHc&t=10045s
+#   2:48:20  G12  Approval of amendments to the Foundation for Excellence (FFE) Bylaws and Articles of Incorporation.  https://www.youtube.com/watch?v=FwpBVvaSZHc&t=10100s
+#   2:48:39  Public comment: Agenda item G12 (Foundation for Excellence bylaws) (1 speaker, first speaker)  https://www.youtube.com/watch?v=FwpBVvaSZHc&t=10119s
+#   2:51:06  I1  City Manager's Report  https://www.youtube.com/watch?v=FwpBVvaSZHc&t=10266s
+#   2:53:15  Commissioner comments (3 members, first topic)  https://www.youtube.com/watch?v=FwpBVvaSZHc&t=10395s
+# End of chapters
 
 --- 0:00:28 | https://www.youtube.com/watch?v=FwpBVvaSZHc&t=28s
 [0:00:28] e

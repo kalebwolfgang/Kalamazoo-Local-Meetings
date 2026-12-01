@@ -3,6 +3,12 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:03:26  F1  Discover Kalamazoo Annual Report  https://www.youtube.com/watch?v=gjdcEdYI7EY&t=206s
+#   0:49:45  Commissioner comments (1 member, first topic)  https://www.youtube.com/watch?v=gjdcEdYI7EY&t=2985s
+# End of chapters
 
 --- 0:00:00 | https://www.youtube.com/watch?v=gjdcEdYI7EY&t=0s
 [0:00:00] e

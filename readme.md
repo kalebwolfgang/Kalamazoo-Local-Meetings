@@ -35,6 +35,8 @@ rosters/
   kalamazoo-city-commission.csv     <- official names, when each person served, and common transcript misspellings
   name-variants.csv                 <- names that are probably the same person spelled differently in different records (a search aid, not a merge)
   name-pairs-checked.csv            <- similar-looking names that were checked and are different people
+combined/                           <- every meeting's tables joined into one file per table (all-agenda-items.csv, all-votes.csv, ...)
+columns.csv                         <- what every column in every table means
 topics.csv                          <- the shared topic list used to tag every government's meetings
 audit.csv                           <- problems found in the official records, one row per problem
 meeting-list.csv                    <- every meeting expected, with file IDs, publish dates, minutes status and times
@@ -43,7 +45,9 @@ checklist.md                        <- what is done and what is left
 tools/                              <- the scripts used to process meetings (see tools/README.md)
 ```
 
-`tools/build_tables.py` joins every meeting's tables into one file per table (in `combined/`, which is rebuilt when needed and not stored here).
+`combined/` joins every meeting's tables into one file per table (for example `combined/all-votes.csv` has every vote by every Commissioner), so the whole archive can be searched or counted in one file. Each row has a `folder` column saying which meeting it came from. The meeting folders are the source; `combined/` is rebuilt from them with `tools/build_tables.py`.
+
+`columns.csv` explains every column in every table: what it means, where it comes from, and the values it can hold.
 
 Future governments go next to `kalamazoo-city/`, for example `kalamazoo-county/`, `portage/`, `oshtemo-township/`.
 
@@ -64,6 +68,7 @@ Taken from YouTube's automatic captions. Cleaned for format only:
 - Names are corrected only when a title comes before them (for example "Clerk Bowling" becomes "Clerk Borling"), using the roster file.
 - Sounds like `[snorts]` are removed.
 - Words are never reworded. Automatic captions contain errors, so always check the video before quoting.
+- The top of the file has a chapter list, like YouTube chapters: the time each agenda item, public comment period and commissioner comments start, with a link to that moment. The times come from the meeting's spreadsheets, so they are as close as the captions allow.
 
 Some meetings were streamed as two videos. The second transcript is saved as `transcript-part1.txt` or `transcript-part2.txt` (numbered by video order), or by date when a meeting continued on another day. `info.txt` lists both videos and says which one the spreadsheet times use.
 

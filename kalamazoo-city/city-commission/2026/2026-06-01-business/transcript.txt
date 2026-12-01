@@ -3,6 +3,31 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:08:12  C  Adoption of formal agenda  https://www.youtube.com/watch?v=KSZsD7dpFeY&t=492s
+#   0:08:53  Public comment: General public comment (7 speakers, first speaker)  https://www.youtube.com/watch?v=KSZsD7dpFeY&t=533s
+#   0:34:05  G1  Approval of a purchase of the Cisco On-Prem Calling Solution to support the City's phone system from Trace3...  https://www.youtube.com/watch?v=KSZsD7dpFeY&t=2045s
+#   0:34:20  G2  Approval of a professional service agreement with Peerless-Midwest, Inc. for 2026 well rehabilitation work...  https://www.youtube.com/watch?v=KSZsD7dpFeY&t=2060s
+#   0:34:32  G3  Approval of a contract extension with Santiago Services for trash and debris handling in the amount of $453...  https://www.youtube.com/watch?v=KSZsD7dpFeY&t=2072s
+#   0:34:43  G4  Approval of a sole source purchase with Pure Air for carbon media replacement in the carbon filtration unit...  https://www.youtube.com/watch?v=KSZsD7dpFeY&t=2083s
+#   0:34:56  G5  Adoption of a RESOLUTION approving changes in the street lighting contract with Consumers Energy for the re...  https://www.youtube.com/watch?v=KSZsD7dpFeY&t=2096s
+#   0:35:01  G6  Approval of an amendment to a grant from the National Fish and Wildlife Foundation for the Reed Court flood...  https://www.youtube.com/watch?v=KSZsD7dpFeY&t=2101s
+#   0:35:28  G7  Approval of the following reappointments to the Water System Advisory Council: - the reappointment of Thoma...  https://www.youtube.com/watch?v=KSZsD7dpFeY&t=2128s
+#   0:36:01  G8  Approval of a utility easement agreement with Newton Equity LLC for the upcoming construction of public sew...  https://www.youtube.com/watch?v=KSZsD7dpFeY&t=2161s
+#   0:36:13  G9  Approval of a utility easement agreement with Newton Equity LLC for the upcoming construction of public sew...  https://www.youtube.com/watch?v=KSZsD7dpFeY&t=2173s
+#   0:36:30  G10  Approval of a utility easement agreement with Newton Equity LLC for the upcoming construction of public sew...  https://www.youtube.com/watch?v=KSZsD7dpFeY&t=2190s
+#   0:36:44  G11  Approval of the minutes from the City Commission meetings on May 18, 2026.  https://www.youtube.com/watch?v=KSZsD7dpFeY&t=2204s
+#   0:37:36  H1  Approval of a contract with Ferguson Waterworks for the annual purchase of miscellaneous water inventory in...  https://www.youtube.com/watch?v=KSZsD7dpFeY&t=2256s
+#   0:38:42  Public comment: Agenda item H1 (Ferguson water inventory) (1 speaker, first speaker)  https://www.youtube.com/watch?v=KSZsD7dpFeY&t=2322s
+#   0:42:30  H2  Approval of a three-year contract with Wayne County Appraisal, LLC d/b/a WCA Assessing for assessing and as...  https://www.youtube.com/watch?v=KSZsD7dpFeY&t=2550s
+#   1:09:16  H3  Approval of a contract with Wightman & Associates, Inc. for construction engineering services for the Kalam...  https://www.youtube.com/watch?v=KSZsD7dpFeY&t=4156s
+#   1:42:15  Public comment: Agenda item H3 (Kalamazoo Avenue engineering contract) (2 speakers, first speaker)  https://www.youtube.com/watch?v=KSZsD7dpFeY&t=6135s
+#   1:57:29  H4  Adoption of a RESOLUTION approving a Michigan Department of Transportation subrecipient agreement for the t...  https://www.youtube.com/watch?v=KSZsD7dpFeY&t=7049s
+#   1:59:30  I1  City Manager’s Report  https://www.youtube.com/watch?v=KSZsD7dpFeY&t=7170s
+#   2:01:21  Commissioner comments (6 members, first topic)  https://www.youtube.com/watch?v=KSZsD7dpFeY&t=7281s
+# End of chapters
 
 --- 0:03:50 | https://www.youtube.com/watch?v=KSZsD7dpFeY&t=230s
 [0:03:50] I'll keep well, well, hello everyone. It, it is. [0:03:55] It's hard not to be in a positive space with the weather as it is here. [0:04:00] Beautiful beautiful days here in Kalamazoo. Beautiful weekend. [0:04:03] And it is so nice to see all my colleagues here. [0:04:07] And all those who've joined us here in the chambers. [0:04:12] Chambers. So let's get started. I'm gonna Call to Order the Kalamazoo city commission meeting for Monday. June 1st, 2026.

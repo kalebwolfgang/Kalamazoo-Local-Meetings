@@ -3,6 +3,45 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:05:38  B3a  Presentation of the 2024 Social Justice Youth Awards  https://www.youtube.com/watch?v=Ljey1qDCYzI&t=338s
+#   0:54:39  B4a  Wear Red Day  https://www.youtube.com/watch?v=Ljey1qDCYzI&t=3279s
+#   1:00:21  C  Adoption of formal agenda  https://www.youtube.com/watch?v=Ljey1qDCYzI&t=3621s
+#   1:02:34  Public comment: General public comment (10 speakers, first speaker)  https://www.youtube.com/watch?v=Ljey1qDCYzI&t=3754s
+#   1:30:59  G2  Approval of the renewal of a cooperative contract with Salesforce for 311 Customer Relationship Management...  https://www.youtube.com/watch?v=Ljey1qDCYzI&t=5459s
+#   1:30:59  G4  Approval of a contract extension with Student Haulers for the removal and disposal of trash, nuisances and...  https://www.youtube.com/watch?v=Ljey1qDCYzI&t=5459s
+#   1:30:59  G5  Adoption of a RESOLUTION establishing a branch of the City Clerk's Office on the campus of Western Michigan...  https://www.youtube.com/watch?v=Ljey1qDCYzI&t=5459s
+#   1:30:59  G6  Adoption of a RESOLUTION setting a public hearing on March 4, 2024 regarding the Second Amendment to the Ka...  https://www.youtube.com/watch?v=Ljey1qDCYzI&t=5459s
+#   1:30:59  G7  Adoption of a RESOLUTION approving the 2024-2028 Parks and Recreation Master Plan.  https://www.youtube.com/watch?v=Ljey1qDCYzI&t=5459s
+#   1:30:59  G8  Acceptance and approval of a grant amendment from the Michigan Economic Development Corporation Revitalizat...  https://www.youtube.com/watch?v=Ljey1qDCYzI&t=5459s
+#   1:30:59  G9  Approval and acceptance of easement agreements with P&S Property Management, LLC and 5380 International Dri...  https://www.youtube.com/watch?v=Ljey1qDCYzI&t=5459s
+#   1:30:59  G10  Approval of the following appointments to boards, commissions, and committees: - the appointment of Clyde R...  https://www.youtube.com/watch?v=Ljey1qDCYzI&t=5459s
+#   1:35:15  H1  Adoption of a RESOLUTION approving and adopting the annual appropriation for the year 2024, setting forth t...  https://www.youtube.com/watch?v=Ljey1qDCYzI&t=5715s
+#   1:35:15  H1a  Approval of the proposed FY 2024 Brownfield Redevelopment Authority budget.  https://www.youtube.com/watch?v=Ljey1qDCYzI&t=5715s
+#   1:35:15  H1b  Approval of the FY 2024 Downtown Development Authority Operating Budget and the existing two-mill DDA Tax L...  https://www.youtube.com/watch?v=Ljey1qDCYzI&t=5715s
+#   1:35:15  H1c  Approval of the FY 2024 Downtown Economic Growth Authority Operating Budget.  https://www.youtube.com/watch?v=Ljey1qDCYzI&t=5715s
+#   1:35:15  H1d  Approval of the proposed FY 2024 Economic Development Corporation budget as submitted by the EDC Board.  https://www.youtube.com/watch?v=Ljey1qDCYzI&t=5715s
+#   1:35:15  H1e  Approval of the FY 2024 Northside Cultural Business District Authority Operating Budget.  https://www.youtube.com/watch?v=Ljey1qDCYzI&t=5715s
+#   1:35:15  H1f  Approval of the proposed 2024 fee schedule for the Kalamazoo Municipal Golf Association.  https://www.youtube.com/watch?v=Ljey1qDCYzI&t=5715s
+#   1:35:15  H1g  Adoption of a RESOLUTION approving the 2024 fees for various permits, hearings, etc. within the Community P...  https://www.youtube.com/watch?v=Ljey1qDCYzI&t=5715s
+#   1:35:15  H1h  Adoption of a RESOLUTION to establish the Department of Parks and Recreation fees and charges for 2024.  https://www.youtube.com/watch?v=Ljey1qDCYzI&t=5715s
+#   1:35:15  H1i  Adoption of a RESOLUTION to establish the City of Kalamazoo Cemetery fees and charges for 2024.  https://www.youtube.com/watch?v=Ljey1qDCYzI&t=5715s
+#   1:56:47  Public comment: Agenda item H1 (FY2024 budget) (3 speakers, first speaker)  https://www.youtube.com/watch?v=Ljey1qDCYzI&t=7007s
+#   2:07:32  H2  Approval of the annual agreement between the Kalamazoo Foundation for Excellence and the City of Kalamazoo...  https://www.youtube.com/watch?v=Ljey1qDCYzI&t=7652s
+#   2:12:33  H3  Approval of an extension of the sole source contract with Ferguson Water Works for 2024 Neptune Meters in t...  https://www.youtube.com/watch?v=Ljey1qDCYzI&t=7953s
+#   2:22:40  H4  Approval of an extension of the contract, and budget amendment, with SWT Excavating, Inc. for the 2024 new...  https://www.youtube.com/watch?v=Ljey1qDCYzI&t=8560s
+#   2:25:50  H5  Approval of a one-year extension of the contract with the Michigan Municipal Risk Management Authority thro...  https://www.youtube.com/watch?v=Ljey1qDCYzI&t=8750s
+#   2:28:04  Public comment: Agenda item H5 (MMRMA insurance renewal) (1 speaker, first speaker)  https://www.youtube.com/watch?v=Ljey1qDCYzI&t=8884s
+#   2:29:58  G1  Approval of a professional service agreement with Traffic Tech Services for technical traffic related work...  https://www.youtube.com/watch?v=Ljey1qDCYzI&t=8998s
+#   2:41:34  Public comment: Agenda item G1 (Traffic Tech Services contract) (1 speaker, first speaker)  https://www.youtube.com/watch?v=Ljey1qDCYzI&t=9694s
+#   2:50:29  G3  Approval of a contract supplemental and change order with Moss Communications for a security camera system...  https://www.youtube.com/watch?v=Ljey1qDCYzI&t=10229s
+#   2:54:43  Public comment: Agenda item G3 (Epic Center ramp security cameras) (1 speaker, first speaker)  https://www.youtube.com/watch?v=Ljey1qDCYzI&t=10483s
+#   3:03:38  I1  City Manager’s Report  https://www.youtube.com/watch?v=Ljey1qDCYzI&t=11018s
+#   3:03:47  N1  Closed session to discuss an attorney-client privileged communication.  https://www.youtube.com/watch?v=Ljey1qDCYzI&t=11027s
+#   3:04:26  Commissioner comments (5 members, first topic)  https://www.youtube.com/watch?v=Ljey1qDCYzI&t=11066s
+# End of chapters
 
 --- 0:02:10 | https://www.youtube.com/watch?v=Ljey1qDCYzI&t=130s
 [0:02:10] welcome everyone what a pleasure it is to get to sit up here and look at all

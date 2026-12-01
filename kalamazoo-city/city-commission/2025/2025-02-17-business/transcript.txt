@@ -3,6 +3,27 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:06:18  B4a  Friendship Village 50th Anniversary  https://www.youtube.com/watch?v=SfiBkKzbwNc&t=378s
+#   0:12:20  C  Adoption of formal agenda  https://www.youtube.com/watch?v=SfiBkKzbwNc&t=740s
+#   0:13:40  Public comment: General public comment (18 speakers, first speaker)  https://www.youtube.com/watch?v=SfiBkKzbwNc&t=820s
+#   1:10:58  G2  Approval of an annual renewal agreement with Rapid7 for Vulnerability Management and Insight Intrusion Dete...  https://www.youtube.com/watch?v=SfiBkKzbwNc&t=4258s
+#   1:11:24  G3  Approval of a professional service agreement with Viridis for Arcadia Creek Festival Place architectural se...  https://www.youtube.com/watch?v=SfiBkKzbwNc&t=4284s
+#   1:11:30  G4  Approval of a contract supplemental and change order with USP Technologies for 2025 Pri-Tech Odor Control S...  https://www.youtube.com/watch?v=SfiBkKzbwNc&t=4290s
+#   1:11:46  G6  Approval of a Youth Mobility Fund Project Services Agreement with Kalamazoo Public Schools and the Central...  https://www.youtube.com/watch?v=SfiBkKzbwNc&t=4306s
+#   1:12:02  G7  Acceptance of Michigan Commission on Law Enforcement Standards Continuing Professional Education Funds to p...  https://www.youtube.com/watch?v=SfiBkKzbwNc&t=4322s
+#   1:12:19  G8  Approval of the appointment of Erin Adams to the Kalamazoo Municipal Golf Association Board of Directors fo...  https://www.youtube.com/watch?v=SfiBkKzbwNc&t=4339s
+#   1:13:17  H1  Approval of a professional service agreement with Peerless Midwest for the installation of drinking water p...  https://www.youtube.com/watch?v=SfiBkKzbwNc&t=4397s
+#   1:16:03  H2  Adoption of a RESOLUTION establishing a Neighborhood Enterprise Zone between E Michigan Ave, S Edwards St...  https://www.youtube.com/watch?v=SfiBkKzbwNc&t=4563s
+#   1:20:30  G1  Approval of a professional service agreement with Wightman & Associates for construction engineering servic...  https://www.youtube.com/watch?v=SfiBkKzbwNc&t=4830s
+#   1:35:30  G5  Authorization for the release of the draft 2025-2029 Consolidated Plan, which includes the Program Year 202...  https://www.youtube.com/watch?v=SfiBkKzbwNc&t=5730s
+#   1:41:56  Public comment: G5 public comment (1 speaker, first speaker)  https://www.youtube.com/watch?v=SfiBkKzbwNc&t=6116s
+#   1:45:50  I1  City Manager's Report  https://www.youtube.com/watch?v=SfiBkKzbwNc&t=6350s
+#   1:53:00  Commissioner comments (3 members, first topic)  https://www.youtube.com/watch?v=SfiBkKzbwNc&t=6780s
+#   2:01:24  N1  Closed session to discuss an attorney-client privileged communication.  https://www.youtube.com/watch?v=SfiBkKzbwNc&t=7284s
+# End of chapters
 
 --- 0:00:28 | https://www.youtube.com/watch?v=SfiBkKzbwNc&t=28s
 [0:00:28] e

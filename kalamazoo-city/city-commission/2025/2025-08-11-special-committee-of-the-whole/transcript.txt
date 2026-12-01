@@ -3,6 +3,13 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:07:23  Public comment: General public comment (5 speakers, first speaker)  https://www.youtube.com/watch?v=DHqsq2fUS2E&t=443s
+#   0:16:52  F1  Presentation by Raftelis on the next steps in the City Manager search process.  https://www.youtube.com/watch?v=DHqsq2fUS2E&t=1012s
+#   1:07:31  Commissioner comments (1 member, first topic)  https://www.youtube.com/watch?v=DHqsq2fUS2E&t=4051s
+# End of chapters
 
 --- 0:00:06 | https://www.youtube.com/watch?v=DHqsq2fUS2E&t=6s
 [0:00:06] Jane Goch from Discover Kell Missazoo addressing the city council meeting talking about statistics with travel.

@@ -3,6 +3,40 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:13:58  C  Adoption of formal agenda  https://www.youtube.com/watch?v=zy7B9bL2-9g&t=838s
+#   0:15:33  Public comment: General public comment (8 speakers, first speaker)  https://www.youtube.com/watch?v=zy7B9bL2-9g&t=933s
+#   0:40:09  G3  Approval of a one-year contract extension with Kronos Workforce Ready to continue with the Human Resources...  https://www.youtube.com/watch?v=zy7B9bL2-9g&t=2409s
+#   0:40:09  G4  Approval of a contract extension with Rathco Safety Supply for the rental of traffic control devices in the...  https://www.youtube.com/watch?v=zy7B9bL2-9g&t=2409s
+#   0:40:09  G5  Approval of a contract with Mall City Mechanical for replacing eight fan coils at City Hall in the amount o...  https://www.youtube.com/watch?v=zy7B9bL2-9g&t=2409s
+#   0:40:09  G6  Approval of a contract supplemental and change order with Monoform, LLC for the rehabilitation of wastewate...  https://www.youtube.com/watch?v=zy7B9bL2-9g&t=2409s
+#   0:40:09  G7  Approval of a contract supplemental and change order with Solenis LLC for biosolids dewatering polymer in t...  https://www.youtube.com/watch?v=zy7B9bL2-9g&t=2409s
+#   0:40:09  G8  Approval of a contract supplemental and change order with Ferguson Water Works to provide Neptune Water Met...  https://www.youtube.com/watch?v=zy7B9bL2-9g&t=2409s
+#   0:40:09  G9  Approval of a one-year contract extension with Arrowhead Realty LLC/Crown Corporate Housing for water filte...  https://www.youtube.com/watch?v=zy7B9bL2-9g&t=2409s
+#   0:40:09  G10  Adoption of a RESOLUTION approving a contract with the Michigan Department of Transportation for sidewalk c...  https://www.youtube.com/watch?v=zy7B9bL2-9g&t=2409s
+#   0:40:09  G11  Adoption of a RESOLUTION to adopt the City of Kalamazoo’s Transportation Asset Management Plan and authoriz...  https://www.youtube.com/watch?v=zy7B9bL2-9g&t=2409s
+#   0:40:09  G12  Adoption of RESOLUTIONS approving two Payments In Lieu of Taxes (PILOT's) to Zion Place 9 LDHA LP and Zion...  https://www.youtube.com/watch?v=zy7B9bL2-9g&t=2409s
+#   0:40:09  G13  Acceptance of a distribution from the Mayors Riverfront Park Endowment Fund for 2024 operational support in...  https://www.youtube.com/watch?v=zy7B9bL2-9g&t=2409s
+#   0:40:09  G14  Approval of an amendment to the Recycling Partnership Multifamily Grant Agreement to extend the agreement t...  https://www.youtube.com/watch?v=zy7B9bL2-9g&t=2409s
+#   0:40:09  G16  Approval of an amendment to the Community Data System service agreement with the Upjohn Institute for Emplo...  https://www.youtube.com/watch?v=zy7B9bL2-9g&t=2409s
+#   0:40:09  G19  Approval of a two-year lease extension with Westnedge Investment Group for the lease of 1631 South Westnedg...  https://www.youtube.com/watch?v=zy7B9bL2-9g&t=2409s
+#   0:40:09  G20  Approval of the appointment of Justin Sanders to the Environmental Concerns Committee for a term expiring o...  https://www.youtube.com/watch?v=zy7B9bL2-9g&t=2409s
+#   0:40:09  G21  Approval of minutes from the City Commission meetings on December 4, December 11, and December 18, 2023 and...  https://www.youtube.com/watch?v=zy7B9bL2-9g&t=2409s
+#   0:44:58  H1  Approval of a two-year contract extension with Xylem Vue for the City’s wastewater collections real-time de...  https://www.youtube.com/watch?v=zy7B9bL2-9g&t=2698s
+#   0:46:18  Public comment: Agenda item H1 (Xylem Vue contract extension) (1 speaker, first speaker)  https://www.youtube.com/watch?v=zy7B9bL2-9g&t=2778s
+#   0:56:01  H2  Approval of a three-year contract extension with Marathon Health for staffing and operation of the City emp...  https://www.youtube.com/watch?v=zy7B9bL2-9g&t=3361s
+#   0:57:54  H3  Approval of an agreement with Southwest Michigan First for a sub-grant award in the amount of $2,071,500 th...  https://www.youtube.com/watch?v=zy7B9bL2-9g&t=3474s
+#   0:59:45  G1  Approval of a contract supplemental and change order with Eco Patcher, Inc for 2024 pavement spray patching...  https://www.youtube.com/watch?v=zy7B9bL2-9g&t=3585s
+#   1:00:51  G2  Approval of a contract supplemental and change order with Santiago Services for cemetery mowing at Riversid...  https://www.youtube.com/watch?v=zy7B9bL2-9g&t=3651s
+#   1:01:54  G15  Approval of a time extension to the 2022 Foundation for Excellence Housing Development Fund grant agreement...  https://www.youtube.com/watch?v=zy7B9bL2-9g&t=3714s
+#   1:03:02  G17  Approval of the following grant agreements with the Local Initiatives Support Corporation for the Residenti...  https://www.youtube.com/watch?v=zy7B9bL2-9g&t=3782s
+#   1:04:27  G18  Approval of an agreement with Boys and Girls Clubs of Greater Kalamazoo for a grant of ARPA funds in the am...  https://www.youtube.com/watch?v=zy7B9bL2-9g&t=3867s
+#   1:13:36  I1  City Manager’s Report  https://www.youtube.com/watch?v=zy7B9bL2-9g&t=4416s
+#   1:15:31  Added  Motion to remove the option of the public removing items from the consent agenda, and to increase public co...  https://www.youtube.com/watch?v=zy7B9bL2-9g&t=4531s
+#   1:32:18  Commissioner comments (6 members, first topic)  https://www.youtube.com/watch?v=zy7B9bL2-9g&t=5538s
+# End of chapters
 
 --- 0:00:28 | https://www.youtube.com/watch?v=zy7B9bL2-9g&t=28s
 [0:00:28] for

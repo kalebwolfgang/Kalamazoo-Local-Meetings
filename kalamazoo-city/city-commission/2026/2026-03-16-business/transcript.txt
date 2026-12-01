@@ -3,6 +3,34 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:07:57  B4a  Proclamation: Pastors on Patrol 10-Year Anniversary  https://www.youtube.com/watch?v=2KxazWgFRsI&t=477s
+#   0:13:11  B4b  Proclamation: Guys Who Give (Kalamazoo Chapter) Celebrating $500k Milestone  https://www.youtube.com/watch?v=2KxazWgFRsI&t=791s
+#   0:17:23  B4c  Proclamation: Sunshine Week and Advancement of Open Government  https://www.youtube.com/watch?v=2KxazWgFRsI&t=1043s
+#   0:24:01  C  Adoption of formal agenda  https://www.youtube.com/watch?v=2KxazWgFRsI&t=1441s
+#   0:25:52  Public comment: General public comment (4 speakers, first speaker)  https://www.youtube.com/watch?v=2KxazWgFRsI&t=1552s
+#   0:41:11  G1  Approval of a two-year professional service agreement with Traffic Tech Services, LLC for technical traffic...  https://www.youtube.com/watch?v=2KxazWgFRsI&t=2471s
+#   0:41:28  G2  Approval of a contract extension with Dale W. Hubbard Inc, for disposal of vactor spoils in the amount of $...  https://www.youtube.com/watch?v=2KxazWgFRsI&t=2488s
+#   0:41:37  G3  Approval a cooperative contract with Spohn Ranch, Inc. for the purchase of drawings, materials, and labor t...  https://www.youtube.com/watch?v=2KxazWgFRsI&t=2497s
+#   0:41:47  G4  Approval of a professional service agreement with O'Boyle, Cowell, Blaylock & Associates, Inc. for design s...  https://www.youtube.com/watch?v=2KxazWgFRsI&t=2507s
+#   0:42:06  G5  Approval of a contract supplemental and change order with Wightman and Associates, Inc. for the design of t...  https://www.youtube.com/watch?v=2KxazWgFRsI&t=2526s
+#   0:42:25  G6  Approval of a contract supplemental and change order with Rathco for the 2026 rental of traffic control dev...  https://www.youtube.com/watch?v=2KxazWgFRsI&t=2545s
+#   0:42:33  G7  Approval of a contract supplemental/change order with Ferguson Waterworks for Neptune Water Meters, in the...  https://www.youtube.com/watch?v=2KxazWgFRsI&t=2553s
+#   0:42:39  G8  Approval of a sole-source purchase with Centrisys for equipment lease and testing equipment in the amount o...  https://www.youtube.com/watch?v=2KxazWgFRsI&t=2559s
+#   0:42:50  G9  Approval of a contract with Anlaan Corporation for the Kilgore-Portage shared use path project in the amoun...  https://www.youtube.com/watch?v=2KxazWgFRsI&t=2570s
+#   0:43:05  G10  Adoption of a RESOLUTION approving the submission of a State High Water Infrastructure Grant Application to...  https://www.youtube.com/watch?v=2KxazWgFRsI&t=2585s
+#   0:43:25  G11  Adoption of RESOLUTIONS approving amendments to the budget and acceptance of informational reporting on cap...  https://www.youtube.com/watch?v=2KxazWgFRsI&t=2605s
+#   0:43:34  G12  Approval of the following nominations for appointment and reappointment to the Foundation of Excellence Boa...  https://www.youtube.com/watch?v=2KxazWgFRsI&t=2614s
+#   0:44:14  G13  Approval of the appointment of Luke Zimmer to the Environmental Concerns Committee for a term expiring on J...  https://www.youtube.com/watch?v=2KxazWgFRsI&t=2654s
+#   0:44:24  G14  Approval of the minutes from the City Commission meetings on March 2, 2026.  https://www.youtube.com/watch?v=2KxazWgFRsI&t=2664s
+#   0:45:18  H1  Adoption of a RESOLUTION approving MDOT Contract No. 25-5691 for Winchell Avenue and Howard Street infrastr...  https://www.youtube.com/watch?v=2KxazWgFRsI&t=2718s
+#   1:01:53  Public comment: Agenda item H1 (MDOT Safe Routes to School contract) (6 speakers, first speaker)  https://www.youtube.com/watch?v=2KxazWgFRsI&t=3713s
+#   1:16:07  I1  City Manager’s Report  https://www.youtube.com/watch?v=2KxazWgFRsI&t=4567s
+#   1:18:37  Commissioner comments (4 members, first topic)  https://www.youtube.com/watch?v=2KxazWgFRsI&t=4717s
+#   1:32:53  N1  Closed session to discuss labor negotiations.  https://www.youtube.com/watch?v=2KxazWgFRsI&t=5573s
+# End of chapters
 
 --- 0:00:01 | https://www.youtube.com/watch?v=2KxazWgFRsI&t=1s
 [0:00:01] Call this meeting at the Kalm zoo. City commission to order. For Monday, March 16th.

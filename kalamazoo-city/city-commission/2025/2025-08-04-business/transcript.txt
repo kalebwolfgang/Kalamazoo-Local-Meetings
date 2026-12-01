@@ -3,6 +3,33 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:07:08  C  Adoption of formal agenda  https://www.youtube.com/watch?v=bHnijd9uq10&t=428s
+#   0:08:49  Public comment: General public comment (13 speakers, first speaker)  https://www.youtube.com/watch?v=bHnijd9uq10&t=529s
+#   0:46:00  G1  Approval of a contract supplemental and change order with Niswander Environmental LLC for FEMA compliance...  https://www.youtube.com/watch?v=bHnijd9uq10&t=2760s
+#   0:46:16  G2  Approval of a contract supplemental with Miller Canfield for legal services and a budget amendment in the a...  https://www.youtube.com/watch?v=bHnijd9uq10&t=2776s
+#   0:46:26  G3  Approval of a contract extension withTreeworks, Inc. for the 2025 Hazardous Tree Removal Project in the amo...  https://www.youtube.com/watch?v=bHnijd9uq10&t=2786s
+#   0:46:39  G4  Approval of a two-year term contract with Continental Linen Services (CLS) for industrial uniform rental an...  https://www.youtube.com/watch?v=bHnijd9uq10&t=2799s
+#   0:46:53  G5  Approval of a contract with RAM Construction Services for parking ramp concrete repairs in the amount of $4...  https://www.youtube.com/watch?v=bHnijd9uq10&t=2813s
+#   0:47:04  G6  Approval of a contract supplemental and change order with Feyen-Zylstra LLC for the removal of an undergrou...  https://www.youtube.com/watch?v=bHnijd9uq10&t=2824s
+#   0:47:24  G7  Approval of a contract with Corby Energy Services through the Sourcewell cooperative purchasing program for...  https://www.youtube.com/watch?v=bHnijd9uq10&t=2844s
+#   0:47:41  G8  Approval of a contract with Arrive through the Sourcewell cooperative purchasing program for fifty-two Flow...  https://www.youtube.com/watch?v=bHnijd9uq10&t=2861s
+#   0:48:00  G9  Approval of a purchase with MacQueen Equipment LLC through the Sourcewell cooperative purchasing program fo...  https://www.youtube.com/watch?v=bHnijd9uq10&t=2880s
+#   0:48:14  G10  Approval of a contract with Northern Pump & Well, Inc. for the Born Court Well 1-7 project in the amount of...  https://www.youtube.com/watch?v=bHnijd9uq10&t=2894s
+#   0:48:26  G11  Adoption of a RESOLUTION approving budget amendments for the FY 2025 budget, increasing revenues by $34,800...  https://www.youtube.com/watch?v=bHnijd9uq10&t=2906s
+#   0:48:41  G12  Approval of a request from St. Mary Catholic Church to publicly display fireworks on their property at 939...  https://www.youtube.com/watch?v=bHnijd9uq10&t=2921s
+#   0:48:53  G13  Approval of an Intergovernmental Agreement with Kalamazoo County to support the Finding Your Way Home program.  https://www.youtube.com/watch?v=bHnijd9uq10&t=2933s
+#   0:48:53  G14  Approval of a memorandum of agreement with Kalamazoo Public Schools for the Kalamazoo Department of Public...  https://www.youtube.com/watch?v=bHnijd9uq10&t=2933s
+#   0:49:09  G15  Approval of the Mayor's reappointments to the following boards, commissions, and committees: • the reappoin...  https://www.youtube.com/watch?v=bHnijd9uq10&t=2949s
+#   0:49:49  G16  Approval of the minutes from the City Commission meeting on July 21, 2025.  https://www.youtube.com/watch?v=bHnijd9uq10&t=2989s
+#   0:50:31  H1  Approval of an agreement with Kalamazoo County to create the Kalamazoo County Event Center Assessment Distr...  https://www.youtube.com/watch?v=bHnijd9uq10&t=3031s
+#   0:59:44  H2  Adoption of a RESOLUTION authorizing the issuance of General Obligation Limited Tax Bonds in an amount not...  https://www.youtube.com/watch?v=bHnijd9uq10&t=3584s
+#   1:03:15  I1  City Manager’s Report  https://www.youtube.com/watch?v=bHnijd9uq10&t=3795s
+#   1:04:59  Added  Report on the City Manager search process  https://www.youtube.com/watch?v=bHnijd9uq10&t=3899s
+#   1:11:41  Commissioner comments (6 members, first topic)  https://www.youtube.com/watch?v=bHnijd9uq10&t=4301s
+# End of chapters
 
 --- 0:00:01 | https://www.youtube.com/watch?v=bHnijd9uq10&t=1s
 [0:00:01] Um, let's All right, welcome everybody. [0:00:36] It's nice to see everybody in the chambers this evening and nice to see my colleagues again here after our committee of the whole meeting. So, I'm going to officially call this meeting of the Kazoo City Commission for Monday, August 4, 2025 to order. [0:00:45] Clerk Borlene, please call the role.

@@ -3,6 +3,29 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:05:26  B4a  Public Services Week  https://www.youtube.com/watch?v=XCB9ZIFV4_U&t=326s
+#   0:09:32  B4c  Norwegian Constitution Day  https://www.youtube.com/watch?v=XCB9ZIFV4_U&t=572s
+#   0:12:39  B4b  Period Poverty Awareness Week  https://www.youtube.com/watch?v=XCB9ZIFV4_U&t=759s
+#   0:17:38  C  Adoption of formal agenda  https://www.youtube.com/watch?v=XCB9ZIFV4_U&t=1058s
+#   0:18:26  Public comment: General public comment (7 speakers, first speaker)  https://www.youtube.com/watch?v=XCB9ZIFV4_U&t=1106s
+#   0:46:21  G1  Approval of a contract extension with Treeworks Inc. for neighborhood tree maintenance in the budgeted amou...  https://www.youtube.com/watch?v=XCB9ZIFV4_U&t=2781s
+#   0:46:39  G2  Approval of a sole source purchase with Michigan Security & Lock for upgrades to the City’s existing physic...  https://www.youtube.com/watch?v=XCB9ZIFV4_U&t=2799s
+#   0:46:53  G3  Approval of a a construction agreement with the City of Parchment and approval of a contract with Reith-Ril...  https://www.youtube.com/watch?v=XCB9ZIFV4_U&t=2813s
+#   0:47:01  G4  Approval of a professional service agreement with Jones & Henry Engineers for the N Avenue to 35th Street l...  https://www.youtube.com/watch?v=XCB9ZIFV4_U&t=2821s
+#   0:47:17  G5  Acceptance of a Consumers Energy sponsorship to support the Brush the Block Mural Festival in the amount of...  https://www.youtube.com/watch?v=XCB9ZIFV4_U&t=2837s
+#   0:47:24  G6  Acceptance of a Michigan Shared Streets and Spaces Grant for sidewalk and amenity installation on Kilgore R...  https://www.youtube.com/watch?v=XCB9ZIFV4_U&t=2844s
+#   0:47:40  G7  Approval of the Mayor's appointments and reappointment to the following boards: - the reappointment of Elea...  https://www.youtube.com/watch?v=XCB9ZIFV4_U&t=2860s
+#   0:48:46  G8  Approval of an easement with John and Carolyn Massey for water main installed as part of the 2025 Richland...  https://www.youtube.com/watch?v=XCB9ZIFV4_U&t=2926s
+#   0:49:02  G9  Approval of an easement with Gerald and Trudy Luedecking for water main installed as part of the 2025 Richl...  https://www.youtube.com/watch?v=XCB9ZIFV4_U&t=2942s
+#   0:49:11  G10  Approval of an easement with Lauren Dart for water main installed as part of the 2025 Richland Township Wat...  https://www.youtube.com/watch?v=XCB9ZIFV4_U&t=2951s
+#   0:50:10  H1  Approval of a purchase agreement with Burdick Crosstown, LLC for the purchase of 1156 South Burdick Street...  https://www.youtube.com/watch?v=XCB9ZIFV4_U&t=3010s
+#   1:02:57  H2  Adoption of an ORDINANCE to amend Chapter 21, Article III of the Kalamazoo Code of Ordinances to add Sectio...  https://www.youtube.com/watch?v=XCB9ZIFV4_U&t=3777s
+#   1:10:49  I1  City Manager's Report: Presentation on the Arcadia Creek Phase 0 Project  https://www.youtube.com/watch?v=XCB9ZIFV4_U&t=4249s
+#   1:36:43  Commissioner comments (5 members, first topic)  https://www.youtube.com/watch?v=XCB9ZIFV4_U&t=5803s
+# End of chapters
 
 --- 0:02:05 | https://www.youtube.com/watch?v=XCB9ZIFV4_U&t=125s
 [0:02:05] Okay, team, we ready here?

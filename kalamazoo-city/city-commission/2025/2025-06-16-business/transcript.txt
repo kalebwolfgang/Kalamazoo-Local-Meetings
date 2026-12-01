@@ -3,6 +3,35 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:06:53  C  Adoption of formal agenda  https://www.youtube.com/watch?v=VWM1p2qOCC0&t=413s
+#   0:08:19  Public comment: General public comment (7 speakers, first speaker)  https://www.youtube.com/watch?v=VWM1p2qOCC0&t=499s
+#   0:33:11  G1  Approval of the purchase of DarkTrace software licensing from SHI International though the MiDEAL cooperati...  https://www.youtube.com/watch?v=VWM1p2qOCC0&t=1991s
+#   0:33:25  G2  Approval of a professional services agreement with Peerless-Midwest, Inc. for well rehabilitation work and...  https://www.youtube.com/watch?v=VWM1p2qOCC0&t=2005s
+#   0:33:40  G3  Approval of a professional services agreement with Prein & Newhof for Drinking Water State Revolving Fund C...  https://www.youtube.com/watch?v=VWM1p2qOCC0&t=2020s
+#   0:33:54  G4  Approval of the purchase of the AT&T Virtual Private Network and NetBond for Cloud network security service...  https://www.youtube.com/watch?v=VWM1p2qOCC0&t=2034s
+#   0:34:08  G5  Approval of a sole source purchase with Pure Air for carbon filtration unit carbon replacement in the amoun...  https://www.youtube.com/watch?v=VWM1p2qOCC0&t=2048s
+#   0:34:19  G6  Approval of a professional services agreement with Prein & Newhof for Drinking Water State Revolving Fund C...  https://www.youtube.com/watch?v=VWM1p2qOCC0&t=2059s
+#   0:34:34  G7  Approval of a settlement agreement and mutual release regarding the Metropolitan Center Project (2009-2011)...  https://www.youtube.com/watch?v=VWM1p2qOCC0&t=2074s
+#   0:34:44  G8  Adoption of a RESOLUTION confirming the 2025 Assessment Roll.  https://www.youtube.com/watch?v=VWM1p2qOCC0&t=2084s
+#   0:34:49  G10  Adoption of a RESOLUTION requesting that the Michigan Department of Transportation include the structure on...  https://www.youtube.com/watch?v=VWM1p2qOCC0&t=2089s
+#   0:34:59  G11  Adoption of a RESOLUTION requesting that the Michigan Department of Transportation include the bridge on Re...  https://www.youtube.com/watch?v=VWM1p2qOCC0&t=2099s
+#   0:35:07  G12  Approval of the release of the City of Kalamazoo's interest in three easement agreements for the Kalamazoo...  https://www.youtube.com/watch?v=VWM1p2qOCC0&t=2107s
+#   0:35:28  G13  Approval of the Mayor's appointments to the Civil Rights Board: - the appointment of Joshua DeBoer for a te...  https://www.youtube.com/watch?v=VWM1p2qOCC0&t=2128s
+#   0:36:30  H1  Approval of a contract with USA Earthworks, LLC for Drinking Water State Revolving Fund Contract No. 3, Ric...  https://www.youtube.com/watch?v=VWM1p2qOCC0&t=2190s
+#   0:59:31  H2  Approval of a contract with Peters Construction Co. for Drinking Water State Revolving Fund Contract No. 1...  https://www.youtube.com/watch?v=VWM1p2qOCC0&t=3571s
+#   1:00:41  H3  Approval of an agreement with CD Arena LLC for the Arcadia Creek Phase Zero project, Westnedge Avenue from...  https://www.youtube.com/watch?v=VWM1p2qOCC0&t=3641s
+#   1:02:07  H4  Approval of a contract with SWT Excavating, Inc. for Drinking Water State Revolving Fund Contract No. 4, no...  https://www.youtube.com/watch?v=VWM1p2qOCC0&t=3727s
+#   1:03:23  H5  Approval of a contract with E&L Construction Group, Inc. for Drinking Water State Revolving Fund Contract N...  https://www.youtube.com/watch?v=VWM1p2qOCC0&t=3803s
+#   1:04:26  H6  Approval of a purchase agreement with Jaya Krishnan for the purchase of 510 Lawrence Street in the amount o...  https://www.youtube.com/watch?v=VWM1p2qOCC0&t=3866s
+#   1:05:08  Public comment: Agenda item H6 (510 Lawrence Street purchase) (1 speaker, first speaker)  https://www.youtube.com/watch?v=VWM1p2qOCC0&t=3908s
+#   1:09:06  H7  Adoption of a RESOLUTION approving a request from the Downtown Development Authority to levy a tax rate of...  https://www.youtube.com/watch?v=VWM1p2qOCC0&t=4146s
+#   1:11:22  Public comment: Agenda item H7 (formerly G9, DDA tax levy) (1 speaker, first speaker)  https://www.youtube.com/watch?v=VWM1p2qOCC0&t=4282s
+#   1:14:18  I1  City Manager's Report  https://www.youtube.com/watch?v=VWM1p2qOCC0&t=4458s
+#   1:15:46  Commissioner comments (5 members, first topic)  https://www.youtube.com/watch?v=VWM1p2qOCC0&t=4546s
+# End of chapters
 
 --- 0:01:40 | https://www.youtube.com/watch?v=VWM1p2qOCC0&t=100s
 [0:01:40] My work is Hey, I don't know, Jim.

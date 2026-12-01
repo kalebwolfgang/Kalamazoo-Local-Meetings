@@ -3,6 +3,29 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:04:51  B4a  2025 National Day of Summer Learning  https://www.youtube.com/watch?v=bX8kb2jZhjU&t=291s
+#   0:09:42  C  Adoption of formal agenda  https://www.youtube.com/watch?v=bX8kb2jZhjU&t=582s
+#   0:10:00  D  Communications  https://www.youtube.com/watch?v=bX8kb2jZhjU&t=600s
+#   0:14:41  Public comment: General public comment (9 speakers, first speaker)  https://www.youtube.com/watch?v=bX8kb2jZhjU&t=881s
+#   0:43:02  G1  Approval of a contract with Eco Patcher Inc for spray patching in the amount of $130,000.  https://www.youtube.com/watch?v=bX8kb2jZhjU&t=2582s
+#   0:43:02  G2  Approval of a contract supplemental and change order with Hurley & Stewart, LLC for professional design eng...  https://www.youtube.com/watch?v=bX8kb2jZhjU&t=2582s
+#   0:43:25  G3  Approval of a 10-year contract extension with Emphasys Software for the SymPro investment management progra...  https://www.youtube.com/watch?v=bX8kb2jZhjU&t=2605s
+#   0:43:35  G4  Approval of a contract extension with Consumers Concrete Corporation for ready- mix concrete in the amount...  https://www.youtube.com/watch?v=bX8kb2jZhjU&t=2615s
+#   0:43:44  G5  Approval of a contract supplemental and change order with Wightman and Associates Inc for additional scope...  https://www.youtube.com/watch?v=bX8kb2jZhjU&t=2624s
+#   0:44:02  G6  Approval of the transfer of a Remotec F6 Explosives Ordinance Disposal (EOD) robot from the Grand Rapids Po...  https://www.youtube.com/watch?v=bX8kb2jZhjU&t=2642s
+#   0:44:10  G7  Adoption of a RESOLUTION approving the appointments of Public Safety Chief of Staff Ryan Tibbets and City M...  https://www.youtube.com/watch?v=bX8kb2jZhjU&t=2650s
+#   0:44:25  G8  Approval of the minutes from the City Commission meetings on May 12, May 19, June 2, June 16, and June 23...  https://www.youtube.com/watch?v=bX8kb2jZhjU&t=2665s
+#   0:45:16  H1  Approval of a professional services agreement with Tetra Tech for construction engineering for the Contract...  https://www.youtube.com/watch?v=bX8kb2jZhjU&t=2716s
+#   0:47:18  H2  Approval of a contract with Peter’s Construction Company for utility improvements on Newton Court, Fellows...  https://www.youtube.com/watch?v=bX8kb2jZhjU&t=2838s
+#   0:48:54  H3  Approval of a professional services agreement with Tetra Tech for construction engineering for the Contract...  https://www.youtube.com/watch?v=bX8kb2jZhjU&t=2934s
+#   0:50:29  H4  Adoption of an ORDINANCE authorizing Water Supply System Revenue Bonds, Series 2025B in an amount not to ex...  https://www.youtube.com/watch?v=bX8kb2jZhjU&t=3029s
+#   0:56:29  H5  Adoption of a RESOLUTION to participate in negotiations to create the Kalamazoo County Event Center Assessm...  https://www.youtube.com/watch?v=bX8kb2jZhjU&t=3389s
+#   1:03:41  I1  City Manager’s Report  https://www.youtube.com/watch?v=bX8kb2jZhjU&t=3821s
+#   1:10:32  Commissioner comments (4 members, first topic)  https://www.youtube.com/watch?v=bX8kb2jZhjU&t=4232s
+# End of chapters
 
 --- 0:01:40 | https://www.youtube.com/watch?v=bX8kb2jZhjU&t=100s
 [0:01:40] introduce our Are we all settled back in colleagues and ready to get started?

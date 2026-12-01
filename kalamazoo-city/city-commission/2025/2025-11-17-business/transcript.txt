@@ -3,6 +3,30 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:05:19  B3a  Kalamazoo County Public Art Commission End of Year Report  https://www.youtube.com/watch?v=YYPJG-u17po&t=319s
+#   0:13:47  B4a  Building Blocks of Kalamazoo 30th Anniversary  https://www.youtube.com/watch?v=YYPJG-u17po&t=827s
+#   0:18:30  C  Adoption of formal agenda  https://www.youtube.com/watch?v=YYPJG-u17po&t=1110s
+#   0:18:47  D  Communications: updates from the Chief Operating Officer  https://www.youtube.com/watch?v=YYPJG-u17po&t=1127s
+#   0:20:44  I2  City Clerk's Report  https://www.youtube.com/watch?v=YYPJG-u17po&t=1244s
+#   0:22:08  Public comment: General public comment (14 speakers, first speaker)  https://www.youtube.com/watch?v=YYPJG-u17po&t=1328s
+#   1:01:09  G1  Approval of a 63-month copier and printer maintenance cooperative contract with D.L. Gallivan through the A...  https://www.youtube.com/watch?v=YYPJG-u17po&t=3669s
+#   1:01:26  G2  Approval of a 63-month cooperative contract with Wells Fargo through the Association of Educational Purchas...  https://www.youtube.com/watch?v=YYPJG-u17po&t=3686s
+#   1:01:39  G3  Adoption of a RESOLUTION certifying the Project Area Designation, establishing the Project District Area Bo...  https://www.youtube.com/watch?v=YYPJG-u17po&t=3699s
+#   1:01:55  G4  Adoption of a Restated RESOLUTION approving an application for a Commercial Rehabilitation Exemption at 261...  https://www.youtube.com/watch?v=YYPJG-u17po&t=3715s
+#   1:02:01  G5  Adoption of a RESOLUTION setting a public hearing on December 15, 2025 to consider the proposed Fiscal Year...  https://www.youtube.com/watch?v=YYPJG-u17po&t=3721s
+#   1:02:14  G6  Approval of an amended lease agreement for 459 N. Rose St. between the City and the Central County Transpor...  https://www.youtube.com/watch?v=YYPJG-u17po&t=3734s
+#   1:02:14  G7  Approval of the Mayor's appointments and reappointments to the Local Officers Compensation Commission: - th...  https://www.youtube.com/watch?v=YYPJG-u17po&t=3734s
+#   1:02:49  G8  Approval of a purchase agreement for the sale of 459 N. Rose Street to Kalamazoo County for the sale price...  https://www.youtube.com/watch?v=YYPJG-u17po&t=3769s
+#   1:03:49  H1  Approval of an agreement with United Way South Central Michigan/Continuum of Care to support winter shelter...  https://www.youtube.com/watch?v=YYPJG-u17po&t=3829s
+#   1:15:52  Public comment: Agenda item H1 (winter shelter agreement) (1 speaker, first speaker)  https://www.youtube.com/watch?v=YYPJG-u17po&t=4552s
+#   1:18:05  H2  Approval of an employment agreement with Patsy A. Moore for the position of Interim City Manager.  https://www.youtube.com/watch?v=YYPJG-u17po&t=4685s
+#   1:23:23  I1  City Manager’s Report  https://www.youtube.com/watch?v=YYPJG-u17po&t=5003s
+#   1:24:59  Commissioner comments (7 members, first topic)  https://www.youtube.com/watch?v=YYPJG-u17po&t=5099s
+#   1:46:07  N1  Closed session to discuss an attorney/client privileged communication.  https://www.youtube.com/watch?v=YYPJG-u17po&t=6367s
+# End of chapters
 
 --- 0:04:10 | https://www.youtube.com/watch?v=YYPJG-u17po&t=250s
 [0:04:10] All right. [0:04:22] Well, it is so nice to see everybody here in the chambers with us this evening. Uh this is our actually second business meeting uh for the day and this is our business meeting with our newly seated commission members. [0:04:28] So, the first item of business is uh calling this meeting to order. [0:04:38] So, I'm calling the city commission business meeting for Monday, November 17th, 2025 at 700 p.m. [0:04:45] to order.

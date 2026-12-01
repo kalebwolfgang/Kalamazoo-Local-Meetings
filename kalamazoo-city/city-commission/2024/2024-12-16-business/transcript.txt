@@ -3,6 +3,34 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:07:04  C  Adoption of formal agenda  https://www.youtube.com/watch?v=Eq8dL0eHFBQ&t=424s
+#   0:07:58  Public comment: General public comment (13 speakers, first speaker)  https://www.youtube.com/watch?v=Eq8dL0eHFBQ&t=478s
+#   0:51:58  F1  Public Hearing to receive comments on the Fiscal Year 2025 Proposed Budget for the City of Kalamazoo. (No A...  https://www.youtube.com/watch?v=Eq8dL0eHFBQ&t=3118s
+#   1:08:44  Public comment: Public hearing F1 (FY2025 budget) (1 speaker, first speaker)  https://www.youtube.com/watch?v=Eq8dL0eHFBQ&t=4124s
+#   1:12:03  G1  Approval of a contract extension with Rathco Safety Supply, Inc for sign installation and maintenance servi...  https://www.youtube.com/watch?v=Eq8dL0eHFBQ&t=4323s
+#   1:12:03  G2  Approval of a three-year contract with HydroCorp LLC for administration of the Cross Connection Program in...  https://www.youtube.com/watch?v=Eq8dL0eHFBQ&t=4323s
+#   1:12:03  G3  Adoption of a RESOLUTION approving a change in the street lighting contract with Consumers Energy for 335 K...  https://www.youtube.com/watch?v=Eq8dL0eHFBQ&t=4323s
+#   1:12:03  G4  Adoption of a RESOLUTION approving four new Neighborhood Enterprise Zone (NEZ) Homestead applications in th...  https://www.youtube.com/watch?v=Eq8dL0eHFBQ&t=4323s
+#   1:12:03  G5  Approval of a budget amendment to reallocate American Rescue Plan Act funds for various projects.  https://www.youtube.com/watch?v=Eq8dL0eHFBQ&t=4323s
+#   1:12:03  G6  Approval of Fiscal Year 2024 year-end budget amendments.  https://www.youtube.com/watch?v=Eq8dL0eHFBQ&t=4323s
+#   1:12:03  G7  Acceptance of a donation of recreation equipment from Sinclair Recreation for Verburg Park Improvements wit...  https://www.youtube.com/watch?v=Eq8dL0eHFBQ&t=4323s
+#   1:12:03  G8  Approval of an amendment to the 2022 Home Energy Efficiency and Weatherization Grant Agreement with Kalamaz...  https://www.youtube.com/watch?v=Eq8dL0eHFBQ&t=4323s
+#   1:12:03  G9  Approval of an agreement with Southwest Childcare Resources for a grant of ARPA funds in the amount of $132...  https://www.youtube.com/watch?v=Eq8dL0eHFBQ&t=4323s
+#   1:12:03  G10  Approval of an agreement with the Kalamazoo County Land Bank for a grant of ARPA funds in the amount of $48...  https://www.youtube.com/watch?v=Eq8dL0eHFBQ&t=4323s
+#   1:12:03  G11  Approval of amendments to the Foundation for Excellence (FFE) Bylaws and Articles of Incorporation.  https://www.youtube.com/watch?v=Eq8dL0eHFBQ&t=4323s
+#   1:12:03  G12  Approval of a public utility easement with Advia Credit Union for water main installed as part of the Advia...  https://www.youtube.com/watch?v=Eq8dL0eHFBQ&t=4323s
+#   1:12:03  G13  Approval of a request from New Year's Fest of Kalamazoo to publicly display fireworks from the Epic Center...  https://www.youtube.com/watch?v=Eq8dL0eHFBQ&t=4323s
+#   1:15:07  H1  Approval of a contract extension with Solenis LLC for biosolids dewatering polymer in the amount of $1,321...  https://www.youtube.com/watch?v=Eq8dL0eHFBQ&t=4507s
+#   1:16:40  H2  Approval of an agreement with the Downtown Economic Growth Authority (DEGA) to consolidate outstanding inte...  https://www.youtube.com/watch?v=Eq8dL0eHFBQ&t=4600s
+#   1:26:41  H3  Approval of an agreement with the Downtown Development Authority (DDA) to consolidate outstanding interfund...  https://www.youtube.com/watch?v=Eq8dL0eHFBQ&t=5201s
+#   1:29:24  H4  Approval of an agreement with Kalamazoo Community Foundation for an ARPA grant in the amount of $1,500,000...  https://www.youtube.com/watch?v=Eq8dL0eHFBQ&t=5364s
+#   1:45:02  Public comment: Agenda item H4 (RX Kids ARPA grant) (2 speakers, first speaker)  https://www.youtube.com/watch?v=Eq8dL0eHFBQ&t=6302s
+#   1:52:50  I1  City Manager’s Report  https://www.youtube.com/watch?v=Eq8dL0eHFBQ&t=6770s
+#   1:54:01  Commissioner comments (6 members, first topic)  https://www.youtube.com/watch?v=Eq8dL0eHFBQ&t=6841s
+# End of chapters
 
 --- 0:00:28 | https://www.youtube.com/watch?v=Eq8dL0eHFBQ&t=28s
 [0:00:28] e

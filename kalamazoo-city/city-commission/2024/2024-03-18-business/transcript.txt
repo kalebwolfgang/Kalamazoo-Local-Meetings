@@ -3,6 +3,38 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:06:52  B4a  Recognition of Public Safety Officer Houtman and Police Canine Sledge for Bravery and Service  https://www.youtube.com/watch?v=iEgu5aCfXng&t=412s
+#   0:14:23  C  Adoption of formal agenda  https://www.youtube.com/watch?v=iEgu5aCfXng&t=863s
+#   0:17:10  Public comment: General public comment (6 speakers, first speaker)  https://www.youtube.com/watch?v=iEgu5aCfXng&t=1030s
+#   0:32:36  G1  Approval of a two-year contract with Waste Management of Michigan, Inc. for removal of waste and recyclable...  https://www.youtube.com/watch?v=iEgu5aCfXng&t=1956s
+#   0:32:36  G3  Approval of a contract with Lyster Contracting Inc. for the replacement of the roof on Building 1A Roof at...  https://www.youtube.com/watch?v=iEgu5aCfXng&t=1956s
+#   0:32:36  G4  Approval of a one-year contract with Blu Cleaning for custodial services at various city properties in the...  https://www.youtube.com/watch?v=iEgu5aCfXng&t=1956s
+#   0:32:36  G7  Approval of a contract with Westside Solutions Inc. through the Sourcewell cooperative purchasing program f...  https://www.youtube.com/watch?v=iEgu5aCfXng&t=1956s
+#   0:32:36  G8  Approval of a sole source purchase with Brentwood Industries for primary clarifier rehabilitation in the am...  https://www.youtube.com/watch?v=iEgu5aCfXng&t=1956s
+#   0:32:36  G12  Approval of the third amendment to the services agreement with the United Way of South Central Michigan for...  https://www.youtube.com/watch?v=iEgu5aCfXng&t=1956s
+#   0:32:36  G13  Approval of a sub-recipient agreement with the Kalamazoo Youth Development Network for State and Local Fisc...  https://www.youtube.com/watch?v=iEgu5aCfXng&t=1956s
+#   0:32:36  G14  Approval of a request from the Kalamazoo Growlers to publicly display fireworks at Homer Stryker Field on J...  https://www.youtube.com/watch?v=iEgu5aCfXng&t=1956s
+#   0:32:36  G15  Approval of the appointment of Jamauri Bogan as an At-Large Director to the Foundation for Excellence Board...  https://www.youtube.com/watch?v=iEgu5aCfXng&t=1956s
+#   0:32:36  G16  Approval of the following appointment and re-appointment to the Parks and Recreation Advisory Board: - the...  https://www.youtube.com/watch?v=iEgu5aCfXng&t=1956s
+#   0:32:36  G17  Approval of the Mayor's reappointments to the Historic Preservation Commission: - the reappointment of Fred...  https://www.youtube.com/watch?v=iEgu5aCfXng&t=1956s
+#   0:32:36  G18  Approval of an easement agreement with the Michigan Department of Technology, Management, and Budget, on be...  https://www.youtube.com/watch?v=iEgu5aCfXng&t=1956s
+#   0:32:36  G19  Approval and acceptance of a Public Infrastructure Right of Way Agreement with Oakwood Bible Church as part...  https://www.youtube.com/watch?v=iEgu5aCfXng&t=1956s
+#   0:32:36  G20  Approval of an agreement with Norwegian Winds, LLC for the purchase of 232 and 310 Balch Street adjacent to...  https://www.youtube.com/watch?v=iEgu5aCfXng&t=1956s
+#   0:37:46  G2  Approval of a sole source purchase with Applied Asset Management Consultants for alignment of human and phy...  https://www.youtube.com/watch?v=iEgu5aCfXng&t=2266s
+#   0:44:25  G5  Approval of a contract supplemental with Carrier and Gable through the MiDEAL cooperative purchase program...  https://www.youtube.com/watch?v=iEgu5aCfXng&t=2665s
+#   0:48:18  G6  Approval of a professional service agreement with Hubbell Rother & Clark, Inc for the MDOT traffic signal o...  https://www.youtube.com/watch?v=iEgu5aCfXng&t=2898s
+#   0:48:59  Public comment: Agenda item G6 (Hubbell Rother & Clark traffic signal optimization) (1 speaker, first speaker)  https://www.youtube.com/watch?v=iEgu5aCfXng&t=2939s
+#   0:53:52  G9  Approval of a professional service agreement with Hurley & Stewart, LLC for professional design engineering...  https://www.youtube.com/watch?v=iEgu5aCfXng&t=3232s
+#   0:55:01  G10  Adoption of a RESOLUTION approving the Amended Development and Tax Increment Financing Plan for the Kalamaz...  https://www.youtube.com/watch?v=iEgu5aCfXng&t=3301s
+#   0:57:03  G11  Approval of a subrecipient agreement between the City of Kalamazoo and the Kalamazoo County Land Bank for t...  https://www.youtube.com/watch?v=iEgu5aCfXng&t=3423s
+#   0:57:19  Public comment: Agenda item G11 (322 E. Stockbridge Avenue demolition) (3 speakers, first speaker)  https://www.youtube.com/watch?v=iEgu5aCfXng&t=3439s
+#   1:02:10  I1  City Manager’s Report  https://www.youtube.com/watch?v=iEgu5aCfXng&t=3730s
+#   1:05:07  Commissioner comments (3 members, first topic)  https://www.youtube.com/watch?v=iEgu5aCfXng&t=3907s
+#   1:11:27  N1  Closed session to discuss pending litigation.  https://www.youtube.com/watch?v=iEgu5aCfXng&t=4287s
+# End of chapters
 
 --- 0:00:28 | https://www.youtube.com/watch?v=iEgu5aCfXng&t=28s
 [0:00:28] e

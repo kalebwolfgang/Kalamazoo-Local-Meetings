@@ -3,6 +3,41 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:12:08  B4a  Celebrating the 10th Anniversary of the Osher Lifelong Learning Institute (OLLI) at Western Michigan Univer...  https://www.youtube.com/watch?v=-BZkERuA2Jw&t=728s
+#   0:17:23  B4b  Recognizing August as Emancipation Celebration Month  https://www.youtube.com/watch?v=-BZkERuA2Jw&t=1043s
+#   0:24:17  C  Adoption of formal agenda  https://www.youtube.com/watch?v=-BZkERuA2Jw&t=1457s
+#   0:25:29  Public comment: General public comment (8 speakers, first speaker)  https://www.youtube.com/watch?v=-BZkERuA2Jw&t=1529s
+#   0:47:40  F1  Public hearing to receive comments on the establishment of a Neighborhood Enterprise Zone (NEZ) within thre...  https://www.youtube.com/watch?v=-BZkERuA2Jw&t=2860s
+#   1:11:31  Public comment: Public hearing F1 (Porter Street NEZ) (4 speakers, first speaker)  https://www.youtube.com/watch?v=-BZkERuA2Jw&t=4291s
+#   1:19:50  G1  Approval of a contract supplemental and change order with A1 Asphalt for the 2025 Annual Patching Project i...  https://www.youtube.com/watch?v=-BZkERuA2Jw&t=4790s
+#   1:20:04  G2  Approval of sole source agreement extension with Envirosuite for 2025 -2026 Odor Monitoring and Incident In...  https://www.youtube.com/watch?v=-BZkERuA2Jw&t=4804s
+#   1:20:20  G3  Approval of a one-year professional service agreement with GHD Services for environmental consulting at the...  https://www.youtube.com/watch?v=-BZkERuA2Jw&t=4820s
+#   1:20:38  G4  Approval of a contract with Kalleward Group for site-work and park renovations at Princeton Park in the amo...  https://www.youtube.com/watch?v=-BZkERuA2Jw&t=4838s
+#   1:20:50  G5  Approval of a cooperative contract with Spartan Emergency Response for the purchase of a fire apparatus-pum...  https://www.youtube.com/watch?v=-BZkERuA2Jw&t=4850s
+#   1:21:02  G6  Adoption of a RESOLUTION granting eligibility for a Payment In Lieu of Taxes (PILOT) to Crosstown Seniors L...  https://www.youtube.com/watch?v=-BZkERuA2Jw&t=4862s
+#   1:21:09  G7  Adoption of a RESOLUTION approving a change in the street lighting contract with Consumers Energy due to ch...  https://www.youtube.com/watch?v=-BZkERuA2Jw&t=4869s
+#   1:21:22  G8  Adoption of a RESOLUTION rescinding Resolution 24-65, which approved a ten- year, 5% Payment in Lieu of Tax...  https://www.youtube.com/watch?v=-BZkERuA2Jw&t=4882s
+#   1:21:44  G9  Adoption of a RESOLUTION setting a public hearing for September 2, 2025 to receive comments on the establis...  https://www.youtube.com/watch?v=-BZkERuA2Jw&t=4904s
+#   1:22:01  G10  Adoption of a RESOLUTION setting a public hearing for September 2, 2025 to receive comments on the establis...  https://www.youtube.com/watch?v=-BZkERuA2Jw&t=4921s
+#   1:22:08  G11  Adoption of a RESOLUTION recommending approval of an Off-Premises Tasting Room License for New Belgium Brew...  https://www.youtube.com/watch?v=-BZkERuA2Jw&t=4928s
+#   1:22:31  G12  Approval of Parking Lease Agreement with WMED for 120 Reserved Spaces in the Epic Center Ramp.  https://www.youtube.com/watch?v=-BZkERuA2Jw&t=4951s
+#   1:22:31  G13  Approval of an extension to the 2022 grant provided to Kalamazoo Neighborhood Housing Services in the amoun...  https://www.youtube.com/watch?v=-BZkERuA2Jw&t=4951s
+#   1:22:54  G14  Rescind the Developer Agreement for the HOME Investment Partnership Program loan in the amount of $400,000...  https://www.youtube.com/watch?v=-BZkERuA2Jw&t=4974s
+#   1:23:11  G15  Approval of a request from Western Michigan University to publicly display fireworks at Hyames Field and Wa...  https://www.youtube.com/watch?v=-BZkERuA2Jw&t=4991s
+#   1:23:18  G16  Approval of an extension to the 2023 grant in the amount of $770,000 provided to Kalamazoo Neighborhood Hou...  https://www.youtube.com/watch?v=-BZkERuA2Jw&t=4998s
+#   1:23:43  G17  Acceptance of a Holiday Events Grant from the Irving S. Gilmore Foundation to fund 2025 holiday events and...  https://www.youtube.com/watch?v=-BZkERuA2Jw&t=5023s
+#   1:24:02  G18  Approval of the following appointment and reappointment to the Zoning Board of Appeals: - the reappointment...  https://www.youtube.com/watch?v=-BZkERuA2Jw&t=5042s
+#   1:24:25  G19  Approval of minutes from the City Commission meetings on August 4, 2025.  https://www.youtube.com/watch?v=-BZkERuA2Jw&t=5065s
+#   1:24:25  G20  Approval of the purchase of 808 Simpson Street from the Kalamazoo County Treasurer for the amount of $1,469...  https://www.youtube.com/watch?v=-BZkERuA2Jw&t=5065s
+#   1:25:29  H1  Approval of an extension to the 2022 grant in the amount of $1,000,000 provided to Kalamazoo Neighborhood H...  https://www.youtube.com/watch?v=-BZkERuA2Jw&t=5129s
+#   1:31:46  Public comment: Agenda item H1 (KNHS 2022 ARPA grant extension) (1 speaker, first speaker)  https://www.youtube.com/watch?v=-BZkERuA2Jw&t=5506s
+#   1:36:44  I1  City Manager’s Report  https://www.youtube.com/watch?v=-BZkERuA2Jw&t=5804s
+#   1:38:44  Added  Report on the City Manager search process  https://www.youtube.com/watch?v=-BZkERuA2Jw&t=5924s
+#   1:46:53  Commissioner comments (3 members, first topic)  https://www.youtube.com/watch?v=-BZkERuA2Jw&t=6413s
+# End of chapters
 
 --- 0:00:00 | https://www.youtube.com/watch?v=-BZkERuA2Jw&t=0s
 [0:00:00] can come along on this ride along. I never did this before. I'm so excited. Yeah, I know. They're fun.

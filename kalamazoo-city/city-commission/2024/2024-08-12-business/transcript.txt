@@ -3,6 +3,34 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:03:56  C  Adoption of formal agenda  https://www.youtube.com/watch?v=7qQWYoiKLHE&t=236s
+#   0:05:00  Public comment: General public comment (10 speakers, first speaker)  https://www.youtube.com/watch?v=7qQWYoiKLHE&t=300s
+#   0:33:50  F1  Public Hearing to receive comments on a RESOLUTION establishing a Commercial Redevelopment District at 5135...  https://www.youtube.com/watch?v=7qQWYoiKLHE&t=2030s
+#   0:39:03  Public comment: Agenda item F1 (5135 and 5147 Portage Road public hearing) (2 speakers, first speaker)  https://www.youtube.com/watch?v=7qQWYoiKLHE&t=2343s
+#   0:48:15  G1  Approval of a contract supplemental and change order with Trace 3 for Cisco's network protection applicatio...  https://www.youtube.com/watch?v=7qQWYoiKLHE&t=2895s
+#   0:48:15  G2  Approval of an extension of the contract with Pipeline Management Company for the 2024 catch basin cleaning...  https://www.youtube.com/watch?v=7qQWYoiKLHE&t=2895s
+#   0:48:15  G3  Approval of a contract supplemental and change order with Ferguson Waterworks for the purchase of ductile i...  https://www.youtube.com/watch?v=7qQWYoiKLHE&t=2895s
+#   0:48:15  G4  Approval of a professional service agreement with Jones & Henry Engineers, LTD for the Water Treatment Plan...  https://www.youtube.com/watch?v=7qQWYoiKLHE&t=2895s
+#   0:48:15  G5  Approval of a contract supplemental and change order with Jones & Henry Engineers, LTD for the Water Treatm...  https://www.youtube.com/watch?v=7qQWYoiKLHE&t=2895s
+#   0:48:15  G6  Approval of a contract with Carrier and Gable through the MiDEAL Cooperative Purchasing Program for traffic...  https://www.youtube.com/watch?v=7qQWYoiKLHE&t=2895s
+#   0:48:15  G7  Adoption of a RESOLUTION setting a time to consider a Commercial Redevelopment Exemption Certificate applic...  https://www.youtube.com/watch?v=7qQWYoiKLHE&t=2895s
+#   0:48:15  G8  Approval of a construction agreement with CD Arena LLC for the construction of water system infrastructure...  https://www.youtube.com/watch?v=7qQWYoiKLHE&t=2895s
+#   0:48:15  G9  Acceptance of a Michigan Department of Natural Resources grant for habitat restoration of Portage Creek at...  https://www.youtube.com/watch?v=7qQWYoiKLHE&t=2895s
+#   0:48:15  G10  Acceptance of a Holiday Events Grant from the Irving S. Gilmore Foundation to fund 2024 holiday events and...  https://www.youtube.com/watch?v=7qQWYoiKLHE&t=2895s
+#   0:48:15  G11  Approval of a recommendation to the Kalamazoo County Board of Commissioners that Curt Aardema be reappointe...  https://www.youtube.com/watch?v=7qQWYoiKLHE&t=2895s
+#   0:48:15  G12  Approval of the Mayor's appointments and reappointments to boards, commissions, and committees: - the reapp...  https://www.youtube.com/watch?v=7qQWYoiKLHE&t=2895s
+#   0:52:21  H1  First Reading of an ordinance to amend Chapter 33, Streets and Other Public Grounds, Sections 18-20 to upda...  https://www.youtube.com/watch?v=7qQWYoiKLHE&t=3141s
+#   1:37:39  Public comment: Agenda item H1 (sidewalk snow clearing ordinance) (1 speaker, first speaker)  https://www.youtube.com/watch?v=7qQWYoiKLHE&t=5859s
+#   1:42:59  I1  City Manager’s Report  https://www.youtube.com/watch?v=7qQWYoiKLHE&t=6179s
+#   1:43:33  J1  Adoption of ORDINANCES to amend the sections within Kalamazoo City Code, Chapter 36, the Traffic Code, rela...  https://www.youtube.com/watch?v=7qQWYoiKLHE&t=6213s
+#   1:49:10  Public comment: Agenda item J1 (overnight parking ordinances) (1 speaker, first speaker)  https://www.youtube.com/watch?v=7qQWYoiKLHE&t=6550s
+#   1:52:20  J2  Adoption of an ORDINANCE to amend the Kalamazoo City Code, Chapter 36- 175, related to parking system updat...  https://www.youtube.com/watch?v=7qQWYoiKLHE&t=6740s
+#   2:20:10  J3  Adoption of a RESOLUTION to Set an Updated Parking Fee Schedule for Public Parking Facilities in the City o...  https://www.youtube.com/watch?v=7qQWYoiKLHE&t=8410s
+#   2:34:14  Commissioner comments (5 members, first topic)  https://www.youtube.com/watch?v=7qQWYoiKLHE&t=9254s
+# End of chapters
 
 --- 0:00:10 | https://www.youtube.com/watch?v=7qQWYoiKLHE&t=10s
 [0:00:10] okay there we go good deal uh well it's so nice to see uh everybody here this evening and uh

@@ -87,4 +87,5 @@ Whole archive:
 - `build_checklist.py`: rebuilds checklist.md from meeting-list.csv
 - `check_site.py`: checks the whole archive before a commit
 - `vocab.py`: the fixed word lists (sections, outcome types, audit categories and so on) that `check_site.py` checks against
-- `build_tables.py`: joins every meeting's tables into one file per table in `combined/` (not committed)
+- `build_tables.py`: joins every meeting's tables into one file per table in `combined/` (committed; run it before every commit, and check_site.py reports when it is out of date)
+- `add_chapters.py MEETING_DIR ...`: writes a chapter list (time, agenda item or part, link) at the top of each transcript, from agenda-items.csv, public-comment.csv and commissioner-comments.csv. It replaces the old list, so run it again after the tables change. check_site.py reports a transcript.txt with captions but no chapter list.

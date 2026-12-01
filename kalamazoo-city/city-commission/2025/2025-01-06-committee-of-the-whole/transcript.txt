@@ -3,6 +3,12 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:03:39  Public comment: General public comment (1 speaker, first speaker)  https://www.youtube.com/watch?v=jcCFyTfDFBo&t=219s
+#   0:06:05  F1  Update on the City's Sustainability Work  https://www.youtube.com/watch?v=jcCFyTfDFBo&t=365s
+# End of chapters
 
 --- 0:00:28 | https://www.youtube.com/watch?v=jcCFyTfDFBo&t=28s
 [0:00:28] well hello everyone here we are together in 2025 it's so nice to see

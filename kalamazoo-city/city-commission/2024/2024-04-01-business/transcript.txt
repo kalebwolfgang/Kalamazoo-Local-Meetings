@@ -3,6 +3,33 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:06:05  B4a  National Work Zone Awareness Week  https://www.youtube.com/watch?v=tXbQdZyX-wQ&t=365s
+#   0:10:25  C  Adoption of formal agenda  https://www.youtube.com/watch?v=tXbQdZyX-wQ&t=625s
+#   0:14:27  Public comment: General public comment (15 speakers, first speaker)  https://www.youtube.com/watch?v=tXbQdZyX-wQ&t=867s
+#   0:48:03  G1  Approval of a contract supplemental with Peter’s Construction for the 2023 Sidewalk Gap Project in the amou...  https://www.youtube.com/watch?v=tXbQdZyX-wQ&t=2883s
+#   0:48:03  G2  Approval of a professional service agreement with the Northern Pump & Well Company for well rehabilitation...  https://www.youtube.com/watch?v=tXbQdZyX-wQ&t=2883s
+#   0:48:03  G3  Approval of the purchase of three vans from Gorno Ford through the MiDEAL Cooperative Purchasing Program in...  https://www.youtube.com/watch?v=tXbQdZyX-wQ&t=2883s
+#   0:48:03  G4  Approval of a contract with L.D. Docsa Associates, Inc. for the reconstruction of Water Station 26 in the a...  https://www.youtube.com/watch?v=tXbQdZyX-wQ&t=2883s
+#   0:48:03  G6  Approval of the second amendment to the employment agreement with City Manager Jim Ritsema.  https://www.youtube.com/watch?v=tXbQdZyX-wQ&t=2883s
+#   0:48:03  G7  Approval of an amendment to the grant agreement, and a budget amendment, with the National Fish and Wildlif...  https://www.youtube.com/watch?v=tXbQdZyX-wQ&t=2883s
+#   0:48:03  G8  Approval of the appointment and assignment of City Commissioners to various committees, boards, and commiss...  https://www.youtube.com/watch?v=tXbQdZyX-wQ&t=2883s
+#   0:48:03  G9  Approval of the Mayor's appointment of Jessica Thompson to the Downtown Development Authority and Downtown...  https://www.youtube.com/watch?v=tXbQdZyX-wQ&t=2883s
+#   0:48:03  G10  Approval of the following appointments and re-appointments to boards, commissions, and committees: - the re...  https://www.youtube.com/watch?v=tXbQdZyX-wQ&t=2883s
+#   0:48:03  G11  Approval of the proposed settlement in the 2023 State Circuit Court Case Biance Wilson v. City of Kalamazoo...  https://www.youtube.com/watch?v=tXbQdZyX-wQ&t=2883s
+#   0:48:03  G12  Resolution to vacate the northern seventeen (17) feet of W Water Street, between N Park Street and N Westne...  https://www.youtube.com/watch?v=tXbQdZyX-wQ&t=2883s
+#   0:51:35  H1  Approval of a construction agreement with Graphic Packaging International and James E. Fulton Excavating fo...  https://www.youtube.com/watch?v=tXbQdZyX-wQ&t=3095s
+#   1:20:27  H2  Approval of an effluent sewer easement with Graphic Packaging International for the GPI Effluent Sewer Real...  https://www.youtube.com/watch?v=tXbQdZyX-wQ&t=4827s
+#   1:22:02  H3  Approval of a professional service agreement with Jones & Henry Engineers, LTD for construction engineering...  https://www.youtube.com/watch?v=tXbQdZyX-wQ&t=4922s
+#   1:23:07  H4  Approval of a contract with Wightman and Associates to design the two-way conversion of Michigan Avenue in...  https://www.youtube.com/watch?v=tXbQdZyX-wQ&t=4987s
+#   1:57:07  Public comment: Agenda item H4 (Michigan Avenue two-way conversion design contract) (1 speaker, first speaker)  https://www.youtube.com/watch?v=tXbQdZyX-wQ&t=7027s
+#   2:07:34  G5  Approval of an agreement with Norwegian Winds, LLC for the purchase of 232 and 310 Balch Street adjacent to...  https://www.youtube.com/watch?v=tXbQdZyX-wQ&t=7654s
+#   2:13:31  I1  City Manager’s Report  https://www.youtube.com/watch?v=tXbQdZyX-wQ&t=8011s
+#   2:15:42  Commissioner comments (5 members, first topic)  https://www.youtube.com/watch?v=tXbQdZyX-wQ&t=8142s
+#   2:25:40  N1  Closed session to discuss pending litigation and an attorney client privileged communication.  https://www.youtube.com/watch?v=tXbQdZyX-wQ&t=8740s
+# End of chapters
 
 --- 0:00:15 | https://www.youtube.com/watch?v=tXbQdZyX-wQ&t=15s
 [0:00:15] I

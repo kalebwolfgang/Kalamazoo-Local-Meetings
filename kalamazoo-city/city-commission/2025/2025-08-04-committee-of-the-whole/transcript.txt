@@ -3,6 +3,12 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:05:48  Public comment: General public comment (3 speakers, first speaker)  https://www.youtube.com/watch?v=vAodri1DH2Y&t=348s
+#   0:12:24  F1  City of Kalamazoo Communication Plan  https://www.youtube.com/watch?v=vAodri1DH2Y&t=744s
+# End of chapters
 
 --- 0:04:34 | https://www.youtube.com/watch?v=vAodri1DH2Y&t=274s
 [0:04:34] Well, hello colleagues. I know it's been a minute since we've seen each other. [0:04:39] Nice to catch up, but it is 5:00 and we do have a meeting scheduled. So, I'm going to officially call this committee of the whole for the Kazoo City Commission to order from Monday, August 4th, 2025. [0:04:47] Clerk Burling, please call the role.

@@ -3,6 +3,29 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:05:46  B3a  Youth Juvenile Justice Fellows from the Lewis Walker Institute for Race and Ethnic Relations at Western Mic...  https://www.youtube.com/watch?v=_NlPuse82pI&t=346s
+#   0:12:11  C  Adoption of formal agenda  https://www.youtube.com/watch?v=_NlPuse82pI&t=731s
+#   0:13:41  Public comment: General public comment (12 speakers, first speaker)  https://www.youtube.com/watch?v=_NlPuse82pI&t=821s
+#   0:57:30  G1  Approval of a contract with Great Lakes Systems Inc. to replace roof sections 1, 2, and 3 at the 415 E Stoc...  https://www.youtube.com/watch?v=_NlPuse82pI&t=3450s
+#   0:57:45  G2  Approval of a contract with Hall Builders LLC, for the reconstruction of the Milham Park restroom building...  https://www.youtube.com/watch?v=_NlPuse82pI&t=3465s
+#   0:57:52  G3  Approval of a professional services agreement with Tetra Tech, Inc. for the Water Treatment Plant No. 25 El...  https://www.youtube.com/watch?v=_NlPuse82pI&t=3472s
+#   0:58:13  G4  Adoption of a RESOLUTION approving a Neighborhood Enterprise Zone (NEZ) Rehab Certificate Application at 23...  https://www.youtube.com/watch?v=_NlPuse82pI&t=3493s
+#   0:58:28  G5  Adoption of a RESOLUTION approving two Neighborhood Enterprise Zone (NEZ) Rehab Certificate Applications at...  https://www.youtube.com/watch?v=_NlPuse82pI&t=3508s
+#   0:58:50  G7  Acceptance of a donation from the O'Connor Fund to the Historic Preservation Commission in the amount of $2...  https://www.youtube.com/watch?v=_NlPuse82pI&t=3530s
+#   0:58:59  G8  Approval of the Mayor's appointment of Eursla Moore-Doyle to the Civil Rights Board for a term expiring on...  https://www.youtube.com/watch?v=_NlPuse82pI&t=3539s
+#   0:59:56  H1  Approval of a contract with Rieth-Riley for asphalt paving materials in the amount of $1,494,500.  https://www.youtube.com/watch?v=_NlPuse82pI&t=3596s
+#   1:01:11  H2  Approval of a three-year contract with Michigan Pipe & Valve Inc for manhole castings in the amount of $1,6...  https://www.youtube.com/watch?v=_NlPuse82pI&t=3671s
+#   1:02:24  H3  Approval of a contract with Tyler Technologies for an Enterprise Resource Planning System in the amount not...  https://www.youtube.com/watch?v=_NlPuse82pI&t=3744s
+#   1:07:02  H4  Adoption of a Supplemental Notice of Intent RESOLUTION for the issuance of 2025 Capital Improvement Bonds i...  https://www.youtube.com/watch?v=_NlPuse82pI&t=4022s
+#   1:12:24  H5  First reading of an ordinance to rezone all the properties on Roskam Court, Millard Court, and 736 East Cro...  https://www.youtube.com/watch?v=_NlPuse82pI&t=4344s
+#   1:19:03  H6  First reading of an ordinance to rezone 802, 814, 822 & 824 South Burdick Street and 107 and 115 West Vine...  https://www.youtube.com/watch?v=_NlPuse82pI&t=4743s
+#   1:29:44  H7  Adoption of a RESOLUTION adopting a Project Plan for Water System Improvements and designating James J. Bak...  https://www.youtube.com/watch?v=_NlPuse82pI&t=5384s
+#   1:51:12  I1  City Manager's Report  https://www.youtube.com/watch?v=_NlPuse82pI&t=6672s
+#   2:08:30  Commissioner comments (6 members, first topic)  https://www.youtube.com/watch?v=_NlPuse82pI&t=7710s
+# End of chapters
 
 --- 0:01:19 | https://www.youtube.com/watch?v=_NlPuse82pI&t=79s
 [0:01:19] 7 o'clock. All right. All right. We're all set.

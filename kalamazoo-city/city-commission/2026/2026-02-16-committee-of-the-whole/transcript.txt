@@ -3,6 +3,14 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:06:11  Public comment: General public comment (4 speakers, first speaker)  https://www.youtube.com/watch?v=F6OL4Dl1CvU&t=371s
+#   0:14:35  E1  Development and Housing Investment Briefing: Peregrine Peninsula  https://www.youtube.com/watch?v=F6OL4Dl1CvU&t=875s
+#   0:37:43  E2  Community Sustainability Plan Update  https://www.youtube.com/watch?v=F6OL4Dl1CvU&t=2263s
+#   1:23:08  Commissioner comments (2 members, first topic)  https://www.youtube.com/watch?v=F6OL4Dl1CvU&t=4988s
+# End of chapters
 
 --- 0:01:41 | https://www.youtube.com/watch?v=F6OL4Dl1CvU&t=101s
 [0:01:41] I accept you 10 minutes.

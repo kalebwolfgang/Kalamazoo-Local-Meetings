@@ -3,6 +3,30 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:05:21  C  Adoption of formal agenda  https://www.youtube.com/watch?v=oOroZzNpekw&t=321s
+#   0:07:46  Public comment: General public comment (4 speakers, first speaker)  https://www.youtube.com/watch?v=oOroZzNpekw&t=466s
+#   0:21:20  G1  Approval of a change order with Rapa Electric Incorporated for the emergency repair of the Wastewater Treat...  https://www.youtube.com/watch?v=oOroZzNpekw&t=1280s
+#   0:21:20  G2  Approval of a sole source professional service agreement with Alfred Benesch & Company for wastewater plant...  https://www.youtube.com/watch?v=oOroZzNpekw&t=1280s
+#   0:21:20  G3  Approval of a three-year contract with Big Truck Rental for packer truck rental for leaf removal operations...  https://www.youtube.com/watch?v=oOroZzNpekw&t=1280s
+#   0:21:20  G4  Adoption of a RESOLUTION to authorize James J. Baker, PE, Public Services Director and City Engineer to sig...  https://www.youtube.com/watch?v=oOroZzNpekw&t=1280s
+#   0:21:20  G5  Approval of the use of $12,000 from the City Commission Initiatives budget to support the annual Shop with...  https://www.youtube.com/watch?v=oOroZzNpekw&t=1280s
+#   0:21:20  G6  Approval of a memorandum of agreement with Kalamazoo Public Schools for the Kalamazoo Department of Public...  https://www.youtube.com/watch?v=oOroZzNpekw&t=1280s
+#   0:21:20  G7  Approval of an amendment to the loan agreement with Standard Caddis 4 Limited Dividend Housing Association...  https://www.youtube.com/watch?v=oOroZzNpekw&t=1280s
+#   0:21:20  G8  Approval of a public utility easement with BOTINAC LLC for water main installed as part of the Hamptons Pla...  https://www.youtube.com/watch?v=oOroZzNpekw&t=1280s
+#   0:21:20  G9  Approval of a street utility easement with Midwest V, LLC for water main installed as part of the 7992 N. 3...  https://www.youtube.com/watch?v=oOroZzNpekw&t=1280s
+#   0:21:20  G10  Approval of a public utility easement with Westview Capital, LLC for water main installed as part of phase...  https://www.youtube.com/watch?v=oOroZzNpekw&t=1280s
+#   0:21:20  G11  Approval of a purchase agreement with Donovan Martin for the purchase of 502 Lawrence Street. (Postpone unt...  https://www.youtube.com/watch?v=oOroZzNpekw&t=1280s
+#   0:24:16  H1  First reading of an ordinance to amend the final development plan for the Friendship Village Planned Unit D...  https://www.youtube.com/watch?v=oOroZzNpekw&t=1456s
+#   0:47:41  H2  Adoption of an ORDINANCE to amend Sections 18-20 of Chapter 33, Streets and Other Public Grounds, to update...  https://www.youtube.com/watch?v=oOroZzNpekw&t=2861s
+#   0:49:01  Public comment: Agenda item H2 (sidewalk snow clearing ordinance) (1 speaker, first speaker)  https://www.youtube.com/watch?v=oOroZzNpekw&t=2941s
+#   1:06:41  H3  Approval of an agreement with Kalamazoo County for the allocation of $1,200,000 of American Rescue Plan Act...  https://www.youtube.com/watch?v=oOroZzNpekw&t=4001s
+#   1:14:38  Public comment: Agenda item H3 (ARPA shelter funding agreement with Kalamazoo County) (1 speaker, first speaker)  https://www.youtube.com/watch?v=oOroZzNpekw&t=4478s
+#   1:20:26  I1  City Manager’s Report  https://www.youtube.com/watch?v=oOroZzNpekw&t=4826s
+#   1:21:37  Commissioner comments (2 members, first topic)  https://www.youtube.com/watch?v=oOroZzNpekw&t=4897s
+# End of chapters
 
 --- 0:00:28 | https://www.youtube.com/watch?v=oOroZzNpekw&t=28s
 [0:00:28] for

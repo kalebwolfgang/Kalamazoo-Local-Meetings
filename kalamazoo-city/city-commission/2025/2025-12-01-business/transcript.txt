@@ -3,6 +3,49 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:06:03  B4a  50th Anniversary of Alpha Phi Alpha Fraternity, Incorporated – Kappa Psi Lambda Chapter  https://www.youtube.com/watch?v=ignrwCYOUdE&t=363s
+#   0:13:05  C  Adoption of formal agenda  https://www.youtube.com/watch?v=ignrwCYOUdE&t=785s
+#   0:13:56  D  Communications: budget work session announcement  https://www.youtube.com/watch?v=ignrwCYOUdE&t=836s
+#   0:15:53  Public comment: General public comment (10 speakers, first speaker)  https://www.youtube.com/watch?v=ignrwCYOUdE&t=953s
+#   0:57:12  G1  Approval of a contract supplemental and change order with Justice Fence for temporary and permanent fencing...  https://www.youtube.com/watch?v=ignrwCYOUdE&t=3432s
+#   0:57:29  G2  Approval of a contract with Republic Services for transportation and disposal of plant screenings in the am...  https://www.youtube.com/watch?v=ignrwCYOUdE&t=3449s
+#   0:57:42  G3  Approval of a one-year contract renewal with Plante Moran Realpoint for real estate underwriting consulting...  https://www.youtube.com/watch?v=ignrwCYOUdE&t=3462s
+#   0:57:54  G4  Approval of a contract supplemental and change order with Mall City Mechanical for fire protection on the 1...  https://www.youtube.com/watch?v=ignrwCYOUdE&t=3474s
+#   0:58:10  G5  Approval of a contract with Anlaan Corporation for the South Street Pedestrian Bridge Repair in the amount...  https://www.youtube.com/watch?v=ignrwCYOUdE&t=3490s
+#   0:58:23  G6  Approval of a change order with RAM Construction Services for parking ramp concrete repairs at the Epic and...  https://www.youtube.com/watch?v=ignrwCYOUdE&t=3503s
+#   0:58:38  G7  Approval of a professional service agreement with Jones & Henry Engineers for professional construction eng...  https://www.youtube.com/watch?v=ignrwCYOUdE&t=3518s
+#   0:58:56  G8  Approval of a professional service agreement with Jones and Henry Engineers Ltd. for construction administr...  https://www.youtube.com/watch?v=ignrwCYOUdE&t=3536s
+#   0:59:17  G9  Approval of the purchase of Cisco switches, controllers, and wireless access points as part of hardware lif...  https://www.youtube.com/watch?v=ignrwCYOUdE&t=3557s
+#   0:59:33  G10  Approval of a contract with Wildlands Construction, LLC for the Milham Park - Portage Creek Stream Restorat...  https://www.youtube.com/watch?v=ignrwCYOUdE&t=3573s
+#   0:59:50  G11  Approval of a sole source purchase of odor control chemicals D3W Industries for biosolids processing in the...  https://www.youtube.com/watch?v=ignrwCYOUdE&t=3590s
+#   1:00:04  G12  Approval of a three-year sole source agreement with Zhang Financial LLC for investment consulting services...  https://www.youtube.com/watch?v=ignrwCYOUdE&t=3604s
+#   1:00:16  G13  Approval of a contract supplemental and change order with Carrier & Gable for traffic signal maintenance su...  https://www.youtube.com/watch?v=ignrwCYOUdE&t=3616s
+#   1:00:27  G14  Approval of the purchase of a Vactor 2100i from MacQueen Equipment through the MiDeal cooperative purchasin...  https://www.youtube.com/watch?v=ignrwCYOUdE&t=3627s
+#   1:00:42  G15  Approval of a contract supplemental and change order with USP Technologies for 2026 Pri-Tech Odor Control S...  https://www.youtube.com/watch?v=ignrwCYOUdE&t=3642s
+#   1:00:56  G16  Adoption of a RESOLUTION approving an amendment to the Brownfield Plan for the 700 Block of North Burdick S...  https://www.youtube.com/watch?v=ignrwCYOUdE&t=3656s
+#   1:00:56  G17  Adoption of RESOLUTIONS approving changes in the street lighting contract with Consumers Energy for 335 Kal...  https://www.youtube.com/watch?v=ignrwCYOUdE&t=3656s
+#   1:01:15  G18  Adoption of a RESOLUTION recommending approval of a Social District Permit for HB Social Ventures, LLC dba...  https://www.youtube.com/watch?v=ignrwCYOUdE&t=3675s
+#   1:01:35  G19  Adoption of a RESOLUTION approving the schedule of regular City Commission meetings for the 2026 calendar y...  https://www.youtube.com/watch?v=ignrwCYOUdE&t=3695s
+#   1:01:44  G20  Adoption of a RESOLUTION approving an amended and restated Water Leak Adjustments policy (City Commission P...  https://www.youtube.com/watch?v=ignrwCYOUdE&t=3704s
+#   1:01:59  G21  Acceptance of a distribution from the Mayors Riverfront Park Endowment Fund for 2025 operational support in...  https://www.youtube.com/watch?v=ignrwCYOUdE&t=3719s
+#   1:02:19  G24  Approval of the following appointments to boards, commissions, and committees: - the appointment of Richard...  https://www.youtube.com/watch?v=ignrwCYOUdE&t=3739s
+#   1:02:48  G25  Approval of the minutes from the 7:00 City Commission Business Meeting on November 17, 2025.  https://www.youtube.com/watch?v=ignrwCYOUdE&t=3768s
+#   1:04:04  G22  Approval of an Economic Development Corporation Economic Initiative Fund Loan to Winstons, LLC in the amoun...  https://www.youtube.com/watch?v=ignrwCYOUdE&t=3844s
+#   1:09:52  Public comment: Agenda item G22 (Winstons EIF loan, moved to regular agenda) (2 speakers, first speaker)  https://www.youtube.com/watch?v=ignrwCYOUdE&t=4192s
+#   1:14:57  G23  Approval of a request from the Kalamazoo Country Club for a permit to publicly display fireworks at 1609 Wh...  https://www.youtube.com/watch?v=ignrwCYOUdE&t=4497s
+#   1:20:14  Public comment: Agenda item G23 (Country Club fireworks, moved to regular agenda) (2 speakers, first speaker)  https://www.youtube.com/watch?v=ignrwCYOUdE&t=4814s
+#   1:28:20  H1  Approval of a contract with Hurley & Stewart for the design of Arcadia Creek Phases One (Kalamazoo Avenue t...  https://www.youtube.com/watch?v=ignrwCYOUdE&t=5300s
+#   1:36:32  Public comment: Agenda item H1 (Arcadia Creek design) (3 speakers, first speaker)  https://www.youtube.com/watch?v=ignrwCYOUdE&t=5792s
+#   1:48:46  H2  Approval of a purchase agreement for the sale of 459 N. Rose Street to Kalamazoo County for the sale price...  https://www.youtube.com/watch?v=ignrwCYOUdE&t=6526s
+#   1:50:49  H3  First reading of an ordinance to amend certain sections of Chapter 38 of the Kalamazoo City Code to change...  https://www.youtube.com/watch?v=ignrwCYOUdE&t=6649s
+#   1:53:29  H4  First reading of an ordinance to rezone the property at 4301 Stadium Drive from Residential, Multi-Dwelling...  https://www.youtube.com/watch?v=ignrwCYOUdE&t=6809s
+#   1:57:53  Public comment: Agenda item H4 (4301 Stadium Drive rezoning first reading) (1 speaker, first speaker)  https://www.youtube.com/watch?v=ignrwCYOUdE&t=7073s
+#   2:23:32  I1  City Manager’s Report  https://www.youtube.com/watch?v=ignrwCYOUdE&t=8612s
+#   2:24:53  Commissioner comments (4 members, first topic)  https://www.youtube.com/watch?v=ignrwCYOUdE&t=8693s
+# End of chapters
 
 --- 0:01:33 | https://www.youtube.com/watch?v=ignrwCYOUdE&t=93s
 [0:01:33] system.

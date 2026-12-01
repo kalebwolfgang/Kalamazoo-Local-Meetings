@@ -3,6 +3,12 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:05:10  Public comment: General public comment (4 speakers, first speaker)  https://www.youtube.com/watch?v=lOXRmmCeIV4&t=310s
+#   0:12:59  D1  Closed session to review and consider the contents of employment applications for City Manager candidates w...  https://www.youtube.com/watch?v=lOXRmmCeIV4&t=779s
+# End of chapters
 
 --- 0:01:03 | https://www.youtube.com/watch?v=lOXRmmCeIV4&t=63s
 [0:01:03] Okay, great. [0:01:08] Well, it's nice to see my colleagues here. We ready to get started on this? [0:01:12] Okie dokie. So, uh, I'm going to officially call to order this committee of the whole meeting for the Kazoo City Commission for Monday, October 6, 2025. [0:01:25] And our first order of business is a roll call. [0:01:29] Commissioner Cooney, present. [0:01:30] Commissioner Decker, present. [0:01:32] Commissioner Hoffman, present. [0:01:33] Commissioner Praedel, present. [0:01:34] Commissioner Wilson, present. [0:01:36] Vice Mayor Hess, present. [0:01:37] Mayor Anderson, here. Thank you, Clerk Horley. Uh, we don't have a city manager sitting here, so we don't have uh Oh, there we go. Any communications manager?

@@ -3,6 +3,41 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:07:40  B4a  Kalamazoo Valley Community College Month, April 2024  https://www.youtube.com/watch?v=YRlCHYqDTYI&t=460s
+#   0:12:03  B4b  Arbor Day, April 26, 2024  https://www.youtube.com/watch?v=YRlCHYqDTYI&t=723s
+#   0:15:09  B4c  Worker's Memorial Day, April 28, 2024  https://www.youtube.com/watch?v=YRlCHYqDTYI&t=909s
+#   0:18:03  C  Adoption of formal agenda  https://www.youtube.com/watch?v=YRlCHYqDTYI&t=1083s
+#   0:20:02  Public comment: General public comment (34 speakers, first speaker)  https://www.youtube.com/watch?v=YRlCHYqDTYI&t=1202s
+#   1:31:18  G1  Approval of a one-year agreement with OpenGov, Inc. for the OpenGov suite of software in the amount of $112...  https://www.youtube.com/watch?v=YRlCHYqDTYI&t=5478s
+#   1:31:18  G2  Approval of a contract extension with Kendall Electric Inc for inventory and non- inventory electrical supp...  https://www.youtube.com/watch?v=YRlCHYqDTYI&t=5478s
+#   1:31:18  G3  Approval of a contract with Alta Planning & Design, Inc. for the development of a Safe Streets for All (SS4...  https://www.youtube.com/watch?v=YRlCHYqDTYI&t=5478s
+#   1:31:18  G5  Approval of a contract with L&T Painting for the Parchment Water Tower Project in the amount of $179,050.  https://www.youtube.com/watch?v=YRlCHYqDTYI&t=5478s
+#   1:31:18  G6  Approval of a contract with Division 7 for replacing two sections of roof at the Central Pump Facility in t...  https://www.youtube.com/watch?v=YRlCHYqDTYI&t=5478s
+#   1:31:18  G7  Approval of a contract with Peters Construction Company for the relocation of water main on Squires Drive a...  https://www.youtube.com/watch?v=YRlCHYqDTYI&t=5478s
+#   1:31:18  G8  Approval of a construction agreement with CD Arena LLC for $225,600 for the construction of water and waste...  https://www.youtube.com/watch?v=YRlCHYqDTYI&t=5478s
+#   1:31:18  G9  Approval of a two-year extension to the five-year lease for office space for the Community Planning and Eco...  https://www.youtube.com/watch?v=YRlCHYqDTYI&t=5478s
+#   1:31:18  G10  Adoption of a RESOLUTION approving a contract with the Michigan Department of Transportation for hot mix as...  https://www.youtube.com/watch?v=YRlCHYqDTYI&t=5478s
+#   1:31:18  G11  Adoption of a RESOLUTION establishing a corrected Community Planning & Economic Development Department 2024...  https://www.youtube.com/watch?v=YRlCHYqDTYI&t=5478s
+#   1:31:18  G12  Adoption of a RESOLUTION scheduling a public hearing for May 13, 2024 to receive comments on the Program Ye...  https://www.youtube.com/watch?v=YRlCHYqDTYI&t=5478s
+#   1:31:18  G13  Adoption of a RESOLUTION adopting the FY2025 Clean Water State Revolving Fund Project Plan for Wastewater S...  https://www.youtube.com/watch?v=YRlCHYqDTYI&t=5478s
+#   1:31:18  G14  Adoption of a RESOLUTION setting forth the salaries of the City Commission appointees (City Manager, City C...  https://www.youtube.com/watch?v=YRlCHYqDTYI&t=5478s
+#   1:31:18  G15  Adoption of a Michigan Liquor Control Commission RESOLUTION recommending approval of an application from th...  https://www.youtube.com/watch?v=YRlCHYqDTYI&t=5478s
+#   1:31:18  G16  Adoption of a RESOLUTION to vacate the northern seventeen (17) feet of West Water Street, between North Par...  https://www.youtube.com/watch?v=YRlCHYqDTYI&t=5478s
+#   1:31:18  G17  Approval of the allocation of $30,000 from the City Commission Initiative Fund for the purchase of a vehicl...  https://www.youtube.com/watch?v=YRlCHYqDTYI&t=5478s
+#   1:31:18  G18  Approval of FY 2023 and FY 2024 budget amendments and acceptance of informational reporting on capital proj...  https://www.youtube.com/watch?v=YRlCHYqDTYI&t=5478s
+#   1:31:18  G19  Approval of an amendment to Recycling Partnership Multifamily Grant Agreement and an amendment to the grant...  https://www.youtube.com/watch?v=YRlCHYqDTYI&t=5478s
+#   1:31:18  G20  Approval of a Settlement Agreement and Mutual Release among the City of Kalamazoo, the City of Kalamazoo Do...  https://www.youtube.com/watch?v=YRlCHYqDTYI&t=5478s
+#   1:36:56  H1  Approval of a contract with Ferguson Waterworks for Annual Purchase of Miscellaneous Water Inventory in the...  https://www.youtube.com/watch?v=YRlCHYqDTYI&t=5816s
+#   1:41:33  H2  Approval of a contract extension with Rieth-Riley Construction Co., Inc. for Asphalt Paving Materials in th...  https://www.youtube.com/watch?v=YRlCHYqDTYI&t=6093s
+#   1:42:50  G4  Approval of a contract with Rathco Safety Supply for pilot cycle track installation on Lovell Street and St...  https://www.youtube.com/watch?v=YRlCHYqDTYI&t=6170s
+#   1:43:47  Public comment: Agenda item G4 (Rathco pilot cycle track contract) (2 speakers, first speaker)  https://www.youtube.com/watch?v=YRlCHYqDTYI&t=6227s
+#   1:46:33  I1  City Manager’s Report  https://www.youtube.com/watch?v=YRlCHYqDTYI&t=6393s
+#   1:49:04  Commissioner comments (7 members, first topic)  https://www.youtube.com/watch?v=YRlCHYqDTYI&t=6544s
+#   2:08:07  N1  Closed session to discuss pending litigation.  https://www.youtube.com/watch?v=YRlCHYqDTYI&t=7687s
+# End of chapters
 
 --- 0:00:28 | https://www.youtube.com/watch?v=YRlCHYqDTYI&t=28s
 [0:00:28] e

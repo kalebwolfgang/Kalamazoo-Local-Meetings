@@ -3,6 +3,27 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:05:11  C  Adoption of formal agenda  https://www.youtube.com/watch?v=W4IJWj6BMEY&t=311s
+#   0:06:18  Public comment: General public comment (11 speakers, first speaker)  https://www.youtube.com/watch?v=W4IJWj6BMEY&t=378s
+#   0:44:17  G1  Approval of a one-year contract extension with Gabriel, Roeder, Smith & Company for the purchase of actuari...  https://www.youtube.com/watch?v=W4IJWj6BMEY&t=2657s
+#   0:44:17  G2  Approval of a professional service agreement with Jones & Henry Engineers LTD for the Sustainable Biosolids...  https://www.youtube.com/watch?v=W4IJWj6BMEY&t=2657s
+#   0:44:17  G3  Approval of the purchase of auto parts and lubricants from NAPA Auto through the MiDeal Cooperative Purchas...  https://www.youtube.com/watch?v=W4IJWj6BMEY&t=2657s
+#   0:44:17  G4  Adoption of a RESOLUTION approving an Act 381 Brownfield Plan for the redevelopment project at 3607, 3619...  https://www.youtube.com/watch?v=W4IJWj6BMEY&t=2657s
+#   0:44:17  G5  Adoption of a RESOLUTION approving the schedule of regular City Commission meetings for the 2025 calendar y...  https://www.youtube.com/watch?v=W4IJWj6BMEY&t=2657s
+#   0:44:17  G6  Approval of the appointment of William Roland to the Utility Policy Committee effective January 1, 2025.  https://www.youtube.com/watch?v=W4IJWj6BMEY&t=2657s
+#   0:44:17  G7  Approval of a public utility easement with Bronson Properties Corporation for water main that is being inst...  https://www.youtube.com/watch?v=W4IJWj6BMEY&t=2657s
+#   0:44:17  G8  Approval of a public utility easement with Pavilion MFD, LLC for a permanent auto-flusher installed to supp...  https://www.youtube.com/watch?v=W4IJWj6BMEY&t=2657s
+#   0:46:36  H1  Approval of an agreement with the Michigan Commission on Law Enforcement Standards for a 2023 Coronavirus S...  https://www.youtube.com/watch?v=W4IJWj6BMEY&t=2796s
+#   1:26:18  Public comment: Agenda item H1 (Blueprint for Peace grant) (2 speakers, first speaker)  https://www.youtube.com/watch?v=W4IJWj6BMEY&t=5178s
+#   1:29:48  H2  Approval of a one-year contract extension with SWT Excavating, Inc. for the 2025 new water service installa...  https://www.youtube.com/watch?v=W4IJWj6BMEY&t=5388s
+#   1:31:27  H3  Adoption of an ORDINANCE to amend certain sections of Chapter 38 of the Kalamazoo City Code to change the r...  https://www.youtube.com/watch?v=W4IJWj6BMEY&t=5487s
+#   1:50:30  H4  Adoption of a RESOLUTION detailing the rates charged for wastewater services as authorized by Chapter 28 of...  https://www.youtube.com/watch?v=W4IJWj6BMEY&t=6630s
+#   1:51:27  I1  City Manager’s Report  https://www.youtube.com/watch?v=W4IJWj6BMEY&t=6687s
+#   1:55:33  Commissioner comments (5 members, first topic)  https://www.youtube.com/watch?v=W4IJWj6BMEY&t=6933s
+# End of chapters
 
 --- 0:00:00 | https://www.youtube.com/watch?v=W4IJWj6BMEY&t=0s
 [0:00:00] Hoffman pres commissioner Praedel present commissioner Wilson presid vice mayor Hess pres mayor Anderson here thank you

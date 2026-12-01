@@ -3,6 +3,32 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:07:12  B4a  Proclamation: World Migratory Bird Day, May 16, 2026  https://www.youtube.com/watch?v=RuEM_S9GLkg&t=432s
+#   0:09:40  B4b  Proclamation: Period Poverty Awareness Week, May 11-17, 2026  https://www.youtube.com/watch?v=RuEM_S9GLkg&t=580s
+#   0:13:53  B4c  Proclamation: National Apprenticeship Week, April 26 - May 2, 2026  https://www.youtube.com/watch?v=RuEM_S9GLkg&t=833s
+#   0:16:26  B4d  Proclamation: Childcare Provider Appreciation Day, May 8, 2026  https://www.youtube.com/watch?v=RuEM_S9GLkg&t=986s
+#   0:21:55  C  Adoption of formal agenda  https://www.youtube.com/watch?v=RuEM_S9GLkg&t=1315s
+#   0:24:00  Public comment: General public comment (5 speakers, first speaker)  https://www.youtube.com/watch?v=RuEM_S9GLkg&t=1440s
+#   0:43:00  G1  Approval of a contract extension with K & B Asphalt for crack seal of City streets in the amount of $116,910.  https://www.youtube.com/watch?v=RuEM_S9GLkg&t=2580s
+#   0:43:16  G2  Approval of a contract supplemental and change order with Corby Energy Services, Inc for sanitary sewer lin...  https://www.youtube.com/watch?v=RuEM_S9GLkg&t=2596s
+#   0:43:31  G3  Approval of a contract supplemental and change order with Westwind Construction & Development for the Abbey...  https://www.youtube.com/watch?v=RuEM_S9GLkg&t=2611s
+#   0:43:50  G4  Approval of a Memorandum of Understanding with Cooper Township and the Georgia Pacific Parties for water co...  https://www.youtube.com/watch?v=RuEM_S9GLkg&t=2630s
+#   0:43:58  G5  Approval of the Mayor's appointment of Keshia Dickason to the Civil Rights Board for a term expiring on Mar...  https://www.youtube.com/watch?v=RuEM_S9GLkg&t=2638s
+#   0:44:06  G6  Approval of the following appointments to boards and commissions: - the appointment of Katie Bloom to the E...  https://www.youtube.com/watch?v=RuEM_S9GLkg&t=2646s
+#   0:44:39  G7  Approval of a request from the Kalamazoo Country Club for a permit to publicly display fireworks at 1609 Wh...  https://www.youtube.com/watch?v=RuEM_S9GLkg&t=2679s
+#   0:44:39  G8  Approval of a request from the Kalamazoo Growlers to publicly display fireworks at Homer Stryker Field on M...  https://www.youtube.com/watch?v=RuEM_S9GLkg&t=2679s
+#   0:44:58  G9  Approval of the minutes from the City Commission meetings on April 20, 2026.  https://www.youtube.com/watch?v=RuEM_S9GLkg&t=2698s
+#   0:45:03  G10  Approval of a purchase agreement with Stephen and Linda French for the purchase of Parcel No. 07-27-280-012...  https://www.youtube.com/watch?v=RuEM_S9GLkg&t=2703s
+#   0:46:08  H1  Adoption of a RESOLUTION adopting a Project Plan for Water System Improvements and designating James J. Bak...  https://www.youtube.com/watch?v=RuEM_S9GLkg&t=2768s
+#   1:17:13  H2  Adoption of a RESOLUTION approving Contract No. 26-5078 with the Michigan Department of Transportation for...  https://www.youtube.com/watch?v=RuEM_S9GLkg&t=4633s
+#   1:44:47  Public comment: Agenda item H2 (Portage Street lane conversion) (1 speaker, first speaker)  https://www.youtube.com/watch?v=RuEM_S9GLkg&t=6287s
+#   1:52:19  H3  Adoption of a RESOLUTION accepting a $3,225,000 funding package, including a Railroad Crossing Elimination...  https://www.youtube.com/watch?v=RuEM_S9GLkg&t=6739s
+#   2:22:22  I1  City Manager’s Report  https://www.youtube.com/watch?v=RuEM_S9GLkg&t=8542s
+#   2:25:51  Commissioner comments (4 members, first topic)  https://www.youtube.com/watch?v=RuEM_S9GLkg&t=8751s
+# End of chapters
 
 --- 0:02:13 | https://www.youtube.com/watch?v=RuEM_S9GLkg&t=133s
 [0:02:13] Good evening Commissioner. [0:02:18] Well, I always hate to interrupt the friendly chatter in the chambers.

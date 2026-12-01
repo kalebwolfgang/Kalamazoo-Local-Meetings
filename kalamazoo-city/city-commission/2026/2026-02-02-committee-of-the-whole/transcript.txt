@@ -3,6 +3,12 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:03:50  Public comment: General public comment (5 speakers, first speaker)  https://www.youtube.com/watch?v=tq1MxNj6osA&t=230s
+#   0:14:08  F1  Housing Corridor Study for the City of Kalamazoo  https://www.youtube.com/watch?v=tq1MxNj6osA&t=848s
+# End of chapters
 
 --- 0:01:59 | https://www.youtube.com/watch?v=tq1MxNj6osA&t=119s
 [0:01:59] I think it's after five, right? [0:02:03] Well, hello colleagues. I think our other team members are going to be rolling in shortly. I I hope. But it is a little after 5 here and that is when this meeting is scheduled. [0:02:11] So, I'm going to officially call to order the Kazoo City Commission Committee of the Whole meeting for Monday, February 2nd, 2026.

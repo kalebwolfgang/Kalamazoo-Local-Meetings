@@ -3,6 +3,11 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:04:44  D1  Closed session to discuss an attorney-client privileged communication.  https://www.youtube.com/watch?v=cCbJ1oRT4iM&t=284s
+# End of chapters
 
 --- 0:02:24 | https://www.youtube.com/watch?v=cCbJ1oRT4iM&t=144s
 [0:02:24] It's always too It's a 5:00. [0:02:54] Yep. 501. Okay.

@@ -3,6 +3,13 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:04:57  F1  Can Do Kalamazoo Presentation  https://www.youtube.com/watch?v=1EHVXcDkTxs&t=297s
+#   0:26:22  F2  Kalamazoo County Health & Community Services Presentation  https://www.youtube.com/watch?v=1EHVXcDkTxs&t=1582s
+#   1:07:30  Commissioner comments (1 member, first topic)  https://www.youtube.com/watch?v=1EHVXcDkTxs&t=4050s
+# End of chapters
 
 --- 0:03:04 | https://www.youtube.com/watch?v=1EHVXcDkTxs&t=184s
 [0:03:04] What's All right, we're all set up here. It's very nice to uh see my g colleagues again this evening. [0:03:14] Uh and so we're going to get this meeting started. I'm going to officially call to order uh the committee of the whole for the Kazoo City Commission for Monday, August 18th, 2025.

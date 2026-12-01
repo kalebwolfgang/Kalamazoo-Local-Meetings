@@ -113,6 +113,27 @@ for f in folders:
             if k != 7: bad(f"{n}: votes.csv has {k} rows for {it}, not 7")
 for x in audit:
     pronouns("audit.csv", x["issue"]); pronouns("audit.csv", x["evidence"])
+# every column of every table is explained in columns.csv
+cols_doc = {(r["file"], r["column"]) for r in rd("columns.csv")}
+def documented(name, p):
+    for c in next(csv.reader(open(p, encoding="utf-8")), []):
+        if (name, c) not in cols_doc and ("(every meeting table)", c) not in cols_doc: bad(f"columns.csv: no row for {name} column {c!r}")
+for f in folders:
+    for p in glob.glob(f + "*.csv"): documented(os.path.basename(p), p)
+    if os.path.exists(f + "packet/index.csv"): documented("packet/index.csv", f + "packet/index.csv")
+    # transcripts with captions carry a chapter list (tools/add_chapters.py)
+    for p in glob.glob(f + "transcript*.txt"):
+        t = open(p, encoding="utf-8").read()
+        if re.search(r"^\[\d+:\d\d:\d\d\]", t, re.M) and "# Chapters (" not in t and os.path.basename(p) == "transcript.txt":
+            bad(f"{os.path.basename(f.rstrip('/'))}: transcript.txt has no chapter list (run tools/add_chapters.py)")
+for p in [x for x in glob.glob("*.csv") if x != "columns.csv"] + glob.glob("rosters/*.csv"): documented(p, p)
+# combined/ must match the meeting folders (rebuild with tools/build_tables.py)
+import tempfile, subprocess, filecmp
+with tempfile.TemporaryDirectory() as tmp:
+    subprocess.run([sys.executable, "tools/build_tables.py", tmp], check=True, capture_output=True)
+    for p in sorted(glob.glob(os.path.join(tmp, "*.csv"))):
+        q = os.path.join("combined", os.path.basename(p))
+        if not os.path.exists(q) or not filecmp.cmp(p, q, shallow=False): bad(f"{q} is out of date (run tools/build_tables.py)")
 # possible new spelling variants (item 5)
 spk = collections.defaultdict(set)
 for f in folders:

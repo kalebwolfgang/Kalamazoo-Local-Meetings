@@ -3,6 +3,11 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:42:16  Commissioner comments (2 members, first topic)  https://www.youtube.com/watch?v=GNuJmXzQFKI&t=2536s
+# End of chapters
 
 --- 0:00:00 | https://www.youtube.com/watch?v=GNuJmXzQFKI&t=0s
 [0:00:00] We really recessed. This is not a brand new meeting. We recessed uh which we have the opportunity to do within a specific period of time and this uh time frame met that period of time. [0:00:08] Uh so there are some things we already took care of in our meeting which we can do again I guess just to make sure it's formal. [0:00:16] I did talk to attorney Leal here, clerk Borling that we'll go through the roll call again even though we don't necessarily have to do that just to confirm that everybody is here again. [0:00:28] So, clerk Borling, when you are ready, we'll go ahead and I'm not I am Am I officially calling this meeting to order then? [0:00:36] Am I calling this back from uh recess?

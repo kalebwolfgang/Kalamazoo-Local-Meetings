@@ -3,6 +3,32 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:05:53  C  Adoption of formal agenda  https://www.youtube.com/watch?v=984AnQD7-wc&t=353s
+#   0:06:48  Public comment: General public comment (13 speakers, first speaker)  https://www.youtube.com/watch?v=984AnQD7-wc&t=408s
+#   0:39:08  F1  Public hearing to receive comments on a RESOLUTION establishing a Commercial Redevelopment District at 227...  https://www.youtube.com/watch?v=984AnQD7-wc&t=2348s
+#   1:14:26  F2  Public hearing to receive comments on a RESOLUTION establishing a Commercial Rehabilitation District at 261...  https://www.youtube.com/watch?v=984AnQD7-wc&t=4466s
+#   1:15:22  Public comment: Public hearing F2 (261 East Kalamazoo Avenue) (1 speaker, first speaker)  https://www.youtube.com/watch?v=984AnQD7-wc&t=4522s
+#   1:17:21  G1  Approval of a contract supplemental and change order with Kent Communications Inc. for utility bill printin...  https://www.youtube.com/watch?v=984AnQD7-wc&t=4641s
+#   1:17:34  G2  Approval of a contract with All Things Diverse for a Diversity, Equity, and Inclusion (DEI) assessment in t...  https://www.youtube.com/watch?v=984AnQD7-wc&t=4654s
+#   1:17:45  G3  Approval of a contract extension with High Grade Materials for miscellaneous aggregates and road gravel (Gr...  https://www.youtube.com/watch?v=984AnQD7-wc&t=4665s
+#   1:17:58  G4  Approval of a Support Services Agreement with the Central County Transportation Authority for a three-year...  https://www.youtube.com/watch?v=984AnQD7-wc&t=4678s
+#   1:18:13  G5  Approval of a temporary access easement with Consumers Energy Company at Water Treatment Plant No. 12 locat...  https://www.youtube.com/watch?v=984AnQD7-wc&t=4693s
+#   1:18:20  G6  Approval of the acquisition of easements at the following properties for the 2025 Pedestrian Safety Project...  https://www.youtube.com/watch?v=984AnQD7-wc&t=4700s
+#   1:19:02  G7  Approval of the minutes from the City Commission meetings on August 11 and August 18, 2025.  https://www.youtube.com/watch?v=984AnQD7-wc&t=4742s
+#   1:20:42  H1  Approval of the purchase of 808 Simpson Street from the Kalamazoo County Treasurer for the amount of $1,469...  https://www.youtube.com/watch?v=984AnQD7-wc&t=4842s
+#   1:22:03  H2  Approval of a contract with Balkema Excavating, Inc. for the F Avenue & 28th St Transmission Watermain Proj...  https://www.youtube.com/watch?v=984AnQD7-wc&t=4923s
+#   1:23:34  H3  Approval of a contract with Arq Purification LLC to provide CarbPure WW Powder Activated Carbon for wastewa...  https://www.youtube.com/watch?v=984AnQD7-wc&t=5014s
+#   1:24:47  H4  Approval of a contract with Hunter-Prell Company for the ML Avenue and 35th Street Transmission Water Main...  https://www.youtube.com/watch?v=984AnQD7-wc&t=5087s
+#   1:27:08  H5  Adoption of an ORDINANCE authorizing Water Supply System Revenue Bonds, Series 2025 in an amount not to exc...  https://www.youtube.com/watch?v=984AnQD7-wc&t=5228s
+#   1:29:03  H6  Adoption of an ORDINANCE authorizing the issuance of Wastewater Supply System Revenue Bonds, Series 2025 fo...  https://www.youtube.com/watch?v=984AnQD7-wc&t=5343s
+#   1:31:19  I1  City Manager’s Report  https://www.youtube.com/watch?v=984AnQD7-wc&t=5479s
+#   1:33:53  J1  Update on the City Manager Search Process  https://www.youtube.com/watch?v=984AnQD7-wc&t=5633s
+#   1:47:52  Commissioner comments (4 members, first topic)  https://www.youtube.com/watch?v=984AnQD7-wc&t=6472s
+#   2:05:28  N1  Closed session to discuss labor negotiations.  https://www.youtube.com/watch?v=984AnQD7-wc&t=7528s
+# End of chapters
 
 --- 0:00:14 | https://www.youtube.com/watch?v=984AnQD7-wc&t=14s
 [0:00:14] You're wired.

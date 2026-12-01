@@ -3,6 +3,36 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:05:08  B4a  March is Red Cross Month  https://www.youtube.com/watch?v=h7y5lAgnWjc&t=308s
+#   0:08:57  B4b  Save Soil Day  https://www.youtube.com/watch?v=h7y5lAgnWjc&t=537s
+#   0:13:18  C  Adoption of formal agenda  https://www.youtube.com/watch?v=h7y5lAgnWjc&t=798s
+#   0:14:30  Public comment: General public comment (12 speakers, first speaker)  https://www.youtube.com/watch?v=h7y5lAgnWjc&t=870s
+#   0:58:36  G1  Approval of a sole source purchase with Consumers Energy for the design and installation of 3-phase power a...  https://www.youtube.com/watch?v=h7y5lAgnWjc&t=3516s
+#   0:58:53  G2  Approval of a professional service agreement with Stantec for water rate and water financial consulting ser...  https://www.youtube.com/watch?v=h7y5lAgnWjc&t=3533s
+#   0:59:11  G3  Approval of a contract extension with Earth Works Lawn and Landscape for 13 and 26 Frequency 2025 Property...  https://www.youtube.com/watch?v=h7y5lAgnWjc&t=3551s
+#   0:59:21  G4  Approval of a contract extension with Kendall Electric Inc for inventory and non- inventory electrical supp...  https://www.youtube.com/watch?v=h7y5lAgnWjc&t=3561s
+#   0:59:36  G5  Approval of a sole source purchase with Collier Geophysics, LLC for Airborne Transient Electromagnetic (ATE...  https://www.youtube.com/watch?v=h7y5lAgnWjc&t=3576s
+#   0:59:49  G6  Approval of a contract extension with Monoform LLC for Manhole Rehabilitation by Lining in the amount of $9...  https://www.youtube.com/watch?v=h7y5lAgnWjc&t=3589s
+#   1:00:04  G7  Adoption of a RESOLUTION authorizing the submission of a State of Michigan Department of Natural Resources...  https://www.youtube.com/watch?v=h7y5lAgnWjc&t=3604s
+#   1:00:28  G8  Adoption of a RESOLUTION authorizing the submission of a State of Michigan Department of Natural Resources...  https://www.youtube.com/watch?v=h7y5lAgnWjc&t=3628s
+#   1:00:50  G9  Adoption of a RESOLUTION authorizing the submission of a State of Michigan Department of Natural Resources...  https://www.youtube.com/watch?v=h7y5lAgnWjc&t=3650s
+#   1:01:18  G10  Approval of an extension with the Road Commission of Kalamazoo County for 2025 township manhole adjustments...  https://www.youtube.com/watch?v=h7y5lAgnWjc&t=3678s
+#   1:01:34  G11  Approval of the fourth amendment to the services agreement between the City of Kalamazoo and United Way of...  https://www.youtube.com/watch?v=h7y5lAgnWjc&t=3694s
+#   1:01:42  G12  Approval of a Housing Development Fund grant agreement with Community Homeworks for the Code Enforcement Re...  https://www.youtube.com/watch?v=h7y5lAgnWjc&t=3702s
+#   1:01:56  G13  Acceptance of a 2024 Justice Assistance Grant (JAG) award in the amount of $109,768 from the U.S. Departmen...  https://www.youtube.com/watch?v=h7y5lAgnWjc&t=3716s
+#   1:02:12  G14  Approval of the following nominations for appointment and reappointment to the Foundation of Excellence Boa...  https://www.youtube.com/watch?v=h7y5lAgnWjc&t=3732s
+#   1:03:00  G15  Approval of the following appointments and reappointments to boards and commissions: - the reappointment of...  https://www.youtube.com/watch?v=h7y5lAgnWjc&t=3780s
+#   1:03:56  G16  Approval of the Mayor's reappointment and appointments to the following boards: - the reappointment of Kwam...  https://www.youtube.com/watch?v=h7y5lAgnWjc&t=3836s
+#   1:05:24  G17  Approval of an easement contract with Consumers Energy for Henderson Park to upgrade the electrical facilit...  https://www.youtube.com/watch?v=h7y5lAgnWjc&t=3924s
+#   1:05:31  G18  Adoption of the following actuarial assumptions for the City of Kalamazoo Pension and Other Post Employment...  https://www.youtube.com/watch?v=h7y5lAgnWjc&t=3931s
+#   1:06:48  I1  City Manager's Report  https://www.youtube.com/watch?v=h7y5lAgnWjc&t=4008s
+#   1:08:53  L1  City Commission Discussion on City Manager Search  https://www.youtube.com/watch?v=h7y5lAgnWjc&t=4133s
+#   1:23:33  L2  Authorization for City Commissioners to join the 2025 Kalamazoo delegation visit to Numazu, Japan.  https://www.youtube.com/watch?v=h7y5lAgnWjc&t=5013s
+#   1:28:04  Commissioner comments (4 members, first topic)  https://www.youtube.com/watch?v=h7y5lAgnWjc&t=5284s
+# End of chapters
 
 --- 0:00:28 | https://www.youtube.com/watch?v=h7y5lAgnWjc&t=28s
 [0:00:28] for

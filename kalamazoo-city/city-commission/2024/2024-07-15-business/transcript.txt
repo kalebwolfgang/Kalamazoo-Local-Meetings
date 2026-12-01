@@ -3,6 +3,34 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:09:10  C  Adoption of formal agenda  https://www.youtube.com/watch?v=cWOMCFbVmxk&t=550s
+#   0:10:43  Public comment: General public comment (17 speakers, first speaker)  https://www.youtube.com/watch?v=cWOMCFbVmxk&t=643s
+#   1:00:48  G1  Approval of a one-year renewal of DarkTrace Licensing from SHI International through the MiDeal Cooperative...  https://www.youtube.com/watch?v=cWOMCFbVmxk&t=3648s
+#   1:00:48  G2  Approval of a professional service agreement with Jones & Henry Engineers for the F Avenue & 28th Street wa...  https://www.youtube.com/watch?v=cWOMCFbVmxk&t=3648s
+#   1:00:48  G3  Approval of an open term Memorandum of Understanding with the Road Commission of Kalamazoo County for sewer...  https://www.youtube.com/watch?v=cWOMCFbVmxk&t=3648s
+#   1:00:48  G4  Approval of a contract supplemental and change order with RK Davis for additional work items within the lim...  https://www.youtube.com/watch?v=cWOMCFbVmxk&t=3648s
+#   1:00:48  G5  Adoption of a RESOLUTION scheduling a public hearing for August 12, 2024 to receive comments on a request f...  https://www.youtube.com/watch?v=cWOMCFbVmxk&t=3648s
+#   1:00:48  G6  Adoption of a RESOLUTION approving the 12th Amendment to the Revised Brownfield Plan for the City of Kalama...  https://www.youtube.com/watch?v=cWOMCFbVmxk&t=3648s
+#   1:00:48  G7  Approval of a request from Western Michigan University to publicly display fireworks at Hyames Field and Wa...  https://www.youtube.com/watch?v=cWOMCFbVmxk&t=3648s
+#   1:00:48  G8  Approval of a purchase agreement with Douglas Alexander Nabors for the purchase of 731 Pioneer Street and 7...  https://www.youtube.com/watch?v=cWOMCFbVmxk&t=3648s
+#   1:00:48  G9  Approval of the minutes from the City Commission meetings on June 17, 2024.  https://www.youtube.com/watch?v=cWOMCFbVmxk&t=3648s
+#   1:03:41  H1  Adoption of a RESOLUTION approving the Westwood Neighborhood Plan 2024 as a sub-area plan to the 2025 Maste...  https://www.youtube.com/watch?v=cWOMCFbVmxk&t=3821s
+#   1:17:35  H2  Authorization for the Brownfield Redevelopment Authority to accept a State of Michigan EGLE Brownfield Rede...  https://www.youtube.com/watch?v=cWOMCFbVmxk&t=4655s
+#   1:22:22  H3  Acceptance of a USDA Inflation Reduction Act Urban and Community Forestry Grant in the amount of $1,000,000  https://www.youtube.com/watch?v=cWOMCFbVmxk&t=4942s
+#   1:25:17  H4  Approval of a supplemental and change order to the GPI Effluent Sewer Realignment Project for groundwater d...  https://www.youtube.com/watch?v=cWOMCFbVmxk&t=5117s
+#   1:39:13  H5  Adoption of an ORDINANCE to amend the Kalamazoo City Code, Chapter 29–5 Floodplain Management  https://www.youtube.com/watch?v=cWOMCFbVmxk&t=5953s
+#   1:48:07  H6  Adoption of ORDINANCES to amend the sections within Kalamazoo City Code, Chapter 36, the Traffic Code, rela...  https://www.youtube.com/watch?v=cWOMCFbVmxk&t=6487s
+#   2:44:12  Public comment: Agenda item H6 (downtown parking ordinances and fee resolution) (5 speakers, first speaker)  https://www.youtube.com/watch?v=cWOMCFbVmxk&t=9852s
+#   3:52:19  H7  Adoption of an ORDINANCE authorizing the issuance of Wastewater Supply System Revenue Bonds, Series 2024 fo...  https://www.youtube.com/watch?v=cWOMCFbVmxk&t=13939s
+#   3:55:47  H8  Adoption of an ORDINANCE authorizing the issuance of Water Supply System Revenue Refunding Bonds, Series 20...  https://www.youtube.com/watch?v=cWOMCFbVmxk&t=14147s
+#   3:57:10  H9  Adoption of an ORDINANCE Authorizing Water Supply System Revenue Bonds, Series 2024B in an amount not to ex...  https://www.youtube.com/watch?v=cWOMCFbVmxk&t=14230s
+#   3:58:08  H10  Adoption of a RESOLUTION authorizing the issuance of General Obligation Limited Tax Bonds in an amount not...  https://www.youtube.com/watch?v=cWOMCFbVmxk&t=14288s
+#   3:59:11  I1  City Manager’s Report  https://www.youtube.com/watch?v=cWOMCFbVmxk&t=14351s
+#   4:01:53  Commissioner comments (5 members, first topic)  https://www.youtube.com/watch?v=cWOMCFbVmxk&t=14513s
+# End of chapters
 
 --- 0:00:28 | https://www.youtube.com/watch?v=cWOMCFbVmxk&t=28s
 [0:00:28] e

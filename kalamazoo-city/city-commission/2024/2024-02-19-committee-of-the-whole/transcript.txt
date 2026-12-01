@@ -3,6 +3,13 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:04:06  Public comment: General public comment (3 speakers, first speaker)  https://www.youtube.com/watch?v=fR6Uwx8Lqtk&t=246s
+#   0:11:57  F1  Green House Gasses (GHG) Inventory Presentation  https://www.youtube.com/watch?v=fR6Uwx8Lqtk&t=717s
+#   0:34:03  H1  Closed session to discuss an attorney-client privileged communication.  https://www.youtube.com/watch?v=fR6Uwx8Lqtk&t=2043s
+# End of chapters
 
 --- 0:02:08 | https://www.youtube.com/watch?v=fR6Uwx8Lqtk&t=128s
 [0:02:08] well welcome all it is 5:00 so we will go ahead and get started with this uh

@@ -3,6 +3,12 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:01:58  Public comment: General public comment (6 speakers, first speaker)  https://www.youtube.com/watch?v=-a1kkRpChYQ&t=118s
+#   0:15:11  F1  Review of the Proposed FY2025 Budget Link to the proposed budget: Proposed FY 2025 Budget Book  https://www.youtube.com/watch?v=-a1kkRpChYQ&t=911s
+# End of chapters
 
 --- 0:00:18 | https://www.youtube.com/watch?v=-a1kkRpChYQ&t=18s
 [0:00:18] yourek C awesome oh who oh

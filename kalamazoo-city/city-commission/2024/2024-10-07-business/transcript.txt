@@ -3,6 +3,37 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:27:40  C  Adoption of formal agenda  https://www.youtube.com/watch?v=yfaPKVP7ghM&t=1660s
+#   0:28:52  Public comment: General public comment (9 speakers, first speaker)  https://www.youtube.com/watch?v=yfaPKVP7ghM&t=1732s
+#   0:56:26  G1  Approval of a one-year contract extension with Envirosuite for the lease of odor monitoring, weather monito...  https://www.youtube.com/watch?v=yfaPKVP7ghM&t=3386s
+#   0:56:26  G2  Approval of a supplemental and change order to the contract with SWT Excavating for the emergency replaceme...  https://www.youtube.com/watch?v=yfaPKVP7ghM&t=3386s
+#   0:56:26  G3  Approval of a professional service agreement with The Foster Group to finalize development of the 2025 wast...  https://www.youtube.com/watch?v=yfaPKVP7ghM&t=3386s
+#   0:56:26  G4  Approval of a contract with Trace Analytical Laboratories, Inc. for drinking water and wastewater analytica...  https://www.youtube.com/watch?v=yfaPKVP7ghM&t=3386s
+#   0:56:26  G5  Approval of a contract with Severance Electric for the purchase of traffic signal mast arms and poles in th...  https://www.youtube.com/watch?v=yfaPKVP7ghM&t=3386s
+#   0:56:26  G6  Approval of a supplemental and change order to the contract with Rathco Safety Supply Inc. for the rental o...  https://www.youtube.com/watch?v=yfaPKVP7ghM&t=3386s
+#   0:56:26  G7  Approval of the purchase of a John Deere backhoe from AIS Construction Equipment Corp. through the MiDeal C...  https://www.youtube.com/watch?v=yfaPKVP7ghM&t=3386s
+#   0:56:26  G8  Approval of a supplemental and change order to the contract with CD Arena, LLC for additional public sewer...  https://www.youtube.com/watch?v=yfaPKVP7ghM&t=3386s
+#   0:56:26  G10  Approval of a contract with Corby Energy Services through the Omnia Partners cooperative purchasing program...  https://www.youtube.com/watch?v=yfaPKVP7ghM&t=3386s
+#   0:56:26  G11  Approval of a professional services agreement with Intersect Studio for design, engineering, and constructi...  https://www.youtube.com/watch?v=yfaPKVP7ghM&t=3386s
+#   0:56:26  G12  Adoption of a RESOLUTION approving changes to the Social District hours of operation to be 10:00 a.m. - mid...  https://www.youtube.com/watch?v=yfaPKVP7ghM&t=3386s
+#   0:56:26  G13  Adoption of RESOLUTIONS approving changes in the street lighting contract with Consumers Energy for the Mic...  https://www.youtube.com/watch?v=yfaPKVP7ghM&t=3386s
+#   0:56:26  G14  Approval of a maintenance agreement with CD Arena, LLC for the maintenance of Arcadia Creek from Westnedge...  https://www.youtube.com/watch?v=yfaPKVP7ghM&t=3386s
+#   0:56:26  G15  Approval of a marketing agreement with Service Line Warranties of America to offer property owners the oppo...  https://www.youtube.com/watch?v=yfaPKVP7ghM&t=3386s
+#   1:00:11  H1  Adoption of an ORDINANCE to amend Chapter 36, Article X to add new section 36-290, Pedestrians in Work Zone...  https://www.youtube.com/watch?v=yfaPKVP7ghM&t=3611s
+#   1:03:14  Public comment: Agenda item H1 (pedestrians in work zones ordinance) (3 speakers, first speaker)  https://www.youtube.com/watch?v=yfaPKVP7ghM&t=3794s
+#   1:14:06  H2  Adoption of an ORDINANCE to amend Section 22-19, Impeding Pedestrian or Vehicular Passage.  https://www.youtube.com/watch?v=yfaPKVP7ghM&t=4446s
+#   1:16:36  Public comment: Agenda item H2 (impeding passage ordinance) (2 speakers, first speaker)  https://www.youtube.com/watch?v=yfaPKVP7ghM&t=4596s
+#   1:25:17  H3  First reading of an ordinance to amend Section 4A-6, Social Districts and Commons Area, to eliminate the su...  https://www.youtube.com/watch?v=yfaPKVP7ghM&t=5117s
+#   1:28:19  G9  Approval of a two-year contract with Galls, LLC for Public Safety uniforms in the amount of $263,869.60.  https://www.youtube.com/watch?v=yfaPKVP7ghM&t=5299s
+#   1:28:43  Public comment: Agenda item G9 (Public Safety uniforms contract) (4 speakers, first speaker)  https://www.youtube.com/watch?v=yfaPKVP7ghM&t=5323s
+#   1:35:36  G16  Approval of the 2024 Economic Development Strategy.  https://www.youtube.com/watch?v=yfaPKVP7ghM&t=5736s
+#   1:36:05  Public comment: Agenda item G16 (Economic Development Strategy) (1 speaker, first speaker)  https://www.youtube.com/watch?v=yfaPKVP7ghM&t=5765s
+#   1:44:55  I1  City Manager’s Report  https://www.youtube.com/watch?v=yfaPKVP7ghM&t=6295s
+#   1:46:48  Commissioner comments (6 members, first topic)  https://www.youtube.com/watch?v=yfaPKVP7ghM&t=6408s
+# End of chapters
 
 --- 0:00:00 | https://www.youtube.com/watch?v=yfaPKVP7ghM&t=0s
 [0:00:00] e

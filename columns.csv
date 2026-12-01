@@ -1,0 +1,151 @@
+file,column,meaning,filled_from,allowed_values
+(every meeting table),meeting_date,"Date of the meeting, YYYY-MM-DD.",meeting folder name,
+(every meeting table),government,Government that held the meeting.,set when processing,City of Kalamazoo
+(every meeting table),board,Board that met.,set when processing,City Commission
+(every meeting table),meeting,"Type of meeting, matching the folder name ending.",agenda,Business Meeting; Committee of the Whole; Special Business Meeting; Special Committee of the Whole; Budget Work Session; Business Meeting and Oath of Office Ceremony; Planning Retreat
+combined/all-*.csv,folder,Meeting folder the row came from (YYYY-MM-DD-type). Every other column is the same as in that meeting's own table.,tools/build_tables.py,
+agenda-items.csv,item,"Agenda item number as printed (for example G12, H2, B4a). 'Added' for an item added at the meeting with no number; a letter after the number (N1a) marks an action taken after a closed session.",agenda,
+agenda-items.csv,title,Full item title as printed on the agenda.,agenda,
+agenda-items.csv,section,"Agenda heading the item sits under. A note in brackets may follow, for example (moved to after public comments).",agenda,the list in tools/vocab.py SECTIONS
+agenda-items.csv,outcome,"What happened, in words (for example Approved, Adopted, Postponed to March 18, 2024, Removed from the agenda).",minutes; the video when no minutes were posted,
+agenda-items.csv,outcome_type,"The outcome put into one group, for counting.",tools/finish_tables.py from outcome,approved; adopted; denied; first reading; postponed; removed; withdrawn; no action; not recorded
+agenda-items.csv,vote,"Vote count: yes-no, then abstaining, then absent (the Commission has 7 members). Blank when there was no vote; 'voice vote' when no count was taken.",minutes; the video when no minutes were posted,"for example 7-0; 5-1, 1 absent; 5-0, 1 abstaining, 1 absent"
+agenda-items.csv,no_votes,Names of members who voted no or abstained.,minutes; video,
+agenda-items.csv,moved_by,Member who made the motion.,minutes; video,
+agenda-items.csv,seconded_by,Member who seconded the motion.,minutes; video,
+agenda-items.csv,resolution,"Resolution or ordinance number, when one was given.",minutes,
+agenda-items.csv,amounts (from the title),Dollar amounts found in the title by a script. A search aid only; check the title and packet.,tools/item_fields.py,
+agenda-items.csv,other_party (from the title),"Company or agency named in the title (after words like 'agreement with' or 'purchase from'), found by a script. A search aid only.",tools/item_fields.py,
+agenda-items.csv,minutes_document,Document number the minutes give this item (for example CC-2025-43 or 2025-43-01).,minutes,
+agenda-items.csv,topics (AI-assigned),"Topics the item is about, separated by '; '.",AI-assigned,topics in topics.csv
+agenda-items.csv,categories,"Categories of those topics, filled in automatically.",topics.csv,categories in topics.csv
+agenda-items.csv,other_notes,What the topic is when a topic is Other.,AI-written,
+agenda-items.csv,introduced_at,Video time (h:mm:ss) when the item is read or announced.,transcript,
+agenda-items.csv,introduced_link,YouTube link to that moment.,transcript,
+agenda-items.csv,vote_at,Video time of the first 'yes' in the roll call.,transcript,
+agenda-items.csv,vote_link,YouTube link to that moment.,transcript,
+agenda-items.csv,minutes_page,Page of the minutes where the item is recorded (the printed page number).,minutes,
+agenda-items.csv,packet_pages,"Pages of the agenda packet for this item, matching the 'Page X of Y' printed on the PDF.",packet,
+agenda-items.csv,related_items,"The same matter at other meetings (a postponed item and where it came back, a first reading and its adoption). Worked out by matching titles, so check them.",tools/link_items.py,
+agenda-items.csv,notes,"Anything unusual about the item, including staff record issues (see audit.csv).",AI-written,
+public-comment.csv,comment_period,"Which comment period: general public comment, or comment on one agenda item or public hearing.",agenda; minutes,for example General public comment; Public hearing F1 (...); Agenda item H6 (...)
+public-comment.csv,order,"Order the person spoke in, within the meeting, following the video.",video,
+public-comment.csv,speaker,"Name as the minutes spell it. With no minutes, the name from the video (see time_note). 'Unnamed speaker (...)' when no name was given; 'Anonymous speaker' only when the minutes say so.",minutes; video,
+public-comment.csv,residency,Whether the speaker lives in the city.,minutes; video,"City resident; Non-resident; not stated (other words only when the minutes use them, for example unhoused)"
+public-comment.csv,affiliation,"Group the speaker said they represent, when the minutes give one.",minutes,
+public-comment.csv,spoke_about (from minutes),What the minutes say the speaker spoke about.,minutes,"free text, or (no minutes posted) or (not in the action minutes)"
+public-comment.csv,topics_mentioned (AI-assigned),"Every topic the speaker mentioned, separated by '; ' (the same topics as public-comment-topics.csv).",AI-assigned,topics in topics.csv
+public-comment.csv,categories,"Categories of those topics, filled in automatically.",topics.csv,
+public-comment.csv,other_notes,What each Other topic is.,AI-written,
+public-comment.csv,video_time,Video time (h:mm:ss) when the speaker starts. Blank when the speaker is not on the video.,transcript,
+public-comment.csv,video_link,YouTube link to that moment.,transcript,
+public-comment.csv,time_note,"Notes on the time or the name: where a name came from when there are no minutes, names heard only in the captions (not confirmed), a speaker who starts inside another caption line.",AI-written,
+public-comment.csv,minutes_page,Page of the minutes that lists the speaker.,minutes,
+public-comment-topics.csv,comment_period,Same as in public-comment.csv.,agenda; minutes,
+public-comment-topics.csv,speaker_order,"The speaker's 'order' number in public-comment.csv, to join the two files.",public-comment.csv,
+public-comment-topics.csv,speaker,Same as in public-comment.csv.,minutes; video,
+public-comment-topics.csv,topic,One topic the speaker said something about. One row per topic per speaker; this is the file to count from.,AI-assigned,topics in topics.csv
+public-comment-topics.csv,categories,"Categories of the topic, filled in automatically.",topics.csv,
+public-comment-topics.csv,mentioned_at,Video time (h:mm:ss) of the sentence holding the quote. Blank when there is no video.,transcript,
+public-comment-topics.csv,video_link,YouTube link to that moment.,transcript,
+public-comment-topics.csv,quote (exact words from transcript),Short exact words from the transcript that show the topic was mentioned. Captions can contain errors.,transcript,
+public-comment-topics.csv,other_note,What the topic is when it is Other.,AI-written,
+commissioner-comments.csv,member,"Commissioner who spoke, as the minutes list them. With no minutes, the name the captions give; the note says so, and 'not confirmed' when the captions name no one.",minutes; captions,
+commissioner-comments.csv,topic,One topic the member raised. One row per topic.,AI-assigned,topics in topics.csv
+commissioner-comments.csv,categories,"Categories of the topic, filled in automatically.",topics.csv,
+commissioner-comments.csv,mentioned_at,Video time (h:mm:ss) of the sentence holding the quote. Blank for rows taken from the minutes when there is no video.,transcript,
+commissioner-comments.csv,video_link,YouTube link to that moment.,transcript,
+commissioner-comments.csv,quote (exact words from transcript),Short exact words from the transcript. Captions can contain errors.,transcript,
+commissioner-comments.csv,note,"What an Other topic is, where a name came from, or other details.",AI-written,
+attendance.csv,member,Commissioner holding a seat at this meeting.,rosters/commission-seats.csv,
+attendance.csv,title,Their title at this meeting.,rosters/commission-seats.csv,Mayor; Vice Mayor; Commissioner
+attendance.csv,status,Whether they were there.,minutes roll call; video,present; absent; arrived late; left early; left and returned
+attendance.csv,source,Where the status came from.,,minutes; video
+attendance.csv,note,"Details, for example the time someone arrived.",AI-written,
+votes.csv,item,"Agenda item number, matching agenda-items.csv.",agenda,
+votes.csv,member,Commissioner.,rosters/commission-seats.csv,
+votes.csv,title,Their title at this meeting.,rosters/commission-seats.csv,
+votes.csv,vote,"How the member voted. 'absent' means not there for that vote (absent, not yet arrived, or already left).","worked out by tools/build_votes.py from the vote count, no_votes and attendance",yes; no; abstain; absent
+votes.csv,source,Where the vote came from.,,minutes; video
+votes.csv,note,"Details, for example a voice vote or a setting from rosters/vote-overrides/.",AI-written,
+appointments.csv,item,Agenda item number.,agenda,
+appointments.csv,person,"Person appointed, as the title spells the name.",agenda item title,
+appointments.csv,action,Kind of appointment.,agenda item title,appointment; reappointment; recommendation for reappointment; term extension; nomination
+appointments.csv,body,"Board, commission or committee.",agenda item title,
+appointments.csv,role,"Role or seat, when the title gives one.",agenda item title,
+appointments.csv,term,"Term, when the title gives one.",agenda item title,
+appointments.csv,status,What happened to the item.,agenda-items.csv outcome,approved; withdrawn; removed from the agenda
+appointments.csv,note,Details.,AI-written,
+packet/index.csv,agenda_item,Agenda item the attachment belongs to ('Agenda' for the agenda pages at the front).,packet bookmarks,
+packet/index.csv,item_title,Full item title.,agenda,
+packet/index.csv,attachment_no,Attachment number within the item.,packet bookmarks,
+packet/index.csv,attachment_title,"Attachment name (for example Agenda Report, Resolution).",packet bookmarks,
+packet/index.csv,text_file,Text file in the packet folder that holds the attachment. Each page is marked '--- packet page N ---'.,tools/split_packet.py,
+packet/index.csv,table_file,"Spreadsheet file, when the attachment holds a table.",tools/split_packet.py,
+packet/index.csv,packet_pages,"Packet pages of the attachment, matching the 'Page X of Y' printed on the PDF.",packet,
+packet/index.csv,scanned_pages,Pages that were scanned images; their text was read by software (see the page notes).,tools/split_packet.py,
+packet/index.csv,image_only_pages,"Pages with no readable text (maps, pictures); typed in by hand where possible and listed in corrections.txt.",tools/split_packet.py,
+meeting-list.csv,date,"Meeting date, YYYY-MM-DD.",CivicClerk,
+meeting-list.csv,government,Government.,,City of Kalamazoo
+meeting-list.csv,board,Board.,,City Commission
+meeting-list.csv,meeting,Type of meeting.,CivicClerk; agenda,
+meeting-list.csv,folder,Meeting folder name. Blank for meetings not processed yet or cancelled.,,
+meeting-list.csv,agenda_file_id,CivicClerk file ID of the agenda.,CivicClerk,
+meeting-list.csv,packet_file_id,CivicClerk file ID of the agenda packet.,CivicClerk,
+meeting-list.csv,minutes_file_id,CivicClerk file ID of the minutes. Blank when none are posted.,CivicClerk,
+meeting-list.csv,video_id,YouTube video ID (add it to https://www.youtube.com/watch?v=).,YouTube,
+meeting-list.csv,civicclerk_event,CivicClerk event number.,CivicClerk,
+meeting-list.csv,agenda_published,Date CivicClerk shows the agenda as published. A replaced file shows its replacement date.,civicclerk-files.csv,
+meeting-list.csv,packet_published,Date CivicClerk shows the packet as published.,civicclerk-files.csv,
+meeting-list.csv,minutes_published,Date CivicClerk shows the minutes as published.,civicclerk-files.csv,
+meeting-list.csv,minutes_status,What kind of minutes exist.,minutes.txt header,official; DRAFT; unsigned; action minutes; packet copy only; not posted
+meeting-list.csv,minutes_approved_on,Date a later meeting approved the minutes.,later agendas and minutes,a date; not approved; not yet
+meeting-list.csv,captions,Whether the video has YouTube captions.,YouTube,yes; no; no video
+meeting-list.csv,called_to_order,"Start time, per the minutes.",minutes,
+meeting-list.csv,adjourned,"End time, per the minutes.",minutes,
+meeting-list.csv,notes,Anything unusual about the meeting.,AI-written,
+audit.csv,meeting_date,Date of the meeting the problem belongs to.,,
+audit.csv,meeting,Type of meeting.,,
+audit.csv,folder,Meeting folder name.,,
+audit.csv,item,"Agenda item, or blank when the problem is about the whole meeting.",,
+audit.csv,status,'confirmed' when the records prove the problem; 'possible' when it only looks wrong.,,confirmed; possible
+audit.csv,category,Kind of problem.,,the list in tools/vocab.py AUDIT_CATEGORIES
+audit.csv,issue,"What is wrong, and for 'possible' rows why it is only possible.",AI-written from the records,
+audit.csv,evidence,Where it was checked.,AI-written,
+audit.csv,checked_on,Date it was last checked.,,
+civicclerk-files.csv,file_id,CivicClerk file ID.,CivicClerk,
+civicclerk-files.csv,civicclerk_event,CivicClerk event number.,CivicClerk,
+civicclerk-files.csv,folder,Meeting folder the file belongs to.,,
+civicclerk-files.csv,file,Kind of file.,CivicClerk,agenda; agenda packet; minutes
+civicclerk-files.csv,published_on,Date CivicClerk shows the file as published.,CivicClerk,
+civicclerk-files.csv,checked_on,Date this was checked.,,
+topics.csv,category,Broader group the topic belongs to. A topic in two categories has two rows.,,
+topics.csv,topic,Topic name used in every tagging column.,,
+topics.csv,definition,What the topic covers.,,
+topics.csv,examples,Examples of things tagged with the topic.,,
+rosters/commission-seats.csv,member,Commissioner.,minutes,
+rosters/commission-seats.csv,title,Title held.,minutes,Mayor; Vice Mayor; Commissioner
+rosters/commission-seats.csv,from_meeting,First meeting folder in this seat and title.,,
+rosters/commission-seats.csv,to_meeting,Last meeting folder in this seat and title; blank if still serving.,,
+rosters/commission-seats.csv,note,Details.,,
+rosters/kalamazoo-city-commission.csv,type,Kind of person.,,member; staff; guest; place
+rosters/kalamazoo-city-commission.csv,official_name,Name as the minutes spell it.,minutes,
+rosters/kalamazoo-city-commission.csv,title,Title or role.,minutes,
+rosters/kalamazoo-city-commission.csv,first_seen,First meeting date in this archive where the person appears in this role.,,
+rosters/kalamazoo-city-commission.csv,last_seen,Last meeting date in this archive where the person appears in this role.,,
+rosters/kalamazoo-city-commission.csv,fix_only_after,"Titles that must come right before a misspelling for the transcript cleaner to fix it, separated by |.",,
+rosters/kalamazoo-city-commission.csv,wrong_spellings,"Caption misspellings that get fixed, separated by |.",,
+rosters/kalamazoo-city-commission.csv,verified_from,Record used to check the spelling.,,
+rosters/kalamazoo-city-commission.csv,notes,Details.,,
+rosters/name-variants.csv,name_group,"Group of spellings that are probably the same person. A search aid, not a merge.",,
+rosters/name-variants.csv,spelling,"One spelling, exactly as a record gives it.",minutes; captions,
+rosters/name-variants.csv,kind,Where the spelling comes from.,,public speaker; captions only; staff; minutes (invocation)
+rosters/name-variants.csv,rows,How many table rows use this spelling.,,
+rosters/name-variants.csv,first_date,First meeting date with this spelling.,,
+rosters/name-variants.csv,last_date,Last meeting date with this spelling.,,
+rosters/name-variants.csv,note,"How sure the match is, and anything a person confirmed.",,
+rosters/name-pairs-checked.csv,name_a,One name.,,
+rosters/name-pairs-checked.csv,name_b,A similar-looking name.,,
+rosters/name-pairs-checked.csv,decision,Result of the check.,,different
+rosters/name-pairs-checked.csv,checked_on,Date checked.,,
+rosters/name-pairs-checked.csv,note,Why.,,

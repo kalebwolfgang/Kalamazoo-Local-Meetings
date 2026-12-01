@@ -3,6 +3,14 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:02:37  Public comment: General public comment (5 speakers, first speaker)  https://www.youtube.com/watch?v=L8Yx9UEdT0M&t=157s
+#   0:13:10  E1  Imagine Kalamazoo 2035 Update  https://www.youtube.com/watch?v=L8Yx9UEdT0M&t=790s
+#   0:49:03  E2  Presentation on Moratoriums  https://www.youtube.com/watch?v=L8Yx9UEdT0M&t=2943s
+#   1:13:06  Commissioner comments (3 members, first topic)  https://www.youtube.com/watch?v=L8Yx9UEdT0M&t=4386s
+# End of chapters
 
 --- 0:00:11 | https://www.youtube.com/watch?v=L8Yx9UEdT0M&t=11s
 [0:00:11] I think it's five o'clock.

@@ -3,6 +3,37 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:04:07  B3a  Civic Leadership Award (Bike Friendly Kalamazoo)  https://www.youtube.com/watch?v=0cJEC-IYZ2M&t=247s
+#   0:07:25  B3b  Tribute to Qianna Decker (State Representative Julie Rogers)  https://www.youtube.com/watch?v=0cJEC-IYZ2M&t=445s
+#   0:12:57  C  Adoption of formal agenda  https://www.youtube.com/watch?v=0cJEC-IYZ2M&t=777s
+#   0:14:05  D  Communications: Community Service Team presentation  https://www.youtube.com/watch?v=0cJEC-IYZ2M&t=845s
+#   0:33:37  Public comment: General public comment (13 speakers, first speaker)  https://www.youtube.com/watch?v=0cJEC-IYZ2M&t=2017s
+#   1:22:15  F1  Public Hearing to receive comments on the Fiscal Year 2026 Proposed Budget for the City of Kalamazoo. (No A...  https://www.youtube.com/watch?v=0cJEC-IYZ2M&t=4935s
+#   1:46:01  Public comment: Public hearing F1 (FY 2026 Proposed Budget) (4 speakers, first speaker)  https://www.youtube.com/watch?v=0cJEC-IYZ2M&t=6361s
+#   1:57:06  F2  Public Hearing to receive comments on a RESOLUTION approving the project plan for the Friendship Village of...  https://www.youtube.com/watch?v=0cJEC-IYZ2M&t=7026s
+#   2:01:40  G1  Approval of a one-year contract extension with Mercer for Healthcare Management services in the amount of $...  https://www.youtube.com/watch?v=0cJEC-IYZ2M&t=7300s
+#   2:01:53  G2  Approval of a contract extension with Trace Analytical Laboratories, Incorporated for analytical services i...  https://www.youtube.com/watch?v=0cJEC-IYZ2M&t=7313s
+#   2:02:07  G3  Approval of a contract extension with Kent Communications for Utility Billing Printing and Mailing Services...  https://www.youtube.com/watch?v=0cJEC-IYZ2M&t=7327s
+#   2:02:19  G4  Approval of a contract supplemental/change order with Tetra Tech, Inc. for the Central Water Treatment Plan...  https://www.youtube.com/watch?v=0cJEC-IYZ2M&t=7339s
+#   2:02:34  G5  Approval of a contract, and a budget amendment, with Gordon Water Systems for the purchase of 350 mechanica...  https://www.youtube.com/watch?v=0cJEC-IYZ2M&t=7354s
+#   2:02:56  G6  Adoption of a RESOLUTION recommending approval of a Micro Brewer License for Sit and Stay Winery & Brewery...  https://www.youtube.com/watch?v=0cJEC-IYZ2M&t=7376s
+#   2:03:12  G7  Adoption of a RESOLUTION approving five new Neighborhood Enterprise Zone (NEZ) Homestead Applications in th...  https://www.youtube.com/watch?v=0cJEC-IYZ2M&t=7392s
+#   2:03:21  G8  Adoption of a RESOLUTION approving a 50-year 4% PILOT for Kalrecovery I Limited Dividend Housing Associatio...  https://www.youtube.com/watch?v=0cJEC-IYZ2M&t=7401s
+#   2:03:46  G10  Approval of the use of $68,161 from a sale of park property in 2006 for park improvements, as recommended b...  https://www.youtube.com/watch?v=0cJEC-IYZ2M&t=7426s
+#   2:04:12  G11  Approval of a time extension for the Local Initiatives Support Corporation's 2023 Rental Rehabilitation Pro...  https://www.youtube.com/watch?v=0cJEC-IYZ2M&t=7452s
+#   2:04:30  G12  Approval of a request from New Year's Fest of Kalamazoo to publicly display fireworks from the Epic Center...  https://www.youtube.com/watch?v=0cJEC-IYZ2M&t=7470s
+#   2:04:46  G13  Approval of the appointment of Kyle Ackerson to the Community Development Act Advisory Committee as an at-l...  https://www.youtube.com/watch?v=0cJEC-IYZ2M&t=7486s
+#   2:05:58  H1  Approval of a contract extension with Solenis LLC for biosolids dewatering polymer in the amount of $1,345...  https://www.youtube.com/watch?v=0cJEC-IYZ2M&t=7558s
+#   2:07:21  H2  Adoption of a RESOLUTION detailing the rates charged for wastewater as authorized by Chapter 28 of the Kala...  https://www.youtube.com/watch?v=0cJEC-IYZ2M&t=7641s
+#   2:23:51  H3  Adoption of an ORDINANCE to amend certain sections of Chapter 38 of the Kalamazoo City Code to change the r...  https://www.youtube.com/watch?v=0cJEC-IYZ2M&t=8631s
+#   2:25:22  I1  City Manager’s Report  https://www.youtube.com/watch?v=0cJEC-IYZ2M&t=8722s
+#   2:29:01  L1  Discussion regarding the establishment of a special purpose committee to review, update, and recommend modi...  https://www.youtube.com/watch?v=0cJEC-IYZ2M&t=8941s
+#   2:42:33  Added  Discussion of homelessness response coordination, including the establishment of a committee to review and...  https://www.youtube.com/watch?v=0cJEC-IYZ2M&t=9753s
+#   2:56:48  Commissioner comments (5 members, first topic)  https://www.youtube.com/watch?v=0cJEC-IYZ2M&t=10608s
+# End of chapters
 
 --- 0:02:34 | https://www.youtube.com/watch?v=0cJEC-IYZ2M&t=154s
 [0:02:34] These December days grow dramatically short. People across cultures and across time prepare to celebrate the power of light. [0:02:41] While we are grateful for the return of the light of the sun, we are even more grateful for those spiritual lights that you ever bestow on those who seek them. [0:02:49] The light of wisdom, the light of peace, the light of unity. Just as the sun will soon give warmth to the frozen earth, we ask that your light would warm our hearts, especially in this season when we see so many in need.

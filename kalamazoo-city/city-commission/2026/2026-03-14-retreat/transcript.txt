@@ -3,6 +3,13 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:03:32  Public comment: General public comment (5 speakers, first speaker)  https://www.youtube.com/watch?v=IkkKEVJrGj4&t=212s
+#   0:17:00  F1  Discussion of City Commission priorities for 2026-2027  https://www.youtube.com/watch?v=IkkKEVJrGj4&t=1020s
+#   5:30:44  Commissioner comments (2 members, first topic)  https://www.youtube.com/watch?v=IkkKEVJrGj4&t=19844s
+# End of chapters
 
 --- 0:00:27 | https://www.youtube.com/watch?v=IkkKEVJrGj4&t=27s
 [0:00:27] Hello everyone. Can people hear me through this microphone? Okay. Seems to be working way back. Okay.

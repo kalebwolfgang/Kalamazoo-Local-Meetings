@@ -3,6 +3,37 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:06:42  B4a  Proclamation: 2026 National Day of Summer Learning, July 16, 2026  https://www.youtube.com/watch?v=_SmXU52PJ5w&t=402s
+#   0:10:57  C  Adoption of formal agenda  https://www.youtube.com/watch?v=_SmXU52PJ5w&t=657s
+#   0:11:46  Public comment: General public comment (30 speakers, first speaker)  https://www.youtube.com/watch?v=_SmXU52PJ5w&t=706s
+#   1:49:22  G1  Approval of a six-month contract extension with Top Notch Tree Care LLC for 2026 tree removal in the amount...  https://www.youtube.com/watch?v=_SmXU52PJ5w&t=6562s
+#   1:50:19  G2  Approval of a contract with P.K. Contracting LLC for the 2026 handwork pavement marking project in the amou...  https://www.youtube.com/watch?v=_SmXU52PJ5w&t=6619s
+#   1:50:35  G3  Approval of a professional service agreement with Hubbell, Roth & Clark Inc. for construction engineering f...  https://www.youtube.com/watch?v=_SmXU52PJ5w&t=6635s
+#   1:50:48  G4  Approval of a sole source purchase with Quality Air Service, LLC for the critical spaces control platform u...  https://www.youtube.com/watch?v=_SmXU52PJ5w&t=6648s
+#   1:51:05  G5  Approval of an 18-month contract extension with Treeworks for hazardous tree removal in the amount of $199...  https://www.youtube.com/watch?v=_SmXU52PJ5w&t=6665s
+#   1:51:12  G6  Approval of the purchase of a John Deere 544P Wheel Loader from AIS Construction Equipment through the MIDe...  https://www.youtube.com/watch?v=_SmXU52PJ5w&t=6672s
+#   1:51:20  G7  Approval of an 18-month contract extension with Kendall Electric, Inc for inventory and non-inventory elect...  https://www.youtube.com/watch?v=_SmXU52PJ5w&t=6680s
+#   1:51:33  G8  Approval of a RESOLUTION of Tentative Award for the FY 2026 Non-Copper Service Line Replacements.  https://www.youtube.com/watch?v=_SmXU52PJ5w&t=6693s
+#   1:51:43  G9  Adoption of a RESOLUTION approving the Amended (2016) Michigan Mutual Aid Box Alarm System Association Agre...  https://www.youtube.com/watch?v=_SmXU52PJ5w&t=6703s
+#   1:51:50  G10  Adoption of a RESOLUTION approving a new Neighborhood Enterprise Zone Certificate application for a new bui...  https://www.youtube.com/watch?v=_SmXU52PJ5w&t=6710s
+#   1:52:03  G11  Acceptance of the donation of a Mobile Command Trailer from the U.S. Department of Energy / Office of Radio...  https://www.youtube.com/watch?v=_SmXU52PJ5w&t=6723s
+#   1:52:08  G12  Approval of an agreement with the City of Galesburg to install radio readers in Fleetwood Plat for sewer bi...  https://www.youtube.com/watch?v=_SmXU52PJ5w&t=6728s
+#   1:52:15  G13  Approval of an Economic Development Corporation Economic Initiative Fund Loan to Auld Ned's Hospitality, LL...  https://www.youtube.com/watch?v=_SmXU52PJ5w&t=6735s
+#   1:52:27  G14  Authorization for the City Attorney to settle a sewer backup claim with AZO Services Management LLC in the...  https://www.youtube.com/watch?v=_SmXU52PJ5w&t=6747s
+#   1:52:41  G15  Authorization for the City Attorney to settle a water release claim for Costco Wholesale at 5100 Century Av...  https://www.youtube.com/watch?v=_SmXU52PJ5w&t=6761s
+#   1:52:53  G16  Acceptance of a grant from the Irving S. Gilmore Foundation in the amount of $80,000 and a donation from th...  https://www.youtube.com/watch?v=_SmXU52PJ5w&t=6773s
+#   1:53:07  G17  Approval of a Housing Development Fund grant agreement with Community Homeworks for single-family, owner-oc...  https://www.youtube.com/watch?v=_SmXU52PJ5w&t=6787s
+#   1:53:12  G19  Approval of the minutes from the City Commission meetings on June 1 and June 15, 2026.  https://www.youtube.com/watch?v=_SmXU52PJ5w&t=6792s
+#   1:54:23  H1  Approval of a contract with Fer-Pal Construction USA, LLC for the 2026 pipe lining project in the amount of...  https://www.youtube.com/watch?v=_SmXU52PJ5w&t=6863s
+#   1:55:53  H2  Adoption of an ORDINANCE authorizing Water Supply System Revenue Bonds, Series 2026B in an amount not to ex...  https://www.youtube.com/watch?v=_SmXU52PJ5w&t=6953s
+#   1:57:50  G18  Approval of updated Retirement System Endowment Investment Allocations, adding the Loomis Sayles Active Cor...  https://www.youtube.com/watch?v=_SmXU52PJ5w&t=7070s
+#   2:03:26  Public comment: Agenda item G18 (retirement endowment allocation) (1 speaker, first speaker)  https://www.youtube.com/watch?v=_SmXU52PJ5w&t=7406s
+#   2:14:50  I1  City Manager’s Report  https://www.youtube.com/watch?v=_SmXU52PJ5w&t=8090s
+#   2:23:48  Commissioner comments (6 members, first topic)  https://www.youtube.com/watch?v=_SmXU52PJ5w&t=8628s
+# End of chapters
 
 --- 0:03:08 | https://www.youtube.com/watch?v=_SmXU52PJ5w&t=188s
 [0:03:08] Are we ready? Colleagues all set.

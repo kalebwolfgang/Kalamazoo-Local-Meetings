@@ -3,6 +3,12 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:11:06  Public comment: General public comment (18 speakers, first speaker)  https://www.youtube.com/watch?v=-dftdZgvgy0&t=666s
+#   0:47:42  F1  Review of Community Feedback on the City Manager Candidates  https://www.youtube.com/watch?v=-dftdZgvgy0&t=2862s
+# End of chapters
 
 --- 0:06:28 | https://www.youtube.com/watch?v=-dftdZgvgy0&t=388s
 [0:06:28] So, I will officially call to order this uh city city of Kazoo committee of the whole meeting for Monday, November 20th, 2025. [0:06:34] First order of business. Roll call. Clerk Borling.

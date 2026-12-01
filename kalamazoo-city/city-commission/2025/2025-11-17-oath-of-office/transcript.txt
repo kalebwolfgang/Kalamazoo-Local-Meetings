@@ -3,6 +3,17 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:05:27  B1  Approval of the minutes from the City Commission meetings on October 6, October 15, October 20, and October...  https://www.youtube.com/watch?v=YwIuYEeYNdM&t=327s
+#   0:05:49  C1  Remarks by City Commissioners  https://www.youtube.com/watch?v=YwIuYEeYNdM&t=349s
+#   0:34:37  C2  Recognition of City Manager Jim Ritsema  https://www.youtube.com/watch?v=YwIuYEeYNdM&t=2077s
+#   0:52:50  D1  Report from the Board of Canvassers for the Municipal Election held on Tuesday, November 4, 2025.  https://www.youtube.com/watch?v=YwIuYEeYNdM&t=3170s
+#   0:54:07  E  Adjournment sine die and Oath of Office  https://www.youtube.com/watch?v=YwIuYEeYNdM&t=3247s
+#   1:11:04  Public comment: General public comment (3 speakers, first speaker)  https://www.youtube.com/watch?v=YwIuYEeYNdM&t=4264s
+#   1:16:14  Commissioner comments (1 member, first topic)  https://www.youtube.com/watch?v=YwIuYEeYNdM&t=4574s
+# End of chapters
 
 --- 0:04:11 | https://www.youtube.com/watch?v=YwIuYEeYNdM&t=251s
 [0:04:11] Okay, are we all set team? It looks like it. [0:04:16] Nice to see uh so many happy people here in the chambers this evening. [0:04:21] certainly is a special meeting and uh I'm so happy to have everybody here with us uh as we go through this uh formal uh change which happens every couple years.

@@ -3,6 +3,11 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:01:34  F1  Kalamazoo Water Reclamation Plant Sustainable Biosolids Alternative  https://www.youtube.com/watch?v=PRH3tkXh23Q&t=94s
+# End of chapters
 
 --- 0:00:09 | https://www.youtube.com/watch?v=PRH3tkXh23Q&t=9s
 [0:00:09] well it is after 5: my good friends so got a couple Open Spaces I

@@ -3,6 +3,12 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:16:54  F2  Social Equity Cannabis Chamber First Year-End Report  https://www.youtube.com/watch?v=ECzThP25dTc&t=1014s
+#   0:50:42  Commissioner comments (1 member, first topic)  https://www.youtube.com/watch?v=ECzThP25dTc&t=3042s
+# End of chapters
 
 --- 0:00:00 | https://www.youtube.com/watch?v=ECzThP25dTc&t=0s
 [0:00:00] or whatever you'd like again. Okay. Do we have this money or is I mean with all the cuts that are coming, does do we got the money in hand or what? Okay. So, the funding situation, excellent question. [0:00:09] I knew it was going to be the first one. [0:00:13] Um, we have the county has a formal signed obligated contract. So, that means that these funds were obligated to the county. [0:00:21] They've signed it. They've accepted those funds. We have a contract proving that um those funds are owed to us. However, the system is a reimbursement system. [0:00:28] So, the funds have to be spent and then they're reimbursed by the EPA, which means they're being directly impacted by funding freezes right now. [0:00:36] Um, and we're working with the EPA, with staff, um, to sort of get those that ball rolling as quickly as possible. [0:00:43] Yep. And we've had a bit of a stop start with the the funding being turned off a bit, like a tap on and off and on and off and on and off.

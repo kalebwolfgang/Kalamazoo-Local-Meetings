@@ -3,6 +3,12 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:02:05  F1  Presentation by Discover Kalamazoo  https://www.youtube.com/watch?v=bCVLnjg2L6A&t=125s
+#   0:33:03  F2  City Attorney's Office presentation on two proposed ordinances scheduled for first reading at the 7:00 Busi...  https://www.youtube.com/watch?v=bCVLnjg2L6A&t=1983s
+# End of chapters
 
 --- 0:00:02 | https://www.youtube.com/watch?v=bCVLnjg2L6A&t=2s
 [0:00:02] squish your deck or good

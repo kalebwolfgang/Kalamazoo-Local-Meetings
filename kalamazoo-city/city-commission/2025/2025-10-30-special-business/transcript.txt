@@ -3,6 +3,14 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:04:03  A  Motion to excuse the absence of Commissioner Hoffman  https://www.youtube.com/watch?v=aZ9Egg3MR2k&t=243s
+#   0:04:51  Public comment: General public comment (3 speakers, first speaker)  https://www.youtube.com/watch?v=aZ9Egg3MR2k&t=291s
+#   0:10:53  Added  Approval of a request from Western Michigan University to amend its July 25th application to publicly displ...  https://www.youtube.com/watch?v=aZ9Egg3MR2k&t=653s
+#   0:12:54  D1  Approval of an employment agreement with Malcolm Hankins for the position of City Manager.  https://www.youtube.com/watch?v=aZ9Egg3MR2k&t=774s
+# End of chapters
 
 --- 0:02:33 | https://www.youtube.com/watch?v=aZ9Egg3MR2k&t=153s
 [0:02:33] question. That's it.

@@ -3,6 +3,30 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:08:27  C  Adoption of formal agenda  https://www.youtube.com/watch?v=X3phlfFERpQ&t=507s
+#   0:10:49  Public comment: General public comment (46 speakers, first speaker)  https://www.youtube.com/watch?v=X3phlfFERpQ&t=649s
+#   2:58:46  G1  Approval of a one-year sole-source contract with Envirosuite for the City's odor monitoring and incident in...  https://www.youtube.com/watch?v=X3phlfFERpQ&t=10726s
+#   2:58:54  G2  Approval of a cooperative purchase from The Safety Company LLC dba MTech for an aerial bucket truck in the...  https://www.youtube.com/watch?v=X3phlfFERpQ&t=10734s
+#   2:59:08  G3  Approval of a memorandum of agreement with Kalamazoo Public Schools for the Kalamazoo Department of Public...  https://www.youtube.com/watch?v=X3phlfFERpQ&t=10748s
+#   2:59:23  G4  Approval of the purchase of Public Safety radios, accessories, and software from Motorola through the MIDea...  https://www.youtube.com/watch?v=X3phlfFERpQ&t=10763s
+#   2:59:47  G5  Approval of a request from Kalamazoo Christian Schools to publicly display fireworks at Mayor's Riverfront...  https://www.youtube.com/watch?v=X3phlfFERpQ&t=10787s
+#   3:00:45  H1  Acceptance of Radio Readiness Funds from the Kalamazoo Consolidated Dispatch Authority in the amount of $1...  https://www.youtube.com/watch?v=X3phlfFERpQ&t=10845s
+#   3:02:25  H2  Approval of a contract with L.D. Docsa Associates, Inc. for filter media replacement at the Central Treatme...  https://www.youtube.com/watch?v=X3phlfFERpQ&t=10945s
+#   3:03:45  H3  Adoption of an ORDINANCE authorizing the issuance of Water Supply System Revenue Bonds, Series 2026 in an a...  https://www.youtube.com/watch?v=X3phlfFERpQ&t=11025s
+#   3:05:30  H4  Adoption of a RESOLUTION authorizing the issuance of General Obligation Limited Tax Bonds in an amount not...  https://www.youtube.com/watch?v=X3phlfFERpQ&t=11130s
+#   3:07:22  H5  Adoption of a RESOLUTION approving Contract No. 26-5303, an amendment to a subrecipient agreement with the...  https://www.youtube.com/watch?v=X3phlfFERpQ&t=11242s
+#   3:11:33  H6  Adoption of a RESOLUTION establishing a moratorium on the acceptance and/or processing of applications for...  https://www.youtube.com/watch?v=X3phlfFERpQ&t=11493s
+#   3:23:02  Public comment: Agenda item H6 (data center moratorium) (14 speakers, first speaker)  https://www.youtube.com/watch?v=X3phlfFERpQ&t=12182s
+#   4:20:25  I1  City Manager’s Report  https://www.youtube.com/watch?v=X3phlfFERpQ&t=15625s
+#   4:20:47  K1  Adoption of an amended Marihuana Social Equity Policy, being City Commission Policy 30.9.  https://www.youtube.com/watch?v=X3phlfFERpQ&t=15647s
+#   4:24:42  K2  Discussion of Call-In Public Comments  https://www.youtube.com/watch?v=X3phlfFERpQ&t=15882s
+#   4:48:51  Added  Motion directing the City Manager and City Attorney to establish a policy requiring City Commission approva...  https://www.youtube.com/watch?v=X3phlfFERpQ&t=17331s
+#   4:56:15  Public comment: Agenda item Added (prior approval for license plate reader contracts) (5 speakers, first speaker)  https://www.youtube.com/watch?v=X3phlfFERpQ&t=17775s
+#   5:09:38  Commissioner comments (5 members, first topic)  https://www.youtube.com/watch?v=X3phlfFERpQ&t=18578s
+# End of chapters
 
 --- 0:02:38 | https://www.youtube.com/watch?v=X3phlfFERpQ&t=158s
 [0:02:38] All right. Well, welcome everybody. It is seven o'clock. [0:02:41] I see commissioners are all set for appropriate hydration this evening. Glad to see that.

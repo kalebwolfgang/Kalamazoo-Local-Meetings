@@ -3,6 +3,11 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:00:00  Commissioner comments (2 members, first topic)  https://www.youtube.com/watch?v=OCXNFwDdm4E&t=0s
+# End of chapters
 
 --- 0:00:00 | https://www.youtube.com/watch?v=OCXNFwDdm4E&t=0s
 [0:00:00] She witnessed a a response they made on Sunday morning to the speedway on Westnage uh a medical emergency that someone was having and just was impressed with the timeliness of the response and them being able to handle the event. [0:00:16] So, just wanted to give that shout out on behalf of Commissioner Decker. Thank you, uh manager. Uh along the same lines, uh I I want to provide some recognition this evening also for people on our public safety team. [0:00:31] And uh I'm sure all of us are aware of a horrible event that happened uh during the day. [0:00:38] I think was on Friday, March 28th, right over at our uh administration building for Kazoo Public Schools right there. [0:00:45] uh you know in the middle of town and my offices are just in essence the goalie from uh where that event occurred and some of my team were there I was also we we heard the gunshots and very very unfortunately there was a officer involved shooting didn't didn't happen to be a Kazoo department public safety officer it was a township officer the officer was hot.

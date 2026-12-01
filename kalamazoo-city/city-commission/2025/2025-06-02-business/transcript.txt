@@ -3,6 +3,30 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:09:20  B4a  Gun Violence Awareness Day  https://www.youtube.com/watch?v=19p6pO-DeUc&t=560s
+#   0:18:26  C  Adoption of formal agenda  https://www.youtube.com/watch?v=19p6pO-DeUc&t=1106s
+#   0:18:40  D  Communications: Presentation on the Kalamazoo Indoor Sports Facility  https://www.youtube.com/watch?v=19p6pO-DeUc&t=1120s
+#   0:37:30  Public comment: General public comment (11 speakers, first speaker)  https://www.youtube.com/watch?v=19p6pO-DeUc&t=2250s
+#   1:14:19  F1  Public hearing to receive comments on an ORDINANCE to rezone all properties on Roskam and Millard Courts, a...  https://www.youtube.com/watch?v=19p6pO-DeUc&t=4459s
+#   1:17:53  F2  Public hearing to receive comments on an ORDINANCE to rezone 802, 814, 822 & 824 South Burdick Street and 1...  https://www.youtube.com/watch?v=19p6pO-DeUc&t=4673s
+#   1:31:38  Public comment: Public hearing F2 (Burdick and Vine rezoning) (1 speaker, first speaker)  https://www.youtube.com/watch?v=19p6pO-DeUc&t=5498s
+#   1:45:52  G1  Approval of a contract extension with K & B Asphalt for crack seal of city streets in the amount of $129,68...  https://www.youtube.com/watch?v=19p6pO-DeUc&t=6352s
+#   1:46:09  G2  Approval of a contract with UNIQUE Paving Materials Corp. for asphalt patching materials in the amount of $...  https://www.youtube.com/watch?v=19p6pO-DeUc&t=6369s
+#   1:46:17  G3  Approval of a 36-month contract extension with Constellation New Energy - Gas Division, LLC for natural gas...  https://www.youtube.com/watch?v=19p6pO-DeUc&t=6377s
+#   1:46:32  G4  Approval of a contract with Hoffman Bros., Inc for the replacement of water main on Porter Street from Kala...  https://www.youtube.com/watch?v=19p6pO-DeUc&t=6392s
+#   1:46:50  G5  Adoption of a RESOLUTION approving an Act 381 Brownfield Plan for the Redevelopment Project at 234 and 238...  https://www.youtube.com/watch?v=19p6pO-DeUc&t=6410s
+#   1:46:58  G6  Approval of updated bylaws for the Community Development Act Advisory Committee to align with the new Conso...  https://www.youtube.com/watch?v=19p6pO-DeUc&t=6418s
+#   1:47:06  G7  Approval of updates to the U.S. Department of Housing and Urban Development (HUD) Citizen Participation Pla...  https://www.youtube.com/watch?v=19p6pO-DeUc&t=6426s
+#   1:47:14  G8  Approval of a temporary grading and public utility easement with Kalamazoo Valley Community College for san...  https://www.youtube.com/watch?v=19p6pO-DeUc&t=6434s
+#   1:47:30  G9  Approval of a purchase agreement with Jaya Krishnan for the purchase of 510 Lawrence Street in the amount o...  https://www.youtube.com/watch?v=19p6pO-DeUc&t=6450s
+#   1:48:49  H1  Approval of a sole source purchase with Madden Fabrication for a Portland Loo restroom in the amount of $19...  https://www.youtube.com/watch?v=19p6pO-DeUc&t=6529s
+#   2:16:37  I1  City Manager's Report  https://www.youtube.com/watch?v=19p6pO-DeUc&t=8197s
+#   2:18:47  J1  Discussion of proposals from executive search firms for the City Manager search process.  https://www.youtube.com/watch?v=19p6pO-DeUc&t=8327s
+#   3:02:38  Commissioner comments (4 members, first topic)  https://www.youtube.com/watch?v=19p6pO-DeUc&t=10958s
+# End of chapters
 
 --- 0:03:28 | https://www.youtube.com/watch?v=19p6pO-DeUc&t=208s
 [0:03:28] So Jane is Hello. [0:03:38] Hello good people. It's nice to have everybody here. It's great. I really appreciate the friendly discourse, but we are past seven, so we're soon going to start our meeting once everybody gets settled. [0:04:05] So, it is so nice to see everybody here in the chambers with us this evening for our business meeting.

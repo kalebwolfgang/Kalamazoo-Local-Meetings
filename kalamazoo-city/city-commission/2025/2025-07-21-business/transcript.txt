@@ -3,6 +3,21 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:04:52  B4a  Recognizing Rynita McGuire  https://www.youtube.com/watch?v=vtiEgu-6El4&t=292s
+#   0:14:40  C  Adoption of formal agenda  https://www.youtube.com/watch?v=vtiEgu-6El4&t=880s
+#   0:14:56  D  Communications  https://www.youtube.com/watch?v=vtiEgu-6El4&t=896s
+#   0:16:53  Public comment: General public comment (11 speakers, first speaker)  https://www.youtube.com/watch?v=vtiEgu-6El4&t=1013s
+#   0:53:33  G1  Approval of a contract supplemental and change order with Wightman & Associates, Inc. for construction engi...  https://www.youtube.com/watch?v=vtiEgu-6El4&t=3213s
+#   0:53:46  G2  Approval of a contract supplemental and change order with Carrier and Gable for traffic signals, controller...  https://www.youtube.com/watch?v=vtiEgu-6El4&t=3226s
+#   0:53:56  G3  Approval of a change order to Contract 23-5104 with the Michigan Department of Transportation (MDOT) for th...  https://www.youtube.com/watch?v=vtiEgu-6El4&t=3236s
+#   0:54:11  G4  Approval of an Administrative Order on Consent with the U.S. Environmental Protection Agency (EPA) for comp...  https://www.youtube.com/watch?v=vtiEgu-6El4&t=3251s
+#   0:54:26  G5  Approval of the minutes from the Committee of the Whole meetings on January 27, February 3, February 17, Ma...  https://www.youtube.com/watch?v=vtiEgu-6El4&t=3266s
+#   0:55:40  I1  City Manager’s Report  https://www.youtube.com/watch?v=vtiEgu-6El4&t=3340s
+#   1:05:27  Commissioner comments (3 members, first topic)  https://www.youtube.com/watch?v=vtiEgu-6El4&t=3927s
+# End of chapters
 
 --- 0:01:07 | https://www.youtube.com/watch?v=vtiEgu-6El4&t=67s
 [0:01:07] Okay, thank you, Scott. Uh, well, welcome everyone here in the chambers this evening for the Kazoo City Commission meeting on this uh, beautiful, beautiful, uh, Monday evening here in Kazoo.

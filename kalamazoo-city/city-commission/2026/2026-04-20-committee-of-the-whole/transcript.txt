@@ -3,6 +3,13 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:07:40  D1  Proclamation Honoring the Western Michigan University Dance Team 2026 - The College Classic Division 1 Jazz...  https://www.youtube.com/watch?v=XGk9wvgfWvw&t=460s
+#   0:11:51  F1  WMU Student Government Engagement  https://www.youtube.com/watch?v=XGk9wvgfWvw&t=711s
+#   0:39:54  F2  City Commission Retreat Report Out  https://www.youtube.com/watch?v=XGk9wvgfWvw&t=2394s
+# End of chapters
 
 --- 0:05:43 | https://www.youtube.com/watch?v=XGk9wvgfWvw&t=343s
 [0:05:43] Well, it is indeed five o'clock. So hello colleagues. It's great to see him. Everybody here. [0:05:48] And we are very honored to have a special group with us here for our committee, the whole. [0:05:51] As well, we have a proclamation on this Agenda. [0:05:56] Which we will get to momentarily. So I'm officially. [0:05:59] Calling this meeting of the committee of the hall. To order for Monday. April 20th, 20, 26.

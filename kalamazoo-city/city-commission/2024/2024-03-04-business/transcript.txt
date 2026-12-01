@@ -3,6 +3,27 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:06:39  C  Adoption of formal agenda  https://www.youtube.com/watch?v=x8ORzNUW1_Y&t=399s
+#   0:07:33  Public comment: General public comment (8 speakers, first speaker)  https://www.youtube.com/watch?v=x8ORzNUW1_Y&t=453s
+#   0:29:58  F1  Public hearing to receive comments on an ORDINANCE to rezone 1316 South Park Street from Commercial Office...  https://www.youtube.com/watch?v=x8ORzNUW1_Y&t=1798s
+#   0:35:07  F2  Public hearing to receive comments on an ORDINANCE to rezone 107 Reed Avenue from CN-1 (Commercial - (Local...  https://www.youtube.com/watch?v=x8ORzNUW1_Y&t=2107s
+#   0:36:27  F3  Public hearing to receive comments on the Second Amendment to the Kalamazoo Downtown Economic Growth Author...  https://www.youtube.com/watch?v=x8ORzNUW1_Y&t=2187s
+#   0:41:05  G1  Approval of a contract with Dale W. Hubbard Inc. for disposal of hydroexcavator spoils in the amount of $16...  https://www.youtube.com/watch?v=x8ORzNUW1_Y&t=2465s
+#   0:41:05  G2  Approval of a contract with Earth Works Lawn and Landscape for 13 and 26 frequency mowing in the amount of...  https://www.youtube.com/watch?v=x8ORzNUW1_Y&t=2465s
+#   0:41:05  G3  Approval of the cooperative purchase of emergency warning equipment for front- line patrol vehicles from Ar...  https://www.youtube.com/watch?v=x8ORzNUW1_Y&t=2465s
+#   0:41:05  G4  Approval of a sole source contract with the Arts Council of Greater Kalamazoo for the administration and in...  https://www.youtube.com/watch?v=x8ORzNUW1_Y&t=2465s
+#   0:41:05  G5  Approval of a License and Development Agreement between Perfection Bakery, Inc (Aunt Millie's) and the City...  https://www.youtube.com/watch?v=x8ORzNUW1_Y&t=2465s
+#   0:41:05  G6  Approval of an agreement with the Michigan State Housing Development Authority for a Housing Readiness Gran...  https://www.youtube.com/watch?v=x8ORzNUW1_Y&t=2465s
+#   0:41:05  G7  Approval and acceptance of utility easements from Redwood Kalamazoo W Q Avenue MI P2, LLC for water main in...  https://www.youtube.com/watch?v=x8ORzNUW1_Y&t=2465s
+#   0:41:05  G8  Approval and acceptance of a Public Infrastructure Right of Way Agreement with Oakwood Bible Church as part...  https://www.youtube.com/watch?v=x8ORzNUW1_Y&t=2465s
+#   0:43:45  H1  Approval of a contract with SWT Excavating for non-copper water service replacement in the amount of $1,593...  https://www.youtube.com/watch?v=x8ORzNUW1_Y&t=2625s
+#   0:51:27  I1  City Manager’s Report  https://www.youtube.com/watch?v=x8ORzNUW1_Y&t=3087s
+#   0:54:02  I2  City Clerk’s Report  https://www.youtube.com/watch?v=x8ORzNUW1_Y&t=3242s
+#   1:03:36  Commissioner comments (5 members, first topic)  https://www.youtube.com/watch?v=x8ORzNUW1_Y&t=3816s
+# End of chapters
 
 --- 0:00:58 | https://www.youtube.com/watch?v=x8ORzNUW1_Y&t=58s
 [0:00:58] e

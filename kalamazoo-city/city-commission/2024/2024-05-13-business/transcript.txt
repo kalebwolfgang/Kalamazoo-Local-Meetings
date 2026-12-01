@@ -3,6 +3,47 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:09:14  B4a  Remembering David Juarez  https://www.youtube.com/watch?v=hiFIxm-LWmI&t=554s
+#   0:12:16  B4b  Recognizing Maddy (Madison) Barch  https://www.youtube.com/watch?v=hiFIxm-LWmI&t=736s
+#   0:17:43  B4c  Public Services Week  https://www.youtube.com/watch?v=hiFIxm-LWmI&t=1063s
+#   0:23:08  C  Adoption of formal agenda  https://www.youtube.com/watch?v=hiFIxm-LWmI&t=1388s
+#   0:24:34  Public comment: General public comment (3 speakers, first speaker)  https://www.youtube.com/watch?v=hiFIxm-LWmI&t=1474s
+#   0:30:14  F1  Public hearing to receive comments on the Program Year 2024 Action Plan required by the U.S. Department of...  https://www.youtube.com/watch?v=hiFIxm-LWmI&t=1814s
+#   0:52:04  G1  Approval of a one-year contract extension with STANTEC for water rate and water financial consulting servic...  https://www.youtube.com/watch?v=hiFIxm-LWmI&t=3124s
+#   0:52:04  G2  Approval of a contract extension with Treeworks, Inc. for neighborhood tree maintenance in the amount of $1...  https://www.youtube.com/watch?v=hiFIxm-LWmI&t=3124s
+#   0:52:04  G3  Approval of a contract extension with Treeworks, Inc for hazardous tree removal in the amount of $165,678.  https://www.youtube.com/watch?v=hiFIxm-LWmI&t=3124s
+#   0:52:04  G4  Approval of a Memorandum of Understanding contract with University of Notre Dame for the purchase of contin...  https://www.youtube.com/watch?v=hiFIxm-LWmI&t=3124s
+#   0:52:04  G5  Approval of a contract with AECOM Great Lakes, Inc. for the development of Safe Streets for All Sidewalk Li...  https://www.youtube.com/watch?v=hiFIxm-LWmI&t=3124s
+#   0:52:04  G6  Approval of a contract with Reith Riley Construction Co. for repaving the Central Station in the amount of...  https://www.youtube.com/watch?v=hiFIxm-LWmI&t=3124s
+#   0:52:04  G7  Approval of a contract supplemental and change order with Peters Construction for autoflusher installations...  https://www.youtube.com/watch?v=hiFIxm-LWmI&t=3124s
+#   0:52:04  G8  Approval of a contract with Sinclair Recreation for park improvements at Southside Park through the Omnia c...  https://www.youtube.com/watch?v=hiFIxm-LWmI&t=3124s
+#   0:52:04  G9  Approval of a three-year cooperative purchasing agreement with People Driven Technology for Rubrik Security...  https://www.youtube.com/watch?v=hiFIxm-LWmI&t=3124s
+#   0:52:04  G10  Approval of a three-year contract renewal with Trace3 through the MiDeal cooperative purchasing program for...  https://www.youtube.com/watch?v=hiFIxm-LWmI&t=3124s
+#   0:52:04  G11  Adoption of a RESOLUTION of Support to apply for federal funds through the Local Bridge Funding Program to...  https://www.youtube.com/watch?v=hiFIxm-LWmI&t=3124s
+#   0:52:04  G12  Adoption of a RESOLUTION of Support to apply for federal funds through the Local Bridge Funding Program for...  https://www.youtube.com/watch?v=hiFIxm-LWmI&t=3124s
+#   0:52:04  G13  Adoption of a RESOLUTION of Support for the Local Bridge Funding Program to apply for federal funds for the...  https://www.youtube.com/watch?v=hiFIxm-LWmI&t=3124s
+#   0:52:04  G14  Adoption of a RESOLUTION delegating authority to the Director of the Community Planning and Economic Develo...  https://www.youtube.com/watch?v=hiFIxm-LWmI&t=3124s
+#   0:52:04  G15  Adoption of a RESOLUTION recognizing the Corporal Christopher Kelly Willis Foundation as a non-profit organ...  https://www.youtube.com/watch?v=hiFIxm-LWmI&t=3124s
+#   0:52:04  G16  Adoption of a RESOLUTION recognizing Outfront Kalamazoo as a non-profit organization operating in the commu...  https://www.youtube.com/watch?v=hiFIxm-LWmI&t=3124s
+#   0:52:04  G17  Adoption of a RESOLUTION recognizing Jesus Loves Kzoo as a non-profit organization operating in the communi...  https://www.youtube.com/watch?v=hiFIxm-LWmI&t=3124s
+#   0:52:04  G18  Approval of the following budget amendments: for the FY 2023 budget, increase revenues by $443,952 and expe...  https://www.youtube.com/watch?v=hiFIxm-LWmI&t=3124s
+#   0:52:04  G19  Authorization for the City Manager to sign a letter of agreement with Michigan Bell Telephone Company d/b/a...  https://www.youtube.com/watch?v=hiFIxm-LWmI&t=3124s
+#   0:52:04  G20  Authorization for the City Manager to sign a letter of agreement with KEPS Technologies, Inc. dba ACD.net t...  https://www.youtube.com/watch?v=hiFIxm-LWmI&t=3124s
+#   0:52:04  G21  Rescind a Foundation for Excellence Housing for All agreement in the amount of $100,000 with Northside Asso...  https://www.youtube.com/watch?v=hiFIxm-LWmI&t=3124s
+#   0:52:04  G22  Approval of subgrant agreement with HOPE thru Navigation for Treasury SLFRF/ARPA funds in the amount of $10...  https://www.youtube.com/watch?v=hiFIxm-LWmI&t=3124s
+#   0:52:04  G24  Approval of the Mayor's appointments and reappointments to boards, commissions, and committees: - the reapp...  https://www.youtube.com/watch?v=hiFIxm-LWmI&t=3124s
+#   0:52:04  G25  Approval of the appointment of Jay Sherston to the Building Board of Appeals for a term expiring on March 3...  https://www.youtube.com/watch?v=hiFIxm-LWmI&t=3124s
+#   0:58:49  H1  Approval of a contract extension with J & H Oil Inc. for Gasoline, Diesel, and Biodiesel fuel in the amount...  https://www.youtube.com/watch?v=hiFIxm-LWmI&t=3529s
+#   1:00:09  H2  Approval of a contract with USA Earthworks LLC for Streets For All improvements on Michikal Avenue in the a...  https://www.youtube.com/watch?v=hiFIxm-LWmI&t=3609s
+#   1:20:24  G23  Acceptance of a grant in the amount of $98,000 from the Irving S Gilmore Foundation to support a Crime Anal...  https://www.youtube.com/watch?v=hiFIxm-LWmI&t=4824s
+#   1:25:21  Public comment: Agenda item G23 (Gilmore Foundation crime analyst grant) (2 speakers, first speaker)  https://www.youtube.com/watch?v=hiFIxm-LWmI&t=5121s
+#   1:30:44  I1  City Manager’s Report  https://www.youtube.com/watch?v=hiFIxm-LWmI&t=5444s
+#   1:33:44  Commissioner comments (6 members, first topic)  https://www.youtube.com/watch?v=hiFIxm-LWmI&t=5624s
+#   1:50:39  N1  Closed session to discuss pending litigation and an attorney-client privileged communication.  https://www.youtube.com/watch?v=hiFIxm-LWmI&t=6639s
+# End of chapters
 
 --- 0:00:28 | https://www.youtube.com/watch?v=hiFIxm-LWmI&t=28s
 [0:00:28] e

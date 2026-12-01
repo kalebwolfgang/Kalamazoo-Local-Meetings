@@ -3,6 +3,12 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:04:51  Public comment: General public comment (3 speakers, first speaker)  https://www.youtube.com/watch?v=SwI5GDHpHNk&t=291s
+#   0:09:31  F1  Commissioner Training: Rezoning and Variance Request Process  https://www.youtube.com/watch?v=SwI5GDHpHNk&t=571s
+# End of chapters
 
 --- 0:03:24 | https://www.youtube.com/watch?v=SwI5GDHpHNk&t=204s
 [0:03:24] Well, it is after five, so I think I'm going to get it started.

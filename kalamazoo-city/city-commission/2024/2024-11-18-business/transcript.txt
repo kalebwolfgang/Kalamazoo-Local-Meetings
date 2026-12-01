@@ -3,6 +3,29 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:09:40  C  Adoption of formal agenda  https://www.youtube.com/watch?v=c-d4DVS_VUM&t=580s
+#   0:10:31  Public comment: General public comment (8 speakers, first speaker)  https://www.youtube.com/watch?v=c-d4DVS_VUM&t=631s
+#   0:38:54  G1  Approval of a contract with Santiago Services for 2024-2025 sidewalk snow and ice clearing services in the...  https://www.youtube.com/watch?v=c-d4DVS_VUM&t=2334s
+#   0:38:54  G2  Approval of a contract with Jones Chemical Inc. for the purchase of liquid chlorine cylinders for water tre...  https://www.youtube.com/watch?v=c-d4DVS_VUM&t=2334s
+#   0:38:54  G3  Approval of a one-year contract with Carus LLC for the purchase of sodium hexametaphosphate in the amount o...  https://www.youtube.com/watch?v=c-d4DVS_VUM&t=2334s
+#   0:38:54  G4  Approval of a one-year contract with Elhorn Engineering Company for the purchase of liquid phosphate for wa...  https://www.youtube.com/watch?v=c-d4DVS_VUM&t=2334s
+#   0:38:54  G5  Approval of a two-year contract extension with Maner Costerisan PC for outside auditing services in the amo...  https://www.youtube.com/watch?v=c-d4DVS_VUM&t=2334s
+#   0:38:54  G6  Approval of a one-year contract with Alexander Chemical Corporation for the purchase of fluorosilicic acid...  https://www.youtube.com/watch?v=c-d4DVS_VUM&t=2334s
+#   0:38:54  G7  Approval of a sole source contract with D3W Industries for odor control chemicals for biosolids processing...  https://www.youtube.com/watch?v=c-d4DVS_VUM&t=2334s
+#   0:38:54  G8  Adoption of a RESOLUTION setting a public hearing on December 16, 2024 to consider the proposed Fiscal Year...  https://www.youtube.com/watch?v=c-d4DVS_VUM&t=2334s
+#   0:38:54  G9  Approval of a RESOLUTION authorizing the Director of Community Planning and Economic Development, or their...  https://www.youtube.com/watch?v=c-d4DVS_VUM&t=2334s
+#   0:38:54  G10  Approval of the allocation of one Full-Time Equivalent (1 FTE) staff position in the Management Services De...  https://www.youtube.com/watch?v=c-d4DVS_VUM&t=2334s
+#   0:38:54  G11  Adoption of the updates to the Kalamazoo Water System Utility Financial Policy regarding reserve requirements.  https://www.youtube.com/watch?v=c-d4DVS_VUM&t=2334s
+#   0:38:54  G12  Approval of a time extension to the Local Initiatives Support Corporation 2023 Rental Rehabilitation progra...  https://www.youtube.com/watch?v=c-d4DVS_VUM&t=2334s
+#   0:38:54  G13  Approval of an agreement with the Kalamazoo Youth Development Network for a grant of ARPA funds in the amou...  https://www.youtube.com/watch?v=c-d4DVS_VUM&t=2334s
+#   0:38:54  G14  Acceptance of grants totaling $304,000 from the Michigan Department of Transportation for the 2026 Local Br...  https://www.youtube.com/watch?v=c-d4DVS_VUM&t=2334s
+#   0:42:20  H1  First reading of an ordinance to amend certain sections of Chapter 38 of the Kalamazoo City Code to change...  https://www.youtube.com/watch?v=c-d4DVS_VUM&t=2540s
+#   1:26:53  I1  City Manager’s Report  https://www.youtube.com/watch?v=c-d4DVS_VUM&t=5213s
+#   1:28:49  Commissioner comments (6 members, first topic)  https://www.youtube.com/watch?v=c-d4DVS_VUM&t=5329s
+# End of chapters
 
 --- 0:00:28 | https://www.youtube.com/watch?v=c-d4DVS_VUM&t=28s
 [0:00:28] for for

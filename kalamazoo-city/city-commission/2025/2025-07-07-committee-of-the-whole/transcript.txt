@@ -3,6 +3,12 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:02:59  F1  Arcadia Creek Festival Place Redevelopment Plan  https://www.youtube.com/watch?v=cahb2upZ1Ac&t=179s
+#   0:39:27  F2  322 Stockbridge Land Use and Planning Update  https://www.youtube.com/watch?v=cahb2upZ1Ac&t=2367s
+# End of chapters
 
 --- 0:00:45 | https://www.youtube.com/watch?v=cahb2upZ1Ac&t=45s
 [0:00:45] Nice to meet you.

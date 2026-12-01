@@ -3,6 +3,41 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:04:46  B3  Oath of Office Ceremony for City Manager Malcolm Hankins  https://www.youtube.com/watch?v=upL1eEYIMCE&t=286s
+#   0:06:38  C  Adoption of formal agenda  https://www.youtube.com/watch?v=upL1eEYIMCE&t=398s
+#   0:08:22  Public comment: General public comment (25 speakers, first speaker)  https://www.youtube.com/watch?v=upL1eEYIMCE&t=502s
+#   1:33:41  G1  Approval of a sole source three-year contract with VDA Labs for Crowdstrike Falcon MSSP for Cyber Security...  https://www.youtube.com/watch?v=upL1eEYIMCE&t=5621s
+#   1:33:56  G2  Adoption of a RESOLUTION recognizing the Kalamazoo Institute of Arts as a non-profit organization operating...  https://www.youtube.com/watch?v=upL1eEYIMCE&t=5636s
+#   1:34:04  G3  Adoption of a RESOLUTION approving changes in the street lighting contract with Consumers Energy for the re...  https://www.youtube.com/watch?v=upL1eEYIMCE&t=5644s
+#   1:34:18  G4  Adoption of a RESOLUTION approving Fiscal Year 2025 year-end budget amendments and authorizing the City Chi...  https://www.youtube.com/watch?v=upL1eEYIMCE&t=5658s
+#   1:34:27  G5  Acceptance of a donation in the amount of up to $30,000 from Kalamazoo Friends of Recreation for Verburg Pa...  https://www.youtube.com/watch?v=upL1eEYIMCE&t=5667s
+#   1:34:36  G6  Acceptance of a grant in the amount of $50,000 from the Irving S. Gilmore Foundation to support the Downtow...  https://www.youtube.com/watch?v=upL1eEYIMCE&t=5676s
+#   1:34:45  G7  Approval and acceptance of a public utility easement with Green Development Ventures, LLC for water main in...  https://www.youtube.com/watch?v=upL1eEYIMCE&t=5685s
+#   1:34:53  G8  Approval and acceptance of a public utility easement with Standard Caddis 4, LDHALP, LCC for water main ins...  https://www.youtube.com/watch?v=upL1eEYIMCE&t=5693s
+#   1:35:06  G9  Approval and acceptance of a public utility easement with SHOJ, LLC for water main installed as part of the...  https://www.youtube.com/watch?v=upL1eEYIMCE&t=5706s
+#   1:35:15  G10  Approval of the minutes from the Oath of Office Ceremony on November 17, 2025 and the City Commission meeti...  https://www.youtube.com/watch?v=upL1eEYIMCE&t=5715s
+#   1:35:30  G11  Approval of a 3-year cooperative MIDEAL contract extension for Small Municipal and County Government Enterp...  https://www.youtube.com/watch?v=upL1eEYIMCE&t=5730s
+#   1:36:27  H1  Adoption of a RESOLUTION approving and adopting the annual appropriation for the year 2026, setting forth t...  https://www.youtube.com/watch?v=upL1eEYIMCE&t=5787s
+#   1:36:27  H1a  Approval of the proposed FY 2026 Brownfield Redevelopment Authority budget.  https://www.youtube.com/watch?v=upL1eEYIMCE&t=5787s
+#   1:36:27  H1b  Approval of the FY 2026 Downtown Development Authority Operating Budget and the existing two-mill DDA Tax L...  https://www.youtube.com/watch?v=upL1eEYIMCE&t=5787s
+#   1:36:27  H1c  Approval of the FY 2026 Downtown Economic Growth Authority Operating Budget.  https://www.youtube.com/watch?v=upL1eEYIMCE&t=5787s
+#   1:36:27  H1d  Approval of the proposed FY 2026 Economic Development Corporation budget as submitted by the EDC Board.  https://www.youtube.com/watch?v=upL1eEYIMCE&t=5787s
+#   1:36:27  H1e  Approval of the FY 2026 Northside Cultural Business District Authority Operating Budget.  https://www.youtube.com/watch?v=upL1eEYIMCE&t=5787s
+#   1:36:27  H1f  Approval of the proposed 2026 fee schedule for the Kalamazoo Municipal Golf Association.  https://www.youtube.com/watch?v=upL1eEYIMCE&t=5787s
+#   1:36:27  H1g  Adoption of a RESOLUTION approving the 2026 fees for various permits, hearings, etc. within the Community P...  https://www.youtube.com/watch?v=upL1eEYIMCE&t=5787s
+#   1:36:27  H1h  Adoption of a RESOLUTION to establish the Department of Parks and Recreation fees and charges for 2026.  https://www.youtube.com/watch?v=upL1eEYIMCE&t=5787s
+#   1:36:27  H1i  Adoption of a RESOLUTION to establish the City of Kalamazoo Cemetery fees and charges for 2026.  https://www.youtube.com/watch?v=upL1eEYIMCE&t=5787s
+#   1:46:33  H2  Adoption of a RESOLUTION adopting the City of Kalamazoo Safe Streets for All Safety Action Plan.  https://www.youtube.com/watch?v=upL1eEYIMCE&t=6393s
+#   3:21:23  Public comment: Agenda item H2 (Safe Streets for All plan) (7 speakers, first speaker)  https://www.youtube.com/watch?v=upL1eEYIMCE&t=12083s
+#   4:06:29  I1  City Manager's Report  https://www.youtube.com/watch?v=upL1eEYIMCE&t=14789s
+#   4:06:51  I2  City Clerk's Report: Report of Determination from the Local Officers Compensation Commission (LOCC)  https://www.youtube.com/watch?v=upL1eEYIMCE&t=14811s
+#   4:13:39  J1  Schedule a public hearing to receive comments on an ordinance to rezone the property at 4301 Stadium Drive...  https://www.youtube.com/watch?v=upL1eEYIMCE&t=15219s
+#   4:25:27  Public comment: Agenda item J1 (4301 Stadium Drive hearing) (1 speaker, first speaker)  https://www.youtube.com/watch?v=upL1eEYIMCE&t=15927s
+#   4:38:20  Commissioner comments (6 members, first topic)  https://www.youtube.com/watch?v=upL1eEYIMCE&t=16700s
+# End of chapters
 
 --- 0:00:08 | https://www.youtube.com/watch?v=upL1eEYIMCE&t=8s
 [0:00:08] Well, this is special actually. I usually have to ask people uh to recognize the meetings coming to order uh and stop the chattering, but that's already happening. [0:00:15] Must be a special night here. And it is indeed a special night for uh the city commission. It's not only the first meeting in 2026. [0:00:24] a whole new year stretches out in front of us, but we have are recognizing a special event this evening and I'll say just a little bit more about that later. [0:00:37] So, colleagues, nice to see you here again. And uh I want to call this meeting of the Kazoo City Commission to order for Monday, January 5th, 2026.

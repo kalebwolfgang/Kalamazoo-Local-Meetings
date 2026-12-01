@@ -3,6 +3,21 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:10:42  C  Adoption of formal agenda  https://www.youtube.com/watch?v=EZMc5Kg1vw8&t=642s
+#   0:12:20  Public comment: General public comment (2 speakers, first speaker)  https://www.youtube.com/watch?v=EZMc5Kg1vw8&t=740s
+#   0:17:36  F1  Public Hearing to receive comments on the Fiscal Year 2024 Proposed Budget for the City of Kalamazoo. (No A...  https://www.youtube.com/watch?v=EZMc5Kg1vw8&t=1056s
+#   0:28:48  G1  Approval of a contract supplemental and change order with Ferguson Waterworks for the purchase of water mai...  https://www.youtube.com/watch?v=EZMc5Kg1vw8&t=1728s
+#   0:28:48  G2  Approval of a one-year contract with Elhorn Engineering Company for the purchase of liquid phosphate for wa...  https://www.youtube.com/watch?v=EZMc5Kg1vw8&t=1728s
+#   0:28:48  G3  Acceptance of a Source Water Protection Program grant in the amount of $70,000 from the Michigan Department...  https://www.youtube.com/watch?v=EZMc5Kg1vw8&t=1728s
+#   0:30:14  H1  Adoption of an ORDINANCE amending the Kalamazoo City Code, Chapter 2- Article X Employee Retirement System...  https://www.youtube.com/watch?v=EZMc5Kg1vw8&t=1814s
+#   0:34:27  I1  City Manager’s Report  https://www.youtube.com/watch?v=EZMc5Kg1vw8&t=2067s
+#   0:36:15  I2  City Clerk's Report  https://www.youtube.com/watch?v=EZMc5Kg1vw8&t=2175s
+#   0:41:59  K1  Approval of an amendment to City Commission Policy 10.1, the City Commission Rules, regarding the order of...  https://www.youtube.com/watch?v=EZMc5Kg1vw8&t=2519s
+#   0:44:25  Commissioner comments (7 members, first topic)  https://www.youtube.com/watch?v=EZMc5Kg1vw8&t=2665s
+# End of chapters
 
 --- 0:00:28 | https://www.youtube.com/watch?v=EZMc5Kg1vw8&t=28s
 [0:00:28] e

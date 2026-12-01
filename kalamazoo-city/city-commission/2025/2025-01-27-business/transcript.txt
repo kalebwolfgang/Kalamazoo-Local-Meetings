@@ -3,6 +3,31 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:06:16  B3a  Presentation of the 2025 Social Justice Youth Awards  https://www.youtube.com/watch?v=jTBZ1Gg0Ifk&t=376s
+#   0:44:22  C  Adoption of formal agenda  https://www.youtube.com/watch?v=jTBZ1Gg0Ifk&t=2662s
+#   0:45:11  Public comment: General public comment (6 speakers, first speaker)  https://www.youtube.com/watch?v=jTBZ1Gg0Ifk&t=2711s
+#   1:07:30  F1  Public Hearing to receive comments on Establishing a Neighborhood Enterprise Zone (NEZ) between E Michigan...  https://www.youtube.com/watch?v=jTBZ1Gg0Ifk&t=4050s
+#   1:10:41  G1  Approval of a purchase from Trace3 through the MiDeal cooperative purchasing program for the purchase of a...  https://www.youtube.com/watch?v=jTBZ1Gg0Ifk&t=4241s
+#   1:11:06  G2  Approval of the renewal of a cooperative contract with Salesforce for 311 Customer Relationship Management...  https://www.youtube.com/watch?v=jTBZ1Gg0Ifk&t=4266s
+#   1:11:25  G3  Approval of a cooperative purchase through Oakland County from Arrowhead Upfitters for the purchase and ins...  https://www.youtube.com/watch?v=jTBZ1Gg0Ifk&t=4285s
+#   1:11:33  G4  Approval of a sole source three-year agreement with VDA Labs for ZScaler Cloud Security Services for enterp...  https://www.youtube.com/watch?v=jTBZ1Gg0Ifk&t=4293s
+#   1:11:54  G5  Approval of the purchase of four (4) Chevrolet Tahoe's from Berger Chevrolet through the MiDeal cooperative...  https://www.youtube.com/watch?v=jTBZ1Gg0Ifk&t=4314s
+#   1:12:17  G6  Approval of the purchase of five (5) Ford Utility Interceptors from Gorno Ford through the MiDeal cooperati...  https://www.youtube.com/watch?v=jTBZ1Gg0Ifk&t=4337s
+#   1:12:25  G7  Approve a professional services agreement with AVB Construction, LLC for Construction Management Services f...  https://www.youtube.com/watch?v=jTBZ1Gg0Ifk&t=4345s
+#   1:12:41  G8  Approval of the purchase of eight (8) Dodge Durango's from LaFontaine CDJR- Lansing through the MiDeal coop...  https://www.youtube.com/watch?v=jTBZ1Gg0Ifk&t=4361s
+#   1:12:57  G9  Adoption of a RESOLUTION approving contract #24-5429 with the Michigan Department of Transportation (MDOT)...  https://www.youtube.com/watch?v=jTBZ1Gg0Ifk&t=4377s
+#   1:13:14  G10  Adoption of a Michigan Liquor Control Commission RESOLUTION to recommend approval of an application from De...  https://www.youtube.com/watch?v=jTBZ1Gg0Ifk&t=4394s
+#   1:13:36  G11  Acceptance of a Source Water Protection Program grant in the amount of $70,000 from the Michigan Department...  https://www.youtube.com/watch?v=jTBZ1Gg0Ifk&t=4416s
+#   1:13:45  G12  Acceptance of three Local Bridge Program grants from the Michigan Department of Transportation (MDOT) for s...  https://www.youtube.com/watch?v=jTBZ1Gg0Ifk&t=4425s
+#   1:14:02  G13  Authorization for the City Clerk to sign Election Coordinating Committee Agreements between the City of Kal...  https://www.youtube.com/watch?v=jTBZ1Gg0Ifk&t=4442s
+#   1:14:32  G14  Approval of the following appointments to the Environmental Concerns Committee: - the appointment of Reeta...  https://www.youtube.com/watch?v=jTBZ1Gg0Ifk&t=4472s
+#   1:14:55  G15  Approval of the Mayor's reappointment of Cathy Phason to the Civil Rights Board for a term expiring on Marc...  https://www.youtube.com/watch?v=jTBZ1Gg0Ifk&t=4495s
+#   1:15:41  I1  City Manager's Report  https://www.youtube.com/watch?v=jTBZ1Gg0Ifk&t=4541s
+#   1:18:15  Commissioner comments (3 members, first topic)  https://www.youtube.com/watch?v=jTBZ1Gg0Ifk&t=4695s
+# End of chapters
 
 --- 0:00:28 | https://www.youtube.com/watch?v=jTBZ1Gg0Ifk&t=28s
 [0:00:28] e

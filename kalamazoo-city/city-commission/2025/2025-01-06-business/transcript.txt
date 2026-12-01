@@ -3,6 +3,35 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:17:22  C  Adoption of formal agenda  https://www.youtube.com/watch?v=0JBsgNHzST0&t=1042s
+#   0:21:13  Public comment: General public comment (2 speakers, first speaker)  https://www.youtube.com/watch?v=0JBsgNHzST0&t=1273s
+#   0:26:31  G1  Approval of a 2025 Support Services Agreement with the Foundation for Excellence (FFE) in the amount of $51...  https://www.youtube.com/watch?v=0JBsgNHzST0&t=1591s
+#   0:26:49  G2  Approval of a one-year contract extension with Dale W Hubbard Inc. for the disposal of vactor spoils for th...  https://www.youtube.com/watch?v=0JBsgNHzST0&t=1609s
+#   0:26:57  G3  Approval of the 2025 renewal with ASU Group for excess workers' compensation premium in the total amount of...  https://www.youtube.com/watch?v=0JBsgNHzST0&t=1617s
+#   0:27:07  G4  Approval of a RESOLUTION authorizing the submission of a Certified Local Government FY2025 Grant Program ap...  https://www.youtube.com/watch?v=0JBsgNHzST0&t=1627s
+#   0:27:23  G5  Adoption of a Michigan Liquor Control Commission RESOLUTION to recommend approval of an application from 51...  https://www.youtube.com/watch?v=0JBsgNHzST0&t=1643s
+#   0:27:38  G6  Approval of a public utility easement with Bella Meade Condominium Association for the installation and ope...  https://www.youtube.com/watch?v=0JBsgNHzST0&t=1658s
+#   0:27:53  G7  Approval of the following reappointments to boards, commissions and committees and waive City Commission Ru...  https://www.youtube.com/watch?v=0JBsgNHzST0&t=1673s
+#   0:29:20  H1  Approval of a one-year extension of the contract with the Michigan Municipal Risk Management Authority thro...  https://www.youtube.com/watch?v=0JBsgNHzST0&t=1760s
+#   0:31:34  H2  Approval of a sole source purchase with Ferguson to provide 2025 Neptune Water Meters in the amount of $2,0...  https://www.youtube.com/watch?v=0JBsgNHzST0&t=1894s
+#   0:40:59  H3  Approval of a contract supplemental/change order with Republic Waste Services for single stream recycling s...  https://www.youtube.com/watch?v=0JBsgNHzST0&t=2459s
+#   0:43:29  H4  Adoption of a RESOLUTION approving and adopting the annual appropriation for the year 2025, setting forth t...  https://www.youtube.com/watch?v=0JBsgNHzST0&t=2609s
+#   0:43:47  H4a  Approval of the proposed FY 2025 Brownfield Redevelopment Authority budget.  https://www.youtube.com/watch?v=0JBsgNHzST0&t=2627s
+#   0:43:47  H4b  Approval of the FY 2025 Downtown Development Authority Operating Budget and the existing two-mill DDA Tax L...  https://www.youtube.com/watch?v=0JBsgNHzST0&t=2627s
+#   0:43:47  H4c  Approval of the FY 2025 Downtown Economic Growth Authority Operating Budget.  https://www.youtube.com/watch?v=0JBsgNHzST0&t=2627s
+#   0:43:47  H4d  Approval of the proposed FY 2025 Economic Development Corporation budget as submitted by the EDC Board.  https://www.youtube.com/watch?v=0JBsgNHzST0&t=2627s
+#   0:43:47  H4e  Approval of the FY 2025 Northside Cultural Business District Authority Operating Budget  https://www.youtube.com/watch?v=0JBsgNHzST0&t=2627s
+#   0:43:47  H4f  Approval of the proposed 2025 fee schedule for the Kalamazoo Municipal Golf Association.  https://www.youtube.com/watch?v=0JBsgNHzST0&t=2627s
+#   0:43:47  H4g  Adoption of a RESOLUTION approving the 2025 fees for various permits, hearings, etc. within the Community P...  https://www.youtube.com/watch?v=0JBsgNHzST0&t=2627s
+#   0:43:47  H4h  Adoption of a RESOLUTION to establish the Department of Parks and Recreation fees and charges for 2025.  https://www.youtube.com/watch?v=0JBsgNHzST0&t=2627s
+#   0:43:47  H4i  Adoption of a RESOLUTION to establish the City of Kalamazoo Cemetery fees and charges for 2025.  https://www.youtube.com/watch?v=0JBsgNHzST0&t=2627s
+#   0:56:13  H5  Approval of the Annual Agreement between the Kalamazoo Foundation for Excellence (FFE) and the City of Kala...  https://www.youtube.com/watch?v=0JBsgNHzST0&t=3373s
+#   0:59:42  I1  City Manager's Report  https://www.youtube.com/watch?v=0JBsgNHzST0&t=3582s
+#   1:02:49  Commissioner comments (5 members, first topic)  https://www.youtube.com/watch?v=0JBsgNHzST0&t=3769s
+# End of chapters
 
 --- 0:00:28 | https://www.youtube.com/watch?v=0JBsgNHzST0&t=28s
 [0:00:28] e

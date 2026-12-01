@@ -3,6 +3,34 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:07:57  B4c  Honoring Freedom Summer 1964  https://www.youtube.com/watch?v=rV6ADifquC8&t=477s
+#   0:08:13  B4a  Gun Violence Awareness Day  https://www.youtube.com/watch?v=rV6ADifquC8&t=493s
+#   0:17:28  B4b  NeighborWorks Week  https://www.youtube.com/watch?v=rV6ADifquC8&t=1048s
+#   0:22:23  C  Adoption of formal agenda  https://www.youtube.com/watch?v=rV6ADifquC8&t=1343s
+#   0:22:32  H3  First reading of an ordinance to amend sections within Chapter 36, the Traffic Code, related to overnight p...  https://www.youtube.com/watch?v=rV6ADifquC8&t=1352s
+#   0:24:00  Public comment: General public comment (10 speakers, first speaker)  https://www.youtube.com/watch?v=rV6ADifquC8&t=1440s
+#   0:49:44  G1  Approval of a professional services agreement with Wightman & Associates for construction engineering servi...  https://www.youtube.com/watch?v=rV6ADifquC8&t=2984s
+#   0:49:44  G3  Approval of a professional services agreement with Tetra Tech, Inc for lift station control panels, program...  https://www.youtube.com/watch?v=rV6ADifquC8&t=2984s
+#   0:49:44  G4  Adoption of a RESOLUTION approving a request from the Downtown Development Authority to levy a tax rate of...  https://www.youtube.com/watch?v=rV6ADifquC8&t=2984s
+#   0:49:44  G5  Adoption of a RESOLUTION confirming the 2024 Assessment Roll.  https://www.youtube.com/watch?v=rV6ADifquC8&t=2984s
+#   0:49:44  G6  Adoption of a RESOLUTION recommending approval of a Social District and Commons Area Permit for KZoo Tacos...  https://www.youtube.com/watch?v=rV6ADifquC8&t=2984s
+#   0:49:44  G7  Adoption of a RESOLUTION to decertify East Harkins Court, Milham Park Drive, and Caves Court for the purpos...  https://www.youtube.com/watch?v=rV6ADifquC8&t=2984s
+#   0:49:44  G9  Adoption of a RESOLUTION to certify the Portage/Pitcher Connector and Harrison Street and decertify East Ki...  https://www.youtube.com/watch?v=rV6ADifquC8&t=2984s
+#   0:49:44  G10  Approval of a request from the Kalamazoo Country Club for a permit to publicly display fireworks at 1609 Wh...  https://www.youtube.com/watch?v=rV6ADifquC8&t=2984s
+#   0:51:59  H1  Acceptance of a $12,272,799 Reconnecting Communities Pilot Program Grant from the United States Department...  https://www.youtube.com/watch?v=rV6ADifquC8&t=3119s
+#   0:58:32  H2  Adoption of an ORDINANCE to amend the Kalamazoo City Code, Chapter 2- Article X Employee Retirement System...  https://www.youtube.com/watch?v=rV6ADifquC8&t=3512s
+#   1:03:13  G2  Approval of a contract supplemental with Wightman & Associates for design of the Kalamazoo Avenue 2-way con...  https://www.youtube.com/watch?v=rV6ADifquC8&t=3793s
+#   1:15:44  G8  Adoption of a RESOLUTION to decertify Peake Road and Circle Street for the purposes of Act 51 funding.  https://www.youtube.com/watch?v=rV6ADifquC8&t=4544s
+#   1:39:59  Public comment: Agenda item G8 (Peake Road and Circle Street Act 51 decertification) (3 speakers, first speaker)  https://www.youtube.com/watch?v=rV6ADifquC8&t=5999s
+#   1:54:00  I1  City Manager’s Report  https://www.youtube.com/watch?v=rV6ADifquC8&t=6840s
+#   1:54:45  I1a  2023 Annual Report of Planning Activities  https://www.youtube.com/watch?v=rV6ADifquC8&t=6885s
+#   1:56:41  Commissioner comments (3 members, first topic)  https://www.youtube.com/watch?v=rV6ADifquC8&t=7001s
+#   2:07:26  N1  Closed session to discuss pending litigation and an attorney-client privileged communication.  https://www.youtube.com/watch?v=rV6ADifquC8&t=7646s
+#   2:33:51  N1a  Offer of judgement of $300,000 in the Lakisha McMillon v City of Kalamazoo lawsuit  https://www.youtube.com/watch?v=rV6ADifquC8&t=9231s
+# End of chapters
 
 --- 0:00:00 | https://www.youtube.com/watch?v=rV6ADifquC8&t=0s
 [0:00:00] e

@@ -3,6 +3,32 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:05:11  C  Adoption of formal agenda  https://www.youtube.com/watch?v=pp5pCqjcJLE&t=311s
+#   0:06:05  Public comment: General public comment (24 speakers, first speaker)  https://www.youtube.com/watch?v=pp5pCqjcJLE&t=365s
+#   1:15:16  G1  Approval of a sole source professional service agreement with Main & Meridian, LLC, former City of Kalamazo...  https://www.youtube.com/watch?v=pp5pCqjcJLE&t=4516s
+#   1:15:38  G2  Approval of a professional service agreement with Prein & Newhof for E. coli sampling and site assessment t...  https://www.youtube.com/watch?v=pp5pCqjcJLE&t=4538s
+#   1:15:49  G3  Approval of a contract supplemental and change order with Safebuilt for Mechanical, Electrical, Plumbing, a...  https://www.youtube.com/watch?v=pp5pCqjcJLE&t=4549s
+#   1:16:07  G4  Approval of a contract supplemental and change order for analytical testing services with Trace Analytical...  https://www.youtube.com/watch?v=pp5pCqjcJLE&t=4567s
+#   1:16:17  G5  Approval of a contract supplemental and change order with Mall City Mechanical for plumbing and fire suppre...  https://www.youtube.com/watch?v=pp5pCqjcJLE&t=4577s
+#   1:16:35  G6  Approval of a cooperative contract with Design2Wellness for fitness equipment and installation for the 150...  https://www.youtube.com/watch?v=pp5pCqjcJLE&t=4595s
+#   1:16:50  G7  Approval of a Professional Service Agreement with Wightman for Building 20- Old Tertiary Renovation in the...  https://www.youtube.com/watch?v=pp5pCqjcJLE&t=4610s
+#   1:17:00  G8  Approval of a cooperative contract with Rathco Supply, Inc for sign installation in the amount of $268,282.50.  https://www.youtube.com/watch?v=pp5pCqjcJLE&t=4620s
+#   1:17:08  G9  Approval of contract with Milliman for a Pension Administration Software System in an amount not to exceed...  https://www.youtube.com/watch?v=pp5pCqjcJLE&t=4628s
+#   1:17:14  G10  Approval of a contract with Nexgen Construction for erosion repairs at Water Station 24 in the amount of $3...  https://www.youtube.com/watch?v=pp5pCqjcJLE&t=4634s
+#   1:17:28  G11  Approval of a contract with James E. Fulton and Sons for the construction of Downtown Placemaking Projects...  https://www.youtube.com/watch?v=pp5pCqjcJLE&t=4648s
+#   1:17:34  G12  Adoption of a RESOLUTION designating the polling facility to be used for Precinct 10 during the election on...  https://www.youtube.com/watch?v=pp5pCqjcJLE&t=4654s
+#   1:17:47  G13  Adoption of a RESOLUTION setting forth the salaries of the City Commission appointees (City Attorney, City...  https://www.youtube.com/watch?v=pp5pCqjcJLE&t=4667s
+#   1:17:57  G14  Approval of a Temporary Property Right of Entry Agreement with Milbocker & Sons, Inc. to install a new soun...  https://www.youtube.com/watch?v=pp5pCqjcJLE&t=4677s
+#   1:18:05  G15  Approval of the minutes from the City Commission meetings on February 16, 2026.  https://www.youtube.com/watch?v=pp5pCqjcJLE&t=4685s
+#   1:19:01  H1  Approval of a contract with Wightman for the design of West Michigan, South, and Lovell Street in the amoun...  https://www.youtube.com/watch?v=pp5pCqjcJLE&t=4741s
+#   1:39:24  H2  Adoption of a RESOLUTION establishing the B-NEZ NEZ District at the southwest corner of S Burdick Street &...  https://www.youtube.com/watch?v=pp5pCqjcJLE&t=5964s
+#   1:40:29  Public comment: Agenda item H2 (B-NEZ resolution) (1 speaker, first speaker)  https://www.youtube.com/watch?v=pp5pCqjcJLE&t=6029s
+#   1:43:57  I1  City Manager’s Report  https://www.youtube.com/watch?v=pp5pCqjcJLE&t=6237s
+#   1:46:19  Commissioner comments (5 members, first topic)  https://www.youtube.com/watch?v=pp5pCqjcJLE&t=6379s
+# End of chapters
 
 --- 0:01:40 | https://www.youtube.com/watch?v=pp5pCqjcJLE&t=100s
 [0:01:40] One small.

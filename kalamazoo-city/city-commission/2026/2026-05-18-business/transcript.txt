@@ -3,6 +3,43 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:06:25  B4a  Proclamation: National Gun Violence Awareness Day, June 5, 2026  https://www.youtube.com/watch?v=Q2ZrtRiZzbI&t=385s
+#   0:14:32  B4b  Proclamation: Department of Public Services Week 2026, May 18-22, 2026  https://www.youtube.com/watch?v=Q2ZrtRiZzbI&t=872s
+#   0:18:12  C  Adoption of formal agenda  https://www.youtube.com/watch?v=Q2ZrtRiZzbI&t=1092s
+#   0:19:28  H3  Approval of a three-year contract extension with Wayne County Appraisal, LLC d/b/a WCA Assessing for assess...  https://www.youtube.com/watch?v=Q2ZrtRiZzbI&t=1168s
+#   0:19:28  K1  Adoption of amendments to the Marihuana Social Equity Policy.  https://www.youtube.com/watch?v=Q2ZrtRiZzbI&t=1168s
+#   0:19:55  G8  Approval of the appointment of Aaron Powers as City Assessor under the provisions of Charter Section 51; an...  https://www.youtube.com/watch?v=Q2ZrtRiZzbI&t=1195s
+#   0:21:42  Public comment: General public comment (7 speakers, first speaker)  https://www.youtube.com/watch?v=Q2ZrtRiZzbI&t=1302s
+#   0:43:32  F1  Public hearing to receive comments on a resolution establishing the Zone 32 Neighborhood Enterprise Zone di...  https://www.youtube.com/watch?v=Q2ZrtRiZzbI&t=2612s
+#   1:02:01  Public comment: Public hearing F1 (Zone 32 NEZ district) (2 speakers, first speaker)  https://www.youtube.com/watch?v=Q2ZrtRiZzbI&t=3721s
+#   1:04:47  G1  Approval of a one-year sole source contract renewal with OpenGov, Inc. for the OpenGov suite of software in...  https://www.youtube.com/watch?v=Q2ZrtRiZzbI&t=3887s
+#   1:05:10  G2  Approval of a professional service agreement with Northern Pump & Well Company for well rehabilitations in...  https://www.youtube.com/watch?v=Q2ZrtRiZzbI&t=3910s
+#   1:05:20  G3  Approval of a contract with Republic Services for the removal of waste and recyclable materials at various...  https://www.youtube.com/watch?v=Q2ZrtRiZzbI&t=3920s
+#   1:05:32  G4  Approval of a contract supplemental and change order with Feyen-Zylstra, LLC to supply, install, and reloca...  https://www.youtube.com/watch?v=Q2ZrtRiZzbI&t=3932s
+#   1:05:57  G5  Approval of a purchase from Trace3 through the MiDeal cooperative purchasing program for Cisco switches as...  https://www.youtube.com/watch?v=Q2ZrtRiZzbI&t=3957s
+#   1:06:05  G6  Approval of a contract extension with UNIQUE Paving Materials Corp. for asphalt patching materials in the a...  https://www.youtube.com/watch?v=Q2ZrtRiZzbI&t=3965s
+#   1:06:16  G7  Approval of a contract with L.D. Docsa Associates, Inc. for labor and materials to install launder covers o...  https://www.youtube.com/watch?v=Q2ZrtRiZzbI&t=3976s
+#   1:06:30  G9  Approval of a purchase with MacQueen Equipment LLC through the Sourcewell cooperative purchasing program fo...  https://www.youtube.com/watch?v=Q2ZrtRiZzbI&t=3990s
+#   1:06:54  G10  Adoption of a RESOLUTION confirming the 2026 Assessment Roll.  https://www.youtube.com/watch?v=Q2ZrtRiZzbI&t=4014s
+#   1:07:05  G11  Adoption of a RESOLUTION approving a request from the Downtown Development Authority to levy a tax rate of...  https://www.youtube.com/watch?v=Q2ZrtRiZzbI&t=4025s
+#   1:07:11  G12  Adoption of a RESOLUTION approving a contract with the Michigan Department of Transportation for the resurf...  https://www.youtube.com/watch?v=Q2ZrtRiZzbI&t=4031s
+#   1:07:32  G15  Adoption of a RESOLUTION recommending approval of an Off-Premises Tasting Room Permit for One Well Brewing...  https://www.youtube.com/watch?v=Q2ZrtRiZzbI&t=4052s
+#   1:07:49  G17  Approval of a six-month extension of the City Manager’s housing allowance in accordance with the terms of t...  https://www.youtube.com/watch?v=Q2ZrtRiZzbI&t=4069s
+#   1:07:57  G18  Approval of a Memorandum of Understanding with the Kalamazoo Regional Educational Service Agency / Career C...  https://www.youtube.com/watch?v=Q2ZrtRiZzbI&t=4077s
+#   1:08:08  G19  Approval of the minutes from the City Commission meetings on May 11, 2026.  https://www.youtube.com/watch?v=Q2ZrtRiZzbI&t=4088s
+#   1:09:13  H1  Approval of a purchase agreement with Stephen and Linda French for the purchase of Parcel No. 07-27-280-012...  https://www.youtube.com/watch?v=Q2ZrtRiZzbI&t=4153s
+#   1:11:58  H2  Approval of a contract extension with J & H Oil Company for gasoline, diesel, and biodiesel fuel in an amou...  https://www.youtube.com/watch?v=Q2ZrtRiZzbI&t=4318s
+#   1:12:57  H4  Approval of a contract extension with Rieth-Riley Construction Co. for asphalt paving materials in the amou...  https://www.youtube.com/watch?v=Q2ZrtRiZzbI&t=4377s
+#   1:14:07  G13  Adoption of a RESOLUTION approving changes in the street lighting contract with Consumers Energy at 825 Por...  https://www.youtube.com/watch?v=Q2ZrtRiZzbI&t=4447s
+#   1:23:14  G14  Adoption of a RESOLUTION approving changes in the street lighting contract with Consumers Energy at 440 Nor...  https://www.youtube.com/watch?v=Q2ZrtRiZzbI&t=4994s
+#   1:24:10  G16  Adoption of a RESOLUTION establishing a Social District within the Northside Cultural Business District.  https://www.youtube.com/watch?v=Q2ZrtRiZzbI&t=5050s
+#   1:32:06  Public comment: Agenda item G16 (Northside social district, moved to regular agenda) (2 speakers, first speaker)  https://www.youtube.com/watch?v=Q2ZrtRiZzbI&t=5526s
+#   1:39:17  Added  Approval of a settlement agreement in the lawsuit Rashard Armstrong v. City of Kalamazoo, et al.  https://www.youtube.com/watch?v=Q2ZrtRiZzbI&t=5957s
+#   1:42:38  Commissioner comments (4 members, first topic)  https://www.youtube.com/watch?v=Q2ZrtRiZzbI&t=6158s
+# End of chapters
 
 --- 0:01:55 | https://www.youtube.com/watch?v=Q2ZrtRiZzbI&t=115s
 [0:01:55] That means that much money for. [0:01:59] In like a memorandum. I understand this is what.

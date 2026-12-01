@@ -3,6 +3,22 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:05:57  B4a  National 2-1-1 Day  https://www.youtube.com/watch?v=2sRrUbWxPfE&t=357s
+#   0:09:21  B4b  Wear Red Day  https://www.youtube.com/watch?v=2sRrUbWxPfE&t=561s
+#   0:12:56  C  Adoption of formal agenda  https://www.youtube.com/watch?v=2sRrUbWxPfE&t=776s
+#   0:13:28  Public comment: General public comment (8 speakers, first speaker)  https://www.youtube.com/watch?v=2sRrUbWxPfE&t=808s
+#   0:42:42  G1  Approval of a contract with Santiago Services for mowing and trimming of City parks and greenspaces in the...  https://www.youtube.com/watch?v=2sRrUbWxPfE&t=2562s
+#   0:42:58  G2  Approval of a budget allocation from the City Commission Initiatives Fund in the amount of $49,475 for wate...  https://www.youtube.com/watch?v=2sRrUbWxPfE&t=2578s
+#   0:43:14  G3  Authorization for the City Attorney to settle a sewer backup claim with Iglesia Evangelica Misionera relate...  https://www.youtube.com/watch?v=2sRrUbWxPfE&t=2594s
+#   0:44:09  H1  Approval of a professional service agreement with Jones & Henry Engineers LTD for Kalamazoo Sustainable Bio...  https://www.youtube.com/watch?v=2sRrUbWxPfE&t=2649s
+#   1:24:59  I1  City Manager's Report  https://www.youtube.com/watch?v=2sRrUbWxPfE&t=5099s
+#   1:27:41  K1  Adoption of proposed amendments to the "City Manager and City Commission Approval" section of City Commissi...  https://www.youtube.com/watch?v=2sRrUbWxPfE&t=5261s
+#   1:47:30  Public comment: K1 public comment (1 speaker, first speaker)  https://www.youtube.com/watch?v=2sRrUbWxPfE&t=6450s
+#   1:50:04  Commissioner comments (3 members, first topic)  https://www.youtube.com/watch?v=2sRrUbWxPfE&t=6604s
+# End of chapters
 
 --- 0:00:00 | https://www.youtube.com/watch?v=2sRrUbWxPfE&t=0s
 [0:00:00] e

@@ -3,6 +3,37 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:06:20  B4a  Proclamation: NAACP Founder's Day  https://www.youtube.com/watch?v=rw9AiPNa12A&t=380s
+#   0:11:52  B4b  Proclamation: Black History Month 100th Anniversary  https://www.youtube.com/watch?v=rw9AiPNa12A&t=712s
+#   0:20:43  C  Adoption of formal agenda  https://www.youtube.com/watch?v=rw9AiPNa12A&t=1243s
+#   0:22:38  Public comment: General public comment (12 speakers, first speaker)  https://www.youtube.com/watch?v=rw9AiPNa12A&t=1358s
+#   0:53:29  G1  Approval of a sole-source purchase with MiMotion for the rehabilitation of two Faulk gear drives for the pr...  https://www.youtube.com/watch?v=rw9AiPNa12A&t=3209s
+#   0:53:48  G2  Approval of a contract with Dewpoint for Rapid 7 Vulnerability management and Rapid7 Insight IDR cybersecur...  https://www.youtube.com/watch?v=rw9AiPNa12A&t=3228s
+#   0:54:08  G3  Approval of the purchase of three (3) Ford Utility Explorers from Gorno Ford through the MiDeal cooperative...  https://www.youtube.com/watch?v=rw9AiPNa12A&t=3248s
+#   0:54:17  G4  Approval of a one-year contract extension with Kronos to continue with the Human Resources Information Syst...  https://www.youtube.com/watch?v=rw9AiPNa12A&t=3257s
+#   0:54:28  G5  Approval of a contract extension with Santiago Services for mowing and trimming of parks and greenspaces in...  https://www.youtube.com/watch?v=rw9AiPNa12A&t=3268s
+#   0:54:38  G6  Approval of a contract with A1 Asphalt for the 2026 Water Main Break Patch Repair project in the amount of...  https://www.youtube.com/watch?v=rw9AiPNa12A&t=3278s
+#   0:54:47  G7  Approval of the purchase of four (4) Chevrolet Tahoes from Berger Chevrolet through the MiDeal cooperative...  https://www.youtube.com/watch?v=rw9AiPNa12A&t=3287s
+#   0:54:58  G8  Approval of the purchase of audio/visual equipment, integration services, and sound masking for the 150 Eas...  https://www.youtube.com/watch?v=rw9AiPNa12A&t=3298s
+#   0:55:19  G9  Approval of the lease replacement of 26 vehicles for Public Safety from Enterprise Fleet Management in the...  https://www.youtube.com/watch?v=rw9AiPNa12A&t=3319s
+#   0:55:30  G10  Approval of a contract with SWT Excavating, Inc. for new water service installations in the amount of $894...  https://www.youtube.com/watch?v=rw9AiPNa12A&t=3330s
+#   0:55:43  G12  Adoption of a RESOLUTION approving an Act 381 Brownfield Plan for Peregrine Peninsula located at 111 Portag...  https://www.youtube.com/watch?v=rw9AiPNa12A&t=3343s
+#   0:55:55  G13  Acceptance of funds from the State of Michigan under Public Act 120 of 2024 for the purchase and upfitting...  https://www.youtube.com/watch?v=rw9AiPNa12A&t=3355s
+#   0:56:21  G14  Acceptance of a Risk Avoidance Program grant and a Certification and Accreditation grant from the Michigan...  https://www.youtube.com/watch?v=rw9AiPNa12A&t=3381s
+#   0:56:28  G15  Approval and acceptance of a public utility easement with CD Arena, LLC for water main and storm sewer inst...  https://www.youtube.com/watch?v=rw9AiPNa12A&t=3388s
+#   0:56:35  G16  Approval and acceptance of a snow melt system easement with CD Arena, LLC for private snow melt installed a...  https://www.youtube.com/watch?v=rw9AiPNa12A&t=3395s
+#   0:56:44  G17  Approval and acceptance of an air rights easement with CD Arena, LLC for a building overhang element instal...  https://www.youtube.com/watch?v=rw9AiPNa12A&t=3404s
+#   0:57:01  G18  Approval of the minutes from the City Commission meetings on December 8 and December 15, 2025 and January 5...  https://www.youtube.com/watch?v=rw9AiPNa12A&t=3421s
+#   0:58:07  H1  Approval of a one-year contract extension with the Michigan Municipal Risk Management Authority through Ibe...  https://www.youtube.com/watch?v=rw9AiPNa12A&t=3487s
+#   0:59:39  H2  Approval of a sole source purchase with Ferguson Waterworks to provide Neptune Water Meters in the amount o...  https://www.youtube.com/watch?v=rw9AiPNa12A&t=3579s
+#   1:00:59  H3  Approval of RESOLUTION approving MDOT Contract No. 25-5691 for Winchell Avenue and Howard Street infrastruc...  https://www.youtube.com/watch?v=rw9AiPNa12A&t=3659s
+#   1:32:57  Public comment: Agenda item H3 (formerly G11, MDOT Safe Routes to School contract) (3 speakers, first speaker)  https://www.youtube.com/watch?v=rw9AiPNa12A&t=5577s
+#   2:04:27  I1  City Manager’s Report  https://www.youtube.com/watch?v=rw9AiPNa12A&t=7467s
+#   2:08:33  Commissioner comments (5 members, first topic)  https://www.youtube.com/watch?v=rw9AiPNa12A&t=7713s
+# End of chapters
 
 --- 0:01:50 | https://www.youtube.com/watch?v=rw9AiPNa12A&t=110s
 [0:01:50] Blackened chicken. Yesterday, I get a hot.

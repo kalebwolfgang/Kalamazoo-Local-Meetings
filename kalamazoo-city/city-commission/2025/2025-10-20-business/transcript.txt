@@ -3,6 +3,61 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:05:05  B4a  Imagine a Day Without Water  https://www.youtube.com/watch?v=6Us9dwCFNV4&t=305s
+#   0:08:25  B4b  First Responder Day  https://www.youtube.com/watch?v=6Us9dwCFNV4&t=505s
+#   0:11:13  B4c  Lights On Afterschool  https://www.youtube.com/watch?v=6Us9dwCFNV4&t=673s
+#   0:16:08  B4d  Kalamazoo Ladies' Library Association - Michigan Women's Hall of Fame Induction  https://www.youtube.com/watch?v=6Us9dwCFNV4&t=968s
+#   0:19:40  C  Adoption of formal agenda  https://www.youtube.com/watch?v=6Us9dwCFNV4&t=1180s
+#   0:21:44  Public comment: General public comment (20 speakers, first speaker)  https://www.youtube.com/watch?v=6Us9dwCFNV4&t=1304s
+#   1:22:07  L1  Selection of a City Manager Candidate  https://www.youtube.com/watch?v=6Us9dwCFNV4&t=4927s
+#   2:36:16  F1  Public hearing to approve a Substantial Amendment to the 2025 Action Plan to allocate CDBG and HOME Funding.  https://www.youtube.com/watch?v=6Us9dwCFNV4&t=9376s
+#   2:41:12  Public comment: Public hearing F1 (2025 Action Plan Substantial Amendment) (1 speaker, first speaker)  https://www.youtube.com/watch?v=6Us9dwCFNV4&t=9672s
+#   2:44:58  F2  Public hearing to receive comments on a RESOLUTION approving an application for a Commercial Redevelopment...  https://www.youtube.com/watch?v=6Us9dwCFNV4&t=9898s
+#   2:50:50  F3  Public hearing to receive comments on a RESOLUTION approving an application for a Commercial Rehabilitation...  https://www.youtube.com/watch?v=6Us9dwCFNV4&t=10250s
+#   2:53:01  G1  Approval of a contract supplemental and change Order #1 with Wightman for Design Engineering of the Cork St...  https://www.youtube.com/watch?v=6Us9dwCFNV4&t=10381s
+#   2:53:19  G2  Approval of a contract with Anlaan Corporation for Academy Street sidewalk improvement in the amount of $12...  https://www.youtube.com/watch?v=6Us9dwCFNV4&t=10399s
+#   2:53:30  G3  Approval of a one-year contract extension with Gabriel, Roeder, Smith & Company for the purchase of actuari...  https://www.youtube.com/watch?v=6Us9dwCFNV4&t=10410s
+#   2:53:41  G4  Approval of a professional service agreement with Jones & Henry Engineers, LTD. for F Avenue & 28th St Tran...  https://www.youtube.com/watch?v=6Us9dwCFNV4&t=10421s
+#   2:53:58  G5  Approval of a Sole Source purchase with Michigan Security and Lock for Access Controls on the 150 E. Crosst...  https://www.youtube.com/watch?v=6Us9dwCFNV4&t=10438s
+#   2:54:12  G6  Approval of a contract supplemental and change order with AVB Construction, LLC for Construction Management...  https://www.youtube.com/watch?v=6Us9dwCFNV4&t=10452s
+#   2:54:26  G7  Approval of a contact supplemental and change order with Intersect Studio for the 150 E. Crosstown Parkway...  https://www.youtube.com/watch?v=6Us9dwCFNV4&t=10466s
+#   2:54:39  G8  Approval of sole source purchase with BS&A to upgrade to the Cloud in the amount of $358,565.  https://www.youtube.com/watch?v=6Us9dwCFNV4&t=10479s
+#   2:54:48  G9  Approval of a contract supplemental and change order with Corby Energy Services Inc for sanitary sewer reha...  https://www.youtube.com/watch?v=6Us9dwCFNV4&t=10488s
+#   2:55:06  G10  Adoption of a RESOLUTION authorizing the City Clerk to sign an Intergovernmental Agreement for Early Voting...  https://www.youtube.com/watch?v=6Us9dwCFNV4&t=10506s
+#   2:55:17  G11  Adoption of a RESOLUTION approving a Transformational Brownfield Plan for 261 E Kalamazoo Ave, 227 W Michig...  https://www.youtube.com/watch?v=6Us9dwCFNV4&t=10517s
+#   2:55:25  G12  Adoption of a RESOLUTION approving an Affordable Housing Agreement between the City of Kalamazoo, the Brown...  https://www.youtube.com/watch?v=6Us9dwCFNV4&t=10525s
+#   2:55:45  G13  Approval of the use of $12,000 from the City Commission Initiatives budget to support the annual Shop with...  https://www.youtube.com/watch?v=6Us9dwCFNV4&t=10545s
+#   2:55:54  G14  Approval of an updated Endowment Investment Allocation.  https://www.youtube.com/watch?v=6Us9dwCFNV4&t=10554s
+#   2:55:54  G15  Approval of the 2025-2028 Intergovernmental Fire Protection Hazardous Materials Incident Response Agreement.  https://www.youtube.com/watch?v=6Us9dwCFNV4&t=10554s
+#   2:56:10  G16  Approval of an Economic Development Corporation Economic Initiative Fund Loan to Main Street East, LLC in t...  https://www.youtube.com/watch?v=6Us9dwCFNV4&t=10570s
+#   2:56:20  G17  Approval of Economic Development Corporation Economic Initiative Fund Loan to Kzoo Cream, LLC in the amount...  https://www.youtube.com/watch?v=6Us9dwCFNV4&t=10580s
+#   2:56:28  G18  Acceptance of the Safe Routes to School Grant of $407,549 to improve safety and connectivity for students a...  https://www.youtube.com/watch?v=6Us9dwCFNV4&t=10588s
+#   2:57:18  H1  Adoption of a RESOLUTION adopting the Kalamazoo West Gateway Plan.  https://www.youtube.com/watch?v=6Us9dwCFNV4&t=10638s
+#   3:22:10  H2  Approval of a Purchase Agreement for the purchase of 1216 South Burdick Street, 1222 South Burdick Street...  https://www.youtube.com/watch?v=6Us9dwCFNV4&t=12130s
+#   3:23:38  H3  Acceptance of a subrecipient agreement with the Michigan Department of Transportation and authorization of...  https://www.youtube.com/watch?v=6Us9dwCFNV4&t=12218s
+#   3:27:09  H4  Approval of the following contracts for the 150 East Crosstown Facility Renovation Project in the total amo...  https://www.youtube.com/watch?v=6Us9dwCFNV4&t=12429s
+#   3:27:09  H4a  Approval of a Contract with Versatile Roofing Systems, Inc. for Metal Siding on the 150 East Crosstown Faci...  https://www.youtube.com/watch?v=6Us9dwCFNV4&t=12429s
+#   3:27:09  H4b  Approval of a Contract with Cusack’s Masonry Restoration, Inc. for the Masonry Work at 150 East Crosstown F...  https://www.youtube.com/watch?v=6Us9dwCFNV4&t=12429s
+#   3:27:09  H4c  Approval of a Contract with Mall City Mechanical for Plumbing on the 150 East Crosstown Facility Renovation...  https://www.youtube.com/watch?v=6Us9dwCFNV4&t=12429s
+#   3:27:09  H4d  Approval of a Contract with Vork Brothers Painting for Painting and Wall Coverings on the 150 East Crosstow...  https://www.youtube.com/watch?v=6Us9dwCFNV4&t=12429s
+#   3:27:09  H4e  Approval of a Contract with Woodsmith’s Custom Millwork for Finish Carpentry on the 150 East Crosstown Faci...  https://www.youtube.com/watch?v=6Us9dwCFNV4&t=12429s
+#   3:27:09  H4f  Approval of a Contract with Woodsmith’s Custom Millwork for Cabinetry on the 150 East Crosstown Facility Re...  https://www.youtube.com/watch?v=6Us9dwCFNV4&t=12429s
+#   3:27:09  H4g  Approval of a Contract with S.A. Morman and Company for Doors and Hardware on the 150 East Crosstown Facili...  https://www.youtube.com/watch?v=6Us9dwCFNV4&t=12429s
+#   3:27:09  H4h  Approval of a Contract with James E. Fulton & Sons for Site Work on the 150 East Crosstown Facility Renovat...  https://www.youtube.com/watch?v=6Us9dwCFNV4&t=12429s
+#   3:27:09  H4i  Approval of a Contract with Specialized Demolition for the Demolition Work on the 150 East Crosstown Facili...  https://www.youtube.com/watch?v=6Us9dwCFNV4&t=12429s
+#   3:27:09  H4j  Approval of a Contract with Earley and Associates, Inc. for the Concrete Work at 150 East Crosstown Facilit...  https://www.youtube.com/watch?v=6Us9dwCFNV4&t=12429s
+#   3:27:09  H4k  Approval of a Contract with Division 5 Metalworks and Building Restoration, Inc. for the Structural Steel W...  https://www.youtube.com/watch?v=6Us9dwCFNV4&t=12429s
+#   3:27:09  H4l  Approval of a Contract with Hazelhoff Builders, Inc. for General Trades at 150 East Crosstown Facility Reno...  https://www.youtube.com/watch?v=6Us9dwCFNV4&t=12429s
+#   3:27:09  H4m  Approval of a Contract with Midwest Glass and Mirror LLC, for Aluminum and Glass Glazing on the 150 East Cr...  https://www.youtube.com/watch?v=6Us9dwCFNV4&t=12429s
+#   3:27:09  H4n  Approval of a Contract with Ritsema Associates for Flooring on the 150 East Crosstown Facility Renovation P...  https://www.youtube.com/watch?v=6Us9dwCFNV4&t=12429s
+#   3:27:09  H4o  Approval of a Contract with Kalamazoo Mechanical, Inc. for Heating, Ventilation, and Air-Conditioning on th...  https://www.youtube.com/watch?v=6Us9dwCFNV4&t=12429s
+#   3:27:09  H4p  Approval of a Contract with The Bouma Corporation for Drywall, Insulation and Ceilings on the 150 East Cros...  https://www.youtube.com/watch?v=6Us9dwCFNV4&t=12429s
+#   3:27:09  H4q  Approval of a Contract with Moore Electrical Service, Inc. for Electrical and Data Cabling on the 150 East...  https://www.youtube.com/watch?v=6Us9dwCFNV4&t=12429s
+#   3:49:00  Commissioner comments (2 members, first topic)  https://www.youtube.com/watch?v=6Us9dwCFNV4&t=13740s
+# End of chapters
 
 --- 0:00:00 | https://www.youtube.com/watch?v=6Us9dwCFNV4&t=0s
 [0:00:00] interrupt all that and get to the work of the evening. And what I will do now then is call this business meeting of the Kazoo City Commission to order for Monday, October 20th, 2025. [0:00:07] In the first order business, roll call. Clerk Borling.

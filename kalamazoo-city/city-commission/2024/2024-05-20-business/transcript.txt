@@ -3,6 +3,24 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:06:17  B4a  Period Poverty Awareness Week  https://www.youtube.com/watch?v=fApwhLNR3Z8&t=377s
+#   0:11:09  B4b  Remembering Sid Williams Jr.  https://www.youtube.com/watch?v=fApwhLNR3Z8&t=669s
+#   0:17:43  B4c  Supporting Local Autonomy for Rent Control Policies  https://www.youtube.com/watch?v=fApwhLNR3Z8&t=1063s
+#   0:28:11  C  Adoption of formal agenda  https://www.youtube.com/watch?v=fApwhLNR3Z8&t=1691s
+#   0:29:07  Public comment: General public comment (7 speakers, first speaker)  https://www.youtube.com/watch?v=fApwhLNR3Z8&t=1747s
+#   0:48:37  G1  Approval of a professional service agreement with Prein & Newhof for Construction Engineering for the EPA n...  https://www.youtube.com/watch?v=fApwhLNR3Z8&t=2917s
+#   0:48:37  G3  Approval and acceptance of a public infrastructure easement from 19 PROPS, LLC for Parcel #06-28-499-002 in...  https://www.youtube.com/watch?v=fApwhLNR3Z8&t=2917s
+#   0:49:58  H1  First reading of an ordinance to amend the Kalamazoo City Code, Chapter 2- Article X Employee Retirement Sy...  https://www.youtube.com/watch?v=fApwhLNR3Z8&t=2998s
+#   0:51:50  H2  Adoption of a RESOLUTION adopting a FY2025 Drinking Water State Revolving Fund project plan for drinking wa...  https://www.youtube.com/watch?v=fApwhLNR3Z8&t=3110s
+#   1:48:19  G2  Approval of an agreement with Western Michigan University to conduct a multi- year study of the economic vi...  https://www.youtube.com/watch?v=fApwhLNR3Z8&t=6499s
+#   1:48:54  Public comment: Agenda item G2 (WMU downtown economic vitality study) (1 speaker, first speaker)  https://www.youtube.com/watch?v=fApwhLNR3Z8&t=6534s
+#   1:55:24  I1  City Manager’s Report  https://www.youtube.com/watch?v=fApwhLNR3Z8&t=6924s
+#   1:57:06  Commissioner comments (4 members, first topic)  https://www.youtube.com/watch?v=fApwhLNR3Z8&t=7026s
+#   2:05:34  N1  Closed session to discuss pending litigation and an attorney-client privileged communication.  https://www.youtube.com/watch?v=fApwhLNR3Z8&t=7534s
+# End of chapters
 
 --- 0:00:28 | https://www.youtube.com/watch?v=fApwhLNR3Z8&t=28s
 [0:00:28] e

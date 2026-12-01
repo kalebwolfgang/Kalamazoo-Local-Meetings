@@ -3,6 +3,13 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:03:05  Public comment: General public comment (1 speaker, first speaker)  https://www.youtube.com/watch?v=_HzfrsdW5C0&t=185s
+#   0:04:54  D1  Economic Development Division and Strategy Update  https://www.youtube.com/watch?v=_HzfrsdW5C0&t=294s
+#   1:11:56  CS  Closed session to discuss an attorney-client privileged communication  https://www.youtube.com/watch?v=_HzfrsdW5C0&t=4316s
+# End of chapters
 
 --- 0:01:59 | https://www.youtube.com/watch?v=_HzfrsdW5C0&t=119s
 [0:01:59] 10 20 26. [0:02:02] Clerk borrowing, please call the roll. [0:02:06] Commissioner Hess, present Commissioner Hoffman, present Commissioner Praedel. [0:02:10] Commissioner Slaby Slavey present Commissioner Wilson. [0:02:15] Present, vice mayor Duncan here. Mayor Anderson here. [0:02:19] Thank you clerk. Boing. May I please have a motion to excuse Commissioner? Praedel.

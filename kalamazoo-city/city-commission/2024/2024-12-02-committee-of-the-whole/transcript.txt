@@ -3,6 +3,12 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:02:51  F1  Obsolete Property Rehabilitation Act (OPRA) Presentation  https://www.youtube.com/watch?v=z02bN35dPHY&t=171s
+#   0:22:21  F2  Bronco Commons Project Presentation  https://www.youtube.com/watch?v=z02bN35dPHY&t=1341s
+# End of chapters
 
 --- 0:00:00 | https://www.youtube.com/watch?v=z02bN35dPHY&t=0s
 [0:00:00] e

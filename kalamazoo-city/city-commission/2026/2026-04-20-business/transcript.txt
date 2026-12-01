@@ -3,6 +3,37 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:07:51  B4a  Proclamation: National Work Zone Awareness Week, April 20-24, 2026  https://www.youtube.com/watch?v=jnTLBXQYHik&t=471s
+#   0:10:53  B4b  Proclamation: Arbor Day, April 24, 2026  https://www.youtube.com/watch?v=jnTLBXQYHik&t=653s
+#   0:13:12  B4c  Proclamation: Earth Day, April 22, 2026  https://www.youtube.com/watch?v=jnTLBXQYHik&t=792s
+#   0:15:43  B4d  Proclamation: International Compost Awareness Week, May 3 - May 9, 2026  https://www.youtube.com/watch?v=jnTLBXQYHik&t=943s
+#   0:19:31  B4e  Proclamation: April as Kalamazoo Valley Community College Month  https://www.youtube.com/watch?v=jnTLBXQYHik&t=1171s
+#   0:23:32  C  Adoption of formal agenda  https://www.youtube.com/watch?v=jnTLBXQYHik&t=1412s
+#   0:25:13  Public comment: General public comment (28 speakers, first speaker)  https://www.youtube.com/watch?v=jnTLBXQYHik&t=1513s
+#   2:06:51  F1  Public hearing to receive comments on the Program Year 2026 Action Plan required by the U.S. Department of...  https://www.youtube.com/watch?v=jnTLBXQYHik&t=7611s
+#   2:16:13  Public comment: Public hearing F1 (PY 2026 HUD Action Plan) (10 speakers, first speaker)  https://www.youtube.com/watch?v=jnTLBXQYHik&t=8173s
+#   2:41:23  G1  Approval of a contract extension with Eco-Patcher, Inc. for 2026 spray patching in the amount of $129,600.  https://www.youtube.com/watch?v=jnTLBXQYHik&t=9683s
+#   2:41:35  G2  Approval of a contract with L&T Painting for the Beech Water Storage Tank rehab project in the amount of $2...  https://www.youtube.com/watch?v=jnTLBXQYHik&t=9695s
+#   2:41:44  G3  Approval of a two-year professional service agreement with Stantec for water rate and water financial consu...  https://www.youtube.com/watch?v=jnTLBXQYHik&t=9704s
+#   2:42:02  G4  Approval of a professional service agreement with Niswander Environmental, LLC for the Spring Valley Dam im...  https://www.youtube.com/watch?v=jnTLBXQYHik&t=9722s
+#   2:42:15  G5  Approval of professional service agreement with Prein & Newhof for construction engineering services relate...  https://www.youtube.com/watch?v=jnTLBXQYHik&t=9735s
+#   2:42:27  G6  Approval of a contract supplemental and change order with Tetra Tech, Inc. for phase 2 of the pump stations...  https://www.youtube.com/watch?v=jnTLBXQYHik&t=9747s
+#   2:42:43  G7  Adoption of a RESOLUTION authorizing the Community Planning and Economic Development Director as the City's...  https://www.youtube.com/watch?v=jnTLBXQYHik&t=9763s
+#   2:42:59  G8  Approval of the following appointment and term extensions for boards and commissions: - the appointment of...  https://www.youtube.com/watch?v=jnTLBXQYHik&t=9779s
+#   2:43:41  G9  Approval of a utility easement agreement with KSRR, LLC for sanitary sewer installed as part of the Kalamaz...  https://www.youtube.com/watch?v=jnTLBXQYHik&t=9821s
+#   2:43:47  G10  Approval of a non-motorized path easement agreement with CD Arena, LLC for non-motorized path installed as...  https://www.youtube.com/watch?v=jnTLBXQYHik&t=9827s
+#   2:43:56  G11  Approval of the minutes from the City Commission meetings on April 6, 2026.  https://www.youtube.com/watch?v=jnTLBXQYHik&t=9836s
+#   2:44:53  H1  Approval of the sale of 808 Simpson Street to Kalamazoo Neighborhood Housing Services for the sale price of...  https://www.youtube.com/watch?v=jnTLBXQYHik&t=9893s
+#   2:46:09  H2  Authorization for the Brownfield Redevelopment Authority to accept a Brownfield Redevelopment Grant from th...  https://www.youtube.com/watch?v=jnTLBXQYHik&t=9969s
+#   2:47:28  I1  City Manager’s Report  https://www.youtube.com/watch?v=jnTLBXQYHik&t=10048s
+#   2:49:30  I2  City Clerk's Report  https://www.youtube.com/watch?v=jnTLBXQYHik&t=10170s
+#   2:50:54  Commissioner comments (3 members, first topic)  https://www.youtube.com/watch?v=jnTLBXQYHik&t=10254s
+#   3:07:53  N1  Closed session to discuss labor negotiations.  https://www.youtube.com/watch?v=jnTLBXQYHik&t=11273s
+#   3:43:50  N1a  Approval of a collective bargaining agreement with the Kalamazoo Municipal Employees Association (KMEA) for...  https://www.youtube.com/watch?v=jnTLBXQYHik&t=13430s
+# End of chapters
 
 --- 0:03:10 | https://www.youtube.com/watch?v=jnTLBXQYHik&t=190s
 [0:03:10] Hello? Hello everyone. It's nice.

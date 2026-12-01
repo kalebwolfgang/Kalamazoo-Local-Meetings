@@ -3,6 +3,28 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:11:28  B3a  Presentation of the 2026 Social Justice Youth Awards  https://www.youtube.com/watch?v=eSdMoRZE6y4&t=688s
+#   0:55:55  B4a  Proclamation: Northside Ministerial Alliance 50 Year Anniversary  https://www.youtube.com/watch?v=eSdMoRZE6y4&t=3355s
+#   1:23:46  C  Adoption of formal agenda  https://www.youtube.com/watch?v=eSdMoRZE6y4&t=5026s
+#   1:27:44  Public comment: General public comment (39 speakers, first speaker)  https://www.youtube.com/watch?v=eSdMoRZE6y4&t=5264s
+#   3:16:17  G1  Approval of a 2026 Support Services Agreement with the Foundation for Excellence in the amount of $55,000.  https://www.youtube.com/watch?v=eSdMoRZE6y4&t=11777s
+#   3:16:26  G2  Approval of a contract supplemental and change order with LD Docsa Associates, Inc. for Water System Corros...  https://www.youtube.com/watch?v=eSdMoRZE6y4&t=11786s
+#   3:16:43  G3  Approval of a contract with Salesforce for 311 Customer Relationship Management (CRM) software through the...  https://www.youtube.com/watch?v=eSdMoRZE6y4&t=11803s
+#   3:16:58  G4  Approval of 3-Year term contract with Besco Water Treatment, Inc. for Water Filters in the amount of $372,540.  https://www.youtube.com/watch?v=eSdMoRZE6y4&t=11818s
+#   3:17:07  G5  Approval of the 2026 and 2027 renewal with ASU Group for excess workers' compensation premium in the amount...  https://www.youtube.com/watch?v=eSdMoRZE6y4&t=11827s
+#   3:17:20  G6  Adoption of a RESOLUTION designating polling facilities to be used for the City's voting precincts during t...  https://www.youtube.com/watch?v=eSdMoRZE6y4&t=11840s
+#   3:17:32  G7  It is recommended that the City Commission accept a recommendation by the Regional Bridge Council to includ...  https://www.youtube.com/watch?v=eSdMoRZE6y4&t=11852s
+#   3:17:52  G8  Approval of the appointment and assignment of City Commissioners to various committees, boards, and commiss...  https://www.youtube.com/watch?v=eSdMoRZE6y4&t=11872s
+#   3:17:52  G9  Approval of the following reappointments to the Parks and Recreation Advisory Board: the appointment of Isa...  https://www.youtube.com/watch?v=eSdMoRZE6y4&t=11872s
+#   3:35:39    City Manager remarks before the public hearing (not an agenda item)  https://www.youtube.com/watch?v=eSdMoRZE6y4&t=12939s
+#   3:36:50  F1  A Public Hearing to adopt an ORDINANCE to rezone the property at 4301 Stadium Drive from RM-15 (Residential...  https://www.youtube.com/watch?v=eSdMoRZE6y4&t=13010s
+#   4:44:46  Public comment: Public hearing F1 (4301 Stadium Drive rezoning) (67 speakers, first speaker)  https://www.youtube.com/watch?v=eSdMoRZE6y4&t=17086s
+#   7:27:00  I1  City Manager's Report  https://www.youtube.com/watch?v=eSdMoRZE6y4&t=26820s
+#   7:27:38  Commissioner comments (5 members, first topic)  https://www.youtube.com/watch?v=eSdMoRZE6y4&t=26858s
+# End of chapters
 
 --- 0:08:52 | https://www.youtube.com/watch?v=eSdMoRZE6y4&t=532s
 [0:08:52] Y'all set? All set, colleagues. All right. Looks like it. [0:08:56] Well, I hate to interrupt this friendly conversation, but it is a little after 6 here, so we want to get started. [0:09:04] It is amazing to see uh all the beautiful people here in the chambers this evening. [0:09:11] uh and we're going to get our meeting here started so we can get on with these auspicious events. So to start our meeting, I'm going to call to order the Kazoo City Commission for Monday, January 26th, 2026.

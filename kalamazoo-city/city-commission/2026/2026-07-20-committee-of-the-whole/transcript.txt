@@ -3,6 +3,13 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:05:06  Public comment: General public comment (7 speakers, first speaker)  https://www.youtube.com/watch?v=_SyWq7gym08&t=306s
+#   0:22:48  D1  Presentation on proposed amendments to City Commission Policy 30.9, the Marihuana Social Equity Policy.  https://www.youtube.com/watch?v=_SyWq7gym08&t=1368s
+#   0:56:22  D2  Closed session to discuss pending litigation.  https://www.youtube.com/watch?v=_SyWq7gym08&t=3382s
+# End of chapters
 
 --- 0:03:18 | https://www.youtube.com/watch?v=_SyWq7gym08&t=198s
 [0:03:18] Oh, the phone. I'm gonna tell you all this. You can pass it down online.

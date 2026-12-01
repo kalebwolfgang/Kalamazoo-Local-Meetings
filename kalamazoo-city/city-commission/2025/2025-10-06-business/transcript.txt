@@ -3,6 +3,41 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:04:31  B4a  Juvenile Justice Awareness Month  https://www.youtube.com/watch?v=DyZj8KaXRss&t=271s
+#   0:10:24  C  Adoption of formal agenda  https://www.youtube.com/watch?v=DyZj8KaXRss&t=624s
+#   0:11:40  D1  The Arts Council of Greater Kalamazoo: Director Kirsten Chesak and Programs Director Kim Shaw  https://www.youtube.com/watch?v=DyZj8KaXRss&t=700s
+#   0:13:53  D2  Transformational Brownfield Plan: Communication to the Commission  https://www.youtube.com/watch?v=DyZj8KaXRss&t=833s
+#   0:35:36  Public comment: General public comment (8 speakers, first speaker)  https://www.youtube.com/watch?v=DyZj8KaXRss&t=2136s
+#   0:52:39  L1  Approval of the City Manager Candidate Interview List  https://www.youtube.com/watch?v=DyZj8KaXRss&t=3159s
+#   1:35:29  G1  Approval of a one-year contract with PVS Chemical Solutions to provide liquid sodium bisulfite for wastewat...  https://www.youtube.com/watch?v=DyZj8KaXRss&t=5729s
+#   1:35:43  G2  Approval of a professional service agreement with Prein & Newhof for the design of the 35th Street and M96...  https://www.youtube.com/watch?v=DyZj8KaXRss&t=5743s
+#   1:35:56  G3  Approval of a contract with County Line Nurseries for 2025 Tree Planting in the amount of $115,250.  https://www.youtube.com/watch?v=DyZj8KaXRss&t=5756s
+#   1:36:06  G4  Approval of a contract with Jones Chemical Inc. for the purchase of liquid chlorine cylinders for water tre...  https://www.youtube.com/watch?v=DyZj8KaXRss&t=5766s
+#   1:36:17  G5  Approval of a contract supplemental and change order with The Foster Group to finalize development of the 2...  https://www.youtube.com/watch?v=DyZj8KaXRss&t=5777s
+#   1:36:32  G6  Approval of a contract with Division 7 Building Contractors for primary settling roof replacement, raw pump...  https://www.youtube.com/watch?v=DyZj8KaXRss&t=5792s
+#   1:36:47  G7  Approval of a contract with Carus LLC for sodium hexametaphosphate in the amount of $199,320.  https://www.youtube.com/watch?v=DyZj8KaXRss&t=5807s
+#   1:36:57  G8  Approval of a one-year contract with Water Solutions Unlimited for the purchase of fluorosilicic acid for w...  https://www.youtube.com/watch?v=DyZj8KaXRss&t=5817s
+#   1:37:05  G9  Approval of a contract extension with Mission North for downtown parking and mobility consulting in the amo...  https://www.youtube.com/watch?v=DyZj8KaXRss&t=5825s
+#   1:37:18  G10  Approval of a contract supplemental and change order with LD Docsa Associates, Inc. for water system corros...  https://www.youtube.com/watch?v=DyZj8KaXRss&t=5838s
+#   1:37:33  G11  Approval of the purchase of one Elgin Pelican Sweeper from MacQueen Equipment, LLC, dba Bell Equipment Co...  https://www.youtube.com/watch?v=DyZj8KaXRss&t=5853s
+#   1:37:51  G12  Approval of a contract with RW LaPine to replace the galvanized domestic water pipe at Kalamazoo City Hall...  https://www.youtube.com/watch?v=DyZj8KaXRss&t=5871s
+#   1:38:01  G13  Approval of a contract with Elhorn Engineering Company for the purchase of liquid phosphate for water treat...  https://www.youtube.com/watch?v=DyZj8KaXRss&t=5881s
+#   1:38:14  G14  Approval of a contract with Republic Services for the rental, placement, and removal of roll-off containers...  https://www.youtube.com/watch?v=DyZj8KaXRss&t=5894s
+#   1:38:28  G15  Approval of a one-year contract with Rowell Chemical to provide liquid sodium hypochlorite for wastewater t...  https://www.youtube.com/watch?v=DyZj8KaXRss&t=5908s
+#   1:38:40  G16  Adoption of a RESOLUTION setting a Public Hearing for October 20, 2025 to consider an application from 19 P...  https://www.youtube.com/watch?v=DyZj8KaXRss&t=5920s
+#   1:38:47  G17  Adoption of a RESOLUTION setting a Public Hearing for October 20, 2025 to consider an application from ACW...  https://www.youtube.com/watch?v=DyZj8KaXRss&t=5927s
+#   1:39:11  G18  Approval and acceptance of public utility easements with Michiana Land Development, LLC for water main inst...  https://www.youtube.com/watch?v=DyZj8KaXRss&t=5951s
+#   1:39:19  G19  Approval of the minutes from the City Commission meetings on September 15, 2025.  https://www.youtube.com/watch?v=DyZj8KaXRss&t=5959s
+#   1:39:28  G20  Approval of a Purchase Agreement for the purchase of 1216 South Burdick Street, 1222 South Burdick Street...  https://www.youtube.com/watch?v=DyZj8KaXRss&t=5968s
+#   1:40:34  H1  Approval of the purchase of 6086 E. Michigan Avenue from Scott Smelker and Serih Smelker for $249,300.  https://www.youtube.com/watch?v=DyZj8KaXRss&t=6034s
+#   1:46:33  H2  Adoption of a RESOLUTION establishing the Porter Street Neighborhood Enterprise Zone (NEZ).  https://www.youtube.com/watch?v=DyZj8KaXRss&t=6393s
+#   1:57:01  Public comment: Agenda item H2 (Porter Street NEZ) (2 speakers, first speaker)  https://www.youtube.com/watch?v=DyZj8KaXRss&t=7021s
+#   2:00:29  I1  City Manager’s Report  https://www.youtube.com/watch?v=DyZj8KaXRss&t=7229s
+#   2:05:45  Commissioner comments (4 members, first topic)  https://www.youtube.com/watch?v=DyZj8KaXRss&t=7545s
+# End of chapters
 
 --- 0:01:05 | https://www.youtube.com/watch?v=DyZj8KaXRss&t=65s
 [0:01:05] So, we ready to go here, colleagues? Okay. [0:01:10] Nice to see everybody. It's been just a few minutes since we left our previous meeting. So, nice to have you all back here and nice to uh see everybody here in the chambers this evening. [0:01:18] So, the first order of business is just to call this business meeting of the Kazoo City Commission for Monday, October 6th, 2025 to order and ask Clerk Borling to uh perform the roll call. [0:01:33] Commissioner Cooney, present.

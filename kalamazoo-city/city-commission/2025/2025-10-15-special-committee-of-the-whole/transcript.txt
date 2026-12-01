@@ -3,6 +3,14 @@
 # Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
 # Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
 # Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:05:40  C1  Interview of City Manager Candidates  https://www.youtube.com/watch?v=xRw1zpSANGM&t=340s
+#   3:54:21  Public comment: General public comment (8 speakers, first speaker)  https://www.youtube.com/watch?v=xRw1zpSANGM&t=14061s
+#   4:10:29  Commissioner comments (3 members, first topic)  https://www.youtube.com/watch?v=xRw1zpSANGM&t=15029s
+#   4:18:48  E  Motion to recess the meeting until 7:00 a.m. on Friday, October 17, 2025  https://www.youtube.com/watch?v=xRw1zpSANGM&t=15528s
+# End of chapters
 
 --- 0:04:04 | https://www.youtube.com/watch?v=xRw1zpSANGM&t=244s
 [0:04:04] I've only seen you I mean, can the community see those if they're interested at some point?
