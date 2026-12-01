@@ -26,6 +26,7 @@ Files in this folder:
   appointments.csv    one row per board appointment or reappointment (0 rows), from the agenda item titles
   commissioner-comments.csvone row per topic in commissioner comments (2 rows), with time and exact quote
   commissioner-comments.csvone row per topic in commissioner comments (2 rows), with time and exact quote
+  commissioner-comments.csvone row per topic in commissioner comments (2 rows), with time and exact quote
 
 Notes:
   Staff record issue: these minutes were posted on CivicClerk on 2024-03-12 as an unsigned DRAFT with a blank approval date, and none of the 145 City Commission agendas from February 19, 2024 through November 23, 2026 lists them for approval (checked 2026-11-30 with plainText=true).
