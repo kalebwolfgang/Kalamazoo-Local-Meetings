@@ -37,6 +37,8 @@ Do not pull a whole transcript into the chat. It is far too big. Copy it in the 
 4. Go to `https://github.com/kalebwolfgang/Kalamazoo-Local-Meetings/new/raw-inputs?filename=inputs/DATE-TYPE/transcript-paste.txt`, click in the editor, press `ctrl+v`, then commit. This JavaScript clicks both buttons (wait about 2 seconds after loading and after pasting first): find the button whose text starts with "Commit changes", click it, wait about 1 second, then click the `[role=dialog]` button whose text is exactly "Commit changes".
 5. Check the file size on the branch afterwards.
 
+**Which computer (Nov 30, 2026):** Kaleb works from a Windows PC (Chrome "Browser 1") and a Mac (Chrome "Browser 2"). Both can be connected at once, and the tools default to the last one picked, so run `list_connected_browsers` and `select_browser` for the computer he says he is on before any browser work. On Windows use ctrl for copy and paste; on the Mac use cmd. Screen sizes differ, so always take a screenshot first and use its coordinates.
+
 **On Kaleb's Mac (Nov 30, 2026):** the same steps work with cmd instead of ctrl (cmd+a, cmd+c, cmd+v). The screen there is about 1456x824: the two test textareas at CSS left 950, top 300 and 450 are clicked at about (1100,350) and (1100,500), and the GitHub editor at about (800,400). Wait 1 second between each click and key press; without the waits the copy sometimes came up empty. Captions can be missing on a video (Aug 12, 2024 CoW): check `captionTracks` in the watch page HTML before copying. Take a screenshot first and use its frame: in the Apr to Jun 2024 batch the screenshot frame was 1568x764, where the two textareas were at about (900,290) and (900,410), not (1100,350) and (1100,500).
 
 **Finding the IDs**
