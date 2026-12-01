@@ -1,0 +1,40 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Business Meeting
+Date: 2026-10-05
+Scheduled start: 7:00 PM
+Called to order: not recorded (minutes not posted yet)
+Adjourned: not recorded (minutes not posted yet)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=_4dKlNpHa4M
+Note: the meeting starts about 5 minutes and 25 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/2539/files/agenda/5477
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/2539/files/agenda/5478
+Minutes: not posted on CivicClerk yet (checked 2026-11-30). Add them when they are posted.
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 654 blocks, each sentence timestamped (1343 timestamps)
+  agenda.txt      full agenda text
+  public-comment.csv  one row per public comment speaker (4 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (16 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (16 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
+  votes.csv           one row per Commissioner per vote (63 rows), worked out from the counts and names in agenda-items.csv
+  appointments.csv    one row per board appointment or reappointment (2 rows), from the agenda item titles
+  commissioner-comments.csvone row per topic in commissioner comments (23 rows), with time and exact quote
+  packet/         full agenda packet split into 11 agenda items and 19 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Staff record issue: no minutes are posted on CivicClerk (checked 2026-11-30), and no Business Meeting agenda from October 5 through November 23, 2026 has an item to approve them.
+  Staff record issue: I2: Assistant City Planner Durkee said the 2025 Planning Commission annual report lists the Westwood Neighborhood Plan, a 2024 item, by mistake (1:33:49); the page also introduces its list as activities "completed by the Planning Division staff in 2024".
+  Possible staff record issue: CivicClerk lists both the agenda and the agenda packet as published on the day of the meeting (2026-10-05). This may be a re-upload date; the first posting date is not shown.
+  No minutes have been posted, so attendance, votes, movers, public comment names and residency come from the video. Times, outcomes and votes should be checked against the minutes once they are posted.
+  Commissioner Wilson was absent; the Commission excused Commissioner Wilson by voice vote (motion by Commissioner Slaby, supported by Vice Mayor Duncan). All recorded votes were 6-0, 1 absent.
+  This was the first meeting with call-in public comment again. One call came in, but it played back audio of Shona Espinoza's comment in the chambers; staff said someone appeared to be replaying the meeting. No call-in comments are listed.
+  G4 (Oracle cloud migration) was moved to the regular agenda and postponed to October 19, 2026.
+  4 public comments, all in the chambers. Topic tags are AI-assigned.
+
+Related meeting: 2026-10-05-committee-of-the-whole (5:00 PM, same day)

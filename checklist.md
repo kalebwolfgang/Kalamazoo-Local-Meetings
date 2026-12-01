@@ -6,9 +6,9 @@ Goal: every City of Kalamazoo City Commission meeting back to January 2020. So f
 
 ## Summary
 
-- Done: 104
-- Done, waiting on minutes: 29
-- Not started: 9
+- Done: 105
+- Done, waiting on minutes: 30
+- Not started: 7
 - Cancelled: 5
 
 ## Still needed
@@ -42,8 +42,7 @@ Goal: every City of Kalamazoo City Commission meeting back to January 2020. So f
 - 2026-09-08 Committee of the Whole: add minutes once the city posts them
 - 2026-09-08 Business Meeting: add minutes once the city posts them
 - 2026-09-21 Business Meeting: add minutes once the city posts them
-- 2026-10-05 Committee of the Whole: not started
-- 2026-10-05 Business Meeting: not started (Minutes not posted on CivicClerk yet (checked 2026-11-30))
+- 2026-10-05 Business Meeting: add minutes once the city posts them
 - 2026-10-19 Committee of the Whole: not started (Minutes not posted on CivicClerk yet (checked 2026-11-30))
 - 2026-10-19 Business Meeting: not started (Minutes not posted on CivicClerk yet (checked 2026-11-30))
 - 2026-11-09 Committee of the Whole: not started (Minutes not posted on CivicClerk yet (checked 2026-11-30))
@@ -194,8 +193,8 @@ Goal: every City of Kalamazoo City Commission meeting back to January 2020. So f
 | 2026-09-08 | Business Meeting | Done, waiting on minutes | yes | yes | yes | not posted yet | yes | yes | Minutes not posted on CivicClerk and not yet on any agenda for approval (checked 2026-11-30). See info.txt and audit.csv for staff record issues. |
 | 2026-09-21 | Committee of the Whole | Done | yes | yes | same as agenda | yes | yes | yes | Minutes posted only as an unsigned DRAFT and not yet on any agenda for approval (checked 2026-11-30). See info.txt and audit.csv for staff record issues. |
 | 2026-09-21 | Business Meeting | Done, waiting on minutes | yes | yes | yes | not posted yet | yes | yes | Minutes not posted on CivicClerk and not yet on any agenda for approval (checked 2026-11-30). See info.txt and audit.csv for staff record issues. |
-| 2026-10-05 | Committee of the Whole | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
-| 2026-10-05 | Business Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | Minutes not posted on CivicClerk yet (checked 2026-11-30) |
+| 2026-10-05 | Committee of the Whole | Done | yes | yes | same as agenda | yes | yes | yes | Minutes posted only as an unsigned DRAFT and not yet on any agenda for approval (checked 2026-11-30). See info.txt and audit.csv for staff record issues. |
+| 2026-10-05 | Business Meeting | Done, waiting on minutes | yes | yes | yes | not posted yet | yes | yes | Minutes not posted on CivicClerk and not yet on any agenda for approval (checked 2026-11-30). See info.txt and audit.csv for staff record issues. |
 | 2026-10-19 | Committee of the Whole | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | Minutes not posted on CivicClerk yet (checked 2026-11-30) |
 | 2026-10-19 | Business Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | Minutes not posted on CivicClerk yet (checked 2026-11-30) |
 | 2026-11-09 | Committee of the Whole | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | Minutes not posted on CivicClerk yet (checked 2026-11-30) |

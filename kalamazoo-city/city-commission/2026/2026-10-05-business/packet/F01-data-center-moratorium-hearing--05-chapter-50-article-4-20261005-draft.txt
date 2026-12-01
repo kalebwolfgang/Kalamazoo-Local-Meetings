@@ -1,0 +1,400 @@
+# Agenda item F1: Public hearing to receive comments on an ORDINANCE to amend Chapter 50, Article 4.1 of the Zoning Ordinance for a moratorium on data centers and similar uses
+# Attachment: Chapter 50 Article 4 20261005 Draft
+# Packet pages 30-37 of the October 5, 2026 Business Meeting agenda packet. Full text, not summarized.
+
+--- packet page 30 ---
+
+City of Kalamazoo, MI
+
+    § 50-4.1. General provisions.
+    The following general provisions apply to the uses outlined in Table 4.1-1, Use Table.
+    A.     Permitted uses. Uses are either permitted by right, permitted with development
+           standards, or permitted if a special use permit is granted from the Planning
+           Commission.
+
+                                                            Table 4.1-1
+                                                            Use Table
+             Use            Node        LW1        LW2          D1        D2   D3   CNode   CC2   CC
+      Key:
+      P = Permitted
+      S = Special Use
+      PD = Permitted - Development Standards Required
+      Blank cell means the use is not permitted.
+
+      Bed-and-break-                      P          P          PD        P    P             P
+      fast
+      Hotel/motel             P           P          P           P        P    P      P           P
+      Nursing home/                      PD          P          PD        P    P            PD    P
+      assisted living/
+      rehabilitation
+      center/adult fos-
+      ter care
+      Residential (1         PD           P         PD          PD        PD   P     PD      P    PD
+      and 2 units)
+      Residential (3         PD           P          P          PD        P    P     PD      P    PD
+      and 4 units)
+      Residential:           PD           P          P          PD        P    P     PD      P    PD
+      Multifamily (5
+      and more units)
+      Rooming house          PD           P          P          PD        P    P     PD      P    PD
+      Transitional res-                   P          P                         P             P    PD
+      idence
+      Civic/Institutional Uses
+      Assembly               PD           P          P          PD        P    P      P      P    P
+      Assembly, reli-                     S          S                    P    S            PD    P
+      gious
+      College and                         P          P                    P    P             P    P
+      university
+      Hospital                            P          P                    P    P                  P
+      Library and mu-         P           P          P           P        P    P      P      P    P
+      seum
+
+Downloaded from https://ecode360.com/KA2666 on 2026-08-19
+
+                                                                                                       Page 30 of 80
+
+--- packet page 31 ---
+
+City of Kalamazoo, MI
+
+    § 50-4.1                                                                                         § 50-4.1
+
+                                                            Table 4.1-1
+                                                            Use Table
+              Use           Node        LW1        LW2          D1        D2   D3     CNode   CC2      CC
+     Parks, open                          P          P                    PD    P              P        P
+     space, and pre-
+     serve
+     Police and fire                      P          P                    P     P              P        P
+     station
+     School                               P          P                          P              P        P
+     Commercial
+     Adult regulated                                                                                   PD
+     use
+     Agriculture                         PD         PD                         PD             PD        P
+     Day-care center         PD          PD         PD                    PD   PD      PD     PD       PD
+     Entertainment            P           P          P           P        P     P       P      P        P
+     sports (partici-
+     pant - indoor)
+     Entertainment                        S          S                    S     S             PD        P
+     sports (partici-
+     pant - outdoor)
+     General retail           P           P          P           P        P     P       P      P        P
+     General ser-             P           P          P           P        P     P       P      P        P
+     vices
+     Kennels                             PD         PD                         PD             PD        P
+     Office                   P           P          P           P        P     P       P      P        P
+     Outdoor sales                        S          S                          S              S       PD
+     and storage
+     Package liquor          PD          PD                     PD        PD   PD      PD     PD       PD
+     Parking (stand                      PD         PD                    PD   PD             PD       PD
+     alone)
+     Vehicle service                    PD/S       PD/S                        PD/S           PD/S    PD/S
+     Industrial
+     Craftsman in-           PD          PD         PD          PD        PD   PD      PD     PD       PD
+     dustrial
+     Industrial                                     PD
+     Warehouse and                                   S                                                  S
+     distribution
+     Marihuana, Adult-Use Establishments
+     Grower, all                                                                                       PD
+     classes
+     Processor
+
+Downloaded from https://ecode360.com/KA2666 on 2026-08-19
+
+                                                                                                            Page 31 of 80
+
+--- packet page 32 ---
+
+City of Kalamazoo, MI
+
+    § 50-4.1                                                                                      § 50-4.1
+
+                                                            Table 4.1-1
+                                                            Use Table
+             Use            Node        LW1        LW2          D1        D2   D3   CNode   CC2     CC
+     Safety compli-                      PD         PD                    PD   PD           PD      PD
+     ance
+     Secure trans-                                                                                  PD
+     porter
+     Retailer                            PD                     PD        PD   PD           PD      PD
+     Microbusiness,                                 PD                                      PD      PD
+     all classes
+     Designated                                                 PD        PD   PD                   PD
+     consumption
+     lounge
+     Marihuana, Medical
+     Grower, all
+     classes
+     Processor
+     Safety compli-                      PD         PD                    PD   PD           PD      PD
+     ance
+     Secure trans-                                                                          PD      PD
+     porter
+     Provisioning                        PD                     PD        PD   PD           PD      PD
+     center
+
+    B.     Lot type required. Refer to Article 5, Zoning Standards: Lot Types, for additional use
+           standards that may differ based on a ground or upper floor location within a building.
+    C. Required licenses. Any facility that is required to be licensed by the State of Michigan
+       shall have a valid license at all times. It is a violation of this Code to operate at any
+       time without a valid license.
+    D. Moratoriums
+           (1) Data Centers
+
+                (a) The City Commission determines that the approval of data centers may result in or
+                    produce negative impacts on permitted land uses and development and may harm the
+                    public health, safety, and general welfare of property owners and residents of the City
+                    of Kalamazoo.
+
+                (b) A data center is a facility used primarily for the storage, management, processing, and
+                    transmission of digital data, which houses computer network equipment, systems,
+                    servers, appliances and other associated components related to digital data operations.
+                    The facility may also include air handlers, power generators, water cooling and storage
+                    facilities, utility substations, and other associated utility infrastructure to support
+                    sustained operations at the date center. Some examples of data centers include:
+                    hyperscale; colocation; edge; and enterprise.
+
+Downloaded from https://ecode360.com/KA2666 on 2026-08-19
+
+                                                                                                         Page 32 of 80
+
+--- packet page 33 ---
+
+City of Kalamazoo, MI
+
+    § 50-4.1                                                                                       § 50-4.1
+
+                (c) The City Commission has received from the public a multitude of land use compatibility
+                    and environmental concerns regarding data centers and their operation which include,
+                    but are not limited to, noise, vibrations, harmful decibel levels that exceed safe hearing
+                    limits and cause chronic sleep disturbances, lighting, excessive reliance of diesel
+                    generators for backup power, water usage, wastewater discharge, emergency fire
+                    response, and exceedingly high greenhouse emissions.
+
+                (d) The City’s Zoning Ordinance currently lacks specific local zoning standards, site plan
+                    requirements, design standards, utility and infrastructure requirements, environmental
+                    safeguards, and other regulatory controls tailored specifically to data centers that would
+                    address the foregoing issues.
+
+                (e) The City Commission is reasonably concerned future data centers, without proper
+                    regulations, would be established in inappropriate or inadvisable locations within the
+                    City.
+
+                (f) The Commission believes the concerns raised may require necessary regulations to be
+                    adopted to protect the public health, safety, and general welfare of the community.
+
+                (g) The City Commission has a legitimate public purpose in assessing the regulation of the
+                    establishment and use of data centers within the City to ensure that data centers do not
+                    interfere with other land uses, or have substantial impacts on the environment, public
+                    health, and safety.
+
+           (2) Battery Energy Storage Systems (“BESS”)
+
+                (a) The City Commission determines that the approval of Battery Energy Storage Systems
+                    (“BESS”) may result in or produce negative impacts on permitted land uses and
+                    development and may harm the public health, safety, and general welfare of property
+                    owners and residents of the City of Kalamazoo.
+
+                (b) A BESS is a system that stores energy from different sources, often renewable sources
+                    like wind and solar, and stores it in rechargeable lithium-ion batteries for later use when
+                    there is increased demand for energy from electrical grids. These systems commonly
+                    consist of lithium-ion batteries, power conversion systems, and control equipment but
+                    can vary widely in their uses and scale. The construction of these systems has increased
+                    due to the increased demand for electricity nationwide.
+
+                (c) Since BESS systems primarily use lithium-ion batteries, they can spark fires that are
+                    extremely difficult to extinguish. According to the U.S. Environmental Protection
+                    Agency, these fires can reignite hours or days later. The fires can also release harmful
+                    gases that pose health safety risks for nearby residents and first responders.
+
+                (d) Two BESS projects have been proposed in townships that border the City. This has
+                    raised concerns as to potential land use and environmental impacts such BESS projects
+Downloaded from https://ecode360.com/KA2666 on 2026-08-19
+
+                                                                                                          Page 33 of 80
+
+--- packet page 34 ---
+
+City of Kalamazoo, MI
+
+    § 50-4.1                                                                                         § 50-4.1
+
+                        may have on the City, including any BESS projects that may desire to construct a facility
+                        within the City.
+
+                (e) The City’s Zoning Ordinance currently lacks specific local zoning standards, site plan
+                    requirements, design standards, utility and infrastructure requirements, environmental
+                    safeguards, and other regulatory controls tailored specifically to BESS systems that
+                    would address the foregoing issues.
+
+                (f) The City Commission is reasonably concerned that future BESS systems, without
+                    proper regulations, would be established in inappropriate or inadvisable locations within
+                    the City.
+
+                (g) The Commission believes the concerns raised may require necessary regulations to be
+                    adopted to protect the public health, safety, and general welfare of the community.
+
+                (h) The City Commission has a legitimate public purpose in assessing the regulation of the
+                    establishment and use of BESS systems within the City to ensure that BESS systems do
+                    not interfere with other land uses, or have substantial impacts on the environment, public
+                    health, and safety.
+
+           (3) Cryptocurrency Mining Centers
+
+                (a) The City Commission determines that the approval of cryptocurrency mining centers
+                    may result in or produce negative impacts on permitted land uses and development and
+                    may harm the public health, safety, and general welfare of property owners and residents
+                    of the City of Kalamazoo.
+
+                (b) Cryptocurrency mining operation involves the validating of cryptocurrency transactions
+                    on a blockchain network and adding them to a distributed ledger. These operations
+                    typically occur in specialized data centers that require substantial and specialized
+                    computing power. As a result, cryptocurrency mining operations require lots of
+                    computer processing power which requires high amounts of electricity. These
+                    operations require servers to run 24 hours a day.
+
+                (c) Cryptocurrency mining operations’ high energy use creates a significant amount of heat
+                    which could pose fire risks if the cooling systems are inadequate. In addition, their high
+                    energy consumption can destabilize electric grids. These operations also create loud
+                    industrial noise that can adversely impact nearby residents and businesses. For example,
+                    the Dowagiac, Michigan data center is a cryptocurrency mining center that has generated
+                    excessive noise that resulted in noise ordinance citations and a class action lawsuit.
+                    Finally, cryptocurrency mining centers are scalable as demand increases. Where
+                    traditional data centers are static infrastructure, cryptocurrency mining centers are
+                    modular.
+
+                (d) The City’s Zoning Ordinance currently lacks specific local zoning standards, site plan
+                    requirements, design standards, utility and infrastructure requirements, environmental
+                    safeguards, and other regulatory controls tailored specifically to cryptocurrency mining
+Downloaded from https://ecode360.com/KA2666 on 2026-08-19
+
+                                                                                                            Page 34 of 80
+
+--- packet page 35 ---
+
+City of Kalamazoo, MI
+
+    § 50-4.1                                                                                       § 50-4.1
+
+                        centers that would address the foregoing issues.
+
+                (e) The City Commission is reasonably concerned future cryptocurrency mining centers,
+                    without proper regulations, would be established in inappropriate or inadvisable
+                    locations within the City.
+
+                (f) The Commission believes the concerns raised may require necessary regulations to be
+                    adopted to protect the public health, safety, and general welfare of the community.
+
+                (g) The City Commission has a legitimate public purpose in assessing the regulation of the
+                    establishment and use of cryptocurrency mining centers within the City to ensure that
+                    they do not interfere with other land uses, or have substantial impacts on the
+                    environment, public health, and safety.
+
+           (4) Artificial Intelligence (“AI”) Data Centers.
+
+                (a) The City Commission determines that the approval of AI data centers may result in or
+                    produce negative impacts on permitted land uses and development and may harm the
+                    public health, safety, and general welfare of property owners and residents of the City
+                    of Kalamazoo.
+
+                (b) An AI data center is a computing facility designed to support artificial intelligence and
+                    machine learning workloads at scale. While traditional data centers focus on general-
+                    purpose computing, AI environments prioritize computing resources and extremely fast
+                    data movement. These facilities typically include: Graphics Processing Unit-accelerated
+                    computing clusters; high-throughput storage systems; low-latency networking fabrics;
+                    and specialized cooling and power infrastructure. AI data centers consume much more
+                    energy to power their facilities as compared to traditional data centers. As a result, AI
+                    data centers tend to be located in hyperscale or collocation data centers.
+
+                (c) AI data centers create the same land use compatibility and environmental concerns as
+                    traditional data centers do as described in Section 2., Paragraph 3, but to a larger scale.
+
+                (d) The City’s Zoning Ordinance currently lacks specific local zoning standards, site plan
+                    requirements, design standards, utility and infrastructure requirements, environmental
+                    safeguards, and other regulatory controls tailored specifically to AI data centers that
+                    would address the foregoing issues.
+
+                (e) The City Commission is reasonably concerned future AI data centers, without proper
+                    regulations, would be established in inappropriate or inadvisable locations within the
+                    City.
+
+                (f) The Commission believes the concerns raised may require necessary regulations to be
+                    adopted to protect the public health, safety, and general welfare of the community.
+
+Downloaded from https://ecode360.com/KA2666 on 2026-08-19
+
+                                                                                                          Page 35 of 80
+
+--- packet page 36 ---
+
+City of Kalamazoo, MI
+
+    § 50-4.1                                                                                           § 50-4.1
+
+                (g) The City Commission has a legitimate public purpose in assessing the regulation of the
+                    establishment and use of AI data centers within the City to ensure that AI data centers
+                    do not interfere with other land uses, or have substantial impacts on the
+                    environment,public health, and safety.
+
+           (5) Moratorium of uses.
+                (a) The City Commission hereby declares that it has the statutory authority to adopt a
+                        moratorium as described in this section, and the City Commission additionally
+                        adopted the findings in Sections 1 through 4 above as legislative findings supporting
+                        the need for a temporary moratorium on data centers, battery energy storage systems,
+                        cryptocurrency mining centers, and AI data centers.
+                (b) The City Commission finds that adopting a limited moratorium is reasonable and
+                        necessary for, among other reasons, the following reasons:
+                        [1] Michigan courts have recognized that a moratorium is a common and legitimate
+                        tool to preserve the status quo while formulating a development strategy.
+
+                        [2] The City Commission wants to review and study the public health, safety, and
+                        welfare concerns regarding data centers and any City regulations that may impact and/or
+                         regulate such projects.
+
+                        [3] The adoption of the moratorium will allow the City Commission adequate time to
+                        study and possibly implement revisions to the City’s ordinances and regulations,
+                        including attention to and consideration of citizen input and involvement, public debate
+                        and full consideration of all points of view.
+
+                (c) The City Commission hereby imposes a temporary moratorium on the acceptance
+                        and/or processing of any applications for a data center, battery energy storage systems,
+                        cryptocurrency mining center, and AI data center. The temporary moratorium is until
+                        August 16, 2027 October 5, 2027 or until the effective date of any amended or new
+                        City ordinances or regulations addressing data centers, battery energy storage
+                        systems, cryptocurrency mining centers, and AI data centers are effective, whichever
+                        occurs first.
+
+                (d) Before the moratorium on data centers, battery energy storage systems, cryptocurrency
+                    mining centers, and AI data centers expires, the City Commission may extend the
+                    moratorium by resolution as appropriate to allow sufficient time to complete
+                    amendments or additions to its ordinances and regulations.
+                (e) City staff, together with the City Attorney and appropriate technical consultants, if
+                    needed, shall undertake a comprehensive review of the land use, infrastructure,
+                    environmental, public safety, and other regulatory issues associated with data centers,
+                    battery energy storage systems, cryptocurrency mining centers, and AI data centers. Not
+                    later than the termination date of the moratorium as provided herein, City staff shall
+                    present to the Planning Commission and the City Council proposed Zoning Ordinance
+                    amendments for consideration.
+Downloaded from https://ecode360.com/KA2666 on 2026-08-19
+
+                                                                                                             Page 36 of 80
+
+--- packet page 37 ---
+
+City of Kalamazoo, MI
+
+    § 50-4.1                                                                                       § 50-4.1
+
+                (f) If any provision, clause, sentence, or phrase of this Resolution is for any reason held to
+                    be invalid or unenforceable by a court of competent jurisdiction, such decision shall not
+                    affect the validity of the remaining provisions of this Resolution, which shall remain in
+                    full force and effect.
+                (g) This Resolution shall be interpreted and applied to be consistent with all applicable State
+                    and Federal laws. Nothing in this moratorium shall be constructed as limiting any vested
+                    rights recognized by law.
+
+Downloaded from https://ecode360.com/KA2666 on 2026-08-19
+
+                                                                                                          Page 37 of 80
