@@ -1,0 +1,39 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Special Business Meeting
+Date: 2026-11-23
+Scheduled start: 3:00 PM (per the agenda)
+Called to order: not recorded (minutes not posted yet)
+Adjourned: not recorded (minutes not posted yet)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=nh0ty-VFB-4
+Note: the meeting starts about 8 minutes and 23 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/2775/files/agenda/5620
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/2775/files/agenda/5624
+Minutes: not posted on CivicClerk yet (checked 2026-11-30). Add them when they are posted.
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 1514 blocks, each sentence timestamped (2981 timestamps)
+  agenda.txt      full agenda text
+  public-comment.csv  one row per public comment speaker (100 rows): 76 in general public comment, 19 in agenda item D1 (motion to reconsider), 5 in agenda item D2 (federal patrol vehicle grant)
+  public-comment-topics.csv  one row per topic each speaker mentioned (183 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (5 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
+  votes.csv           one row per Commissioner per vote (28 rows), worked out from the counts and names in agenda-items.csv
+  appointments.csv    one row per board appointment or reappointment (0 rows), from the agenda item titles
+  commissioner-comments.csvone row per topic in commissioner comments (1 rows), with time and exact quote
+  packet/         full agenda packet split into 2 agenda items and 4 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Staff record issue: no minutes are posted on CivicClerk (checked 2026-11-30). No City Commission meeting has been held since, so no agenda has had a chance to approve them yet.
+  Possible staff record issue: CivicClerk lists the agenda packet as published on the day of the meeting (2026-11-23); the agenda was published 2026-11-20. This may be a re-upload date; the first posting date is not shown.
+  No minutes have been posted, so attendance, votes, movers, public comment names and residency come from the video. Times, outcomes and votes should be checked against the minutes once they are posted.
+  Special meeting called by Commissioner Slaby and Vice Mayor Duncan (per the Mayor, 0:10:26) to reconsider the November 16, 2026 vote accepting the $490,000 U.S. Department of Justice grant for patrol vehicles (G10 that day). All seven Commissioners were present. The roll was called by Amanda McMillan (name as heard in the captions).
+  Outcome: the motion to reconsider passed 7-0 (D1); a motion to deny the grant failed 3-4 (D2a); the grant was then accepted 4-3 with the City Manager's safeguards and a reservation of rights letter (D2), with Vice Mayor Duncan, Commissioner Slaby and Commissioner Wilson voting no.
+  Public comment was limited to two minutes in general public comment and three minutes on each item. 100 public comments: 76 in general public comment (0:29:04 to 2:55:05), 19 on D1 and 5 on D2. Two speakers later said 77 people spoke in the first round; this table counts 76 turns in the captions. Some people spoke more than once (noted in time_note). Two speakers spoke in favor of accepting the grant (general comment 33 and D1 comment 17). Topic tags are AI-assigned.
+  Names: most names come only from the captions and are not confirmed; 23 of the 100 comments are listed as unnamed speakers because no name was caught in the captions. Personal stories about family members detained by immigration authorities are not quoted in the topic tags.
+  Judgment call: two general public comment speakers said they were children or high school students (comments 3 and 6). Their names are recorded as given, as in the August 17, 2026 records; their ages are not.
+  The Mayor asked speakers not to use profanity after comment 10. Speakers' profanity is shown in the captions as asterisks.

@@ -7,8 +7,7 @@ Goal: every City of Kalamazoo City Commission meeting back to January 2020. So f
 ## Summary
 
 - Done: 105
-- Done, waiting on minutes: 36
-- Not started: 1
+- Done, waiting on minutes: 37
 - Cancelled: 5
 
 ## Still needed
@@ -49,7 +48,7 @@ Goal: every City of Kalamazoo City Commission meeting back to January 2020. So f
 - 2026-11-09 Business Meeting: add minutes once the city posts them
 - 2026-11-16 Committee of the Whole: add minutes once the city posts them
 - 2026-11-16 Business Meeting: add minutes once the city posts them
-- 2026-11-23 Special Business Meeting: not started (Minutes not posted on CivicClerk yet (checked 2026-11-30))
+- 2026-11-23 Special Business Meeting: add minutes once the city posts them
 
 ## Every meeting
 
@@ -201,4 +200,4 @@ Goal: every City of Kalamazoo City Commission meeting back to January 2020. So f
 | 2026-11-09 | Business Meeting | Done, waiting on minutes | yes | yes | yes | not posted yet | yes | yes | Minutes not posted on CivicClerk and not yet on any agenda for approval (checked 2026-11-30). See info.txt and audit.csv for staff record issues. |
 | 2026-11-16 | Committee of the Whole | Done, waiting on minutes | yes | yes | same as agenda | not posted yet | yes | yes | Minutes not posted on CivicClerk and not yet on any agenda for approval (checked 2026-11-30). See info.txt and audit.csv for staff record issues. |
 | 2026-11-16 | Business Meeting | Done, waiting on minutes | yes | yes | yes | not posted yet | yes | yes | Minutes not posted on CivicClerk and not yet on any agenda for approval (checked 2026-11-30). See info.txt and audit.csv for staff record issues. |
-| 2026-11-23 | Special Business Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | Minutes not posted on CivicClerk yet (checked 2026-11-30) |
+| 2026-11-23 | Special Business Meeting | Done, waiting on minutes | yes | yes | yes | not posted yet | yes | yes | Minutes not posted on CivicClerk yet (checked 2026-11-30); no meeting has been held since. See info.txt and audit.csv for staff record issues. |
