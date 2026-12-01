@@ -7,6 +7,8 @@ rosters/name-pairs-checked.csv (add them there if they are different people).
 Exits with status 1 if there are any PROBLEM lines.
 """
 import csv, glob, os, re, collections, difflib, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import vocab
 os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 EM = chr(0x2014)  # the em dash character
 problems, notes = [], []
@@ -23,7 +25,17 @@ for r in ml:
         note(f"meeting-list.csv: {r['folder']} has no folder yet (not started)")
 for x in audit:
     if x["folder"] not in names: bad(f"audit.csv: folder {x['folder']} does not exist")
-    if x["status"] not in ("confirmed", "possible"): bad(f"audit.csv: status {x['status']!r} for {x['folder']}")
+    if x["status"] not in vocab.AUDIT_STATUS: bad(f"audit.csv: status {x['status']!r} for {x['folder']}")
+    if x["category"] not in vocab.AUDIT_CATEGORIES: bad(f"audit.csv: category {x['category']!r} for {x['folder']} is not in tools/vocab.py")
+for r in ml:
+    if r["folder"] not in names: continue
+    for c, allowed in (("minutes_status", vocab.MINUTES_STATUS), ("captions", vocab.CAPTIONS)):
+        if r.get(c) not in allowed: bad(f"meeting-list.csv {r['folder']}: {c} {r.get(c)!r} (run tools/meeting_fields.py)")
+    if not re.fullmatch(r"\d{4}-\d\d-\d\d|not approved|not yet", r.get("minutes_approved_on", "")): bad(f"meeting-list.csv {r['folder']}: minutes_approved_on {r.get('minutes_approved_on')!r}")
+HESHE = re.compile(r"\b(he|she|him|her|his|hers|himself|herself)\b", re.I)
+unq = lambda t: re.sub(r'"[^"]*"|\u201c[^\u201d]*\u201d', "", t)
+def pronouns(where, text):
+    if HESHE.search(unq(text)): bad(f"{where}: uses he or she in a note (use the name or role again): {text[:80]!r}")
 VOTE = re.compile(r"(\d+)-(\d+)(?:, (\d+) abstaining)?(?:, (\d+) absent)?")
 def sec(t):
     h, m, s = map(int, t.split(":")); return h * 3600 + m * 60 + s
@@ -39,11 +51,18 @@ for f in folders:
     if os.path.exists(f + "packet/index.csv"):
         for r in rd(f + "packet/index.csv"):
             if r["text_file"] and not os.path.exists(os.path.normpath(f + "packet/" + r["text_file"])): bad(f"{n}: index.csv lists missing file {r['text_file']}")
-    for need in ("info.txt", "agenda.txt", "transcript.txt", "public-comment.csv", "public-comment-topics.csv", "agenda-items.csv"):
+    if os.path.isdir(f + "packet") and not os.path.exists(f + "packet/corrections.txt"): bad(f"{n}: packet/corrections.txt is missing")
+    for p in glob.glob(f + "*.csv"):
+        for r in rd(p):
+            for k, v in r.items():
+                if k and v and ("note" in k): pronouns(f"{n} {os.path.basename(p)}", v)
+    for need in ("info.txt", "agenda.txt", "transcript.txt", "public-comment.csv", "public-comment-topics.csv", "agenda-items.csv", "attendance.csv", "votes.csv", "appointments.csv"):
         if need == "transcript.txt" and not m.get("video_id") and os.path.exists(f + "info.txt") and "Video: none found" in open(f + "info.txt", encoding="utf-8").read(): continue  # no video exists for this meeting
         if not os.path.exists(f + need): bad(f"{n}: missing {need}")
     if not os.path.exists(f + "info.txt"): continue
     info = open(f + "info.txt", encoding="utf-8").read()
+    for l in info.split("Notes:", 1)[-1].split("\n") if "Notes:" in info else []:
+        if l.strip(): pronouns(f"{n} info.txt", l)
     for k in ("agenda_file_id", "packet_file_id", "minutes_file_id"):
         if m[k] and f"/{m[k]}" not in info and "none posted" not in info: bad(f"{n}: {k} {m[k]} is not linked in info.txt")
     if m["video_id"] and m["video_id"] not in info: bad(f"{n}: video {m['video_id']} is not in info.txt")
@@ -54,7 +73,9 @@ for f in folders:
     if os.path.exists(f + "public-comment.csv"):
         for r in rd(f + "public-comment.csv"):
             if not r["topics_mentioned (AI-assigned)"].strip(): bad(f"{n}: speaker {r['speaker']} has no topic label")
-            if r["residency"] not in ("City resident", "Non-resident", "not stated"): note(f"{n}: residency {r['residency']!r} for {r['speaker']} (fine if the minutes say it)")
+            sa = r["spoke_about (from minutes)"]
+            if sa.startswith("(") and sa.endswith(")") and sa not in vocab.SPOKE_PLACEHOLDERS: bad(f"{n}: spoke_about placeholder {sa!r} is not in tools/vocab.py")
+            if r["residency"] not in vocab.RESIDENCY: note(f"{n}: residency {r['residency']!r} for {r['speaker']} (fine if the minutes say it)")
             if r["video_time"] and f"t={sec(r['video_time'])}s" not in r["video_link"]: bad(f"{n}: {r['speaker']} video link does not match the time")
     if os.path.exists(f + "public-comment-topics.csv"):
         for r in rd(f + "public-comment-topics.csv"):
@@ -62,6 +83,8 @@ for f in folders:
             if r["topic"] == "Other" and not r["other_note"].strip(): bad(f"{n}: Other without a note")
     if os.path.exists(f + "agenda-items.csv"):
         for r in rd(f + "agenda-items.csv"):
+            if r["section"].split(" (")[0] not in vocab.SECTIONS: bad(f"{n} {r['item']}: section {r['section']!r} is not in tools/vocab.py")
+            if r["outcome_type"] not in vocab.OUTCOME_TYPES: bad(f"{n} {r['item']}: outcome_type {r['outcome_type']!r}")
             v = r["vote"]
             if v and v != "voice vote":
                 mm = VOTE.fullmatch(v)
@@ -70,6 +93,20 @@ for f in folders:
                 if y + no + ab + ad != 7: bad(f"{n} {r['item']}: vote {v!r} does not add up to 7 members")
             for k, l in (("introduced_at", "introduced_link"), ("vote_at", "vote_link")):
                 if r[k] and f"t={sec(r[k])}s" not in r[l]: bad(f"{n} {r['item']}: {k} link does not match the time")
+    if os.path.exists(f + "attendance.csv"):
+        att = rd(f + "attendance.csv")
+        if len(att) != 7: bad(f"{n}: attendance.csv has {len(att)} rows, not 7")
+        for r in att:
+            if r["status"] not in vocab.ATTENDANCE: bad(f"{n}: attendance status {r['status']!r}")
+    if os.path.exists(f + "votes.csv"):
+        vc = collections.Counter()
+        for r in rd(f + "votes.csv"):
+            if r["vote"] not in vocab.VOTES: bad(f"{n}: vote {r['vote']!r}")
+            vc[r["item"]] += 1
+        for it, k in vc.items():
+            if k != 7: bad(f"{n}: votes.csv has {k} rows for {it}, not 7")
+for x in audit:
+    pronouns("audit.csv", x["issue"]); pronouns("audit.csv", x["evidence"])
 # possible new spelling variants (item 5)
 spk = collections.defaultdict(set)
 for f in folders:
