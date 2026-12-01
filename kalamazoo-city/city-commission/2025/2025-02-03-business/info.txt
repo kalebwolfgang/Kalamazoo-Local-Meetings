@@ -28,6 +28,7 @@ Files in this folder:
   appointments.csv    one row per board appointment or reappointment (0 rows), from the agenda item titles
   commissioner-comments.csvone row per topic in commissioner comments (9 rows), with time and exact quote
   commissioner-comments.csvone row per topic in commissioner comments (9 rows), with time and exact quote
+  commissioner-comments.csvone row per topic in commissioner comments (9 rows), with time and exact quote
   packet/         full agenda packet split into 5 agenda items and 7 attachments; see packet/index.csv
 
 Notes:

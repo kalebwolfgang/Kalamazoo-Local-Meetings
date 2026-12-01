@@ -12,6 +12,10 @@ CATS = {r["topic"]: r["category"].split("; ") for r in csv.DictReader(open(os.pa
 p = os.path.join(d, "commissioner-comments.csv")
 rows = list(csv.DictReader(open(p, encoding="utf-8"))); cols = list(csv.DictReader(open(p, encoding="utf-8")).fieldnames)
 seats = {r["member"] for r in csv.DictReader(open(os.path.join(d, "attendance.csv"), encoding="utf-8"))}
+# at an Oath of Office meeting the newly sworn members can speak before the Business Meeting where their seat starts
+if d.endswith("-oath-of-office"):
+    seats |= {r["member"] for r in csv.DictReader(open(os.path.join(T, "..", "rosters", "commission-seats.csv"), encoding="utf-8"))
+              if r.get("from_meeting", "").startswith(os.path.basename(d)[:10] + "-business")}
 def load(tp):
     plain, times, vid = "", [], ""
     if not (os.path.exists(tp) and os.path.getsize(tp) > 0): return plain, times, vid
