@@ -1,0 +1,351 @@
+# Agenda item G7: Approval of a grant project agreement with the Michigan Economic Development Corporation and Motmot for the robotic inspection of water transmission main.
+# Attachment: 026-15-26 Kalamazoo MEDC Grant Agreement v1 10012026
+# Packet pages 49-55 of the October 19, 2026 Business Meeting agenda packet. Full text, not summarized.
+
+--- packet page 49 ---
+
+ Kalamazoo– Water Main Inspection
+ October 1, 2026 | Project #: 026-015-26
+
+Grant Project Agreement
+October 1, 2026
+
+City of Kalamazoo
+Department of Public Works
+415 Stockbridge Avenue
+Kalamazoo, MI 49001
+
+Attn: James Baker, Public Services Director and City Engineer
+
+Re: MEDC OFME Real World Deployment Grant 2026-2027
+
+Dear Mr. Baker:
+Thank you for participating with Motmot in the MEDC Real World Deployment Grant program. Based
+on our conversation and the requirements of Motmot’s MEDC grant agreement, Motmot has prepared this
+agreement for an inspection of the City of Kalamazoo water infrastructure and according to the scope of
+the grant.
+
+1. Project Understanding
+The Michigan Economic Development Corporation’s (MEDC) Office of Future Mobility and
+Electrification (OFME) partnered with NextEnergy Center for this grant project.
+
+The 2026-2027 MEDC OFME Real World Deployment Grant supports use of Motmot technology in
+select communities based on approved Goals and Milestones (details below). MEDC/OFME/NextEnergy
+will consider the project completed based on completion of Milestones and associated tasks. This grant
+project spans the timeline of August 1, 2026 through August 30, 2027.
+
+Work beyond the scope of this grant project will be confirmed between site partner and Motmot
+and addressed outside of this document through separate agreements and/or contracts.
+
+The goals of this grant project include:
+
+    1. Execute proof of concept deployments of the Motmot underwater robotics platform in real world
+       environments and with real world customers.
+    2. Integrate Motmot’s risk assessment reporting and dashboard with at least 3 pilot partners’
+       ongoing maintenance and operations plans.
+
+                                                                                                   Page 49 of 166
+
+--- packet page 50 ---
+
+ Kalamazoo– Water Main Inspection
+ October 1, 2026 | Project #: 026-015-26
+
+    3. Demonstrate the ability for utilities and/or communities to leverage the collected inspection data
+       for data-driven decision making relative to infrastructure maintenance and capital improvement
+       planning
+
+Background
+The City of Kalamazoo serves approximately 200,000 customers, produces 20 million gallons of water
+per day on average, and over 32 million gallons per day on peak days. As the fifth largest utility in
+Michigan, the City has 875 miles of water main. The ability to collect and analyze real-world data on the
+condition of this infrastructure would be very helpful for the maintenance, upkeep, and long-term
+planning of these assets.
+For this project, Motmot will work with the City of Kalamazoo to identify one or more assets that can be
+investigated with its underwater robotic inspection platform. Motmot is offering up to three (3) field days
+(i.e., deployment of the inspection platform) with post-deployment data and reporting services. All data
+collected during the deployment will be provided to the City of Kalamazoo in an acceptable format for
+their records.
+
+ Critical Asset               TBD transmission or distribution water main
+ Approximate era              TBD
+ Known History                TBD
+ Planned Access               Existing fire hydrants
+ Target
+                              Up to two hydrant deployments per field day
+ Production
+ Target Reach                 Up to 500 feet in each feasible direction from an access point (i.e., hydrant)
+ Base Field
+                              One mobilization and up to three (3) field days
+ Allocation
+ Deliverable
+                              Within 10 business days (approximately two weeks) after the final inspection date
+ Timing
+
+Inspection Route Classification
+Motmot will work with the City of Kalamazoo to select one or more assets to investigate as part of this
+project. Once the asset(s) is/are determined, Motmot will propose a route classification. This will guide
+and establish a common understanding for our field deployments. Below is an example of the type of
+detail the final Route Classification table will include.
+
+                                            Approx. Total
+       Route Classification                                                 Treatment in This Agreement
+                                              Length
+
+                                                            Included in the base target. Accessible from planned
+ One-Way Inspections                       TBD ft           hydrants without intentional flow reversal, subject to
+                                                            field conditions.
+
+                                                                                                                     Page 50 of 166
+
+--- packet page 51 ---
+
+ Kalamazoo– Water Main Inspection
+ October 1, 2026 | Project #: 026-015-26
+
+                                                    Included in the base target where City-authorized gate-
+ Valve-Assisted / Two-
+                                           TBD ft   valve operation can stop or redirect flow and provide a
+ Way Inspections
+                                                    workable inspection window.
+
+                                                    Not included in the target footage. Provided GIS map
+ Limited/No Access                         TBD ft
+                                                    does not show ample hydrant access near target asset.
+
+                                                    Estimated length from beginning to end; not a
+ Total Alignment                           TBD ft
+                                                    guaranteed inspection quantity.
+
+2. Scope of Services
+Task 1 - Pre-Deployment Planning
+Before mobilization, Motmot will coordinate with City of Kalamazoo to finalize the field sequence and
+confirm:
+  • The proposed hydrant access locations, pipe alignment, pipe diameter, known appurtenances, and
+    available as-built information;
+  • Hydrant condition, suitability for Motmot’s Fire Hydrant Tether Manager, and the personnel
+    responsible for hydrant preparation and restoration;
+  • Gate valves that may be operated to stop or redirect flow for the valve-assisted inspection segments,
+    and confirmation from City that they have been exercised and are in good working order;
+  • Acceptable valve settings, operational limits, shutdown or low-flow windows, water-tower operating
+    constraints, and return-to-normal procedures;
+  • Traffic control, right-of-way requirements, site access, emergency contacts, daily work hours, and
+    individuals authorized to make field decisions;
+  • Potable-water sanitation procedures, flushing or bacteriological requirements, and any City-specific
+    safety requirements; and
+  • A proposed hydrant-by-hydrant phasing plan, recognizing that the sequence may be adjusted in the
+    field to protect system operations and maximize productive inspection distance.
+
+Task 2 - Hydrant-Based Robotic Inspection
+Motmot will mobilize its field team, fire hydrant tether manager, and tethered robotic inspection platform.
+Motmot will deploy through the approved hydrants and attempt to inspect up to 500 feet in each feasible
+direction where pipe configuration, flow, visibility, tether friction, and system operations allow.
+Motmot’s anticipated field activities include:
+  • Daily safety and system-operations briefing with the City’s designated representative;
+  • Disinfection and setup of inspection equipment at approved hydrant access points abiding by
+    AWWA C651 standards;
+  • Hydrant-based deployment without planned interruption of customer service, provided the City can
+    establish acceptable operating conditions;
+  • Live visual observation, passive acoustic data collection, and prototype ultrasonic data collection
+    along accessible portions of the main;
+  • Documentation of approximate travel distance, joints, fittings, deposits, obstructions, visible defects
+    or abnormalities, and conditions affecting data quality;
+  • Repositioning between up to two hydrants per day; and
+
+                                                                                                              Page 51 of 166
+
+--- packet page 52 ---
+
+ Kalamazoo– Water Main Inspection
+ October 1, 2026 | Project #: 026-015-26
+
+  • Daily equipment removal and coordination for hydrant reassembly and system restoration by the
+    City.
+
+Task 3 - Post-Inspection Review and Reporting
+Motmot will review the field records and collected data and prepare a condition assessment report within
+10 business days of the final inspection date. Motmot will spatially reference observations to the available
+route information and inspection distances to the extent the data allows.
+
+3. Deliverables: Milestone deliverables associated with City of Kalamazoo
+Completion of Milestones and associated tasks will signal the completion of the grant project. Individual
+milestone due dates (in parentheses) are flexible. However, all milestones must be completed and
+wrapped up by 08/31/2027.
+Phase 1: Planning
+
+Milestone 1 (Due 2026.09.30): Deployment agreements
+Tasks:
+   • Task 1.1 – Complete initial planning and identify a section of water infrastructure, up to 1,000 ft.,
+       to be used for pilot deployment, including fire hydrant access point(s) for entry and desirable
+       internal pipeline path for up to 1,000 ft. of inspection.
+   • Task 1.2 – Complete agreement with estimated date and location of pilot.
+
+Phase 2: Implementation
+
+Milestone 2 (Due 2026.06.30): Real world deployment – Kalamazoo
+Tasks:
+   • Task 2.1 – Review identified fire hydrant or alternative access point for entry and desirable
+       internal pipeline path for up to 1,000 ft. of inspection.
+   • Task 2.2 – Complete deployment of underwater robotic platform for inspection of water
+       infrastructure asset(s).
+   • Task 2.3 – Analyze collected pressure, acoustic, and video data.
+   • Task 2.4 – Motmot to produce a Condition Assessment Report of asset(s) inspection.
+           o The report deliverable will include, as applicable:
+                    ▪ Executive summary of the inspection and material findings;
+                    ▪ Hydrant access points used, inspection direction, approximate distance achieved,
+                        and total accessible footage inspected;
+                    ▪ Route map identifying completed, partially completed, and inaccessible
+                        segments;
+                    ▪ Representative still images and indexed visual observations of joints, fittings,
+                        deposits, tuberculation, obstructions, cracking, exposed materials, or other visible
+                        abnormalities;
+                    ▪ Summary of passive acoustic observations and notable signatures, if present;
+
+                                                                                                        Page 52 of 166
+
+--- packet page 53 ---
+
+ Kalamazoo– Water Main Inspection
+ October 1, 2026 | Project #: 026-015-26
+
+                           ▪  Field limitations affecting access, travel distance, visibility, sensor quality, or
+                              route completion.
+                o    The report will provide inspection observations to support asset management and follow-
+                     up decisions. It will not constitute a structural certification, hydraulic model, pressure
+                     test, leak guarantee, or engineering opinion that the main is fit for continued service.
+
+Phase 3: Monitoring and Closeout
+
+Milestone 3 (Due 2026.08.31): Customer surveys
+Tasks:
+   • Task 3.1 (Optional) – Virtual closeout meeting with City of Kalamazoo to review findings.
+   • Task 3.2 – Complete customer feedback and satisfaction survey with City of Kalamazoo staff on
+       overall project outcomes, deliverables, Motmot’s customer engagement and pre-planning
+       processes, and value of this type of infrastructure data to short- and long-term support proactive
+       water infrastructure management.
+
+Milestone 4 (Due 2026.08.31): Case Study Report
+Tasks:
+   • Task 4.1 – Produce a case study report and partner-specific return on investment (ROI)
+       assessment using Motmot’s inspection findings and remaining useful life (RUL) tool.
+
+4. City of Kalamazoo Responsibilities
+City of Kalamazoo will provide or coordinate the following:
+  • A knowledgeable, authorized water-system representative onsite at all times throughout Motmot’s
+    fieldwork;
+  • Confirmation that each proposed hydrant is connected to the target main and is suitable for access;
+  • Hydrant preparation, disassembly as required for access, reassembly, flushing, restoration, and return
+    to service;
+  • All gate-valve exercising and operation, including changes needed to stop or redirect flow. Motmot
+    will not operate City hydrants, valves, pumps, or other system controls;
+  • Approval of valve settings and confirmation that proposed operations will not compromise storage,
+    pressure, fire protection, water quality, or customer service;
+  • All required traffic control, right-of-way permissions, barricades, flagging, permits, notifications, and
+    safe work-zone access;
+  • Available as-built drawings, GIS information, valve records, repair history, pipe specifications, and
+    known system constraints;
+  • Any City-required flushing, disinfection, bacteriological sampling, water-quality testing, or
+    regulatory coordination; and
+  • Timely daily access to the planned hydrants so that Motmot can target up to two hydrant
+    deployments per field day.
+
+5. Assumptions and Limitations
+
+                                                                                                              Page 53 of 166
+
+--- packet page 54 ---
+
+ Kalamazoo– Water Main Inspection
+ October 1, 2026 | Project #: 026-015-26
+
+  • The 1,000-foot target range is an upper planning limit, not a guaranteed quantity. Actual footage will
+    depend on pipe geometry, hydrant configuration, valve operation, flow, pressure, visibility, deposits,
+    tuberculation, bends, fittings, obstructions, tether friction, sensor performance, safe operating limits,
+    and productive time available each field day.
+  • Valve-assisted segments are contingent on City of Kalamazoo’s ability and willingness to exercise
+    and operate the necessary gate valves. If the required flow condition cannot be established, the
+    affected segment may remain uninspected.
+  • New taps, excavation, temporary access construction, or other access modifications are not included.
+  • Motmot will follow potable-water equipment sanitation practices consistent with AWWA C651 and
+    City requirements confirmed before mobilization.
+  • Field sequencing may change based on operational needs, findings, weather, access, or opportunities
+    to improve coverage.
+  • Motmot may stop work when conditions pose a risk to personnel, equipment, water-system
+    operations, water quality, or work integrity.
+  • If Motmot completes the available work in fewer than three (3) field days, the milestones of project
+    will be considered fully met. If field conditions prevent the target footage from being reached within
+    the included allocation, Motmot will document the limitation, and the base scope will be considered
+    complete.
+
+6. Exclusions
+Unless separately authorized in writing, Motmot’s scope does not include:
+  • Excavation, new access construction, tapping, pipe cleaning, sediment or tuberculation removal, pipe
+    repair, valve repair, hydrant repair, restoration, or utility locating;
+  • Operation of City hydrants, valves, pumps, water tower controls, or other system assets;
+  • Traffic control, permits, right-of-way approvals, police presence, or third-party fees;
+  • Hydraulic modeling, flow testing, pressure testing, leak detection certification, water-quality testing,
+    or bacteriological sampling;
+  • Inspection beyond the up to 1,000-foot target range or allocated three (3) field days, or additional
+    reporting and analysis not described above; and
+  • Repeat mobilizations or additional field days caused by unavailable access, unprepared hydrants,
+    inability to establish required valve/flow conditions, emergency system operations, or other
+    conditions outside Motmot’s control.
+
+7. Schedule and Phasing
+Motmot can mobilize on mutually agreed dates after agreement acceptance and confirmation of hydrant
+access, valve operations, safety requirements, traffic control, and required system information. The base
+scope includes one mobilization and up to three (3) field days. Motmot will target up to two hydrants per
+field day and may adjust the sequence with the City to protect operations and maximize coverage.
+
+       Field Day                  Planned Production                       Primary Objective
+
+                            Up to two hydrants per     Straight line inspection is in chronological order of
+ Days 1–3
+                            field day                  hydrants
+
+Final deliverables will be provided within 10 business days after the final inspection date.
+
+                                                                                                               Page 54 of 166
+
+--- packet page 55 ---
+
+ Kalamazoo– Water Main Inspection
+ October 1, 2026 | Project #: 026-015-26
+
+NOTE: Final deliverables will also be shared with MEDC as part of Motmot's grant deliverables.
+
+8. Pricing and Terms
+                  Item                           Fee                            Included
+
+                                                          One mobilization; up to three (3) field days; up to
+                                                          1,000 feet of inspection range; visual and acoustic
+ Base Inspection Program                         $0
+                                                          inspection; data review; route mapping; final report;
+                                                          and closeout meeting.
+
+                                                          Any additional inspection of pipe segments outside
+                                           To be priced
+ Expanded Scope                                           this agreement's scope of work, or any other
+                                           separately
+                                                          services not explicitly covered in this agreement.
+
+Due to the costs of this project being covered by external grant funds, the City of Kalamazoo will not be
+invoiced for this project. If the City would like additional investigations, Motmot will scope and contract
+them separately.
+
+9. Acceptance
+If this agreement aligns with City of Kalamazoo’s needs, please sign below. Any required safety
+procedures, valve-operation requirements, traffic-control requirements, and water-quality protocols
+should be provided with the signed agreement so the parties can finalize the field schedule.
+If you have questions, please contact Elliot Smith at elliot@motmot.ai or 517-513-8600, or Christine
+Spitzley at christine@motmot.ai or 517-525-1808.
+Thank you for the opportunity. We look forward to helping the City of Kalamazoo take a proactive look
+at one of its most critical water-system assets.
+
+Prepared by Motmot, Inc.                                   Accepted by City of Kalamazoo
+                                                           Signature: ______________________________
+                                                           Name: _________________________________
+Elliot Smith, PE                                           Title: __________________________________
+Chief Executive Officer                                    Date: __________________________________
+
+                                                                                                            Page 55 of 166

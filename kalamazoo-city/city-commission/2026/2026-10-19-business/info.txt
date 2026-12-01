@@ -1,0 +1,41 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Business Meeting
+Date: 2026-10-19
+Scheduled start: 7:00 PM
+Called to order: not recorded (minutes not posted yet)
+Adjourned: not recorded (minutes not posted yet)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=rRVFZtQZBto
+Note: the meeting starts about 8 minutes into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/2563/files/agenda/5541
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/2563/files/agenda/5542
+Minutes: not posted on CivicClerk yet (checked 2026-11-30). Add them when they are posted.
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 1192 blocks, each sentence timestamped (2314 timestamps)
+  agenda.txt      full agenda text
+  public-comment.csv  one row per public comment speaker (21 rows): 18 in general public comment, 2 in agenda item H1 (winter shelter grant), 1 in agenda item H5 (Imagine Kalamazoo 2035)
+  public-comment-topics.csv  one row per topic each speaker mentioned (64 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (18 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
+  votes.csv           one row per Commissioner per vote (84 rows), worked out from the counts and names in agenda-items.csv
+  appointments.csv    one row per board appointment or reappointment (0 rows), from the agenda item titles
+  commissioner-comments.csvone row per topic in commissioner comments (11 rows), with time and exact quote
+  packet/         full agenda packet split into 13 agenda items and 19 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Staff record issue: no minutes are posted on CivicClerk (checked 2026-11-30), and no Business Meeting agenda from October 19 through November 23, 2026 has an item to approve them.
+  Possible staff record issue: CivicClerk lists both the agenda and the agenda packet as published on the day of the meeting (2026-10-19). This may be a re-upload date; the first posting date is not shown.
+  Possible staff record issue: H3: the agenda report (packet page 84) is from "Steve Vicenz, CFO/Director of Management Services"; the CFO's name is spelled "Steve Vicenzi" in 37 places in the other 2026 packets in this archive. This is only possible because it may be a typing slip rather than a record of a different name, but the spelling in this report does not match.
+  No minutes have been posted, so attendance, votes, movers, public comment names and residency come from the video. Times, outcomes and votes should be checked against the minutes once they are posted.
+  All seven Commissioners were present. City Manager Hankins was not at the meeting (Chief Operating Officer Lam said Hankins was at a conference); Chief Operating Officer Lam reported in Hankins' place.
+  G4 (Oracle cloud migration, postponed from October 5) was moved to the regular agenda at Commissioner Slaby's request and approved 6-1 (Vice Mayor Duncan voting no). H5 (Imagine Kalamazoo 2035) was adopted 6-1 with two changes (Commissioner Slaby voting no). At the meeting G4 and H5 were called "H5" and "H6"; the tables use the printed numbers.
+  Call-in public comment: the Clerk opened the line during general public comment. The only call was a test from inside the chamber to show the line worked ("I'm just calling from the chamber. To make sure that it works", 1:21:39); it is not listed as a public comment.
+  21 public comments: 18 in general public comment, 2 on H1 and 1 on H5, all in the chambers. Claire spoke twice (general comment and H5). Topic tags are AI-assigned.
+  Commissioner comments: names come from the captions, where the Mayor calls on each speaker; the Vice Mayor's turn is not named at the start and is identified from the Mayor's thanks afterwards.
+
+Related meeting: 2026-10-19-committee-of-the-whole (5:00 PM, same day)

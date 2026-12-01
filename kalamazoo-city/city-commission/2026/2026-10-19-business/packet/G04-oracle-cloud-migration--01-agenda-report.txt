@@ -1,0 +1,149 @@
+# Agenda item G4: Approval of a cooperative MIDEAL purchase from Oracle for Oracle Cloud Migration Services to migrate data from on-premise hardware to cloud solutions for an amount not to exceed $220,000.
+# Attachment: Agenda Report
+# Packet pages 11-13 of the October 19, 2026 Business Meeting agenda packet. Full text, not summarized.
+
+--- packet page 11 ---
+
+                                                                                           Date:   10/19/2026
+                City Commission                                                                       Item: G.4.
+
+                Agenda Report
+                City of Kalamazoo
+
+TO:            Mayor Anderson, Vice Mayor Duncan, and City Commissioners
+
+FROM:          Malcolm Hankins, City Manager
+               Reviewed by: Tim Dubois, IT Director
+               Prepared by: John Hambright, IT Deputy Director
+
+DATE:          October 19, 2026
+
+SUBJECT:       Approval of a cooperative MIDEAL purchase from Oracle for Oracle Cloud
+               Migration Services to migrate data from on-premise hardware to cloud solutions
+               (Bid Ref#00000-024.127)
+
+RECOMMENDATION:
+
+It is recommended that the City Commission approve the 12-month MIDEAL cooperative
+purchasing agreement with Oracle for Oracle Cloud Migration Services not to exceed $220,000,
+and authorize the City Manager to sign all related and necessary documents.
+
+BACKGROUND:
+
+The City currently hosts its virtual infrastructure in Oracle's cloud under an agreement now in its
+second renewal. Oracle was originally selected as the only major cloud provider capable of
+hosting the City's existing VMware environment, supported by a key Oracle, Broadcom
+partnership that no other provider offered at the time. Oracle's cloud was also recognized for
+strong security architecture designed to address weaknesses in earlier cloud platforms.
+The City's existing VMware perpetual licenses can be used economically on Oracle but, due to
+recent Broadcom licensing changes, cannot be used on other providers such as AWS or
+Microsoft Azure without purchasing new, more expensive subscriptions and undertaking a
+significant migration. The current agreement secures the City's capabilities and pricing through
+December 2027, providing cost certainty and a defined runway to evaluate long-term options
+without disruption. Continuing this partnership preserves an existing investment, avoids
+premature migration cost and risk, and maintains the security, redundancy, and disaster-recovery
+capabilities appropriate for municipal government data.
+
+Why Oracle was originally selected
+Oracle was selected as the City's cloud provider based on a clear technical requirement: the City
+needed to host its existing VMware environment in the cloud, and Oracle was the only major
+provider capable of supporting this at the time. VMware is the underlying technology that allows
+one physical server to run many virtual servers. At the time of the original selection, moving this
+
+              Kalamazoo City Manager’s Office 241 W. South Street, Kalamazoo, MI 49007 269.337.8047
+                                                Fax: 269.337.8182
+
+                                                                                                             Page 11 of 166
+
+--- packet page 12 ---
+
+Commission Agenda Report
+Page 2
+
+VMware environment to the cloud was only possible with Oracle, because Oracle held a key
+partnership with Broadcom (VMware's parent company) that no other major cloud provider had.
+Amazon Web Services (AWS) was also considered and remains a technically viable alternative,
+but AWS could not support the City's existing VMware environment at that time without
+requiring a costly and disruptive full migration.
+In addition to this practical requirement, Oracle was also viewed as a strong choice on security
+grounds. Oracle's cloud was designed later than its competitors and was built specifically to
+address security weaknesses found in earlier cloud platforms, with stronger isolation between
+customers and stronger protection against attacks that target the underlying cloud infrastructure
+itself.
+The City Commission previously approved a 12-month MIDEAL cooperative purchasing
+agreement with Oracle for Oracle Cloud Migration Services on October 21, 2024, and September
+15, 2025.
+
+Why the partnership should continue
+The City has invested $380,000 to fully build and structure its current environment within
+Oracle's cloud. Continuing this partnership is not a new decision, it is maintaining an existing,
+working solution that the City has already invested in since 2024. Most importantly, the City's
+current capabilities and pricing are secured through December 2027 under existing licensing.
+This agreement provides cost certainty and stability through that date and gives the City a
+defined runway to evaluate future options without disruption.
+
+Technical and Financial Considerations
+The City's existing VMware perpetual licenses, licenses the City has already purchased and owns
+outright, can be used economically on Oracle today. Under recent changes made by Broadcom
+(VMware's parent company), these same licenses cannot be used on other cloud providers such
+as AWS or Microsoft Azure. A move to another provider would require the City to purchase
+new, more expensive subscription-based licenses and would require significant time and effort to
+migrate.
+Following the completion of the City's planned migration work, moving away from VMware
+altogether will become easier over time. This means the City has a reasonable, measured path
+forward: maintain the existing Oracle agreement through the secured licensing period through
+December 2027, while retaining the option to evaluate alternative providers in the future as
+technology and licensing conditions evolve.
+
+Security
+Security remains a primary consideration in any evaluation of cloud providers. Oracle's cloud
+was purpose-built with a security-first architecture, and the City's environment benefits from the
+physical security, redundancy, and disaster-recovery capabilities that a major enterprise cloud
+provider offers, capabilities that would be difficult and costly for the City to replicate on its own.
+Smaller cloud providers may not meet the security and compliance standards appropriate for
+municipal government data.
+
+Conclusion
+Continuing the City's partnership with Oracle preserves an existing investment, maintains cost
+certainty through December 2027, and avoids the substantial expense and operational risk of a
+
+              Kalamazoo City Manager’s Office 241 W. South Street, Kalamazoo, MI 49007 269.337.8047
+                                                Fax: 269.337.8182
+
+                                                                                                      Page 12 of 166
+
+--- packet page 13 ---
+
+Commission Agenda Report
+Page 3
+
+premature migration to an alternative provider. The City will continue to evaluate its long-term
+options as the current agreement term progresses.
+
+STRATEGIC VISION ALIGNMENT:
+
+Strategic Goal Impact:
+Good Governance- Ensuring the City organization has the capacity and resources to effectively
+implement the community's Strategic Vision in a way that is sustainable over the long term.
+
+COMMUNITY ENGAGEMENT:
+
+Appropriate Depth of Engagement
+Inform (one-way conversation) – no feasible alternatives available due to legal/regulatory
+restrictions, standards and best practices, or resource limitations; the community will be made
+aware of the project.
+
+FISCAL IMPACT:
+
+The funds required for this contract are up to but not to exceed $220,000. The contract is a 12-
+month contract and will be reviewed for renewal at the end of the 12-Month Period. We are
+requesting the approval of this purchase using the funds allocated to Data Migration within the
+General Fund budget.
+
+Description                          Account                                 Project #      Dollar Amount
+IT Network and Security              101-230-00.000-801.000                                 $220,000
+
+              Kalamazoo City Manager’s Office 241 W. South Street, Kalamazoo, MI 49007 269.337.8047
+                                                Fax: 269.337.8182
+
+                                                                                                            Page 13 of 166
