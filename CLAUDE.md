@@ -212,6 +212,7 @@ Things to look for:
   1. Done Nov 30, 2026: the City Commission is current. Keep it current: add each new meeting (the next is Dec 7, 2026, with the FY2027 budget vote) and replace "waiting on minutes" rows as minutes are posted.
   2. Add the city's Planning Commission and Civil Rights Board, from January 2024 on. Same CivicClerk portal; first check whether their meetings are on video with captions. Ask Kaleb about folder names before starting (for example `kalamazoo-city/planning-commission/`).
   3. Other municipalities (Kalamazoo County, Portage, Oshtemo and so on).
+  Backlog (Kaleb, Dec 1, 2026: hold off for now): read the remaining scanned packet pages against their images in meetings before September 2026 (counted Nov 30, 2026: about 965 pages in 23 meetings from 2024, 679 in 27 from 2025, 562 in 17 from January to August 2026; find them by "may contain small errors").
   4. The older City Commission backlog toward January 2020, in between the other work: October to December 2023 first, in `kalamazoo-city/city-commission/2023/` (new year folder; check that build_checklist.py, build_tables.py and check_site.py pick it up). CivicClerk has the Dec 4, 11 (budget work session) and 18, 2023 meetings; their minutes were approved Nov 12, 2024 (G21; compare with the posted copies word by word).
 
 ## Plan for the research site (brainstorm, Nov 28, 2026; nothing built yet)

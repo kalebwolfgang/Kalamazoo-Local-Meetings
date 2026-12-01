@@ -488,7 +488,7 @@ c. FAPG (23 CFR 17): Recordkeeping and Retention Requirements for
 Federal-Aid Highway Records of State Highway Agencies
 
 d. FAPG (23 CFR 635A): Contract Procedures
-- FAPG (23 CFR 635B): Force Account Construction
+e. FAPG (23 CFR 635B): Force Account Construction
 
 f. FAPG (23 CFR 645A): Utility Relocations, Adjustments and
 Reimbursement
@@ -550,7 +550,7 @@ Page 97 of 119
 
 [scanned page, text read by software, then checked against the page image on 2026-11-30]
 
-SECTION I
+SECTION II
 
 PROJECT ADMINISTRATION AND SUPERVISION
 
@@ -584,7 +584,7 @@ E. All work in connection with the PROJECT shall be performed in conformance wit
 Michigan Department of Transportation Standard Specifications for Construction, and the
 supplemental specifications, Special Provisions and plans pertaining to the PROJECT
 and all materials furnished and used in the construction of the PROJECT shall conform to
-the aforesaid specifications. No extra work shali be performed nor changes in plans and
+the aforesaid specifications. No extra work shall be performed nor changes in plans and
 specifications made until said work or changes are approved by the project engineer and
 authorized by the DEPARTMENT.
 
@@ -820,7 +820,7 @@ Lansing, MI 48909
 d. Agencies must also comply with applicable State laws and regulations relative
 to audit requirements.
 
-- Agencies shall not charge audit costs to Department’s federal programs which
+e. Agencies shall not charge audit costs to Department’s federal programs which
 are not in accordance with the OMB Circular A-133 requirements.
 
 f. All agencies are subject to the federally required monitoring activities, which
@@ -1160,7 +1160,7 @@ Page 110 of 119
 
 --- packet page 111 ---
 
-[scanned page, text read by software, then checked against the page image on 2026-11-30; the item numbers 7 to 9 were put back by hand]
+[scanned page, text read by software, then checked against the page image on 2026-11-30]
 
 7. The contractor shall furnish and file compliance reports within such time and upon such
 forms as provided by the Michigan Civil Rights Commission; said forms may also elicit
@@ -1189,7 +1189,7 @@ participate in such proceedings.
 
 9. The contractor shall include or incorporate by reference, the provisions of the foregoing
 paragraphs (1) through (8) in every subcontract or purchase order unless exempted by
-rules, regulations, or orders of the Michigan Civil Rights Commission, all subcontracts
+rules, regulations, or orders of the Michigan Civil Rights Commission; all subcontracts
 and purchase orders will also state that said provisions will be binding upon each
 subcontractor or supplier.
 
@@ -1209,13 +1209,13 @@ in interest (hereinafter referred to as the “contractor”), agrees as follows
 
 1. Compliance with Regulations: For all federally assisted programs, the contractor shall
 comply with the nondiscrimination regulations set forth in 49 CFR Part 21, as may be
-amended from time to time (hereinafter referred to as the Regulations), Such Regulations
+amended from time to time (hereinafter referred to as the Regulations). Such Regulations
 are incorporated herein by reference and made a part of this contract.
 
 2. Nondiscrimination: The contractor, with regard to the work performed under the
 contract, shall not discriminate on the grounds of race, color, sex, or national origin in the
 selection, retention, and treatment of subcontractors, including procurements of materials
-and leases of equipment, The contractor shall not participate either directly or indirectly
+and leases of equipment. The contractor shall not participate either directly or indirectly
 in the discrimination prohibited by Section 21.5 of the Regulations, including
 employment practices, when the contractor covers a program set forth in Appendix B of
 the Regulations.
@@ -1231,7 +1231,7 @@ grounds of race, color, or national origin.
 4. Information and Reports: The contractor shall provide all information and reports
 required by the Regulations or directives issued pursuant thereto and shall permit access
 to its books, records, accounts, other sources of information, and facilities as may be
-determined to be pertinent by the Department or the United States Department of —
+determined to be pertinent by the Department or the United States Department of
 Transportation (USDOT) in order to ascertain compliance with such Regulations or
 directives. If required information concerning the contractor is in the exclusive
 possession of another who fails or refuses to furnish the required information, the
