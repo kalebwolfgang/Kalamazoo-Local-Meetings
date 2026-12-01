@@ -1,28 +1,28 @@
 type,official_name,title,first_seen,last_seen,fix_only_after,wrong_spellings,verified_from,notes
-member,David Anderson,Mayor,2024-01-02,2026-10-19,Mayor,,2026-01-05 minutes,Not the same person as Christina Anderson (staff)
-member,Drew Duncan,Vice Mayor,2025-11-17,2026-10-19,Vice Mayor|Commissioner,Beckin,2026-01-05 minutes,"Vice Mayor from 2025-11-17. A different Drew Duncan, a city resident, spoke at public comment on 2025-11-17."
-member,Jeanne Hess,Commissioner,2024-01-02,2026-10-19,Vice Mayor|Commissioner,Hes|Hus|Hessa,2026-01-05 minutes,"""Commissioner H"" is left alone because it could be Hess or Hoffman Vice Mayor until 2025-11-17 (55th Commission)"
-member,Stephanie Hoffman,Commissioner,2024-01-02,2026-10-19,Commissioner,Huffman,2026-01-05 minutes,
-member,Chris Praedel,Commissioner,2024-01-02,2026-10-19,Commissioner,Pradle|Pradell|Prao|Pradoor|Prado|Ple|Bra|Po|Pedle|Prle|Fredo|Cradle|Pral|Poo|Prel|Pradal,2026-01-05 minutes,
-member,Jacqueline Slaby,Commissioner,2025-11-17,2026-10-19,Commissioner,Sley|Slay|Slayby|Slaybe|Slayy|Sllayy|Slavy|Slavey|Slave|Sbe|Sy|Slabby|Slavyy|Slate|Sleepy,2026-01-05 minutes,
-member,Alonzo Wilson,Commissioner,2024-01-02,2026-10-19,Commissioner,,2026-01-05 minutes,
-staff,Malcolm Hankins,City Manager,2026-01-05,2026-10-05,Manager|City Manager|Mr.|Malcolm,Henkins|Hengins|Henens|Higgins|Hanken|Hen|Hanks,2026-01-05 minutes,Started as City Manager 2026-01-05
-staff,Aaron Leal,City Attorney,2024-01-02,2026-10-19,Attorney|City Attorney,Leo|Leel|Le,2026-01-05 minutes,
-staff,Scott Borling,City Clerk,2024-01-02,2026-10-19,Clerk|City Clerk,Bowling|Boling|Boring|Booring|Boing|Borley|Berling|Barley|Borland|Florane|Porley|Bing|Burling|Burley|Bierlein|Boertman|Boor|Orlan|Bolene|Boley,2026-01-05 minutes,
-staff,Steve Vicenzi,Chief Financial Officer,2024-01-02,2026-06-15,CFO|Steve,Vicencies|Vasensei|Vensei|Vencies,2026-01-05 minutes,Also Management Services Director
+member,David Anderson,Mayor,2024-01-02,2026-11-09,Mayor,,2026-01-05 minutes,Not the same person as Christina Anderson (staff)
+member,Drew Duncan,Vice Mayor,2025-11-17,2026-11-09,Vice Mayor|Commissioner,Beckin,2026-01-05 minutes,"Vice Mayor from 2025-11-17. A different Drew Duncan, a city resident, spoke at public comment on 2025-11-17."
+member,Jeanne Hess,Commissioner,2024-01-02,2026-11-09,Vice Mayor|Commissioner,Hes|Hus|Hessa,2026-01-05 minutes,"""Commissioner H"" is left alone because it could be Hess or Hoffman Vice Mayor until 2025-11-17 (55th Commission)"
+member,Stephanie Hoffman,Commissioner,2024-01-02,2026-11-09,Commissioner,Huffman,2026-01-05 minutes,
+member,Chris Praedel,Commissioner,2024-01-02,2026-11-09,Commissioner,Pradle|Pradell|Prao|Pradoor|Prado|Ple|Bra|Po|Pedle|Prle|Fredo|Cradle|Pral|Poo|Prel|Pradal,2026-01-05 minutes,
+member,Jacqueline Slaby,Commissioner,2025-11-17,2026-11-09,Commissioner,Sley|Slay|Slayby|Slaybe|Slayy|Sllayy|Slavy|Slavey|Slave|Sbe|Sy|Slabby|Slavyy|Slate|Sleepy,2026-01-05 minutes,
+member,Alonzo Wilson,Commissioner,2024-01-02,2026-11-09,Commissioner,,2026-01-05 minutes,
+staff,Malcolm Hankins,City Manager,2026-01-05,2026-11-09,Manager|City Manager|Mr.|Malcolm,Henkins|Hengins|Henens|Higgins|Hanken|Hen|Hanks,2026-01-05 minutes,Started as City Manager 2026-01-05
+staff,Aaron Leal,City Attorney,2024-01-02,2026-11-09,Attorney|City Attorney,Leo|Leel|Le,2026-01-05 minutes,
+staff,Scott Borling,City Clerk,2024-01-02,2026-11-09,Clerk|City Clerk,Bowling|Boling|Boring|Booring|Boing|Borley|Berling|Barley|Borland|Florane|Porley|Bing|Burling|Burley|Bierlein|Boertman|Boor|Orlan|Bolene|Boley|Boiling,2026-01-05 minutes,
+staff,Steve Vicenzi,Chief Financial Officer,2024-01-02,2026-11-09,CFO|Steve,Vicencies|Vasensei|Vensei|Vencies,2026-01-05 minutes,Also Management Services Director
 staff,Christina Anderson,Deputy Director of Community Planning and Economic Development,2024-07-01,2026-10-19,Christina|Christine|Planner|Director,,2026-01-05 minutes,"Transcripts often say ""Christine"""
 staff,Charlie Bear,Assistant City Attorney,2026-01-05,2026-01-26,Attorney|Charlie|Charles,Bearer,2026-01-05 minutes,
 staff,Nolan Bergstrom,Community Planner,2026-01-05,2026-01-05,Nolan|Planner,Burkstrom,2026-01-05 minutes,
 staff,Dennis Randolph,Public Works Division Manager,2024-11-18,2026-03-02,Dennis,Randall,2026-01-05 minutes,
 staff,Bobby Durkee,Assistant City Planner,2025-05-19,2026-10-05,Bobby|Planner|Mr.,Jerky|Derky|Durkey|Turkey|Durst,2026-01-05 minutes,"Transcript also had ""Puppy jerky"""
 staff,Sharilyn Parsons,Community Development Manager,2024-10-21,2026-09-21,Sharilyn|Cherylyn|Manager,,2026-02-02 minutes,"Transcripts say ""Cherylyn""; the first name is not fixed automatically"
-staff,David Boysen,Public Safety Chief,2025-04-21,2026-09-21,Chief,Boyce|Boyison|Boyon|Boyson|Boyn|Boyan|Boise,2026-02-02 minutes,
+staff,David Boysen,Public Safety Chief,2025-04-21,2026-11-09,Chief,Boyce|Boyison|Boyon|Boyson|Boyn|Boyan|Boise|Boisen,2026-02-02 minutes,
 guest,Ryan Kilpatrick,"Founder and CEO, Flywheel Companies",2026-02-02,2026-02-02,Ryan|Mr.,,2026-02-02 minutes,Outside consultant who presented the Housing Corridor study
 staff,Sarah Van Hyfte,Assistant City Attorney,2025-04-21,2026-02-16,Attorney|Sarah,,2026-02-16 minutes,
 staff,Jamie McCarthy,Development Manager,2024-06-17,2026-09-08,Manager|Jamie,,2026-02-16 minutes,
 staff,Justin Gish,Sustainability Planner,2025-04-07,2026-04-20,Planner|Justin,,2026-02-16 minutes,
 staff,Chris Broadbent,Solid Waste Coordinator,2026-02-16,2026-02-16,Coordinator|Chris,,2026-02-16 minutes,
-staff,James Baker,Public Services Director,2024-04-01,2026-10-05,Director|James,,2026-02-16 minutes,
+staff,James Baker,Public Services Director,2024-04-01,2026-11-09,Director|James,,2026-02-16 minutes,
 staff,Bobby Boyd,Economic Development Supervisor,2025-12-01,2026-07-20,Supervisor|Bobby,,2026-03-02 minutes,
 staff,Shelby Moss,Deputy City Clerk,2024-04-01,2026-07-06,Clerk|Deputy Clerk|Shelby,,2026-04-06 minutes,
 staff,Julie Johnston,Compliance Specialist,2024-10-21,2026-09-21,,,2026-04-20 minutes,

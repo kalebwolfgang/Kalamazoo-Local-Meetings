@@ -1,0 +1,41 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Business Meeting
+Date: 2026-11-09
+Scheduled start: 7:00 PM
+Called to order: not recorded (minutes not posted yet)
+Adjourned: not recorded (minutes not posted yet)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=GyQij4v-qVc
+Note: the meeting starts about 5 minutes and 28 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/2540/files/agenda/5571
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/2540/files/agenda/5572
+Minutes: not posted on CivicClerk yet (checked 2026-11-30). Add them when they are posted.
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 453 blocks, each sentence timestamped (858 timestamps)
+  agenda.txt      full agenda text
+  public-comment.csv  one row per public comment speaker (7 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (32 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (23 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
+  votes.csv           one row per Commissioner per vote (133 rows), worked out from the counts and names in agenda-items.csv
+  appointments.csv    one row per board appointment or reappointment (1 rows), from the agenda item titles
+  commissioner-comments.csvone row per topic in commissioner comments (24 rows), with time and exact quote
+  packet/         full agenda packet split into 18 agenda items and 33 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Staff record issue: no minutes are posted on CivicClerk (checked 2026-11-30), and no Business Meeting agenda from November 9 through November 23, 2026 has an item to approve them.
+  Possible staff record issue: G17: the agenda and the agenda report give the addresses as 1431, 1450 and 1700 Bronson Way, but the easement document and its sketches (packet pages 107-114) give 1430, 1451 and 1700 Bronson Way (parcels 05-13-205-010, 05-12-455-016 and 05-12-455-017). This is only possible because the parcels may have more than one address, but the numbers do not match.
+  Possible staff record issue: I1: City Manager Hankins said a longer written report had been shared with the Commission (0:43:21); no City Manager's report is in the agenda packet or posted on CivicClerk (checked 2026-11-30). This is only possible because the report may have been given to the Commission on paper.
+  No minutes have been posted, so attendance, votes, movers, public comment names and residency come from the video. Times, outcomes and votes should be checked against the minutes once they are posted.
+  All seven Commissioners were present. Chief Operating Officer Lam was not at the meeting.
+  Before the invocation the Mayor remembered Michael Wilder and asked for a moment of quiet (row B). No proclamations.
+  The meeting ended with a closed session (N1) to discuss an attorney-client privileged communication; the Commission did not return to open session, so commissioner comments came before the closed session vote.
+  7 public comments: 6 in the chambers and 1 call-in (Jonathan Yarbrough). Topic tags are AI-assigned.
+  Commissioner comments: names come from the captions, where the Mayor calls on each speaker; Vice Mayor Duncan's turn is not named at the start and is identified from the thanks that follow.
+
+Related meeting: 2026-11-09-committee-of-the-whole (5:00 PM, same day)
