@@ -7,13 +7,18 @@ for a meeting. It:
   transcript, and sets mentioned_at to the time of the sentence it is in
 - fills in categories, video links, topics_mentioned, and other_notes
 - adds the absent count to every vote (7 members) and stops if any speaker has no topic row
+- fills outcome_type, amounts and other_party in agenda-items.csv (see item_fields.py) when blank
+- checks commissioner-comments.csv the same way as the topic file, if the meeting has one
 Stops with an error if anything fails, so nothing unverified gets uploaded.
 
 usage: finish_tables.py MEETING_DIR VIDEO_ID TOPICS.csv
 """
 import csv
+import os
 import re
 import sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import item_fields
 
 mdir, vid, topics_path = sys.argv[1:4]
 CATS = {r["topic"]: r["category"].split("; ") for r in csv.DictReader(open(topics_path, encoding="utf-8"))}
@@ -122,8 +127,27 @@ for a in arows:
         assert absent >= 0, f'vote adds up to more than 7: {a["item"]} {v}'
         a["vote"] = f"{y}-{n}" + (f", {ab} abstaining" if ab else "") + (f", {absent} absent" if absent else "")
     a["categories"] = "; ".join(cats_for(a["topics (AI-assigned)"].split("; ")))
+    a["outcome_type"] = item_fields.outcome_type(a["outcome"])
+    if not a["amounts (from the title)"]: a["amounts (from the title)"] = item_fields.amounts(a["title"])
+    if not a["other_party (from the title)"]: a["other_party (from the title)"] = item_fields.other_party(a["title"])
     a["introduced_link"] = link(a["introduced_at"])
     a["vote_link"] = link(a["vote_at"])
 write("agenda-items.csv", acols, arows)
 
-print(f"ok: {len(prows)} speakers, {len(trows)} topic mentions, {len(arows)} agenda items")
+# commissioner-comments.csv (optional): same checks as the public comment topic file
+ccount = 0
+if os.path.exists(f"{mdir}/commissioner-comments.csv"):
+    ccols, crows = read("commissioner-comments.csv")
+    for r in crows:
+        q = r[QUOTE]
+        hits = [m.start() for m in re.finditer(re.escape(q), plain)]
+        assert hits, f"commissioner comment quote not found in transcript: {q}"
+        guess = sec(r["mentioned_at"]) if r.get("mentioned_at") else 0
+        r["mentioned_at"] = ts(times[min(hits, key=lambda h: abs(times[h] - guess))])
+        r["video_link"] = link(r["mentioned_at"])
+        r["categories"] = "; ".join(cats_for([r["topic"]]))
+        assert r["topic"] != "Other" or r["note"], f"Other needs a note: {q}"
+    crows.sort(key=lambda r: sec(r["mentioned_at"]))
+    write("commissioner-comments.csv", ccols, crows); ccount = len(crows)
+
+print(f"ok: {len(prows)} speakers, {len(trows)} topic mentions, {len(arows)} agenda items, {ccount} commissioner comment topics")
