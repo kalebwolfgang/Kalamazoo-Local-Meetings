@@ -18,7 +18,11 @@ kalamazoo-city/                     <- one folder per government
         minutes.txt                 <- full text of the minutes (info.txt says if they are approved, a draft, or a copy from a later packet)
         public-comment.csv          <- one row per public comment speaker
         public-comment-topics.csv   <- one row per topic each speaker mentioned, with time and quote
-        agenda-items.csv            <- one row per agenda item: outcome, vote, video times, pages
+        agenda-items.csv            <- one row per agenda item: outcome, vote, amounts, video times, pages
+        attendance.csv              <- one row per Commissioner: present, absent, arrived late or left early
+        votes.csv                   <- one row per Commissioner per vote
+        appointments.csv            <- one row per board appointment or reappointment
+        commissioner-comments.csv   <- one row per topic in commissioner comments (meetings processed from now on)
         packet/
           index.csv                 <- every agenda item, its attachments, and original page numbers
           corrections.txt           <- pages typed in or numbers fixed by hand where software could not read them
@@ -26,12 +30,20 @@ kalamazoo-city/                     <- one folder per government
           G01-short-item-name--02-resolution.txt
           H01-short-item-name--03-fee-schedule.csv    <- tables saved as spreadsheets
 rosters/
+  commission-seats.csv              <- who held each of the 7 seats, from which meeting to which
+  vote-overrides/                   <- hand settings for votes the counts alone cannot settle (one file per meeting)
   kalamazoo-city-commission.csv     <- official names, when each person served, and common transcript misspellings
   name-variants.csv                 <- names that are probably the same person spelled differently in different records (a search aid, not a merge)
   name-pairs-checked.csv            <- similar-looking names that were checked and are different people
 topics.csv                          <- the shared topic list used to tag every government's meetings
 audit.csv                           <- problems found in the official records, one row per problem
+meeting-list.csv                    <- every meeting expected, with file IDs, publish dates, minutes status and times
+civicclerk-files.csv                <- every CivicClerk file used, with the date CivicClerk says it was published
+checklist.md                        <- what is done and what is left
+tools/                              <- the scripts used to process meetings (see tools/README.md)
 ```
+
+`tools/build_tables.py` joins every meeting's tables into one file per table (in `combined/`, which is rebuilt when needed and not stored here).
 
 Future governments go next to `kalamazoo-city/`, for example `kalamazoo-county/`, `portage/`, `oshtemo-township/`.
 
@@ -62,17 +74,35 @@ Full text. Minutes are often scanned, so the text was read by software and check
 The full agenda packet, split into one file per attachment, all in one folder. Nothing is left out; blank pages are marked as blank. Pages that were scanned images are marked `[scanned page, text read by software]` because they may contain small errors. Pages the software could not read at all (maps, drawings, some tables) were typed in by hand, are marked at the top, and are listed in `corrections.txt`. Tables are saved as `.csv`.
 
 **public-comment.csv**
-One row per speaker, in the order they spoke. The speaker's name, residency, affiliation, and what they spoke about are copied from the minutes, because the minutes are the official record. When no minutes have been posted, names and residency come from the video instead, `spoke_about` says "(no minutes posted)", and `time_note` says where each name comes from (the captions, or an earlier meeting's minutes). Names heard only in the captions may be misspelled. Speakers who gave no name are listed as "Unnamed speaker" with a short description. The video time comes from the transcript. `comment_period` says whether it was general public comment or comment on a specific agenda item.
+One row per speaker, in the order they spoke. The speaker's name, residency, affiliation, and what they spoke about are copied from the minutes, because the minutes are the official record. When no minutes have been posted, names and residency come from the video instead, `spoke_about` says "(no minutes posted)", and `time_note` says where each name comes from (the captions, or an earlier meeting's minutes). Names heard only in the captions may be misspelled. Speakers who gave no name are listed as "Unnamed speaker" with a short description. "Anonymous speaker" is used only when the minutes say so; if a name is heard on video, `time_note` gives it as not confirmed. Each unnamed or anonymous speaker counts as a separate person.
+
+Some 2024 meetings have only "Action Minutes": a signed summary of the motions and votes with no public comment. For those, names and residency come from the video and `spoke_about` says "(not in the action minutes)". The video time comes from the transcript. `comment_period` says whether it was general public comment or comment on a specific agenda item.
 
 **agenda-items.csv**
 One row per agenda item: the outcome, the vote count (yes-no, then how many abstained and how many were absent, for example "5-0, 1 abstaining, 1 absent"; the Commission has 7 members), who voted no, who made and seconded the motion, the resolution number, the video time when the item was introduced and when the vote was taken, the minutes page, and the packet pages. When no minutes have been posted, the outcome, vote and movers come from the video, and the meeting's `info.txt` says so.
+
+Other columns:
+- `outcome_type` puts the outcome in one of a few groups for counting: approved, adopted, denied, first reading, postponed, removed, withdrawn, no action, not recorded.
+- `section` is the agenda heading the item sits under (the list is in `tools/vocab.py`).
+- `amounts` and `other_party` are taken from the item title by a script (dollar amounts, and the company or agency named after words like "agreement with" or "purchase from"). They are a search aid; check the title and packet.
+- `related_items` links an item to the same matter at another meeting (a postponed item and where it came back, a first reading and its adoption). The links are worked out by matching titles, so check them.
+
+**attendance.csv and votes.csv**
+Worked out from the records already in the folder: who held each seat (`rosters/commission-seats.csv`), who was absent or arrived late (the minutes' roll call, or the notes when there are no minutes), and each vote count and the names of anyone who voted no or abstained. A member who was absent or had not yet arrived is "absent" for that vote. Voice votes are listed with a note. When the counts alone cannot settle a vote, the setting used is in `rosters/vote-overrides/` and the `note` column says so.
+
+**appointments.csv**
+One row per person appointed or reappointed to a board or commission, taken from the agenda item titles: the person, the board, the role and term when the title gives them, and whether the item was approved.
+
+**commissioner-comments.csv**
+One row per topic a Commissioner raises during commissioner comments, with the time and exact words, tagged like public comment. Added for meetings processed from November 30, 2026 on; earlier meetings do not have it yet.
 
 **Topics and categories**
 `topics.csv` is the one shared list used for every government, so meetings can be compared. Each topic belongs to a broader category (for example, Policing is in Public Safety and Justice). A few topics belong to two categories, like Streets and Traffic Safety, which is in both Transportation and Public Safety and Justice.
 
 Tagging rules:
 - **Every topic that was mentioned gets counted.** There is no limit and no "main" topic. If a speaker talks about 15 things, all 15 count.
-- A topic counts when the speaker says something about it. Every speaker gets at least one label: a short comment (thanks, an introduction, an announcement) is tagged with what it was about, or Other with a note saying what it was.
+- A topic counts when the speaker says something about it.
+- When a meeting has no video (the February 17, 2024 retreat), topics come from the minutes, and the quote, time and link are left blank. Every speaker gets at least one label: a short comment (thanks, an introduction, an announcement) is tagged with what it was about, or Other with a note saying what it was.
 - Public comment topics come from what was actually said in the transcript, not only from the short summary in the minutes, because the minutes often leave topics out.
 - `categories` is filled in automatically from the topics, so a row can fall under many categories.
 - When a topic is Other, a note says what it is. Other is reviewed regularly. If the same kind keeps showing up, it becomes a new topic.
@@ -87,11 +117,14 @@ Counting rules:
 - "Most talked about" ranks topics by how many speakers mentioned them.
 - Counts are of speakers or agenda items, not of every time a word was said.
 
+**meeting-list.csv**
+One row per meeting expected, including cancelled ones and ones not processed yet. Besides the CivicClerk file IDs and the video ID it gives the CivicClerk event number; the dates CivicClerk shows the agenda, packet and minutes as published (a replaced file shows its replacement date); `minutes_status` (official, DRAFT, unsigned, action minutes, packet copy only, or not posted); `minutes_approved_on` (a date, "not approved" when no later agenda approves them, or "not yet"); `captions` (yes, no, or no video); and the start and end times from the minutes.
+
 **info.txt**
 The meeting date, type, and links to the YouTube video and the original PDFs, plus notes about anything unusual: absences, agenda changes, where the video and the minutes disagree, and staff record issues.
 
 **audit.csv**
-This archive also works as an audit of the city's records. Each row is one problem found while processing a meeting, such as minutes that were never posted or a packet page that belongs to a different item. `status` is "confirmed" when the records prove it, or "possible" when it only looks wrong; the `issue` text says why. The `evidence` column says where it was checked, and `checked_on` gives the date. The same problems are listed at the top of the notes in each meeting's `info.txt`.
+This archive also works as an audit of the city's records. Each row is one problem found while processing a meeting, such as minutes that were never posted or a packet page that belongs to a different item. `status` is "confirmed" when the records prove it, or "possible" when it only looks wrong; the `issue` text says why. `category` is one of: Minutes not finalized, Minutes not posted or approved, Minutes posting date, Minutes mistake, Minutes and video differ, Agenda mistake, Agenda and minutes mistake, Packet mistake, Packet posting date, Not posted (documents the minutes say were filed but are not online; always "possible"), Video title mistake, Video not posted. The `evidence` column says where it was checked, and `checked_on` gives the date. The same problems are listed at the top of the notes in each meeting's `info.txt`.
 
 ## Rosters
 

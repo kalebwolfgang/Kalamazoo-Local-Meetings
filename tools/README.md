@@ -36,30 +36,53 @@ Names in the minutes' roll call and staff list are compared with the roster. New
 - `speaker_text.py` prints each speaker's full comment, so every topic they mention can be tagged in `public-comment-topics.csv` with an exact quote.
 - `finish_tables.py` then checks everything: every topic is in `topics.csv`, every quote appears word for word in the transcript, and all times, links, and categories are filled in. It stops with an error if anything fails.
 
-**7. info.txt and upload**
-`info.txt` lists the meeting details, links, and files. The meeting files go in the meeting folder, and the packet files go in its `packet` folder.
+**7. Votes, attendance, appointments and links**
+- `build_votes.py MEETING_DIR` writes attendance.csv and votes.csv from the roll call, the vote counts and the names in agenda-items.csv. It stops and lists any vote it cannot settle; put the setting in `rosters/vote-overrides/FOLDER.json`.
+- `appointments.py MEETING_DIR` writes appointments.csv from the agenda item titles.
+- `write_commissioner_comments.py OUTDIR DATE MEETING` writes commissioner-comments.csv (one line per topic: member|topic|time|quote|note); `finish_tables.py` checks its quotes.
+- `link_items.py` refreshes `related_items` in every agenda-items.csv (run after the meeting is installed).
+
+**8. info.txt and upload**
+`info.txt` lists the meeting details, links, and files. The meeting files go in the meeting folder (`install_meeting.py`), and the packet files go in its `packet` folder. Then add the CivicClerk files to `civicclerk-files.csv`, run `meeting_fields.py`, `build_checklist.py` and `check_site.py` (it must say 0 problems).
 
 ## Judgment calls
 
 These steps involve judgment and are labeled as AI-assigned where they appear:
-- Topic tags. A topic counts when a speaker says something about it. Greetings and welcomes do not count.
+- Topic tags. A topic counts when a speaker says something about it. A greeting alone is not a topic, but every speaker gets at least one label: a short comment is tagged with what it was about, or Other with a note.
 - Speaker start times, when a caption line holds the end of one speaker and the start of the next.
-
-## Helper scripts (added November 2026)
-
-Smaller scripts that make each step faster. `CLAUDE.md` in the repo root explains the full order of work.
-- `prep_meeting.py`: makes agenda.txt, cleans the transcript, and reads the minutes with tesseract
-- `update_roster.py`: moves `last_seen` forward for people at a meeting and adds new people
-- `agenda_titles.py` and `make_slugs.py`: full agenda item titles and the item list for `split_packet.py`
-- `fix_agenda_row.py`: fixes the packet index when bookmarks put the agenda pages under an opening item
-- `write_public_comment.py`, `write_topics.py`, `write_agenda_items.py`: write the three spreadsheets from simple lists
-- `write_info.py`: writes info.txt
-- `build_checklist.py`: rebuilds checklist.md from meeting-list.csv
 
 ## Helper scripts
 
-- `sheet.py PDF OUTPREFIX pages...`: contact sheets of page images, 8 per sheet, for checking many packet pages at once.
-- `typein.py PACKET_DIR PAGE TEXTFILE`: replaces one packet page's text with text typed in by hand.
-- `checkq.py MEETING_DIR`: lists topic quotes that are not found in the transcript.
-- `minfmt.py minutes.pdf`: drafts minutes text from a minutes PDF that has a text layer.
-- `rebookmark.py IN OUT`: rewrites flat "Item: G1: Title" packet bookmarks into the usual layout so `split_packet.py` can split the packet.
+Smaller scripts that make each step faster. `CLAUDE.md` in the repo root explains the full order of work.
+
+Preparing a meeting:
+- `prep_meeting.py`: makes agenda.txt, cleans the transcript, and reads the minutes with tesseract
+- `update_roster.py`: moves `first_seen` and `last_seen` for people at a meeting and adds new people
+- `minfmt.py`, `min2txt.py minutes.pdf`: draft minutes text from a minutes PDF that has a text layer
+- `action_minutes.py minutes.pdf`: drafts minutes text for 2024 "Action Minutes"
+- `build_minutes.py`: puts a minutes draft together with its header and document number
+
+Packet:
+- `bookmarks.py`, `agenda_titles.py` and `make_slugs.py`: bookmarks, full agenda item titles, and the item list for `split_packet.py`
+- `rebookmark.py IN OUT`: rewrites flat "Item: G1: Title" bookmarks into the usual layout
+- `fix_agenda_row.py`: fixes the packet index when bookmarks put the agenda pages under an opening item
+- `low_pages.py PDF`: lists pages with little text (maps, drawings and scans hide there)
+- `sheet.py` and `thumbs.py`: contact sheets and small thumbnails of page images, for checking many pages at once
+- `typein.py PACKET_DIR PAGE TEXTFILE`: replaces one packet page's text with text typed in by hand
+- `add_map_summary.py`: adds the "Summary:" line to map pages
+- `copy_typed_pages.py`: copies typed-in pages and map summaries to a later packet that repeats the same attachment
+
+Spreadsheets:
+- `write_public_comment.py`, `write_topics.py`, `write_agenda_items.py`: write the three spreadsheets from simple lists; `rowhelpers.py` does the same from a short Python script
+- `checkq.py MEETING_DIR`: lists topic quotes that are not found in the transcript
+- `check_turns.py MEETING_DIR`: lists topic quotes that landed outside their speaker's turn
+- `item_fields.py`: works out `outcome_type`, `amounts` and `other_party` (used by `finish_tables.py`)
+
+Whole archive:
+- `write_info.py` and `extra_files.py`: write info.txt and its list of files
+- `add_audit.py ROWS.py`: adds rows to audit.csv
+- `meeting_fields.py`: fills the meeting-level columns of meeting-list.csv
+- `build_checklist.py`: rebuilds checklist.md from meeting-list.csv
+- `check_site.py`: checks the whole archive before a commit
+- `vocab.py`: the fixed word lists (sections, outcome types, audit categories and so on) that `check_site.py` checks against
+- `build_tables.py`: joins every meeting's tables into one file per table in `combined/` (not committed)
