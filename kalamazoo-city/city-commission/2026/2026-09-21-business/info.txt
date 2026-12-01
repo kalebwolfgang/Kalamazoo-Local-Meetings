@@ -1,0 +1,42 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Business Meeting
+Date: 2026-09-21
+Scheduled start: 7:00 PM
+Called to order: not recorded (minutes not posted yet)
+Adjourned: not recorded (minutes not posted yet)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=Kc-QIjS2POY
+Note: the meeting starts about 2 minutes and 7 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/2562/files/agenda/5423
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/2562/files/agenda/5434
+Minutes: not posted on CivicClerk yet (checked 2026-11-30). Add them when they are posted.
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 1030 blocks, each sentence timestamped (2076 timestamps)
+  agenda.txt      full agenda text
+  public-comment.csv  one row per public comment speaker (18 rows): 11 in general public comment, 1 in public hearing F1 (PY 2025 HUD CAPER), 1 in agenda item H1 (116 W Cedar right-of-way), 1 in agenda item H2 (Arcadia Creek Festival Place grant), 1 in agenda item H3 (data center moratorium), 3 in agenda item K1 (surveillance technology contracts)
+  public-comment-topics.csv  one row per topic each speaker mentioned (52 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (16 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
+  votes.csv           one row per Commissioner per vote (77 rows), worked out from the counts and names in agenda-items.csv
+  appointments.csv    one row per board appointment or reappointment (2 rows), from the agenda item titles
+  commissioner-comments.csvone row per topic in commissioner comments (11 rows), with time and exact quote
+  packet/         full agenda packet split into 14 agenda items and 30 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Staff record issue: no minutes are posted on CivicClerk (checked 2026-11-30), and no Business Meeting agenda from September 21 through November 23, 2026 has an item to approve them.
+  Possible staff record issue: CivicClerk lists the agenda packet as published on the day of the meeting (2026-09-21). This may be a re-upload date; the first posting date is not shown.
+  Possible staff record issue: I2: the Lights Out Kalamazoo poster on packet page 120 is cut off on the left side, so its title and most of its text are missing. This is only possible: the image may have been cropped that way in the copy the Environmental Concerns Committee sent.
+  No minutes have been posted, so attendance, votes, movers, public comment names and residency come from the video. Times, outcomes and votes should be checked against the minutes once they are posted.
+  Commissioner Slaby was absent at the roll call; the Commission excused Commissioner Slaby by voice vote (motion by Vice Mayor Duncan, supported by Commissioner Wilson). Commissioner Slaby arrived later in the meeting; the first time Commissioner Slaby is seen on video is asking questions during the public hearing at 1:21:36, and Commissioner Slaby voted on every recorded vote.
+  Vice Mayor Duncan abstained on the consent agenda vote (6-0, 1 abstaining); no reason was given on video.
+  K1: the purchasing policy amendment postponed on September 8 was adopted 5-2 (Commissioners Hoffman and Praedel voting no), using option C (identification and tracking technology bought by any department).
+  D: Public Services Director Baker gave an update on the September 19 to 21 boil water advisory.
+  Residency: "City resident" is used when a speaker said they live in the city or gave a home address in the city. For speakers who also appear in earlier 2026 minutes, names follow those minutes, and residency does too when the speaker did not state it on video.
+  18 public comment rows in all: 11 in general public comment, 1 at the public hearing, and 6 on agenda items (one each on H1, H2 and H3, and three on K1). Brian Bowen spoke three times. 8 of the 18 rows are unnamed speakers. In general public comment, 8 of the 11 speakers were tagged Policing (the tag used for Flock cameras and other surveillance, among other things), 4 Water and Utilities and 4 Homelessness. Topic tags are AI-assigned.
+
+Related meeting: 2026-09-21-committee-of-the-whole (5:00 PM, same day)

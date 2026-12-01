@@ -1,0 +1,14 @@
+# Hand corrections to software-read pages in this packet
+# No budget tables in this packet needed checking against totals.
+# The pages below had no usable text from the software, so the words on them were typed in by hand from the page images.
+
+G05-kalamazoo-river-phosphorus-agreement--02-00000-026-101-cc-packet-kalamazoo-river-lake-alleg.txt, packet page 48: contact table of agreement signatories (a picture of a spreadsheet). The title, column headings and a short description were typed in; the about 30 rows of names, phone numbers and e-mail addresses are too small to read reliably and were not typed in.
+G07-airport-water-main-easement--02-1912-e-kilgore-easement.txt, packet page 60: water main easement survey sketch (Exhibit B). Labels, bearings, legal description and title block typed in by hand.
+I02-city-clerk-report--02-ecc-recommendation-stadium-lights.txt, packet page 120: Lights Out Kalamazoo poster (cut off on the left in the original). The visible words were typed in and the picture described.
+
+# Copied from the September 8, 2026 packet: H1's attachment (pages 64-77, "ROW Dedication Agreement 7-14-26") is the same as September 8 G16's attachment (pages 173-186; text compared with page numbers removed, and the drawings compared as images). The map summaries for pages 70, 71 and 77 were copied from September 8 pages 179, 180 and 186 with tools/copy_typed_pages.py.
+# K1's third attachment (pages 132-141, "09-08-2026 Agenda Report and Attachment") is a scanned copy of the September 8, 2026 K1 agenda report and redlined purchasing policy (September 8 packet pages 509-518, which have a text layer). The software text here was not checked line by line.
+
+# Not typed in: the other scanned pages (the watershed cooperative agreement and its signature pages, pages 33-47, and the 1912 E Kilgore easement text, pages 56-59 and 61) are text documents read by software. Signature blocks, stamps and handwriting may read as garbled text.
+
+Map summaries (added 2026-11-30): pages 60, 70, 71 and 77 (survey and easement drawings) have a "Summary:" line written by hand from the page image, saying what the map is and what it shows.

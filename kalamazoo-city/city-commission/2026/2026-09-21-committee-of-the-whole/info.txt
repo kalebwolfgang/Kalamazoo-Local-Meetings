@@ -1,0 +1,40 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Committee of the Whole
+Date: 2026-09-21
+Scheduled start: 5:00 PM
+Called to order: 5:02 PM (per minutes)
+Adjourned: 6:12 PM (per minutes)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=zw4tYZ-lmPM
+Note: the meeting starts about 1 minute and 42 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/2575/files/agenda/5425
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/2575/files/agenda/5426 (same as the agenda, no attachments; not stored separately)
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/2575/files/agenda/5445
+Minutes document number: CC-2026-35
+Minutes approved: not yet (the posted minutes are a DRAFT)
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 402 blocks, each sentence timestamped (716 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (1 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (3 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (1 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
+  votes.csv           one row per Commissioner per vote (0 rows), worked out from the counts and names in agenda-items.csv
+  appointments.csv    one row per board appointment or reappointment (0 rows), from the agenda item titles
+  commissioner-comments.csvone row per topic in commissioner comments (2 rows), with time and exact quote
+
+Notes:
+  Staff record issue: the minutes are posted on CivicClerk (2026-09-23) only as an unsigned DRAFT with a blank approval date, and no Business Meeting agenda from September 21 through November 23, 2026 has an item to approve them (checked 2026-11-30).
+  Possible staff record issue: the minutes are numbered pages 83 and 84, the same page numbers as the October 5, 2026 Committee of the Whole minutes (CC-2026-37). This is only possible: the numbering may be corrected when the minutes are approved.
+  Possible staff record issue: F1: the minutes say the presentation slides were filed with the papers, but they are not in the packet (the agenda only) or on CivicClerk. This is only possible: "filed with the papers" may mean the Clerk's paper file, so it is not clear it was meant to be posted online.
+  Possible staff record issue: F1: the minutes list the third presenter as "Dominica's Promise, Executive Director of Dominica's Promise", which repeats the organization's name where a person's name would be expected. On video City Manager Hankins introduced "Dominica Sims" (as captioned, not confirmed). This is only possible: the minutes may be using the name the presenter goes by.
+  Commissioner Slaby was absent; the Commission excused the absence by voice vote (motion by Commissioner Hoffman, seconded by Vice Mayor Duncan). The Mayor said Commissioner Slaby was expected back later in the evening.
+  The CoW agenda packet is the agenda only, so there is no packet folder.
+  One public comment (Jody Dozeman). Commissioner comments: Commissioner Hess on the Sounds of the Zoo music festival, as in the minutes. Topic tags are AI-assigned.
+
+Related meeting: 2026-09-21-business (7:00 PM, same day)
