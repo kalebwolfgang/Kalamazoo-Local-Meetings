@@ -1,0 +1,330 @@
+
+    <!DOCTYPE html>
+    <html id="story_custom_css_scope" lang="en">
+      <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+        <title>Introduction</title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+        <meta property="og:title" content="Introduction">
+        <meta property="og:type" content="website">
+        <meta property="og:site_name" content="Introduction">
+        <meta property="og:image" content="https://stories.opengov.com/undefined">
+        <meta property="og:description" content="">
+        <meta name="twitter:title" content="Introduction">
+        <meta name="twitter:description" content="">
+        <meta name="twitter:card" content="summary">
+        <meta name="twitter:image" content="https://stories.opengov.com/undefined">
+        <meta name="author" content="OpenGov">
+        <meta name="robots" content="index, follow">
+        
+  <style>
+    @font-face {
+      font-family: 'Benton';
+      font-style: normal;
+      font-weight: 400;
+      src: url(https://stories.opengov.com/resources/fonts/Benton-Sans-Condensed-Regular.otf) format('OpenType'),
+           url(https://stories.opengov.com/resources/fonts/Benton-Sans-Condensed-Regular.woff) format('woff');
+    }
+
+    @font-face {
+      font-family: 'Benton';
+      font-style: bold;
+      font-weight: 700;
+      src: url(https://stories.opengov.com/resources/fonts/Benton-Sans-Condensed-Bold.otf) format('OpenType'),
+           url(https://stories.opengov.com/resources/fonts/Benton-Sans-Condensed-Bold.woff) format('woff');
+    }
+
+    @font-face {
+      font-family: "ProximaNova";
+      font-style: normal;
+      font-weight: 400;
+      src:  url('https://stories.opengov.com/resources/fonts/ProximaNova-Regular.woff2') format('woff2'),
+            url('https://stories.opengov.com/resources/fonts/ProximaNova-Regular.woff') format('woff');
+    }
+
+    @font-face {
+      font-family: "ProximaNova";
+      font-style: bold;
+      font-weight: 700;
+      src:  url('https://stories.opengov.com/resources/fonts/ProximaNova-Bold.woff2') format('woff2'),
+            url('https://stories.opengov.com/resources/fonts/ProximaNova-Bold.woff') format('woff');
+    }
+  </style>
+
+    <link href="https://fonts.googleapis.com/css?family=Arial Black|Book Antiqua|Courier New|Georgia|Helvetica|Impact|Tahoma|Times New Roman|Trebuchet MS|Verdana" rel="stylesheet" />
+  
+      <link href="https://fonts.googleapis.com/css?family=Lato|Merriweather|Montserrat|Open Sans|Roboto|Slabo 27px" rel="stylesheet" />
+    
+            <script async src="https://www.googletagmanager.com/gtag/js?id=UA-33531311-2"></script>
+            <script>
+              window.dataLayer = window.dataLayer || [];
+              function gtag(){dataLayer.push(arguments);}
+              gtag('js', new Date());
+              gtag('config', 'UA-33531311-2');
+            </script>
+          
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/es5-shim/4.5.7/es5-shim.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/es5-shim/4.5.7/es5-sham.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/json3/3.3.2/json3.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/es6-shim/0.34.2/es6-shim.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/es6-shim/0.34.2/es6-sham.min.js"></script>
+      <link rel="stylesheet" type="text/css" href="https://controlpanel.opengov.com/stories/assets/story-modules.css" media="screen" />
+        <style>
+          @media print {
+            .powered-by {
+              text-align: left;
+              background: white;
+              padding: 0.5rem 3rem;
+              page-break-after: always;
+            }
+            .powered-by a {
+              color: #000;
+            }
+            .follow-container{
+             display:none;
+            }  
+
+            .has-media, .flex-with-media, footer, .media-wrapper, .grid, .graph, [class^="container"]{
+              page-break-inside: avoid;
+            }
+
+            section.contains-media-block .has-media, .table {
+              page-break-inside: auto;
+            }
+            .print-toc {
+              page-break-after: always;
+            }
+
+            .powered-by a::before {
+              content: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2097%2097%22%3E%3Ctitle%3Eog%3C%2Ftitle%3E%3Cpath%20d%3D%22M48.5%2C0A48.5%2C48.5%2C0%2C1%2C0%2C97%2C48.5%2C48.5%2C48.5%2C0%2C0%2C0%2C48.5%2C0h0Zm0%2C84.88A36.38%2C36.38%2C0%2C1%2C1%2C84.88%2C48.5%2C36.37%2C36.37%2C0%2C0%2C1%2C48.5%2C84.88ZM68%2C35.09H29a1.75%2C1.75%2C0%2C0%2C0-.91%2C3.24L46.74%2C49.78v20.9A1.76%2C1.76%2C0%2C0%2C0%2C48%2C72.37a2%2C2%2C0%2C0%2C0%2C.46.06A1.74%2C1.74%2C0%2C0%2C0%2C50%2C71.55L69.55%2C37.72A1.75%2C1.75%2C0%2C0%2C0%2C68%2C35.09Z%22%20style%3D%22fill%3A%23000%22%2F%3E%3C%2Fsvg%3E");
+            }
+
+            [class*='col-3'] {
+              width: 31.33% !important;
+            }
+
+            .three-columns .container {
+              display: flex;
+              flex-direction: row;
+              flex-wrap: wrap;
+            }
+
+            .three-columns .container:not(.flex):not(.flex-with-media) {
+              .col-3:nth-of-type(2) {
+                margin-left: 3%;
+                margin-right: 3%;
+              }
+            }
+
+            .three-columns .container.flex {
+              display: flex;
+              flex-direction: row;
+              flex-wrap: wrap;
+              .col-3:nth-of-type(1) {
+                order: 1;
+              }
+              .col-3:nth-of-type(3) {
+                order: 2;
+              }
+              .col-3:nth-of-type(5) {
+                order: 3;
+              }
+              .col-3:nth-of-type(2) {
+                order: 4;
+              }
+              .col-3:nth-of-type(4) {
+                order: 5;
+              }
+              .col-3:nth-of-type(6) {
+                order: 6;
+              }
+
+              [class*='col-'][class*='col-3']:nth-of-type(2) {
+                margin-left: 0;
+                margin-right: 0;
+              }
+              [class*='col-'][class*='col-3']:nth-of-type(3),
+              [class*='col-'][class*='col-3']:nth-of-type(4) {
+                margin-left: 3%;
+                margin-right: 3%;
+              }
+            }
+
+            .three-columns .container.flex-with-media {
+              display: flex;
+              flex-direction: row;
+              flex-wrap: wrap;
+              .col-3:nth-of-type(1) {
+                order: 1;
+              }
+              .col-3:nth-of-type(4) {
+                order: 2;
+              }
+              .col-3:nth-of-type(7) {
+                order: 3;
+              }
+              .col-3:nth-of-type(2) {
+                order: 4;
+              }
+              .col-3:nth-of-type(5) {
+                order: 5;
+              }
+              .col-3:nth-of-type(8) {
+                order: 6;
+              }
+              .col-3:nth-of-type(3) {
+                order: 7;
+              }
+              .col-3:nth-of-type(6) {
+                order: 8;
+              }
+              .col-3:nth-of-type(9) {
+                order: 9;
+              }
+
+              [class*='col-3']:nth-of-type(2) {
+                margin-left: 0;
+                margin-right: 0;
+              }
+              [class*='col-3']:nth-of-type(4),
+              [class*='col-3']:nth-of-type(5),
+              [class*='col-3']:nth-of-type(6) {
+                margin-left: 3%;
+                margin-right: 3%;
+              }
+            }
+            }
+            div.editable {
+              white-space: normal;
+              overflow: hidden;
+              overflow-x: auto;
+            }
+            .align-left { text-align: left; }
+            .align-right { text-align: right; }
+            .align-center { text-align: center }
+            .align-justify { text-align: justify; }
+            audio, img, table, video { text-align: inherit; }
+            audio.align-left, img.align-left, table.align-left, video.align-left { float: left; margin-right: 12px }
+            audio.align-center, img.align-center, table.align-center, video.align-center, audio.align-justify, img.align-justify, table.align-justify, video.align-justify { float: none; display: block; margin: 0 auto; }
+            table.align-center, table.align-justify { display: table; }
+            audio.align-right, img.align-right, table.align-right, video.align-right { float: right; margin-left: 12px; }
+        </style>
+      </head>
+      <body>
+      <div id="community-react-root"></div>
+       <div id="follow-container-68e424730638075c1cbf36b2" class="follow-container"></div>
+        
+        <script src="https://controlpanel.opengov.com/embed-sdk/assets/main.embed.js"></script>
+      
+      <main role="main"><section data-is-custom-padding-top="true" data-is-custom-padding-bottom="true" class="full-width" id="storyContent-68e42475bdb81f0c9c4e03ef" style="background-color: rgb(115, 115, 115); padding-top: 15px; padding-bottom: 0px;"><div class="full-width-content"><div class="editable editable-content" style="color:rgb(68, 68, 68);font-family:ProximaNova"><h1><span style="color: #ffffff;">Introduction</span></h1></div></div></section><section data-is-custom-padding-top="true" data-is-custom-padding-bottom="true" class="full-width" id="storyContent-68e42475015ceb0c9c4e9689" style="background-color: rgb(255, 255, 255); padding-top: 15px; padding-bottom: 15px;"><div class="full-width-content"><div class="editable editable-header" style="color:rgb(68, 68, 68);font-family:ProximaNova"><h2><br>Form of Government</h2></div><div class="editable editable-content" style="color:rgb(68, 68, 68);font-family:ProximaNova"><p>&nbsp;</p>
+<p>The City of Kalamazoo was incorporated as a commission-manager form of government in 1918, which establishes the City Commission as the legislative and governing body of the City.</p>
+<p>&nbsp;</p>
+<p>The City Commission consists of seven members who are elected at-large on a non-partisan basis. City Commissioners are elected to serve staggered four-year terms, with three Commissioners elected every two years. The Mayor is elected on a separate ticket in each election to serve two-year terms, and the Commission candidate receiving the most votes at EACH election serves as Vice Mayor (this office will change at each election, the Vice Mayor will serve the final two years of their term as Commissioner). The Mayor holds executive power over the Commission, and the Vice Mayor performs mayoral duties in his/her absence. Elections are held in each odd-numbered year.</p>
+<p>&nbsp;</p>
+<p>City Commission meetings are held on the first and third Mondays of each month in the City Commission Chambers at City Hall, 241 West South Street. A meeting with neighborhood associations is held immediately preceding the second meeting of each month, and special meetings are held as needed due to extraordinary circumstances. City Commission meetings are broadcast live on Public Media Network. Meetings are also streamed live and available on the <a href="https://www.youtube.com/c/CityofKalamazooTV" target="_blank" rel="noopener">City's YouTube Channel</a>.</p>
+<p>&nbsp;</p>
+<p>To learn more about the 56th City Commission visit the City's website at <a href="https://www.kalamazoocity.org/citycommission" target="_blank" rel="noopener noreferrer"><strong>https://www.kalamazoocity.org/citycommission</strong></a>.</p></div></div></section><section data-is-custom-padding-top="true" data-is-custom-padding-bottom="true" class="left-right contains-media-block" id="storyContent-68e42475d7ea4a0c9c06aa65" style="background-color: rgb(255, 255, 255); padding-top: 15px; padding-bottom: 15px;"><div class="grid container"><div class="col-2"><div class="media-block has-media" data-media-index="1" data-media-type="image"><img alt="" src="https://stories.opengov.com/kalamazoocity/uploads/b51e1d127262-DSC01686_crop.jpg"></div></div><div class="col-2"><div class="left-right-content"><div class="editable" style="color:rgb(68, 68, 68);font-family:ProximaNova"><h2 style="text-align: left;" data-text-align="left">The City of Kalamazoo - 56th City Commission</h2></div><div class="editable" style="color:rgb(68, 68, 68);font-family:ProximaNova"><p style="text-align: left;" data-text-align="left">In order, from the left:</p>
+<p style="text-align: left;" data-text-align="left"><strong>Commissioner Jacqueline Slaby</strong></p>
+<p style="text-align: left;" data-text-align="left"><strong>Commissioner Alonzo Wilson II</strong></p>
+<p style="text-align: left;" data-text-align="left"><strong>Mayor David Anderson</strong></p>
+<p style="text-align: left;" data-text-align="left"><strong>Commissioner Stephanie Hoffman</strong></p>
+<p style="text-align: left;" data-text-align="left"><strong>Commissioner Chris Praedel</strong></p>
+<p style="text-align: left;" data-text-align="left"><strong>Commissioner Jeanne Hess</strong></p>
+<p style="text-align: left;" data-text-align="left"><strong>Vice Mayor Drew Duncan</strong></p></div></div></div></div></section><section data-is-custom-padding-top="true" data-is-custom-padding-bottom="true" class="full-width" id="storyContent-68e42475eed2530c9ca4e660" style="background-color: rgb(255, 255, 255); padding-top: 0px; padding-bottom: 15px;"><div class="full-width-content"><div class="editable editable-content" style="color:rgb(68, 68, 68);font-family:ProximaNova"><p>The City Commission appoints a City Manager who functions as the Chief Administrative Officer for the City. The City Manager is responsible for all administrative appointments with the exception of the City Assessor, City Attorney, City Clerk, and Internal Auditor, who are also appointed by the City Commission.</p></div></div></section><section data-is-custom-padding-top="true" data-is-custom-padding-bottom="true" class="full-width" id="storyContent-68e42475919fa40c9cf4c6d9" style="background-color: rgb(115, 115, 115); padding-top: 15px; padding-bottom: 0px;"><div class="full-width-content"><div class="editable editable-content" style="color:rgb(68, 68, 68);font-family:ProximaNova"><h1 style="text-align: left;" data-text-align="left"><span style="color: #ffffff;">The City of Kalamazoo - Organization Chart</span></h1></div></div></section><section data-is-custom-padding-top="true" data-is-custom-padding-bottom="true" class="full-width contains-media-block" id="storyContent-68e424751963a80c9c8c957c" style="background-color: rgb(255, 255, 255); padding-top: 15px; padding-bottom: 15px;"><div class="media-block large has-media" data-media-index="1" data-media-type="image"><img alt="" src="https://stories.opengov.com/kalamazoocity/uploads/6da7e56044e3-org_chart.png"></div></section><section data-is-custom-padding-top="true" data-is-custom-padding-bottom="true" class="two-columns" id="storyContent-68e42475571ece0c9cf0c336" style="background-color: rgb(255, 255, 255); padding-top: 15px; padding-bottom: 15px;"><div class="grid container flex"><div class="col-2"><div class="editable" style="color:rgb(68, 68, 68);font-family:ProximaNova"><h2>Appointed</h2></div></div><div class="col-2"><div class="editable" style="color:rgb(68, 68, 68);font-family:ProximaNova"><p style="text-align: left;" data-text-align="left"><span style="font-size: 14px;">Links will take you to the department general fund budget</span></p>
+<p style="text-align: left;" data-text-align="left">&nbsp;</p>
+<p style="text-align: left;" data-text-align="left"><a href="https://stories.opengov.com/kalamazoocity/published/kh_I-YeCf2"><strong>City Commission</strong></a></p>
+<p style="text-align: left;" data-text-align="left"><a href="https://stories.opengov.com/kalamazoocity/published/EhKI7l3EXd"><strong>City Manager</strong></a>,<strong> </strong>Malcolm Hankins</p>
+<p style="text-align: left;" data-text-align="left"><a href="https://stories.opengov.com/kalamazoocity/published/5_IIojDObb"><strong>City Attorney</strong></a>, Aaron Leal</p>
+<p style="text-align: left;" data-text-align="left"><a href="https://stories.opengov.com/kalamazoocity/published/ssVZmDhW0e"><strong>City Clerk</strong></a>, Scott Borling</p>
+<p style="text-align: left;" data-text-align="left"><a href="https://stories.opengov.com/kalamazoocity/published/b07vhYtf5f"><strong>Internal Auditor</strong></a>, Ann Videtich</p>
+<p style="text-align: left;" data-text-align="left"><a href="https://stories.opengov.com/kalamazoocity/published/FePApd4B2Wj"><strong>City Assessor</strong></a>, Aaron Powers</p>
+<p>&nbsp;</p>
+<p style="text-align: left;" data-text-align="left">&nbsp;</p></div></div><div class="col-2"><div class="editable" style="color:rgb(68, 68, 68);font-family:ProximaNova"><h2>Administration</h2></div></div><div class="col-2"><div class="editable" style="color:rgb(68, 68, 68);font-family:ProximaNova"><p style="text-align: left;" data-text-align="left"><span style="font-size: 14px;">Links will take you to the department general fund budget</span></p>
+<p style="text-align: left;" data-text-align="left">&nbsp;</p>
+<p style="text-align: left;" data-text-align="left"><a href="https://stories.opengov.com/kalamazoocity/published/EhKI7l3EXd"><strong>Chief Operating Officer</strong></a>, Laura Lam</p>
+<p style="text-align: left;" data-text-align="left"><a href="https://stories.opengov.com/kalamazoocity/published/EhKI7l3EXd"><strong>Deputy City Manager</strong></a>, Rebekah Kik</p>
+<p style="text-align: left;" data-text-align="left"><a href="https://stories.opengov.com/kalamazoocity/published/EhKI7l3EXd"><strong>Deputy City Manager,</strong></a> David Marquardt</p>
+<p style="text-align: left;" data-text-align="left"><strong><a href="https://stories.opengov.com/kalamazoocity/published/OlJmhlGPmI">311 Customer Service&nbsp;Manager</a>, </strong>Mimi Leake</p>
+<p style="text-align: left;" data-text-align="left"><a href="https://stories.opengov.com/kalamazoocity/published/-3lMy0m7p"><strong>Community Planning &amp; Economic Development</strong><strong> Director</strong></a>, Antonio Mitchell</p>
+<p style="text-align: left;" data-text-align="left"><a href="https://stories.opengov.com/kalamazoocity/published/EhKI7l3EXd"><strong>Communications Public Information Officer,</strong></a> Michael Smith</p>
+<p style="text-align: left;" data-text-align="left"><a href="https://stories.opengov.com/kalamazoocity/published/DMOTdMst7i"><strong>Diversity, Equity and Inclusion</strong><strong> Director</strong></a>, Tanya Hewitt-Smith</p>
+<p style="text-align: left;" data-text-align="left"><a href="https://stories.opengov.com/kalamazoocity/published/nFTW53d7p2d"><strong>Human Resource/Labor Relations</strong></a><strong><a href="https://stories.opengov.com/kalamazoocity/published/nFTW53d7p2d"> Director</a>,</strong> James Henderson</p>
+<p style="text-align: left;" data-text-align="left"><a href="https://stories.opengov.com/kalamazoocity/published/dexTtePxLT"><strong>Information Technology</strong><strong> Director</strong></a>, Tim Dubois</p>
+<p style="text-align: left;" data-text-align="left"><a href="https://stories.opengov.com/kalamazoocity/published/FePApd4B2Wj"><strong>Management Services</strong><strong> Director/CFO</strong></a>, Steve Vicenzi</p>
+<p style="text-align: left;" data-text-align="left"><a href="https://stories.opengov.com/kalamazoocity/published/Y02M0_ClEDx"><strong>Parks &amp; Recreation</strong><strong> Director</strong></a>, Patrick McVerry</p>
+<p style="text-align: left;" data-text-align="left"><a href="https://stories.opengov.com/kalamazoocity/published/ptak6OnvJoc"><strong>Public Safety</strong><strong> Chief</strong></a>, Dave Boysen</p>
+<p style="text-align: left;" data-text-align="left"><a href="https://stories.opengov.com/kalamazoocity/published/V9hj4mZoBJC"><strong>Public Services</strong><strong> Director</strong></a>, James Baker</p>
+<p>&nbsp;</p>
+<p style="text-align: left;" data-text-align="left">&nbsp;</p></div></div></div></section><section data-is-custom-padding-top="true" data-is-custom-padding-bottom="true" class="full-width" id="storyContent-68e424753f302c0c9c74967c" style="background-color: rgb(115, 115, 115); padding-top: 15px; padding-bottom: 0px;"><div class="full-width-content"><div class="editable editable-content" style="color:rgb(68, 68, 68);font-family:ProximaNova"><h1 style="text-align: left;" data-text-align="left"><span style="color: #ffffff;">Distinguished Budget Presentation Award</span></h1></div></div></section><section data-is-custom-padding-top="true" data-is-custom-padding-bottom="true" class="left-right contains-media-block" id="storyContent-68e42475ffe76a0c9cdcbb1f" style="background-color: rgb(255, 255, 255); padding-top: 15px; padding-bottom: 15px;"><div class="grid container flip"><div class="col-2"><div class="left-right-content"><div class="editable" style="color:rgb(68, 68, 68);font-family:ProximaNova"><h2>&nbsp;</h2></div><div class="editable" style="color:rgb(68, 68, 68);font-family:ProximaNova"><p><br><br><br><br><br><br><br><br></p>
+<p>Government Finance Officers Association of the United States and Canada (GFOA) presented a Distinguished Budget Presentation Award to City of Kalamazoo, Michigan, for its Annual Budget for the fiscal year beginning January 01, 2025. In order to receive this award, a governmental unit must publish a budget document that meets program criteria as a policy document, as a financial plan, as an operations guide, and as a communications device.</p>
+<p>&nbsp;</p>
+<p>This award is valid for a period of one year only. We believe our current budget continues to conform to program requirements, and we are submitting it to GFOA to determine its eligibility for another award.</p></div></div></div><div class="col-2"><div class="media-block has-media" data-media-index="1" data-media-type="image"><img alt="" src="https://stories.opengov.com/kalamazoocity/uploads/65939d29e5a3-GFOA_Budget_Award_-_2025_Award_(cropped).png"></div></div></div></section></main>
+      <div class="powered-by">
+      <a href="https://opengov.com" target="_blank" rel="noopener noreferrer">Powered by OpenGov</a>
+      </div>
+    
+        <div class="social-wrapper">
+          <a class="facebook-share" href="#" aria-label="Share this story on facebook">
+            <div class="icon-facebook-1"></div>
+          </a>
+          <a class="twitter-share" href="#" aria-label="Share this story on twitter">
+            <div class="icon-twitter-1"></div>
+          </a>
+        </div>
+      
+      <script>
+        var getWindowOptions = function() {
+          var width = 500;
+          var height = 350;
+          var left = (window.innerWidth / 2) - (width / 2);
+          var top = (window.innerHeight / 2) - (height / 2);
+
+          return [
+            'resizable,scrollbars,status',
+            'height=' + height,
+            'width=' + width,
+            'left=' + left,
+            'top=' + top,
+          ].join();
+        };
+
+        var facebookBtn = document.querySelector('.facebook-share');
+        if (facebookBtn) {
+          var facebookShareUrl = 'http://www.facebook.com/share.php?u=' + location.href;
+          facebookBtn.href = facebookShareUrl;
+          facebookBtn.addEventListener('click', function(e) {
+            e.preventDefault();
+            var win = window.open(facebookShareUrl, 'ShareOnFacebook', getWindowOptions());
+            win.opener = null;
+            
+        gtag('event', 'facebook', {
+           'send_to': ['UA-33531311-2'],
+           'event_category': 'social-share',
+           'event_label': 'ShareOnFacebook'
+          });
+          });
+        }
+
+        var twitterBtn = document.querySelector('.twitter-share');
+        if (twitterBtn) {
+          var twitterShareUrl = 'https://twitter.com/intent/tweet?url=' + location.href;
+          twitterBtn.href = twitterShareUrl;
+          twitterBtn.addEventListener('click', function(e) {
+            e.preventDefault();
+            var win = window.open(twitterShareUrl, 'ShareOnTwitter', getWindowOptions());
+            win.opener = null;
+            
+        gtag('event', 'twitter', {
+          'send_to': ['UA-33531311-2'],
+          'event_category': 'social-share',
+          'event_label': 'ShareOnTwitter'
+        });
+          });
+        }
+      </script>
+    
+      </body>
+    </html>
+  
