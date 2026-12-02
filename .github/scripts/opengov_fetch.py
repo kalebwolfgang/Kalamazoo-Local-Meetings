@@ -43,8 +43,10 @@ ROWS_JS = r"""() => {
             can_open: !!th.querySelector('.ui-drop-item__icon'), open: r.className.includes('expanded'),
             values: [...r.querySelectorAll('td')].map(c => c.innerText.trim())};
   });
+  const foot = [...t.querySelectorAll('tfoot tr')].filter(r => r.querySelector('th')).map(r => ({
+    label: r.querySelector('th').innerText.trim(), values: [...r.querySelectorAll('td')].map(c => c.innerText.trim())}));
   const info = document.body.innerText.slice(0, 600);
-  return {cols, rows, info};
+  return {cols, rows, foot, info};
 }"""
 
 OPEN_ONE_JS = r"""(done) => {
