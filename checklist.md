@@ -213,14 +213,13 @@ Goal: every City of Kalamazoo Civil Rights Board meeting since the board started
 ### Summary
 
 - Done: 36
-- Done, waiting on minutes: 8
+- Done, waiting on minutes: 9
 - Partly done: 1
-- Not started: 1
 - Cancelled: 4
 
 ### Still needed
 
-- 2020-11-23 Regular Meeting: not started (Video only: no agenda or minutes found on CivicClerk or the city website (checked 2026-12-01).)
+- 2020-11-23 Regular Meeting: add minutes once the city posts them
 - 2020-12-23 Regular Meeting: add minutes once the city posts them
 - 2021-01-06 Regular Meeting: add minutes once the city posts them
 - 2021-02-03 Regular Meeting: add minutes once the city posts them
@@ -235,7 +234,7 @@ Goal: every City of Kalamazoo Civil Rights Board meeting since the board started
 
 | Date | Meeting | Status | Transcript | Agenda | Packet | Minutes | Public comment | Agenda items | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| 2020-11-23 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | Video only: no agenda or minutes found on CivicClerk or the city website (checked 2026-12-01). |
+| 2020-11-23 | Regular Meeting | Done, waiting on minutes | yes | yes | none posted | not posted yet | yes | yes | Video only (no agenda or minutes found). The board's first meeting, by Zoom; all 7 members on the roll call, Director Brown left early. Elected Chair DeShawn Houston and Vice Chair Gabriella De La Cruz (6-0 roll call after a 3-3 tie); discussed draft bylaws and Chapters 18 and 18A. 1 public comment. See info.txt and audit.csv for staff record issues. |
 | 2020-12-23 | Regular Meeting | Done, waiting on minutes | yes | yes | none posted | not posted yet | yes | yes | Video only (no agenda or minutes found). Zoom meeting; all 7 members present. Adopted the bylaws as amended by the City Attorney (7-0 roll call); set 2021 meetings for the first Wednesday of each month at 7:00 p.m. No public comment. See info.txt and audit.csv for staff record issues. |
 | 2021-01-06 | Regular Meeting | Done, waiting on minutes | yes | yes | none posted | not posted yet | yes | yes | Video only (no agenda or minutes found). Zoom meeting; all 7 members present. Approved the December 23, 2020 minutes. Discussed the board's parameters, expanding protected classes and the complaint investigation process (continued to February), and public awareness. 1 voicemail comment. See info.txt and audit.csv for staff record issues. |
 | 2021-02-03 | Regular Meeting | Done, waiting on minutes | yes | yes | none posted | not posted yet | yes | yes | Video only (no agenda or minutes found). Zoom meeting; Chair Houston absent and excused, Vice Chair De La Cruz presided; Director Harrington joined after the roll call. Board involvement in investigations; complaint form; housing vouchers; reading of Chapter 18 Articles 1 and 2. 4 voicemail comments (3 on legal status as a protected class). See info.txt and audit.csv for staff record issues. |

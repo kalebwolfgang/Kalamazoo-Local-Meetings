@@ -1,0 +1,35 @@
+Government: City of Kalamazoo
+Board: Civil Rights Board
+Meeting: Regular Meeting
+Date: 2020-11-23
+Scheduled start: not recorded (no agenda found)
+Called to order: not recorded (no minutes found; the time is not stated on video)
+Adjourned: not recorded (no minutes found; the time is not stated on video)
+Location: via Zoom (on video)
+
+Video: https://www.youtube.com/watch?v=X6xVr6JK2F0
+Note: the video starts as the meeting is called to order.
+
+Agenda: none found on the city website or CivicClerk (checked 2026-12-01)
+Agenda packet: none posted
+Minutes: none found on the city website or CivicClerk (checked 2026-12-01). No approval is recorded.
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 774 blocks, each sentence timestamped (776 timestamps)
+  agenda.txt      a note that no agenda was found
+  public-comment.csv  one row per public comment speaker (1 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (1 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (10 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per board member (7 rows): present, absent, arrived late or left early
+  votes.csv           one row per board member per vote (21 rows), worked out from the counts and names in agenda-items.csv
+  commissioner-comments.csv one row per topic in board member comments (2 rows), with time and exact quote
+
+Notes:
+  Possible staff record issue: no minutes for this meeting were found on the city website or CivicClerk (checked 2026-12-01). On video at the December 23, 2020 meeting the board approved minutes without saying which meeting; this was the only earlier meeting. Only possible: the minutes may have been posted somewhere not checked. Who made it: the record does not say (Tinessa Patterson was the Recording Secretary appointed by the City Manager, per the video at 0:57:59). Who approved it: possibly the board on 2020-12-23 (on video; not confirmed which minutes).
+  Possible staff record issue: no agenda for this meeting was found on the city website or CivicClerk (checked 2026-12-01); on video members and staff refer to the agenda (0:02:14, 0:46:59). Only possible: it may have been posted elsewhere at the time. Who made it: the record does not say.
+  What this record holds: the video with captions only. Names, votes and items are from the video and are not confirmed by minutes. The vice chair election was a roll call vote; the other votes were voice votes in which no one is heard voting no, so votes.csv counts each member present as yes.
+  This was the board's first meeting. All seven members answered the roll call (0:00:00 to 0:01:15). Director Brown is not heard after the roll call and was gone by 0:52:41, so attendance.csv lists Director Brown as leaving early (from the video only; the time is not known).
+  Officers elected: Chair DeShawn Houston and Vice Chair Gabriella De La Cruz. Director Beach chaired the meeting until then.
+  Staff and guests heard on video: DEI Director Dorla Bonner, City Attorney Clyde Robinson, Recording Secretary Tinessa Patterson, Community Planning and Economic Development Director Rebekah Kik and Vice Mayor Griffin.
+  Meeting held by Zoom. Public comment was by voicemail message or on the call.
+  Board member comments in commissioner-comments.csv are the turns other speakers identify by name; other turns (1:28:08 to 1:34:30) are not named in the captions and are left out.
