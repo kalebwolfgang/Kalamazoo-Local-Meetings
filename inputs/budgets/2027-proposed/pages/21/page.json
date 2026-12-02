@@ -1,0 +1,2548 @@
+{
+ "n": 21,
+ "page_id": "6ad8e531c806026f09e488c4",
+ "title": "Special Revenue Fund - Other Special Revenue Funds",
+ "url": "https://stories.opengov.com/kalamazoocity/published/WlOClFs7y",
+ "toc_section_guess": "02.00 - Fund Budgets",
+ "images": [],
+ "embeds": [
+  {
+   "k": 1,
+   "src": "https://kalamazoocity.opengov.com/transparency/#/192168/accountType=revenuesVersusExpenses&embed=table&breakdown=types&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=desc&proration=true&saved_view=851467&selection=D737B4BCD6A16D06DB26B1897268F46A&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2027&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "table",
+   "title": "Kalamazoo / FY27 Proposed Budget for Budget Book",
+   "as_shown": {
+    "cols": [
+     "Collapse All",
+     "2025 Actuals",
+     "2026 Adopted Budget",
+     "2026 Amended Budget",
+     "2027 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Revenues",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 3,472,109",
+       "$ 3,170,000",
+       "$ 3,170,000",
+       "$ 3,170,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "CHARGES FOR SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3,472,109",
+       "3,170,000",
+       "3,170,000",
+       "3,170,000"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Expenses",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3,954,957",
+       "3,170,000",
+       "3,170,000",
+       "3,170,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER SERVICES AND CHARGES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "3,107,420",
+       "2,889,889",
+       "2,889,889",
+       "2,889,251"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER FINANCING USES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "240,746",
+       "280,111",
+       "280,111",
+       "280,749"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "CAPITAL OUTLAY",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "482,849",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "DEBT SERVICE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "123,943",
+       "0",
+       "0",
+       "0"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Revenues Less Expenses",
+      "values": [
+       "$ -482,849",
+       "$ 0",
+       "$ 0",
+       "$ 0"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 1 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nTypes\nKALAMAZOO MUNICIPAL GOLF ASSOCIATION\nData\nCollapse All\t2025 Actuals\t2026 Adopted Budget\t2026 Amended Budget\t2027 Proposed Budget\n\nRevenues\n\t$ 3,472,109\t$ 3,170,000\t$ 3,170,000\t$ 3,170,000\nCHARGES FOR SERVICES\t3,472,109\t3,170,000\t3,170,000\t3,170,000\nExpenses\t3,954,957\t3,170,000\t3,170,000\t3,170,000\nOTHER SERVICES AND CHARGES\t3,107,420\t2,889,889\t2,889,889\t2,889,251\nOTHER FINANCING USES\t240,746\t280,111\t280,111\t280,749\nCAPITAL OUTLAY\t482,849\t0\t0\t0\nDEBT SERVICE\t123,943\t0\t0\t0\nRevenues Less Expenses\t$ -482,849\t$ 0\t$ 0\t$ 0\n2027 P"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2025 Actuals",
+     "2026 Adopted Budget",
+     "2026 Amended Budget",
+     "2027 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Revenues",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 3,472,109",
+       "$ 3,170,000",
+       "$ 3,170,000",
+       "$ 3,170,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "CHARGES FOR SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3,472,109",
+       "3,170,000",
+       "3,170,000",
+       "3,170,000"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Expenses",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3,954,957",
+       "3,170,000",
+       "3,170,000",
+       "3,170,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER SERVICES AND CHARGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3,107,420",
+       "2,889,889",
+       "2,889,889",
+       "2,889,251"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3,107,420",
+       "2,889,889",
+       "2,889,889",
+       "2,889,251"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER FINANCING USES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "240,746",
+       "280,111",
+       "280,111",
+       "280,749"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "TRANSFERS OUT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "240,746",
+       "280,111",
+       "280,111",
+       "280,749"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "CAPITAL OUTLAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "482,849",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "CAPITAL OUTLAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "482,849",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "DEBT SERVICE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "123,943",
+       "0",
+       "0",
+       "0"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Revenues Less Expenses",
+      "values": [
+       "$ -482,849",
+       "$ 0",
+       "$ 0",
+       "$ 0"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 1 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nTypes\nKALAMAZOO MUNICIPAL GOLF ASSOCIATION\nData\nCollapse All\t2025 Actuals\t2026 Adopted Budget\t2026 Amended Budget\t2027 Proposed Budget\n\nRevenues\n\t$ 3,472,109\t$ 3,170,000\t$ 3,170,000\t$ 3,170,000\nCHARGES FOR SERVICES\t3,472,109\t3,170,000\t3,170,000\t3,170,000\nExpenses\t3,954,957\t3,170,000\t3,170,000\t3,170,000\nOTHER SERVICES AND CHARGES\t3,107,420\t2,889,889\t2,889,889\t2,889,251\nSERVICES\t3,107,420\t2,889,889\t2,889,889\t2,889,251\nOTHER FINANCING USES\t240,746\t280,111\t280,111\t280,749\nTRANSFERS OUT\t240,746\t280,111\t280,111\t280,749\nCAPITAL OUTLA"
+   },
+   "clicks": 3,
+   "export_csv": "embed-01-export.csv"
+  },
+  {
+   "k": 2,
+   "src": "https://kalamazoocity.opengov.com/transparency/#/192168/accountType=revenuesVersusExpenses&embed=table&breakdown=types&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=desc&proration=true&saved_view=851477&selection=9C1C13DD662C8585381EFDA42046E79C&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2027&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "table",
+   "title": "Kalamazoo / FY27 Proposed Budget for Budget Book",
+   "as_shown": {
+    "cols": [
+     "Collapse All",
+     "2025 Actuals",
+     "2026 Adopted Budget",
+     "2026 Amended Budget",
+     "2027 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Revenues",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 0",
+       "$ 2,176,340",
+       "$ 2,176,340",
+       "$ 2,591,820"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "LICENSES AND PERMITS",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "0",
+       "1,910,568",
+       "1,910,568",
+       "2,556,903"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER FINANCING SOURCES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "0",
+       "250,000",
+       "250,000",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "CHARGES FOR SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "15,772",
+       "15,772",
+       "34,917"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Expenses",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "1,662,139",
+       "1,662,139",
+       "1,775,410"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "PERSONNEL SERVICES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "0",
+       "973,852",
+       "973,852",
+       "992,890"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER SERVICES AND CHARGES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "0",
+       "678,687",
+       "678,687",
+       "770,420"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "SUPPLIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "9,600",
+       "9,600",
+       "12,100"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Revenues Less Expenses",
+      "values": [
+       "$ 0",
+       "$ 514,201",
+       "$ 514,201",
+       "$ 816,410"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 1 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nTypes\nBUILDING DEPARTMENT FUND\nData\nCollapse All\t2025 Actuals\t2026 Adopted Budget\t2026 Amended Budget\t2027 Proposed Budget\n\nRevenues\n\t$ 0\t$ 2,176,340\t$ 2,176,340\t$ 2,591,820\nLICENSES AND PERMITS\t0\t1,910,568\t1,910,568\t2,556,903\nOTHER FINANCING SOURCES\t0\t250,000\t250,000\t0\nCHARGES FOR SERVICES\t0\t15,772\t15,772\t34,917\nExpenses\t0\t1,662,139\t1,662,139\t1,775,410\nPERSONNEL SERVICES\t0\t973,852\t973,852\t992,890\nOTHER SERVICES AND CHARGES\t0\t678,687\t678,687\t770,420\nSUPPLIES\t0\t9,600\t9,600\t12,100\nRevenues Less Expenses\t$ 0\t$ 514,201\t$ 514,201\t$"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2025 Actuals",
+     "2026 Adopted Budget",
+     "2026 Amended Budget",
+     "2027 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Revenues",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 0",
+       "$ 2,176,340",
+       "$ 2,176,340",
+       "$ 2,591,820"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "LICENSES AND PERMITS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "1,910,568",
+       "1,910,568",
+       "2,556,903"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "NON-BUSINESS LICENSES AND PERMITS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "1,910,568",
+       "1,910,568",
+       "2,556,903"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER FINANCING SOURCES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "250,000",
+       "250,000",
+       "0"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "INTERFUND TRANSFERS IN",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "250,000",
+       "250,000",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "CHARGES FOR SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "15,772",
+       "15,772",
+       "34,917"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Expenses",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "1,662,139",
+       "1,662,139",
+       "1,775,410"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "PERSONNEL SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "973,852",
+       "973,852",
+       "992,890"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "SALARIES & WAGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "716,846",
+       "716,846",
+       "736,193"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "BASE PAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "712,306",
+       "712,306",
+       "731,543"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(702.001) BASE PAY - FULL TIME",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "0",
+       "712,306",
+       "712,306",
+       "731,543"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "OTHER PAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "2,840",
+       "2,840",
+       "2,150"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(709.020) ALLOWANCES",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "0",
+       "2,100",
+       "2,100",
+       "2,100"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(709.010) BONUS PAY",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "0",
+       "590",
+       "590",
+       "0"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(709.001) PREMIUM PAY",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "0",
+       "150",
+       "150",
+       "50"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "OVERTIME",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "1,700",
+       "1,700",
+       "2,500"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "FRINGE BENEFITS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "257,006",
+       "257,006",
+       "256,697"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER SERVICES AND CHARGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "678,687",
+       "678,687",
+       "770,420"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER SERVICES AND FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "411,778",
+       "411,778",
+       "531,117"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "INTERNAL SERVICES AND FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "411,778",
+       "411,778",
+       "531,117"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "252,000",
+       "252,000",
+       "223,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "PROFESSIONAL AND CONTRACTUAL SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "252,000",
+       "252,000",
+       "223,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER OPERATIONAL CHARGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "10,301",
+       "10,301",
+       "11,695"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "OTHER OPERATIONAL",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "5,031",
+       "5,031",
+       "6,425"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(810.003) MEMBERSHIPS AND SUBSCRIPTIONS",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "0",
+       "5,031",
+       "5,031",
+       "6,425"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "PROFESSIONAL DEVELOPMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "5,270",
+       "5,270",
+       "5,270"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "COMMUNICATIONS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "4,608",
+       "4,608",
+       "4,608"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "SUPPLIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "9,600",
+       "9,600",
+       "12,100"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Revenues Less Expenses",
+      "values": [
+       "$ 0",
+       "$ 514,201",
+       "$ 514,201",
+       "$ 816,410"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 1 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nTypes\nBUILDING DEPARTMENT FUND\nData\nCollapse All\t2025 Actuals\t2026 Adopted Budget\t2026 Amended Budget\t2027 Proposed Budget\n\nRevenues\n\t$ 0\t$ 2,176,340\t$ 2,176,340\t$ 2,591,820\nLICENSES AND PERMITS\t0\t1,910,568\t1,910,568\t2,556,903\nNON-BUSINESS LICENSES AND PERMITS\t0\t1,910,568\t1,910,568\t2,556,903\nOTHER FINANCING SOURCES\t0\t250,000\t250,000\t0\nINTERFUND TRANSFERS IN\t0\t250,000\t250,000\t0\nCHARGES FOR SERVICES\t0\t15,772\t15,772\t34,917\nExpenses\t0\t1,662,139\t1,662,139\t1,775,410\nPERSONNEL SERVICES\t0\t973,852\t973,852\t992,890\nSALARIES & WAGES\t0\t716"
+   },
+   "clicks": 11,
+   "export_csv": "embed-02-export.csv"
+  },
+  {
+   "k": 3,
+   "src": "https://kalamazoocity.opengov.com/transparency/#/192168/accountType=revenuesVersusExpenses&embed=table&breakdown=types&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=desc&proration=true&saved_view=851469&selection=17FE60494F5173F98244250336C4CE01&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2027&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "table",
+   "title": "Kalamazoo / FY27 Proposed Budget for Budget Book",
+   "as_shown": {
+    "cols": [
+     "Collapse All",
+     "2025 Actuals",
+     "2026 Adopted Budget",
+     "2026 Amended Budget",
+     "2027 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Revenues",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 561,022",
+       "$ 670,632",
+       "$ 743,163",
+       "$ 811,516"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER FINANCING SOURCES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "295,244",
+       "432,365",
+       "432,365",
+       "566,098"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "INTERFUND TRANSFERS IN",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "295,244",
+       "432,365",
+       "432,365",
+       "566,098"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "CHARGES FOR SERVICES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "247,479",
+       "238,267",
+       "238,267",
+       "245,418"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER REVENUE",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "7,388",
+       "0",
+       "72,531",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "INTEREST AND RENTALS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "10,912",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Expenses",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "681,295",
+       "670,632",
+       "743,163",
+       "811,516"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER SERVICES AND CHARGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "271,864",
+       "384,444",
+       "391,791",
+       "559,006"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER SERVICES AND FEES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "97,284",
+       "228,669",
+       "228,669",
+       "312,631"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "SERVICES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "143,516",
+       "135,000",
+       "142,347",
+       "185,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER OPERATIONAL CHARGES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "688",
+       "12,100",
+       "12,100",
+       "42,200"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "UTILITIES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "14,054",
+       "8,150",
+       "8,150",
+       "8,150"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "RENTALS",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "15,883",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "REPAIRS",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "10,500"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "COMMUNICATIONS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "439",
+       "525",
+       "525",
+       "525"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "PERSONNEL SERVICES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "249,802",
+       "219,188",
+       "219,188",
+       "225,510"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "CAPITAL OUTLAY",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "143,828",
+       "40,000",
+       "93,531",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "SUPPLIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "15,802",
+       "27,000",
+       "38,653",
+       "27,000"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Revenues Less Expenses",
+      "values": [
+       "$ -120,273",
+       "$ 0",
+       "$ 0",
+       "$ 0"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 1 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nTypes\nCEMETERY FUND\nData\nCollapse All\t2025 Actuals\t2026 Adopted Budget\t2026 Amended Budget\t2027 Proposed Budget\n\nRevenues\n\t$ 561,022\t$ 670,632\t$ 743,163\t$ 811,516\nOTHER FINANCING SOURCES\t295,244\t432,365\t432,365\t566,098\nINTERFUND TRANSFERS IN\t295,244\t432,365\t432,365\t566,098\nCHARGES FOR SERVICES\t247,479\t238,267\t238,267\t245,418\nOTHER REVENUE\t7,388\t0\t72,531\t0\nINTEREST AND RENTALS\t10,912\t0\t0\t0\nExpenses\t681,295\t670,632\t743,163\t811,516\nOTHER SERVICES AND CHARGES\t271,864\t384,444\t391,791\t559,006\nOTHER SERVICES AND FEES\t97,284\t228,669\t2"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2025 Actuals",
+     "2026 Adopted Budget",
+     "2026 Amended Budget",
+     "2027 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Revenues",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 561,022",
+       "$ 670,632",
+       "$ 743,163",
+       "$ 811,516"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER FINANCING SOURCES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "295,244",
+       "432,365",
+       "432,365",
+       "566,098"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "INTERFUND TRANSFERS IN",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "295,244",
+       "432,365",
+       "432,365",
+       "566,098"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "CHARGES FOR SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "247,479",
+       "238,267",
+       "238,267",
+       "245,418"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "SERVICES AND FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "145,244",
+       "118,254",
+       "118,254",
+       "121,804"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "CEMETERY SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "145,244",
+       "118,254",
+       "118,254",
+       "121,804"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "SALES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "102,235",
+       "120,013",
+       "120,013",
+       "123,614"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER REVENUE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "7,388",
+       "0",
+       "72,531",
+       "0"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "CONTRIBUTIONS AND DONATIONS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "7,388",
+       "0",
+       "49,971",
+       "0"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "PRIVATE CONTRIBUTIONS AND DONATIONS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "7,388",
+       "0",
+       "49,971",
+       "0"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "USE OF RESERVES (BUDGET ONLY)",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "0",
+       "22,560",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "INTEREST AND RENTALS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "10,912",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Expenses",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "681,295",
+       "670,632",
+       "743,163",
+       "811,516"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER SERVICES AND CHARGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "271,864",
+       "384,444",
+       "391,791",
+       "559,006"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER SERVICES AND FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "97,284",
+       "228,669",
+       "228,669",
+       "312,631"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "INTERNAL SERVICES AND FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "97,284",
+       "228,669",
+       "228,669",
+       "312,631"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "143,516",
+       "135,000",
+       "142,347",
+       "185,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "PROFESSIONAL AND CONTRACTUAL SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "143,516",
+       "135,000",
+       "142,347",
+       "185,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER OPERATIONAL CHARGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "688",
+       "12,100",
+       "12,100",
+       "42,200"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "SOFTWARE AND APPLICATIONS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "10,000",
+       "10,000",
+       "40,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(815.000) SOFTWARE AND APPLICATIONS",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "0",
+       "10,000",
+       "10,000",
+       "40,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "PROFESSIONAL DEVELOPMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "232",
+       "2,000",
+       "2,000",
+       "2,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(811.000) PROFESSIONAL DEVELOPMENT",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "232",
+       "2,000",
+       "2,000",
+       "2,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "OTHER OPERATIONAL",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "456",
+       "100",
+       "100",
+       "200"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "UTILITIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "14,054",
+       "8,150",
+       "8,150",
+       "8,150"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "UTILITIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "14,054",
+       "8,150",
+       "8,150",
+       "8,150"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "RENTALS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "15,883",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "RENTAL/LEASE EQUIPMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "15,883",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "REPAIRS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "10,500"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "REPAIRS AND MAINTENANCE SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "10,500"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "COMMUNICATIONS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "439",
+       "525",
+       "525",
+       "525"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "PERSONNEL SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "249,802",
+       "219,188",
+       "219,188",
+       "225,510"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "SALARIES & WAGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "192,844",
+       "176,304",
+       "176,304",
+       "181,044"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "BASE PAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "188,356",
+       "170,354",
+       "170,354",
+       "174,444"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(702.001) BASE PAY - FULL TIME",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "119,263",
+       "105,354",
+       "105,354",
+       "109,444"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(702.014) TEMPORARY PAY - REGULAR",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "69,094",
+       "65,000",
+       "65,000",
+       "65,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "OVERTIME",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3,779",
+       "5,000",
+       "5,000",
+       "5,500"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(703.001) OVERTIME- FULL TIME",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "3,747",
+       "5,000",
+       "5,000",
+       "5,500"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(703.014) TEMPORARY PAY - OVERTIME",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "32",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "OTHER PAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "709",
+       "950",
+       "950",
+       "1,100"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "FRINGE BENEFITS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "56,958",
+       "42,884",
+       "42,884",
+       "44,466"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "CAPITAL OUTLAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "143,828",
+       "40,000",
+       "93,531",
+       "0"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "CAPITAL OUTLAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "143,828",
+       "40,000",
+       "93,531",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "SUPPLIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "15,802",
+       "27,000",
+       "38,653",
+       "27,000"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Revenues Less Expenses",
+      "values": [
+       "$ -120,273",
+       "$ 0",
+       "$ 0",
+       "$ 0"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 1 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nTypes\nCEMETERY FUND\nData\nCollapse All\t2025 Actuals\t2026 Adopted Budget\t2026 Amended Budget\t2027 Proposed Budget\n\nRevenues\n\t$ 561,022\t$ 670,632\t$ 743,163\t$ 811,516\nOTHER FINANCING SOURCES\t295,244\t432,365\t432,365\t566,098\nINTERFUND TRANSFERS IN\t295,244\t432,365\t432,365\t566,098\nCHARGES FOR SERVICES\t247,479\t238,267\t238,267\t245,418\nSERVICES AND FEES\t145,244\t118,254\t118,254\t121,804\nCEMETERY SERVICES\t145,244\t118,254\t118,254\t121,804\nSALES\t102,235\t120,013\t120,013\t123,614\nOTHER REVENUE\t7,388\t0\t72,531\t0\nCONTRIBUTIONS AND DONATIONS\t7,388\t0\t"
+   },
+   "clicks": 17,
+   "export_csv": "embed-03-export.csv"
+  },
+  {
+   "k": 4,
+   "src": "https://kalamazoocity.opengov.com/transparency/#/192168/accountType=revenuesVersusExpenses&embed=table&breakdown=types&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=desc&proration=true&saved_view=851466&selection=4F9AE865EFF19AE5E87AE62CA5BA9744&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2027&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "table",
+   "title": "Kalamazoo / FY27 Proposed Budget for Budget Book",
+   "as_shown": {
+    "cols": [
+     "Collapse All",
+     "2025 Actuals",
+     "2026 Adopted Budget",
+     "2026 Amended Budget",
+     "2027 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Revenues",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 359,312",
+       "$ 223,200",
+       "$ 223,200",
+       "$ 223,200"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "FINES AND FORFEITS",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "92,497",
+       "187,200",
+       "187,200",
+       "187,200"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "FEDERAL GRANTS",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "197,302",
+       "36,000",
+       "36,000",
+       "36,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "CHARGES FOR SERVICES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "45,010",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "INTEREST AND RENTALS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "24,503",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Expenses",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "428,718",
+       "201,633",
+       "201,633",
+       "281,288"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "CAPITAL OUTLAY",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "381,320",
+       "145,000",
+       "145,000",
+       "225,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "PERSONNEL SERVICES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "29,386",
+       "41,557",
+       "41,557",
+       "41,557"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER SERVICES AND CHARGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "18,012",
+       "15,076",
+       "15,076",
+       "14,731"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Revenues Less Expenses",
+      "values": [
+       "$ -69,406",
+       "$ 21,567",
+       "$ 21,567",
+       "$ -58,088"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 1 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nTypes\nDRUG LAW ENFORCEMENT FUND\nData\nCollapse All\t2025 Actuals\t2026 Adopted Budget\t2026 Amended Budget\t2027 Proposed Budget\n\nRevenues\n\t$ 359,312\t$ 223,200\t$ 223,200\t$ 223,200\nFINES AND FORFEITS\t92,497\t187,200\t187,200\t187,200\nFEDERAL GRANTS\t197,302\t36,000\t36,000\t36,000\nCHARGES FOR SERVICES\t45,010\t0\t0\t0\nINTEREST AND RENTALS\t24,503\t0\t0\t0\nExpenses\t428,718\t201,633\t201,633\t281,288\nCAPITAL OUTLAY\t381,320\t145,000\t145,000\t225,000\nPERSONNEL SERVICES\t29,386\t41,557\t41,557\t41,557\nOTHER SERVICES AND CHARGES\t18,012\t15,076\t15,076\t14,731\nReven"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2025 Actuals",
+     "2026 Adopted Budget",
+     "2026 Amended Budget",
+     "2027 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Revenues",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 359,312",
+       "$ 223,200",
+       "$ 223,200",
+       "$ 223,200"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "FINES AND FORFEITS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "92,497",
+       "187,200",
+       "187,200",
+       "187,200"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "FINES AND FORFEITS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "92,497",
+       "187,200",
+       "187,200",
+       "187,200"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "FEDERAL GRANTS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "197,302",
+       "36,000",
+       "36,000",
+       "36,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "FEDERAL GRANTS AND REVENUES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "197,302",
+       "36,000",
+       "36,000",
+       "36,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "CHARGES FOR SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "45,010",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "SALES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "45,010",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "INTEREST AND RENTALS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "24,503",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Expenses",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "428,718",
+       "201,633",
+       "201,633",
+       "281,288"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "CAPITAL OUTLAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "381,320",
+       "145,000",
+       "145,000",
+       "225,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "CAPITAL OUTLAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "381,320",
+       "145,000",
+       "145,000",
+       "225,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "PERSONNEL SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "29,386",
+       "41,557",
+       "41,557",
+       "41,557"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "SALARIES & WAGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "25,703",
+       "36,000",
+       "36,000",
+       "36,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "OVERTIME",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "25,703",
+       "36,000",
+       "36,000",
+       "36,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "FRINGE BENEFITS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3,683",
+       "5,557",
+       "5,557",
+       "5,557"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER SERVICES AND CHARGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "18,012",
+       "15,076",
+       "15,076",
+       "14,731"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Revenues Less Expenses",
+      "values": [
+       "$ -69,406",
+       "$ 21,567",
+       "$ 21,567",
+       "$ -58,088"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 1 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nTypes\nDRUG LAW ENFORCEMENT FUND\nData\nCollapse All\t2025 Actuals\t2026 Adopted Budget\t2026 Amended Budget\t2027 Proposed Budget\n\nRevenues\n\t$ 359,312\t$ 223,200\t$ 223,200\t$ 223,200\nFINES AND FORFEITS\t92,497\t187,200\t187,200\t187,200\nFINES AND FORFEITS\t92,497\t187,200\t187,200\t187,200\nFEDERAL GRANTS\t197,302\t36,000\t36,000\t36,000\nFEDERAL GRANTS AND REVENUES\t197,302\t36,000\t36,000\t36,000\nCHARGES FOR SERVICES\t45,010\t0\t0\t0\nSALES\t45,010\t0\t0\t0\nINTEREST AND RENTALS\t24,503\t0\t0\t0\nExpenses\t428,718\t201,633\t201,633\t281,288\nCAPITAL OUTLAY\t381,320\t145,0"
+   },
+   "clicks": 6,
+   "export_csv": "embed-04-export.csv"
+  },
+  {
+   "k": 5,
+   "src": "https://kalamazoocity.opengov.com/transparency/#/192168/accountType=revenuesVersusExpenses&embed=table&breakdown=types&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=desc&proration=true&saved_view=853596&selection=AF946BE1688FB713D1CC470BF56D4A33&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2027&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "table",
+   "title": "Kalamazoo / FY27 Proposed Budget for Budget Book",
+   "as_shown": {
+    "cols": [
+     "Collapse All",
+     "2025 Actuals",
+     "2026 Adopted Budget",
+     "2026 Amended Budget",
+     "2027 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Revenues",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 83,373",
+       "$ 0",
+       "$ 0",
+       "$ 0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER REVENUE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "83,373",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Expenses",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "300,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER SERVICES AND CHARGES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "250,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "CAPITAL OUTLAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "50,000"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Revenues Less Expenses",
+      "values": [
+       "$ 83,373",
+       "$ 0",
+       "$ 0",
+       "$ -300,000"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 1 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nTypes\nOPIOID SETTLEMENT FUND\nData\nCollapse All\t2025 Actuals\t2026 Adopted Budget\t2026 Amended Budget\t2027 Proposed Budget\nRevenues\t$ 83,373\t$ 0\t$ 0\t$ 0\nOTHER REVENUE\t83,373\t0\t0\t0\nExpenses\t0\t0\t0\t300,000\nOTHER SERVICES AND CHARGES\t0\t0\t0\t250,000\nCAPITAL OUTLAY\t0\t0\t0\t50,000\nRevenues Less Expenses\t$ 83,373\t$ 0\t$ 0\t$ -300,000\n2027 Proposed Budget"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2025 Actuals",
+     "2026 Adopted Budget",
+     "2026 Amended Budget",
+     "2027 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Revenues",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 83,373",
+       "$ 0",
+       "$ 0",
+       "$ 0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER REVENUE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "83,373",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Expenses",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "300,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER SERVICES AND CHARGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "250,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "250,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "CAPITAL OUTLAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "50,000"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Revenues Less Expenses",
+      "values": [
+       "$ 83,373",
+       "$ 0",
+       "$ 0",
+       "$ -300,000"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 1 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nTypes\nOPIOID SETTLEMENT FUND\nData\nCollapse All\t2025 Actuals\t2026 Adopted Budget\t2026 Amended Budget\t2027 Proposed Budget\nRevenues\t$ 83,373\t$ 0\t$ 0\t$ 0\nOTHER REVENUE\t83,373\t0\t0\t0\nExpenses\t0\t0\t0\t300,000\nOTHER SERVICES AND CHARGES\t0\t0\t0\t250,000\nSERVICES\t0\t0\t0\t250,000\nCAPITAL OUTLAY\t0\t0\t0\t50,000\nRevenues Less Expenses\t$ 83,373\t$ 0\t$ 0\t$ -300,000\n2027 Proposed Budget"
+   },
+   "clicks": 1,
+   "export_csv": "embed-05-export.csv"
+  },
+  {
+   "k": 6,
+   "src": "https://kalamazoocity.opengov.com/transparency/#/192168/accountType=revenuesVersusExpenses&embed=table&breakdown=types&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=desc&proration=true&saved_view=853597&selection=32C2E61FD3151DC0E67463042D1625E9&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2027&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "table",
+   "title": "Kalamazoo / FY27 Proposed Budget for Budget Book",
+   "as_shown": {
+    "cols": [
+     "Collapse All",
+     "2025 Actuals",
+     "2026 Adopted Budget",
+     "2026 Amended Budget",
+     "2027 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Revenues",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 1,230",
+       "$ 26,345",
+       "$ 26,345",
+       "$ 15,011"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER REVENUE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,230",
+       "26,345",
+       "26,345",
+       "15,011"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Expenses",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2,142",
+       "26,345",
+       "26,345",
+       "15,011"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER SERVICES AND CHARGES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "2,142",
+       "23,045",
+       "23,045",
+       "11,711"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "SUPPLIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "3,300",
+       "3,300",
+       "3,300"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Revenues Less Expenses",
+      "values": [
+       "$ -912",
+       "$ 0",
+       "$ 0",
+       "$ 0"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 1 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nTypes\nHISTORICAL COMMISSION FUND\nData\nCollapse All\t2025 Actuals\t2026 Adopted Budget\t2026 Amended Budget\t2027 Proposed Budget\nRevenues\t$ 1,230\t$ 26,345\t$ 26,345\t$ 15,011\nOTHER REVENUE\t1,230\t26,345\t26,345\t15,011\nExpenses\t2,142\t26,345\t26,345\t15,011\nOTHER SERVICES AND CHARGES\t2,142\t23,045\t23,045\t11,711\nSUPPLIES\t0\t3,300\t3,300\t3,300\nRevenues Less Expenses\t$ -912\t$ 0\t$ 0\t$ 0\n2027 Proposed Budget"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2025 Actuals",
+     "2026 Adopted Budget",
+     "2026 Amended Budget",
+     "2027 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Revenues",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 1,230",
+       "$ 26,345",
+       "$ 26,345",
+       "$ 15,011"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER REVENUE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,230",
+       "26,345",
+       "26,345",
+       "15,011"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Expenses",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2,142",
+       "26,345",
+       "26,345",
+       "15,011"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER SERVICES AND CHARGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2,142",
+       "23,045",
+       "23,045",
+       "11,711"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "MISCELLANEOUS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "10,000",
+       "10,000",
+       "0"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "GRANTS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "10,000",
+       "10,000",
+       "0"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "COMMUNITY PROMOTION",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "10,000",
+       "10,000",
+       "0"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "SPONSORSHIPS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "10,000",
+       "10,000",
+       "0"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "757",
+       "500",
+       "500",
+       "7,500"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "PROFESSIONAL AND CONTRACTUAL SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "757",
+       "500",
+       "500",
+       "7,500"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER OPERATIONAL CHARGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,385",
+       "2,545",
+       "2,545",
+       "2,545"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "PROFESSIONAL DEVELOPMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,385",
+       "2,200",
+       "2,200",
+       "2,200"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(811.000) PROFESSIONAL DEVELOPMENT",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1,385",
+       "2,200",
+       "2,200",
+       "2,200"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "OTHER OPERATIONAL",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "345",
+       "345",
+       "345"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER SERVICES AND FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "1,666"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "SUPPLIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "3,300",
+       "3,300",
+       "3,300"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Revenues Less Expenses",
+      "values": [
+       "$ -912",
+       "$ 0",
+       "$ 0",
+       "$ 0"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 1 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nTypes\nHISTORICAL COMMISSION FUND\nData\nCollapse All\t2025 Actuals\t2026 Adopted Budget\t2026 Amended Budget\t2027 Proposed Budget\nRevenues\t$ 1,230\t$ 26,345\t$ 26,345\t$ 15,011\nOTHER REVENUE\t1,230\t26,345\t26,345\t15,011\nExpenses\t2,142\t26,345\t26,345\t15,011\nOTHER SERVICES AND CHARGES\t2,142\t23,045\t23,045\t11,711\nMISCELLANEOUS\t0\t10,000\t10,000\t0\nGRANTS\t0\t10,000\t10,000\t0\nCOMMUNITY PROMOTION\t0\t10,000\t10,000\t0\nSPONSORSHIPS\t0\t10,000\t10,000\t0\nSERVICES\t757\t500\t500\t7,500\nPROFESSIONAL AND CONTRACTUAL SERVICES\t757\t500\t500\t7,500\nOTHER OPERATIONAL CHARG"
+   },
+   "clicks": 6,
+   "export_csv": "embed-06-export.csv"
+  },
+  {
+   "k": 7,
+   "src": "https://kalamazoocity.opengov.com/transparency/#/192168/accountType=revenuesVersusExpenses&embed=table&breakdown=types&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=desc&proration=true&saved_view=853599&selection=CA99EF90CC73333E4C40C8AD6ACE32EB&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2027&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "table",
+   "title": "Kalamazoo / FY27 Proposed Budget for Budget Book",
+   "as_shown": {
+    "cols": [
+     "Collapse All",
+     "2025 Actuals",
+     "2026 Adopted Budget",
+     "2026 Amended Budget",
+     "2027 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Revenues",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 27,463",
+       "$ 0",
+       "$ 0",
+       "$ 0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "INTEREST AND RENTALS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "27,463",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Expenses",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "168",
+       "31",
+       "13,148",
+       "132"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER SERVICES AND CHARGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "168",
+       "31",
+       "13,148",
+       "132"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Revenues Less Expenses",
+      "values": [
+       "$ 27,295",
+       "$ -31",
+       "$ -13,148",
+       "$ -132"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 1 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nTypes\nBLIGHT ABATEMENT FUND\nData\nCollapse All\t2025 Actuals\t2026 Adopted Budget\t2026 Amended Budget\t2027 Proposed Budget\n\nRevenues\n\t$ 27,463\t$ 0\t$ 0\t$ 0\nINTEREST AND RENTALS\t27,463\t0\t0\t0\nExpenses\t168\t31\t13,148\t132\nOTHER SERVICES AND CHARGES\t168\t31\t13,148\t132\nRevenues Less Expenses\t$ 27,295\t$ -31\t$ -13,148\t$ -132\n2027 Proposed Budget"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2025 Actuals",
+     "2026 Adopted Budget",
+     "2026 Amended Budget",
+     "2027 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Revenues",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 27,463",
+       "$ 0",
+       "$ 0",
+       "$ 0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "INTEREST AND RENTALS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "27,463",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Expenses",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "168",
+       "31",
+       "13,148",
+       "132"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER SERVICES AND CHARGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "168",
+       "31",
+       "13,148",
+       "132"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Revenues Less Expenses",
+      "values": [
+       "$ 27,295",
+       "$ -31",
+       "$ -13,148",
+       "$ -132"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 1 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nTypes\nBLIGHT ABATEMENT FUND\nData\nCollapse All\t2025 Actuals\t2026 Adopted Budget\t2026 Amended Budget\t2027 Proposed Budget\n\nRevenues\n\t$ 27,463\t$ 0\t$ 0\t$ 0\nINTEREST AND RENTALS\t27,463\t0\t0\t0\nExpenses\t168\t31\t13,148\t132\nOTHER SERVICES AND CHARGES\t168\t31\t13,148\t132\nRevenues Less Expenses\t$ 27,295\t$ -31\t$ -13,148\t$ -132\n2027 Proposed Budget"
+   },
+   "clicks": 0,
+   "export_csv": "embed-07-export.csv"
+  }
+ ]
+}
