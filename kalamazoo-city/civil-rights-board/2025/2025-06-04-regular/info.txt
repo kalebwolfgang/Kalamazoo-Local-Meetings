@@ -1,0 +1,37 @@
+Government: City of Kalamazoo
+Board: Civil Rights Board
+Meeting: Regular Meeting
+Date: 2025-06-04
+Scheduled start: 5:00 PM
+Called to order: 5:00 PM (per minutes)
+Adjourned: 5:53 PM (per minutes)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=OJVi3FyK8YE
+Note: the meeting starts about 1 minute and 7 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/2466/files/agenda/3926
+Agenda packet: none posted
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/2466/files/agenda/4702
+Minutes document number: none (these minutes have no document number)
+Minutes approved: 2025-08-06 (item 4 at the August 6, 2025 Regular Meeting, per those minutes), with a correction to Director Moore-Doyle's name
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 101 blocks, each sentence timestamped (279 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (5 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (8 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (14 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per board member (5 rows): present, absent, arrived late or left early
+  votes.csv           one row per board member per vote (20 rows), worked out from the counts and names in agenda-items.csv
+  commissioner-comments.csv one row per topic in board member comments (7 rows), with time and exact quote
+
+Notes:
+  Staff record issue: the minutes say the motion was "to approve minutes from February 5th, 2025" and then "April 30th, 2025, minutes approved". On video the Chair calls for the minutes of April 30, 2025 (0:02:36). Who made it: the minutes list Lal Tluangi as Recording Secretary. Who approved it: the board approved these minutes on August 6, 2025 (per those minutes).
+  All 5 members were present: Chair Phason, Vice-Chair Lukeman and Directors Burpee, Calderon and Moore-Doyle (Director Moore-Doyle's first meeting; appointed by the City Commission on May 19, 2025, item G8). Two seats were open. Vote counts are the 5 members present; the minutes say "unanimous".
+  The board recommended Willow Sipling and Joshua DeBoer to the Mayor for appointment (each 5-0); the City Commission appointed both on June 16, 2025 (item G13).
+  The agenda uses numbers (1 to 9, with 6a to 6e); item 6d covers two votes, listed as 6d1 and 6d2.
+  The minutes record the board members' remarks under "Closing Comments" and say "Miscellaneous Board Comments: None"; commissioner-comments.csv lists them as board member comments.
+  Assistant City Attorney Marcia Jones attended (per minutes). Commissioner Hoffman (ex officio) was absent.
+  Public comment: 5 speakers; topics are AI-assigned. The minutes give no name for one speaker ("Oshtemo Resident") and spell "Dr. Charlae Davis" and "Tobi Hanna-Davies". Residency for Lewis Smith comes from the video.
