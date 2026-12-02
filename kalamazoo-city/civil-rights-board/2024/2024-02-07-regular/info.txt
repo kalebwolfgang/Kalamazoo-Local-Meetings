@@ -1,0 +1,38 @@
+Government: City of Kalamazoo
+Board: Civil Rights Board
+Meeting: Regular Meeting
+Date: 2024-02-07
+Scheduled start: 5:00 PM
+Called to order: 5:02 PM (per minutes)
+Adjourned: 5:35 PM (per minutes)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=7a_ngfYjjnA
+Note: the captions have no words before 0:06:16, when the agenda vote is under way; the meeting is called to order before that.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/1042/files/agenda/2575
+Agenda packet: none posted
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/1042/files/agenda/3037
+Minutes document number: none (these minutes have no document number)
+Minutes approved: 2024-04-03 (item 4 at the April 3, 2024 Regular Meeting, per those minutes)
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 229 blocks, each sentence timestamped (229 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (1 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (2 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (11 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per board member (5 rows): present, absent, arrived late or left early
+  votes.csv           one row per board member per vote (20 rows), worked out from the counts and names in agenda-items.csv
+  commissioner-comments.csv one row per topic in board member comments (11 rows), with time and exact quote
+
+Notes:
+  Staff record issue: the board approved these minutes on 2024-04-03 (item 4 at the April 3, 2024 Regular Meeting, per those minutes), but the copy posted on CivicClerk (file 3037, published 2024-07-23) is still stamped DRAFT on every page, with no signatures (checked 2026-12-01). Who made it: the minutes list Lal Tluangi as Recording Secretary. Who approved it: the board, on 2024-04-03; City staff posted the DRAFT copy.
+  Staff record issue: under Meeting Frequency Discussion the minutes have an unfinished part, "depending on the needs of the board…..Calderon…Director Burpee motioned", where something Director Calderon said was never filled in. The approved, posted copy still has it (page 1, text layer and page image). Who made it: the minutes list Lal Tluangi as Recording Secretary. Who approved it: the board, on 2024-04-03 (per those minutes).
+  Chair Phason chaired the meeting; Director Sims was excused. Four of five members were present. Vote counts are the 4 members present; the minutes say "unanimous".
+  The minutes list Commissioner Hoffman (ex officio) as absent, unexcused.
+  The captions have no words before 0:06:16, when the agenda vote is under way, so the call to order, roll call and agenda motion are not in the transcript. The public commenter's microphone was off at first (0:20:33) and the time was restarted.
+  The minutes give the public commenter's first name only ("Charlae"); the captions say "charlay Davis" (not confirmed). In the board comments, most speakers are not named on video; names are from the minutes and marked not confirmed in commissioner-comments.csv.
+  Captions for this meeting have almost no punctuation, so transcript.txt has one timestamp per caption line.
+  Assistant City Attorney Marcia Jones attended (per minutes).
