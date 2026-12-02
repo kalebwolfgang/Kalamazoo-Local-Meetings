@@ -1,0 +1,1454 @@
+{
+ "theme": {
+  "name": "FoldableTheme",
+  "styles": [
+   "yellow",
+   "default",
+   "black",
+   "blue",
+   "cyan",
+   "green",
+   "purple",
+   "red"
+  ],
+  "version": "2.16",
+  "sharedTheme": {
+   "isPortalSupport": true,
+   "useHeader": true,
+   "useLogo": false
+  },
+  "customStyles": {
+   "mainBackgroundColor": "#0177bb"
+  }
+ },
+ "portalUrl": "https://gis.kalamazoocity.org/portal",
+ "appId": "",
+ "authorizedCrossOriginDomains": [
+  "lucity01.kalamazoocity.org",
+  "lucity01.kalamazoocity.org"
+ ],
+ "title": "Public GIS Web Map",
+ "subtitle": "",
+ "keepAppState": true,
+ "logo": "https://gis.kalamazoocity.org/portal/sharing/rest/content/items/${itemId}/resources/inConfig/9964695174043676.gif",
+ "geometryService": "https://utility.arcgisonline.com/arcgis/rest/services/Geometry/GeometryServer",
+ "links": [],
+ "widgetOnScreen": {
+  "widgets": [
+   {
+    "uri": "themes/FoldableTheme/widgets/HeaderController/Widget",
+    "position": {
+     "left": 0,
+     "top": 0,
+     "right": 0,
+     "height": 40,
+     "relativeTo": "browser"
+    },
+    "version": "2.31",
+    "id": "themes_FoldableTheme_widgets_HeaderController_Widget_1",
+    "name": "HeaderController"
+   },
+   {
+    "uri": "widgets/Scalebar/Widget",
+    "position": {
+     "left": 7,
+     "bottom": 25,
+     "relativeTo": "map"
+    },
+    "version": "2.31",
+    "id": "widgets_Scalebar_Widget_2",
+    "name": "Scalebar"
+   },
+   {
+    "uri": "widgets/Search/Widget",
+    "position": {
+     "left": 55,
+     "top": 5,
+     "relativeTo": "map"
+    },
+    "version": "2.31",
+    "id": "widgets_Search_Widget_3",
+    "name": "Search",
+    "config": {
+     "allPlaceholder": "Search Properties and Places",
+     "showInfoWindowOnSelect": false,
+     "sources": [
+      {
+       "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer",
+       "name": "General Location Search",
+       "singleLineFieldName": "SingleLine",
+       "placeholder": "",
+       "countryCode": "USA",
+       "panToScale": false,
+       "zoomScale": null,
+       "maxSuggestions": 6,
+       "maxResults": 1000,
+       "searchInCurrentMapExtent": false,
+       "enableLocalSearch": true,
+       "localSearchMinScale": 300000,
+       "localSearchDistance": 50000,
+       "radiusUnit": "meter",
+       "type": "locator"
+      },
+      {
+       "layerId": "Parcel_Map_9658_3",
+       "url": "https://gis.kalamazoocity.org/hosting/rest/services/General_Items/Parcel_Map/MapServer/3",
+       "name": "Parcel Number",
+       "placeholder": "",
+       "searchFields": [
+        "GIS_General_Test.DBO.Parcels.PIN"
+       ],
+       "displayField": "GIS_General_Test.DBO.Parcels.PIN",
+       "exactMatch": false,
+       "searchInCurrentMapExtent": false,
+       "panToScale": false,
+       "zoomScale": null,
+       "maxSuggestions": 6,
+       "maxResults": 100,
+       "type": "query"
+      },
+      {
+       "layerId": "Parcel_Map_1227_0",
+       "url": "https://gis.kalamazoocity.org/hosting/rest/services/General_Items/Parcel_Map/MapServer/0",
+       "name": "Parcel Address",
+       "placeholder": "",
+       "searchFields": [
+        "dbo.Assessing_Join_View.propstreetcombined"
+       ],
+       "displayField": "dbo.Assessing_Join_View.propstreetcombined",
+       "exactMatch": false,
+       "searchInCurrentMapExtent": false,
+       "panToScale": false,
+       "zoomScale": null,
+       "maxSuggestions": 6,
+       "maxResults": 100,
+       "type": "query"
+      },
+      {
+       "layerId": "Parcel_Map_1227_0",
+       "url": "https://gis.kalamazoocity.org/hosting/rest/services/General_Items/Parcel_Map/MapServer/0",
+       "name": "Taxpayer Name",
+       "placeholder": "",
+       "searchFields": [
+        "dbo.Assessing_Join_View.taxpayname"
+       ],
+       "displayField": "dbo.Assessing_Join_View.taxpayname",
+       "exactMatch": false,
+       "searchInCurrentMapExtent": false,
+       "panToScale": false,
+       "zoomScale": null,
+       "maxSuggestions": 6,
+       "maxResults": 100,
+       "type": "query"
+      }
+     ]
+    }
+   },
+   {
+    "uri": "widgets/Coordinate/Widget",
+    "position": {
+     "left": 7,
+     "bottom": 5,
+     "relativeTo": "map"
+    },
+    "version": "2.31",
+    "id": "widgets_Coordinate_Widget_4",
+    "name": "Coordinate"
+   },
+   {
+    "position": {
+     "left": 55,
+     "top": 45,
+     "relativeTo": "map"
+    },
+    "placeholderIndex": 1,
+    "id": "_5"
+   },
+   {
+    "position": {
+     "left": 105,
+     "top": 45,
+     "relativeTo": "map"
+    },
+    "placeholderIndex": 2,
+    "id": "_6"
+   },
+   {
+    "position": {
+     "left": 155,
+     "top": 45,
+     "relativeTo": "map"
+    },
+    "placeholderIndex": 3,
+    "id": "_7"
+   },
+   {
+    "position": {
+     "left": 205,
+     "top": 45,
+     "relativeTo": "map"
+    },
+    "placeholderIndex": 4,
+    "id": "_8"
+   },
+   {
+    "position": {
+     "left": 255,
+     "top": 45,
+     "relativeTo": "map"
+    },
+    "placeholderIndex": 5,
+    "id": "_9"
+   },
+   {
+    "uri": "widgets/OverviewMap/Widget",
+    "position": {
+     "right": 0,
+     "bottom": 0,
+     "zIndex": 1,
+     "relativeTo": "map"
+    },
+    "version": "2.31",
+    "id": "widgets_OverviewMap_Widget_10",
+    "name": "OverviewMap"
+   },
+   {
+    "uri": "widgets/HomeButton/Widget",
+    "position": {
+     "left": 7,
+     "top": 75,
+     "relativeTo": "map"
+    },
+    "version": "2.31",
+    "id": "widgets_HomeButton_Widget_11",
+    "name": "HomeButton"
+   },
+   {
+    "uri": "widgets/MyLocation/Widget",
+    "position": {
+     "left": 7,
+     "top": 110,
+     "relativeTo": "map"
+    },
+    "version": "2.31",
+    "id": "widgets_MyLocation_Widget_12",
+    "name": "MyLocation"
+   },
+   {
+    "uri": "widgets/AttributeTable/Widget",
+    "position": {
+     "relativeTo": "browser"
+    },
+    "version": "2.31",
+    "id": "widgets_AttributeTable_Widget_13",
+    "name": "AttributeTable"
+   },
+   {
+    "uri": "widgets/Splash/Widget",
+    "position": {
+     "relativeTo": "browser"
+    },
+    "version": "2.31",
+    "id": "widgets_Splash_Widget_14",
+    "name": "Splash",
+    "config": {
+     "splash": {
+      "splashContent": "<div><span style=\"background-color: rgb(255, 255, 255);\"><br /></span></div>\n<hr style=\"background-image: linear-gradient(to right, rgb(204, 204, 204), rgb(51, 51, 51), rgb(204, 204, 204)); background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial; border: 0px currentcolor; height: 1px;\" />\n\t<div align=\"center\"><font face=\"Arial\" size=\"3\" style=\"color: rgb(0, 0, 1); background-color: rgb(255, 255, 255);\"><br /></font></div><div align=\"center\"><font face=\"Arial\" size=\"3\" style=\"color: rgb(0, 0, 1); background-color: rgb(255, 255, 255);\">Welcome to the City of Kalamazoo's Online GIS Web Map resource. With this tool you can look up property data, land use districts, building dimensions, and other types of useful information. Use the window in the top left corner of the screen to search for addresses, property owner names, or properties by parcel number. The map legend, layer list, basemap selector, and other tools can be found in the top right.\u00a0</font></div><div align=\"center\"><font face=\"Arial\" size=\"3\" style=\"color: rgb(0, 0, 1); background-color: rgb(255, 255, 255);\"><br /><hr style=\"background-image: linear-gradient(to right, rgb(204, 204, 204), rgb(51, 51, 51), rgb(204, 204, 204)); background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial; border: 0px currentcolor; height: 1px;\" /></font></div><div align=\"center\"><p align=\"center\" style=\"font-family: Arial, Verdana;\"><span style=\"color: rgb(0, 0, 1); background-color: rgb(255, 255, 255);\"><font size=\"3\"><strong><br /></strong></font></span></p><p align=\"center\" style=\"font-family: Arial, Verdana;\"><strong style=\"font-size: medium; color: rgb(0, 0, 1);\">General Help - 311:</strong><br /></p></div><div align=\"center\"><p align=\"center\" style=\"font-family: Arial, Verdana;\"><span style=\"color: rgb(0, 0, 1); background-color: rgb(255, 255, 255);\"><font size=\"3\">(269) 337-8000</font></span></p><p align=\"center\" style=\"font-family: Arial, Verdana;\"><span style=\"color: rgb(0, 0, 1); background-color: rgb(255, 255, 255);\"><font size=\"3\"><br /></font></span></p></div><div align=\"center\"><hr style=\"background-image: linear-gradient(to right, rgb(204, 204, 204), rgb(51, 51, 51), rgb(204, 204, 204)); background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial; border: 0px currentcolor; height: 1px;\" /><p align=\"center\" style=\"\"><span style=\"color: rgb(0, 0, 1); background-color: rgb(255, 255, 255);\"><font size=\"3\"><strong style=\"font-family: Arial, Verdana;\"><br /></strong></font></span></p><p align=\"center\" style=\"\"><span style=\"color: rgb(0, 0, 1); background-color: rgb(255, 255, 255);\"><font size=\"3\"><strong style=\"font-family: Arial, Verdana;\">DISCLAIMER:</strong><br /></font></span></p><p align=\"center\" style=\"\"><span style=\"color: rgb(0, 0, 1); background-color: rgb(255, 255, 255);\"><font size=\"3\"><strong style=\"font-family: Arial, Verdana;\"><br /></strong></font></span></p><p align=\"center\" style=\"\"><span style=\"font-family: Arial, Verdana; color: rgb(0, 0, 1); background-color: rgb(255, 255, 255);\"><font size=\"3\" style=\"\"><b>This map is neither a legally recorded map nor a survey and is not intended to be used as one. This map is a compilation of records, information and data located in various city, county, state and federal offices and other sources regarding the area shown, and is to be used for reference purposes only.</b></font></span></p></div>",
+      "requireConfirm": true,
+      "confirm": {
+       "text": "I agree to the above terms and conditions",
+       "color": "#000001",
+       "transparency": 0
+      },
+      "showOption": false,
+      "confirmEverytime": true,
+      "contentVertical": "middle",
+      "size": {
+       "mode": "percent",
+       "percent": "75%",
+       "wh": {
+        "w": 600,
+        "h": 264
+       }
+      },
+      "background": {
+       "mode": "color",
+       "image": null,
+       "type": "fill",
+       "fileName": "No%20file%20chosen",
+       "color": "#ffffff",
+       "transparency": 0
+      },
+      "button": {
+       "color": "#518dca",
+       "transparency": 0,
+       "text": "OK"
+      }
+     }
+    }
+   },
+   {
+    "uri": "widgets/ZoomSlider/Widget",
+    "position": {
+     "top": 5,
+     "left": 7,
+     "relativeTo": "map"
+    },
+    "version": "2.31",
+    "id": "widgets_ZoomSlider_Widget_15",
+    "name": "ZoomSlider"
+   },
+   {
+    "uri": "widgets/ExtentNavigate/Widget",
+    "visible": false,
+    "position": {
+     "top": 190,
+     "left": 7,
+     "relativeTo": "map"
+    },
+    "id": "widgets_ExtentNavigate_Widget_16",
+    "name": "ExtentNavigate",
+    "version": "2.31"
+   },
+   {
+    "uri": "widgets/FullScreen/Widget",
+    "visible": false,
+    "position": {
+     "top": 150,
+     "left": 7,
+     "relativeTo": "map"
+    },
+    "version": "2.31",
+    "id": "widgets_FullScreen_Widget_17",
+    "name": "FullScreen"
+   }
+  ],
+  "panel": {
+   "uri": "jimu/OnScreenWidgetPanel",
+   "position": {
+    "relativeTo": "map"
+   }
+  }
+ },
+ "map": {
+  "3D": false,
+  "2D": true,
+  "position": {
+   "left": 0,
+   "top": 40,
+   "right": 0,
+   "bottom": 0
+  },
+  "itemId": "2d31db86a8a343d58f3f8a68cc5f56b4",
+  "mapOptions": {
+   "extent": {
+    "xmin": -9546347.609586924,
+    "ymin": 5192412.117012118,
+    "xmax": -9509428.524925236,
+    "ymax": 5212438.618422807,
+    "spatialReference": {
+     "wkid": 102100
+    }
+   }
+  },
+  "id": "map",
+  "portalUrl": "https://gis.kalamazoocity.org/portal/"
+ },
+ "widgetPool": {
+  "panel": {
+   "uri": "themes/FoldableTheme/panels/FoldablePanel/Panel",
+   "position": {
+    "top": 5,
+    "right": 5,
+    "bottom": 5,
+    "zIndex": 5,
+    "relativeTo": "map"
+   }
+  },
+  "widgets": [
+   {
+    "name": "About",
+    "version": "2.31",
+    "uri": "widgets/About/Widget",
+    "config": {
+     "about": {
+      "aboutContent": "<div><span style=\"background-color: rgb(255, 255, 255);\"><br /></span></div>\n<hr style=\"background-image: linear-gradient(to right, rgb(204, 204, 204), rgb(51, 51, 51), rgb(204, 204, 204)); background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial; border: 0px currentcolor; height: 1px;\" />\n\t<div align=\"center\"><font face=\"Arial\" size=\"3\" style=\"color: rgb(0, 0, 1); background-color: rgb(255, 255, 255);\"><br /></font></div><div align=\"center\"><font face=\"Arial\" size=\"3\" style=\"color: rgb(0, 0, 1); background-color: rgb(255, 255, 255);\">Welcome to the City of Kalamazoo's Online GIS Web Map resource. With this tool you can look up property data, land use districts, building dimensions, and other types of useful information. Use the window in the top left corner of the screen to search for addresses, property owner names, or properties by parcel number. The map legend, layer list, basemap selector, and other tools can be found in the top right.\u00a0</font></div><div align=\"center\"><font face=\"Arial\" size=\"3\" style=\"color: rgb(0, 0, 1); background-color: rgb(255, 255, 255);\"><br /><hr style=\"background-image: linear-gradient(to right, rgb(204, 204, 204), rgb(51, 51, 51), rgb(204, 204, 204)); background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial; border: 0px currentcolor; height: 1px;\" /></font></div><div align=\"center\"><p align=\"center\" style=\"font-family: Arial, Verdana;\"><span style=\"color: rgb(0, 0, 1); background-color: rgb(255, 255, 255);\"><font size=\"3\"><strong><br /></strong></font></span></p><p align=\"center\" style=\"font-family: Arial, Verdana;\"><span style=\"color: rgb(0, 0, 1); background-color: rgb(255, 255, 255);\"><font size=\"3\"><strong>Assessor:</strong></font></span></p><p align=\"center\" style=\"font-family: Arial, Verdana;\"><span style=\"color: rgb(0, 0, 1); background-color: rgb(255, 255, 255);\"><font size=\"3\">(269) 337-8011</font></span></p><p align=\"center\" style=\"font-family: Arial, Verdana;\"><span style=\"color: rgb(0, 0, 1); background-color: rgb(255, 255, 255);\"><font size=\"3\"><br /></font></span></p><p align=\"center\" style=\"font-family: Arial, Verdana;\"></p><p><span style=\"color: rgb(0, 0, 1); background-color: rgb(255, 255, 255);\"><font size=\"3\"><strong>Treasurer:\u00a0</strong></font></span></p><span style=\"color: rgb(0, 0, 1); background-color: rgb(255, 255, 255);\"><font size=\"3\">(269) 337-8036</font></span></div><div align=\"center\"><font color=\"#000001\" size=\"3\"><br /></font><p></p><p align=\"center\" style=\"font-family: Arial, Verdana;\"><span style=\"color: rgb(0, 0, 1); background-color: rgb(255, 255, 255);\"><font size=\"3\"><strong>General Help - 311:</strong></font></span></p><p align=\"center\" style=\"font-family: Arial, Verdana;\"><span style=\"color: rgb(0, 0, 1); background-color: rgb(255, 255, 255);\"><font size=\"3\">(269) 337-8000</font></span></p><p align=\"center\" style=\"font-family: Arial, Verdana;\"><span style=\"color: rgb(0, 0, 1); background-color: rgb(255, 255, 255);\"><font size=\"3\"><br /></font></span></p></div><div align=\"center\"><hr style=\"background-image: linear-gradient(to right, rgb(204, 204, 204), rgb(51, 51, 51), rgb(204, 204, 204)); background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial; border: 0px currentcolor; height: 1px;\" /><p align=\"center\" style=\"\"><span style=\"color: rgb(0, 0, 1); background-color: rgb(255, 255, 255);\"><font size=\"3\"><strong style=\"font-family: Arial, Verdana;\"><br /></strong></font></span></p><p align=\"center\" style=\"\"><span style=\"color: rgb(0, 0, 1);\"><font size=\"3\" style=\"\"><strong style=\"font-family: Arial, Verdana;\">DISCLAIME<span style=\"background-color: rgb(255, 255, 255);\">R:</span></strong><br /></font></span></p><p align=\"center\" style=\"\"><span style=\"color: rgb(0, 0, 1); background-color: rgb(255, 255, 255);\"><font size=\"3\"><strong style=\"font-family: Arial, Verdana;\"><br /></strong></font></span></p><p align=\"center\" style=\"\"><span style=\"font-family: Arial, Verdana; color: rgb(0, 0, 1); background-color: rgb(255, 255, 255);\"><font size=\"3\" style=\"\"><b>This map is neither a legally recorded map nor a survey and is not intended to be used as one. This map is a compilation of records, information and data located in various city, county, state and federal offices and other sources regarding the area shown, and is to be used for reference purposes only.</b></font></span></p><p align=\"center\" style=\"\"><span style=\"font-family: Arial, Verdana; color: rgb(0, 0, 1); background-color: rgb(255, 255, 255);\"><font size=\"3\" style=\"\"><b><br /></b></font></span></p></div><div align=\"center\"><hr style=\"background-image: linear-gradient(to right, rgb(204, 204, 204), rgb(51, 51, 51), rgb(204, 204, 204)); background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial; border: 0px currentcolor; height: 1px;\" /><p align=\"center\" style=\"\"><br /></p><p></p><p></p></div>"
+     }
+    },
+    "index": 2,
+    "id": "widgets_About_Widget_26"
+   },
+   {
+    "uri": "widgets/Legend/Widget",
+    "version": "2.31",
+    "id": "widgets_Legend_Widget_18",
+    "name": "Legend",
+    "index": 3,
+    "config": {
+     "legend": {
+      "arrangement": 0,
+      "autoUpdate": true,
+      "respectCurrentMapScale": true
+     },
+     "layerState": {
+      "General_Information_1453": {
+       "selected": false
+      },
+      "General_Information_1453_0": {
+       "selected": false
+      },
+      "General_Information_1453_1": {
+       "selected": false
+      },
+      "General_Information_1453_2": {
+       "selected": true
+      },
+      "General_Information_1453_3": {
+       "selected": false
+      },
+      "General_Information_1453_6": {
+       "selected": false
+      },
+      "General_Information_1453_7": {
+       "selected": true
+      },
+      "General_Information_1453_8": {
+       "selected": true
+      },
+      "General_Information_1453_9": {
+       "selected": true
+      },
+      "General_Information_1453_10": {
+       "selected": true
+      },
+      "General_Information_1453_11": {
+       "selected": true
+      },
+      "General_Information_1453_15": {
+       "selected": true
+      },
+      "General_Information_1453_16": {
+       "selected": true
+      },
+      "Historic_Dimensions_7806": {
+       "selected": false
+      },
+      "Historic_Dimensions_7806_0": {
+       "selected": false
+      },
+      "Historic_Dimensions_7806_1": {
+       "selected": true
+      },
+      "Land_Use_2352": {
+       "selected": false
+      },
+      "Land_Use_2352_0": {
+       "selected": true
+      },
+      "Land_Use_2352_1": {
+       "selected": true
+      },
+      "Land_Use_2352_2": {
+       "selected": true
+      },
+      "Land_Use_2352_3": {
+       "selected": true
+      },
+      "Parcel_Map_1227": {
+       "selected": false
+      },
+      "Parcel_Map_1227_0": {
+       "selected": true
+      },
+      "Parcel_Map_1227_1": {
+       "selected": false
+      },
+      "Parcel_Map_1227_2": {
+       "selected": false
+      },
+      "Parcel_Map_1227_3": {
+       "selected": false
+      },
+      "City_Aerial_Imagery_6626": {
+       "selected": false
+      },
+      "City_Aerial_Imagery_6626_0": {
+       "selected": false
+      },
+      "City_Aerial_Imagery_6626_1": {
+       "selected": false
+      },
+      "City_Aerial_Imagery_6626_2": {
+       "selected": false
+      },
+      "City_Aerial_Imagery_6626_3": {
+       "selected": false
+      },
+      "City_Aerial_Imagery_6626_4": {
+       "selected": false
+      },
+      "City_Aerial_Imagery_6626_5": {
+       "selected": false
+      },
+      "City_Aerial_Imagery_6626_6": {
+       "selected": false
+      },
+      "County_Aerial_Imagery_3168": {
+       "selected": false
+      },
+      "County_Aerial_Imagery_3168_0": {
+       "selected": false
+      },
+      "County_Aerial_Imagery_3168_1": {
+       "selected": false
+      },
+      "County_Aerial_Imagery_3168_2": {
+       "selected": false
+      },
+      "County_Aerial_Imagery_3168_3": {
+       "selected": false
+      },
+      "County_Aerial_Imagery_3168_4": {
+       "selected": false
+      },
+      "County_Aerial_Imagery_3168_5": {
+       "selected": false
+      },
+      "County_Aerial_Imagery_3168_6": {
+       "selected": false
+      },
+      "County_Aerial_Imagery_3168_7": {
+       "selected": false
+      },
+      "County_Aerial_Imagery_3168_8": {
+       "selected": false
+      },
+      "County_Aerial_Imagery_3168_9": {
+       "selected": false
+      },
+      "County_Aerial_Imagery_3168_10": {
+       "selected": false
+      },
+      "County_Aerial_Imagery_3168_11": {
+       "selected": false
+      },
+      "County_Aerial_Imagery_3168_12": {
+       "selected": false
+      },
+      "County_Aerial_Imagery_3168_13": {
+       "selected": false
+      },
+      "County_Aerial_Imagery_3168_14": {
+       "selected": false
+      },
+      "County_Aerial_Imagery_3168_15": {
+       "selected": false
+      },
+      "County_Aerial_Imagery_3168_16": {
+       "selected": false
+      },
+      "County_Aerial_Imagery_3168_17": {
+       "selected": false
+      },
+      "County_Aerial_Imagery_3168_18": {
+       "selected": false
+      },
+      "County_Aerial_Imagery_3168_19": {
+       "selected": false
+      },
+      "County_Aerial_Imagery_3168_20": {
+       "selected": false
+      },
+      "County_Aerial_Imagery_3168_21": {
+       "selected": false
+      },
+      "County_Aerial_Imagery_3168_22": {
+       "selected": false
+      },
+      "County_Aerial_Imagery_3168_23": {
+       "selected": false
+      },
+      "County_Aerial_Imagery_3168_24": {
+       "selected": false
+      },
+      "County_Aerial_Imagery_3168_25": {
+       "selected": false
+      },
+      "County_Aerial_Imagery_3168_26": {
+       "selected": false
+      },
+      "County_Aerial_Imagery_3168_27": {
+       "selected": false
+      },
+      "County_Aerial_Imagery_3168_28": {
+       "selected": false
+      },
+      "County_Aerial_Imagery_3168_29": {
+       "selected": false
+      },
+      "County_Aerial_Imagery_3168_30": {
+       "selected": false
+      },
+      "County_Aerial_Imagery_3168_31": {
+       "selected": false
+      },
+      "County_Aerial_Imagery_3168_32": {
+       "selected": false
+      },
+      "County_Aerial_Imagery_3168_33": {
+       "selected": false
+      },
+      "County_Aerial_Imagery_3168_34": {
+       "selected": false
+      },
+      "County_Aerial_Imagery_3168_35": {
+       "selected": false
+      },
+      "County_Aerial_Imagery_3168_36": {
+       "selected": false
+      },
+      "County_Aerial_Imagery_3168_37": {
+       "selected": false
+      },
+      "County_Aerial_Imagery_3168_38": {
+       "selected": false
+      },
+      "County_Aerial_Imagery_3168_39": {
+       "selected": false
+      },
+      "County_Aerial_Imagery_3168_40": {
+       "selected": false
+      },
+      "County_Aerial_Imagery_3168_41": {
+       "selected": false
+      },
+      "County_Aerial_Imagery_3168_42": {
+       "selected": false
+      },
+      "County_Aerial_Imagery_3168_43": {
+       "selected": false
+      },
+      "County_Aerial_Imagery_3168_44": {
+       "selected": false
+      },
+      "County_Aerial_Imagery_3168_45": {
+       "selected": false
+      },
+      "County_Aerial_Imagery_3168_46": {
+       "selected": false
+      },
+      "County_Aerial_Imagery_3168_47": {
+       "selected": false
+      },
+      "County_Aerial_Imagery_3168_48": {
+       "selected": false
+      },
+      "County_Aerial_Imagery_3168_49": {
+       "selected": false
+      },
+      "County_Aerial_Imagery_3168_50": {
+       "selected": false
+      },
+      "County_Aerial_Imagery_3168_51": {
+       "selected": false
+      },
+      "County_Aerial_Imagery_3168_52": {
+       "selected": false
+      },
+      "County_Aerial_Imagery_3168_53": {
+       "selected": false
+      },
+      "Public_Stormwater_7570": {
+       "selected": false
+      },
+      "Flood_Plain_1555": {
+       "selected": false
+      },
+      "Public_Stormwater_7570_0": {
+       "selected": true
+      },
+      "Public_Stormwater_7570_1": {
+       "selected": true
+      }
+     },
+     "syncWithWebmap": false,
+     "showLegendForBasemap": false
+    }
+   },
+   {
+    "uri": "widgets/LayerList/Widget",
+    "version": "2.31",
+    "id": "widgets_LayerList_Widget_19",
+    "name": "LayerList",
+    "index": 4,
+    "config": {
+     "showTitle": true,
+     "showBasemap": false,
+     "showLegend": false,
+     "expandAllLayersByDefault": false,
+     "contextMenu": {
+      "ZoomTo": true,
+      "Transparency": false,
+      "SetVisibilityRange": false,
+      "EnableOrDisablePopup": false,
+      "ControlLabels": true,
+      "MoveupOrMovedown": true,
+      "OpenAttributeTable": false,
+      "DescriptionOrShowItemDetailsOrDownload": false
+     },
+     "layerOptions": {
+      "MapLink_Parcels_8237": {
+       "display": false
+      },
+      "Street_View_6590": {
+       "display": true
+      },
+      "Street_View_6590_0": {
+       "display": true
+      },
+      "Street_View_6590_1": {
+       "display": true
+      },
+      "Public_Stormwater_7570": {
+       "display": true
+      },
+      "Public_Stormwater_7570_0": {
+       "display": true
+      },
+      "Public_Stormwater_7570_1": {
+       "display": true
+      },
+      "Voting_Information_391": {
+       "display": true
+      },
+      "Voting_Information_391_0": {
+       "display": true
+      },
+      "Voting_Information_391_1": {
+       "display": true
+      },
+      "Voting_Information_391_2": {
+       "display": true
+      },
+      "EPA_Superfund_Sites_and_Buffers_8049": {
+       "display": true
+      },
+      "EPA_Superfund_Sites_and_Buffers_8049_0": {
+       "display": true
+      },
+      "EPA_Superfund_Sites_and_Buffers_8049_1": {
+       "display": true
+      },
+      "Economic_Development_Areas_5045": {
+       "display": true
+      },
+      "Economic_Development_Areas_5045_0": {
+       "display": true
+      },
+      "Economic_Development_Areas_5045_1": {
+       "display": true
+      },
+      "Economic_Development_Areas_5045_2": {
+       "display": true
+      },
+      "Economic_Development_Areas_5045_3": {
+       "display": true
+      },
+      "Economic_Development_Areas_5045_4": {
+       "display": true
+      },
+      "Parcel_Map_4788": {
+       "display": true
+      },
+      "Parcel_Map_4788_0": {
+       "display": true
+      },
+      "Parcel_Map_4788_1": {
+       "display": true
+      },
+      "Parcel_Map_4788_2": {
+       "display": true
+      },
+      "Parcel_Map_4788_3": {
+       "display": true
+      },
+      "General_Information_1801": {
+       "display": true
+      },
+      "General_Information_1801_0": {
+       "display": true
+      },
+      "General_Information_1801_1": {
+       "display": true
+      },
+      "General_Information_1801_2": {
+       "display": true
+      },
+      "General_Information_1801_3": {
+       "display": true
+      },
+      "General_Information_1801_4": {
+       "display": true
+      },
+      "General_Information_1801_5": {
+       "display": true
+      },
+      "General_Information_1801_6": {
+       "display": true
+      },
+      "General_Information_1801_7": {
+       "display": true
+      },
+      "General_Information_1801_8": {
+       "display": true
+      },
+      "General_Information_1801_9": {
+       "display": true
+      },
+      "General_Information_1801_10": {
+       "display": true
+      },
+      "General_Information_1801_11": {
+       "display": true
+      },
+      "General_Information_1801_12": {
+       "display": true
+      },
+      "General_Information_1801_13": {
+       "display": true
+      },
+      "General_Information_1801_14": {
+       "display": true
+      },
+      "General_Information_1801_15": {
+       "display": true
+      },
+      "General_Information_1801_16": {
+       "display": true
+      },
+      "17ebfd8e5e1-layer-15": {
+       "display": true
+      },
+      "17ebfd8e5e1-layer-15_0": {
+       "display": true
+      },
+      "17ebfd8e5e1-layer-15_3": {
+       "display": true
+      },
+      "17ebfd8e5e1-layer-15_1": {
+       "display": true
+      },
+      "17ebfd8e5e1-layer-15_2": {
+       "display": true
+      },
+      "Capture_Zones_2757": {
+       "display": true
+      },
+      "Capture_Zones_2757_0": {
+       "display": true
+      },
+      "Capture_Zones_2757_1": {
+       "display": true
+      },
+      "Capture_Zones_2757_2": {
+       "display": true
+      },
+      "Capture_Zones_2757_3": {
+       "display": true
+      },
+      "17ebfd48e24-layer-14": {
+       "display": true
+      },
+      "17ebfd48e24-layer-14_0": {
+       "display": true
+      },
+      "17ebfd48e24-layer-14_1": {
+       "display": true
+      },
+      "17ebfd48e24-layer-14_2": {
+       "display": true
+      },
+      "Historic_32": {
+       "display": true
+      },
+      "Historic_32_0": {
+       "display": true
+      },
+      "Historic_32_1": {
+       "display": true
+      },
+      "Historic_32_2": {
+       "display": true
+      },
+      "Historic_Dimensions_7806": {
+       "display": true
+      },
+      "Historic_Dimensions_7806_1": {
+       "display": true
+      },
+      "Land_Use_7754": {
+       "display": true
+      },
+      "Land_Use_7754_0": {
+       "display": true
+      },
+      "Land_Use_7754_1": {
+       "display": true
+      },
+      "Land_Use_7754_2": {
+       "display": true
+      },
+      "Flood_Plain_1555": {
+       "display": true
+      },
+      "Flood_Plain_1555_0": {
+       "display": true
+      },
+      "Flood_Plain_1555_1": {
+       "display": true
+      },
+      "Flood_Imagery_2877": {
+       "display": true
+      },
+      "Flood_Imagery_2877_0": {
+       "display": true
+      },
+      "Flood_Imagery_2877_1": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_0": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_1": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_2": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_3": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_4": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_5": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_6": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_7": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_8": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_9": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_10": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_11": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_12": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_13": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_14": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_15": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_16": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_17": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_18": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_19": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_20": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_21": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_22": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_23": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_24": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_25": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_26": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_27": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_28": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_29": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_30": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_31": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_32": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_33": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_34": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_35": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_36": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_37": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_38": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_39": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_40": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_41": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_42": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_43": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_44": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_45": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_46": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_47": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_48": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_49": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_50": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_51": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_52": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_53": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_54": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_55": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_56": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_57": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_58": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_59": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_60": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_61": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_62": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_63": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_64": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_65": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_66": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_67": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_68": {
+       "display": true
+      },
+      "City_Aerial_Imagery_6626_69": {
+       "display": true
+      }
+     }
+    },
+    "label": "Layers (Expand Arrows for All)"
+   },
+   {
+    "name": "BasemapGallery",
+    "version": "2.31",
+    "uri": "widgets/BasemapGallery/Widget",
+    "config": {
+     "basemapGallery": {
+      "mode": 1,
+      "basemaps": []
+     }
+    },
+    "index": 5,
+    "id": "widgets_BasemapGallery_Widget_21"
+   },
+   {
+    "name": "Print",
+    "version": "2.31",
+    "uri": "widgets/Print/Widget",
+    "config": {
+     "serviceURL": "https://gis.kalamazoocity.org/hosting/rest/services/Print_Templates/City_Printing_Template/GPServer/Export%20Web%20Map",
+     "defaultTitle": "City of Kalamazoo",
+     "defaultAuthor": "City of Kalamazoo",
+     "defaultCopyright": "",
+     "defaultFormat": "PDF",
+     "defaultLayout": "City Template 8.5x11 (Landscape)",
+     "copyrightEditable": true
+    },
+    "index": 6,
+    "id": "widgets_Print_Widget_22"
+   },
+   {
+    "name": "Measurement",
+    "version": "2.31",
+    "uri": "widgets/Measurement/Widget",
+    "config": {
+     "measurement": {
+      "defaultAreaUnit": "esriSquareFeet",
+      "defaultLengthUnit": "esriFeet"
+     },
+     "showArea": true,
+     "showDistance": true,
+     "showLocation": true,
+     "defaultAreaUnit": "esriSquareMiles",
+     "defaultLengthUnit": "esriMiles",
+     "isOperationalLayer": false
+    },
+    "index": 7,
+    "id": "widgets_Measurement_Widget_24"
+   },
+   {
+    "name": "Draw",
+    "version": "2.31",
+    "uri": "widgets/Draw/Widget",
+    "config": {
+     "locationUnits": [
+      {
+       "unit": "DEGREES",
+       "abbr": "dd",
+       "format": "YN XE"
+      },
+      {
+       "unit": "DEGREE-MINUTE-SECOND",
+       "abbr": "dms",
+       "format": "A\u00b0B'C\"N X\u00b0Y'Z\"E"
+      }
+     ],
+     "distanceUnits": [
+      {
+       "unit": "KILOMETERS",
+       "abbr": "km"
+      },
+      {
+       "unit": "MILES",
+       "abbr": "mi"
+      },
+      {
+       "unit": "METERS",
+       "abbr": "m"
+      },
+      {
+       "unit": "FEET",
+       "abbr": "ft"
+      },
+      {
+       "unit": "YARDS",
+       "abbr": "yd"
+      },
+      {
+       "unit": "NAUTICAL_MILES",
+       "abbr": "nm"
+      }
+     ],
+     "areaUnits": [
+      {
+       "unit": "SQUARE_KILOMETERS",
+       "abbr": "sq km"
+      },
+      {
+       "unit": "SQUARE_MILES",
+       "abbr": "sq mi"
+      },
+      {
+       "unit": "ACRES",
+       "abbr": "ac"
+      },
+      {
+       "unit": "HECTARES",
+       "abbr": "ha"
+      },
+      {
+       "unit": "SQUARE_METERS",
+       "abbr": "sq m"
+      },
+      {
+       "unit": "SQUARE_FEET",
+       "abbr": "sq ft"
+      },
+      {
+       "unit": "SQUARE_YARDS",
+       "abbr": "sq yd"
+      }
+     ],
+     "isOperationalLayer": false
+    },
+    "index": 8,
+    "id": "widgets_Draw_Widget_25"
+   }
+  ],
+  "groups": []
+ },
+ "mobileLayout": {
+  "widgetOnScreen": {
+   "widgets": [
+    {
+     "uri": "themes/FoldableTheme/widgets/HeaderController/Widget",
+     "position": {
+      "left": 0,
+      "top": 0,
+      "right": 0,
+      "height": 40,
+      "relativeTo": "browser"
+     },
+     "version": "2.16"
+    },
+    {
+     "uri": "widgets/Scalebar/Widget",
+     "position": {
+      "left": 7,
+      "bottom": 40,
+      "relativeTo": "map"
+     },
+     "version": "2.16"
+    },
+    {
+     "uri": "widgets/Search/Widget",
+     "position": {
+      "left": 55,
+      "top": 5
+     },
+     "version": "2.16"
+    },
+    {
+     "uri": "widgets/Coordinate/Widget",
+     "position": {
+      "left": 7,
+      "bottom": 17,
+      "relativeTo": "map"
+     },
+     "version": "2.16"
+    },
+    {
+     "position": {
+      "left": 55,
+      "top": 45
+     }
+    },
+    {
+     "position": {
+      "left": 105,
+      "top": 45
+     }
+    },
+    {
+     "position": {
+      "left": 155,
+      "top": 45
+     }
+    },
+    {
+     "position": {
+      "left": 205,
+      "top": 45
+     }
+    },
+    {
+     "position": {
+      "left": 255,
+      "top": 45
+     }
+    },
+    {
+     "uri": "widgets/OverviewMap/Widget",
+     "position": {
+      "right": 0,
+      "bottom": 0,
+      "zIndex": 1
+     },
+     "version": "2.16"
+    },
+    {
+     "uri": "widgets/HomeButton/Widget",
+     "inPanel": false,
+     "position": {
+      "left": 7,
+      "top": 75
+     },
+     "version": "2.16"
+    },
+    {
+     "uri": "widgets/MyLocation/Widget",
+     "inPanel": false,
+     "position": {
+      "left": 7,
+      "top": 110
+     },
+     "version": "2.16"
+    },
+    {
+     "uri": "widgets/AttributeTable/Widget",
+     "version": "2.16",
+     "position": {
+      "relativeTo": "browser"
+     }
+    },
+    {
+     "uri": "widgets/Splash/Widget",
+     "visible": false,
+     "position": {
+      "relativeTo": "browser"
+     },
+     "version": "2.16"
+    },
+    {
+     "uri": "widgets/ZoomSlider/Widget",
+     "visible": true,
+     "position": {
+      "top": 5,
+      "left": 7
+     },
+     "version": "2.16"
+    },
+    {
+     "uri": "widgets/ExtentNavigate/Widget",
+     "visible": false,
+     "position": {
+      "top": 190,
+      "left": 7
+     },
+     "version": "2.16"
+    },
+    {
+     "uri": "widgets/FullScreen/Widget",
+     "visible": false,
+     "position": {
+      "top": 150,
+      "left": 7
+     },
+     "version": "2.16"
+    }
+   ]
+  },
+  "map": {
+   "position": {
+    "left": 0,
+    "top": 40,
+    "right": 0,
+    "bottom": 0
+   }
+  },
+  "widgetPool": {
+   "panel": {
+    "uri": "themes/FoldableTheme/panels/FoldablePanel/Panel",
+    "position": {
+     "top": 5,
+     "right": 5,
+     "bottom": 5,
+     "zIndex": 5
+    }
+   }
+  }
+ },
+ "loadingPage": {
+  "backgroundColor": "#508dca",
+  "backgroundImage": {
+   "visible": false
+  },
+  "loadingGif": {
+   "visible": true,
+   "uri": "configs/loading/images/predefined_loading_1.gif",
+   "width": 58,
+   "height": 29
+  }
+ },
+ "wabVersion": "2.31",
+ "_buildInfo": {
+  "widgetManifestsMerged": true
+ },
+ "isWebTier": false,
+ "httpProxy": {
+  "useProxy": true,
+  "url": "https://gis.kalamazoocity.org/portal/sharing/proxy"
+ },
+ "dataSource": {
+  "dataSources": {},
+  "settings": {}
+ },
+ "appItemId": "ea78f25c473548779cd26b837e7fd16f",
+ "logoAlt": "",
+ "logoLink": ""
+}
