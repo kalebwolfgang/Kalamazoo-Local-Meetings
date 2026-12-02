@@ -1,0 +1,421 @@
+
+    <!DOCTYPE html>
+    <html id="story_custom_css_scope" lang="en">
+      <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+        <title>Budget Overview</title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+        <meta property="og:title" content="Budget Overview">
+        <meta property="og:type" content="website">
+        <meta property="og:site_name" content="Budget Overview">
+        <meta property="og:image" content="https://stories.opengov.com/undefined">
+        <meta property="og:description" content="">
+        <meta name="twitter:title" content="Budget Overview">
+        <meta name="twitter:description" content="">
+        <meta name="twitter:card" content="summary">
+        <meta name="twitter:image" content="https://stories.opengov.com/undefined">
+        <meta name="author" content="OpenGov">
+        <meta name="robots" content="index, follow">
+        
+  <style>
+    @font-face {
+      font-family: 'Benton';
+      font-style: normal;
+      font-weight: 400;
+      src: url(https://stories.opengov.com/resources/fonts/Benton-Sans-Condensed-Regular.otf) format('OpenType'),
+           url(https://stories.opengov.com/resources/fonts/Benton-Sans-Condensed-Regular.woff) format('woff');
+    }
+
+    @font-face {
+      font-family: 'Benton';
+      font-style: bold;
+      font-weight: 700;
+      src: url(https://stories.opengov.com/resources/fonts/Benton-Sans-Condensed-Bold.otf) format('OpenType'),
+           url(https://stories.opengov.com/resources/fonts/Benton-Sans-Condensed-Bold.woff) format('woff');
+    }
+
+    @font-face {
+      font-family: "ProximaNova";
+      font-style: normal;
+      font-weight: 400;
+      src:  url('https://stories.opengov.com/resources/fonts/ProximaNova-Regular.woff2') format('woff2'),
+            url('https://stories.opengov.com/resources/fonts/ProximaNova-Regular.woff') format('woff');
+    }
+
+    @font-face {
+      font-family: "ProximaNova";
+      font-style: bold;
+      font-weight: 700;
+      src:  url('https://stories.opengov.com/resources/fonts/ProximaNova-Bold.woff2') format('woff2'),
+            url('https://stories.opengov.com/resources/fonts/ProximaNova-Bold.woff') format('woff');
+    }
+  </style>
+
+    <link href="https://fonts.googleapis.com/css?family=Arial Black|Book Antiqua|Courier New|Georgia|Helvetica|Impact|Tahoma|Times New Roman|Trebuchet MS|Verdana" rel="stylesheet" />
+  
+      <link href="https://fonts.googleapis.com/css?family=Lato|Merriweather|Montserrat|Open Sans|Roboto|Slabo 27px" rel="stylesheet" />
+    
+            <script async src="https://www.googletagmanager.com/gtag/js?id=UA-33531311-2"></script>
+            <script>
+              window.dataLayer = window.dataLayer || [];
+              function gtag(){dataLayer.push(arguments);}
+              gtag('js', new Date());
+              gtag('config', 'UA-33531311-2');
+            </script>
+          
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/es5-shim/4.5.7/es5-shim.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/es5-shim/4.5.7/es5-sham.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/json3/3.3.2/json3.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/es6-shim/0.34.2/es6-shim.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/es6-shim/0.34.2/es6-sham.min.js"></script>
+      <link rel="stylesheet" type="text/css" href="https://controlpanel.opengov.com/stories/assets/story-modules.css" media="screen" />
+        <style>
+          @media print {
+            .powered-by {
+              text-align: left;
+              background: white;
+              padding: 0.5rem 3rem;
+              page-break-after: always;
+            }
+            .powered-by a {
+              color: #000;
+            }
+            .follow-container{
+             display:none;
+            }  
+
+            .has-media, .flex-with-media, footer, .media-wrapper, .grid, .graph, [class^="container"]{
+              page-break-inside: avoid;
+            }
+
+            section.contains-media-block .has-media, .table {
+              page-break-inside: auto;
+            }
+            .print-toc {
+              page-break-after: always;
+            }
+
+            .powered-by a::before {
+              content: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2097%2097%22%3E%3Ctitle%3Eog%3C%2Ftitle%3E%3Cpath%20d%3D%22M48.5%2C0A48.5%2C48.5%2C0%2C1%2C0%2C97%2C48.5%2C48.5%2C48.5%2C0%2C0%2C0%2C48.5%2C0h0Zm0%2C84.88A36.38%2C36.38%2C0%2C1%2C1%2C84.88%2C48.5%2C36.37%2C36.37%2C0%2C0%2C1%2C48.5%2C84.88ZM68%2C35.09H29a1.75%2C1.75%2C0%2C0%2C0-.91%2C3.24L46.74%2C49.78v20.9A1.76%2C1.76%2C0%2C0%2C0%2C48%2C72.37a2%2C2%2C0%2C0%2C0%2C.46.06A1.74%2C1.74%2C0%2C0%2C0%2C50%2C71.55L69.55%2C37.72A1.75%2C1.75%2C0%2C0%2C0%2C68%2C35.09Z%22%20style%3D%22fill%3A%23000%22%2F%3E%3C%2Fsvg%3E");
+            }
+
+            [class*='col-3'] {
+              width: 31.33% !important;
+            }
+
+            .three-columns .container {
+              display: flex;
+              flex-direction: row;
+              flex-wrap: wrap;
+            }
+
+            .three-columns .container:not(.flex):not(.flex-with-media) {
+              .col-3:nth-of-type(2) {
+                margin-left: 3%;
+                margin-right: 3%;
+              }
+            }
+
+            .three-columns .container.flex {
+              display: flex;
+              flex-direction: row;
+              flex-wrap: wrap;
+              .col-3:nth-of-type(1) {
+                order: 1;
+              }
+              .col-3:nth-of-type(3) {
+                order: 2;
+              }
+              .col-3:nth-of-type(5) {
+                order: 3;
+              }
+              .col-3:nth-of-type(2) {
+                order: 4;
+              }
+              .col-3:nth-of-type(4) {
+                order: 5;
+              }
+              .col-3:nth-of-type(6) {
+                order: 6;
+              }
+
+              [class*='col-'][class*='col-3']:nth-of-type(2) {
+                margin-left: 0;
+                margin-right: 0;
+              }
+              [class*='col-'][class*='col-3']:nth-of-type(3),
+              [class*='col-'][class*='col-3']:nth-of-type(4) {
+                margin-left: 3%;
+                margin-right: 3%;
+              }
+            }
+
+            .three-columns .container.flex-with-media {
+              display: flex;
+              flex-direction: row;
+              flex-wrap: wrap;
+              .col-3:nth-of-type(1) {
+                order: 1;
+              }
+              .col-3:nth-of-type(4) {
+                order: 2;
+              }
+              .col-3:nth-of-type(7) {
+                order: 3;
+              }
+              .col-3:nth-of-type(2) {
+                order: 4;
+              }
+              .col-3:nth-of-type(5) {
+                order: 5;
+              }
+              .col-3:nth-of-type(8) {
+                order: 6;
+              }
+              .col-3:nth-of-type(3) {
+                order: 7;
+              }
+              .col-3:nth-of-type(6) {
+                order: 8;
+              }
+              .col-3:nth-of-type(9) {
+                order: 9;
+              }
+
+              [class*='col-3']:nth-of-type(2) {
+                margin-left: 0;
+                margin-right: 0;
+              }
+              [class*='col-3']:nth-of-type(4),
+              [class*='col-3']:nth-of-type(5),
+              [class*='col-3']:nth-of-type(6) {
+                margin-left: 3%;
+                margin-right: 3%;
+              }
+            }
+            }
+            div.editable {
+              white-space: normal;
+              overflow: hidden;
+              overflow-x: auto;
+            }
+            .align-left { text-align: left; }
+            .align-right { text-align: right; }
+            .align-center { text-align: center }
+            .align-justify { text-align: justify; }
+            audio, img, table, video { text-align: inherit; }
+            audio.align-left, img.align-left, table.align-left, video.align-left { float: left; margin-right: 12px }
+            audio.align-center, img.align-center, table.align-center, video.align-center, audio.align-justify, img.align-justify, table.align-justify, video.align-justify { float: none; display: block; margin: 0 auto; }
+            table.align-center, table.align-justify { display: table; }
+            audio.align-right, img.align-right, table.align-right, video.align-right { float: right; margin-left: 12px; }
+        </style>
+      </head>
+      <body>
+      <div id="community-react-root"></div>
+       <div id="follow-container-68e4247395b50925a3ce06ea" class="follow-container"></div>
+        
+        <script src="https://controlpanel.opengov.com/embed-sdk/assets/main.embed.js"></script>
+      
+      <main role="main"><section class="full-width" style="background-color: rgb(115, 115, 115); padding-top: 15px; padding-bottom: 0px;" id="storyContent-68e42475a299a30c9c2d69ca" data-is-custom-padding-top="true" data-is-custom-padding-bottom="true"><div class="full-width-content"><div class="editable editable-content" style="font-family: ProximaNova; color: rgb(68, 68, 68);"><h1><span style="color: rgb(255, 255, 255);">Budget Overview</span></h1></div></div></section><section class="full-width" id="storyContent-68e4247536412a0c9c166c6a" style="background-color: rgb(255, 255, 255); padding-top: 15px; padding-bottom: 15px;" data-is-custom-padding-top="true" data-is-custom-padding-bottom="true"><div class="full-width-content"><div class="editable editable-content" style="font-family:ProximaNova"><h2><span style="color: rgb(68, 68, 68);"><strong>Budgetary Updates</strong></span></h2>
+<p><span style="color: rgb(68, 68, 68);">The 2026 budget faces pressures from a reduction in State constitutional and standard revenue share, continued increased inflation, and capital needs while maintaining positions allocations at levels that are sustainable long term.</span></p>
+<p>&nbsp;</p>
+<p>The overall budget was informed through the community survey and neighborhood meetings.&nbsp; The budget was also developed utilizing the framework of ten goal areas of <a href="https://stories.opengov.com/kalamazoocity/published/xVL8jC_j06O">Imagine Kalamazoo 2025</a>.&nbsp; During the March 2025 retreat, City Commission identified three goal areas to increase focus for the 2026 budget.&nbsp; These goal areas are: safe community, shared prosperity and economic vitality.&nbsp; Specific projects were identified by City Commission and then chosen for funding through our peer review special request process.</p>
+<p>&nbsp;</p>
+<h3><strong><span style="color: rgb(68, 68, 68);">Safe Community</span></strong></h3>
+<p><span style="color: rgb(68, 68, 68);">The City of Kalamazoo maintains its commitment to creating a safe environment for living, working and playing through 2026 aspirational initiatives such as the <strong>HomeShare Program</strong>&nbsp;and <strong data-end="357" data-start="325">Critical Code Repair Program</strong>. </span>The HomeShare Program, pending confirmation of feasibility through a 2025 study, would launch in 2026 to match homeowners with unused space to individuals seeking affordable housing. This model would help residents remain in their homes, expand affordable options, and foster intergenerational connections.&nbsp;<span style="color: rgb(68, 68, 68);">Additionally, the Critical Code Repair Program continues to assist homeowners with essential safety-related repairs, helping to preserve the integrity and livability of Kalamazoo’s housing stock. Together, these initiatives reflect the City’s proactive approach to addressing housing needs and building a more </span><span style="color: rgb(68, 68, 68);">resilient and safe community.</span></p>
+<p>&nbsp;</p>
+<h3><strong><span style="color: #444444;">Shared Prosperity</span></strong></h3>
+<p style="color: rgb(68, 68, 68);"><span style="color: #444444;">Creating abundant opportunities for all people to prosper remains <span style="color: rgb(68, 68, 68);">a central focus of the City’s 2026 budget. </span>Programs such as the&nbsp;<strong data-end="316" data-start="287">Emergency Shelter Program</strong> and <strong data-end="355" data-start="321">Bridges to Career Opportunities (BCO)</strong> exemplify this commitment. The Emergency Shelter Program is a collaborative effort among Kalamazoo County, the City of Portage, Southwest Michigan First, Kalamazoo Gospel Ministries, United Way, Ministry with Community, and Integrated Services of Kalamazoo to provide both initial capital funding and ongoing operational support for the Kalamazoo County Housing Department’s emergency shelter. The BCO initiative, implemented in partnership with the Northside Association for Community Development (NACD), supports economic mobility for residents in Kalamazoo’s core neighborhoods. Developed by LISC, the BCO model integrates foundational education, workforce training, and financial counseling to help adults with low incomes achieve financial stability and career advancement. The 2026 budget supports the establishment of a neighborhood-based BCO site at NACD, including program design and staffing for a Financial Coach and Career Coach, roles essential to delivering these services. These investments represent a sustainable strategy to strengthen Kalamazoo’s workforce, revitalize neighborhoods, and advance the City’s shared prosperity goals.</span></p>
+<p>&nbsp;</p>
+<h3><strong><span style="color: rgb(68, 68, 68);">E</span></strong><strong><span style="color: rgb(68, 68, 68);">conomic Vitality</span></strong></h3>
+<p>Promoting Economic Vitality remains a top priority for the City of Kalamazoo and its City Commission. The <strong>Capital Consortium Program</strong>, supported by grant funding from the International City/County Management Association (ICMA), helps entrepreneurs who face barriers to traditional banking access the capital needed to launch, grow, or acquire their businesses.&nbsp;Through collaboration with the Kalamazoo Entrepreneur Network (KZEN) and Local Initiatives Support Corporation (LISC), the Capital Consortium expands access to capital while providing business owners with the tools and guidance to use those funds effectively.</p>
+<p>&nbsp;</p>
+<p>To view additional Aspirational Projects aligned with IK 2025 Goals, refer to the <a href="https://stories.opengov.com/kalamazoocity/published/fof-wsJPcf6" target="_blank" rel="noopener">Foundation for Excellence Endowment</a> page.</p></div></div></section><section data-is-custom-padding-top="true" data-is-custom-padding-bottom="true" class="full-width" id="storyContent-68e424750dad170c9cce50f1" style="background-color: rgb(115, 115, 115); padding-top: 15px; padding-bottom: 0px;"><div class="full-width-content"><div class="editable editable-content" style="color:rgb(68, 68, 68);font-family:ProximaNova"><h1><span style="color: #ffffff;">Total Budget</span></h1></div></div></section><section data-is-custom-padding-top="true" data-is-custom-padding-bottom="true" class="full-width" id="storyContent-68e424753f1b460c9ce2225d" style="background-color: rgb(255, 255, 255); padding-top: 15px; padding-bottom: 15px;"><div class="full-width-content"><div class="editable editable-header" style="color:rgb(68, 68, 68);font-family:ProximaNova"></div><div class="editable editable-content" style="color:rgb(68, 68, 68);font-family:ProximaNova"><p>The City of Kalamazoo 2026 Budget includes expenditures of $344.4 million, representing a decrease of 11.4% from the 2025 Adopted Budget total expenditures ($388.7 million). The citywide budget is made up of various funding groups. The highlights of the recommended spending plan are discussed below in greater detail. The reduction in overall expenditures is primarily attributed to the $110 million received in 2025 from the State of Michigan’s Drinking Water State Revolving Fund (DWSRF). These funds supported extensive citywide projects to ensure clean and safe drinking water and much funding will be carried forward to 2026 for continued work.</p>
+<p>&nbsp;</p>
+<p>The 2025 amended budget within the charts and graphs below includes carryforward funds for grant funds and capital funds.</p></div></div></section><section class="full-width contains-media-block" id="storyContent-68e424753e71420c9c140215" style="background-color: rgb(255, 255, 255); padding-top: 15px; padding-bottom: 15px;" data-is-custom-padding-top="true" data-is-custom-padding-bottom="true"><div class="media-block large has-media" data-media-index="1" data-media-type="embed"><div class="removeTop"><iframe class="hideGraphTop" src="
+
+https://kalamazoocity.opengov.com/transparency/#/162203/accountType=expenses&amp;embed=graph&amp;breakdown=b16edfdc-9ffc-48b6-839a-bac23b21f5e4&amp;currentYearAmount=cumulative&amp;currentYearPeriod=years&amp;graph=pie&amp;legendSort=desc&amp;proration=true&amp;saved_view=786505&amp;selection=31422356F95C0CB4B40B5D535F43F946&amp;projections=null&amp;projectionType=null&amp;highlighting=null&amp;highlightingVariance=null&amp;year=2026&amp;selectedDataSetIndex=null&amp;fiscal_start=earliest&amp;fiscal_end=latest
+
+" height="700px" width="100%"></iframe></div></div></section><section data-is-custom-padding-top="true" data-is-custom-padding-bottom="true" class="full-width" id="storyContent-68e42475d98dab0c9c664473" style="background-color: rgb(115, 115, 115); padding-top: 15px; padding-bottom: 0px;"><div class="full-width-content"><div class="editable editable-content" style="color:rgb(68, 68, 68);font-family:ProximaNova"><h1><span style="color: #ffffff;">General Fund Overview</span></h1></div></div></section><section data-is-custom-padding-top="true" data-is-custom-padding-bottom="true" class="full-width contains-media-block" id="storyContent-68e424752e1a590c9c220071" style="background-color: rgb(255, 255, 255); padding-top: 15px; padding-bottom: 15px;"><div class="full-width-content"><div class="editable editable-header" style="color:rgb(68, 68, 68);font-family:ProximaNova"><h2>General Fund - Revenue by Type</h2>
+<p>&nbsp;</p>
+<p>General Fund revenue is projected to be $86 million in the 2026 Budget, which represents an increase of 1.16% from the Adopted 2025 amount ($85 million). The three largest revenue sources for the City come from Property Taxes, Foundation for Excellence funding (Other Revenue), and State Grants. These three sources represent 75.6% of all estimated General Fund resources.</p></div></div><div class="media-block large has-media" data-media-index="1" data-media-type="embed"><div class="removeTop"><iframe class="hideGraphTop" src="
+
+https://kalamazoocity.opengov.com/transparency/#/162203/accountType=revenues&amp;embed=graph&amp;breakdown=types&amp;currentYearAmount=cumulative&amp;currentYearPeriod=years&amp;graph=pie&amp;legendSort=desc&amp;proration=true&amp;saved_view=786508&amp;selection=2E0B4A443022E2518FD6F67D97CB93DF&amp;projections=null&amp;projectionType=null&amp;highlighting=null&amp;highlightingVariance=null&amp;year=2026&amp;selectedDataSetIndex=null&amp;fiscal_start=earliest&amp;fiscal_end=latest
+
+" height="700px" width="100%"></iframe></div></div></section><section data-is-custom-padding-top="true" data-is-custom-padding-bottom="true" class="left-right contains-media-block" id="storyContent-68e42475bab32e0c9c2b0357" style="background-color: rgb(255, 255, 255); padding-top: 15px; padding-bottom: 15px;"><div class="grid container flip"><div class="col-2"><div class="left-right-content"><div class="editable" style="color:rgb(68, 68, 68);font-family:ProximaNova"><h2>Property Taxes</h2></div><div class="editable" style="color:rgb(68, 68, 68);font-family:ProximaNova"><p>Property taxes are the largest funding source for the City's General Fund. Property tax values are anticipated to increase approximately 2.5% from 2025 estimated taxable values.</p>
+<p>&nbsp;</p>
+<p>In 2017, the Property Tax Rate was cut from 19.2705 mills to 12.0000. This reduction continues to be funded by the Foundation for Excellence, which is discussed further below.</p></div></div></div><div class="col-2"><div class="media-block has-media" data-media-index="1" data-media-type="image"><img alt="" src="https://stories.opengov.com/kalamazoocity/uploads/ca18f682426d-Property_Tax_Revenue_11.19.25.png"></div></div></div></section><section class="full-width contains-media-block" style="background-color: rgb(255, 255, 255); padding-top: 15px; padding-bottom: 15px;" id="storyContent-68e42475dd4bf00c9c24e40f" data-is-custom-padding-top="true" data-is-custom-padding-bottom="true"><div class="full-width-content"><div class="editable editable-header" style="font-family: ProximaNova; color: rgb(68, 68, 68);"><p>&nbsp;</p>
+<p>Property taxes pay for a variety of governmental services.&nbsp; The City Treasurer is responsible for collecting summer and winter property taxes. These taxes are then distributed to various government agencies. &nbsp;Below is a representation of the services that a typical Kalamazoo resident's property taxes fund.&nbsp;</p>
+<p>&nbsp;</p>
+<p>Approximately 41% of the typical Kalamazoo city resident property tax bill is made of up extra voted millages.&nbsp; These millages were voted on by residents to provide specific services and will expire or need to be reapproved by voters.</p>
+<p>&nbsp;</p>
+<p>The education component includes: <a href="https://www.michigan.gov/taxes/property/state-ed-tax">State Education Tax (SET)</a>, <a href="https://www.kvcc.edu/programs/?utm_campaign=MLIVE+-+PPC+-+General+College+-+Program+Specific&amp;utm_source=google&amp;utm_medium=cpc&amp;utm_term=%22computer%20science%20courses%22&amp;utm_content=4670691-e1-ng-mb-c21120800781-g158923385454-a695208668873-uEAIaIQobChMI35zFhrr8kAMVd7MDAB3B6Q45EAAYASAAEgJWdvD_BwE-cat-k%22computer%20science%20courses%22-mod&amp;gad_source=1" target="_blank" rel="noopener">KVCC</a>, <a href="https://www.kresa.org/" target="_blank" rel="noopener">KRESA</a>, and <a href="https://www.kalamazoopublicschools.com/" target="_blank" rel="noopener">Kalamazoo Public School</a> debt.&nbsp; Other notable agencies included in property taxes are <a href="https://www.kalcounty.gov/" target="_blank" rel="noopener">Kalamazoo County</a> and the <a href="https://www.kpl.gov/" target="_blank" rel="noopener">Kalamazoo Public Library</a>.</p></div></div><div class="media-block large has-media" data-media-index="1" data-media-type="image"><img alt="" src="https://stories.opengov.com/kalamazoocity/uploads/785752001000-Tax_Dollar_Image_Color_Correct.png"></div></section><section data-is-custom-padding-top="true" data-is-custom-padding-bottom="true" class="left-right contains-media-block" id="storyContent-68e4247509ff8a0c9c4f76bb" style="background-color: rgb(255, 255, 255); padding-top: 15px; padding-bottom: 15px;"><div class="grid container"><div class="col-2"><div class="media-block has-media" data-media-index="1" data-media-type="image"><img alt="" src="https://stories.opengov.com/kalamazoocity/uploads/e7e4ff10a84a-State_Revenue_Sharing_2026.png"></div></div><div class="col-2"><div class="left-right-content"><div class="editable" style="color:rgb(68, 68, 68);font-family:ProximaNova"><h2>Intergovernmental Revenue - State Revenue Sharing</h2></div><div class="editable" style="color:rgb(68, 68, 68);font-family:ProximaNova"><p>The estimated Revenue Sharing payments of $12.32 million in 2026 is a 5.2% increase compared to 2025 projected receipts of $11.71 million. &nbsp;The increase is due to a new Public Safety revenue share added in 2026 of $1.07 million.&nbsp; This revenue share had previously been projected as $1.80 million trust fund.&nbsp; This revenue sharing is anticipated to decrease in 2027 to $880,000.</p>
+<p>&nbsp;</p>
+<p>While total revenue share is expected to increase, constitutional and standard revenue share are expected to decrease by $454,065 (3.88%) from 2025 projected revenue share. $367,000 of this decrease is from the State budget elimination of 6% sales tax on gasoline.</p>
+<p>&nbsp;</p>
+<p>Over the past few years Revenue Sharing has had incremental growth, but remains reduced from the 2001 level of $12.5M.</p></div></div></div></div></section><section data-is-custom-padding-top="true" data-is-custom-padding-bottom="true" class="two-columns" id="storyContent-68e424755f35570c9c5683c0" style="background-color: rgb(255, 255, 255); padding-top: 15px; padding-bottom: 15px;"><div class="grid container flex"><div class="col-2"><div class="editable" style="color:rgb(68, 68, 68);font-family:ProximaNova"><h2>Foundation for Excellence</h2></div></div><div class="col-2"><div class="editable" style="color:rgb(68, 68, 68);font-family:ProximaNova"><p>The 2026 General Fund budget continues to include Foundation for Excellence (FFE) funding to support the property tax reduction implemented in 2017 to reduce the City property tax millage from 19.2705 mills to 12.0000. In 2026, General Fund revenues include $5.2 million of budget stabilization as part of the total $21.7 million in support from the Foundation for Excellence.</p></div></div><div class="col-2"><div class="editable" style="color:rgb(68, 68, 68);font-family:ProximaNova"><h2>Other Revenues</h2></div></div><div class="col-2"><div class="editable" style="color:rgb(68, 68, 68);font-family:ProximaNova"><p>Charges for Services are 15.1% of General Fund Revenues. Revenues for Charges for Services are estimated to increase by 1.3% in the 2026 Budget. The increase is due primarily to fluctuations within the cost allocation between fiscal years.</p>
+<p>&nbsp;</p>
+<p>The remaining estimated revenues includes permits, licenses and fees, fines and forfeitures, other revenues, and transfers from other funds. Most revenue for License, Permits and Fees are anticipated to remain stable in 2026.</p></div></div></div></section><section data-is-custom-padding-top="true" data-is-custom-padding-bottom="true" class="full-width" id="storyContent-68e42475d303670c9c0ebd6a" style="background-color: rgb(255, 255, 255); padding-top: 15px; padding-bottom: 15px;"><div class="full-width-content"><div class="editable editable-header" style="color:rgb(68, 68, 68);font-family:ProximaNova"><h1>General Fund Expenditures</h1></div><div class="editable editable-content" style="color:rgb(68, 68, 68);font-family:ProximaNova"><p>The 2026 Budgeted expenditures for the General Fund is $87.1 million, representing an overall increase of 2.35%<strong> </strong>when compared to the Adopted 2025 Budget ($85.1 million).</p>
+<p>&nbsp;</p>
+<p>The City’s programs are divided into Governance Programs and Community Programs. Governance Programs are primarily served by the City Commission Appointees, including the City Manager, City Attorney, City Clerk and Internal Auditor. The City Manager oversees the Community Programs of the City and the remaining Governance Programs. The General Fund has four departments that facilitate the majority of community programs of the City: Public Safety, Public Services, Community Planning and Economic Development, and Parks and Recreation. The remaining departments that primarily serve governance programs include: Management Services, Human Resources, Information Technology, and 311 Customer Service. Certain expenses included in the General Fund are general in nature and are therefore not assigned to a specific department or governance program.</p></div></div></section><section data-is-custom-padding-top="true" data-is-custom-padding-bottom="true" class="full-width contains-media-block" id="storyContent-68e424758c40e80c9cbcf9de" style="background-color: rgb(255, 255, 255); padding-top: 15px; padding-bottom: 15px;"><div class="full-width-content"><div class="editable editable-header" style="color:rgb(68, 68, 68);font-family:ProximaNova"><h2>General Fund - Expenditures by Type</h2></div></div><div class="media-block large has-media" data-media-index="1" data-media-type="embed"><div class="removeTop"><iframe class="hideGraphTop" src="
+
+https://kalamazoocity.opengov.com/transparency/#/162203/accountType=expenses&amp;embed=graph&amp;breakdown=types&amp;currentYearAmount=cumulative&amp;currentYearPeriod=years&amp;graph=pie&amp;legendSort=desc&amp;proration=true&amp;saved_view=786511&amp;selection=59C27BAF42080083C0E140E9F0C6EAF8&amp;projections=null&amp;projectionType=null&amp;highlighting=null&amp;highlightingVariance=null&amp;year=2026&amp;selectedDataSetIndex=null&amp;fiscal_start=earliest&amp;fiscal_end=latest
+
+" height="700px" width="100%"></iframe></div></div></section><section data-is-custom-padding-top="true" data-is-custom-padding-bottom="true" class="full-width contains-media-block" id="storyContent-68e42475d7a3c90c9c6464e5" style="background-color: rgb(255, 255, 255); padding-top: 15px; padding-bottom: 15px;"><div class="full-width-content"><div class="editable editable-header" style="color:rgb(68, 68, 68);font-family:ProximaNova"><h2 style="text-align: left;" data-text-align="left">General Fund - Expenditures by Department</h2></div></div><div class="media-block large has-media" data-media-index="1" data-media-type="embed"><div class="removeTop"><iframe class="hideGraphTop" src="
+
+https://kalamazoocity.opengov.com/transparency/#/162203/accountType=expenses&amp;embed=graph&amp;breakdown=2a3f3b47-ffec-4b05-9811-2fa687c6626c&amp;currentYearAmount=cumulative&amp;currentYearPeriod=years&amp;graph=pie&amp;legendSort=desc&amp;proration=true&amp;saved_view=786509&amp;selection=59C27BAF42080083C0E140E9F0C6EAF8&amp;projections=null&amp;projectionType=null&amp;highlighting=null&amp;highlightingVariance=null&amp;year=2026&amp;selectedDataSetIndex=null&amp;fiscal_start=earliest&amp;fiscal_end=latest
+
+" height="700px" width="100%"></iframe></div></div></section><section data-is-custom-padding-top="true" data-is-custom-padding-bottom="true" class="full-width" id="storyContent-68e42475b617cf0c9c2f63b4" style="background-color: rgb(115, 115, 115); padding-top: 15px; padding-bottom: 0px;"><div class="full-width-content"><div class="editable editable-content" style="color:rgb(68, 68, 68);font-family:ProximaNova"><h1><span style="color: #ffffff;">Projected General Fund</span></h1></div></div></section><section data-is-custom-padding-top="true" data-is-custom-padding-bottom="true" class="left-right contains-media-block" id="storyContent-68e424753940b10c9cfe8541" style="background-color: rgb(255, 255, 255); padding-top: 15px; padding-bottom: 15px;"><div class="grid container"><div class="col-2"><div class="media-block has-media" data-media-index="1" data-media-type="image"><img alt="" src="https://stories.opengov.com/kalamazoocity/uploads/496a6b07a8bd-GF_Projections_Rev_"></div></div><div class="col-2"><div class="left-right-content"><div class="editable" style="color:rgb(68, 68, 68);font-family:ProximaNova"><h2>&nbsp;</h2></div><div class="editable" style="color:rgb(68, 68, 68);font-family:ProximaNova"><p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>Long term revenues and expenses in the General Fund are projected to exceed a target fund balance of 15% of operating revenues through 2030. Projected revenues continue to anticipate support from the Foundation for Excellence (FFE) based on funding levels outlined in the by-laws. The City continues to implement new initiatives and City programs in order to implement the strategic goals outlined in Imagine Kalamazoo 2025 and initiatives to become a High-Performance Organization.</p></div></div></div></div></section><section data-is-custom-padding-top="true" data-is-custom-padding-bottom="true" class="left-right contains-media-block" id="storyContent-68e4247512b5b90c9c94ddb2" style="background-color: rgb(255, 255, 255); padding-top: 15px; padding-bottom: 15px;"><div class="grid container flip"><div class="col-2"><div class="left-right-content"><div class="editable" style="color:rgb(68, 68, 68);font-family:ProximaNova"><h2>2026 General Fund Five Year Fiscal Plan</h2></div><div class="editable" style="color:rgb(68, 68, 68);font-family:ProximaNova"><p>The General Fund targets to exceed a fund balance of 15% of Operating Revenues through 2030.&nbsp;&nbsp;</p>
+<p>&nbsp;</p>
+<p>General Fund expenses are projected to exceed revenues in 2026. The projected unreserved fund balance in 2026 is $16.4 million which is 19.5% of estimated operating revenues, exceeding the target of 15% of General Fund projected revenues.</p>
+<p>&nbsp;</p>
+<p>The projected fund balance does not include the contingency reserves, Parks Land Reserves and Social Equity Reserves, which have balances of $876 thousand.</p></div></div></div><div class="col-2"><div class="media-block has-media" data-media-index="1" data-media-type="image"><img alt="" src="https://stories.opengov.com/kalamazoocity/uploads/9983b4671760-GF_Projections_Unreserved_FB.png"></div></div></div></section><section data-is-custom-padding-top="true" data-is-custom-padding-bottom="true" class="full-width" id="storyContent-68e424758a60560c9c167bab" style="background-color: rgb(115, 115, 115); padding-top: 15px; padding-bottom: 0px;"><div class="full-width-content"><div class="editable editable-content" style="color:rgb(68, 68, 68);font-family:ProximaNova"><h1><span style="color: #ffffff;">Position Allocations</span></h1></div></div></section><section class="full-width" tabindex="0" style="background-color: rgb(255, 255, 255); padding-top: 15px; padding-bottom: 15px;" id="storyContent-68e4247557f9590c9c0213e4" data-is-custom-padding-top="true" data-is-custom-padding-bottom="true">
+  <div class="full-width-content">
+    <div class="editable editable-content" style="font-family: ProximaNova; color: rgb(68, 68, 68);"><p>&nbsp;</p>
+<p>The 2026 Budget includes 711 full-time positions and 6 part time positions, for a total of 717 allocated positions.&nbsp; The <a href="https://stories.opengov.com/kalamazoocity/published/5DG2pMqELYj">Position Comparison</a> schedule included within this budget document provides further detail of the positions and changes by department.</p></div>
+  </div>
+</section><section data-is-custom-padding-top="true" data-is-custom-padding-bottom="true" class="full-width contains-media-block" id="storyContent-68e42475b2007f0c9c1fcb8f" style="background-color: rgb(255, 255, 255); padding-top: 15px; padding-bottom: 15px;"><div class="full-width-content"><div class="editable editable-header" style="color:rgb(68, 68, 68);font-family:ProximaNova"><h2>Full-Time Positions - Headcount by Department</h2></div></div><div class="media-block large has-media" data-media-index="1" data-media-type="embed"><div class="removeTop"><iframe class="hideTableTop" src="
+
+https://kalamazoocity.opengov.com/data/#/163687/query=CE569026C484BAF58A0F8A62304F7602&amp;embed=table
+
+" height="1150px" width="95%"></iframe></div></div></section><section class="full-width contains-media-block" id="storyContent-68e42475c233c30c9c585756" style="background-color: rgb(255, 255, 255); padding-top: 15px; padding-bottom: 15px;" data-is-custom-padding-top="true" data-is-custom-padding-bottom="true"><div class="full-width-content"><div class="editable editable-header" style="color:rgb(68, 68, 68);font-family:ProximaNova"><h2>Part-Time Positions - Headcount by Department</h2></div></div><div class="media-block large has-media" data-media-index="1" data-media-type="embed"><div class="removeTop"><iframe class="hideTableTop" src="
+
+https://kalamazoocity.opengov.com/data/#/163689/query=35F2A8BF28485F160396B613E88CA17B&amp;embed=table
+
+" height="650px" width="90%"></iframe></div></div></section><section data-is-custom-padding-top="true" data-is-custom-padding-bottom="true" class="full-width" id="storyContent-68e42475a2ed140c9c671f50" style="background-color: rgb(115, 115, 115); padding-top: 15px; padding-bottom: 0px;"><div class="full-width-content"><div class="editable editable-content" style="color:rgb(68, 68, 68);font-family:ProximaNova"><h1><span style="color: #ffffff;">Non-General Fund Overview</span></h1></div></div></section><section class="full-width" id="storyContent-68e42475edd6cf0c9ccbca06" style="background-color: rgb(255, 255, 255); padding-top: 15px; padding-bottom: 15px;" data-is-custom-padding-top="true" data-is-custom-padding-bottom="true"><div class="full-width-content"><div class="editable editable-content" style="font-family:ProximaNova"><h2>Major &amp; Local Streets</h2>
+<p>The Major &amp; Local Streets operations are primarily funded by Statewide Gas &amp; Weight Taxes, which are apportioned to the State and Local road and transportation systems through State of Michigan Public Act 51 formulas. Act 51 revenue is expected to see a 33% increase in revenues in the 2026 budget due to improvements in the State funding model for streets programs. The Local Street Fund will require an operating subsidy of $1.40 million from the Major Street Fund for 2026.&nbsp;</p>
+<p>&nbsp;</p>
+<h2>Cemetery</h2>
+<p>Cemetery operational revenue is projected to remain steady in 2026. Operational revenues are not designed to cover operations and capital improvements, therefore a recurring subsidy from the Perpetual Care Fund supports the cemetery activity. The cemetery fund is expecting a transfer of $158 thousand from general fund in 2026.</p>
+<p>&nbsp;</p>
+<h2>Solid Waste</h2>
+<p>The Solid Waste millage is authorized up to 2.7906 mills, however the City continues to fund Solid Waste operations with a millage of 1.8 mills.&nbsp; Property Tax revenues of $3.85 million are estimated in 2026. This represents an increase of 7.3% due to anticipated increases in tax values.</p>
+<p>&nbsp;</p>
+<h2>Wastewater Fund</h2>
+<p>The 2026 Budget anticipates an increase of approximately 9% in Wastewater rates as compared to 2025. Revenues are derived from a mix of rates and projected usage.&nbsp;</p>
+<p>&nbsp;</p>
+<p>Approval of rates is expected in December, going into effect January 1st.&nbsp;</p>
+<p>&nbsp;</p>
+<h2>Water Fund</h2>
+<p>The 2026 Budget anticipates an increase of approximately 5% in Water rates as compared to 2025. &nbsp;Revenues are derived from a mix of rates and projected usage.&nbsp;</p>
+<p>&nbsp;</p>
+<p>Approval of rates is expected in December, going into effect January 1st.&nbsp;</p></div></div></section><section data-is-custom-padding-top="true" data-is-custom-padding-bottom="true" class="full-width" id="storyContent-68e42475c27d070c9ce7ebf5" style="background-color: rgb(115, 115, 115); padding-top: 15px; padding-bottom: 0px;"><div class="full-width-content"><div class="editable editable-content" style="color:rgb(68, 68, 68);font-family:ProximaNova"><h1><span style="color: #ffffff;">Capital Improvements</span></h1></div></div></section><section data-is-custom-padding-top="true" data-is-custom-padding-bottom="true" class="full-width" id="storyContent-68e42475ca79070c9c02dfaf" style="background-color: rgb(255, 255, 255); padding-top: 15px; padding-bottom: 15px;"><div class="full-width-content"><div class="editable editable-content" style="font-family:ProximaNova"><h3>General Fund Capital</h3>
+<p>General capital projects, which are funded in the Capital Improvements Program (CIP) Fund, total $2.7 million. Capital projects in the CIP Fund include $1.9 million in heavy equipment and vehicular equipment, $500 thousand in park improvements, and $300 thousand for facilities and software upgrades. These projects are supported by revenues from bonding, grants, and on hand reserves.</p>
+<p>&nbsp;</p>
+<p>The General Fund transfers funds annually to cover the debt service payments and funding for cash funded projects required by the City’s General Capital Improvement program that is not otherwise funded by other sources. In 2026, the total transfer is $5.6 million as compared to $5.2 million in 2025 adopted transfers.</p>
+<p>&nbsp;</p>
+<p>The <a href="https://stories.opengov.com/kalamazoocity/published/JmVEUx-Rms" target="_blank" rel="noopener">Five-Year Fiscal Plan for the Capital Improvement Fund</a> is included in the Budget Summary section of this budget document.</p>
+<p>&nbsp;</p>
+<h3>Local Streets</h3>
+<p>Improvements to various local streets total $1.6 million in 2026. The capital improvements are to be funded with capital improvement bonds.</p>
+<p>&nbsp;</p>
+<h3>Major Streets</h3>
+<p>Improvements to various major streets total $54.7 million in 2026. The capital improvements are to be funded with $6 million in new capital improvement bonds, $2.3 million in jurisdictional transfer funds, and $46.3 million in federal grants.</p>
+<p>&nbsp;</p>
+<h3>Wastewater &amp; Water</h3>
+<p>Capital improvements of $26.3 million and $42.8 million are planned in the Wastewater and Water Funds, respectively. Capital investment in the Wastewater and Water systems is necessary to ensure the supply and quality of drinking water and the flow and treatment of sanitary sewer. This includes new &amp; replacement mains, service connections, hydrants, meters, pumping station upgrades, capital maintenance, and improvement of existing infrastructure.</p>
+<p>&nbsp;</p></div></div></section><section class="two-columns contains-media-block" id="storyContent-68e4247515ede70c9ca83322" style="background-color: rgb(255, 255, 255); padding-top: 15px; padding-bottom: 15px;" data-is-custom-padding-top="true" data-is-custom-padding-bottom="true"><div class="grid container flex-with-media"><div class="col-2"><div class="editable" style="color:rgb(68, 68, 68);font-family:ProximaNova"><h2 style="text-align: center;" data-text-align="center">2026 Capital Funding by Source</h2></div></div><div class="col-2"><div class="media-block has-media" data-media-index="1" data-media-type="image"><img alt="" src="https://stories.opengov.com/kalamazoocity/uploads/0c3d7fc1d330-2026_Capital_Funding_by_Source.png"></div></div><div class="col-2"><div class="two-columns-content"><div class="editable" style="color:rgb(68, 68, 68);font-family:ProximaNova"><p>The detail of the City’s Five-Year Capital improvement plan for the <a href="https://stories.opengov.com/kalamazoocity/published/cPkVsXxHgL" target="_blank" rel="noopener">General Capital Improvement Fund</a>, <a href="https://stories.opengov.com/kalamazoocity/published/eMXWIMFJJD" target="_blank" rel="noopener">Major Streets</a>, <a href="https://stories.opengov.com/kalamazoocity/published/TbbYiALBoo" target="_blank" rel="noopener">Local Streets</a>, <a href="https://stories.opengov.com/kalamazoocity/published/YI4C6xHX_v" target="_blank" rel="noopener">Wastewater</a>, and <a href="https://stories.opengov.com/kalamazoocity/published/UUT1xebE1k" target="_blank" rel="noopener">Water</a> funds are included in the budget document under the section Six-Year Capital Improvement Summaries.&nbsp;</p>
+<p>&nbsp;</p>
+<p>In the graph above, the intergovernmental category includes Federal, State and Local grants and the other category includes contribution in aid projects.</p></div></div></div><div class="col-2"><div class="editable" style="color:rgb(68, 68, 68);font-family:ProximaNova"><h2 style="text-align: center;" data-text-align="center">2026 Capital Improvement by Fund</h2></div></div><div class="col-2"><div class="media-block has-media" data-media-index="2" data-media-type="image"><img alt="" src="https://stories.opengov.com/kalamazoocity/uploads/d055628cb3ce-2026_Capital_Funding_by_Fund.png"></div></div><div class="col-2"><div class="two-columns-content"><div class="editable" style="color:rgb(68, 68, 68);font-family:ProximaNova"><p>The City’s total capital improvement for 2026 is $128.2 million. The improvement plan anticipates $10.4 million of General Obligation bond proceeds to be funded by the General Fund, Major Streets, and Local Streets. The Water and Wastewater Funds plan to utilize a mix of bond reserves, State of Michigan Drinking Water State Revolving Fund bonds and system reserves to fund the ongoing capital plan</p></div></div></div></div></section><section class="full-width" tabindex="0" style="background-color: rgb(255, 255, 255); padding-top: 0px; padding-bottom: 15px;" id="storyContent-691b3da236467c35902c54c5" data-is-custom-padding-top="true" data-is-custom-padding-bottom="true">
+  <div class="full-width-content">
+    <div class="editable editable-content" style="color: rgb(68, 68, 68);"><div tabindex="0">Click here for a PDF file of the <a href="https://www.kalamazoocity.org/files/assets/public/v/1/financial-documents/cip/2026-capital-improvement-program-list.pdf" target="_blank" rel="noopener">2026 Capital Improvement Program List</a></div></div>
+  </div>
+</section><section data-is-custom-padding-top="true" data-is-custom-padding-bottom="true" class="full-width contains-media-block" id="storyContent-68e42475dbb9b10c9ca60fbc" style="background-color:rgb(255, 255, 255);padding-top:0px;padding-bottom:0px"><div class="media-block large has-media" data-media-index="1" data-media-type="embed"><script>
+var divs = document.getElementsByClassName("removeTop");
+var tables = document.getElementsByClassName("hideTableTop");
+var graphs = document.getElementsByClassName("hideGraphTop");
+var maps = document.getElementsByClassName("hideMapTop");
+
+for (i = 0; i < divs.length; i++) {
+divs[i].style.overflow="hidden";
+divs[i].style.marginLeft="-50px";
+divs[i].style.marginRight="-50px";
+}
+
+for (i = 0; i < tables.length; i++) {
+tables[i].style.marginTop = "-395px"; /* For tables, edit this number to tweak the formatting */
+tables[i].setAttribute("scrolling", "no");
+}
+
+for (i = 0; i < maps.length; i++) {
+maps[i].style.marginTop = "-390px"; /* For maps, edit this number to tweak the formatting */
+maps[i].setAttribute("scrolling", "no");
+}
+
+for (i = 0; i < graphs.length; i++) {
+graphs[i].style.marginTop = "-115px"; /* For graphs, edit this number to tweak the formatting */
+graphs[i].setAttribute("scrolling", "no");
+}
+</script></div></section></main>
+      <div class="powered-by">
+      <a href="https://opengov.com" target="_blank" rel="noopener noreferrer">Powered by OpenGov</a>
+      </div>
+    
+        <div class="social-wrapper">
+          <a class="facebook-share" href="#" aria-label="Share this story on facebook">
+            <div class="icon-facebook-1"></div>
+          </a>
+          <a class="twitter-share" href="#" aria-label="Share this story on twitter">
+            <div class="icon-twitter-1"></div>
+          </a>
+        </div>
+      
+      <script>
+        var getWindowOptions = function() {
+          var width = 500;
+          var height = 350;
+          var left = (window.innerWidth / 2) - (width / 2);
+          var top = (window.innerHeight / 2) - (height / 2);
+
+          return [
+            'resizable,scrollbars,status',
+            'height=' + height,
+            'width=' + width,
+            'left=' + left,
+            'top=' + top,
+          ].join();
+        };
+
+        var facebookBtn = document.querySelector('.facebook-share');
+        if (facebookBtn) {
+          var facebookShareUrl = 'http://www.facebook.com/share.php?u=' + location.href;
+          facebookBtn.href = facebookShareUrl;
+          facebookBtn.addEventListener('click', function(e) {
+            e.preventDefault();
+            var win = window.open(facebookShareUrl, 'ShareOnFacebook', getWindowOptions());
+            win.opener = null;
+            
+        gtag('event', 'facebook', {
+           'send_to': ['UA-33531311-2'],
+           'event_category': 'social-share',
+           'event_label': 'ShareOnFacebook'
+          });
+          });
+        }
+
+        var twitterBtn = document.querySelector('.twitter-share');
+        if (twitterBtn) {
+          var twitterShareUrl = 'https://twitter.com/intent/tweet?url=' + location.href;
+          twitterBtn.href = twitterShareUrl;
+          twitterBtn.addEventListener('click', function(e) {
+            e.preventDefault();
+            var win = window.open(twitterShareUrl, 'ShareOnTwitter', getWindowOptions());
+            win.opener = null;
+            
+        gtag('event', 'twitter', {
+          'send_to': ['UA-33531311-2'],
+          'event_category': 'social-share',
+          'event_label': 'ShareOnTwitter'
+        });
+          });
+        }
+      </script>
+    
+      </body>
+    </html>
+  

@@ -1,0 +1,32 @@
+pages 57
+EMBED 08 1 graph rows shown 29 rows opened 40 clicks 9 csv embed-01-export.csv
+EMBED 08 2 graph rows shown 29 rows opened 102 clicks 31 csv embed-02-export.csv
+EMBED 08 3 graph rows shown 5 rows opened 123 clicks 44 csv embed-03-export.csv
+EMBED 08 4 graph rows shown 16 rows opened 66 clicks 33 csv embed-04-export.csv
+DATA EMBED 08 5 Kalamazoo / FY26 Full Time Headcount rows 15 Showing 15 rows
+DATA EMBED 08 6 Kalamazoo / FY26 Part Time Headcount rows 4 Showing 4 rows
+PAGE 08 Budget Overview imgs 7 embeds 6
+EMBED 16 1 table rows shown 14 rows opened 26 clicks 7 csv embed-01-export.csv
+EMBED 16 2 table rows shown 8 rows opened 28 clicks 11 csv embed-02-export.csv
+EMBED 16 3 table rows shown 18 rows opened 43 clicks 17 csv embed-03-export.csv
+EMBED 16 4 table rows shown 8 rows opened 14 clicks 5 csv embed-04-export.csv
+EMBED 16 5 graph rows shown 2 rows opened 80 clicks 36 csv embed-05-export.csv
+EMBED 16 6 table rows shown 4 rows opened 13 clicks 4 csv embed-06-export.csv
+EMBED 16 7 table rows shown 41 rows opened 201 clicks 45 csv embed-07-export.csv
+EMBED 16 8 table rows shown 6 rows opened 8 clicks 2 csv embed-08-export.csv
+EMBED 16 9 graph rows shown 9 rows opened 21 clicks 9 csv embed-09-export.csv
+EMBED 16 10 table rows shown 14 rows opened 61 clicks 25 csv embed-10-export.csv
+EMBED 16 11 table rows shown 12 rows opened 27 clicks 9 csv embed-11-export.csv
+EMBED 16 12 table rows shown 10 rows opened 40 clicks 18 csv embed-12-export.csv
+PAGE 16 Special Revenue Funds imgs 2 embeds 12
+EMBED 24 1 graph rows shown 4 rows opened 22 clicks 11 csv embed-01-export.csv
+PAGE 24 311 Customer Service imgs 0 embeds 1
+EMBED 32 1 graph rows shown 5 rows opened 64 clicks 25 csv embed-01-export.csv
+EMBED 32 2 graph rows shown 4 rows opened 7 clicks 2 csv embed-02-export.csv
+PAGE 32 Public Safety (General & Special Revenue Funds) imgs 3 embeds 2
+PAGE 40 Local Streets Budget Summary imgs 1 embeds 0
+EMBED 48 1 table rows shown 10 rows opened 70 clicks 23 csv embed-01-export.csv
+EMBED 48 2 table rows shown 5 rows opened 21 clicks 7 csv embed-02-export.csv
+PAGE 48 Internal Service Funds imgs 0 embeds 2
+PAGE 56 Glossary imgs 0 embeds 0
+DONE
