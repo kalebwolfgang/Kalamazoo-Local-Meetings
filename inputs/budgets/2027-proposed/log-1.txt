@@ -1,0 +1,23 @@
+pages 64
+PAGE 02 Budget Guide imgs 0 embeds 0
+EMBED 10 1 graph rows shown 18 rows opened 345 clicks 112 csv embed-01-export.csv
+EMBED 10 2 graph rows shown 18 rows opened 263 clicks 89 csv embed-02-export.csv
+PAGE 10 Revenue & Expenditures by Type imgs 0 embeds 2
+EMBED 18 1 graph rows shown 2 rows opened 73 clicks 34 csv embed-01-export.csv
+EMBED 18 2 table rows shown 3 rows opened 11 clicks 3 csv embed-02-export.csv
+EMBED 18 3 table rows shown 38 rows opened 167 clicks 42 csv embed-03-export.csv
+EMBED 18 4 table rows shown 14 rows opened 57 clicks 25 csv embed-04-export.csv
+EMBED 18 5 table rows shown 11 rows opened 40 clicks 18 csv embed-05-export.csv
+EMBED 18 6 table rows shown 5 rows opened 6 clicks 1 csv embed-06-export.csv
+PAGE 18 Special Revenue Fund - Grants and Donations imgs 0 embeds 6
+EMBED 26 1 graph rows shown 3 rows opened 17 clicks 8 csv embed-01-export.csv
+PAGE 26 City Commission imgs 0 embeds 1
+EMBED 34 1 graph rows shown 4 rows opened 29 clicks 14 csv embed-01-export.csv
+PAGE 34 Information Technology imgs 1 embeds 1
+EMBED 42 1 graph rows shown 4 rows opened 53 clicks 23 csv embed-01-export.csv
+EMBED 42 2 graph rows shown 5 rows opened 15 clicks 8 csv embed-02-export.csv
+PAGE 42 Public Services - General Fund imgs 1 embeds 2
+PAGE 50 Major Streets Capital Program imgs 1 embeds 0
+EMBED 58 1 table rows shown 11 rows opened 49 clicks 21 csv embed-01-export.csv
+PAGE 58 Downtown Economic Growth Authority (DEGA) imgs 0 embeds 1
+DONE
