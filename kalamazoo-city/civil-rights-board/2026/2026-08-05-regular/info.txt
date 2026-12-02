@@ -14,7 +14,7 @@ Agenda: https://kalamazoomi.portal.civicclerk.com/event/2606/files/agenda/5260
 Agenda packet: none posted
 Minutes: https://kalamazoomi.portal.civicclerk.com/event/2606/files/agenda/5484
 Minutes document number: none (these minutes have no document number)
-Minutes approved: not yet confirmed: listed for approval on the October 7, 2026 agenda (item C1); the October 7 minutes are not posted (checked 2026-12-01)
+Minutes approved: 2026-10-07 (item C1 at the October 7, 2026 Regular Meeting, on video)
 
 Files in this folder:
   transcript.txt  cleaned YouTube automatic captions; 629 blocks, each sentence timestamped (1182 timestamps)
@@ -28,9 +28,9 @@ Files in this folder:
   commissioner-comments.csv one row per topic in board member comments (8 rows), with time and exact quote
 
 Notes:
-  Possible staff record issue: the minutes list Director Dickason among the members present and do not mention a late arrival, but on video the roll call does not get an answer from Director Dickason and the Chair says at 0:09:42 that Director Dickason "did make it", after the votes on the agenda and the June 3 minutes. Only possible: the minutes do not say when members arrived. Who made it: the minutes are signed off by Lal Tluangi, Recording Secretary (with the staff liaison, City Commission liaison and Chair listed). Who approved it: listed for approval on the October 7, 2026 agenda; the October 7 minutes are not posted, so the approval is not confirmed.
+  Possible staff record issue: the minutes list Director Dickason among the members present and do not mention a late arrival, but on video the roll call does not get an answer from Director Dickason and the Chair says at 0:09:42 that Director Dickason "did make it", after the votes on the agenda and the June 3 minutes. Only possible: the minutes do not say when members arrived. Who made it: the minutes are signed off by Lal Tluangi, Recording Secretary (with the staff liaison, City Commission liaison and Chair listed). Who approved it: the board approved these minutes on October 7, 2026 (item C1, on video, 4-0 with 1 absent).
   Possible staff record issue: the agenda item F4 reads "Updated to Civil Rights Board Email Contact"; the minutes say "Update to". Only possible: likely a typo, but the record does not say. Who made it: the agenda does not name who prepared it.
-  Possible staff record issue: the last line of the minutes reads "Cathy Phason, Chairs" (plural). Only possible: likely a typo for Chair. Who made it: the minutes list Lal Tluangi as Recording Secretary. Who approved it: listed for approval on the October 7, 2026 agenda; not confirmed.
+  Possible staff record issue: the last line of the minutes reads "Cathy Phason, Chairs" (plural). Only possible: likely a typo for Chair. Who made it: the minutes list Lal Tluangi as Recording Secretary. Who approved it: the board approved these minutes on October 7, 2026 (item C1, on video, 4-0 with 1 absent).
   The video starts during the roll call. The captions name Director Lukeman as excused at the roll call; the minutes do not list Director Lukeman, and later in the meeting Vice-Chair Sipling says Director Lukeman "has stepped down" (1:59:01). Director Lukeman is not counted as a member at this meeting.
   Votes: the minutes say motions passed "by unanimous vote" or "unanimously" without a count. Counts here are the members present at the time (5 of 6 seated members after Director Dickason arrived; 4 before). Director Moore-Doyle was absent (per minutes).
   The agenda was amended at the start to add "Expectations for Board Members" (listed as "Added" in agenda-items.csv). On video the Chair letters the later items differently from the printed agenda (for example "E" for the email item, printed F4); agenda-items.csv uses the printed numbers.

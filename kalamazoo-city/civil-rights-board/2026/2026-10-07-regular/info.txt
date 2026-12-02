@@ -1,0 +1,42 @@
+Government: City of Kalamazoo
+Board: Civil Rights Board
+Meeting: Regular Meeting
+Date: 2026-10-07
+Scheduled start: 5:00 PM
+Called to order: 5:00 PM (per minutes)
+Adjourned: 5:54 PM (per minutes)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=lCQQulGWnrE
+Note: the meeting starts about 22 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/2608/files/agenda/5459
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/2608/files/agenda/5460
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/2610/files/agenda/5627
+Minutes document number: none (these minutes have no document number)
+Minutes approved: not yet (DRAFT attached to the December 2, 2026 meeting for approval there, item C1)
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 284 blocks, each sentence timestamped (530 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (0 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (0 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (17 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per board member (5 rows): present, absent, arrived late or left early
+  votes.csv           one row per board member per vote (25 rows), worked out from the counts and names in agenda-items.csv
+  commissioner-comments.csv one row per topic in board member comments (3 rows), with time and exact quote
+  packet/         full agenda packet split into 1 agenda items and 2 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Staff record issue: the minutes say "Vice-Chair Phason clarified" under the Chapter 18 item, but Cathy Phason is the Chair (as the same minutes say elsewhere); on video it is Vice-Chair Sipling who makes the point about the step before an investigation (0:46:54). Who made it: the minutes list Lal Tluangi as Recording Secretary. Who approved it: not yet approved (on the December 2, 2026 agenda).
+  Possible staff record issue: the minutes say Chair Phason "self-appointed herself to the board"; on video the Chair describes a self-appointment to the Nomination Committee (0:05:02). Only possible: likely a slip for "committee". Who made it: the minutes list Lal Tluangi as Recording Secretary. Who approved it: not yet approved.
+  Possible staff record issue: the minutes list Director Calderon among the members present with no late arrival; on video Director Calderon is "running late" at the roll call (0:00:57) and the Chair updates the roll call near the end (0:51:59). Only possible: the minutes do not say when members arrived. Who made it: the minutes list Lal Tluangi as Recording Secretary. Who approved it: not yet approved.
+  Possible staff record issue: the nominee's first name is spelled RaElla in these minutes and ReElla in the City Commission agenda that appointed the nominee (November 9, 2026, item G13). Only possible: the record does not show which spelling is right. Who made it: these minutes (Lal Tluangi, Recording Secretary) and the City Commission agenda (City Clerk's office). Who approved it: the City Commission approved the appointment on November 9, 2026.
+  Minutes: on CivicClerk the October 7 minutes are attached to the December 2, 2026 meeting (file 5627, published 2026-11-25), for approval at that meeting; the October 7 event has no minutes file (checked 2026-12-01). The copy is stamped DRAFT.
+  Votes: the minutes say "unanimous" for the agenda and both sets of minutes; those counts (4 members) come from the video, because Director Calderon arrived later. The nomination vote (F1) was 4 to 1 by roll call, with Director Dickason voting no.
+  The agenda was amended to add "Nomination Committee Reorganization" (listed as "Added"). On video the Chair letters items differently from the printed agenda; agenda-items.csv uses the printed numbers.
+  Director Moore-Doyle resigned between the August 5 and October 7 meetings (Chair, 0:23:42). Five members sat on the board at this meeting.
+  Assistant City Attorney Jones attended (named in the minutes as "Attorney Jones"). Commissioner Hoffman (ex officio) was absent (per minutes).
+  Public comment: no speakers, at the public comment period or at the comment period on the nomination.

@@ -11,7 +11,21 @@ P=$(BOARD=$BOARD python3 -c "import sys;sys.path.insert(0,'$R/tools');import boa
 F=$R/$P/${D:0:4}/$D-$T
 python3 "$S" > tables.log 2>&1 || { cat tables.log; exit 1; }
 if grep -qi "error\|Traceback" tables.log; then cat tables.log; exit 1; fi
-if [ -n "$V" ]; then python3 $R/tools/finish_tables.py out $V $R/topics.csv; python3 $R/tools/check_turns.py out; fi
+if [ -n "$V" ]; then python3 $R/tools/finish_tables.py out $V $R/topics.csv; python3 $R/tools/check_turns.py out
+else  # no video: finish_tables.py needs a transcript, so use a one-line placeholder and remove it afterwards
+  echo "# placeholder" > out/transcript.txt; python3 $R/tools/finish_tables.py out none $R/topics.csv; rm out/transcript.txt
+  python3 - <<'PY'
+import csv
+for f in ("out/agenda-items.csv", "out/public-comment.csv", "out/public-comment-topics.csv"):
+    rows = list(csv.DictReader(open(f, encoding="utf-8"))); cols = list(rows[0].keys()) if rows else None
+    if not rows: continue
+    for r in rows:
+        for c in cols:
+            if c.endswith("_link") or c == "video_link": r[c] = ""
+    with open(f, "w", newline="", encoding="utf-8") as fh:
+        w = csv.DictWriter(fh, fieldnames=cols); w.writeheader(); w.writerows(rows)
+PY
+fi
 python3 $R/tools/install_meeting.py out $D $T >/dev/null
 info() { python3 $R/tools/write_info.py $F $D $T "$1" "$2" "$3" "$4" "$V" "$5" "$6" "$7" "" "$8" notes.txt "" >/dev/null; }
 info "$@"
