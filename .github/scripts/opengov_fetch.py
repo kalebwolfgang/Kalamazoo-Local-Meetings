@@ -15,7 +15,7 @@ log = open(out / f'log-{shard}.txt', 'a', encoding='utf-8')
 def say(*a):
     print(*a); log.write(' '.join(str(x) for x in a) + '\n'); log.flush()
 
-w = requests.get(book, headers=UA, timeout=60).text
+_r = requests.get(book, headers=UA, timeout=60); _r.encoding = 'utf-8'; w = _r.text
 (out / 'book.html').write_text(w, encoding='utf-8')
 soup = BeautifulSoup(w, 'html.parser')
 pages, seen = [], set()
@@ -99,7 +99,7 @@ with sync_playwright() as p:
         if (page['n'] - 1) % shards != shard: continue
         pdir = out / 'pages' / tag
         pdir.mkdir(parents=True, exist_ok=True)
-        h = requests.get(page['url'], headers=UA, timeout=60).text
+        rq = requests.get(page['url'], headers=UA, timeout=60); rq.encoding = 'utf-8'; h = rq.text
         (pdir / 'page.html').write_text(h, encoding='utf-8')
         ps = BeautifulSoup(h, 'html.parser')
         imgs = []
