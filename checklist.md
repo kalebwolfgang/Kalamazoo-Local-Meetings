@@ -212,8 +212,8 @@ Goal: every City of Kalamazoo Civil Rights Board meeting since the board started
 
 ### Summary
 
-- Done: 11
-- Not started: 35
+- Done: 12
+- Not started: 34
 - Cancelled: 4
 
 ### Still needed
@@ -252,7 +252,6 @@ Goal: every City of Kalamazoo Civil Rights Board meeting since the board started
 - 2024-08-07 Regular Meeting: not started
 - 2024-10-02 Regular Meeting: not started (Video has no captions. No minutes posted on CivicClerk (checked 2026-12-01).)
 - 2024-12-04 Regular Meeting: not started (No video found and no minutes posted on CivicClerk (checked 2026-12-01).)
-- 2025-02-05 Regular Meeting: not started
 
 ### Every meeting
 
@@ -295,7 +294,7 @@ Goal: every City of Kalamazoo Civil Rights Board meeting since the board started
 | 2024-08-07 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
 | 2024-10-02 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | Video has no captions. No minutes posted on CivicClerk (checked 2026-12-01). |
 | 2024-12-04 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | No video found and no minutes posted on CivicClerk (checked 2026-12-01). |
-| 2025-02-05 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
+| 2025-02-05 | Regular Meeting | Done | yes | yes | none posted | yes | yes | yes | 4 public comment speakers. Lewis Smith recommended to the City Commission (4-0, 1 absent); 2025 meeting schedule approved; Director Sims's seat treated as vacant for absences. Captions have almost no punctuation. |
 | 2025-04-02 | Regular Meeting | Cancelled | n/a | n/a | n/a | n/a | n/a | n/a | Cancelled (CivicClerk cancellation notice, file 3802). |
 | 2025-04-30 | Regular Meeting | Done | yes | yes | none posted | yes | yes | yes | 6 public comment speakers. Eursla Moore-Doyle recommended for appointment (4-0). The Mayor did not appoint the board's earlier nominee, Lewis Smith. Meeting streamed as three videos; parts are on none of them. See info.txt and audit.csv for staff record issues. |
 | 2025-06-04 | Regular Meeting | Done | yes | yes | none posted | yes | yes | yes | 5 public comment speakers. Willow Sipling and Joshua DeBoer recommended to the Mayor for appointment (each 5-0). Director Moore-Doyle's first meeting. See info.txt and audit.csv for staff record issues. |

@@ -88,6 +88,10 @@ tcols, trows = read("public-comment-topics.csv")
 QUOTE = "quote (exact words from transcript)"
 for r in trows:
     q = r[QUOTE]
+    if not q:  # no words in the captions (for example a microphone that was off): the topic comes from the minutes
+        assert "minutes" in r["other_note"], f"a topic row with no quote must say it comes from the minutes: {r['speaker']}"
+        r["video_link"] = link(r["mentioned_at"]) if r["mentioned_at"] else ""
+        r["categories"] = "; ".join(cats_for([r["topic"]])); continue
     hits = [m.start() for m in re.finditer(re.escape(q), plain)]
     assert hits, f"quote not found in transcript: {q}"
     guess = sec(r["mentioned_at"]) if r.get("mentioned_at") else 0
@@ -95,7 +99,7 @@ for r in trows:
     r["video_link"] = link(r["mentioned_at"])
     r["categories"] = "; ".join(cats_for([r["topic"]]))
     assert r["topic"] != "Other" or r["other_note"], f"Other needs a note: {q}"
-trows.sort(key=lambda r: (r["comment_period"] != "General public comment", r["comment_period"], int(r["speaker_order"]), sec(r["mentioned_at"])))
+trows.sort(key=lambda r: (r["comment_period"] != "General public comment", r["comment_period"], int(r["speaker_order"]), sec(r["mentioned_at"]) if r["mentioned_at"] else 0))
 write("public-comment-topics.csv", tcols, trows)
 
 # public-comment.csv

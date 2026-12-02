@@ -1,0 +1,38 @@
+Government: City of Kalamazoo
+Board: Civil Rights Board
+Meeting: Regular Meeting
+Date: 2025-02-05
+Scheduled start: 5:00 PM
+Called to order: 5:01 PM (per minutes)
+Adjourned: 5:53 PM (per minutes)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=WEL6x-IqZDM
+Note: the meeting starts about 3 minutes and 31 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/2462/files/agenda/3556
+Agenda packet: none posted
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/2462/files/agenda/4704
+Minutes document number: none (these minutes have no document number)
+Minutes approved: 2025-04-30 (item 4 at the April 30, 2025 Regular Meeting, per those minutes)
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 389 blocks, each sentence timestamped (392 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (4 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (5 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (15 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per board member (5 rows): present, absent, arrived late or left early
+  votes.csv           one row per board member per vote (30 rows), worked out from the counts and names in agenda-items.csv
+  commissioner-comments.csv one row per topic in board member comments (8 rows), with time and exact quote
+
+Notes:
+  Captions for this meeting have almost no punctuation, so transcript.txt has one timestamp per caption line.
+  Director Sims was absent (unexcused, per minutes). Under item 6b the Chair said Director Sims had missed more meetings than the bylaws allow, so the seat is considered vacant. Director Sims is counted as a seated member (absent) for the whole meeting; vote counts are the 4 members present and the minutes say "unanimous".
+  Two sets of minutes were approved (June 5 and August 7, 2024); they are listed as items 4a and 4b.
+  The board recommended Lewis Smith to the City Commission for a three-year term (4-0). On video the vote was taken twice, the second time with the term added (0:31:16 and 0:32:39). The Mayor did not appoint Lewis Smith (see the April 30, 2025 meeting).
+  The minutes record the board members' remarks under "Closing Comments" and say "Miscellaneous Board Comments: None".
+  Assistant City Attorney Marcia Jones attended (per minutes).
+  Kaleb Beiter, who runs this archive, spoke at public comment (row 4); the question is not in the captions.
+  Public comment: 4 speakers; topics are AI-assigned. Residency is not stated in the minutes; the minutes spell "Dr. Charlae Davis" and "Tobi Hanna-Davies".
