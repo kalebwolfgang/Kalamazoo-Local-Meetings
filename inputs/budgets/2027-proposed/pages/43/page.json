@@ -1,0 +1,2707 @@
+{
+ "n": 43,
+ "page_id": "6aa2f3b0abd214db83f10725",
+ "title": "Public Services  - Special Revenue Funds",
+ "url": "https://stories.opengov.com/kalamazoocity/published/MJA5ihDu2ZN",
+ "toc_section_guess": "03.00 - Department Budgets",
+ "images": [],
+ "embeds": [
+  {
+   "k": 1,
+   "src": "\n\nhttps://kalamazoocity.opengov.com/transparency/#/192168/accountType=expenses&embed=graph&breakdown=2a3f3b47-ffec-4b05-9811-2fa687c6626c&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=desc&proration=true&saved_view=851445&selection=C4CD16C8AE63CC09D2E29784D14FC267&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2027&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest\n\n",
+   "shown_as": "graph",
+   "as_shown": {
+    "cols": [
+     "Collapse All",
+     "2025 Actuals",
+     "2026 Adopted Budget",
+     "2026 Amended Budget",
+     "2027 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "PUBLIC SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 7,545,852",
+       "$ 8,060,840",
+       "$ 8,104,191",
+       "$ 8,675,152"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "PUBLIC WORKS - STREETS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "7,545,852",
+       "8,060,840",
+       "8,104,191",
+       "8,675,152"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "449 - STREET DEPARTMENT (ACT 51)",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "2,741,721",
+       "2,865,073",
+       "2,895,886",
+       "3,135,230"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "450 - ROUTINE AND PREVENTIVE MAINTENANCE",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "1,992,452",
+       "1,949,182",
+       "1,961,720",
+       "2,121,207"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "452 - TRAFFIC SERVICES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "1,706,523",
+       "1,658,698",
+       "1,658,798",
+       "1,863,720"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "451 - WINTER MAINTENANCE",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "1,063,121",
+       "1,555,787",
+       "1,555,787",
+       "1,522,995"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "453 - STATE TRUNKLINE MAINTENANCE",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "21,585",
+       "20,100",
+       "20,000",
+       "20,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "460 - BILLABLE STREETS PROJECTS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "20,450",
+       "12,000",
+       "12,000",
+       "12,000"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "GENERAL GOVERNMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "6,869,339",
+       "7,308,540",
+       "7,308,540",
+       "7,782,623"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "TRANSFERS OUT AND OTHER FINANCING USES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "6,816,969",
+       "7,213,540",
+       "7,213,540",
+       "7,687,623"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "DEBT SERVICE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "52,370",
+       "95,000",
+       "95,000",
+       "95,000"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 1 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nDepartments*\nSPECIAL REVENUE FUNDS \nExpenses\nData\nCollapse All\t2025 Actuals\t2026 Adopted Budget\t2026 Amended Budget\t2027 Proposed Budget\nPUBLIC SERVICES\t$ 7,545,852\t$ 8,060,840\t$ 8,104,191\t$ 8,675,152\nPUBLIC WORKS - STREETS\t7,545,852\t8,060,840\t8,104,191\t8,675,152\n449 - STREET DEPARTMENT (ACT 51)\t2,741,721\t2,865,073\t2,895,886\t3,135,230\n450 - ROUTINE AND PREVENTIVE MAINTENANCE\t1,992,452\t1,949,182\t1,961,720\t2,121,207\n452 - TRAFFIC SERVICES\t1,706,523\t1,658,698\t1,658,798\t1,863,720\n451 - WINTER MAINTENANCE\t1,063,121\t1,555,787\t1,555,"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2025 Actuals",
+     "2026 Adopted Budget",
+     "2026 Amended Budget",
+     "2027 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "PUBLIC SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 7,545,852",
+       "$ 8,060,840",
+       "$ 8,104,191",
+       "$ 8,675,152"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "PUBLIC WORKS - STREETS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "7,545,852",
+       "8,060,840",
+       "8,104,191",
+       "8,675,152"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "449 - STREET DEPARTMENT (ACT 51)",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2,741,721",
+       "2,865,073",
+       "2,895,886",
+       "3,135,230"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "STREET DEPARTMENT (ACT 51)",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2,741,721",
+       "2,865,073",
+       "2,895,886",
+       "3,135,230"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "450 - ROUTINE AND PREVENTIVE MAINTENANCE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,992,452",
+       "1,949,182",
+       "1,961,720",
+       "2,121,207"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "GENERAL REPAIR AND MAINTENANCE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "737,169",
+       "1,332,232",
+       "1,345,732",
+       "1,394,477"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(450-00.000) ROUTINE AND PREVENTIVE MAINTENANCE",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "26,719",
+       "1,390,904",
+       "1,485,554",
+       "1,343,593"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(450-00.100) REPAIRS - GENERAL",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "84,169",
+       "75,250",
+       "74,500",
+       "54,550"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(450-00.200) MAINTENANCE - GENERAL",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "626,281",
+       "-133,922",
+       "-214,322",
+       "-3,666"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "STREET SURFACE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "436,805",
+       "220,300",
+       "216,000",
+       "269,900"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(450-00.110) REPAIRS- PATCHING & SUNKEN CUTS",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "413,070",
+       "208,200",
+       "204,000",
+       "256,900"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(450-00.105) ASPHALT SURFACE REPLACEMENT",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "23,736",
+       "12,100",
+       "12,000",
+       "13,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "STORM AND DRAINS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "345,808",
+       "191,950",
+       "201,048",
+       "244,500"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(450-00.145) REPAIR STORM LEADS & MAINS",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "116,636",
+       "64,200",
+       "75,048",
+       "109,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(450-00.215) CLEANING DRAINAGE AND BACKSLOPES",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "84,728",
+       "86,500",
+       "85,500",
+       "95,900"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(450-00.135) REPAIR/REPLACE INLETS",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "140,412",
+       "33,650",
+       "33,000",
+       "34,600"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(450-00.140) REPAIR DRAINS & DRYWELLS",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "4,032",
+       "7,600",
+       "7,500",
+       "5,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "STREET SURFACE MAINTENANCE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "129,683",
+       "135,000",
+       "135,000",
+       "165,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(450-00.125) CRACK & JOINT SEALING",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "129,683",
+       "135,000",
+       "135,000",
+       "165,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "CURB GUTTERS AND RIGHT OF WAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "232,886",
+       "3,400",
+       "0",
+       "3,500"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(450-00.220) TREE/SHRUB REMOVAL",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "212,115",
+       "3,100",
+       "0",
+       "900"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(450-00.205) SHOULDER MAINTENANCE & EROSION CONTROL",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "19,438",
+       "200",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(450-00.210) CURB LAWN MAINT",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "904",
+       "100",
+       "0",
+       "2,600"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(450-00.130) CURB & GUTTER REPLACE",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "429",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "SIDEWALKS AND CONCRETE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "97,948",
+       "41,300",
+       "38,000",
+       "28,830"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(450-00.115) REPAIR/REPLACE SIDEWALKS",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "92,758",
+       "34,150",
+       "31,000",
+       "21,830"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(450-00.120) REPAIR/REPLACE CONCRETE SURFACES",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "5,190",
+       "7,150",
+       "7,000",
+       "7,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "BRIDGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "12,154",
+       "25,000",
+       "25,940",
+       "15,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "452 - TRAFFIC SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,706,523",
+       "1,658,698",
+       "1,658,798",
+       "1,863,720"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "SIGNALS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,234,761",
+       "1,139,929",
+       "1,138,229",
+       "1,259,441"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(452-00.412) SIGNAL- ROUTINE MAINTENANCE",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "636,053",
+       "542,500",
+       "542,500",
+       "582,500"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(452-00.410) SIGNALS - GENERAL",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "241,664",
+       "343,729",
+       "343,729",
+       "383,941"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(452-00.413) RCKC TRAFFIC SIGNAL MAINTENANCE",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "238,551",
+       "148,700",
+       "147,000",
+       "173,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(452-00.411) SIGNAL MODERNIZATION",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "118,493",
+       "105,000",
+       "105,000",
+       "120,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "SIGNS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "253,174",
+       "237,300",
+       "237,000",
+       "268,500"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(452-00.421) SIGN INSTALLATION",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "252,388",
+       "237,000",
+       "237,000",
+       "267,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(452-00.420) SIGNS - GENERAL",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "211",
+       "200",
+       "0",
+       "1,500"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(452-00.423) STREET NAME SIGN MAINTENANCE",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "575",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(452-00.422) TRAFFIC SIGN MAINTENANCE",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "0",
+       "100",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "PAINTING",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "161,577",
+       "145,500",
+       "145,500",
+       "168,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(452-00.401) PAINTING - LANE/CENTER LINE MARKING",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "81,963",
+       "60,000",
+       "60,000",
+       "75,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(452-00.402) PAINTING - CROSSWALK / STOP BAR MARKING",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "22,865",
+       "70,000",
+       "70,000",
+       "75,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(452-00.400) PAINTING - GENERAL",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "56,750",
+       "15,500",
+       "15,500",
+       "18,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "TRAFFIC SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "55,863",
+       "134,619",
+       "136,769",
+       "166,479"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(452-00.000) TRAFFIC SERVICES",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "55,863",
+       "134,619",
+       "136,769",
+       "166,479"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "BARRICADING",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,147",
+       "1,350",
+       "1,300",
+       "1,300"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "451 - WINTER MAINTENANCE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,063,121",
+       "1,555,787",
+       "1,555,787",
+       "1,522,995"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "CURB GUTTERS AND RIGHT OF WAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "13,173",
+       "1,085,962",
+       "1,102,262",
+       "1,030,520"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(451-00.000) WINTER MAINTENANCE",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "13,173",
+       "1,085,962",
+       "1,102,262",
+       "1,030,520"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "WINTER MAINTENANCE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,049,948",
+       "469,825",
+       "453,525",
+       "492,475"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "453 - STATE TRUNKLINE MAINTENANCE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "21,585",
+       "20,100",
+       "20,000",
+       "20,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "TRUNKLINE - M-43",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "13,843",
+       "12,550",
+       "12,500",
+       "12,500"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(453-04.315) ICE CONTROL",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "13,843",
+       "12,550",
+       "12,500",
+       "12,500"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "TRUNKLINE - BUSINESS LOOP 94",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "7,742",
+       "7,550",
+       "7,500",
+       "7,500"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "460 - BILLABLE STREETS PROJECTS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "20,450",
+       "12,000",
+       "12,000",
+       "12,000"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "GENERAL GOVERNMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "6,869,339",
+       "7,308,540",
+       "7,308,540",
+       "7,782,623"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "TRANSFERS OUT AND OTHER FINANCING USES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "6,816,969",
+       "7,213,540",
+       "7,213,540",
+       "7,687,623"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "972 - TRANSFERS OUT - CAPITAL DEBT FUNDING",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "5,287,136",
+       "5,672,175",
+       "5,672,175",
+       "6,146,360"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "TRANSFERS OUT - CAPITAL DEBT FUNDING",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "5,287,136",
+       "5,672,175",
+       "5,672,175",
+       "6,146,360"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "970 - TRANSFERS OUT - OPERATING",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,388,568",
+       "1,400,000",
+       "1,400,000",
+       "1,400,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "TRANSFERS OUT - OPERATING",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,388,568",
+       "1,400,000",
+       "1,400,000",
+       "1,400,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "975 - TRANSFERS OUT- OPEB DEBT FUNDING",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "141,265",
+       "141,365",
+       "141,365",
+       "141,263"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "DEBT SERVICE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "52,370",
+       "95,000",
+       "95,000",
+       "95,000"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 1 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nDepartments*\nSPECIAL REVENUE FUNDS \nExpenses\nData\nCollapse All\t2025 Actuals\t2026 Adopted Budget\t2026 Amended Budget\t2027 Proposed Budget\nPUBLIC SERVICES\t$ 7,545,852\t$ 8,060,840\t$ 8,104,191\t$ 8,675,152\nPUBLIC WORKS - STREETS\t7,545,852\t8,060,840\t8,104,191\t8,675,152\n449 - STREET DEPARTMENT (ACT 51)\t2,741,721\t2,865,073\t2,895,886\t3,135,230\nSTREET DEPARTMENT (ACT 51)\t2,741,721\t2,865,073\t2,895,886\t3,135,230\n450 - ROUTINE AND PREVENTIVE MAINTENANCE\t1,992,452\t1,949,182\t1,961,720\t2,121,207\nGENERAL REPAIR AND MAINTENANCE\t737,169\t1,332,23"
+   },
+   "clicks": 20,
+   "export_csv": "embed-01-export.csv"
+  },
+  {
+   "k": 2,
+   "src": "\n\nhttps://kalamazoocity.opengov.com/transparency/#/192168/accountType=expenses&embed=graph&breakdown=2a3f3b47-ffec-4b05-9811-2fa687c6626c&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=desc&proration=true&saved_view=851529&selection=2899298F6D5DB36035932A212ED52244&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2027&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest\n\n",
+   "shown_as": "graph",
+   "as_shown": {
+    "cols": [
+     "Collapse All",
+     "2025 Actuals",
+     "2026 Adopted Budget",
+     "2026 Amended Budget",
+     "2027 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "PUBLIC SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 7,545,852",
+       "$ 8,060,840",
+       "$ 8,104,191",
+       "$ 8,675,152"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "PUBLIC WORKS - STREETS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "7,545,852",
+       "8,060,840",
+       "8,104,191",
+       "8,675,152"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "449 - STREET DEPARTMENT (ACT 51)",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2,741,721",
+       "2,865,073",
+       "2,895,886",
+       "3,135,230"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "STREET DEPARTMENT (ACT 51)",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2,741,721",
+       "2,865,073",
+       "2,895,886",
+       "3,135,230"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "450 - ROUTINE AND PREVENTIVE MAINTENANCE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,992,452",
+       "1,949,182",
+       "1,961,720",
+       "2,121,207"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "GENERAL REPAIR AND MAINTENANCE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "737,169",
+       "1,332,232",
+       "1,345,732",
+       "1,394,477"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(450-00.000) ROUTINE AND PREVENTIVE MAINTENANCE",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "26,719",
+       "1,390,904",
+       "1,485,554",
+       "1,343,593"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(450-00.100) REPAIRS - GENERAL",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "84,169",
+       "75,250",
+       "74,500",
+       "54,550"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(450-00.200) MAINTENANCE - GENERAL",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "626,281",
+       "-133,922",
+       "-214,322",
+       "-3,666"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "STREET SURFACE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "436,805",
+       "220,300",
+       "216,000",
+       "269,900"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(450-00.110) REPAIRS- PATCHING & SUNKEN CUTS",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "413,070",
+       "208,200",
+       "204,000",
+       "256,900"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(450-00.105) ASPHALT SURFACE REPLACEMENT",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "23,736",
+       "12,100",
+       "12,000",
+       "13,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "STORM AND DRAINS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "345,808",
+       "191,950",
+       "201,048",
+       "244,500"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(450-00.145) REPAIR STORM LEADS & MAINS",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "116,636",
+       "64,200",
+       "75,048",
+       "109,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(450-00.215) CLEANING DRAINAGE AND BACKSLOPES",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "84,728",
+       "86,500",
+       "85,500",
+       "95,900"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(450-00.135) REPAIR/REPLACE INLETS",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "140,412",
+       "33,650",
+       "33,000",
+       "34,600"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(450-00.140) REPAIR DRAINS & DRYWELLS",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "4,032",
+       "7,600",
+       "7,500",
+       "5,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "STREET SURFACE MAINTENANCE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "129,683",
+       "135,000",
+       "135,000",
+       "165,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(450-00.125) CRACK & JOINT SEALING",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "129,683",
+       "135,000",
+       "135,000",
+       "165,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "CURB GUTTERS AND RIGHT OF WAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "232,886",
+       "3,400",
+       "0",
+       "3,500"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(450-00.220) TREE/SHRUB REMOVAL",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "212,115",
+       "3,100",
+       "0",
+       "900"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(450-00.205) SHOULDER MAINTENANCE & EROSION CONTROL",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "19,438",
+       "200",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(450-00.210) CURB LAWN MAINT",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "904",
+       "100",
+       "0",
+       "2,600"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(450-00.130) CURB & GUTTER REPLACE",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "429",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "SIDEWALKS AND CONCRETE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "97,948",
+       "41,300",
+       "38,000",
+       "28,830"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(450-00.115) REPAIR/REPLACE SIDEWALKS",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "92,758",
+       "34,150",
+       "31,000",
+       "21,830"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(450-00.120) REPAIR/REPLACE CONCRETE SURFACES",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "5,190",
+       "7,150",
+       "7,000",
+       "7,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "BRIDGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "12,154",
+       "25,000",
+       "25,940",
+       "15,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "452 - TRAFFIC SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,706,523",
+       "1,658,698",
+       "1,658,798",
+       "1,863,720"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "SIGNALS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,234,761",
+       "1,139,929",
+       "1,138,229",
+       "1,259,441"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(452-00.412) SIGNAL- ROUTINE MAINTENANCE",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "636,053",
+       "542,500",
+       "542,500",
+       "582,500"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(452-00.410) SIGNALS - GENERAL",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "241,664",
+       "343,729",
+       "343,729",
+       "383,941"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(452-00.413) RCKC TRAFFIC SIGNAL MAINTENANCE",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "238,551",
+       "148,700",
+       "147,000",
+       "173,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(452-00.411) SIGNAL MODERNIZATION",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "118,493",
+       "105,000",
+       "105,000",
+       "120,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "SIGNS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "253,174",
+       "237,300",
+       "237,000",
+       "268,500"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(452-00.421) SIGN INSTALLATION",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "252,388",
+       "237,000",
+       "237,000",
+       "267,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(452-00.420) SIGNS - GENERAL",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "211",
+       "200",
+       "0",
+       "1,500"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(452-00.423) STREET NAME SIGN MAINTENANCE",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "575",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(452-00.422) TRAFFIC SIGN MAINTENANCE",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "0",
+       "100",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "PAINTING",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "161,577",
+       "145,500",
+       "145,500",
+       "168,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(452-00.401) PAINTING - LANE/CENTER LINE MARKING",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "81,963",
+       "60,000",
+       "60,000",
+       "75,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(452-00.402) PAINTING - CROSSWALK / STOP BAR MARKING",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "22,865",
+       "70,000",
+       "70,000",
+       "75,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(452-00.400) PAINTING - GENERAL",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "56,750",
+       "15,500",
+       "15,500",
+       "18,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "TRAFFIC SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "55,863",
+       "134,619",
+       "136,769",
+       "166,479"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(452-00.000) TRAFFIC SERVICES",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "55,863",
+       "134,619",
+       "136,769",
+       "166,479"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "BARRICADING",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,147",
+       "1,350",
+       "1,300",
+       "1,300"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "451 - WINTER MAINTENANCE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,063,121",
+       "1,555,787",
+       "1,555,787",
+       "1,522,995"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "CURB GUTTERS AND RIGHT OF WAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "13,173",
+       "1,085,962",
+       "1,102,262",
+       "1,030,520"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(451-00.000) WINTER MAINTENANCE",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "13,173",
+       "1,085,962",
+       "1,102,262",
+       "1,030,520"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "WINTER MAINTENANCE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,049,948",
+       "469,825",
+       "453,525",
+       "492,475"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "453 - STATE TRUNKLINE MAINTENANCE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "21,585",
+       "20,100",
+       "20,000",
+       "20,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "TRUNKLINE - M-43",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "13,843",
+       "12,550",
+       "12,500",
+       "12,500"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(453-04.315) ICE CONTROL",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "13,843",
+       "12,550",
+       "12,500",
+       "12,500"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "TRUNKLINE - BUSINESS LOOP 94",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "7,742",
+       "7,550",
+       "7,500",
+       "7,500"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "460 - BILLABLE STREETS PROJECTS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "20,450",
+       "12,000",
+       "12,000",
+       "12,000"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "GENERAL GOVERNMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "6,869,339",
+       "7,308,540",
+       "7,308,540",
+       "7,782,623"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "TRANSFERS OUT AND OTHER FINANCING USES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "6,816,969",
+       "7,213,540",
+       "7,213,540",
+       "7,687,623"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "972 - TRANSFERS OUT - CAPITAL DEBT FUNDING",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "5,287,136",
+       "5,672,175",
+       "5,672,175",
+       "6,146,360"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "TRANSFERS OUT - CAPITAL DEBT FUNDING",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "5,287,136",
+       "5,672,175",
+       "5,672,175",
+       "6,146,360"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "970 - TRANSFERS OUT - OPERATING",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,388,568",
+       "1,400,000",
+       "1,400,000",
+       "1,400,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "TRANSFERS OUT - OPERATING",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,388,568",
+       "1,400,000",
+       "1,400,000",
+       "1,400,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "975 - TRANSFERS OUT- OPEB DEBT FUNDING",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "141,265",
+       "141,365",
+       "141,365",
+       "141,263"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "DEBT SERVICE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "52,370",
+       "95,000",
+       "95,000",
+       "95,000"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 1 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nDepartments*\nSPECIAL REVENUE FUNDS \nExpenses\nData\nCollapse All\t2025 Actuals\t2026 Adopted Budget\t2026 Amended Budget\t2027 Proposed Budget\nPUBLIC SERVICES\t$ 7,545,852\t$ 8,060,840\t$ 8,104,191\t$ 8,675,152\nPUBLIC WORKS - STREETS\t7,545,852\t8,060,840\t8,104,191\t8,675,152\n449 - STREET DEPARTMENT (ACT 51)\t2,741,721\t2,865,073\t2,895,886\t3,135,230\nSTREET DEPARTMENT (ACT 51)\t2,741,721\t2,865,073\t2,895,886\t3,135,230\n450 - ROUTINE AND PREVENTIVE MAINTENANCE\t1,992,452\t1,949,182\t1,961,720\t2,121,207\nGENERAL REPAIR AND MAINTENANCE\t737,169\t1,332,23"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2025 Actuals",
+     "2026 Adopted Budget",
+     "2026 Amended Budget",
+     "2027 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "PUBLIC SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 7,545,852",
+       "$ 8,060,840",
+       "$ 8,104,191",
+       "$ 8,675,152"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "PUBLIC WORKS - STREETS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "7,545,852",
+       "8,060,840",
+       "8,104,191",
+       "8,675,152"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "449 - STREET DEPARTMENT (ACT 51)",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2,741,721",
+       "2,865,073",
+       "2,895,886",
+       "3,135,230"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "STREET DEPARTMENT (ACT 51)",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2,741,721",
+       "2,865,073",
+       "2,895,886",
+       "3,135,230"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "450 - ROUTINE AND PREVENTIVE MAINTENANCE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,992,452",
+       "1,949,182",
+       "1,961,720",
+       "2,121,207"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "GENERAL REPAIR AND MAINTENANCE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "737,169",
+       "1,332,232",
+       "1,345,732",
+       "1,394,477"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(450-00.000) ROUTINE AND PREVENTIVE MAINTENANCE",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "26,719",
+       "1,390,904",
+       "1,485,554",
+       "1,343,593"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(450-00.100) REPAIRS - GENERAL",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "84,169",
+       "75,250",
+       "74,500",
+       "54,550"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(450-00.200) MAINTENANCE - GENERAL",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "626,281",
+       "-133,922",
+       "-214,322",
+       "-3,666"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "STREET SURFACE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "436,805",
+       "220,300",
+       "216,000",
+       "269,900"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(450-00.110) REPAIRS- PATCHING & SUNKEN CUTS",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "413,070",
+       "208,200",
+       "204,000",
+       "256,900"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(450-00.105) ASPHALT SURFACE REPLACEMENT",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "23,736",
+       "12,100",
+       "12,000",
+       "13,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "STORM AND DRAINS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "345,808",
+       "191,950",
+       "201,048",
+       "244,500"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(450-00.145) REPAIR STORM LEADS & MAINS",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "116,636",
+       "64,200",
+       "75,048",
+       "109,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(450-00.215) CLEANING DRAINAGE AND BACKSLOPES",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "84,728",
+       "86,500",
+       "85,500",
+       "95,900"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(450-00.135) REPAIR/REPLACE INLETS",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "140,412",
+       "33,650",
+       "33,000",
+       "34,600"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(450-00.140) REPAIR DRAINS & DRYWELLS",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "4,032",
+       "7,600",
+       "7,500",
+       "5,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "STREET SURFACE MAINTENANCE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "129,683",
+       "135,000",
+       "135,000",
+       "165,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(450-00.125) CRACK & JOINT SEALING",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "129,683",
+       "135,000",
+       "135,000",
+       "165,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "CURB GUTTERS AND RIGHT OF WAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "232,886",
+       "3,400",
+       "0",
+       "3,500"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(450-00.220) TREE/SHRUB REMOVAL",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "212,115",
+       "3,100",
+       "0",
+       "900"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(450-00.205) SHOULDER MAINTENANCE & EROSION CONTROL",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "19,438",
+       "200",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(450-00.210) CURB LAWN MAINT",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "904",
+       "100",
+       "0",
+       "2,600"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(450-00.130) CURB & GUTTER REPLACE",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "429",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "SIDEWALKS AND CONCRETE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "97,948",
+       "41,300",
+       "38,000",
+       "28,830"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(450-00.115) REPAIR/REPLACE SIDEWALKS",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "92,758",
+       "34,150",
+       "31,000",
+       "21,830"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(450-00.120) REPAIR/REPLACE CONCRETE SURFACES",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "5,190",
+       "7,150",
+       "7,000",
+       "7,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "BRIDGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "12,154",
+       "25,000",
+       "25,940",
+       "15,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "452 - TRAFFIC SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,706,523",
+       "1,658,698",
+       "1,658,798",
+       "1,863,720"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "SIGNALS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,234,761",
+       "1,139,929",
+       "1,138,229",
+       "1,259,441"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(452-00.412) SIGNAL- ROUTINE MAINTENANCE",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "636,053",
+       "542,500",
+       "542,500",
+       "582,500"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(452-00.410) SIGNALS - GENERAL",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "241,664",
+       "343,729",
+       "343,729",
+       "383,941"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(452-00.413) RCKC TRAFFIC SIGNAL MAINTENANCE",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "238,551",
+       "148,700",
+       "147,000",
+       "173,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(452-00.411) SIGNAL MODERNIZATION",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "118,493",
+       "105,000",
+       "105,000",
+       "120,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "SIGNS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "253,174",
+       "237,300",
+       "237,000",
+       "268,500"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(452-00.421) SIGN INSTALLATION",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "252,388",
+       "237,000",
+       "237,000",
+       "267,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(452-00.420) SIGNS - GENERAL",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "211",
+       "200",
+       "0",
+       "1,500"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(452-00.423) STREET NAME SIGN MAINTENANCE",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "575",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(452-00.422) TRAFFIC SIGN MAINTENANCE",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "0",
+       "100",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "PAINTING",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "161,577",
+       "145,500",
+       "145,500",
+       "168,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(452-00.401) PAINTING - LANE/CENTER LINE MARKING",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "81,963",
+       "60,000",
+       "60,000",
+       "75,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(452-00.402) PAINTING - CROSSWALK / STOP BAR MARKING",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "22,865",
+       "70,000",
+       "70,000",
+       "75,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(452-00.400) PAINTING - GENERAL",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "56,750",
+       "15,500",
+       "15,500",
+       "18,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "TRAFFIC SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "55,863",
+       "134,619",
+       "136,769",
+       "166,479"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(452-00.000) TRAFFIC SERVICES",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "55,863",
+       "134,619",
+       "136,769",
+       "166,479"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "BARRICADING",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,147",
+       "1,350",
+       "1,300",
+       "1,300"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "451 - WINTER MAINTENANCE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,063,121",
+       "1,555,787",
+       "1,555,787",
+       "1,522,995"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "CURB GUTTERS AND RIGHT OF WAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "13,173",
+       "1,085,962",
+       "1,102,262",
+       "1,030,520"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(451-00.000) WINTER MAINTENANCE",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "13,173",
+       "1,085,962",
+       "1,102,262",
+       "1,030,520"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "WINTER MAINTENANCE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,049,948",
+       "469,825",
+       "453,525",
+       "492,475"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "453 - STATE TRUNKLINE MAINTENANCE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "21,585",
+       "20,100",
+       "20,000",
+       "20,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "TRUNKLINE - M-43",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "13,843",
+       "12,550",
+       "12,500",
+       "12,500"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(453-04.315) ICE CONTROL",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "13,843",
+       "12,550",
+       "12,500",
+       "12,500"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "TRUNKLINE - BUSINESS LOOP 94",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "7,742",
+       "7,550",
+       "7,500",
+       "7,500"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "460 - BILLABLE STREETS PROJECTS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "20,450",
+       "12,000",
+       "12,000",
+       "12,000"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "GENERAL GOVERNMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "6,869,339",
+       "7,308,540",
+       "7,308,540",
+       "7,782,623"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "TRANSFERS OUT AND OTHER FINANCING USES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "6,816,969",
+       "7,213,540",
+       "7,213,540",
+       "7,687,623"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "972 - TRANSFERS OUT - CAPITAL DEBT FUNDING",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "5,287,136",
+       "5,672,175",
+       "5,672,175",
+       "6,146,360"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "TRANSFERS OUT - CAPITAL DEBT FUNDING",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "5,287,136",
+       "5,672,175",
+       "5,672,175",
+       "6,146,360"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "970 - TRANSFERS OUT - OPERATING",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,388,568",
+       "1,400,000",
+       "1,400,000",
+       "1,400,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "TRANSFERS OUT - OPERATING",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,388,568",
+       "1,400,000",
+       "1,400,000",
+       "1,400,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "975 - TRANSFERS OUT- OPEB DEBT FUNDING",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "141,265",
+       "141,365",
+       "141,365",
+       "141,263"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "DEBT SERVICE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "52,370",
+       "95,000",
+       "95,000",
+       "95,000"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 1 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nDepartments*\nSPECIAL REVENUE FUNDS \nExpenses\nData\nCollapse All\t2025 Actuals\t2026 Adopted Budget\t2026 Amended Budget\t2027 Proposed Budget\nPUBLIC SERVICES\t$ 7,545,852\t$ 8,060,840\t$ 8,104,191\t$ 8,675,152\nPUBLIC WORKS - STREETS\t7,545,852\t8,060,840\t8,104,191\t8,675,152\n449 - STREET DEPARTMENT (ACT 51)\t2,741,721\t2,865,073\t2,895,886\t3,135,230\nSTREET DEPARTMENT (ACT 51)\t2,741,721\t2,865,073\t2,895,886\t3,135,230\n450 - ROUTINE AND PREVENTIVE MAINTENANCE\t1,992,452\t1,949,182\t1,961,720\t2,121,207\nGENERAL REPAIR AND MAINTENANCE\t737,169\t1,332,23"
+   },
+   "clicks": 0,
+   "export_csv": "embed-02-export.csv"
+  },
+  {
+   "k": 3,
+   "src": "\n\nhttps://kalamazoocity.opengov.com/transparency/#/192168/accountType=expenses&embed=graph&breakdown=2a3f3b47-ffec-4b05-9811-2fa687c6626c&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=desc&proration=true&saved_view=851446&selection=C8AC1915BDB6292BBD21B5D87E3A67EC&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2027&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest\n\n",
+   "shown_as": "graph",
+   "as_shown": {
+    "cols": [
+     "Collapse All",
+     "2025 Actuals",
+     "2026 Adopted Budget",
+     "2026 Amended Budget",
+     "2027 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "PUBLIC SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 4,340,263",
+       "$ 4,662,376",
+       "$ 4,736,566",
+       "$ 5,050,614"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "PUBLIC WORKS - SOLID WASTE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3,731,162",
+       "4,191,976",
+       "4,236,481",
+       "4,431,714"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "528 - RUBBISH COLLECTION/DISPOSAL",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "2,231,634",
+       "2,351,584",
+       "2,352,789",
+       "2,609,184"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "529 - NATURAL WASTE COLLECTION/DISPOSAL",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "1,017,854",
+       "1,139,735",
+       "1,143,035",
+       "1,199,594"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "530 - PROPERTY TRASH VIOLATIONS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "481,673",
+       "700,657",
+       "740,657",
+       "622,936"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "PUBLIC WORKS",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "325,853",
+       "218,300",
+       "215,000",
+       "365,900"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "PUBLIC WORKS - STREETS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "283,248",
+       "252,100",
+       "285,085",
+       "253,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "522 - STREET CLEANING",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "283,248",
+       "252,100",
+       "285,085",
+       "253,000"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "GENERAL GOVERNMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "81,584",
+       "81,641",
+       "81,641",
+       "81,582"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "TRANSFERS OUT AND OTHER FINANCING USES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "81,584",
+       "81,641",
+       "81,641",
+       "81,582"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "975 - TRANSFERS OUT- OPEB DEBT FUNDING",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "81,584",
+       "81,641",
+       "81,641",
+       "81,582"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 1 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nDepartments\nRUBBISH COLLECTION FUND\nExpenses\nData\nCollapse All\t2025 Actuals\t2026 Adopted Budget\t2026 Amended Budget\t2027 Proposed Budget\nPUBLIC SERVICES\t$ 4,340,263\t$ 4,662,376\t$ 4,736,566\t$ 5,050,614\nPUBLIC WORKS - SOLID WASTE\t3,731,162\t4,191,976\t4,236,481\t4,431,714\n528 - RUBBISH COLLECTION/DISPOSAL\t2,231,634\t2,351,584\t2,352,789\t2,609,184\n529 - NATURAL WASTE COLLECTION/DISPOSAL\t1,017,854\t1,139,735\t1,143,035\t1,199,594\n530 - PROPERTY TRASH VIOLATIONS\t481,673\t700,657\t740,657\t622,936\nPUBLIC WORKS\t325,853\t218,300\t215,000\t365,900\nP"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2025 Actuals",
+     "2026 Adopted Budget",
+     "2026 Amended Budget",
+     "2027 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "PUBLIC SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 537,468",
+       "$ 670,632",
+       "$ 670,632",
+       "$ 811,516"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "PUBLIC WORKS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "537,468",
+       "670,632",
+       "670,632",
+       "811,516"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "567 - CEMETERY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "537,468",
+       "670,632",
+       "670,632",
+       "811,516"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "CEMETERY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "314,262",
+       "520,632",
+       "539,632",
+       "684,166"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(567-00.000) CEMETERY",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "314,262",
+       "520,632",
+       "539,632",
+       "684,166"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "CEMETERY MAINTENANCE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "223,206",
+       "150,000",
+       "131,000",
+       "127,350"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 1 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nDepartments*\nCEMETERY FUND\nExpenses\nData\nCollapse All\t2025 Actuals\t2026 Adopted Budget\t2026 Amended Budget\t2027 Proposed Budget\nPUBLIC SERVICES\t$ 537,468\t$ 670,632\t$ 670,632\t$ 811,516\nPUBLIC WORKS\t537,468\t670,632\t670,632\t811,516\n567 - CEMETERY\t537,468\t670,632\t670,632\t811,516\nCEMETERY\t314,262\t520,632\t539,632\t684,166\n\n(567-00.000) CEMETERY\n\t314,262\t520,632\t539,632\t684,166\nCEMETERY MAINTENANCE\t223,206\t150,000\t131,000\t127,350\nTotal\t$ 537,468\t$ 670,632\t$ 670,632\t$ 811,516\n2027 Proposed Budget"
+   },
+   "clicks": 2,
+   "export_csv": "embed-03-export.csv"
+  }
+ ]
+}
