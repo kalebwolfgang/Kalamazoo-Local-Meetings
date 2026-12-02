@@ -1,0 +1,17 @@
+{
+"A:1415 N Harrison St": {
+"lat": 42.306386869134,
+"lon": -85.574277730186,
+"src": "census",
+"match": "1415 HARRISON ST, KALAMAZOO, MI, 49007"
+},
+"A:1900 E Michigan Ave": {
+"lat": 42.29207218059,
+"lon": -85.556520198112,
+"src": "census",
+"match": "1900 E MICHIGAN AVE, KALAMAZOO, MI, 49048"
+},
+"A:5380 International Dr, Kalamazoo, MI 49009": null,
+"A:5295 Voyager Ln, Kalamazoo, MI 49009": null,
+"P:Born Court": null
+}
