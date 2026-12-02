@@ -1,0 +1,2 @@
+# keys.sh DIR : key lines from a cleaned transcript in DIR/out (calls to order, roll call, motions, votes, agenda moves, comments, adjournment)
+grep -n -i "call.*to order\|roll call\|present\|excused\|absent\|motion\|second\|in favor\|opposed\|abstain\|next item\|item [0-9a-z]\b\|agenda\|minutes\|citizen\|public comment\|voicemail\|my name is\|this is \(director\|chair\|vice\)\|adjourn\|quorum" $1/out/transcript.txt | cut -c1-140

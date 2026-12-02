@@ -18,7 +18,7 @@ Minutes approved: 2022-09-07 (item 4 at the September 7, 2022 Special Meeting, p
 
 Files in this folder:
   transcript.txt  cleaned YouTube automatic captions; 646 blocks, each sentence timestamped (649 timestamps)
-  agenda.txt      full agenda text
+  agenda.txt      a note that no agenda was found
   minutes.txt     full minutes text (from the PDF's text layer on the city website, checked against the page images)
   public-comment.csv  one row per public comment speaker (0 rows)
   public-comment-topics.csv  one row per topic each speaker mentioned (0 rows), with time and exact quote
