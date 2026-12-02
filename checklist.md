@@ -212,9 +212,9 @@ Goal: every City of Kalamazoo Civil Rights Board meeting since the board started
 
 ### Summary
 
-- Done: 32
+- Done: 33
 - Done, waiting on minutes: 2
-- Not started: 12
+- Not started: 11
 - Cancelled: 4
 
 ### Still needed
@@ -232,7 +232,6 @@ Goal: every City of Kalamazoo Civil Rights Board meeting since the board started
 - 2021-10-06 Regular Meeting: not started (Agenda and DRAFT minutes from the city website.)
 - 2022-01-05 Regular Meeting: add minutes once the city posts them
 - 2022-02-04 Regular Meeting: add minutes once the city posts them
-- 2022-12-07 Regular Meeting: not started (Agenda and DRAFT minutes from the city website. The CivicClerk event has no files.)
 
 ### Every meeting
 
@@ -258,7 +257,7 @@ Goal: every City of Kalamazoo Civil Rights Board meeting since the board started
 | 2022-08-03 | Regular Meeting | Done | yes | yes | none posted | yes | yes | yes | The board's first case hearing (a Chapter 18A complaint by Director Corwin against Berkshire Hathaway): stronger remedies recommended to the City Manager (4-0, Director Corwin not voting). No public comment. Director Brown excused. Minutes from the city website, posted only as a DRAFT though approved; no agenda found. See info.txt and audit.csv for staff record issues. |
 | 2022-09-07 | Special Meeting | Done | yes | yes | none posted | yes | yes | yes | Second case hearing (Director Corwin's complaint against Candlewyck Apartments): stronger remedies recommended (4-0, Director Corwin not voting). Lyonel LaGrone II recommended to the City Commission. New DEI Director Tanya Hewitt-Smith introduced. 1 phone comment. Director Brown absent. Minutes posted only as a DRAFT though approved. See info.txt and audit.csv for staff record issues. |
 | 2022-10-05 | Regular Meeting | Done | yes | yes | none posted | yes | yes | yes | Director LaGrone's first meeting; board reviewed draft source of income amendments to Chapter 18. 2 public comment speakers. Directors Brown and Beach absent (5 of 7 present). Minutes from the city website. See info.txt and audit.csv for staff record issues. |
-| 2022-12-07 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | Agenda and DRAFT minutes from the city website. The CivicClerk event has no files. |
+| 2022-12-07 | Regular Meeting | Done | yes | yes | none posted | yes | yes | yes | Board set 2023 priorities and reviewed the City Attorney's Chapter 18 revisions and the previous ordinance. 1 public comment speaker. Director Lukeman excused; Director Calderon absent at the roll call on video. Minutes from the city website, posted only as a DRAFT though approved. See info.txt and audit.csv for staff record issues. |
 | 2023-02-01 | Regular Meeting | Done | yes | yes | yes | yes | yes | yes | 1 public comment speaker. Chair Harrington appointed Directors LaGrone and Lukeman to the Ordinance Review Subcommittee; board training set for June 5, 2023. Directors Lukeman and Brown excused (5 of 7 present). See info.txt and audit.csv for staff record issues. |
 | 2023-04-24 | Regular Meeting | Done | yes | yes | yes | yes | yes | yes | 2 public comment speakers. Chair Harrington resigned as Chair and Director LaGrone was elected Chair; two applicants recommended to the City Commission. Directors Corwin and Calderon excused (5 of 7 present). The agenda is dated April 5, 2023. A second, empty video (cks4bZtoUBY) has the same title. See info.txt and audit.csv for staff record issues. |
 | 2023-06-07 | Regular Meeting | Done | yes | yes | none posted | none posted | yes | yes | No minutes posted (approved 2023-08-02 per those minutes). 1 public comment speaker. Director Corwin elected Chair (4-0 roll call); meetings moved to the first Wednesday of every other month at 5:00 p.m. Director Brown absent (4 of 5 present). Names and votes from the video. See info.txt and audit.csv for staff record issues. |
