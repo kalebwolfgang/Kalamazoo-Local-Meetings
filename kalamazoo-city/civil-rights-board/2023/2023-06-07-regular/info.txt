@@ -1,0 +1,35 @@
+Government: City of Kalamazoo
+Board: Civil Rights Board
+Meeting: Regular Meeting
+Date: 2023-06-07
+Scheduled start: 7:00 PM
+Called to order: 7:02 PM (on video; no minutes were posted)
+Adjourned: 7:45 PM (on video; no minutes were posted)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=bF7OxOMgO3o
+Note: the meeting starts about 3 minutes and 40 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/868/files/agenda/2028
+Agenda packet: none posted
+Minutes: none posted on CivicClerk (checked 2026-12-01). The August 2, 2023 minutes say the board approved them, with a correction, on 2023-08-02.
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 296 blocks, each sentence timestamped (299 timestamps)
+  agenda.txt      full agenda text
+  public-comment.csv  one row per public comment speaker (1 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (2 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (13 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per board member (5 rows): present, absent, arrived late or left early
+  votes.csv           one row per board member per vote (25 rows), worked out from the counts and names in agenda-items.csv
+  commissioner-comments.csv one row per topic in board member comments (4 rows), with time and exact quote
+
+Notes:
+  Staff record issue: no minutes for this meeting are posted on CivicClerk (event 868 has only the agenda, checked 2026-12-01), though the August 2, 2023 minutes say the board approved the June 7, 2023 minutes "with the correction of changing members present from Jacob Beach to Dustin Corwin". Who made it: the record does not name who prepared these minutes (Lal Tluangi was Recording Secretary at the meetings before and after). Who approved it: the board, on 2023-08-02 (per those minutes); the approved minutes were never posted.
+  What this record holds: the agenda (posted 2023-06-05) and the video with captions. No minutes were posted, so the call to order and adjournment times, roll call, votes and speaker names are from the video and are not confirmed by minutes.
+  Director Brown was called absent in the roll call (0:04:05). Four of five members were present (Directors Calderon, Lukeman, Corwin and Phason); Directors Harrington, LaGrone and Beach were no longer called in the roll call, and Commissioner Hoffman refers to "former chair" LaGrone (0:19:24). Commissioner Hoffman (ex officio) was present.
+  The board had no Chair at the start of the meeting. Director Corwin was elected Chair (item F1) by a 4-0 roll call vote before the minutes were approved, then chaired the rest of the meeting.
+  Vote counts are from the video: roll call votes for items F1, C1 and F5 (each 4-0, Director Brown absent), and voice votes for the agenda and adjournment.
+  The public commenter says "my name is Charlotte I am the executive director of Isaac" on video; the name is recorded as Charlae Davis, the spelling the April 24 and August 2, 2023 minutes give for ISAAC's Executive Director (not confirmed).
+  Board member comments in commissioner-comments.csv are only the turns the captions name (Directors Calderon and Phason, and Chair Corwin). Three other turns are not named and are left out.
+  Captions for this meeting have almost no punctuation, so transcript.txt has one timestamp per caption line.
