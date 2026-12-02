@@ -1,0 +1,5331 @@
+{
+ "operationalLayers": [
+  {
+   "id": "19e9303b2d6-layer-18",
+   "showLegend": false,
+   "title": "City Aerial Imagery",
+   "url": "https://gis.kalamazoocity.org/hosting/rest/services/Aerial_Imagery/City_Aerial_Imagery/MapServer",
+   "visibility": false,
+   "itemId": "3e125a2481e1448fa5625a1a8e44b9b8",
+   "layerType": "ArcGISMapServiceLayer"
+  },
+  {
+   "id": "Flood_Imagery_2877",
+   "opacity": 1,
+   "title": "Flood Imagery",
+   "url": "https://gis.kalamazoocity.org/hosting/rest/services/Aerial_Imagery/Flood_Imagery/MapServer",
+   "visibility": false,
+   "itemId": "137a595ee9e44701b3c6253e405dfdfd",
+   "layerType": "ArcGISMapServiceLayer"
+  },
+  {
+   "id": "Flood_Plain_1555",
+   "opacity": 1,
+   "title": "Flood Plain",
+   "url": "https://gis.kalamazoocity.org/hosting/rest/services/General_Items/Flood_Plain/MapServer",
+   "visibility": false,
+   "itemId": "06c47a8bbeb346cdaacf25817c6f8765",
+   "layerType": "ArcGISMapServiceLayer",
+   "visibleLayers": [
+    1
+   ]
+  },
+  {
+   "id": "Land_Use_7754",
+   "opacity": 1,
+   "title": "Planning & Zoning",
+   "url": "https://gis.kalamazoocity.org/hosting/rest/services/Webmap_Templates/Land_Use/MapServer",
+   "visibility": false,
+   "itemId": "60eacdca10f44490acd67c3a084aff6f",
+   "layerType": "ArcGISMapServiceLayer"
+  },
+  {
+   "id": "Historic_Dimensions_7806",
+   "showLegend": true,
+   "opacity": 1,
+   "title": "Historic Property Dimensions",
+   "url": "https://gis.kalamazoocity.org/hosting/rest/services/General_Items/Historic_Dimensions/MapServer",
+   "visibility": false,
+   "itemId": "75cffb51afe24cfd99102a937150d313",
+   "layerType": "ArcGISMapServiceLayer"
+  },
+  {
+   "id": "Historic_32",
+   "opacity": 1,
+   "title": "Historic Districts and Places",
+   "url": "https://gis.kalamazoocity.org/hosting/rest/services/Planning/Historic/MapServer",
+   "visibility": false,
+   "itemId": "c910af083d08417db6c67cc42665346d",
+   "layerType": "ArcGISMapServiceLayer",
+   "layers": [
+    {
+     "id": 0,
+     "popupInfo": {
+      "popupElements": [
+       {
+        "type": "fields"
+       }
+      ],
+      "fieldInfos": [
+       {
+        "fieldName": "OBJECTID",
+        "format": {
+         "digitSeparator": false,
+         "places": 0
+        },
+        "isEditable": false,
+        "label": "OBJECTID",
+        "visible": false
+       },
+       {
+        "fieldName": "ID",
+        "format": {
+         "digitSeparator": false,
+         "places": 0
+        },
+        "isEditable": true,
+        "label": "ID",
+        "visible": false
+       },
+       {
+        "fieldName": "NAME",
+        "isEditable": true,
+        "label": "Name",
+        "visible": false
+       },
+       {
+        "fieldName": "ADDRESS",
+        "isEditable": true,
+        "label": "Address",
+        "visible": false
+       },
+       {
+        "fieldName": "EST_YEAR",
+        "isEditable": true,
+        "label": "Year Established",
+        "visible": false
+       },
+       {
+        "fieldName": "created_user",
+        "isEditable": true,
+        "label": "created_user",
+        "visible": false
+       },
+       {
+        "fieldName": "created_date",
+        "format": {
+         "dateFormat": "shortDateShortTime",
+         "digitSeparator": false
+        },
+        "isEditable": true,
+        "label": "created_date",
+        "visible": false
+       },
+       {
+        "fieldName": "last_edited_user",
+        "isEditable": true,
+        "label": "last_edited_user",
+        "visible": false
+       },
+       {
+        "fieldName": "last_edited_date",
+        "format": {
+         "dateFormat": "shortDateShortTime",
+         "digitSeparator": false
+        },
+        "isEditable": true,
+        "label": "last_edited_date",
+        "visible": false
+       },
+       {
+        "fieldName": "Shape",
+        "isEditable": false,
+        "label": "SHAPE",
+        "visible": false
+       }
+      ],
+      "title": "{NAME}"
+     },
+     "name": "Historic Places - Nat. Reg."
+    },
+    {
+     "id": 1,
+     "popupInfo": {
+      "popupElements": [
+       {
+        "type": "fields"
+       }
+      ],
+      "fieldInfos": [
+       {
+        "fieldName": "OBJECTID",
+        "format": {
+         "digitSeparator": false,
+         "places": 0
+        },
+        "isEditable": false,
+        "label": "OBJECTID",
+        "visible": false
+       },
+       {
+        "fieldName": "ID",
+        "format": {
+         "digitSeparator": false,
+         "places": 0
+        },
+        "isEditable": true,
+        "label": "ID",
+        "visible": false
+       },
+       {
+        "fieldName": "NAME",
+        "isEditable": true,
+        "label": "Name",
+        "visible": false
+       },
+       {
+        "fieldName": "EST_YEAR",
+        "isEditable": true,
+        "label": "Year Established",
+        "visible": false
+       },
+       {
+        "fieldName": "ADD_YEAR",
+        "isEditable": true,
+        "label": "Year Add.",
+        "visible": false
+       },
+       {
+        "fieldName": "created_user",
+        "isEditable": true,
+        "label": "created_user",
+        "visible": false
+       },
+       {
+        "fieldName": "created_date",
+        "format": {
+         "dateFormat": "shortDateShortTime",
+         "digitSeparator": false
+        },
+        "isEditable": true,
+        "label": "created_date",
+        "visible": false
+       },
+       {
+        "fieldName": "last_edited_user",
+        "isEditable": true,
+        "label": "last_edited_user",
+        "visible": false
+       },
+       {
+        "fieldName": "last_edited_date",
+        "format": {
+         "dateFormat": "shortDateShortTime",
+         "digitSeparator": false
+        },
+        "isEditable": true,
+        "label": "last_edited_date",
+        "visible": false
+       },
+       {
+        "fieldName": "Shape.STArea()",
+        "format": {
+         "digitSeparator": false,
+         "places": 6
+        },
+        "isEditable": false,
+        "label": "Shape.STArea()",
+        "visible": false
+       },
+       {
+        "fieldName": "Shape.STLength()",
+        "format": {
+         "digitSeparator": false,
+         "places": 6
+        },
+        "isEditable": false,
+        "label": "Shape.STLength()",
+        "visible": false
+       },
+       {
+        "fieldName": "Shape",
+        "isEditable": false,
+        "label": "SHAPE",
+        "visible": false
+       }
+      ],
+      "title": "{NAME}"
+     },
+     "name": "Historic District - Nat. Reg."
+    },
+    {
+     "id": 2,
+     "popupInfo": {
+      "popupElements": [
+       {
+        "type": "fields"
+       }
+      ],
+      "fieldInfos": [
+       {
+        "fieldName": "OBJECTID",
+        "format": {
+         "digitSeparator": false,
+         "places": 0
+        },
+        "isEditable": false,
+        "label": "OBJECTID",
+        "visible": false
+       },
+       {
+        "fieldName": "ID",
+        "format": {
+         "digitSeparator": false,
+         "places": 0
+        },
+        "isEditable": true,
+        "label": "ID",
+        "visible": false
+       },
+       {
+        "fieldName": "NAME",
+        "isEditable": true,
+        "label": "Name",
+        "visible": false
+       },
+       {
+        "fieldName": "EST_YEAR",
+        "isEditable": true,
+        "label": "Year Established",
+        "visible": false
+       },
+       {
+        "fieldName": "created_user",
+        "isEditable": true,
+        "label": "created_user",
+        "visible": false
+       },
+       {
+        "fieldName": "created_date",
+        "format": {
+         "dateFormat": "shortDateShortTime",
+         "digitSeparator": false
+        },
+        "isEditable": true,
+        "label": "created_date",
+        "visible": false
+       },
+       {
+        "fieldName": "last_edited_user",
+        "isEditable": true,
+        "label": "last_edited_user",
+        "visible": false
+       },
+       {
+        "fieldName": "last_edited_date",
+        "format": {
+         "dateFormat": "shortDateShortTime",
+         "digitSeparator": false
+        },
+        "isEditable": true,
+        "label": "last_edited_date",
+        "visible": false
+       },
+       {
+        "fieldName": "Shape.STArea()",
+        "format": {
+         "digitSeparator": false,
+         "places": 6
+        },
+        "isEditable": false,
+        "label": "Shape.STArea()",
+        "visible": false
+       },
+       {
+        "fieldName": "Shape.STLength()",
+        "format": {
+         "digitSeparator": false,
+         "places": 6
+        },
+        "isEditable": false,
+        "label": "Shape.STLength()",
+        "visible": false
+       },
+       {
+        "fieldName": "Shape",
+        "isEditable": false,
+        "label": "SHAPE",
+        "visible": false
+       }
+      ],
+      "title": "{NAME}"
+     },
+     "name": "Local Historical District"
+    }
+   ]
+  },
+  {
+   "id": "17ebfd48e24-layer-14",
+   "opacity": 1,
+   "title": "Curbside Pickup Programs",
+   "url": "https://gis.kalamazoocity.org/hosting/rest/services/General_Items/Curbside_Pickup_Programs/MapServer",
+   "visibility": false,
+   "itemId": "0654afd103f649c794b5aa4df411dd19",
+   "layerType": "ArcGISMapServiceLayer"
+  },
+  {
+   "id": "Capture_Zones_2757",
+   "opacity": 1,
+   "title": "Wellhead Capture Zones",
+   "url": "https://gis.kalamazoocity.org/hosting/rest/services/Public_Services/Capture_Zones/MapServer",
+   "visibility": false,
+   "itemId": "bd576b73b15c410bae2669d3e615e258",
+   "layerType": "ArcGISMapServiceLayer",
+   "layers": [
+    {
+     "id": 0,
+     "name": "Wellhead Permit Isolation Area"
+    },
+    {
+     "id": 1,
+     "name": "Capture Zones - 1 Year"
+    },
+    {
+     "id": 2,
+     "name": "Capture Zones - 5 Year"
+    },
+    {
+     "id": 3,
+     "name": "Capture Zones - 10 Year"
+    }
+   ]
+  },
+  {
+   "id": "17ebfd8e5e1-layer-15",
+   "opacity": 1,
+   "title": "Water Features",
+   "url": "https://gis.kalamazoocity.org/hosting/rest/services/General_Items/Water_Features/MapServer",
+   "visibility": false,
+   "itemId": "93cfd18f999145f99c62c27a40b6949b",
+   "layerType": "ArcGISMapServiceLayer"
+  },
+  {
+   "id": "General_Information_1801",
+   "opacity": 1,
+   "title": "General Information",
+   "url": "https://gis.kalamazoocity.org/hosting/rest/services/Webmap_Templates/General_Information/MapServer",
+   "visibility": true,
+   "itemId": "46e4b615e6644f08b2c71f95dc98169e",
+   "layerType": "ArcGISMapServiceLayer",
+   "layers": [
+    {
+     "id": 0,
+     "layerDefinition": {
+      "drawingInfo": {
+       "showLabels": true,
+       "transparency": 0
+      },
+      "source": {
+       "type": "mapLayer",
+       "mapLayerId": 0
+      }
+     },
+     "showLegend": true,
+     "minScale": 0,
+     "maxScale": 0,
+     "parentLayerId": -1,
+     "disablePopup": false,
+     "subLayerIds": [
+      1,
+      2
+     ],
+     "name": "Building Outlines",
+     "defaultVisibility": false
+    },
+    {
+     "id": 1,
+     "layerDefinition": {
+      "drawingInfo": {
+       "labelingInfo": [
+        {
+         "name": "Class 1",
+         "allowOverrun": true,
+         "deconflictionStrategy": "dynamic",
+         "labelExpressionInfo": {
+          "expression": "Round($feature.LENGTH, 1) + ' ' + 'ft'",
+          "title": "Custom"
+         },
+         "labelPlacement": "esriServerLinePlacementAboveAlong",
+         "maxScale": 0,
+         "minScale": 1000,
+         "repeatLabel": false,
+         "symbol": {
+          "type": "esriTS",
+          "color": [
+           0,
+           0,
+           0,
+           255
+          ],
+          "font": {
+           "family": "Tahoma",
+           "size": 12
+          },
+          "horizontalAlignment": "left",
+          "kerning": true,
+          "haloColor": [
+           255,
+           255,
+           255,
+           255
+          ],
+          "haloSize": 1,
+          "rightToLeft": false,
+          "rotated": false,
+          "text": "",
+          "verticalAlignment": "bottom",
+          "xoffset": 0,
+          "yoffset": 0,
+          "angle": 0
+         },
+         "useCodedValues": true
+        }
+       ],
+       "showLabels": true,
+       "transparency": 0,
+       "renderer": {
+        "type": "simple",
+        "symbol": {
+         "type": "esriSLS",
+         "color": [
+          98,
+          50,
+          130,
+          0
+         ],
+         "width": 1,
+         "style": "esriSLSSolid"
+        }
+       }
+      },
+      "source": {
+       "type": "mapLayer",
+       "mapLayerId": 1
+      }
+     },
+     "showLegend": true,
+     "minScale": 1000,
+     "maxScale": 0,
+     "parentLayerId": 0,
+     "disablePopup": false,
+     "name": "Dimensions",
+     "defaultVisibility": false
+    },
+    {
+     "id": 2,
+     "layerDefinition": {
+      "drawingInfo": {
+       "showLabels": true,
+       "transparency": 0,
+       "renderer": {
+        "type": "simple",
+        "symbol": {
+         "type": "esriSFS",
+         "color": [
+          252,
+          181,
+          221,
+          255
+         ],
+         "outline": {
+          "type": "esriSLS",
+          "color": [
+           110,
+           110,
+           110,
+           255
+          ],
+          "width": 0.7,
+          "style": "esriSLSSolid"
+         },
+         "style": "esriSFSSolid"
+        }
+       }
+      },
+      "source": {
+       "type": "mapLayer",
+       "mapLayerId": 2
+      }
+     },
+     "showLegend": true,
+     "minScale": 24000,
+     "maxScale": 0,
+     "parentLayerId": 0,
+     "disablePopup": false,
+     "name": "Outlines",
+     "defaultVisibility": true
+    },
+    {
+     "id": 3,
+     "layerDefinition": {
+      "drawingInfo": {
+       "showLabels": true,
+       "transparency": 0
+      },
+      "source": {
+       "type": "mapLayer",
+       "mapLayerId": 3
+      }
+     },
+     "showLegend": true,
+     "minScale": 0,
+     "maxScale": 0,
+     "parentLayerId": -1,
+     "disablePopup": false,
+     "subLayerIds": [
+      4,
+      5
+     ],
+     "name": "Contours",
+     "defaultVisibility": false
+    },
+    {
+     "id": 4,
+     "layerDefinition": {
+      "drawingInfo": {
+       "labelingInfo": [
+        {
+         "name": "Default",
+         "allowOverrun": true,
+         "deconflictionStrategy": "dynamic",
+         "labelExpression": "[ELEV]",
+         "labelPlacement": "esriServerLinePlacementCenterAlong",
+         "maxScale": 0,
+         "minScale": 32000,
+         "repeatLabel": false,
+         "symbol": {
+          "type": "esriTS",
+          "color": [
+           0,
+           0,
+           0,
+           255
+          ],
+          "font": {
+           "family": "Tahoma",
+           "size": 7
+          },
+          "horizontalAlignment": "left",
+          "kerning": true,
+          "haloColor": [
+           255,
+           255,
+           255,
+           255
+          ],
+          "haloSize": 1.8,
+          "rightToLeft": false,
+          "rotated": false,
+          "text": "",
+          "verticalAlignment": "bottom",
+          "xoffset": 0,
+          "yoffset": 0,
+          "angle": 0
+         },
+         "useCodedValues": true
+        }
+       ],
+       "showLabels": true,
+       "transparency": 0,
+       "renderer": {
+        "type": "simple",
+        "symbol": {
+         "type": "esriSLS",
+         "color": [
+          78,
+          78,
+          78,
+          255
+         ],
+         "width": 1,
+         "style": "esriSLSSolid"
+        }
+       }
+      },
+      "source": {
+       "type": "mapLayer",
+       "mapLayerId": 4
+      }
+     },
+     "showLegend": true,
+     "minScale": 25000,
+     "maxScale": 0,
+     "parentLayerId": 3,
+     "disablePopup": false,
+     "name": "Contours - 10'  Index",
+     "defaultVisibility": true
+    },
+    {
+     "id": 5,
+     "layerDefinition": {
+      "drawingInfo": {
+       "showLabels": true,
+       "transparency": 0,
+       "renderer": {
+        "authoringInfo": {
+         "colorRamp": {
+          "type": "multipart",
+          "colorRamps": [
+           {
+            "type": "algorithmic",
+            "algorithm": "esriCIELabAlgorithm",
+            "fromColor": [
+             122,
+             191,
+             196,
+             255
+            ],
+            "toColor": [
+             122,
+             191,
+             196,
+             255
+            ]
+           },
+           {
+            "type": "algorithmic",
+            "algorithm": "esriCIELabAlgorithm",
+            "fromColor": [
+             247,
+             92,
+             219,
+             255
+            ],
+            "toColor": [
+             247,
+             92,
+             219,
+             255
+            ]
+           },
+           {
+            "type": "algorithmic",
+            "algorithm": "esriCIELabAlgorithm",
+            "fromColor": [
+             240,
+             147,
+             89,
+             255
+            ],
+            "toColor": [
+             240,
+             147,
+             89,
+             255
+            ]
+           },
+           {
+            "type": "algorithmic",
+            "algorithm": "esriCIELabAlgorithm",
+            "fromColor": [
+             119,
+             247,
+             99,
+             255
+            ],
+            "toColor": [
+             119,
+             247,
+             99,
+             255
+            ]
+           },
+           {
+            "type": "algorithmic",
+            "algorithm": "esriCIELabAlgorithm",
+            "fromColor": [
+             64,
+             65,
+             145,
+             255
+            ],
+            "toColor": [
+             64,
+             65,
+             145,
+             255
+            ]
+           },
+           {
+            "type": "algorithmic",
+            "algorithm": "esriCIELabAlgorithm",
+            "fromColor": [
+             148,
+             86,
+             103,
+             255
+            ],
+            "toColor": [
+             148,
+             86,
+             103,
+             255
+            ]
+           },
+           {
+            "type": "algorithmic",
+            "algorithm": "esriCIELabAlgorithm",
+            "fromColor": [
+             111,
+             128,
+             55,
+             255
+            ],
+            "toColor": [
+             111,
+             128,
+             55,
+             255
+            ]
+           },
+           {
+            "type": "algorithmic",
+            "algorithm": "esriCIELabAlgorithm",
+            "fromColor": [
+             233,
+             247,
+             151,
+             255
+            ],
+            "toColor": [
+             233,
+             247,
+             151,
+             255
+            ]
+           },
+           {
+            "type": "algorithmic",
+            "algorithm": "esriCIELabAlgorithm",
+            "fromColor": [
+             120,
+             87,
+             250,
+             255
+            ],
+            "toColor": [
+             120,
+             87,
+             250,
+             255
+            ]
+           },
+           {
+            "type": "algorithmic",
+            "algorithm": "esriCIELabAlgorithm",
+            "fromColor": [
+             206,
+             159,
+             237,
+             255
+            ],
+            "toColor": [
+             206,
+             159,
+             237,
+             255
+            ]
+           },
+           {
+            "type": "algorithmic",
+            "algorithm": "esriCIELabAlgorithm",
+            "fromColor": [
+             73,
+             201,
+             150,
+             255
+            ],
+            "toColor": [
+             73,
+             201,
+             150,
+             255
+            ]
+           },
+           {
+            "type": "algorithmic",
+            "algorithm": "esriCIELabAlgorithm",
+            "fromColor": [
+             90,
+             174,
+             242,
+             255
+            ],
+            "toColor": [
+             90,
+             174,
+             242,
+             255
+            ]
+           },
+           {
+            "type": "algorithmic",
+            "algorithm": "esriCIELabAlgorithm",
+            "fromColor": [
+             201,
+             71,
+             84,
+             255
+            ],
+            "toColor": [
+             201,
+             71,
+             84,
+             255
+            ]
+           }
+          ]
+         }
+        },
+        "type": "uniqueValue",
+        "field1": "SUBTYPE",
+        "fieldDelimiter": ",",
+        "uniqueValueGroups": [
+         {
+          "heading": "SUBTYPE",
+          "classes": [
+           {
+            "description": "INTERVAL",
+            "label": "INTERVAL",
+            "symbol": {
+             "type": "esriSLS",
+             "color": [
+              156,
+              156,
+              156,
+              255
+             ],
+             "width": 0.4,
+             "style": "esriSLSSolid"
+            },
+            "values": [
+             [
+              "2"
+             ]
+            ]
+           }
+          ]
+         }
+        ],
+        "uniqueValueInfos": [
+         {
+          "description": "INTERVAL",
+          "label": "INTERVAL",
+          "symbol": {
+           "type": "esriSLS",
+           "color": [
+            156,
+            156,
+            156,
+            255
+           ],
+           "width": 0.4,
+           "style": "esriSLSSolid"
+          },
+          "value": "2"
+         }
+        ]
+       }
+      },
+      "source": {
+       "type": "mapLayer",
+       "mapLayerId": 5
+      }
+     },
+     "showLegend": true,
+     "minScale": 25000,
+     "maxScale": 0,
+     "parentLayerId": 3,
+     "disablePopup": false,
+     "name": "Contours - 2' Interval",
+     "defaultVisibility": true
+    },
+    {
+     "id": 6,
+     "layerDefinition": {
+      "drawingInfo": {
+       "showLabels": true,
+       "transparency": 0
+      },
+      "source": {
+       "type": "mapLayer",
+       "mapLayerId": 6
+      }
+     },
+     "showLegend": true,
+     "minScale": 0,
+     "maxScale": 0,
+     "parentLayerId": -1,
+     "disablePopup": false,
+     "subLayerIds": [
+      7,
+      8
+     ],
+     "name": "Sections",
+     "defaultVisibility": false
+    },
+    {
+     "id": 7,
+     "layerDefinition": {
+      "drawingInfo": {
+       "showLabels": true,
+       "transparency": 0,
+       "renderer": {
+        "type": "simple",
+        "symbol": {
+         "type": "esriSFS",
+         "color": [
+          130,
+          130,
+          130,
+          0
+         ],
+         "outline": {
+          "type": "esriSLS",
+          "color": [
+           78,
+           78,
+           78,
+           255
+          ],
+          "width": 2,
+          "style": "esriSLSDash"
+         },
+         "style": "esriSFSSolid"
+        }
+       }
+      },
+      "source": {
+       "type": "mapLayer",
+       "mapLayerId": 7
+      }
+     },
+     "showLegend": true,
+     "minScale": 0,
+     "maxScale": 0,
+     "parentLayerId": 6,
+     "disablePopup": false,
+     "name": "County Sections",
+     "defaultVisibility": true
+    },
+    {
+     "id": 8,
+     "layerDefinition": {
+      "drawingInfo": {
+       "showLabels": true,
+       "transparency": 0,
+       "renderer": {
+        "type": "simple",
+        "symbol": {
+         "type": "esriSFS",
+         "color": [
+          130,
+          130,
+          130,
+          0
+         ],
+         "outline": {
+          "type": "esriSLS",
+          "color": [
+           104,
+           104,
+           104,
+           255
+          ],
+          "width": 1,
+          "style": "esriSLSDash"
+         },
+         "style": "esriSFSSolid"
+        }
+       }
+      },
+      "source": {
+       "type": "mapLayer",
+       "mapLayerId": 8
+      }
+     },
+     "showLegend": true,
+     "minScale": 24000,
+     "maxScale": 0,
+     "parentLayerId": 6,
+     "disablePopup": false,
+     "name": "County Quarter Quarter Sections",
+     "defaultVisibility": true
+    },
+    {
+     "id": 9,
+     "layerDefinition": {
+      "drawingInfo": {
+       "showLabels": true,
+       "transparency": 0
+      },
+      "source": {
+       "type": "mapLayer",
+       "mapLayerId": 9
+      }
+     },
+     "showLegend": true,
+     "minScale": 0,
+     "maxScale": 0,
+     "parentLayerId": -1,
+     "disablePopup": false,
+     "subLayerIds": [
+      10,
+      11,
+      12
+     ],
+     "name": "Census Areas",
+     "defaultVisibility": false
+    },
+    {
+     "id": 10,
+     "layerDefinition": {
+      "drawingInfo": {
+       "showLabels": true,
+       "transparency": 0,
+       "renderer": {
+        "type": "simple",
+        "symbol": {
+         "type": "esriSFS",
+         "color": [
+          130,
+          130,
+          130,
+          0
+         ],
+         "outline": {
+          "type": "esriSLS",
+          "color": [
+           0,
+           0,
+           0,
+           255
+          ],
+          "width": 1,
+          "style": "esriSLSSolid"
+         },
+         "style": "esriSFSSolid"
+        }
+       }
+      },
+      "source": {
+       "type": "mapLayer",
+       "mapLayerId": 10
+      }
+     },
+     "showLegend": true,
+     "minScale": 0,
+     "maxScale": 0,
+     "parentLayerId": 9,
+     "disablePopup": false,
+     "popupInfo": {
+      "popupElements": [
+       {
+        "type": "fields",
+        "fieldInfos": [
+         {
+          "fieldName": "OBJECTID",
+          "format": {
+           "digitSeparator": false,
+           "places": 0
+          },
+          "isEditable": false,
+          "label": "OBJECTID",
+          "visible": true
+         },
+         {
+          "fieldName": "STATEFP20",
+          "isEditable": true,
+          "label": "STATEFP20",
+          "visible": true
+         },
+         {
+          "fieldName": "COUNTYFP20",
+          "isEditable": true,
+          "label": "COUNTYFP20",
+          "visible": true
+         },
+         {
+          "fieldName": "TRACTCE20",
+          "isEditable": true,
+          "label": "TRACTCE20",
+          "visible": true
+         },
+         {
+          "fieldName": "BLOCKCE20",
+          "isEditable": true,
+          "label": "BLOCKCE20",
+          "visible": true
+         },
+         {
+          "fieldName": "GEOID20",
+          "isEditable": true,
+          "label": "GEOID20",
+          "visible": true
+         },
+         {
+          "fieldName": "GEOIDFQ20",
+          "isEditable": true,
+          "label": "GEOIDFQ20",
+          "visible": true
+         },
+         {
+          "fieldName": "NAME20",
+          "isEditable": true,
+          "label": "NAME20",
+          "visible": true
+         },
+         {
+          "fieldName": "MTFCC20",
+          "isEditable": true,
+          "label": "MTFCC20",
+          "visible": true
+         },
+         {
+          "fieldName": "UR20",
+          "isEditable": true,
+          "label": "UR20",
+          "visible": true
+         },
+         {
+          "fieldName": "UACE20",
+          "isEditable": true,
+          "label": "UACE20",
+          "visible": true
+         },
+         {
+          "fieldName": "FUNCSTAT20",
+          "isEditable": true,
+          "label": "FUNCSTAT20",
+          "visible": true
+         },
+         {
+          "fieldName": "ALAND20",
+          "format": {
+           "digitSeparator": false,
+           "places": 6
+          },
+          "isEditable": true,
+          "label": "ALAND20",
+          "visible": true
+         },
+         {
+          "fieldName": "AWATER20",
+          "format": {
+           "digitSeparator": false,
+           "places": 6
+          },
+          "isEditable": true,
+          "label": "AWATER20",
+          "visible": true
+         },
+         {
+          "fieldName": "INTPTLAT20",
+          "isEditable": true,
+          "label": "INTPTLAT20",
+          "visible": true
+         },
+         {
+          "fieldName": "INTPTLON20",
+          "isEditable": true,
+          "label": "INTPTLON20",
+          "visible": true
+         },
+         {
+          "fieldName": "HOUSING20",
+          "format": {
+           "digitSeparator": false,
+           "places": 6
+          },
+          "isEditable": true,
+          "label": "HOUSING20",
+          "visible": true
+         },
+         {
+          "fieldName": "POP20",
+          "format": {
+           "digitSeparator": false,
+           "places": 6
+          },
+          "isEditable": true,
+          "label": "POP20",
+          "visible": true
+         },
+         {
+          "fieldName": "Shape.STArea()",
+          "format": {
+           "digitSeparator": false,
+           "places": 6
+          },
+          "isEditable": false,
+          "label": "Shape.STArea()",
+          "visible": true
+         },
+         {
+          "fieldName": "Shape.STLength()",
+          "format": {
+           "digitSeparator": false,
+           "places": 6
+          },
+          "isEditable": false,
+          "label": "Shape.STLength()",
+          "visible": true
+         }
+        ]
+       }
+      ],
+      "expressionInfos": [],
+      "fieldInfos": [
+       {
+        "fieldName": "OBJECTID",
+        "format": {
+         "digitSeparator": false,
+         "places": 0
+        },
+        "isEditable": false,
+        "label": "OBJECTID",
+        "visible": true
+       },
+       {
+        "fieldName": "STATEFP20",
+        "isEditable": true,
+        "label": "STATEFP20",
+        "visible": true
+       },
+       {
+        "fieldName": "COUNTYFP20",
+        "isEditable": true,
+        "label": "COUNTYFP20",
+        "visible": true
+       },
+       {
+        "fieldName": "TRACTCE20",
+        "isEditable": true,
+        "label": "TRACTCE20",
+        "visible": true
+       },
+       {
+        "fieldName": "BLOCKCE20",
+        "isEditable": true,
+        "label": "BLOCKCE20",
+        "visible": true
+       },
+       {
+        "fieldName": "GEOID20",
+        "isEditable": true,
+        "label": "GEOID20",
+        "visible": true
+       },
+       {
+        "fieldName": "GEOIDFQ20",
+        "isEditable": true,
+        "label": "GEOIDFQ20",
+        "visible": true
+       },
+       {
+        "fieldName": "NAME20",
+        "isEditable": true,
+        "label": "NAME20",
+        "visible": true
+       },
+       {
+        "fieldName": "MTFCC20",
+        "isEditable": true,
+        "label": "MTFCC20",
+        "visible": true
+       },
+       {
+        "fieldName": "UR20",
+        "isEditable": true,
+        "label": "UR20",
+        "visible": true
+       },
+       {
+        "fieldName": "UACE20",
+        "isEditable": true,
+        "label": "UACE20",
+        "visible": true
+       },
+       {
+        "fieldName": "FUNCSTAT20",
+        "isEditable": true,
+        "label": "FUNCSTAT20",
+        "visible": true
+       },
+       {
+        "fieldName": "ALAND20",
+        "format": {
+         "digitSeparator": false,
+         "places": 6
+        },
+        "isEditable": true,
+        "label": "ALAND20",
+        "visible": true
+       },
+       {
+        "fieldName": "AWATER20",
+        "format": {
+         "digitSeparator": false,
+         "places": 6
+        },
+        "isEditable": true,
+        "label": "AWATER20",
+        "visible": true
+       },
+       {
+        "fieldName": "INTPTLAT20",
+        "isEditable": true,
+        "label": "INTPTLAT20",
+        "visible": true
+       },
+       {
+        "fieldName": "INTPTLON20",
+        "isEditable": true,
+        "label": "INTPTLON20",
+        "visible": true
+       },
+       {
+        "fieldName": "HOUSING20",
+        "format": {
+         "digitSeparator": false,
+         "places": 6
+        },
+        "isEditable": true,
+        "label": "HOUSING20",
+        "visible": true
+       },
+       {
+        "fieldName": "POP20",
+        "format": {
+         "digitSeparator": false,
+         "places": 6
+        },
+        "isEditable": true,
+        "label": "POP20",
+        "visible": true
+       },
+       {
+        "fieldName": "Shape.STArea()",
+        "format": {
+         "digitSeparator": false,
+         "places": 6
+        },
+        "isEditable": false,
+        "label": "Shape.STArea()",
+        "visible": true
+       },
+       {
+        "fieldName": "Shape.STLength()",
+        "format": {
+         "digitSeparator": false,
+         "places": 6
+        },
+        "isEditable": false,
+        "label": "Shape.STLength()",
+        "visible": true
+       }
+      ],
+      "title": "{NAME20}"
+     },
+     "name": "Blocks",
+     "defaultVisibility": true
+    },
+    {
+     "id": 11,
+     "layerDefinition": {
+      "drawingInfo": {
+       "showLabels": true,
+       "transparency": 0,
+       "renderer": {
+        "type": "simple",
+        "symbol": {
+         "type": "esriSFS",
+         "color": [
+          130,
+          130,
+          130,
+          0
+         ],
+         "outline": {
+          "type": "esriSLS",
+          "color": [
+           255,
+           255,
+           0,
+           255
+          ],
+          "width": 1.5,
+          "style": "esriSLSSolid"
+         },
+         "style": "esriSFSSolid"
+        }
+       }
+      },
+      "source": {
+       "type": "mapLayer",
+       "mapLayerId": 11
+      }
+     },
+     "showLegend": true,
+     "minScale": 0,
+     "maxScale": 0,
+     "parentLayerId": 9,
+     "disablePopup": false,
+     "popupInfo": {
+      "popupElements": [
+       {
+        "type": "fields",
+        "fieldInfos": [
+         {
+          "fieldName": "OBJECTID",
+          "format": {
+           "digitSeparator": false,
+           "places": 0
+          },
+          "isEditable": false,
+          "label": "OBJECTID",
+          "visible": true
+         },
+         {
+          "fieldName": "STATEFP",
+          "isEditable": true,
+          "label": "STATEFP",
+          "visible": true
+         },
+         {
+          "fieldName": "COUNTYFP",
+          "isEditable": true,
+          "label": "COUNTYFP",
+          "visible": true
+         },
+         {
+          "fieldName": "TRACTCE",
+          "isEditable": true,
+          "label": "TRACTCE",
+          "visible": true
+         },
+         {
+          "fieldName": "BLKGRPCE",
+          "isEditable": true,
+          "label": "BLKGRPCE",
+          "visible": true
+         },
+         {
+          "fieldName": "GEOID",
+          "isEditable": true,
+          "label": "GEOID",
+          "visible": true
+         },
+         {
+          "fieldName": "GEOIDFQ",
+          "isEditable": true,
+          "label": "GEOIDFQ",
+          "visible": true
+         },
+         {
+          "fieldName": "NAMELSAD",
+          "isEditable": true,
+          "label": "NAMELSAD",
+          "visible": true
+         },
+         {
+          "fieldName": "MTFCC",
+          "isEditable": true,
+          "label": "MTFCC",
+          "visible": true
+         },
+         {
+          "fieldName": "FUNCSTAT",
+          "isEditable": true,
+          "label": "FUNCSTAT",
+          "visible": true
+         },
+         {
+          "fieldName": "ALAND",
+          "format": {
+           "digitSeparator": false,
+           "places": 6
+          },
+          "isEditable": true,
+          "label": "ALAND",
+          "visible": true
+         },
+         {
+          "fieldName": "AWATER",
+          "format": {
+           "digitSeparator": false,
+           "places": 6
+          },
+          "isEditable": true,
+          "label": "AWATER",
+          "visible": true
+         },
+         {
+          "fieldName": "INTPTLAT",
+          "isEditable": true,
+          "label": "INTPTLAT",
+          "visible": true
+         },
+         {
+          "fieldName": "INTPTLON",
+          "isEditable": true,
+          "label": "INTPTLON",
+          "visible": true
+         },
+         {
+          "fieldName": "Shape.STArea()",
+          "format": {
+           "digitSeparator": false,
+           "places": 6
+          },
+          "isEditable": false,
+          "label": "Shape.STArea()",
+          "visible": true
+         },
+         {
+          "fieldName": "Shape.STLength()",
+          "format": {
+           "digitSeparator": false,
+           "places": 6
+          },
+          "isEditable": false,
+          "label": "Shape.STLength()",
+          "visible": true
+         }
+        ]
+       }
+      ],
+      "expressionInfos": [],
+      "fieldInfos": [
+       {
+        "fieldName": "OBJECTID",
+        "format": {
+         "digitSeparator": false,
+         "places": 0
+        },
+        "isEditable": false,
+        "label": "OBJECTID",
+        "visible": true
+       },
+       {
+        "fieldName": "STATEFP",
+        "isEditable": true,
+        "label": "STATEFP",
+        "visible": true
+       },
+       {
+        "fieldName": "COUNTYFP",
+        "isEditable": true,
+        "label": "COUNTYFP",
+        "visible": true
+       },
+       {
+        "fieldName": "TRACTCE",
+        "isEditable": true,
+        "label": "TRACTCE",
+        "visible": true
+       },
+       {
+        "fieldName": "BLKGRPCE",
+        "isEditable": true,
+        "label": "BLKGRPCE",
+        "visible": true
+       },
+       {
+        "fieldName": "GEOID",
+        "isEditable": true,
+        "label": "GEOID",
+        "visible": true
+       },
+       {
+        "fieldName": "GEOIDFQ",
+        "isEditable": true,
+        "label": "GEOIDFQ",
+        "visible": true
+       },
+       {
+        "fieldName": "NAMELSAD",
+        "isEditable": true,
+        "label": "NAMELSAD",
+        "visible": true
+       },
+       {
+        "fieldName": "MTFCC",
+        "isEditable": true,
+        "label": "MTFCC",
+        "visible": true
+       },
+       {
+        "fieldName": "FUNCSTAT",
+        "isEditable": true,
+        "label": "FUNCSTAT",
+        "visible": true
+       },
+       {
+        "fieldName": "ALAND",
+        "format": {
+         "digitSeparator": false,
+         "places": 6
+        },
+        "isEditable": true,
+        "label": "ALAND",
+        "visible": true
+       },
+       {
+        "fieldName": "AWATER",
+        "format": {
+         "digitSeparator": false,
+         "places": 6
+        },
+        "isEditable": true,
+        "label": "AWATER",
+        "visible": true
+       },
+       {
+        "fieldName": "INTPTLAT",
+        "isEditable": true,
+        "label": "INTPTLAT",
+        "visible": true
+       },
+       {
+        "fieldName": "INTPTLON",
+        "isEditable": true,
+        "label": "INTPTLON",
+        "visible": true
+       },
+       {
+        "fieldName": "Shape.STArea()",
+        "format": {
+         "digitSeparator": false,
+         "places": 6
+        },
+        "isEditable": false,
+        "label": "Shape.STArea()",
+        "visible": true
+       },
+       {
+        "fieldName": "Shape.STLength()",
+        "format": {
+         "digitSeparator": false,
+         "places": 6
+        },
+        "isEditable": false,
+        "label": "Shape.STLength()",
+        "visible": true
+       }
+      ],
+      "title": "{STATEFP}"
+     },
+     "name": "Block Groups",
+     "defaultVisibility": true
+    },
+    {
+     "id": 12,
+     "layerDefinition": {
+      "drawingInfo": {
+       "showLabels": true,
+       "transparency": 0,
+       "renderer": {
+        "type": "simple",
+        "symbol": {
+         "type": "esriSFS",
+         "color": [
+          237,
+          201,
+          252,
+          0
+         ],
+         "outline": {
+          "type": "esriSLS",
+          "color": [
+           0,
+           92,
+           230,
+           255
+          ],
+          "width": 2,
+          "style": "esriSLSSolid"
+         },
+         "style": "esriSFSSolid"
+        }
+       }
+      },
+      "source": {
+       "type": "mapLayer",
+       "mapLayerId": 12
+      }
+     },
+     "showLegend": true,
+     "minScale": 0,
+     "maxScale": 0,
+     "parentLayerId": 9,
+     "disablePopup": false,
+     "popupInfo": {
+      "popupElements": [
+       {
+        "type": "fields",
+        "fieldInfos": [
+         {
+          "fieldName": "OBJECTID",
+          "format": {
+           "digitSeparator": false,
+           "places": 0
+          },
+          "isEditable": false,
+          "label": "OBJECTID",
+          "visible": true
+         },
+         {
+          "fieldName": "STATEFP",
+          "isEditable": true,
+          "label": "STATEFP",
+          "visible": true
+         },
+         {
+          "fieldName": "COUNTYFP",
+          "isEditable": true,
+          "label": "COUNTYFP",
+          "visible": true
+         },
+         {
+          "fieldName": "TRACTCE",
+          "isEditable": true,
+          "label": "TRACTCE",
+          "visible": true
+         },
+         {
+          "fieldName": "GEOID",
+          "isEditable": true,
+          "label": "GEOID",
+          "visible": true
+         },
+         {
+          "fieldName": "GEOIDFQ",
+          "isEditable": true,
+          "label": "GEOIDFQ",
+          "visible": true
+         },
+         {
+          "fieldName": "NAME",
+          "isEditable": true,
+          "label": "NAME",
+          "visible": true
+         },
+         {
+          "fieldName": "NAMELSAD",
+          "isEditable": true,
+          "label": "NAMELSAD",
+          "visible": true
+         },
+         {
+          "fieldName": "MTFCC",
+          "isEditable": true,
+          "label": "MTFCC",
+          "visible": true
+         },
+         {
+          "fieldName": "FUNCSTAT",
+          "isEditable": true,
+          "label": "FUNCSTAT",
+          "visible": true
+         },
+         {
+          "fieldName": "ALAND",
+          "format": {
+           "digitSeparator": false,
+           "places": 6
+          },
+          "isEditable": true,
+          "label": "ALAND",
+          "visible": true
+         },
+         {
+          "fieldName": "AWATER",
+          "format": {
+           "digitSeparator": false,
+           "places": 6
+          },
+          "isEditable": true,
+          "label": "AWATER",
+          "visible": true
+         },
+         {
+          "fieldName": "INTPTLAT",
+          "isEditable": true,
+          "label": "INTPTLAT",
+          "visible": true
+         },
+         {
+          "fieldName": "INTPTLON",
+          "isEditable": true,
+          "label": "INTPTLON",
+          "visible": true
+         },
+         {
+          "fieldName": "Shape.STArea()",
+          "format": {
+           "digitSeparator": false,
+           "places": 6
+          },
+          "isEditable": false,
+          "label": "Shape.STArea()",
+          "visible": true
+         },
+         {
+          "fieldName": "Shape.STLength()",
+          "format": {
+           "digitSeparator": false,
+           "places": 6
+          },
+          "isEditable": false,
+          "label": "Shape.STLength()",
+          "visible": true
+         }
+        ]
+       }
+      ],
+      "expressionInfos": [],
+      "fieldInfos": [
+       {
+        "fieldName": "OBJECTID",
+        "format": {
+         "digitSeparator": false,
+         "places": 0
+        },
+        "isEditable": false,
+        "label": "OBJECTID",
+        "visible": true
+       },
+       {
+        "fieldName": "STATEFP",
+        "isEditable": true,
+        "label": "STATEFP",
+        "visible": true
+       },
+       {
+        "fieldName": "COUNTYFP",
+        "isEditable": true,
+        "label": "COUNTYFP",
+        "visible": true
+       },
+       {
+        "fieldName": "TRACTCE",
+        "isEditable": true,
+        "label": "TRACTCE",
+        "visible": true
+       },
+       {
+        "fieldName": "GEOID",
+        "isEditable": true,
+        "label": "GEOID",
+        "visible": true
+       },
+       {
+        "fieldName": "GEOIDFQ",
+        "isEditable": true,
+        "label": "GEOIDFQ",
+        "visible": true
+       },
+       {
+        "fieldName": "NAME",
+        "isEditable": true,
+        "label": "NAME",
+        "visible": true
+       },
+       {
+        "fieldName": "NAMELSAD",
+        "isEditable": true,
+        "label": "NAMELSAD",
+        "visible": true
+       },
+       {
+        "fieldName": "MTFCC",
+        "isEditable": true,
+        "label": "MTFCC",
+        "visible": true
+       },
+       {
+        "fieldName": "FUNCSTAT",
+        "isEditable": true,
+        "label": "FUNCSTAT",
+        "visible": true
+       },
+       {
+        "fieldName": "ALAND",
+        "format": {
+         "digitSeparator": false,
+         "places": 6
+        },
+        "isEditable": true,
+        "label": "ALAND",
+        "visible": true
+       },
+       {
+        "fieldName": "AWATER",
+        "format": {
+         "digitSeparator": false,
+         "places": 6
+        },
+        "isEditable": true,
+        "label": "AWATER",
+        "visible": true
+       },
+       {
+        "fieldName": "INTPTLAT",
+        "isEditable": true,
+        "label": "INTPTLAT",
+        "visible": true
+       },
+       {
+        "fieldName": "INTPTLON",
+        "isEditable": true,
+        "label": "INTPTLON",
+        "visible": true
+       },
+       {
+        "fieldName": "Shape.STArea()",
+        "format": {
+         "digitSeparator": false,
+         "places": 6
+        },
+        "isEditable": false,
+        "label": "Shape.STArea()",
+        "visible": true
+       },
+       {
+        "fieldName": "Shape.STLength()",
+        "format": {
+         "digitSeparator": false,
+         "places": 6
+        },
+        "isEditable": false,
+        "label": "Shape.STLength()",
+        "visible": true
+       }
+      ],
+      "title": "{NAME}"
+     },
+     "name": "Tracts",
+     "defaultVisibility": true
+    },
+    {
+     "id": 13,
+     "layerDefinition": {
+      "drawingInfo": {
+       "labelingInfo": [
+        {
+         "name": "Class 1",
+         "deconflictionStrategy": "dynamic",
+         "labelExpression": "[GEOID10]",
+         "labelExpressionInfo": {
+          "expression": "$feature.GEOID10",
+          "title": "Custom"
+         },
+         "labelPlacement": "esriServerPolygonPlacementAlwaysHorizontal",
+         "repeatLabel": false,
+         "symbol": {
+          "type": "esriTS",
+          "color": [
+           255,
+           255,
+           255,
+           255
+          ],
+          "font": {
+           "family": "Tahoma",
+           "size": 10
+          },
+          "horizontalAlignment": "left",
+          "kerning": true,
+          "haloColor": [
+           0,
+           92,
+           230,
+           255
+          ],
+          "haloSize": 1,
+          "rightToLeft": false,
+          "rotated": false,
+          "text": "",
+          "verticalAlignment": "bottom",
+          "xoffset": 0,
+          "yoffset": 0,
+          "angle": 0
+         },
+         "useCodedValues": true
+        }
+       ],
+       "showLabels": true,
+       "transparency": 0,
+       "renderer": {
+        "type": "simple",
+        "symbol": {
+         "type": "esriSFS",
+         "color": [
+          130,
+          130,
+          130,
+          0
+         ],
+         "outline": {
+          "type": "esriSLS",
+          "color": [
+           0,
+           92,
+           230,
+           255
+          ],
+          "width": 2,
+          "style": "esriSLSSolid"
+         },
+         "style": "esriSFSSolid"
+        }
+       }
+      },
+      "source": {
+       "type": "mapLayer",
+       "mapLayerId": 13
+      }
+     },
+     "showLegend": true,
+     "minScale": 0,
+     "maxScale": 0,
+     "parentLayerId": -1,
+     "disablePopup": false,
+     "name": "Zip Codes",
+     "defaultVisibility": false
+    },
+    {
+     "id": 14,
+     "layerDefinition": {
+      "drawingInfo": {
+       "showLabels": true,
+       "transparency": 30,
+       "renderer": {
+        "type": "simple",
+        "symbol": {
+         "type": "esriSFS",
+         "color": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "outline": {
+          "type": "esriSLS",
+          "color": [
+           230,
+           230,
+           0,
+           255
+          ],
+          "width": 1,
+          "style": "esriSLSDash"
+         },
+         "style": "esriSFSSolid"
+        }
+       }
+      },
+      "source": {
+       "type": "mapLayer",
+       "mapLayerId": 14
+      }
+     },
+     "showLegend": true,
+     "minScale": 0,
+     "maxScale": 0,
+     "parentLayerId": -1,
+     "disablePopup": false,
+     "name": "City Boundary",
+     "defaultVisibility": true
+    },
+    {
+     "id": 15,
+     "layerDefinition": {
+      "drawingInfo": {
+       "showLabels": true,
+       "transparency": 0,
+       "renderer": {
+        "type": "simple",
+        "symbol": {
+         "type": "esriSFS",
+         "color": [
+          252,
+          233,
+          212,
+          255
+         ],
+         "outline": {
+          "type": "esriSLS",
+          "color": [
+           110,
+           110,
+           110,
+           255
+          ],
+          "width": 0.7,
+          "style": "esriSLSSolid"
+         },
+         "style": "esriSFSSolid"
+        }
+       }
+      },
+      "source": {
+       "type": "mapLayer",
+       "mapLayerId": 15
+      }
+     },
+     "showLegend": true,
+     "minScale": 0,
+     "maxScale": 0,
+     "parentLayerId": -1,
+     "disablePopup": false,
+     "popupInfo": {
+      "popupElements": [
+       {
+        "type": "fields",
+        "fieldInfos": [
+         {
+          "fieldName": "OBJECTID",
+          "format": {
+           "digitSeparator": false,
+           "places": 0
+          },
+          "isEditable": false,
+          "label": "OBJECTID",
+          "visible": true
+         },
+         {
+          "fieldName": "ID",
+          "format": {
+           "digitSeparator": false,
+           "places": 6
+          },
+          "isEditable": true,
+          "label": "ID",
+          "visible": true
+         },
+         {
+          "fieldName": "NAME",
+          "isEditable": true,
+          "label": "NAME",
+          "visible": true
+         },
+         {
+          "fieldName": "Shape.STArea()",
+          "format": {
+           "digitSeparator": false,
+           "places": 6
+          },
+          "isEditable": false,
+          "label": "Shape.STArea()",
+          "visible": true
+         },
+         {
+          "fieldName": "Shape.STLength()",
+          "format": {
+           "digitSeparator": false,
+           "places": 6
+          },
+          "isEditable": false,
+          "label": "Shape.STLength()",
+          "visible": true
+         },
+         {
+          "fieldName": "GlobalID",
+          "isEditable": false,
+          "label": "GlobalID",
+          "visible": true
+         },
+         {
+          "fieldName": "created_user",
+          "isEditable": false,
+          "label": "created_user",
+          "visible": true
+         },
+         {
+          "fieldName": "created_date",
+          "isEditable": false,
+          "label": "created_date",
+          "visible": true
+         },
+         {
+          "fieldName": "last_edited_user",
+          "isEditable": false,
+          "label": "last_edited_user",
+          "visible": true
+         },
+         {
+          "fieldName": "last_edited_date",
+          "isEditable": false,
+          "label": "last_edited_date",
+          "visible": true
+         }
+        ]
+       }
+      ],
+      "expressionInfos": [],
+      "fieldInfos": [
+       {
+        "fieldName": "OBJECTID",
+        "format": {
+         "digitSeparator": false,
+         "places": 0
+        },
+        "isEditable": false,
+        "label": "OBJECTID",
+        "visible": true
+       },
+       {
+        "fieldName": "ID",
+        "format": {
+         "digitSeparator": false,
+         "places": 6
+        },
+        "isEditable": true,
+        "label": "ID",
+        "visible": true
+       },
+       {
+        "fieldName": "NAME",
+        "isEditable": true,
+        "label": "NAME",
+        "visible": true
+       },
+       {
+        "fieldName": "Shape.STArea()",
+        "format": {
+         "digitSeparator": false,
+         "places": 6
+        },
+        "isEditable": false,
+        "label": "Shape.STArea()",
+        "visible": true
+       },
+       {
+        "fieldName": "Shape.STLength()",
+        "format": {
+         "digitSeparator": false,
+         "places": 6
+        },
+        "isEditable": false,
+        "label": "Shape.STLength()",
+        "visible": true
+       },
+       {
+        "fieldName": "GlobalID",
+        "isEditable": false,
+        "label": "GlobalID",
+        "visible": true
+       },
+       {
+        "fieldName": "created_user",
+        "isEditable": false,
+        "label": "created_user",
+        "visible": true
+       },
+       {
+        "fieldName": "created_date",
+        "isEditable": false,
+        "label": "created_date",
+        "visible": true
+       },
+       {
+        "fieldName": "last_edited_user",
+        "isEditable": false,
+        "label": "last_edited_user",
+        "visible": true
+       },
+       {
+        "fieldName": "last_edited_date",
+        "isEditable": false,
+        "label": "last_edited_date",
+        "visible": true
+       }
+      ],
+      "title": "{NAME}"
+     },
+     "name": "Schools",
+     "defaultVisibility": false
+    },
+    {
+     "id": 16,
+     "layerDefinition": {
+      "drawingInfo": {
+       "labelingInfo": [
+        {
+         "name": "Default",
+         "allowOverrun": true,
+         "deconflictionStrategy": "dynamic",
+         "labelExpression": "[NAME]",
+         "labelPlacement": "esriServerPolygonPlacementAlwaysHorizontal",
+         "repeatLabel": false,
+         "symbol": {
+          "type": "esriTS",
+          "color": [
+           0,
+           0,
+           0,
+           255
+          ],
+          "font": {
+           "family": "Arial",
+           "size": 10
+          },
+          "horizontalAlignment": "center",
+          "kerning": true,
+          "haloColor": [
+           255,
+           255,
+           255,
+           255
+          ],
+          "haloSize": 1,
+          "rightToLeft": false,
+          "rotated": false,
+          "text": "",
+          "verticalAlignment": "bottom",
+          "xoffset": 0,
+          "yoffset": 0,
+          "angle": 0
+         },
+         "useCodedValues": true
+        }
+       ],
+       "showLabels": true,
+       "transparency": 50,
+       "renderer": {
+        "authoringInfo": {
+         "colorRamp": {
+          "type": "multipart",
+          "colorRamps": [
+           {
+            "type": "algorithmic",
+            "algorithm": "esriCIELabAlgorithm",
+            "fromColor": [
+             166,
+             206,
+             227,
+             255
+            ],
+            "toColor": [
+             166,
+             206,
+             227,
+             255
+            ]
+           },
+           {
+            "type": "algorithmic",
+            "algorithm": "esriCIELabAlgorithm",
+            "fromColor": [
+             31,
+             121,
+             181,
+             255
+            ],
+            "toColor": [
+             31,
+             121,
+             181,
+             255
+            ]
+           },
+           {
+            "type": "algorithmic",
+            "algorithm": "esriCIELabAlgorithm",
+            "fromColor": [
+             177,
+             222,
+             138,
+             255
+            ],
+            "toColor": [
+             177,
+             222,
+             138,
+             255
+            ]
+           },
+           {
+            "type": "algorithmic",
+            "algorithm": "esriCIELabAlgorithm",
+            "fromColor": [
+             51,
+             161,
+             43,
+             255
+            ],
+            "toColor": [
+             51,
+             161,
+             43,
+             255
+            ]
+           },
+           {
+            "type": "algorithmic",
+            "algorithm": "esriCIELabAlgorithm",
+            "fromColor": [
+             250,
+             154,
+             152,
+             255
+            ],
+            "toColor": [
+             250,
+             154,
+             152,
+             255
+            ]
+           },
+           {
+            "type": "algorithmic",
+            "algorithm": "esriCIELabAlgorithm",
+            "fromColor": [
+             227,
+             25,
+             28,
+             255
+            ],
+            "toColor": [
+             227,
+             25,
+             28,
+             255
+            ]
+           },
+           {
+            "type": "algorithmic",
+            "algorithm": "esriCIELabAlgorithm",
+            "fromColor": [
+             252,
+             191,
+             111,
+             255
+            ],
+            "toColor": [
+             252,
+             191,
+             111,
+             255
+            ]
+           },
+           {
+            "type": "algorithmic",
+            "algorithm": "esriCIELabAlgorithm",
+            "fromColor": [
+             255,
+             128,
+             0,
+             255
+            ],
+            "toColor": [
+             255,
+             128,
+             0,
+             255
+            ]
+           },
+           {
+            "type": "algorithmic",
+            "algorithm": "esriCIELabAlgorithm",
+            "fromColor": [
+             202,
+             178,
+             214,
+             255
+            ],
+            "toColor": [
+             202,
+             178,
+             214,
+             255
+            ]
+           },
+           {
+            "type": "algorithmic",
+            "algorithm": "esriCIELabAlgorithm",
+            "fromColor": [
+             106,
+             61,
+             153,
+             255
+            ],
+            "toColor": [
+             106,
+             61,
+             153,
+             255
+            ]
+           },
+           {
+            "type": "algorithmic",
+            "algorithm": "esriCIELabAlgorithm",
+            "fromColor": [
+             255,
+             255,
+             153,
+             255
+            ],
+            "toColor": [
+             255,
+             255,
+             153,
+             255
+            ]
+           },
+           {
+            "type": "algorithmic",
+            "algorithm": "esriCIELabAlgorithm",
+            "fromColor": [
+             176,
+             88,
+             40,
+             255
+            ],
+            "toColor": [
+             176,
+             88,
+             40,
+             255
+            ]
+           }
+          ]
+         }
+        },
+        "type": "uniqueValue",
+        "field1": "NAME",
+        "fieldDelimiter": ",",
+        "uniqueValueGroups": [
+         {
+          "heading": "Name",
+          "classes": [
+           {
+            "description": "Arcadia",
+            "label": "Arcadia",
+            "symbol": {
+             "type": "esriSFS",
+             "color": [
+              166,
+              206,
+              227,
+              255
+             ],
+             "outline": {
+              "type": "esriSLS",
+              "color": [
+               110,
+               110,
+               110,
+               127
+              ],
+              "width": 0.7,
+              "style": "esriSLSSolid"
+             },
+             "style": "esriSFSSolid"
+            },
+            "values": [
+             [
+              "Arcadia"
+             ]
+            ]
+           },
+           {
+            "description": "Burke Acres",
+            "label": "Burke Acres",
+            "symbol": {
+             "type": "esriSFS",
+             "color": [
+              31,
+              120,
+              180,
+              255
+             ],
+             "outline": {
+              "type": "esriSLS",
+              "color": [
+               110,
+               110,
+               110,
+               127
+              ],
+              "width": 0.7,
+              "style": "esriSLSSolid"
+             },
+             "style": "esriSFSSolid"
+            },
+            "values": [
+             [
+              "Burke Acres"
+             ]
+            ]
+           },
+           {
+            "description": "CBD",
+            "label": "CBD",
+            "symbol": {
+             "type": "esriSFS",
+             "color": [
+              178,
+              223,
+              138,
+              255
+             ],
+             "outline": {
+              "type": "esriSLS",
+              "color": [
+               110,
+               110,
+               110,
+               127
+              ],
+              "width": 0.7,
+              "style": "esriSLSSolid"
+             },
+             "style": "esriSFSSolid"
+            },
+            "values": [
+             [
+              "CBD"
+             ]
+            ]
+           },
+           {
+            "description": "Colony Farm",
+            "label": "Colony Farm",
+            "symbol": {
+             "type": "esriSFS",
+             "color": [
+              51,
+              160,
+              44,
+              255
+             ],
+             "outline": {
+              "type": "esriSLS",
+              "color": [
+               110,
+               110,
+               110,
+               127
+              ],
+              "width": 0.7,
+              "style": "esriSLSSolid"
+             },
+             "style": "esriSFSSolid"
+            },
+            "values": [
+             [
+              "Colony Farm"
+             ]
+            ]
+           },
+           {
+            "description": "Douglas",
+            "label": "Douglas",
+            "symbol": {
+             "type": "esriSFS",
+             "color": [
+              251,
+              154,
+              153,
+              255
+             ],
+             "outline": {
+              "type": "esriSLS",
+              "color": [
+               110,
+               110,
+               110,
+               127
+              ],
+              "width": 0.7,
+              "style": "esriSLSSolid"
+             },
+             "style": "esriSFSSolid"
+            },
+            "values": [
+             [
+              "Douglas"
+             ]
+            ]
+           },
+           {
+            "description": "Eastside",
+            "label": "Eastside",
+            "symbol": {
+             "type": "esriSFS",
+             "color": [
+              227,
+              26,
+              28,
+              255
+             ],
+             "outline": {
+              "type": "esriSLS",
+              "color": [
+               110,
+               110,
+               110,
+               127
+              ],
+              "width": 0.7,
+              "style": "esriSLSSolid"
+             },
+             "style": "esriSFSSolid"
+            },
+            "values": [
+             [
+              "Eastside"
+             ]
+            ]
+           },
+           {
+            "description": "Edison",
+            "label": "Edison",
+            "symbol": {
+             "type": "esriSFS",
+             "color": [
+              253,
+              191,
+              111,
+              255
+             ],
+             "outline": {
+              "type": "esriSLS",
+              "color": [
+               110,
+               110,
+               110,
+               127
+              ],
+              "width": 0.7,
+              "style": "esriSLSSolid"
+             },
+             "style": "esriSFSSolid"
+            },
+            "values": [
+             [
+              "Edison"
+             ]
+            ]
+           },
+           {
+            "description": "Hill N' Brook",
+            "label": "Hill N' Brook",
+            "symbol": {
+             "type": "esriSFS",
+             "color": [
+              255,
+              127,
+              0,
+              255
+             ],
+             "outline": {
+              "type": "esriSLS",
+              "color": [
+               110,
+               110,
+               110,
+               127
+              ],
+              "width": 0.7,
+              "style": "esriSLSSolid"
+             },
+             "style": "esriSFSSolid"
+            },
+            "values": [
+             [
+              "Hill N' Brook"
+             ]
+            ]
+           },
+           {
+            "description": "Knollwood",
+            "label": "Knollwood",
+            "symbol": {
+             "type": "esriSFS",
+             "color": [
+              202,
+              178,
+              214,
+              255
+             ],
+             "outline": {
+              "type": "esriSLS",
+              "color": [
+               110,
+               110,
+               110,
+               127
+              ],
+              "width": 0.7,
+              "style": "esriSLSSolid"
+             },
+             "style": "esriSFSSolid"
+            },
+            "values": [
+             [
+              "Knollwood"
+             ]
+            ]
+           },
+           {
+            "description": "Milwood",
+            "label": "Milwood",
+            "symbol": {
+             "type": "esriSFS",
+             "color": [
+              106,
+              61,
+              154,
+              255
+             ],
+             "outline": {
+              "type": "esriSLS",
+              "color": [
+               110,
+               110,
+               110,
+               127
+              ],
+              "width": 0.7,
+              "style": "esriSLSSolid"
+             },
+             "style": "esriSFSSolid"
+            },
+            "values": [
+             [
+              "Milwood"
+             ]
+            ]
+           },
+           {
+            "description": "Northside",
+            "label": "Northside",
+            "symbol": {
+             "type": "esriSFS",
+             "color": [
+              255,
+              255,
+              153,
+              255
+             ],
+             "outline": {
+              "type": "esriSLS",
+              "color": [
+               110,
+               110,
+               110,
+               127
+              ],
+              "width": 0.7,
+              "style": "esriSLSSolid"
+             },
+             "style": "esriSFSSolid"
+            },
+            "values": [
+             [
+              "Northside"
+             ]
+            ]
+           },
+           {
+            "description": "Oakland/Winchell",
+            "label": "Oakland/Winchell",
+            "symbol": {
+             "type": "esriSFS",
+             "color": [
+              177,
+              89,
+              40,
+              255
+             ],
+             "outline": {
+              "type": "esriSLS",
+              "color": [
+               110,
+               110,
+               110,
+               127
+              ],
+              "width": 0.7,
+              "style": "esriSLSSolid"
+             },
+             "style": "esriSFSSolid"
+            },
+            "values": [
+             [
+              "Oakland/Winchell"
+             ]
+            ]
+           },
+           {
+            "description": "Oakwood",
+            "label": "Oakwood",
+            "symbol": {
+             "type": "esriSFS",
+             "color": [
+              166,
+              206,
+              227,
+              255
+             ],
+             "outline": {
+              "type": "esriSLS",
+              "color": [
+               110,
+               110,
+               110,
+               127
+              ],
+              "width": 0.7,
+              "style": "esriSLSSolid"
+             },
+             "style": "esriSFSSolid"
+            },
+            "values": [
+             [
+              "Oakwood"
+             ]
+            ]
+           },
+           {
+            "description": "Parkview Hills",
+            "label": "Parkview Hills",
+            "symbol": {
+             "type": "esriSFS",
+             "color": [
+              31,
+              120,
+              180,
+              255
+             ],
+             "outline": {
+              "type": "esriSLS",
+              "color": [
+               110,
+               110,
+               110,
+               127
+              ],
+              "width": 0.7,
+              "style": "esriSLSSolid"
+             },
+             "style": "esriSFSSolid"
+            },
+            "values": [
+             [
+              "Parkview Hills"
+             ]
+            ]
+           },
+           {
+            "description": "South Westnedge",
+            "label": "South Westnedge",
+            "symbol": {
+             "type": "esriSFS",
+             "color": [
+              178,
+              223,
+              138,
+              255
+             ],
+             "outline": {
+              "type": "esriSLS",
+              "color": [
+               110,
+               110,
+               110,
+               127
+              ],
+              "width": 0.7,
+              "style": "esriSLSSolid"
+             },
+             "style": "esriSFSSolid"
+            },
+            "values": [
+             [
+              "South Westnedge"
+             ]
+            ]
+           },
+           {
+            "description": "Southside",
+            "label": "Southside",
+            "symbol": {
+             "type": "esriSFS",
+             "color": [
+              51,
+              160,
+              44,
+              255
+             ],
+             "outline": {
+              "type": "esriSLS",
+              "color": [
+               110,
+               110,
+               110,
+               127
+              ],
+              "width": 0.7,
+              "style": "esriSLSSolid"
+             },
+             "style": "esriSFSSolid"
+            },
+            "values": [
+             [
+              "Southside"
+             ]
+            ]
+           },
+           {
+            "description": "Stuart",
+            "label": "Stuart",
+            "symbol": {
+             "type": "esriSFS",
+             "color": [
+              0,
+              255,
+              197,
+              255
+             ],
+             "outline": {
+              "type": "esriSLS",
+              "color": [
+               110,
+               110,
+               110,
+               127
+              ],
+              "width": 0.698,
+              "style": "esriSLSSolid"
+             },
+             "style": "esriSFSSolid"
+            },
+            "values": [
+             [
+              "Stuart"
+             ]
+            ]
+           },
+           {
+            "description": "Vine",
+            "label": "Vine",
+            "symbol": {
+             "type": "esriSFS",
+             "color": [
+              227,
+              26,
+              28,
+              255
+             ],
+             "outline": {
+              "type": "esriSLS",
+              "color": [
+               110,
+               110,
+               110,
+               127
+              ],
+              "width": 0.7,
+              "style": "esriSLSSolid"
+             },
+             "style": "esriSFSSolid"
+            },
+            "values": [
+             [
+              "Vine"
+             ]
+            ]
+           },
+           {
+            "description": "WMU/KRPH",
+            "label": "WMU/KRPH",
+            "symbol": {
+             "type": "esriSFS",
+             "color": [
+              253,
+              191,
+              111,
+              255
+             ],
+             "outline": {
+              "type": "esriSLS",
+              "color": [
+               110,
+               110,
+               110,
+               127
+              ],
+              "width": 0.7,
+              "style": "esriSLSSolid"
+             },
+             "style": "esriSFSSolid"
+            },
+            "values": [
+             [
+              "WMU/KRPH"
+             ]
+            ]
+           },
+           {
+            "description": "West Main Hill",
+            "label": "West Main Hill",
+            "symbol": {
+             "type": "esriSFS",
+             "color": [
+              255,
+              127,
+              0,
+              255
+             ],
+             "outline": {
+              "type": "esriSLS",
+              "color": [
+               110,
+               110,
+               110,
+               127
+              ],
+              "width": 0.7,
+              "style": "esriSLSSolid"
+             },
+             "style": "esriSFSSolid"
+            },
+            "values": [
+             [
+              "West Main Hill"
+             ]
+            ]
+           },
+           {
+            "description": "Westnedge Hill",
+            "label": "Westnedge Hill",
+            "symbol": {
+             "type": "esriSFS",
+             "color": [
+              202,
+              178,
+              214,
+              255
+             ],
+             "outline": {
+              "type": "esriSLS",
+              "color": [
+               110,
+               110,
+               110,
+               127
+              ],
+              "width": 0.7,
+              "style": "esriSLSSolid"
+             },
+             "style": "esriSFSSolid"
+            },
+            "values": [
+             [
+              "Westnedge Hill"
+             ]
+            ]
+           },
+           {
+            "description": "Westwood",
+            "label": "Westwood",
+            "symbol": {
+             "type": "esriSFS",
+             "color": [
+              106,
+              61,
+              154,
+              255
+             ],
+             "outline": {
+              "type": "esriSLS",
+              "color": [
+               110,
+               110,
+               110,
+               127
+              ],
+              "width": 0.7,
+              "style": "esriSLSSolid"
+             },
+             "style": "esriSFSSolid"
+            },
+            "values": [
+             [
+              "Westwood"
+             ]
+            ]
+           }
+          ]
+         }
+        ],
+        "uniqueValueInfos": [
+         {
+          "description": "Arcadia",
+          "label": "Arcadia",
+          "symbol": {
+           "type": "esriSFS",
+           "color": [
+            166,
+            206,
+            227,
+            255
+           ],
+           "outline": {
+            "type": "esriSLS",
+            "color": [
+             110,
+             110,
+             110,
+             127
+            ],
+            "width": 0.7,
+            "style": "esriSLSSolid"
+           },
+           "style": "esriSFSSolid"
+          },
+          "value": "Arcadia"
+         },
+         {
+          "description": "Burke Acres",
+          "label": "Burke Acres",
+          "symbol": {
+           "type": "esriSFS",
+           "color": [
+            31,
+            120,
+            180,
+            255
+           ],
+           "outline": {
+            "type": "esriSLS",
+            "color": [
+             110,
+             110,
+             110,
+             127
+            ],
+            "width": 0.7,
+            "style": "esriSLSSolid"
+           },
+           "style": "esriSFSSolid"
+          },
+          "value": "Burke Acres"
+         },
+         {
+          "description": "CBD",
+          "label": "CBD",
+          "symbol": {
+           "type": "esriSFS",
+           "color": [
+            178,
+            223,
+            138,
+            255
+           ],
+           "outline": {
+            "type": "esriSLS",
+            "color": [
+             110,
+             110,
+             110,
+             127
+            ],
+            "width": 0.7,
+            "style": "esriSLSSolid"
+           },
+           "style": "esriSFSSolid"
+          },
+          "value": "CBD"
+         },
+         {
+          "description": "Colony Farm",
+          "label": "Colony Farm",
+          "symbol": {
+           "type": "esriSFS",
+           "color": [
+            51,
+            160,
+            44,
+            255
+           ],
+           "outline": {
+            "type": "esriSLS",
+            "color": [
+             110,
+             110,
+             110,
+             127
+            ],
+            "width": 0.7,
+            "style": "esriSLSSolid"
+           },
+           "style": "esriSFSSolid"
+          },
+          "value": "Colony Farm"
+         },
+         {
+          "description": "Douglas",
+          "label": "Douglas",
+          "symbol": {
+           "type": "esriSFS",
+           "color": [
+            251,
+            154,
+            153,
+            255
+           ],
+           "outline": {
+            "type": "esriSLS",
+            "color": [
+             110,
+             110,
+             110,
+             127
+            ],
+            "width": 0.7,
+            "style": "esriSLSSolid"
+           },
+           "style": "esriSFSSolid"
+          },
+          "value": "Douglas"
+         },
+         {
+          "description": "Eastside",
+          "label": "Eastside",
+          "symbol": {
+           "type": "esriSFS",
+           "color": [
+            227,
+            26,
+            28,
+            255
+           ],
+           "outline": {
+            "type": "esriSLS",
+            "color": [
+             110,
+             110,
+             110,
+             127
+            ],
+            "width": 0.7,
+            "style": "esriSLSSolid"
+           },
+           "style": "esriSFSSolid"
+          },
+          "value": "Eastside"
+         },
+         {
+          "description": "Edison",
+          "label": "Edison",
+          "symbol": {
+           "type": "esriSFS",
+           "color": [
+            253,
+            191,
+            111,
+            255
+           ],
+           "outline": {
+            "type": "esriSLS",
+            "color": [
+             110,
+             110,
+             110,
+             127
+            ],
+            "width": 0.7,
+            "style": "esriSLSSolid"
+           },
+           "style": "esriSFSSolid"
+          },
+          "value": "Edison"
+         },
+         {
+          "description": "Hill N' Brook",
+          "label": "Hill N' Brook",
+          "symbol": {
+           "type": "esriSFS",
+           "color": [
+            255,
+            127,
+            0,
+            255
+           ],
+           "outline": {
+            "type": "esriSLS",
+            "color": [
+             110,
+             110,
+             110,
+             127
+            ],
+            "width": 0.7,
+            "style": "esriSLSSolid"
+           },
+           "style": "esriSFSSolid"
+          },
+          "value": "Hill N' Brook"
+         },
+         {
+          "description": "Knollwood",
+          "label": "Knollwood",
+          "symbol": {
+           "type": "esriSFS",
+           "color": [
+            202,
+            178,
+            214,
+            255
+           ],
+           "outline": {
+            "type": "esriSLS",
+            "color": [
+             110,
+             110,
+             110,
+             127
+            ],
+            "width": 0.7,
+            "style": "esriSLSSolid"
+           },
+           "style": "esriSFSSolid"
+          },
+          "value": "Knollwood"
+         },
+         {
+          "description": "Milwood",
+          "label": "Milwood",
+          "symbol": {
+           "type": "esriSFS",
+           "color": [
+            106,
+            61,
+            154,
+            255
+           ],
+           "outline": {
+            "type": "esriSLS",
+            "color": [
+             110,
+             110,
+             110,
+             127
+            ],
+            "width": 0.7,
+            "style": "esriSLSSolid"
+           },
+           "style": "esriSFSSolid"
+          },
+          "value": "Milwood"
+         },
+         {
+          "description": "Northside",
+          "label": "Northside",
+          "symbol": {
+           "type": "esriSFS",
+           "color": [
+            255,
+            255,
+            153,
+            255
+           ],
+           "outline": {
+            "type": "esriSLS",
+            "color": [
+             110,
+             110,
+             110,
+             127
+            ],
+            "width": 0.7,
+            "style": "esriSLSSolid"
+           },
+           "style": "esriSFSSolid"
+          },
+          "value": "Northside"
+         },
+         {
+          "description": "Oakland/Winchell",
+          "label": "Oakland/Winchell",
+          "symbol": {
+           "type": "esriSFS",
+           "color": [
+            177,
+            89,
+            40,
+            255
+           ],
+           "outline": {
+            "type": "esriSLS",
+            "color": [
+             110,
+             110,
+             110,
+             127
+            ],
+            "width": 0.7,
+            "style": "esriSLSSolid"
+           },
+           "style": "esriSFSSolid"
+          },
+          "value": "Oakland/Winchell"
+         },
+         {
+          "description": "Oakwood",
+          "label": "Oakwood",
+          "symbol": {
+           "type": "esriSFS",
+           "color": [
+            166,
+            206,
+            227,
+            255
+           ],
+           "outline": {
+            "type": "esriSLS",
+            "color": [
+             110,
+             110,
+             110,
+             127
+            ],
+            "width": 0.7,
+            "style": "esriSLSSolid"
+           },
+           "style": "esriSFSSolid"
+          },
+          "value": "Oakwood"
+         },
+         {
+          "description": "Parkview Hills",
+          "label": "Parkview Hills",
+          "symbol": {
+           "type": "esriSFS",
+           "color": [
+            31,
+            120,
+            180,
+            255
+           ],
+           "outline": {
+            "type": "esriSLS",
+            "color": [
+             110,
+             110,
+             110,
+             127
+            ],
+            "width": 0.7,
+            "style": "esriSLSSolid"
+           },
+           "style": "esriSFSSolid"
+          },
+          "value": "Parkview Hills"
+         },
+         {
+          "description": "South Westnedge",
+          "label": "South Westnedge",
+          "symbol": {
+           "type": "esriSFS",
+           "color": [
+            178,
+            223,
+            138,
+            255
+           ],
+           "outline": {
+            "type": "esriSLS",
+            "color": [
+             110,
+             110,
+             110,
+             127
+            ],
+            "width": 0.7,
+            "style": "esriSLSSolid"
+           },
+           "style": "esriSFSSolid"
+          },
+          "value": "South Westnedge"
+         },
+         {
+          "description": "Southside",
+          "label": "Southside",
+          "symbol": {
+           "type": "esriSFS",
+           "color": [
+            51,
+            160,
+            44,
+            255
+           ],
+           "outline": {
+            "type": "esriSLS",
+            "color": [
+             110,
+             110,
+             110,
+             127
+            ],
+            "width": 0.7,
+            "style": "esriSLSSolid"
+           },
+           "style": "esriSFSSolid"
+          },
+          "value": "Southside"
+         },
+         {
+          "description": "Stuart",
+          "label": "Stuart",
+          "symbol": {
+           "type": "esriSFS",
+           "color": [
+            0,
+            255,
+            197,
+            255
+           ],
+           "outline": {
+            "type": "esriSLS",
+            "color": [
+             110,
+             110,
+             110,
+             127
+            ],
+            "width": 0.698,
+            "style": "esriSLSSolid"
+           },
+           "style": "esriSFSSolid"
+          },
+          "value": "Stuart"
+         },
+         {
+          "description": "Vine",
+          "label": "Vine",
+          "symbol": {
+           "type": "esriSFS",
+           "color": [
+            227,
+            26,
+            28,
+            255
+           ],
+           "outline": {
+            "type": "esriSLS",
+            "color": [
+             110,
+             110,
+             110,
+             127
+            ],
+            "width": 0.7,
+            "style": "esriSLSSolid"
+           },
+           "style": "esriSFSSolid"
+          },
+          "value": "Vine"
+         },
+         {
+          "description": "WMU/KRPH",
+          "label": "WMU/KRPH",
+          "symbol": {
+           "type": "esriSFS",
+           "color": [
+            253,
+            191,
+            111,
+            255
+           ],
+           "outline": {
+            "type": "esriSLS",
+            "color": [
+             110,
+             110,
+             110,
+             127
+            ],
+            "width": 0.7,
+            "style": "esriSLSSolid"
+           },
+           "style": "esriSFSSolid"
+          },
+          "value": "WMU/KRPH"
+         },
+         {
+          "description": "West Main Hill",
+          "label": "West Main Hill",
+          "symbol": {
+           "type": "esriSFS",
+           "color": [
+            255,
+            127,
+            0,
+            255
+           ],
+           "outline": {
+            "type": "esriSLS",
+            "color": [
+             110,
+             110,
+             110,
+             127
+            ],
+            "width": 0.7,
+            "style": "esriSLSSolid"
+           },
+           "style": "esriSFSSolid"
+          },
+          "value": "West Main Hill"
+         },
+         {
+          "description": "Westnedge Hill",
+          "label": "Westnedge Hill",
+          "symbol": {
+           "type": "esriSFS",
+           "color": [
+            202,
+            178,
+            214,
+            255
+           ],
+           "outline": {
+            "type": "esriSLS",
+            "color": [
+             110,
+             110,
+             110,
+             127
+            ],
+            "width": 0.7,
+            "style": "esriSLSSolid"
+           },
+           "style": "esriSFSSolid"
+          },
+          "value": "Westnedge Hill"
+         },
+         {
+          "description": "Westwood",
+          "label": "Westwood",
+          "symbol": {
+           "type": "esriSFS",
+           "color": [
+            106,
+            61,
+            154,
+            255
+           ],
+           "outline": {
+            "type": "esriSLS",
+            "color": [
+             110,
+             110,
+             110,
+             127
+            ],
+            "width": 0.7,
+            "style": "esriSLSSolid"
+           },
+           "style": "esriSFSSolid"
+          },
+          "value": "Westwood"
+         }
+        ]
+       }
+      },
+      "source": {
+       "type": "mapLayer",
+       "mapLayerId": 16
+      }
+     },
+     "showLegend": true,
+     "minScale": 0,
+     "maxScale": 0,
+     "parentLayerId": -1,
+     "disablePopup": false,
+     "popupInfo": {
+      "popupElements": [
+       {
+        "type": "fields",
+        "fieldInfos": [
+         {
+          "fieldName": "NAME",
+          "isEditable": true,
+          "label": "Name",
+          "visible": true
+         },
+         {
+          "fieldName": "BLKGRANT",
+          "isEditable": true,
+          "label": "Block Grant",
+          "visible": true
+         },
+         {
+          "fieldName": "Acreage",
+          "format": {
+           "digitSeparator": false,
+           "places": 1
+          },
+          "isEditable": true,
+          "label": "Acreage",
+          "visible": true
+         },
+         {
+          "fieldName": "Association_Status",
+          "isEditable": true,
+          "label": "Has Neighborhood Association?",
+          "visible": true
+         },
+         {
+          "fieldName": "Plan_Status",
+          "isEditable": true,
+          "label": "Has Neighborhood Plan?",
+          "visible": true
+         },
+         {
+          "fieldName": "Contact",
+          "isEditable": true,
+          "label": "Questions?",
+          "visible": true
+         }
+        ]
+       }
+      ],
+      "expressionInfos": [
+       {
+        "name": "displayExp",
+        "title": "Display Expression",
+        "expression": "$feature.NAME",
+        "returnType": "string"
+       }
+      ],
+      "fieldInfos": [
+       {
+        "fieldName": "NAME",
+        "isEditable": true,
+        "label": "Name",
+        "visible": true
+       },
+       {
+        "fieldName": "BLKGRANT",
+        "isEditable": true,
+        "label": "Block Grant",
+        "visible": true
+       },
+       {
+        "fieldName": "Acreage",
+        "format": {
+         "digitSeparator": false,
+         "places": 1
+        },
+        "isEditable": true,
+        "label": "Acreage",
+        "visible": true
+       },
+       {
+        "fieldName": "Association_Status",
+        "isEditable": true,
+        "label": "Has Neighborhood Association?",
+        "visible": true
+       },
+       {
+        "fieldName": "Plan_Status",
+        "isEditable": true,
+        "label": "Has Neighborhood Plan?",
+        "visible": true
+       },
+       {
+        "fieldName": "Contact",
+        "isEditable": true,
+        "label": "Questions?",
+        "visible": true
+       }
+      ],
+      "title": "City Neighborhoods"
+     },
+     "name": "Neighborhoods",
+     "defaultVisibility": false
+    }
+   ],
+   "visibleLayers": [
+    2,
+    4,
+    5,
+    7,
+    8,
+    10,
+    11,
+    12,
+    14
+   ]
+  },
+  {
+   "id": "Parcel_Map_3135",
+   "showLegend": true,
+   "opacity": 1,
+   "title": "Parcel Map",
+   "url": "https://gis.kalamazoocity.org/hosting/rest/services/General_Items/Parcel_Map/MapServer",
+   "visibility": true,
+   "itemId": "65037023d1e8479685680a893322e265",
+   "layerType": "ArcGISMapServiceLayer",
+   "layers": [
+    {
+     "id": 0,
+     "layerDefinition": {
+      "drawingInfo": {
+       "showLabels": false,
+       "transparency": 0,
+       "renderer": {
+        "type": "simple",
+        "symbol": {
+         "type": "esriSFS",
+         "color": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "outline": {
+          "type": "esriSLS",
+          "color": [
+           115,
+           0,
+           0,
+           255
+          ],
+          "width": 0.75,
+          "style": "esriSLSSolid"
+         },
+         "style": "esriSFSSolid"
+        }
+       }
+      },
+      "source": {
+       "type": "mapLayer",
+       "mapLayerId": 0
+      }
+     },
+     "showLegend": true,
+     "minScale": 0,
+     "maxScale": 0,
+     "parentLayerId": -1,
+     "disablePopup": false,
+     "popupInfo": {
+      "popupElements": [
+       {
+        "type": "text",
+        "text": "<div><b>Street Address:<br /></b>{dbo.Assessing_Join_View.propstreetcombined}</div><div><br /></div><b>Taxpayer:<br /><span style='font-weight: 400;'>{dbo.Assessing_Join_View.taxpayname}<br />\u00a0</span></b>\u00a0<br /><div><b>Taxpayer Address:</b>\u00a0<br />{dbo.Assessing_Join_View.taxpaystreetaddr}<br />{dbo.Assessing_Join_View.taxpaycity},\u00a0{dbo.Assessing_Join_View.taxpaystate}<br />{dbo.Assessing_Join_View.taxpayzip}\u00a0<br /></div>\u00a0<br /><div style='text-align: center;'><a href='https://bsaonline.com/SiteSearch/SiteSearchDetails?SearchFocus=Assessing&amp;SearchCategory=Name&amp;SearchText=s&amp;uid=233&amp;PageIndex=1&amp;ReferenceKey={GIS_General_Test.DBO.Parcels.PIN}&amp;ReferenceType=0&amp;SortBy=&amp;SearchOrigin=0&amp;sitetransition=true' target='_blank' rel='nofollow ugc noopener noreferrer'><font size='4'><b>Click here to view additional property information.</b></font></a></div>"
+       }
+      ],
+      "description": "<div><b>Street Address:<br /></b>{dbo.Assessing_Join_View.propstreetcombined}</div><div><br /></div><b>Taxpayer:<br /><span style='font-weight: 400;'>{dbo.Assessing_Join_View.taxpayname}<br />\u00a0</span></b>\u00a0<br /><div><b>Taxpayer Address:</b>\u00a0<br />{dbo.Assessing_Join_View.taxpaystreetaddr}<br />{dbo.Assessing_Join_View.taxpaycity},\u00a0{dbo.Assessing_Join_View.taxpaystate}<br />{dbo.Assessing_Join_View.taxpayzip}\u00a0<br /></div>\u00a0<br /><div style='text-align: center;'><a href='https://bsaonline.com/SiteSearch/SiteSearchDetails?SearchFocus=Assessing&amp;SearchCategory=Name&amp;SearchText=s&amp;uid=233&amp;PageIndex=1&amp;ReferenceKey={GIS_General_Test.DBO.Parcels.PIN}&amp;ReferenceType=0&amp;SortBy=&amp;SearchOrigin=0&amp;sitetransition=true' target='_blank' rel='nofollow ugc noopener noreferrer'><font size='4'><b>Click here to view additional property information.</b></font></a></div>",
+      "fieldInfos": [
+       {
+        "fieldName": "GIS_General_Test.DBO.Parcels.OBJECTID",
+        "format": {
+         "digitSeparator": false,
+         "places": 0
+        },
+        "isEditable": false,
+        "label": "OBJECTID",
+        "visible": true
+       },
+       {
+        "fieldName": "GIS_General_Test.DBO.Parcels.ID",
+        "format": {
+         "digitSeparator": false,
+         "places": 0
+        },
+        "isEditable": true,
+        "label": "ID",
+        "visible": true
+       },
+       {
+        "fieldName": "GIS_General_Test.DBO.Parcels.SBC",
+        "isEditable": true,
+        "label": "SBC",
+        "visible": true
+       },
+       {
+        "fieldName": "GIS_General_Test.DBO.Parcels.PIN",
+        "isEditable": true,
+        "label": "PIN",
+        "visible": true
+       },
+       {
+        "fieldName": "GIS_General_Test.DBO.Parcels.created_date",
+        "format": {
+         "dateFormat": "shortDateShortTime",
+         "digitSeparator": false
+        },
+        "isEditable": false,
+        "label": "created_date",
+        "visible": true
+       },
+       {
+        "fieldName": "GIS_General_Test.DBO.Parcels.last_edited_user",
+        "isEditable": false,
+        "label": "last_edited_user",
+        "visible": true
+       },
+       {
+        "fieldName": "GIS_General_Test.DBO.Parcels.last_edited_date",
+        "format": {
+         "dateFormat": "shortDateShortTime",
+         "digitSeparator": false
+        },
+        "isEditable": false,
+        "label": "last_edited_date",
+        "visible": true
+       },
+       {
+        "fieldName": "GIS_General_Test.DBO.Parcels.GlobalID",
+        "isEditable": false,
+        "label": "GlobalID",
+        "visible": true
+       },
+       {
+        "fieldName": "GIS_General_Test.DBO.Parcels.created_user",
+        "isEditable": false,
+        "label": "created_user",
+        "visible": true
+       },
+       {
+        "fieldName": "Shape.STArea()",
+        "format": {
+         "digitSeparator": false,
+         "places": 6
+        },
+        "isEditable": false,
+        "label": "Shape.STArea()",
+        "visible": true
+       },
+       {
+        "fieldName": "Shape.STLength()",
+        "format": {
+         "digitSeparator": false,
+         "places": 6
+        },
+        "isEditable": false,
+        "label": "Shape.STLength()",
+        "visible": true
+       },
+       {
+        "fieldName": "GIS_General_Test.DBO.Parcels.Shape",
+        "isEditable": false,
+        "label": "Shape",
+        "visible": false
+       },
+       {
+        "fieldName": "dbo.Assessing_Join_View.pnum",
+        "isEditable": false,
+        "label": "pnum",
+        "visible": false
+       },
+       {
+        "fieldName": "dbo.Assessing_Join_View.taxpayname",
+        "isEditable": false,
+        "label": "taxpayname",
+        "visible": false
+       },
+       {
+        "fieldName": "dbo.Assessing_Join_View.propaddrnum",
+        "format": {
+         "digitSeparator": true,
+         "places": 2
+        },
+        "isEditable": false,
+        "label": "propaddrnum",
+        "visible": false
+       },
+       {
+        "fieldName": "dbo.Assessing_Join_View.unitorapt",
+        "isEditable": false,
+        "label": "unitorapt",
+        "visible": false
+       },
+       {
+        "fieldName": "dbo.Assessing_Join_View.propstreetcombined",
+        "isEditable": false,
+        "label": "propstreetcombined",
+        "visible": false
+       },
+       {
+        "fieldName": "dbo.Assessing_Join_View.propcity",
+        "isEditable": false,
+        "label": "propcity",
+        "visible": false
+       },
+       {
+        "fieldName": "dbo.Assessing_Join_View.propstate",
+        "isEditable": false,
+        "label": "propstate",
+        "visible": false
+       },
+       {
+        "fieldName": "dbo.Assessing_Join_View.propzip",
+        "isEditable": false,
+        "label": "propzip",
+        "visible": false
+       },
+       {
+        "fieldName": "dbo.Assessing_Join_View.taxpaycareof",
+        "isEditable": false,
+        "label": "taxpaycareof",
+        "visible": false
+       },
+       {
+        "fieldName": "dbo.Assessing_Join_View.taxpaystreetaddr",
+        "isEditable": false,
+        "label": "taxpaystreetaddr",
+        "visible": false
+       },
+       {
+        "fieldName": "dbo.Assessing_Join_View.taxpaycity",
+        "isEditable": false,
+        "label": "taxpaycity",
+        "visible": false
+       },
+       {
+        "fieldName": "dbo.Assessing_Join_View.taxpaystate",
+        "isEditable": false,
+        "label": "taxpaystate",
+        "visible": false
+       },
+       {
+        "fieldName": "dbo.Assessing_Join_View.taxpayzip",
+        "isEditable": false,
+        "label": "taxpayzip",
+        "visible": false
+       },
+       {
+        "fieldName": "dbo.Assessing_Join_View.totalacres",
+        "format": {
+         "digitSeparator": true,
+         "places": 2
+        },
+        "isEditable": false,
+        "label": "totalacres",
+        "visible": false
+       },
+       {
+        "fieldName": "dbo.Assessing_Join_View.propclass",
+        "isEditable": false,
+        "label": "propclass",
+        "visible": false
+       },
+       {
+        "fieldName": "dbo.Assessing_Join_View.exemptcode",
+        "isEditable": false,
+        "label": "exemptcode",
+        "visible": false
+       },
+       {
+        "fieldName": "dbo.Assessing_Join_View.schooldist",
+        "isEditable": false,
+        "label": "schooldist",
+        "visible": false
+       },
+       {
+        "fieldName": "dbo.Assessing_Join_View.Taxable",
+        "format": {
+         "digitSeparator": true,
+         "places": 2
+        },
+        "isEditable": false,
+        "label": "Taxable",
+        "visible": false
+       },
+       {
+        "fieldName": "dbo.Assessing_Join_View.SEV",
+        "format": {
+         "digitSeparator": true,
+         "places": 2
+        },
+        "isEditable": false,
+        "label": "SEV",
+        "visible": false
+       },
+       {
+        "fieldName": "dbo.Assessing_Join_View.HOMESTEAD",
+        "format": {
+         "digitSeparator": true,
+         "places": 2
+        },
+        "isEditable": false,
+        "label": "HOMESTEAD",
+        "visible": false
+       },
+       {
+        "fieldName": "dbo.Assessing_Join_View.Year_Built",
+        "format": {
+         "digitSeparator": true,
+         "places": 0
+        },
+        "isEditable": false,
+        "label": "Year_Built",
+        "visible": false
+       },
+       {
+        "fieldName": "dbo.Assessing_Join_View.legal",
+        "isEditable": false,
+        "label": "legal",
+        "visible": false
+       },
+       {
+        "fieldName": "GIS_General_Test.DBO.Parcels.Bulk_Trash_Zone",
+        "isEditable": false,
+        "label": "Bulk_Trash_Zone",
+        "visible": false
+       },
+       {
+        "fieldName": "GIS_General_Test.DBO.Parcels.Block_Group",
+        "isEditable": false,
+        "label": "Block_Group",
+        "visible": false
+       },
+       {
+        "fieldName": "dbo.Assessing_Join_View.neighborhood",
+        "isEditable": false,
+        "label": "dbo.Assessing_Join_View.neighborhood",
+        "visible": false
+       },
+       {
+        "fieldName": "dbo.Assessing_Join_View.dontshowonprd",
+        "format": {
+         "digitSeparator": true,
+         "places": 0
+        },
+        "isEditable": false,
+        "label": "dbo.Assessing_Join_View.dontshowonprd",
+        "visible": false
+       }
+      ],
+      "title": "Parcel Number {GIS_General_Test.DBO.Parcels.PIN}"
+     },
+     "name": "Parcel",
+     "defaultVisibility": true
+    },
+    {
+     "id": 1,
+     "layerDefinition": {
+      "drawingInfo": {
+       "labelingInfo": [
+        {
+         "labelExpression": "[dbo.Assessing_Join_View.taxpayname]",
+         "labelExpressionInfo": {
+          "expression": "$feature[\"dbo.Assessing_Join_View.taxpayname\"]",
+          "title": "New expression"
+         },
+         "labelPlacement": "esriServerPolygonPlacementAlwaysHorizontal",
+         "maxScale": 0,
+         "minScale": 24000,
+         "repeatLabel": true,
+         "symbol": {
+          "type": "esriTS",
+          "color": [
+           0,
+           0,
+           0,
+           255
+          ],
+          "font": {
+           "family": "Arial",
+           "size": 8.25
+          },
+          "horizontalAlignment": "left",
+          "kerning": true,
+          "haloColor": [
+           255,
+           255,
+           255,
+           255
+          ],
+          "haloSize": 0.75,
+          "rightToLeft": false,
+          "rotated": false,
+          "text": "",
+          "verticalAlignment": "baseline",
+          "xoffset": 0,
+          "yoffset": 0,
+          "angle": 0
+         },
+         "useCodedValues": true
+        }
+       ],
+       "showLabels": true,
+       "transparency": 0,
+       "renderer": {
+        "type": "simple",
+        "symbol": {
+         "type": "esriSFS",
+         "color": [
+          240,
+          240,
+          240,
+          0
+         ],
+         "style": "esriSFSSolid"
+        }
+       }
+      },
+      "source": {
+       "type": "mapLayer",
+       "mapLayerId": 1
+      }
+     },
+     "showLegend": false,
+     "minScale": 1500,
+     "maxScale": 0,
+     "parentLayerId": -1,
+     "disablePopup": false,
+     "name": "Taxpayer",
+     "defaultVisibility": false
+    },
+    {
+     "id": 2,
+     "layerDefinition": {
+      "drawingInfo": {
+       "labelingInfo": [
+        {
+         "labelExpression": "[dbo.Assessing_Join_View.propstreetcombined]",
+         "labelExpressionInfo": {
+          "expression": "$feature[\"dbo.Assessing_Join_View.propstreetcombined\"]",
+          "title": "New expression"
+         },
+         "labelPlacement": "esriServerPolygonPlacementAlwaysHorizontal",
+         "maxScale": 0,
+         "minScale": 24000,
+         "repeatLabel": true,
+         "symbol": {
+          "type": "esriTS",
+          "color": [
+           0,
+           0,
+           0,
+           255
+          ],
+          "font": {
+           "family": "Arial",
+           "size": 8.25
+          },
+          "horizontalAlignment": "left",
+          "kerning": true,
+          "haloColor": [
+           255,
+           255,
+           255,
+           255
+          ],
+          "haloSize": 0.75,
+          "rightToLeft": false,
+          "rotated": false,
+          "text": "",
+          "verticalAlignment": "baseline",
+          "xoffset": 0,
+          "yoffset": 0,
+          "angle": 0
+         },
+         "useCodedValues": true
+        }
+       ],
+       "showLabels": true,
+       "transparency": 0,
+       "renderer": {
+        "type": "simple",
+        "symbol": {
+         "type": "esriSFS",
+         "color": [
+          255,
+          255,
+          255,
+          0
+         ],
+         "style": "esriSFSSolid"
+        }
+       }
+      },
+      "source": {
+       "type": "mapLayer",
+       "mapLayerId": 2
+      }
+     },
+     "showLegend": false,
+     "minScale": 1499.9999999990853,
+     "maxScale": 0,
+     "parentLayerId": -1,
+     "disablePopup": false,
+     "name": "Address",
+     "defaultVisibility": true
+    },
+    {
+     "id": 3,
+     "layerDefinition": {
+      "drawingInfo": {
+       "labelingInfo": [
+        {
+         "labelExpression": "[GIS_General_Test.DBO.Parcels.PIN]",
+         "labelExpressionInfo": {
+          "expression": "$feature[\"GIS_General_Test.DBO.Parcels.PIN\"]"
+         },
+         "labelPlacement": "esriServerPolygonPlacementAlwaysHorizontal",
+         "maxScale": 0,
+         "minScale": 24000,
+         "repeatLabel": true,
+         "symbol": {
+          "type": "esriTS",
+          "color": [
+           0,
+           0,
+           0,
+           255
+          ],
+          "font": {
+           "family": "Arial",
+           "size": 8.25
+          },
+          "horizontalAlignment": "left",
+          "kerning": true,
+          "haloColor": [
+           255,
+           255,
+           255,
+           255
+          ],
+          "haloSize": 0.75,
+          "rightToLeft": false,
+          "rotated": false,
+          "text": "",
+          "verticalAlignment": "baseline",
+          "xoffset": 0,
+          "yoffset": 0,
+          "angle": 0
+         },
+         "useCodedValues": true
+        }
+       ],
+       "showLabels": true,
+       "transparency": 0,
+       "renderer": {
+        "type": "simple",
+        "symbol": {
+         "type": "esriSFS",
+         "color": [
+          240,
+          240,
+          240,
+          0
+         ],
+         "style": "esriSFSSolid"
+        }
+       }
+      },
+      "source": {
+       "type": "mapLayer",
+       "mapLayerId": 3
+      }
+     },
+     "showLegend": false,
+     "minScale": 1499.9999999990853,
+     "maxScale": 0,
+     "parentLayerId": -1,
+     "disablePopup": false,
+     "name": "Parcel Number",
+     "defaultVisibility": false
+    }
+   ],
+   "visibleLayers": [
+    0,
+    2
+   ]
+  },
+  {
+   "id": "Economic_Development_Areas_9973",
+   "opacity": 1,
+   "title": "Economic Development Areas",
+   "url": "https://gis.kalamazoocity.org/hosting/rest/services/Planning/Economic_Development_Areas/MapServer",
+   "visibility": false,
+   "itemId": "73fbe4577e5f4f6f93585d9af83b28df",
+   "layerType": "ArcGISMapServiceLayer",
+   "layers": [
+    {
+     "id": 0,
+     "popupInfo": {
+      "popupElements": [
+       {
+        "type": "fields"
+       }
+      ],
+      "fieldInfos": [
+       {
+        "fieldName": "GIS_General_Test.DBO.Parcels.OBJECTID",
+        "isEditable": false,
+        "label": "OBJECTID",
+        "visible": false
+       },
+       {
+        "fieldName": "GIS_General_Test.DBO.Parcels.ID",
+        "format": {
+         "digitSeparator": true,
+         "places": 0
+        },
+        "isEditable": false,
+        "label": "ID",
+        "visible": false
+       },
+       {
+        "fieldName": "GIS_General_Test.DBO.Parcels.SBC",
+        "isEditable": false,
+        "label": "SBC",
+        "visible": false
+       },
+       {
+        "fieldName": "GIS_General_Test.DBO.Parcels.PIN",
+        "isEditable": false,
+        "label": "PIN",
+        "visible": false
+       },
+       {
+        "fieldName": "GIS_General_Test.DBO.Parcels.created_date",
+        "format": {
+         "dateFormat": "shortDateShortTime",
+         "digitSeparator": false
+        },
+        "isEditable": false,
+        "label": "created_date",
+        "visible": false
+       },
+       {
+        "fieldName": "GIS_General_Test.DBO.Parcels.last_edited_user",
+        "isEditable": false,
+        "label": "last_edited_user",
+        "visible": false
+       },
+       {
+        "fieldName": "GIS_General_Test.DBO.Parcels.last_edited_date",
+        "format": {
+         "dateFormat": "shortDateShortTime",
+         "digitSeparator": false
+        },
+        "isEditable": false,
+        "label": "last_edited_date",
+        "visible": false
+       },
+       {
+        "fieldName": "GIS_General_Test.DBO.Parcels.Shape",
+        "isEditable": false,
+        "label": "Shape",
+        "visible": false
+       },
+       {
+        "fieldName": "GIS_General_Test.DBO.Parcels.GlobalID",
+        "isEditable": false,
+        "label": "GlobalID",
+        "visible": false
+       },
+       {
+        "fieldName": "GIS_General_Test.DBO.Parcels.created_user",
+        "isEditable": false,
+        "label": "created_user",
+        "visible": false
+       },
+       {
+        "fieldName": "GIS_General_Test.DBO.Parcels.Bulk_Trash_Zone",
+        "isEditable": false,
+        "label": "Bulk_Trash_Zone",
+        "visible": false
+       },
+       {
+        "fieldName": "GIS_General_Test.DBO.Parcels.Block_Group",
+        "isEditable": false,
+        "label": "Block_Group",
+        "visible": false
+       },
+       {
+        "fieldName": "GIS_General_Test.dbo.City_Owned_Brownfield_Parcels.pnum",
+        "isEditable": false,
+        "label": "pnum",
+        "visible": false
+       },
+       {
+        "fieldName": "GIS_General_Test.dbo.City_Owned_Brownfield_Parcels.taxpayname",
+        "isEditable": false,
+        "label": "taxpayname",
+        "visible": true
+       },
+       {
+        "fieldName": "GIS_General_Test.dbo.City_Owned_Brownfield_Parcels.propaddrnum",
+        "format": {
+         "digitSeparator": true,
+         "places": 2
+        },
+        "isEditable": false,
+        "label": "propaddrnum",
+        "visible": true
+       },
+       {
+        "fieldName": "GIS_General_Test.dbo.City_Owned_Brownfield_Parcels.unitorapt",
+        "isEditable": false,
+        "label": "unitorapt",
+        "visible": true
+       },
+       {
+        "fieldName": "GIS_General_Test.dbo.City_Owned_Brownfield_Parcels.propstreetcombined",
+        "isEditable": false,
+        "label": "propstreetcombined",
+        "visible": true
+       },
+       {
+        "fieldName": "GIS_General_Test.dbo.City_Owned_Brownfield_Parcels.propcity",
+        "isEditable": false,
+        "label": "propcity",
+        "visible": true
+       },
+       {
+        "fieldName": "GIS_General_Test.dbo.City_Owned_Brownfield_Parcels.propstate",
+        "isEditable": false,
+        "label": "propstate",
+        "visible": true
+       },
+       {
+        "fieldName": "GIS_General_Test.dbo.City_Owned_Brownfield_Parcels.propzip",
+        "isEditable": false,
+        "label": "propzip",
+        "visible": true
+       },
+       {
+        "fieldName": "GIS_General_Test.dbo.City_Owned_Brownfield_Parcels.taxpaycareof",
+        "isEditable": false,
+        "label": "taxpaycareof",
+        "visible": true
+       },
+       {
+        "fieldName": "GIS_General_Test.dbo.City_Owned_Brownfield_Parcels.taxpaystreetaddr",
+        "isEditable": false,
+        "label": "taxpaystreetaddr",
+        "visible": true
+       },
+       {
+        "fieldName": "GIS_General_Test.dbo.City_Owned_Brownfield_Parcels.taxpaycity",
+        "isEditable": false,
+        "label": "taxpaycity",
+        "visible": true
+       },
+       {
+        "fieldName": "GIS_General_Test.dbo.City_Owned_Brownfield_Parcels.taxpaystate",
+        "isEditable": false,
+        "label": "taxpaystate",
+        "visible": true
+       },
+       {
+        "fieldName": "GIS_General_Test.dbo.City_Owned_Brownfield_Parcels.taxpayzip",
+        "isEditable": false,
+        "label": "taxpayzip",
+        "visible": true
+       },
+       {
+        "fieldName": "GIS_General_Test.dbo.City_Owned_Brownfield_Parcels.totalacres",
+        "format": {
+         "digitSeparator": true,
+         "places": 2
+        },
+        "isEditable": false,
+        "label": "totalacres",
+        "visible": true
+       },
+       {
+        "fieldName": "GIS_General_Test.dbo.City_Owned_Brownfield_Parcels.propclass",
+        "isEditable": false,
+        "label": "propclass",
+        "visible": true
+       },
+       {
+        "fieldName": "GIS_General_Test.dbo.City_Owned_Brownfield_Parcels.exemptcode",
+        "isEditable": false,
+        "label": "exemptcode",
+        "visible": true
+       },
+       {
+        "fieldName": "GIS_General_Test.dbo.City_Owned_Brownfield_Parcels.schooldist",
+        "isEditable": false,
+        "label": "schooldist",
+        "visible": true
+       },
+       {
+        "fieldName": "GIS_General_Test.dbo.City_Owned_Brownfield_Parcels.Taxable",
+        "format": {
+         "digitSeparator": true,
+         "places": 2
+        },
+        "isEditable": false,
+        "label": "Taxable",
+        "visible": true
+       },
+       {
+        "fieldName": "GIS_General_Test.dbo.City_Owned_Brownfield_Parcels.SEV",
+        "format": {
+         "digitSeparator": true,
+         "places": 2
+        },
+        "isEditable": false,
+        "label": "SEV",
+        "visible": true
+       },
+       {
+        "fieldName": "GIS_General_Test.dbo.City_Owned_Brownfield_Parcels.HOMESTEAD",
+        "format": {
+         "digitSeparator": true,
+         "places": 2
+        },
+        "isEditable": false,
+        "label": "HOMESTEAD",
+        "visible": true
+       },
+       {
+        "fieldName": "GIS_General_Test.dbo.City_Owned_Brownfield_Parcels.Year_Built",
+        "format": {
+         "digitSeparator": true,
+         "places": 0
+        },
+        "isEditable": false,
+        "label": "Year_Built",
+        "visible": true
+       },
+       {
+        "fieldName": "GIS_General_Test.dbo.City_Owned_Brownfield_Parcels.legal",
+        "isEditable": false,
+        "label": "legal",
+        "visible": true
+       }
+      ],
+      "title": "{GIS_General_Test.DBO.Parcels.PIN}"
+     }
+    },
+    {
+     "id": 1
+    },
+    {
+     "id": 2
+    },
+    {
+     "id": 3
+    },
+    {
+     "id": 4
+    }
+   ],
+   "visibleLayers": []
+  },
+  {
+   "id": "19c0acf6b06-layer-18",
+   "opacity": 1,
+   "title": "Voting Information",
+   "url": "https://gis.kalamazoocity.org/hosting/rest/services/General_Items/Voting_Information/MapServer",
+   "visibility": false,
+   "itemId": "43d8d31c97914654ac0dced2e5e15463",
+   "layerType": "ArcGISMapServiceLayer",
+   "layers": [
+    {
+     "id": 0,
+     "popupInfo": {
+      "popupElements": [
+       {
+        "type": "text",
+        "text": "<p>\n    <b>Location:\u00a0</b>{Location_Details}<br /><b>Address:\u00a0</b>{Address}<br />\u00a0<br /><a href='https://www.google.com/maps/dir/?api=1&amp;destination={Address}' target='_blank' rel='nofollow ugc noopener noreferrer'>Click Here for Directions</a></p>"
+       }
+      ],
+      "description": "<p>\n    <b>Location:\u00a0</b>{Location_Details}<br /><b>Address:\u00a0</b>{Address}<br />\u00a0<br /><a href='https://www.google.com/maps/dir/?api=1&amp;destination={Address}' target='_blank' rel='nofollow ugc noopener noreferrer'>Click Here for Directions</a></p>",
+      "fieldInfos": [
+       {
+        "fieldName": "Address",
+        "isEditable": true,
+        "label": "Address",
+        "visible": true
+       },
+       {
+        "fieldName": "Location_Details",
+        "isEditable": true,
+        "label": "Location Details",
+        "visible": true
+       },
+       {
+        "fieldName": "OBJECTID",
+        "isEditable": false,
+        "label": "OBJECTID",
+        "visible": false
+       },
+       {
+        "fieldName": "Shape",
+        "isEditable": false,
+        "label": "SHAPE",
+        "visible": false
+       },
+       {
+        "fieldName": "Directions",
+        "isEditable": false,
+        "label": "Directions",
+        "visible": false
+       },
+       {
+        "fieldName": "GlobalID",
+        "isEditable": false,
+        "label": "GlobalID",
+        "visible": false
+       },
+       {
+        "fieldName": "created_user",
+        "isEditable": false,
+        "label": "created_user",
+        "visible": false
+       },
+       {
+        "fieldName": "created_date",
+        "format": {
+         "dateFormat": "shortDateShortTime",
+         "digitSeparator": false
+        },
+        "isEditable": false,
+        "label": "created_date",
+        "visible": false
+       },
+       {
+        "fieldName": "last_edited_user",
+        "isEditable": false,
+        "label": "last_edited_user",
+        "visible": false
+       },
+       {
+        "fieldName": "last_edited_date",
+        "format": {
+         "dateFormat": "shortDateShortTime",
+         "digitSeparator": false
+        },
+        "isEditable": false,
+        "label": "last_edited_date",
+        "visible": false
+       }
+      ],
+      "title": "Ballot Drop-Off Box"
+     }
+    },
+    {
+     "id": 1,
+     "popupInfo": {
+      "popupElements": [
+       {
+        "type": "text",
+        "text": "<p><b>Precinct Number:\u00a0</b>{PRECINCT}<b><br />Location:\u00a0</b>{LOCATION}<b><br />Address:\u00a0</b>{ADDRESS}<br />\u00a0<a href='https://www.google.com/maps/dir/?api=1&amp;destination={Address}' target='_blank' rel='nofollow ugc noopener noreferrer'><br />Click Here for Directions</a>\n</p>"
+       }
+      ],
+      "description": "<p><b>Precinct Number:\u00a0</b>{PRECINCT}<b><br />Location:\u00a0</b>{LOCATION}<b><br />Address:\u00a0</b>{ADDRESS}<br />\u00a0<a href='https://www.google.com/maps/dir/?api=1&amp;destination={Address}' target='_blank' rel='nofollow ugc noopener noreferrer'><br />Click Here for Directions</a>\n</p>",
+      "fieldInfos": [
+       {
+        "fieldName": "LOCATION",
+        "isEditable": true,
+        "label": "Location",
+        "visible": true
+       },
+       {
+        "fieldName": "ADDRESS",
+        "isEditable": true,
+        "label": "Address",
+        "visible": true
+       },
+       {
+        "fieldName": "PRECINCT",
+        "format": {
+         "digitSeparator": false,
+         "places": 0
+        },
+        "isEditable": true,
+        "label": "Pricinct Number",
+        "visible": true
+       },
+       {
+        "fieldName": "OBJECTID",
+        "isEditable": false,
+        "label": "OBJECTID",
+        "visible": false
+       },
+       {
+        "fieldName": "Shape",
+        "isEditable": false,
+        "label": "Shape",
+        "visible": false
+       },
+       {
+        "fieldName": "Directions",
+        "isEditable": false,
+        "label": "Directions",
+        "visible": false
+       },
+       {
+        "fieldName": "GlobalID",
+        "isEditable": false,
+        "label": "GlobalID",
+        "visible": false
+       },
+       {
+        "fieldName": "created_user",
+        "isEditable": false,
+        "label": "created_user",
+        "visible": false
+       },
+       {
+        "fieldName": "created_date",
+        "format": {
+         "dateFormat": "shortDateShortTime",
+         "digitSeparator": false
+        },
+        "isEditable": false,
+        "label": "created_date",
+        "visible": false
+       },
+       {
+        "fieldName": "last_edited_user",
+        "isEditable": false,
+        "label": "last_edited_user",
+        "visible": false
+       },
+       {
+        "fieldName": "last_edited_date",
+        "format": {
+         "dateFormat": "shortDateShortTime",
+         "digitSeparator": false
+        },
+        "isEditable": false,
+        "label": "last_edited_date",
+        "visible": false
+       }
+      ],
+      "title": "Polling Location"
+     }
+    },
+    {
+     "id": 2,
+     "popupInfo": {
+      "popupElements": [
+       {
+        "type": "text",
+        "text": "<p><b>Precinct Number:\u00a0</b>{Precint_Number}<br /><b>Polling Location:\u00a0</b>{Location}<br /><b>Address:\u00a0</b>{Address}<br /><br /><a href='https://www.google.com/maps/dir/?api=1&amp;destination={Address}' target='_blank' rel='nofollow ugc noopener noreferrer'>Click Here for Directions</a></p>"
+       }
+      ],
+      "description": "<p><b>Precinct Number:\u00a0</b>{Precint_Number}<br /><b>Polling Location:\u00a0</b>{Location}<br /><b>Address:\u00a0</b>{Address}<br /><br /><a href='https://www.google.com/maps/dir/?api=1&amp;destination={Address}' target='_blank' rel='nofollow ugc noopener noreferrer'>Click Here for Directions</a></p>",
+      "fieldInfos": [
+       {
+        "fieldName": "Precint_Number",
+        "isEditable": true,
+        "label": "Precint Number",
+        "visible": true
+       },
+       {
+        "fieldName": "Location",
+        "isEditable": true,
+        "label": "Polling Location",
+        "visible": true
+       },
+       {
+        "fieldName": "Address",
+        "isEditable": true,
+        "label": "Address",
+        "visible": true
+       },
+       {
+        "fieldName": "OBJECTID",
+        "isEditable": false,
+        "label": "OBJECTID",
+        "visible": false
+       },
+       {
+        "fieldName": "Shape",
+        "isEditable": false,
+        "label": "Shape",
+        "visible": false
+       },
+       {
+        "fieldName": "Shape.STArea()",
+        "format": {
+         "digitSeparator": true,
+         "places": 2
+        },
+        "isEditable": false,
+        "label": "Shape.STArea()",
+        "visible": false
+       },
+       {
+        "fieldName": "Shape.STLength()",
+        "format": {
+         "digitSeparator": true,
+         "places": 2
+        },
+        "isEditable": false,
+        "label": "Shape.STLength()",
+        "visible": false
+       },
+       {
+        "fieldName": "Directions",
+        "isEditable": false,
+        "label": "Directions",
+        "visible": false
+       },
+       {
+        "fieldName": "GlobalID",
+        "isEditable": false,
+        "label": "GlobalID",
+        "visible": false
+       },
+       {
+        "fieldName": "created_user",
+        "isEditable": false,
+        "label": "created_user",
+        "visible": false
+       },
+       {
+        "fieldName": "created_date",
+        "format": {
+         "dateFormat": "shortDateShortTime",
+         "digitSeparator": false
+        },
+        "isEditable": false,
+        "label": "created_date",
+        "visible": false
+       },
+       {
+        "fieldName": "last_edited_user",
+        "isEditable": false,
+        "label": "last_edited_user",
+        "visible": false
+       },
+       {
+        "fieldName": "last_edited_date",
+        "format": {
+         "dateFormat": "shortDateShortTime",
+         "digitSeparator": false
+        },
+        "isEditable": false,
+        "label": "last_edited_date",
+        "visible": false
+       }
+      ],
+      "title": "Voting Precinct"
+     }
+    }
+   ]
+  },
+  {
+   "id": "Street_View_6590",
+   "opacity": 1,
+   "title": "Street View (Click Any Blue Street Segment)",
+   "url": "https://gis.kalamazoocity.org/hosting/rest/services/General_Items/Street_View/MapServer",
+   "visibility": false,
+   "itemId": "78714aca444341389af8b395e9a194ab",
+   "layerType": "ArcGISMapServiceLayer"
+  },
+  {
+   "id": "19b14191e04-layer-21",
+   "opacity": 1,
+   "title": "Site Plans",
+   "url": "https://gis.kalamazoocity.org/hosting/rest/services/Planning/Site_Plan_Status/MapServer",
+   "visibility": false,
+   "itemId": "dc640c5e07784b64a6b3e44c127e8ada",
+   "layerType": "ArcGISMapServiceLayer",
+   "layers": [
+    {
+     "id": 0,
+     "popupInfo": {
+      "popupElements": [
+       {
+        "type": "fields"
+       }
+      ],
+      "expressionInfos": [
+       {
+        "name": "expr0",
+        "title": "Date Submitted",
+        "expression": "// Check if the field is empty, otherwise format the date to MM/DD/YYYY\nIIf(IsEmpty($feature[\"Date_Submitted\"]), \"N/A\", Text($feature[\"Date_Submitted\"], 'MM/DD/Y'))\n",
+        "returnType": "string"
+       },
+       {
+        "name": "expr1",
+        "title": "Meeting Date",
+        "expression": "// Check if the field is empty, otherwise format the date to MM/DD/YYYY\nIIf(IsEmpty($feature[\"Meeting_Date\"]), \"N/A\", Text($feature[\"Meeting_Date\"], 'MM/DD/Y'))\n",
+        "returnType": "string"
+       },
+       {
+        "name": "expr2",
+        "title": "Approval Date",
+        "expression": "// Check if the field is empty, otherwise format the date to MM/DD/YYYY\nIIf(IsEmpty($feature[\"Approval_Date\"]), \"N/A\", Text($feature[\"Approval_Date\"], 'MM/DD/Y'))\n",
+        "returnType": "string"
+       },
+       {
+        "name": "expr3",
+        "title": "Site Plan",
+        "expression": "// Check if the field is empty, otherwise format the date to MM/DD/YYYY\nIIf(IsEmpty($feature[\"Site_Plan_URL\"]), \"N/A\", Text($feature[\"Site_Plan_URL\"]))\n",
+        "returnType": "string"
+       }
+      ],
+      "fieldInfos": [
+       {
+        "fieldName": "Project_Address",
+        "isEditable": true,
+        "label": "Project Address",
+        "visible": true
+       },
+       {
+        "fieldName": "Description",
+        "isEditable": true,
+        "label": "Description",
+        "visible": true
+       },
+       {
+        "fieldName": "Status",
+        "isEditable": true,
+        "label": "Status",
+        "visible": true
+       },
+       {
+        "fieldName": "expression/expr0",
+        "isEditable": true,
+        "visible": true
+       },
+       {
+        "fieldName": "Date_Submitted",
+        "format": {
+         "dateFormat": "longMonthDayYear",
+         "digitSeparator": false
+        },
+        "isEditable": true,
+        "label": "Date Submitted",
+        "visible": false
+       },
+       {
+        "fieldName": "Reviewing_Body",
+        "isEditable": true,
+        "label": "Reviewing Body",
+        "visible": true
+       },
+       {
+        "fieldName": "OBJECTID",
+        "isEditable": true,
+        "label": "OBJECTID",
+        "visible": false
+       },
+       {
+        "fieldName": "expression/expr1",
+        "isEditable": true,
+        "visible": true
+       },
+       {
+        "fieldName": "Meeting_Date",
+        "format": {
+         "dateFormat": "longMonthDayYear",
+         "digitSeparator": false
+        },
+        "isEditable": false,
+        "label": "Meeting Date",
+        "visible": false
+       },
+       {
+        "fieldName": "Approval_Date",
+        "format": {
+         "dateFormat": "longMonthDayYear",
+         "digitSeparator": false
+        },
+        "isEditable": false,
+        "label": "Approval Date",
+        "visible": false
+       },
+       {
+        "fieldName": "expression/expr2",
+        "isEditable": true,
+        "visible": true
+       },
+       {
+        "fieldName": "Site_Plan_URL",
+        "isEditable": true,
+        "label": "Site Plan Document",
+        "visible": false
+       },
+       {
+        "fieldName": "expression/expr3",
+        "isEditable": true,
+        "visible": true
+       }
+      ],
+      "title": "Site Plan"
+     }
+    }
+   ]
+  },
+  {
+   "id": "Public_Stormwater_7570",
+   "opacity": 1,
+   "title": "Public Stormwater",
+   "url": "https://gis.kalamazoocity.org/hosting/rest/services/Public_Services/Public_Stormwater/MapServer",
+   "visibility": false,
+   "itemId": "a88c7ef1dcee4eefb61d268c26970b53",
+   "layerType": "ArcGISMapServiceLayer"
+  }
+ ],
+ "baseMap": {
+  "baseMapLayers": [
+   {
+    "id": "VectorTile_6361",
+    "opacity": 1,
+    "title": "World Navigation Map",
+    "visibility": true,
+    "layerType": "VectorTileLayer",
+    "styleUrl": "https://cdn.arcgis.com/sharing/rest/content/items/63c47b7177f946b49902c24129b87252/resources/styles/root.json"
+   }
+  ],
+  "title": "Navigation"
+ },
+ "applicationProperties": {
+  "viewing": {
+   "search": {
+    "disablePlaceFinder": false,
+    "enabled": true,
+    "hintText": "Place or Address"
+   }
+  }
+ },
+ "authoringApp": "ArcGISMapViewer",
+ "authoringAppVersion": "2024.2",
+ "initialState": {
+  "viewpoint": {
+   "targetGeometry": {
+    "spatialReference": {
+     "latestWkid": 3857,
+     "wkid": 102100
+    },
+    "xmin": -9582337.030420935,
+    "ymin": 5169785.589853079,
+    "xmax": -9472420.583746808,
+    "ymax": 5235139.24903693
+   }
+  }
+ },
+ "spatialReference": {
+  "latestWkid": 3857,
+  "wkid": 102100
+ },
+ "timeZone": "system",
+ "version": "2.31",
+ "widgets": {}
+}

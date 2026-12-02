@@ -1,60 +1,697 @@
-SERVICES https://gis.kalamazoocity.org/server/rest/services?f=json 404 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html xmlns="http://www.w3.org/1999/xhtml">
-<head>
-<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1"/>
-<title>404 - File or directory not found.</title>
-<style type="text/css">
-<!--
-body{margin:0;font-size:.7em;font-family:Verdana, Arial, Helvetica, sans-serif;background:#EEEEEE;}
-fieldset{padding:0 15px 10px 15px;} 
-h1{font-size:2.4em;margin:0;color:#FFF;}
-h2{font-size:1.7em;margin:0;color:#CC0000;} 
-h3{font-size:1.2em;margin:10px 0 0 0;color:#000000;} 
-#header{width:96%;margin:0 0 0 0;padding:6px 2% 6px 2%;font-family:"trebuchet MS", Verdana, sans-serif;color:#FFF;
-background-color:#555555;}
-#content{margin:0 0 0 2%;position:relative;}
-.content-container{background:#FFF;width:96%;margin-top:8px;padding:10px;position:relative;}
--->
-</style>
-</head>
-<body>
-<div id="header"><h1>Server Error</h1></div>
-<div id="content">
- <div class="content-container"><fieldset>
-  <h2>404 - File or directory not found.</h2>
-  <h3>The resource you are looking for might have been removed, had its name changed, or is temporarily unavailable.</h3>
- </fieldset></div>
-</div>
-</body>
-</html>
-
-SERVICES https://gis.kalamazoocity.org/arcgis/rest/services?f=json 404 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html xmlns="http://www.w3.org/1999/xhtml">
-<head>
-<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1"/>
-<title>404 - File or directory not found.</title>
-<style type="text/css">
-<!--
-body{margin:0;font-size:.7em;font-family:Verdana, Arial, Helvetica, sans-serif;background:#EEEEEE;}
-fieldset{padding:0 15px 10px 15px;} 
-h1{font-size:2.4em;margin:0;color:#FFF;}
-h2{font-size:1.7em;margin:0;color:#CC0000;} 
-h3{font-size:1.2em;margin:10px 0 0 0;color:#000000;} 
-#header{width:96%;margin:0 0 0 0;padding:6px 2% 6px 2%;font-family:"trebuchet MS", Verdana, sans-serif;color:#FFF;
-background-color:#555555;}
-#content{margin:0 0 0 2%;position:relative;}
-.content-container{background:#FFF;width:96%;margin-top:8px;padding:10px;position:relative;}
--->
-</style>
-</head>
-<body>
-<div id="header"><h1>Server Error</h1></div>
-<div id="content">
- <div class="content-container"><fieldset>
-  <h2>404 - File or directory not found.</h2>
-  <h3>The resource you are looking for might have been removed, had its name changed, or is temporarily unavailable.</h3>
- </fieldset></div>
-</div>
-</body>
-</html>
-
+WM City Aerial Imagery | https://gis.kalamazoocity.org/hosting/rest/services/Aerial_Imagery/City_Aerial_Imagery/MapServer
+WM Flood Imagery | https://gis.kalamazoocity.org/hosting/rest/services/Aerial_Imagery/Flood_Imagery/MapServer
+WM Flood Plain | https://gis.kalamazoocity.org/hosting/rest/services/General_Items/Flood_Plain/MapServer
+WM Planning & Zoning | https://gis.kalamazoocity.org/hosting/rest/services/Webmap_Templates/Land_Use/MapServer
+WM Historic Property Dimensions | https://gis.kalamazoocity.org/hosting/rest/services/General_Items/Historic_Dimensions/MapServer
+WM Historic Districts and Places | https://gis.kalamazoocity.org/hosting/rest/services/Planning/Historic/MapServer
+WM   None | None
+WM   None | None
+WM   None | None
+WM Curbside Pickup Programs | https://gis.kalamazoocity.org/hosting/rest/services/General_Items/Curbside_Pickup_Programs/MapServer
+WM Wellhead Capture Zones | https://gis.kalamazoocity.org/hosting/rest/services/Public_Services/Capture_Zones/MapServer
+WM   None | None
+WM   None | None
+WM   None | None
+WM   None | None
+WM Water Features | https://gis.kalamazoocity.org/hosting/rest/services/General_Items/Water_Features/MapServer
+WM General Information | https://gis.kalamazoocity.org/hosting/rest/services/Webmap_Templates/General_Information/MapServer
+WM   None | None
+WM   None | None
+WM   None | None
+WM   None | None
+WM   None | None
+WM   None | None
+WM   None | None
+WM   None | None
+WM   None | None
+WM   None | None
+WM   None | None
+WM   None | None
+WM   None | None
+WM   None | None
+WM   None | None
+WM   None | None
+WM   None | None
+WM Parcel Map | https://gis.kalamazoocity.org/hosting/rest/services/General_Items/Parcel_Map/MapServer
+WM   None | None
+WM   None | None
+WM   None | None
+WM   None | None
+WM Economic Development Areas | https://gis.kalamazoocity.org/hosting/rest/services/Planning/Economic_Development_Areas/MapServer
+WM   None | None
+WM   None | None
+WM   None | None
+WM   None | None
+WM   None | None
+WM Voting Information | https://gis.kalamazoocity.org/hosting/rest/services/General_Items/Voting_Information/MapServer
+WM   None | None
+WM   None | None
+WM   None | None
+WM Street View (Click Any Blue Street Segment) | https://gis.kalamazoocity.org/hosting/rest/services/General_Items/Street_View/MapServer
+WM Site Plans | https://gis.kalamazoocity.org/hosting/rest/services/Planning/Site_Plan_Status/MapServer
+WM   None | None
+WM Public Stormwater | https://gis.kalamazoocity.org/hosting/rest/services/Public_Services/Public_Stormwater/MapServer
+SVC Aerial_Imagery/City_Aerial_Imagery MapServer 0 1997
+SVC Aerial_Imagery/City_Aerial_Imagery MapServer 1 2004
+SVC Aerial_Imagery/City_Aerial_Imagery MapServer 2 2013
+SVC Aerial_Imagery/City_Aerial_Imagery MapServer 3 2011
+SVC Aerial_Imagery/City_Aerial_Imagery MapServer 4 2009
+SVC Aerial_Imagery/City_Aerial_Imagery MapServer 5 2007
+SVC Aerial_Imagery/City_Aerial_Imagery MapServer 6 2018
+SVC Aerial_Imagery/City_Aerial_Imagery MapServer 7 2023
+SVC Aerial_Imagery/City_Aerial_Imagery MapServer 8 2024
+SVC Aerial_Imagery/City_Aerial_Imagery MapServer 9 2025
+SVC Aerial_Imagery/Flood_Imagery MapServer 0 2008
+SVC Aerial_Imagery/Flood_Imagery MapServer 1 2018
+SVC Buy_a_Brick/Markings_and_Annotation MapServer 0 Branch Markings
+SVC Buy_a_Brick/Markings_and_Annotation MapServer 1 Annotation Class 1
+SVC Buy_a_Brick/Markings_and_Annotation MapServer 2 Row Markings
+SVC Buy_a_Brick/Markings_and_Annotation MapServer 3 Annotation Class 1
+SVC Buy_a_Brick/Markings_and_Annotation MapServer 4 Left/Right Division Marking
+SVC Buy_a_Brick/Markings_and_Annotation MapServer 5 Row
+SVC Buy_a_Brick/Memorial_Bricks MapServer 0 Brick Pavers
+SVC Buy_a_Brick/Park_Amenities MapServer 0 Poles
+SVC Buy_a_Brick/Park_Amenities MapServer 1 Site Amenities
+SVC Buy_a_Brick/Park_Amenities MapServer 2 Guardrails
+SVC Buy_a_Brick/Park_Amenities MapServer 3 Street Furniture
+SVC Buy_a_Brick/Park_Amenities MapServer 4 Pavement Marking Lines
+SVC Buy_a_Brick/Park_Amenities MapServer 5 Hydrant
+SVC Buy_a_Brick/Park_Amenities MapServer 6 Trees
+SVC Buy_a_Brick/Park_Amenities MapServer 7 Landscape Areas
+SVC Buy_a_Brick/Park_Amenities MapServer 8 Street Pavement
+SVC Buy_a_Brick/Park_Amenities MapServer 9 Waterbody
+SVC CMO/Downtown_Event_Center MapServer 0 Downtown Event Center
+SVC CMO/PROTECT_2023 MapServer 0 Project Areas
+SVC CMO/PROTECT_2023 MapServer 1 Cost Sharing - BUILD/RAISE 2024 Funded
+SVC CMO/RAISE_2024 MapServer 0 RAISE (2024)
+SVC CMO/RAISE__2022 MapServer 0 RAISE (2022)
+SVC CMO/RCP_2022 MapServer 0 RCP (2022)
+SVC General_Items/2018_Building_Outline_Dimensions MapServer 0 Dimensions
+SVC General_Items/2018_Building_Outlines FeatureServer 0 Building Outlines
+SVC General_Items/2018_Building_Outlines MapServer 0 Building Outlines
+SVC General_Items/Address_Points FeatureServer 0 County Address Points
+SVC General_Items/Address_Points MapServer 0 County Address Points
+SVC General_Items/Bus_System FeatureServer 0 Bus Stops
+SVC General_Items/Bus_System FeatureServer 1 Bus Routes
+SVC General_Items/Bus_System MapServer 0 Bus Stops
+SVC General_Items/Bus_System MapServer 1 Bus Routes
+SVC General_Items/Census_Areas FeatureServer 0 Block
+SVC General_Items/Census_Areas FeatureServer 1 Block Group
+SVC General_Items/Census_Areas FeatureServer 2 Tract
+SVC General_Items/Census_Areas MapServer 0 Block
+SVC General_Items/Census_Areas MapServer 1 Block Group
+SVC General_Items/Census_Areas MapServer 2 Tract
+SVC General_Items/Census_Blocks MapServer 0 Block
+SVC General_Items/Census_Tracts MapServer 0 Tract
+SVC General_Items/City_Boundary FeatureServer 0 City Boundary
+SVC General_Items/City_Boundary MapServer 0 City Boundary
+SVC General_Items/City_Owned_Parcels FeatureServer 0 City Owned Parcels
+SVC General_Items/City_Owned_Parcels MapServer 0 City Owned Parcels
+SVC General_Items/Contours MapServer 0 Contours - 10'  Index
+SVC General_Items/Contours MapServer 1 Contours - 2' Interval
+SVC General_Items/Curbside_Pickup_Programs MapServer 0 Recycling
+SVC General_Items/Curbside_Pickup_Programs MapServer 1 Bulk Trash/Brush
+SVC General_Items/Curbside_Pickup_Programs MapServer 2 Leaves
+SVC General_Items/FEMA_Flood_Layers MapServer 0 Flood Hazard Boundaries
+SVC General_Items/FEMA_Flood_Layers MapServer 1 Flood Hazard Zones
+SVC General_Items/Flood_Plain FeatureServer 0 Legacy Floodplain
+SVC General_Items/Flood_Plain FeatureServer 1 2024 FEMA Approved Floodplain
+SVC General_Items/Flood_Plain MapServer 0 Legacy Floodplain
+SVC General_Items/Flood_Plain MapServer 1 2024 FEMA Approved Floodplain
+SVC General_Items/Historic_Dimensions MapServer 0 Dimensions
+SVC General_Items/Historic_Dimensions MapServer 4 1
+SVC General_Items/Historic_Dimensions MapServer 2 2
+SVC General_Items/Historic_Dimensions MapServer 3 3
+SVC General_Items/Historic_Dimensions MapServer 1 Cadastral
+SVC General_Items/K_12_Schools FeatureServer 0 K_12_Schools
+SVC General_Items/K_12_Schools MapServer 0 K_12_Schools
+SVC General_Items/Kalamazoo_DBO_City_Streets MapServer 0 City Streets
+SVC General_Items/Libraries FeatureServer 0 Libraries
+SVC General_Items/Libraries MapServer 0 Libraries
+SVC General_Items/Municipal_Boundaries FeatureServer 0 Municipal Boundaries
+SVC General_Items/Municipal_Boundaries MapServer 0 Municipal Boundaries
+SVC General_Items/Parcel_Layer FeatureServer 0 Parcels
+SVC General_Items/Parcel_Layer MapServer 0 Parcels
+SVC General_Items/Parcel_Map FeatureServer 0 Parcel
+SVC General_Items/Parcel_Map FeatureServer 1 Taxpayer
+SVC General_Items/Parcel_Map FeatureServer 2 Address
+SVC General_Items/Parcel_Map FeatureServer 3 Parcel Number
+SVC General_Items/Parcel_Map MapServer 0 Parcel
+SVC General_Items/Parcel_Map MapServer 1 Taxpayer
+SVC General_Items/Parcel_Map MapServer 2 Address
+SVC General_Items/Parcel_Map MapServer 3 Parcel Number
+SVC General_Items/Parcels_Spatial_View FeatureServer 0 Parcels
+SVC General_Items/Parcels_Spatial_View MapServer 0 Parcels
+SVC General_Items/Parks FeatureServer 0 Parks
+SVC General_Items/Parks MapServer 0 Parks
+SVC General_Items/QCT_Parcels MapServer 0 Property Within QCT
+SVC General_Items/Qualified_Census_Tracts MapServer 0 Tract
+SVC General_Items/Recycling_Calendar_Map MapServer 0 Recycling Calendar Map
+SVC General_Items/Schools MapServer 0 GIS_General_Test.DBO.Schools
+SVC General_Items/Soils MapServer 0 Soils
+SVC General_Items/Street_View MapServer 0 Street View Points
+SVC General_Items/Street_View MapServer 1 Street View
+SVC General_Items/Voting_Information MapServer 0 Ballot Drop-Off Boxes
+SVC General_Items/Voting_Information MapServer 1 Polling Locations
+SVC General_Items/Voting_Information MapServer 2 Voting Precincts
+SVC General_Items/Water_Features MapServer 0 Labels
+SVC General_Items/Water_Features MapServer 1 Default
+SVC General_Items/Water_Features MapServer 2 Water Features
+SVC General_Items/Water_Features MapServer 3 NWI Wetlands
+SVC Hosted/Leaf_Pickup_Adds_Join FeatureServer 0 Leaf_Pickup_Adds_Join
+SVC Hosted/Leaf_Pickup_Street_Segments FeatureServer 0 DBO.Leaf_Streets_Geofence
+SVC Hosted/Parcels_Interactive FeatureServer 1 WMU
+SVC Hosted/Parcels_Interactive FeatureServer 2 Westwood
+SVC Hosted/Parcels_Interactive FeatureServer 3 Westnedge Hill
+SVC Hosted/Parcels_Interactive FeatureServer 4 West Main Hill
+SVC Hosted/Parcels_Interactive FeatureServer 5 Vine
+SVC Hosted/Parcels_Interactive FeatureServer 6 Stuart
+SVC Hosted/Parcels_Interactive FeatureServer 7 Southside
+SVC Hosted/Parcels_Interactive FeatureServer 8 South Westnedge
+SVC Hosted/Parcels_Interactive FeatureServer 9 Parkview Hills
+SVC Hosted/Parcels_Interactive FeatureServer 10 ODWNA
+SVC Hosted/Parcels_Interactive FeatureServer 11 Oakwood
+SVC Hosted/Parcels_Interactive FeatureServer 12 Northside
+SVC Hosted/Parcels_Interactive FeatureServer 13 Milwood
+SVC Hosted/Parcels_Interactive FeatureServer 14 Knollwood
+SVC Hosted/Parcels_Interactive FeatureServer 15 Hill n Brook
+SVC Hosted/Parcels_Interactive FeatureServer 16 Eastside
+SVC Hosted/Parcels_Interactive FeatureServer 17 Edison
+SVC Hosted/Parcels_Interactive FeatureServer 18 Downtown
+SVC Hosted/Parcels_Interactive FeatureServer 19 Douglas
+SVC Hosted/Parcels_Interactive FeatureServer 20 Colony Farm
+SVC Hosted/Parcels_Interactive FeatureServer 21 Burke Acres
+SVC Hosted/Parcels_Interactive FeatureServer 22 Arcadia
+SVC Hosted/service_50c6ce8054ce48b7881f4dbe8f07b1d5_form FeatureServer 0 Form_3
+SVC Hosted/service_50c6ce8054ce48b7881f4dbe8f07b1d5 FeatureServer 0 Form_3
+SVC Hosted/Streets_for_All FeatureServer 0 Streets for All
+SVC Hosted/survey123_c70145ce8a434bdba56e35cde43c1daf_form FeatureServer 0 survey
+SVC Hosted/survey123_c70145ce8a434bdba56e35cde43c1daf FeatureServer 0 survey
+SVC Hosted/WMichigan FeatureServer 0 CM_SIGN_Point
+SVC Hosted/WMichigan FeatureServer 1 CM_TSIG_Point
+SVC Hosted/WMichigan FeatureServer 2 CM_TSIG_CNDT_Polyline
+SVC Planning/Black_and_White_Zoning MapServer 0 Black & White Zoning
+SVC Planning/Climate_and_Economic_Justice_Screening_Tool_Disadvantaged_Census_Tracts MapServer 0 Tract
+SVC Planning/Community_Gardens FeatureServer 0 Community Garden
+SVC Planning/Community_Gardens MapServer 0 Community Garden
+SVC Planning/Consumption_Establishment MapServer 0 Marihuana Businesses
+SVC Planning/Consumption_Establishment MapServer 1 Retailer
+SVC Planning/Consumption_Establishment MapServer 2 Other Business
+SVC Planning/Consumption_Establishment MapServer 3 Protected Uses
+SVC Planning/Consumption_Establishment MapServer 4 Youth Center
+SVC Planning/Consumption_Establishment MapServer 5 Parcels with a Daycare Center
+SVC Planning/Consumption_Establishment MapServer 6 K-12 School
+SVC Planning/Consumption_Establishment MapServer 7 City Park with Playground
+SVC Planning/Consumption_Establishment MapServer 8 Buffers
+SVC Planning/Consumption_Establishment MapServer 9 500 ft Buffer from Youth Center
+SVC Planning/Consumption_Establishment MapServer 10 500 ft Buffer from Playground or Pool
+SVC Planning/Consumption_Establishment MapServer 11 500 ft Buffer from Licensed Daycare Center
+SVC Planning/Consumption_Establishment MapServer 12 1000 ft Buffer from K-12 School
+SVC Planning/Consumption_Establishment MapServer 13 Permitted Zoning Districts
+SVC Planning/Economic_Development_Areas FeatureServer 0 City of Kalamazoo Brownfield-Owned Parcels
+SVC Planning/Economic_Development_Areas FeatureServer 1 Neighborhood Enterprise Zones
+SVC Planning/Economic_Development_Areas FeatureServer 2 Northside Cultural Business District Authority
+SVC Planning/Economic_Development_Areas FeatureServer 3 DDA Boundary
+SVC Planning/Economic_Development_Areas FeatureServer 4 DEGA
+SVC Planning/Economic_Development_Areas MapServer 0 City of Kalamazoo Brownfield-Owned Parcels
+SVC Planning/Economic_Development_Areas MapServer 1 Neighborhood Enterprise Zones
+SVC Planning/Economic_Development_Areas MapServer 2 Northside Cultural Business District Authority
+SVC Planning/Economic_Development_Areas MapServer 3 DDA Boundary
+SVC Planning/Economic_Development_Areas MapServer 4 DEGA
+SVC Planning/Future_Land_Use FeatureServer 0 FLU Nodes
+SVC Planning/Future_Land_Use FeatureServer 1 FLU Category
+SVC Planning/Future_Land_Use MapServer 0 FLU Nodes
+SVC Planning/Future_Land_Use MapServer 1 FLU Category
+SVC Planning/Grower MapServer 0 Marihuana Businesses
+SVC Planning/Grower MapServer 1 Retailer
+SVC Planning/Grower MapServer 2 Other Business
+SVC Planning/Grower MapServer 3 Protected Uses
+SVC Planning/Grower MapServer 4 Youth Center
+SVC Planning/Grower MapServer 5 Parcels with a Daycare Center
+SVC Planning/Grower MapServer 6 K-12 School
+SVC Planning/Grower MapServer 7 City Park with Playground
+SVC Planning/Grower MapServer 8 Buffers
+SVC Planning/Grower MapServer 9 500 ft Buffer from Youth Center
+SVC Planning/Grower MapServer 10 500 ft Buffer from Playground or Pool
+SVC Planning/Grower MapServer 11 500 ft Buffer from Licensed Daycare Center
+SVC Planning/Grower MapServer 12 1000 ft Buffer from K-12 School
+SVC Planning/Grower MapServer 13 500 ft from Residential Zone Districts
+SVC Planning/Grower MapServer 14 Residential Zoning
+SVC Planning/Grower MapServer 15 Permitted Zoning Districts
+SVC Planning/Historic FeatureServer 0 Historic Places - Nat. Reg.
+SVC Planning/Historic FeatureServer 1 Historic District - Nat. Reg.
+SVC Planning/Historic FeatureServer 2 Local Historical District
+SVC Planning/Historic MapServer 0 Historic Places - Nat. Reg.
+SVC Planning/Historic MapServer 1 Historic District - Nat. Reg.
+SVC Planning/Historic MapServer 2 Local Historical District
+SVC Planning/Mailing_List_Properties MapServer 0 Subject Property
+SVC Planning/Mailing_List_Properties MapServer 1 Subject Property
+SVC Planning/Mailing_List_Properties MapServer 2 Other Property
+SVC Planning/Marihuana_Screening MapServer 0 Daycares-Screening
+SVC Planning/Marihuana_Screening MapServer 1 K-12 Schools-Screening
+SVC Planning/Marihuana_Screening MapServer 2 Other Businesses-Screening
+SVC Planning/Marihuana_Screening MapServer 3 Parks with Playgrounds-Screening
+SVC Planning/Marihuana_Screening MapServer 4 Retailers-Screening
+SVC Planning/Marihuana_Screening MapServer 5 Youth Centers-Screening
+SVC Planning/Microbusiness MapServer 0 Marihuana Businesses
+SVC Planning/Microbusiness MapServer 1 Retailer
+SVC Planning/Microbusiness MapServer 2 Other Business
+SVC Planning/Microbusiness MapServer 3 Protected Uses
+SVC Planning/Microbusiness MapServer 4 Youth Center
+SVC Planning/Microbusiness MapServer 5 Parcels with a Daycare Center
+SVC Planning/Microbusiness MapServer 6 K-12 School
+SVC Planning/Microbusiness MapServer 7 City Park with Playground
+SVC Planning/Microbusiness MapServer 8 Buffers
+SVC Planning/Microbusiness MapServer 9 500 ft Buffer from Youth Center
+SVC Planning/Microbusiness MapServer 10 500 ft Buffer from Playground or Pool
+SVC Planning/Microbusiness MapServer 11 500 ft Buffer from Licensed Daycare Center
+SVC Planning/Microbusiness MapServer 12 1000 ft Buffer from K-12 School
+SVC Planning/Microbusiness MapServer 13 Permitted Zoning Districts
+SVC Planning/Natural_Features_Protection_Overlay FeatureServer 0 NFP Areas
+SVC Planning/Natural_Features_Protection_Overlay MapServer 0 NFP Areas
+SVC Planning/Neighborhoods FeatureServer 0 Neighborhoods
+SVC Planning/Neighborhoods MapServer 0 Neighborhoods
+SVC Planning/Plat_Boundaries_WiP MapServer 0 Plat Boundaries
+SVC Planning/Rentals FeatureServer 0 Rentals
+SVC Planning/Rentals MapServer 0 Rentals
+SVC Planning/Retailer MapServer 0 Marihuana Businesses
+SVC Planning/Retailer MapServer 1 Retailer
+SVC Planning/Retailer MapServer 2 Other Business
+SVC Planning/Retailer MapServer 3 Protected Uses
+SVC Planning/Retailer MapServer 4 Youth Center
+SVC Planning/Retailer MapServer 5 Parcels with a Daycare Center
+SVC Planning/Retailer MapServer 6 K-12 School
+SVC Planning/Retailer MapServer 7 City Park with Playground
+SVC Planning/Retailer MapServer 8 Buffers
+SVC Planning/Retailer MapServer 9 500 ft Buffer from Youth Center
+SVC Planning/Retailer MapServer 10 500 ft Buffer from Playground or Pool
+SVC Planning/Retailer MapServer 11 500 ft Buffer from Licensed Daycare Center
+SVC Planning/Retailer MapServer 12 1000 ft Buffer from K-12 School
+SVC Planning/Retailer MapServer 13 500 ft Buffer for Social Equity Eligible Retailers
+SVC Planning/Retailer MapServer 14 1000 ft Buffer from Marihuana Retailer
+SVC Planning/Retailer MapServer 15 Permitted Zoning Districts
+SVC Planning/Safety_Compliance_Facility MapServer 0 Marihuana Businesses
+SVC Planning/Safety_Compliance_Facility MapServer 1 Retailer
+SVC Planning/Safety_Compliance_Facility MapServer 2 Other Business
+SVC Planning/Safety_Compliance_Facility MapServer 3 Protected Uses
+SVC Planning/Safety_Compliance_Facility MapServer 4 Youth Center
+SVC Planning/Safety_Compliance_Facility MapServer 5 Parcels with a Daycare Center
+SVC Planning/Safety_Compliance_Facility MapServer 6 K-12 School
+SVC Planning/Safety_Compliance_Facility MapServer 7 City Park with Playground
+SVC Planning/Safety_Compliance_Facility MapServer 8 Permitted Zoning Districts
+SVC Planning/Site_Plan_Status FeatureServer 0 Status
+SVC Planning/Site_Plan_Status MapServer 0 Status
+SVC Planning/Social_Equity_Locations MapServer 0 Social Equity Locations
+SVC Planning/Street_Types FeatureServer 0 Street Types
+SVC Planning/Street_Types MapServer 0 Street Types
+SVC Planning/Streets_for_All MapServer 0 Streets for All
+SVC Planning/Subject_Property_ZBA FeatureServer 0 Subject Property ZBA
+SVC Planning/Subject_Property_ZBA MapServer 0 Subject Property ZBA
+SVC Planning/Zoning FeatureServer 0 Zoning
+SVC Planning/Zoning MapServer 0 Zoning
+SVC Public_Safety/Community_Policing_Officer_Areas FeatureServer 0 Community Policing Officer Areas
+SVC Public_Safety/Community_Policing_Officer_Areas MapServer 0 Community Policing Officer Areas
+SVC Public_Safety/Crime_Notification_Areas_for_Emails FeatureServer 0 Crime Notification Areas
+SVC Public_Safety/Crime_Notification_Areas_for_Emails MapServer 0 Crime Notification Areas
+SVC Public_Safety/Traffic_Enforcement_Requests FeatureServer 1 Traffic Enforcement Requests
+SVC Public_Safety/Traffic_Enforcement_Requests MapServer 1 Traffic Enforcement Requests
+SVC Public_Safety/World_Geocoder_Results__Kalamazoo_County_Geofence FeatureServer 0 World Geocoder Results, Kalamazoo County Geofence
+SVC Public_Safety/World_Geocoder_Results__Kalamazoo_County_Geofence MapServer 0 World Geocoder Results, Kalamazoo County Geofence
+SVC Public_Safety/World_Geocoder_Results FeatureServer 0 World Geocoder Results
+SVC Public_Safety/World_Geocoder_Results MapServer 0 World Geocoder Results
+SVC Public_Services/Adopt_a_Drain_Enrollment FeatureServer 0 Adopt-a-Drain Enrollment
+SVC Public_Services/Adopt_a_Drain_Enrollment MapServer 0 Adopt-a-Drain Enrollment
+SVC Public_Services/Adopt_a_Drain_Inspection_Structures FeatureServer 0 Adopt-a-Drain Inspection Structures
+SVC Public_Services/Adopt_a_Drain_Inspection_Structures MapServer 0 Adopt-a-Drain Inspection Structures
+SVC Public_Services/Adopt_a_Drain_Inspections FeatureServer 0 Adopt_a_Drain_Inspections
+SVC Public_Services/Adopt_a_Drain_Inspections MapServer 0 Adopt_a_Drain_Inspections
+SVC Public_Services/Candidate_Rail_Yard_for_Removal_and_Relocation MapServer 0 Existing Rail Yard
+SVC Public_Services/Candidate_Tracks_for_Removal MapServer 0 Existing Track
+SVC Public_Services/Capture_Zones FeatureServer 0 Wellhead Permit Isolation Area
+SVC Public_Services/Capture_Zones FeatureServer 1 Capture Zones - 1 Year
+SVC Public_Services/Capture_Zones FeatureServer 2 Capture Zones - 5 Year
+SVC Public_Services/Capture_Zones FeatureServer 3 Capture Zones - 10 Year
+SVC Public_Services/Capture_Zones MapServer 0 Wellhead Permit Isolation Area
+SVC Public_Services/Capture_Zones MapServer 1 Capture Zones - 1 Year
+SVC Public_Services/Capture_Zones MapServer 2 Capture Zones - 5 Year
+SVC Public_Services/Capture_Zones MapServer 3 Capture Zones - 10 Year
+SVC Public_Services/Crossing_Eliminations MapServer 0 Option A
+SVC Public_Services/Crossing_Eliminations MapServer 1 Option B
+SVC Public_Services/Crossing_Eliminations MapServer 2 For Match Funding
+SVC Public_Services/Existing_Bicycle_Network MapServer 0 Bicycle Network
+SVC Public_Services/Grant_Linear_Projects MapServer 0 Grant Linear Projects
+SVC Public_Services/Grant_Polygon_Projects MapServer 0 Grant Polygon Projects
+SVC Public_Services/HSIP_Communication_for_MDOT_Safety_Grant MapServer 0 Project Area Locations
+SVC Public_Services/HSIP_Communication_for_MDOT_Safety_Grant MapServer 1 Proposed RRFB
+SVC Public_Services/HSIP_Communication_for_MDOT_Safety_Grant MapServer 2 Detectible Warning Surface
+SVC Public_Services/HSIP_Communication_for_MDOT_Safety_Grant MapServer 3 Proposed Refuge Island
+SVC Public_Services/HSIP_Communication_for_MDOT_Safety_Grant MapServer 4 Bumpout/Bulbout (Teardrop)
+SVC Public_Services/HSIP_Communication_for_MDOT_Safety_Grant MapServer 5 New or Reconstructed ADA Ramp/Sidewalk
+SVC Public_Services/HSIP_Communication_for_MDOT_Safety_Grant MapServer 6 Bike Lane
+SVC Public_Services/HSIP_Communication_for_MDOT_Safety_Grant MapServer 7 Special Emphasis Pavement Markings
+SVC Public_Services/HSIP_Communication_for_MDOT_Safety_Grant MapServer 8 Mid-Block Crossing Yield Pavement Markings
+SVC Public_Services/Invasive_Plants_Survey FeatureServer 0 Invasive Plants
+SVC Public_Services/Invasive_Plants_Survey MapServer 0 Invasive Plants
+SVC Public_Services/Leaf_Pickup_Zones MapServer 0 Leaf Pickup Zones
+SVC Public_Services/McLinden_Trails MapServer 0 Trail Name
+SVC Public_Services/Monday__2_23_22_Flights MapServer 0 Formaldehyde (CH2O) ppm
+SVC Public_Services/Monday__2_23_22_Flights MapServer 1 Aeration
+SVC Public_Services/Monday__2_23_22_Flights MapServer 2 Biosolids
+SVC Public_Services/Monday__2_23_22_Flights MapServer 3 Clarifier Bag Sample
+SVC Public_Services/Monday__2_23_22_Flights MapServer 4 Clarifier 2
+SVC Public_Services/Monday__2_23_22_Flights MapServer 5 Clarifier 3
+SVC Public_Services/Monday__2_23_22_Flights MapServer 6 Clarifier 4
+SVC Public_Services/Monday__2_23_22_Flights MapServer 7 Fine Screen
+SVC Public_Services/Monday__2_23_22_Flights MapServer 8 Hydrogen Sulfide - LC (H2S-L) ppm
+SVC Public_Services/Monday__2_23_22_Flights MapServer 9 Aeration
+SVC Public_Services/Monday__2_23_22_Flights MapServer 10 Biosolids
+SVC Public_Services/Monday__2_23_22_Flights MapServer 11 Clarifier Bag Sample
+SVC Public_Services/Monday__2_23_22_Flights MapServer 12 Clarifier 2
+SVC Public_Services/Monday__2_23_22_Flights MapServer 13 Clarifier 3
+SVC Public_Services/Monday__2_23_22_Flights MapServer 14 Clarifier 4
+SVC Public_Services/Monday__2_23_22_Flights MapServer 15 Fine Screen
+SVC Public_Services/Monday__2_23_22_Flights MapServer 16 Nitric Oxide - LC (NO-L) ppm
+SVC Public_Services/Monday__2_23_22_Flights MapServer 17 Aeration
+SVC Public_Services/Monday__2_23_22_Flights MapServer 18 Biosolids
+SVC Public_Services/Monday__2_23_22_Flights MapServer 19 Clarifier Bag Sample
+SVC Public_Services/Monday__2_23_22_Flights MapServer 20 Clarifier 2
+SVC Public_Services/Monday__2_23_22_Flights MapServer 21 Clarifier 3
+SVC Public_Services/Monday__2_23_22_Flights MapServer 22 Clarifier 4
+SVC Public_Services/Monday__2_23_22_Flights MapServer 23 Fine Screen
+SVC Public_Services/Monday__2_23_22_Flights MapServer 24 Sulfur Dioxide - LC (SO2-L) ppm
+SVC Public_Services/Monday__2_23_22_Flights MapServer 25 Aeration
+SVC Public_Services/Monday__2_23_22_Flights MapServer 26 Biosolids
+SVC Public_Services/Monday__2_23_22_Flights MapServer 27 Clarifier Bag Sample
+SVC Public_Services/Monday__2_23_22_Flights MapServer 28 Clarifier 2
+SVC Public_Services/Monday__2_23_22_Flights MapServer 29 Clarifier 3
+SVC Public_Services/Monday__2_23_22_Flights MapServer 30 Clarifier 4
+SVC Public_Services/Monday__2_23_22_Flights MapServer 31 Fine Screen
+SVC Public_Services/Monday__2_23_22_Flights MapServer 32 VOCs PID - LC (PID-L) ppm
+SVC Public_Services/Monday__2_23_22_Flights MapServer 33 Aeration
+SVC Public_Services/Monday__2_23_22_Flights MapServer 34 Biosolids
+SVC Public_Services/Monday__2_23_22_Flights MapServer 35 Clarifier Bag Sample
+SVC Public_Services/Monday__2_23_22_Flights MapServer 36 Clarifier 2
+SVC Public_Services/Monday__2_23_22_Flights MapServer 37 Clarifier 3
+SVC Public_Services/Monday__2_23_22_Flights MapServer 38 Clarifier 4
+SVC Public_Services/Monday__2_23_22_Flights MapServer 39 Fine Screen
+SVC Public_Services/Public_Stormwater MapServer 0 Storm Structure
+SVC Public_Services/Public_Stormwater MapServer 1 Storm Pipe
+SVC Public_Services/Public_Stormwater MapServer 2 BMPs
+SVC Public_Services/Public_Stormwater MapServer 3 Retenetion and Detention Basins
+SVC Public_Services/Public_Stormwater MapServer 4 Sites with Treatment Facilities
+SVC Public_Services/Service_Line_Replacements_by_Year FeatureServer 0 Service Line Replacements by Year
+SVC Public_Services/Service_Line_Replacements_by_Year MapServer 0 Service Line Replacements by Year
+SVC Public_Services/Stormwater_Edits FeatureServer 0 Storm Structure
+SVC Public_Services/Stormwater_Edits FeatureServer 1 Storm Pipe
+SVC Public_Services/Stormwater_Edits FeatureServer 2 BMPs
+SVC Public_Services/Stormwater_Edits FeatureServer 3 Retention/Detention Basins
+SVC Public_Services/Stormwater_Edits FeatureServer 4 Treatment Sites
+SVC Public_Services/Stormwater_Edits FeatureServer 5 Private BMPs
+SVC Public_Services/Stormwater_Edits FeatureServer 6 Private Retention Detention
+SVC Public_Services/Stormwater_Edits FeatureServer 7 Private Treatmeant Sites
+SVC Public_Services/Stormwater_Edits FeatureServer 8 Storm Vault
+SVC Public_Services/Stormwater_Edits FeatureServer 9 Waterway Network
+SVC Public_Services/Stormwater_Edits FeatureServer 10 Storm Volume Index
+SVC Public_Services/Stormwater_Edits FeatureServer 11 Drainage Areas
+SVC Public_Services/Stormwater_Edits FeatureServer 12 Storm Force Main
+SVC Public_Services/Stormwater_Edits MapServer 0 Storm Structure
+SVC Public_Services/Stormwater_Edits MapServer 1 Storm Pipe
+SVC Public_Services/Stormwater_Edits MapServer 2 BMPs
+SVC Public_Services/Stormwater_Edits MapServer 3 Retention/Detention Basins
+SVC Public_Services/Stormwater_Edits MapServer 4 Treatment Sites
+SVC Public_Services/Stormwater_Edits MapServer 5 Private BMPs
+SVC Public_Services/Stormwater_Edits MapServer 6 Private Retention Detention
+SVC Public_Services/Stormwater_Edits MapServer 7 Private Treatmeant Sites
+SVC Public_Services/Stormwater_Edits MapServer 8 Storm Vault
+SVC Public_Services/Stormwater_Edits MapServer 9 Waterway Network
+SVC Public_Services/Stormwater_Edits MapServer 10 Storm Volume Index
+SVC Public_Services/Stormwater_Edits MapServer 11 Drainage Areas
+SVC Public_Services/Stormwater_Edits MapServer 12 Storm Force Main
+SVC Public_Services/Track_Eliminations MapServer 0 Option A
+SVC Public_Services/Track_Eliminations MapServer 1 Option B
+SVC Public_Services/Track_Eliminations MapServer 2 New Rail for Option A
+SVC Public_Services/Tuesday__2_24_22_Flights MapServer 0 Formaldehyde (CH2O) ppm
+SVC Public_Services/Tuesday__2_24_22_Flights MapServer 1 Aeration Flight 1
+SVC Public_Services/Tuesday__2_24_22_Flights MapServer 2 Aeration Flight 2
+SVC Public_Services/Tuesday__2_24_22_Flights MapServer 3 Aeration Flight 3
+SVC Public_Services/Tuesday__2_24_22_Flights MapServer 4 Aeration Flight 4
+SVC Public_Services/Tuesday__2_24_22_Flights MapServer 5 Aeration Flight 5
+SVC Public_Services/Tuesday__2_24_22_Flights MapServer 6 Biosolids
+SVC Public_Services/Tuesday__2_24_22_Flights MapServer 7 Clarifier
+SVC Public_Services/Tuesday__2_24_22_Flights MapServer 8 Fine Screen
+SVC Public_Services/Tuesday__2_24_22_Flights MapServer 9 Thickener
+SVC Public_Services/Tuesday__2_24_22_Flights MapServer 10 Hydrogen Sulfide - LC (H2S-L) ppm
+SVC Public_Services/Tuesday__2_24_22_Flights MapServer 11 Aeration Flight 1
+SVC Public_Services/Tuesday__2_24_22_Flights MapServer 12 Aeration Flight 2
+SVC Public_Services/Tuesday__2_24_22_Flights MapServer 13 Aeration Flight 3
+SVC Public_Services/Tuesday__2_24_22_Flights MapServer 14 Aeration Flight 4
+SVC Public_Services/Tuesday__2_24_22_Flights MapServer 15 Aeration Flight 5
+SVC Public_Services/Tuesday__2_24_22_Flights MapServer 16 Biosolids
+SVC Public_Services/Tuesday__2_24_22_Flights MapServer 17 Clarifier
+SVC Public_Services/Tuesday__2_24_22_Flights MapServer 18 Fine Screen
+SVC Public_Services/Tuesday__2_24_22_Flights MapServer 19 Thickener
+SVC Public_Services/Tuesday__2_24_22_Flights MapServer 20 Nitric Oxide - LC (NO-L) ppm
+SVC Public_Services/Tuesday__2_24_22_Flights MapServer 21 Aeration Flight 1
+SVC Public_Services/Tuesday__2_24_22_Flights MapServer 22 Aeration Flight 2
+SVC Public_Services/Tuesday__2_24_22_Flights MapServer 23 Aeration Flight 3
+SVC Public_Services/Tuesday__2_24_22_Flights MapServer 24 Aeration Flight 4
+SVC Public_Services/Tuesday__2_24_22_Flights MapServer 25 Aeration Flight 5
+SVC Public_Services/Tuesday__2_24_22_Flights MapServer 26 Biosolids
+SVC Public_Services/Tuesday__2_24_22_Flights MapServer 27 Clarifier
+SVC Public_Services/Tuesday__2_24_22_Flights MapServer 28 Fine Screen
+SVC Public_Services/Tuesday__2_24_22_Flights MapServer 29 Thickener
+SVC Public_Services/Tuesday__2_24_22_Flights MapServer 30 Sulfur Dioxide - LC (SO2-L) ppm
+SVC Public_Services/Tuesday__2_24_22_Flights MapServer 31 Aeration Flight 1
+SVC Public_Services/Tuesday__2_24_22_Flights MapServer 32 Aeration Flight 2
+SVC Public_Services/Tuesday__2_24_22_Flights MapServer 33 Aeration Flight 3
+SVC Public_Services/Tuesday__2_24_22_Flights MapServer 34 Aeration Flight 4
+SVC Public_Services/Tuesday__2_24_22_Flights MapServer 35 Aeration Flight 5
+SVC Public_Services/Tuesday__2_24_22_Flights MapServer 36 Biosolids
+SVC Public_Services/Tuesday__2_24_22_Flights MapServer 37 Clarifier
+SVC Public_Services/Tuesday__2_24_22_Flights MapServer 38 Fine Screen
+SVC Public_Services/Tuesday__2_24_22_Flights MapServer 39 Thickener
+SVC Public_Services/Tuesday__2_24_22_Flights MapServer 40 VOCs PID - LC (PID-L) ppm
+SVC Public_Services/Tuesday__2_24_22_Flights MapServer 41 Aeration Flight 1
+SVC Public_Services/Tuesday__2_24_22_Flights MapServer 42 Aeration Flight 2
+SVC Public_Services/Tuesday__2_24_22_Flights MapServer 43 Aeration Flight 3
+SVC Public_Services/Tuesday__2_24_22_Flights MapServer 44 Aeration Flight 4
+SVC Public_Services/Tuesday__2_24_22_Flights MapServer 45 Aeration Flight 5
+SVC Public_Services/Tuesday__2_24_22_Flights MapServer 46 Biosolids
+SVC Public_Services/Tuesday__2_24_22_Flights MapServer 47 Clarifier
+SVC Public_Services/Tuesday__2_24_22_Flights MapServer 48 Fine Screen
+SVC Public_Services/Tuesday__2_24_22_Flights MapServer 49 Thickener
+SVC Public_Services/Water_Service_Address_Lookup MapServer 0 Water Service Addresses
+SVC Webmap_Templates/General_Information MapServer 0 Building Outlines
+SVC Webmap_Templates/General_Information MapServer 1 Dimensions
+SVC Webmap_Templates/General_Information MapServer 2 Outlines
+SVC Webmap_Templates/General_Information MapServer 3 Contours
+SVC Webmap_Templates/General_Information MapServer 4 Contours - 10'  Index
+SVC Webmap_Templates/General_Information MapServer 5 Contours - 2' Interval
+SVC Webmap_Templates/General_Information MapServer 6 Sections
+SVC Webmap_Templates/General_Information MapServer 7 County Sections
+SVC Webmap_Templates/General_Information MapServer 8 County Quarter Quarter Sections
+SVC Webmap_Templates/General_Information MapServer 9 Census Areas
+SVC Webmap_Templates/General_Information MapServer 10 Blocks
+SVC Webmap_Templates/General_Information MapServer 11 Block Groups
+SVC Webmap_Templates/General_Information MapServer 12 Tracts
+SVC Webmap_Templates/General_Information MapServer 13 Zip Codes
+SVC Webmap_Templates/General_Information MapServer 14 City Boundary
+SVC Webmap_Templates/General_Information MapServer 15 Schools
+SVC Webmap_Templates/General_Information MapServer 16 Neighborhoods
+SVC 2022_CIP_Road_Construction_Projects FeatureServer 0 2022 CIP Projects
+SVC 2022_CIP_Road_Construction_Projects MapServer 0 2022 CIP Projects
+SVC Active MapServer 0 Public_View_Construction(Active)
+SVC Advance_Notice FeatureServer 0 Advance Notice
+SVC Advance_Notice MapServer 0 Advance Notice
+SVC Application FeatureServer 0 Application
+SVC Application MapServer 0 Application
+SVC Bin_Addresses FeatureServer 0 DBO.BinAddresses
+SVC Bin_Addresses MapServer 0 DBO.BinAddresses
+SVC Boundaries FeatureServer 0 Municipality
+SVC Boundaries FeatureServer 1 Township
+SVC Boundaries FeatureServer 2 Village
+SVC Boundaries FeatureServer 3 Section
+SVC Boundaries MapServer 0 Municipality
+SVC Boundaries MapServer 1 Township
+SVC Boundaries MapServer 2 Village
+SVC Boundaries MapServer 3 Section
+SVC BWA_Revised_Area_7_9_2025 MapServer 0 BWA_Revised_Area_7_9_2025
+SVC BWA FeatureServer 0 BWA Incident
+SVC BWA FeatureServer 1 Affected Parcels
+SVC BWA MapServer 0 BWA Incident
+SVC BWA MapServer 1 Affected Parcels
+SVC Centerline FeatureServer 0 DBO.RoadCenterlineData
+SVC Centerline MapServer 0 DBO.RoadCenterlineData
+SVC Closures_from_5_15_Storm FeatureServer 0 Closures from 5-15 Storm
+SVC Closures_from_5_15_Storm MapServer 0 Closures from 5-15 Storm
+SVC ClosuresAndDetours FeatureServer 0 Closure
+SVC ClosuresAndDetours FeatureServer 1 Detour
+SVC ClosuresAndDetours MapServer 0 Closure
+SVC ClosuresAndDetours MapServer 1 Detour
+SVC Completed MapServer 0 Public_View_Construction_Completed
+SVC Construction_in_Kalamazoo FeatureServer 0 Construction in Kalamazoo
+SVC Construction_in_Kalamazoo MapServer 0 Construction in Kalamazoo
+SVC Crime_Notification_Areas FeatureServer 0 Crime Notification Areas
+SVC Crime_Notification_Areas MapServer 0 Crime Notification Areas
+SVC Flushing_Zones_2024 FeatureServer 0 Flushing Zones 2024
+SVC Flushing_Zones_2024 MapServer 0 Flushing Zones 2024
+SVC Hydrant_Survey FeatureServer 0 Hydrants
+SVC Hydrant_Survey FeatureServer 1 Valve
+SVC Hydrant_Survey FeatureServer 2 Lead
+SVC Hydrant_Survey FeatureServer 3 Dimensions
+SVC Hydrant_Survey MapServer 0 Hydrants
+SVC Hydrant_Survey MapServer 1 Valve
+SVC Hydrant_Survey MapServer 2 Lead
+SVC Hydrant_Survey MapServer 3 Dimensions
+SVC Leaf_Areas FeatureServer 0 Leaf_Areas
+SVC Leaf_Areas MapServer 0 Leaf_Areas
+SVC McLinden_Hunting_Area MapServer 0 McLinden Hunting Area
+SVC Neighborhood_Tree_Count FeatureServer 0 Neighborhood_Tree_Count
+SVC Neighborhood_Tree_Count MapServer 0 Neighborhood_Tree_Count
+SVC New_Billing_Cycles MapServer 0 Accounts
+SVC New_Billing_Cycles MapServer 1 Residential Areas
+SVC New_Billing_Cycles MapServer 2 Business Areas
+SVC Parcel_Measurements FeatureServer 0 Parcel Measurements
+SVC Parcel_Measurements MapServer 0 Parcel Measurements
+SVC Parcels_PublicServices FeatureServer 0 Parcels
+SVC Parcels_PublicServices MapServer 0 Parcels
+SVC Parking_Rates FeatureServer 0 Parking Features
+SVC Parking_Rates FeatureServer 1 Street Parking Rates
+SVC Parking_Rates MapServer 0 Parking Features
+SVC Parking_Rates MapServer 1 Street Parking Rates
+SVC Planned MapServer 0 Public_View_Construction_Planned
+SVC Pressure_Districts MapServer 0 Pressure Districts
+SVC ProposedWalk_Points FeatureServer 0 ProposedWalk_Points
+SVC ProposedWalk_Points MapServer 0 ProposedWalk_Points
+SVC public_projects FeatureServer 0 public_projects
+SVC public_projects MapServer 0 public_projects
+SVC PublicCemeteryLayer FeatureServer 0 CemeteryRoadCL
+SVC PublicCemeteryLayer FeatureServer 1 CemeteryRetWalls
+SVC PublicCemeteryLayer FeatureServer 2 Gravesite
+SVC PublicCemeteryLayer FeatureServer 3 Gravesite Area
+SVC PublicCemeteryLayer FeatureServer 4 Lot
+SVC PublicCemeteryLayer FeatureServer 5 CemeteryStairs
+SVC PublicCemeteryLayer FeatureServer 6 CemeterySections
+SVC PublicCemeteryLayer MapServer 0 CemeteryRoadCL
+SVC PublicCemeteryLayer MapServer 1 CemeteryRetWalls
+SVC PublicCemeteryLayer MapServer 2 Gravesite
+SVC PublicCemeteryLayer MapServer 3 Gravesite Area
+SVC PublicCemeteryLayer MapServer 4 Lot
+SVC PublicCemeteryLayer MapServer 5 CemeteryStairs
+SVC PublicCemeteryLayer MapServer 6 CemeterySections
+SVC Recycle_Containers FeatureServer 0 Recycle Containers
+SVC Recycle_Containers MapServer 0 Recycle Containers
+SVC Retention_and_Detention_Basins_and_BMPs MapServer 0 BMPs
+SVC Retention_and_Detention_Basins_and_BMPs MapServer 1 Retenetion and Detention Basins
+SVC Retention_and_Detention_Basins_and_BMPs MapServer 2 Sites with Treatment Facilities
+SVC Rose_Park_Veterans_Memorial_MIL1 MapServer 0 Rose Park Aerial Basemap
+SVC Rose_Park_Veterans_Memorial_MIL1 MapServer 1 RosePark_geo.tif
+SVC ROW_Permit_Review FeatureServer 0 Permits
+SVC ROW_Permit_Review FeatureServer 1 Extents
+SVC ROW_Permit_Review MapServer 0 Permits
+SVC ROW_Permit_Review MapServer 1 Extents
+err https://gis.kalamazoocity.org/hosting/rest/services/Scope/FeatureServer Expecting value: line 1 column 1 (char 0)
+SVC Shrub_and_Plants FeatureServer 0 Shrub and Plants
+SVC Shrub_and_Plants MapServer 0 Shrub and Plants
+SVC Side_Walk FeatureServer 0 Ferguson_Workspace.DBO.Side_Walk
+SVC Side_Walk MapServer 0 Ferguson_Workspace.DBO.Side_Walk
+SVC Sidewalk_Snow_Removal FeatureServer 0 Sidewalk_Snow_Removal
+SVC Sidewalk_Snow_Removal MapServer 0 Sidewalk_Snow_Removal
+SVC Signals_out_from_storm FeatureServer 0 Signals_out_from_storm
+SVC Signals_out_from_storm MapServer 0 Signals_out_from_storm
+SVC Signs_and_Wastebins MapServer 0 Signs and Wastebins
+SVC SSO FeatureServer 0 SSO
+SVC SSO MapServer 0 SSO
+SVC Station37hunting MapServer 0 Wells
+SVC Station37hunting MapServer 1 Parking
+SVC Station37hunting MapServer 2 Building Buffer - No Hunting
+SVC Station37hunting MapServer 3 Hunting Area 2025
+SVC Storm_Markers_Map FeatureServer 1 DBO.StormMarkers
+SVC Storm_Markers_Map MapServer 1 DBO.StormMarkers
+SVC Storm_Markers FeatureServer 0 Storm_Markers
+SVC Storm_Markers MapServer 0 Storm_Markers
+SVC Storm_Structure FeatureServer 0 Storm Structure
+SVC Storm_Structure MapServer 0 Storm Structure
+SVC Street_Tree_Plantings FeatureServer 0 Spring 2022 Street Tree Plantings
+SVC Street_Tree_Plantings MapServer 0 Spring 2022 Street Tree Plantings
+SVC Trees FeatureServer 0 Trees
+SVC Trees MapServer 0 Trees
+SVC Valve_Survey_Projects FeatureServer 0 System_Valves
+SVC Valve_Survey_Projects FeatureServer 1 Valve_Dimensions
+SVC Valve_Survey_Projects MapServer 0 System_Valves
+SVC Valve_Survey_Projects MapServer 1 Valve_Dimensions
+SVC Water_System_Extents FeatureServer 0 Water_System_Extents
+SVC Water_System_Extents MapServer 0 Water_System_Extents
+SAVED Buy_a_Brick/Park_Amenities/Poles https://gis.kalamazoocity.org/hosting/rest/services/Buy_a_Brick/Park_Amenities/MapServer/0 12 5624
+SAVED Buy_a_Brick/Park_Amenities/Site Amenities https://gis.kalamazoocity.org/hosting/rest/services/Buy_a_Brick/Park_Amenities/MapServer/1 1 446
+SAVED Buy_a_Brick/Park_Amenities/Guardrails https://gis.kalamazoocity.org/hosting/rest/services/Buy_a_Brick/Park_Amenities/MapServer/2 4 2165
+SAVED Buy_a_Brick/Park_Amenities/Street Furniture https://gis.kalamazoocity.org/hosting/rest/services/Buy_a_Brick/Park_Amenities/MapServer/3 2 693
+SAVED Buy_a_Brick/Park_Amenities/Pavement Marking Lines https://gis.kalamazoocity.org/hosting/rest/services/Buy_a_Brick/Park_Amenities/MapServer/4 25 11747
+SAVED Buy_a_Brick/Park_Amenities/Hydrant https://gis.kalamazoocity.org/hosting/rest/services/Buy_a_Brick/Park_Amenities/MapServer/5 1 492
+SAVED Buy_a_Brick/Park_Amenities/Trees https://gis.kalamazoocity.org/hosting/rest/services/Buy_a_Brick/Park_Amenities/MapServer/6 5 2348
+SAVED Buy_a_Brick/Park_Amenities/Landscape Areas https://gis.kalamazoocity.org/hosting/rest/services/Buy_a_Brick/Park_Amenities/MapServer/7 10 18384
+SAVED Buy_a_Brick/Park_Amenities/Street Pavement https://gis.kalamazoocity.org/hosting/rest/services/Buy_a_Brick/Park_Amenities/MapServer/8 11 29421
+SAVED Buy_a_Brick/Park_Amenities/Waterbody https://gis.kalamazoocity.org/hosting/rest/services/Buy_a_Brick/Park_Amenities/MapServer/9 1 3400
+SAVED CMO/Downtown_Event_Center/Downtown Event Center https://gis.kalamazoocity.org/hosting/rest/services/CMO/Downtown_Event_Center/MapServer/0 1 557
+SAVED General_Items/City_Boundary/City Boundary https://gis.kalamazoocity.org/hosting/rest/services/General_Items/City_Boundary/FeatureServer/0 1 20934
+SAVED General_Items/City_Boundary/City Boundary https://gis.kalamazoocity.org/hosting/rest/services/General_Items/City_Boundary/MapServer/0 1 20940
+SAVED General_Items/FEMA_Flood_Layers/Flood Hazard Boundaries https://gis.kalamazoocity.org/hosting/rest/services/General_Items/FEMA_Flood_Layers/MapServer/0 1579 13836906
+SAVED General_Items/Historic_Dimensions/Dimensions https://gis.kalamazoocity.org/hosting/rest/services/General_Items/Historic_Dimensions/MapServer/0 2000 2061910
+SAVED General_Items/Historic_Dimensions/1 https://gis.kalamazoocity.org/hosting/rest/services/General_Items/Historic_Dimensions/MapServer/4 0 90
+SAVED General_Items/Historic_Dimensions/2 https://gis.kalamazoocity.org/hosting/rest/services/General_Items/Historic_Dimensions/MapServer/2 0 90
+SAVED General_Items/Historic_Dimensions/3 https://gis.kalamazoocity.org/hosting/rest/services/General_Items/Historic_Dimensions/MapServer/3 0 90
+SAVED General_Items/Historic_Dimensions/Cadastral https://gis.kalamazoocity.org/hosting/rest/services/General_Items/Historic_Dimensions/MapServer/1 2000 846726
+SAVED General_Items/Municipal_Boundaries/Municipal Boundaries https://gis.kalamazoocity.org/hosting/rest/services/General_Items/Municipal_Boundaries/FeatureServer/0 19 167847
+SAVED General_Items/Municipal_Boundaries/Municipal Boundaries https://gis.kalamazoocity.org/hosting/rest/services/General_Items/Municipal_Boundaries/MapServer/0 19 167961
+SAVED General_Items/Parks/Parks https://gis.kalamazoocity.org/hosting/rest/services/General_Items/Parks/FeatureServer/0 57 521296
+SAVED General_Items/Parks/Parks https://gis.kalamazoocity.org/hosting/rest/services/General_Items/Parks/MapServer/0 57 521182
+SAVED General_Items/Voting_Information/Voting Precincts https://gis.kalamazoocity.org/hosting/rest/services/General_Items/Voting_Information/MapServer/2 20 118204
+SAVED Hosted/Parcels_Interactive/Parkview Hills https://gis.kalamazoocity.org/hosting/rest/services/Hosted/Parcels_Interactive/FeatureServer/9 372 2039038
+SAVED Hosted/Parcels_Interactive/Downtown https://gis.kalamazoocity.org/hosting/rest/services/Hosted/Parcels_Interactive/FeatureServer/18 577 878819
+SAVED Planning/Black_and_White_Zoning/Black & White Zoning https://gis.kalamazoocity.org/hosting/rest/services/Planning/Black_and_White_Zoning/MapServer/0 1967 7733537
+SAVED Planning/Consumption_Establishment/City Park with Playground https://gis.kalamazoocity.org/hosting/rest/services/Planning/Consumption_Establishment/MapServer/7 27 4585
+SAVED Planning/Consumption_Establishment/Permitted Zoning Districts https://gis.kalamazoocity.org/hosting/rest/services/Planning/Consumption_Establishment/MapServer/13 38 69667
+SAVED Planning/Economic_Development_Areas/Neighborhood Enterprise Zones https://gis.kalamazoocity.org/hosting/rest/services/Planning/Economic_Development_Areas/FeatureServer/1 6 3204
+SAVED Planning/Economic_Development_Areas/DDA Boundary https://gis.kalamazoocity.org/hosting/rest/services/Planning/Economic_Development_Areas/FeatureServer/3 1 12840
+SAVED Planning/Economic_Development_Areas/Neighborhood Enterprise Zones https://gis.kalamazoocity.org/hosting/rest/services/Planning/Economic_Development_Areas/MapServer/1 6 3240
+SAVED Planning/Economic_Development_Areas/DDA Boundary https://gis.kalamazoocity.org/hosting/rest/services/Planning/Economic_Development_Areas/MapServer/3 1 12846
+SAVED Planning/Grower/City Park with Playground https://gis.kalamazoocity.org/hosting/rest/services/Planning/Grower/MapServer/7 27 4585
+SAVED Planning/Grower/Residential Zoning https://gis.kalamazoocity.org/hosting/rest/services/Planning/Grower/MapServer/14 1211 4162944
+SAVED Planning/Grower/Permitted Zoning Districts https://gis.kalamazoocity.org/hosting/rest/services/Planning/Grower/MapServer/15 38 69667
+SAVED Planning/Historic/Historic Places - Nat. Reg. https://gis.kalamazoocity.org/hosting/rest/services/Planning/Historic/FeatureServer/0 23 7745
+SAVED Planning/Historic/Historic District - Nat. Reg. https://gis.kalamazoocity.org/hosting/rest/services/Planning/Historic/FeatureServer/1 7 121035
+SAVED Planning/Historic/Local Historical District https://gis.kalamazoocity.org/hosting/rest/services/Planning/Historic/FeatureServer/2 10 138079
+SAVED Planning/Historic/Historic Places - Nat. Reg. https://gis.kalamazoocity.org/hosting/rest/services/Planning/Historic/MapServer/0 23 7745
+SAVED Planning/Historic/Historic District - Nat. Reg. https://gis.kalamazoocity.org/hosting/rest/services/Planning/Historic/MapServer/1 7 121077
+SAVED Planning/Historic/Local Historical District https://gis.kalamazoocity.org/hosting/rest/services/Planning/Historic/MapServer/2 10 138139
+SAVED Planning/Marihuana_Screening/Parks with Playgrounds-Screening https://gis.kalamazoocity.org/hosting/rest/services/Planning/Marihuana_Screening/MapServer/3 27 335160
+SAVED Planning/Microbusiness/City Park with Playground https://gis.kalamazoocity.org/hosting/rest/services/Planning/Microbusiness/MapServer/7 27 4585
+SAVED Planning/Microbusiness/Permitted Zoning Districts https://gis.kalamazoocity.org/hosting/rest/services/Planning/Microbusiness/MapServer/13 38 69667
+SAVED Planning/Neighborhoods/Neighborhoods https://gis.kalamazoocity.org/hosting/rest/services/Planning/Neighborhoods/FeatureServer/0 0 107
+SAVED Planning/Neighborhoods/Neighborhoods https://gis.kalamazoocity.org/hosting/rest/services/Planning/Neighborhoods/MapServer/0 22 7649
+SAVED Planning/Plat_Boundaries_WiP/Plat Boundaries https://gis.kalamazoocity.org/hosting/rest/services/Planning/Plat_Boundaries_WiP/MapServer/0 146 214793
+SAVED Planning/Retailer/City Park with Playground https://gis.kalamazoocity.org/hosting/rest/services/Planning/Retailer/MapServer/7 27 4585
+SAVED Planning/Retailer/Permitted Zoning Districts https://gis.kalamazoocity.org/hosting/rest/services/Planning/Retailer/MapServer/15 38 69667
+SAVED Planning/Safety_Compliance_Facility/City Park with Playground https://gis.kalamazoocity.org/hosting/rest/services/Planning/Safety_Compliance_Facility/MapServer/7 27 4585
+SAVED Planning/Safety_Compliance_Facility/Permitted Zoning Districts https://gis.kalamazoocity.org/hosting/rest/services/Planning/Safety_Compliance_Facility/MapServer/8 44 424413
+SAVED Planning/Zoning/Zoning https://gis.kalamazoocity.org/hosting/rest/services/Planning/Zoning/FeatureServer/0 1967 7721764
+SAVED Planning/Zoning/Zoning https://gis.kalamazoocity.org/hosting/rest/services/Planning/Zoning/MapServer/0 1967 7733566
+SAVED Webmap_Templates/General_Information/City Boundary https://gis.kalamazoocity.org/hosting/rest/services/Webmap_Templates/General_Information/MapServer/14 1 20940
+SAVED Webmap_Templates/General_Information/Neighborhoods https://gis.kalamazoocity.org/hosting/rest/services/Webmap_Templates/General_Information/MapServer/16 22 79400
+SAVED Boundaries/Municipality https://gis.kalamazoocity.org/hosting/rest/services/Boundaries/FeatureServer/0 24 494609
+SAVED Boundaries/Township https://gis.kalamazoocity.org/hosting/rest/services/Boundaries/FeatureServer/1 16 357519
+SAVED Boundaries/Village https://gis.kalamazoocity.org/hosting/rest/services/Boundaries/FeatureServer/2 5 61313
+SAVED Boundaries/Section https://gis.kalamazoocity.org/hosting/rest/services/Boundaries/FeatureServer/3 580 1930317
+SAVED Boundaries/Municipality https://gis.kalamazoocity.org/hosting/rest/services/Boundaries/MapServer/0 24 494753
+SAVED Boundaries/Township https://gis.kalamazoocity.org/hosting/rest/services/Boundaries/MapServer/1 16 357615
+SAVED Boundaries/Village https://gis.kalamazoocity.org/hosting/rest/services/Boundaries/MapServer/2 5 61343
+SAVED Boundaries/Section https://gis.kalamazoocity.org/hosting/rest/services/Boundaries/MapServer/3 580 1933797
+SAVED Neighborhood_Tree_Count/Neighborhood_Tree_Count https://gis.kalamazoocity.org/hosting/rest/services/Neighborhood_Tree_Count/FeatureServer/0 22 74124
+SAVED Neighborhood_Tree_Count/Neighborhood_Tree_Count https://gis.kalamazoocity.org/hosting/rest/services/Neighborhood_Tree_Count/MapServer/0 22 74256
+qerr Parking_Rates/Parking Features https://gis.kalamazoocity.org/hosting/rest/services/Parking_Rates/FeatureServer/0 Expecting value: line 1 column 1 (char 0)
+qerr Parking_Rates/Street Parking Rates https://gis.kalamazoocity.org/hosting/rest/services/Parking_Rates/FeatureServer/1 Expecting value: line 1 column 1 (char 0)
+qerr Parking_Rates/Parking Features https://gis.kalamazoocity.org/hosting/rest/services/Parking_Rates/MapServer/0 Expecting value: line 1 column 1 (char 0)
+SAVED Parking_Rates/Street Parking Rates https://gis.kalamazoocity.org/hosting/rest/services/Parking_Rates/MapServer/1 129 48026
+SAVED Rose_Park_Veterans_Memorial_MIL1/Rose Park Aerial Basemap https://gis.kalamazoocity.org/hosting/rest/services/Rose_Park_Veterans_Memorial_MIL1/MapServer/0 0 90
+SAVED Rose_Park_Veterans_Memorial_MIL1/RosePark_geo.tif https://gis.kalamazoocity.org/hosting/rest/services/Rose_Park_Veterans_Memorial_MIL1/MapServer/1 0 90
+SAVED Station37hunting/Parking https://gis.kalamazoocity.org/hosting/rest/services/Station37hunting/MapServer/1 2 2120
