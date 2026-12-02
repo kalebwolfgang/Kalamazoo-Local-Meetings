@@ -1,0 +1,40 @@
+Government: City of Kalamazoo
+Board: Civil Rights Board
+Meeting: Regular Meeting
+Date: 2023-02-01
+Scheduled start: 7:00 PM
+Called to order: 7:02 PM (per minutes)
+Adjourned: 7:50 PM (per minutes)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=DuCelMA3YXQ
+Note: the meeting starts about 3 minutes and 24 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/866/files/agenda/1710
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/866/files/agenda/1711
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/866/files/agenda/1943
+Minutes document number: none (these minutes have no document number)
+Minutes approved: 2023-04-24 (item C1 at the April 24, 2023 Regular Meeting, per those minutes)
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 346 blocks, each sentence timestamped (347 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (1 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (2 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (12 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per board member (7 rows): present, absent, arrived late or left early
+  votes.csv           one row per board member per vote (14 rows), worked out from the counts and names in agenda-items.csv
+  commissioner-comments.csv one row per topic in board member comments (4 rows), with time and exact quote
+  packet/         full agenda packet split into 1 agenda items and 1 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Staff record issue: under Minutes, these minutes say the board approved the "minutes from December 7, 2023", a date ten months after this meeting. The agenda (item C1) and the packet (pages 2-3) are the December 7, 2022 minutes. The posted, approved copy still says 2023 (page 1, text layer and page image). Who made it: the minutes list Lal Tluangi as Recording Secretary. Who approved it: the board, on 2023-04-24 (item C1 at the April 24, 2023 meeting, per those minutes).
+  Possible staff record issue: these minutes say the December 7, 2022 minutes were approved "with the correction of including Director Lyonel LaGrone as a member present". On video the motion and vote (0:05:00 to 0:05:33) mention no correction; the December 7, 2022 minutes, both in this packet (page 2) and as posted on the city website, already list Director LaGrone as present; and the December 7, 2022 minutes use the same words for that meeting's approval of the October 5, 2022 minutes. This is only possible: a correction could have been asked for off the captions. Who made it: the minutes list Lal Tluangi as Recording Secretary. Who approved it: the board, on 2023-04-24.
+  Possible staff record issue: under item E3 the board reviewed revised Chapter 18 text ("which you all have in front of you", 0:31:00), but that text is not in the agenda packet (published 2023-01-26; it holds only the agenda and the December 7, 2022 minutes) or elsewhere on CivicClerk (checked 2026-12-01). This is only possible: the minutes do not say the document was filed with the papers, and it may have been given to members by email. Who made it: per Assistant City Attorney Marcia Jones on video (0:31:17), the changes came from a draft amendment presented by Commissioner Hoffman and were made at the board's request. Who approved it: not voted on at this meeting.
+  Chair Harrington chaired the meeting. Directors Lukeman and Brown were excused. Five of seven members were present. Vote counts are the 5 members present; the minutes say "unanimous".
+  Commissioner Hoffman (City Commission liaison, ex officio) answered the roll call on video (0:04:11); the minutes do not list Commissioner Hoffman among those present.
+  The agenda packet is the agenda (page 1) plus the December 7, 2022 minutes for approval (pages 2-3). Its copy of those minutes matches, word for word, the copy posted on the city website.
+  Board member comments in commissioner-comments.csv are matched to the names the minutes give; the captions name Directors LaGrone, Harrington and Beach in their turns.
+  Captions for this meeting have almost no punctuation, so transcript.txt has one timestamp per caption line.

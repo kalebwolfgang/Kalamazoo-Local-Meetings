@@ -67,7 +67,7 @@ for row in csv.DictReader(open(roster_path, encoding="utf-8")):
         continue
     if meeting_date and row.get("first_seen") and not (row["first_seen"] <= meeting_date <= (row.get("last_seen") or "9999")):
         continue
-    surname = row["official_name"].split()[-1] if row["type"] != "place" else row["official_name"]
+    surname = [w for w in row["official_name"].split() if w not in ("II", "III", "Jr.", "Sr.")][-1] if row["type"] != "place" else row["official_name"]
     wrong.sort(key=len, reverse=True)
     wrong_re = "|".join(re.escape(w) for w in wrong)
     if row["type"] == "place":

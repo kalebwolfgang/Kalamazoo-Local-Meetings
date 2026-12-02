@@ -212,8 +212,8 @@ Goal: every City of Kalamazoo Civil Rights Board meeting since the board started
 
 ### Summary
 
-- Done: 18
-- Not started: 28
+- Done: 19
+- Not started: 27
 - Cancelled: 4
 
 ### Still needed
@@ -238,7 +238,6 @@ Goal: every City of Kalamazoo Civil Rights Board meeting since the board started
 - 2022-09-07 Special Meeting: not started (Agenda and DRAFT minutes from the city website.)
 - 2022-10-05 Regular Meeting: not started (Agenda and minutes from the city website.)
 - 2022-12-07 Regular Meeting: not started (Agenda and DRAFT minutes from the city website. The CivicClerk event has no files.)
-- 2023-02-01 Regular Meeting: not started
 - 2023-04-24 Regular Meeting: not started (A second, empty video (cks4bZtoUBY, 0 minutes, no captions) has the same title.)
 - 2023-06-07 Regular Meeting: not started (No minutes posted on CivicClerk (checked 2026-12-01).)
 - 2023-08-02 Regular Meeting: not started
@@ -272,7 +271,7 @@ Goal: every City of Kalamazoo Civil Rights Board meeting since the board started
 | 2022-09-07 | Special Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | Agenda and DRAFT minutes from the city website. |
 | 2022-10-05 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | Agenda and minutes from the city website. |
 | 2022-12-07 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | Agenda and DRAFT minutes from the city website. The CivicClerk event has no files. |
-| 2023-02-01 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
+| 2023-02-01 | Regular Meeting | Done | yes | yes | yes | yes | yes | yes | 1 public comment speaker. Chair Harrington appointed Directors LaGrone and Lukeman to the Ordinance Review Subcommittee; board training set for June 5, 2023. Directors Lukeman and Brown excused (5 of 7 present). See info.txt and audit.csv for staff record issues. |
 | 2023-04-24 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | A second, empty video (cks4bZtoUBY, 0 minutes, no captions) has the same title. |
 | 2023-06-07 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | No minutes posted on CivicClerk (checked 2026-12-01). |
 | 2023-08-02 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |

@@ -30,7 +30,7 @@ def key(f):
 seats = boards.seats(folder)
 if B["board"] == "City Commission": assert len(seats) == 7, f"{folder}: commission-seats.csv gives {len(seats)} members, not 7"
 assert seats, f"{folder}: {B['seats']} has nobody seated at this meeting"
-LAST = lambda n: n.split()[-1]
+LAST = lambda n: [w for w in n.split() if w not in ("II", "III", "Jr.", "Sr.")][-1]  # "Lyonel LaGrone II" -> LaGrone
 mem = [s["member"] for s in seats]; title = {s["member"]: s["title"] for s in seats}
 def names_in(s): return [LAST(x) for x in mem if re.search(r"\b" + LAST(x) + r"\b", s)]
 

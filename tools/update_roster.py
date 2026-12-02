@@ -17,7 +17,7 @@ for n in new:
     if not n['last_seen']: n['last_seen']=date
     if not n['verified_from']: n['verified_from']=f'{date} minutes'
     seen.add(n['official_name'])
-    i=[k for k,r in enumerate(rows) if r['type']=='place'][0]; rows.insert(i,n)
+    i=([k for k,r in enumerate(rows) if r['type']=='place'] or [len(rows)])[0]; rows.insert(i,n)  # before places, or at the end
 miss=present-seen
 w=csv.DictWriter(open(p,'w',encoding='utf-8',newline=''),fieldnames=f,lineterminator='\n'); w.writeheader(); w.writerows(rows)
 print('not in roster:',miss or 'none')
