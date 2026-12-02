@@ -1,0 +1,36 @@
+Government: City of Kalamazoo
+Board: Civil Rights Board
+Meeting: Regular Meeting
+Date: 2020-12-23
+Scheduled start: not recorded (no agenda found)
+Called to order: not recorded (no minutes found; the time is not stated on video)
+Adjourned: not recorded (no minutes found; the time is not stated on video)
+Location: via Zoom (on video)
+
+Video: https://www.youtube.com/watch?v=VyEetkzKVHo
+Note: the video starts at the roll call.
+
+Agenda: none found on the city website or CivicClerk (checked 2026-12-01)
+Agenda packet: none posted
+Minutes: none found on the city website or CivicClerk (checked 2026-12-01). On video at the January 6, 2021 meeting the board approved the December 23 minutes.
+Minutes approved: 2021-01-06 (on video; the minutes were never found)
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 618 blocks, each sentence timestamped (620 timestamps)
+  agenda.txt      a note that no agenda was found
+  public-comment.csv  one row per public comment speaker (0 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (0 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (10 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per board member (7 rows): present, absent, arrived late or left early
+  votes.csv           one row per board member per vote (35 rows), worked out from the counts and names in agenda-items.csv
+  commissioner-comments.csv one row per topic in board member comments (3 rows), with time and exact quote
+
+Notes:
+  Possible staff record issue: no minutes for this meeting were found on the city website or CivicClerk (checked 2026-12-01). On video at the January 6, 2021 meeting the board approved "notes from december 23rd" (minutes). Only possible: the minutes may have been posted somewhere not checked. Who made it: the record does not say. Who approved it: the board, on 2021-01-06 (on video).
+  Possible staff record issue: no agenda for this meeting was found on the city website or CivicClerk (checked 2026-12-01); on video the board adopts an agenda "as presented" and the Chair reads numbered action items. Only possible: it may have been posted elsewhere at the time. Who made it: the record does not say.
+  What this record holds: the video with captions only. Names, votes and items are from the video and are not confirmed by minutes. The bylaws vote was a roll call (7-0). The other votes on video were voice votes; no one is heard voting no, so votes.csv counts each member present as yes.
+  All seven members answered the roll call (0:00:00 to 0:00:47): Directors Beach, Brown, De La Cruz, Glynn, Graham-Williams, Harrington and Chair Houston.
+  Staff and guests heard on video: DEI Director Dorla Bonner and City Attorney Clyde Robinson.
+  Meeting held by Zoom. There were no public comments.
+  Board member comments in commissioner-comments.csv are the turns the captions name, plus one marked not confirmed; other turns (1:02:57, 1:08:14 and 1:17:26 on) are not named in the captions and are left out.
+  Captions for this meeting have almost no punctuation, so transcript.txt has one timestamp per caption line.
