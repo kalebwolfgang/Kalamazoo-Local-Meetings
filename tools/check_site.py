@@ -102,7 +102,9 @@ for f in folders:
                 if r[k] and f"t={sec(r[k])}s" not in r[l]: bad(f"{n} {r['item']}: {k} link does not match the time")
     if os.path.exists(f + "attendance.csv"):
         att = rd(f + "attendance.csv")
-        if len(att) != SIZE: bad(f"{n}: attendance.csv has {len(att)} rows, not {SIZE}")
+        # headers only is allowed when the record cannot show who attended (no minutes and no video, as on Dec 4, 2024)
+        nothing = os.path.exists(f + "info.txt") and "headers only: the record does not show who attended" in open(f + "info.txt", encoding="utf-8").read()
+        if len(att) != SIZE and not (nothing and not att): bad(f"{n}: attendance.csv has {len(att)} rows, not {SIZE}")
         for r in att:
             if r["status"] not in vocab.ATTENDANCE: bad(f"{n}: attendance status {r['status']!r}")
     if os.path.exists(f + "votes.csv"):

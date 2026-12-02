@@ -1,0 +1,30 @@
+Government: City of Kalamazoo
+Board: Civil Rights Board
+Meeting: Regular Meeting
+Date: 2024-12-04
+Scheduled start: 5:00 PM
+Called to order: not recorded (no minutes were posted and no video was found)
+Adjourned: not recorded (no minutes were posted and no video was found)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: none found (searched the city's YouTube channel and YouTube, 2026-12-01)
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/1052/files/agenda/3398
+Agenda packet: none posted
+Minutes: none posted on CivicClerk (checked 2026-12-01), and none approved at a later meeting.
+
+Files in this folder:
+  agenda.txt      full agenda text
+  public-comment.csv  one row per public comment speaker (0 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (0 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (11 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      headers only: the record does not show who attended
+  votes.csv           headers only: no votes are recorded
+  commissioner-comments.csv one row per topic in board member comments (0 rows), with time and exact quote
+
+Notes:
+  Staff record issue: no minutes for this meeting are posted on CivicClerk (event 1052 has only the agenda, checked 2026-12-01), and no later Civil Rights Board minutes approve minutes for December 4, 2024 (the February 5, 2025 meeting approved the June 5 and August 7, 2024 minutes only). Who made it: the DEI Department keeps the board's minutes (Lal Tluangi was Recording Secretary in 2024). Who approved it: no approval is recorded.
+  Possible staff record issue: no video of this meeting was found. Searched in Chrome on 2026-12-01: the city's YouTube channel (searches for "Civil Rights Board", "December 4, 2024" and "December 2024"; the channel has videos of other city boards from December 2, 9, 10, 11, 12, 16, 17 and 18, 2024) and a general YouTube search. Only possible: the record does not show whether the meeting was held or recorded. Who made it: Public Media Network records city meetings for the city's YouTube channel. Who approved it: not recorded.
+  What this record holds: only the agenda (posted 2024-12-02). No minutes, no video, no packet. The record does not show whether the meeting was held, who attended, or what happened, so attendance.csv and votes.csv have headers only and every agenda item says "Not recorded".
+  The agenda repeats both discussion items from October 2, 2024 (ordinance review, attendance bylaw) and adds approval of the 2025 meeting schedule. The next posted meeting, February 5, 2025, discussed the attendance bylaw and approved the 2025 meeting schedule (per those minutes). This fits the December 4 items not being taken up, but it is only possible: the record does not say.
+  The city website's Civil Rights Board minutes and agendas page only covers June 2021 to December 2022.

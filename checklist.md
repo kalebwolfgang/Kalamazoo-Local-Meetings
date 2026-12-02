@@ -212,8 +212,8 @@ Goal: every City of Kalamazoo Civil Rights Board meeting since the board started
 
 ### Summary
 
-- Done: 17
-- Not started: 29
+- Done: 18
+- Not started: 28
 - Cancelled: 4
 
 ### Still needed
@@ -246,7 +246,6 @@ Goal: every City of Kalamazoo Civil Rights Board meeting since the board started
 - 2023-10-04 Regular Meeting: not started (CivicClerk also has an empty 7:00 PM event (880) for this date.)
 - 2023-11-01 Regular Meeting: not started
 - 2023-12-06 Regular Meeting: not started
-- 2024-12-04 Regular Meeting: not started (No video found and no minutes posted on CivicClerk (checked 2026-12-01).)
 
 ### Every meeting
 
@@ -288,7 +287,7 @@ Goal: every City of Kalamazoo Civil Rights Board meeting since the board started
 | 2024-06-05 | Regular Meeting | Done | yes | yes | none posted | yes | yes | yes | 2 public comment speakers. Board sent the draft ordinance to the City Attorney's office (4-0); discussed seats for non-residents. Director Sims excused (4 of 5 present). Minutes posted only as a DRAFT though approved. See info.txt and audit.csv for staff record issues. |
 | 2024-08-07 | Regular Meeting | Done | yes | yes | none posted | yes | yes | yes | No quorum (3 of 5 members present); adjourned at 5:06 p.m. The posted agenda is dated June 5, 2024. See info.txt and audit.csv for staff record issues. |
 | 2024-10-02 | Regular Meeting | Done | yes | yes | none posted | none posted | yes | yes | No minutes and no captions. The video's on-screen banner says the meeting was adjourned for lack of quorum; 2 of 5 members seen at the dais (picture only, not confirmed). See info.txt and audit.csv for staff record issues. |
-| 2024-12-04 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | No video found and no minutes posted on CivicClerk (checked 2026-12-01). |
+| 2024-12-04 | Regular Meeting | Done | no video | yes | none posted | none posted | yes | yes | Agenda only: no minutes, no video found. The record does not show whether the meeting was held. See info.txt and audit.csv for staff record issues. |
 | 2025-02-05 | Regular Meeting | Done | yes | yes | none posted | yes | yes | yes | 4 public comment speakers. Lewis Smith recommended to the City Commission (4-0, 1 absent); 2025 meeting schedule approved; Director Sims's seat treated as vacant for absences. Captions have almost no punctuation. |
 | 2025-04-02 | Regular Meeting | Cancelled | n/a | n/a | n/a | n/a | n/a | n/a | Cancelled (CivicClerk cancellation notice, file 3802). |
 | 2025-04-30 | Regular Meeting | Done | yes | yes | none posted | yes | yes | yes | 6 public comment speakers. Eursla Moore-Doyle recommended for appointment (4-0). The Mayor did not appoint the board's earlier nominee, Lewis Smith. Meeting streamed as three videos; parts are on none of them. See info.txt and audit.csv for staff record issues. |

@@ -92,6 +92,7 @@ Commit as "Claude" and end the message with the session attribution lines. To pu
 - Minutes for approval are sometimes posted on CivicClerk under the next meeting's event (Oct 7, 2026 minutes are file 5627 on the Dec 2, 2026 event).
 - Videos: a meeting can be split over several city videos with the same title (Apr 30, 2025: three). Name them transcript-part1.txt, transcript.txt (main) and transcript-part3.txt in video order and list them in info.txt; finish_tables.py now leaves board comment quotes from another video to finish_cc.py.
 - Public comment topic rows can have no quote when the captions have no words (microphone off); other_note must then say the topic is from the minutes (Feb 5, 2025).
+- Meetings with little or no record (Kaleb, Dec 1, 2026: "add what we can and label it how it is ... even if its just to show, this is all thats there"): add every meeting, say exactly what exists, and mark each item "Not recorded: ...". With no captions, look at the video picture: the Public Media Network banner can say "pending quorum" or "adjourned for lack of quorum" (Oct 2, 2024), and nameplates show who sat where (say it is from the picture only, not confirmed). With no minutes and no video (Dec 4, 2024), attendance.csv and votes.csv are headers only and info.txt says "headers only: the record does not show who attended" (check_site.py accepts that).
 - Kaleb Beiter spoke at public comment on Feb 5, 2025, Apr 1 and Jun 3, 2026; record it like any speaker, with a note.
 
 ## Minutes
@@ -228,7 +229,7 @@ Things to look for:
 
 ## Next step (updated Dec 1, 2026)
 
-- Civil Rights Board backlog in progress (Kaleb, Dec 1, 2026): done February 7, 2024 to October 7, 2026 (16 meetings, Dec 1, 2026), except Oct 2, 2024 (video with no captions, no minutes) and Dec 4, 2024 (agenda only, no video, no minutes): held, asked Kaleb on Dec 1, 2026 whether to add them with only what the record shows. Next: 2023, 2022 (older minutes and agendas from the city website), 2021 and 2020 (video only). Transcripts for those are not copied yet. The Dec 2, 2026 meeting is next for keeping current.
+- Civil Rights Board backlog in progress (Kaleb, Dec 1, 2026): done February 7, 2024 to October 7, 2026 (18 meetings, Dec 1, 2026). Next: 2023, 2022 (older minutes and agendas from the city website), 2021 and 2020 (video only). Transcripts for those are not copied yet. The Dec 2, 2026 meeting is next for keeping current.
 
 - Done: January 2024 to November 23, 2026 (all City Commission meetings held through Nov 30, 2026).
 - Order Kaleb agreed on Nov 30, 2026:
