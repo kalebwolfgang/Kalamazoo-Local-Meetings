@@ -1,0 +1,43 @@
+Government: City of Kalamazoo
+Board: Civil Rights Board
+Meeting: Regular Meeting
+Date: 2023-08-02
+Scheduled start: 7:00 PM (printed on the agenda; the board had moved meetings to 5:00 PM)
+Called to order: 5:06 PM (per minutes)
+Adjourned: 6:17 PM (per minutes)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=1n9rQncA8ac
+Note: the meeting starts about 6 minutes and 27 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/869/files/agenda/2118
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/869/files/agenda/2119
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/869/files/agenda/2947
+Minutes document number: none (these minutes have no document number)
+Minutes approved: 2023-10-04 (item 4 at the October 4, 2023 Regular Meeting, per those minutes)
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 503 blocks, each sentence timestamped (506 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (1 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (2 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (14 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per board member (4 rows): present, absent, arrived late or left early
+  votes.csv           one row per board member per vote (28 rows), worked out from the counts and names in agenda-items.csv
+  commissioner-comments.csv one row per topic in board member comments (5 rows), with time and exact quote
+  packet/         full agenda packet split into 5 agenda items and 5 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Staff record issue: the board approved these minutes on 2023-10-04 (item 4 at the October 4, 2023 Regular Meeting, per those minutes), but the copy posted on CivicClerk (file 2947, published 2024-06-14, eight months later) is still stamped DRAFT on both pages, with no signatures (checked 2026-12-01). The stamp is only in the page images. Who made it: the minutes list Lal Tluangi as Recording Secretary. Who approved it: the board, on 2023-10-04; City staff posted the DRAFT copy.
+  Staff record issue: the agenda gives the start time as 7:00 PM and the minutes heading says "7:00 p.m.", but the meeting was called to order at 5:06 p.m. (minutes and video). On June 7, 2023 the board voted to move its meetings to 5:00 p.m. starting with this one, and the CivicClerk event is listed at 5:00 PM. Who made it: the agenda does not say who prepared it (City staff posted it on CivicClerk, event 869); the minutes list Lal Tluangi as Recording Secretary. Who approved it: the board adopted the agenda (item B) and approved the minutes on 2023-10-04.
+  Staff record issue: under "C. Approval of Minutes" the agenda has a blank item ("1." with no text). The board approved the June 7, 2023 minutes under it (minutes and video), but those minutes are not in the packet and were never posted on CivicClerk. Who made it: the agenda does not say who prepared it; City staff posted it. Who approved it: the board adopted the agenda (item B, 4-0, per minutes).
+  Staff record issue: the five staff reports in the packet (pages 3-7, one for each discussion item) are blank forms: each has the To, From, Date and Subject lines but nothing under Summary, Background or Recommendation. Who made it: each report is "FROM: Tanya Hewitt-Smith, Director of Diversity, Equity, and Inclusion". Who approved it: City staff published the packet on 2023-07-28; the board adopted the agenda (item B).
+  Staff record issue: in the board comments the minutes say "Director inquired as to if the DEI team could do some community outreach to get applicants" with no name after "Director" (page 2). On video the question comes right after the Chair says "director Lukeman" (1:16:01; captions, not confirmed). Who made it: the minutes list Lal Tluangi as Recording Secretary. Who approved it: the board, on 2023-10-04.
+  Possible staff record issue: on video the meeting frequency motion (item F1a) lists monthly meetings on September 6, October 4, November 1 and December 6, 2023, "to increase the frequency through December" (0:36:34 to 0:37:18); the minutes say the change is "until February 2024 in which the board can regroup". This is only possible: the Chair said in discussion that the board would revisit the schedule in February. Who made it: the minutes list Lal Tluangi as Recording Secretary. Who approved it: the board, on 2023-10-04.
+  Possible staff record issue: under item F4, Chair Corwin said the DEI office had sent members the updated voucher language of the ordinance (0:44:16), but that text is not in the agenda packet or on CivicClerk (checked 2026-12-01). This is only possible: it was sent to members by email and the minutes do not say it was filed with the papers. Who made it: per the video, earlier revisions by the City Attorney's office (Assistant City Attorney Jones, 0:48:41). Who approved it: the board tabled it (item F4).
+  Chair Corwin chaired the meeting. All four seated members were present (Directors Corwin, Lukeman, Phason and Calderon); the minutes list no one absent. Vote counts are the 4 members present; the minutes say "unanimous".
+  The minutes spell Director Calderon's name "Sandra Calderon-Huezo" in the roll call; other minutes say "Sandra Calderon".
+  Board member comments in commissioner-comments.csv follow the minutes; turns the captions do not name are marked "not confirmed".
+  Captions for this meeting have almost no punctuation, so transcript.txt has one timestamp per caption line.
