@@ -143,13 +143,16 @@ if os.path.exists(f"{mdir}/commissioner-comments.csv"):
     for r in crows:
         q = r[QUOTE]
         hits = [m.start() for m in re.finditer(re.escape(q), plain)]
+        if not hits and q and any(q in re.sub(r"\[\d+:\d{2}:\d{2}\] ", "", open(x, encoding="utf-8").read()).replace("\n", " ")
+                                  for x in __import__("glob").glob(f"{mdir}/transcript-*.txt")):
+            r["categories"] = "; ".join(cats_for([r["topic"]])); continue  # on another video of this meeting; finish_cc.py sets its time and link
         assert hits, f"commissioner comment quote not found in transcript: {q}"
         guess = sec(r["mentioned_at"]) if r.get("mentioned_at") else 0
         r["mentioned_at"] = ts(times[min(hits, key=lambda h: abs(times[h] - guess))])
         r["video_link"] = link(r["mentioned_at"])
         r["categories"] = "; ".join(cats_for([r["topic"]]))
         assert r["topic"] != "Other" or r["note"], f"Other needs a note: {q}"
-    crows.sort(key=lambda r: sec(r["mentioned_at"]))
+    crows.sort(key=lambda r: sec(r["mentioned_at"]) if r["mentioned_at"] else 10**9)
     write("commissioner-comments.csv", ccols, crows); ccount = len(crows)
 
 print(f"ok: {len(prows)} speakers, {len(trows)} topic mentions, {len(arows)} agenda items, {ccount} commissioner comment topics")
