@@ -1,0 +1,37 @@
+Government: City of Kalamazoo
+Board: Civil Rights Board
+Meeting: Regular Meeting
+Date: 2022-08-03
+Scheduled start: 7:00 PM (minutes heading; no agenda found)
+Called to order: 7:01 PM (per minutes)
+Adjourned: 8:30 PM (per minutes)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=fwSVOvQktGU
+Note: the meeting starts about 1 minute and 28 seconds into the video.
+
+Agenda: none found on the city website or CivicClerk (checked 2026-12-01)
+Agenda packet: none posted
+Minutes: https://www.kalamazoocity.org/files/assets/public/minutes-amp-agendas/civil-rights-board/crbm20220803regdraft.pdf
+Minutes document number: none (these minutes have no document number)
+Minutes approved: 2022-09-07 (item 4 at the September 7, 2022 Special Meeting, per those minutes)
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 646 blocks, each sentence timestamped (649 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer on the city website, checked against the page images)
+  public-comment.csv  one row per public comment speaker (0 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (0 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (11 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per board member (6 rows): present, absent, arrived late or left early
+  votes.csv           one row per board member per vote (18 rows), worked out from the counts and names in agenda-items.csv
+  commissioner-comments.csv one row per topic in board member comments (2 rows), with time and exact quote
+
+Notes:
+  Staff record issue: the board approved these minutes on 2022-09-07 (per the September 7, 2022 minutes), but the copy posted on the city website is still stamped DRAFT on both pages, with no signatures, and its file name ends in "draft" (checked 2026-12-01). The stamp is only in the page images. Who made it: the minutes list Lal Tluangi as Recording Secretary. Who approved it: the board, on 2022-09-07; City staff posted the DRAFT copy.
+  Staff record issue: the minutes end the Ordinance Revision Update paragraph with a stray "(1:14:00:00)" and give the next meeting only as "September" (pages 1-2, text layer and page images). Who made it: the minutes list Lal Tluangi as Recording Secretary. Who approved it: the board, on 2022-09-07.
+  Possible staff record issue: no agenda for this meeting was found on the city website or CivicClerk (checked 2026-12-01; CivicClerk event 629 has no files), though the board adopted one (minutes and video). Only possible: it may have been posted elsewhere at the time. Who made it: not applicable (no agenda found).
+  Chair Harrington chaired the meeting. Five of six members were present; Director Brown was excused (per minutes and the roll call on video). Vote counts are the 5 members present; the minutes say "unanimous". Item 6a is 4-0: Director Corwin was the complainant in the case and sat in the gallery (video 0:04:04).
+  The case hearing (item 6a) is the board's first; Director Beach called it "our first civil rights case" (1:30:11).
+  Board member comments in commissioner-comments.csv follow the minutes; turns the captions do not name are marked "not confirmed".
+  Captions for this meeting have almost no punctuation, so transcript.txt has one timestamp per caption line.

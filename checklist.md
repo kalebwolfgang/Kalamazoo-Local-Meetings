@@ -212,9 +212,9 @@ Goal: every City of Kalamazoo Civil Rights Board meeting since the board started
 
 ### Summary
 
-- Done: 29
+- Done: 30
 - Done, waiting on minutes: 2
-- Not started: 15
+- Not started: 14
 - Cancelled: 4
 
 ### Still needed
@@ -232,7 +232,6 @@ Goal: every City of Kalamazoo Civil Rights Board meeting since the board started
 - 2021-10-06 Regular Meeting: not started (Agenda and DRAFT minutes from the city website.)
 - 2022-01-05 Regular Meeting: add minutes once the city posts them
 - 2022-02-04 Regular Meeting: add minutes once the city posts them
-- 2022-08-03 Regular Meeting: not started (DRAFT minutes from the city website; no agenda found (checked 2026-12-01). The CivicClerk event has no files.)
 - 2022-09-07 Special Meeting: not started (Agenda and DRAFT minutes from the city website.)
 - 2022-10-05 Regular Meeting: not started (Agenda and minutes from the city website.)
 - 2022-12-07 Regular Meeting: not started (Agenda and DRAFT minutes from the city website. The CivicClerk event has no files.)
@@ -258,7 +257,7 @@ Goal: every City of Kalamazoo Civil Rights Board meeting since the board started
 | 2022-05-09 | Special Meeting | Done | yes | yes | none posted | yes | yes | yes | 9 public comments (8 speakers and a letter from former Vice Mayor Griffin). City Attorney Robinson said the City will not investigate voucher refusal complaints; DEI Director Bonner's retirement announced. All 6 members present. Minutes from the city website, posted only as a DRAFT though approved; no agenda found. See info.txt and audit.csv for staff record issues. |
 | 2022-06-01 | Regular Meeting | Cancelled | n/a | n/a | n/a | n/a | n/a | n/a | Cancelled or not held: the CivicClerk event has no files and no video was found (checked 2026-12-01). |
 | 2022-06-30 | Special Meeting | Done | yes | yes | none posted | yes | yes | yes | 7 public comments (two letters read aloud, one phone call). The board asked the City Attorney's office to draft an ordinance amendment clarifying source of income to include vouchers (4-0). Directors Beach (excused) and Brown absent. Minutes from the city website, posted only as a DRAFT though approved. See info.txt and audit.csv for staff record issues. |
-| 2022-08-03 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | DRAFT minutes from the city website; no agenda found (checked 2026-12-01). The CivicClerk event has no files. |
+| 2022-08-03 | Regular Meeting | Done | yes | yes | none posted | yes | yes | yes | The board's first case hearing (a Chapter 18A complaint by Director Corwin against Berkshire Hathaway): stronger remedies recommended to the City Manager (4-0, Director Corwin not voting). No public comment. Director Brown excused. Minutes from the city website, posted only as a DRAFT though approved; no agenda found. See info.txt and audit.csv for staff record issues. |
 | 2022-09-07 | Special Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | Agenda and DRAFT minutes from the city website. |
 | 2022-10-05 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | Agenda and minutes from the city website. |
 | 2022-12-07 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | Agenda and DRAFT minutes from the city website. The CivicClerk event has no files. |
