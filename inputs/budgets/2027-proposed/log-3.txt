@@ -29,3 +29,9 @@ PAGE 52 Wastewater Capital Program imgs 2 embeds 0
 EMBED 60 1 table rows shown 18 rows opened 35 clicks 8 csv embed-01-export.csv
 PAGE 60 Foundation for Excellence Endowment (FFE) imgs 1 embeds 1
 DONE
+pages 64
+DATA EMBED 12 1 Kalamazoo / FY2027 FullTime Positions rows 15 Showing 15 rows
+DATA EMBED 12 2 Kalamazoo / FY2027 PartTime Positions rows 5 Showing 5 rows
+DATA EMBED 12 3 Kalamazoo / Position Details 2025-2027 rows 485 Showing 485 rows
+PAGE 12 Position Comparison imgs 1 embeds 3
+DONE
