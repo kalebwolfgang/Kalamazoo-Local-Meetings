@@ -1,0 +1,35 @@
+Government: City of Kalamazoo
+Board: Civil Rights Board
+Meeting: Regular Meeting
+Date: 2021-04-07
+Scheduled start: not recorded (no agenda found)
+Called to order: not recorded (no minutes found; the time is not stated on video)
+Adjourned: not recorded (no minutes found; the time is not stated on video)
+Location: via Zoom (on video)
+
+Video: https://www.youtube.com/watch?v=_9Vmalbpp6g
+Note: the meeting starts about  into the video.
+
+Agenda: none found on the city website or CivicClerk (checked 2026-12-01)
+Agenda packet: none posted
+Minutes: none found on the city website or CivicClerk (checked 2026-12-01). The June 2, 2021 minutes say the April 7, 2021 minutes were approved.
+Minutes approved: 2021-06-02 (per the June 2, 2021 minutes; the minutes were never found)
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 926 blocks, each sentence timestamped (928 timestamps)
+  agenda.txt      full agenda text
+  public-comment.csv  one row per public comment speaker (1 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (1 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (13 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per board member (7 rows): present, absent, arrived late or left early
+  votes.csv           one row per board member per vote (35 rows), worked out from the counts and names in agenda-items.csv
+  commissioner-comments.csv one row per topic in board member comments (2 rows), with time and exact quote
+
+Notes:
+  Possible staff record issue: no minutes for this meeting were found on the city website or CivicClerk (checked 2026-12-01), though the June 2, 2021 minutes (and the June 30, 2021 minutes again) record approving "minutes from April 7, 2021". Only possible: the minutes may have been posted somewhere not checked. Who made it: the record does not say (Tinessa Patterson was Recording Secretary in June 2021). Who approved it: the board, on 2021-06-02 (per those minutes).
+  Possible staff record issue: no agenda for this meeting was found on the city website or CivicClerk (checked 2026-12-01); on video the board adopts an agenda with changes. Only possible: it may have been posted elsewhere at the time. Who made it: on video DEI staff say they usually put the agenda together (0:02:47).
+  What this record holds: the video with captions only. Names, votes and items are from the video and are not confirmed by minutes. Every vote on video was a voice vote; no one is heard voting no, so votes.csv counts each member present as yes.
+  All seven members answered the roll call (0:00:00 to 0:00:34): Chair Houston and Directors Beach, Brown, De La Cruz, Glynn, Graham-Williams and Harrington. Members said they were in Kalamazoo when answering.
+  Meeting held by Zoom. Public comment was by voicemail message.
+  Board member comments in commissioner-comments.csv are the turns the captions name.
+  Captions for this meeting have almost no punctuation, so transcript.txt has one timestamp per caption line.
