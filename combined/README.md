@@ -14,7 +14,7 @@ Every agenda item: outcome, vote, movers, amounts, video times, pages.
 |---|---|---|---|
 | [2024/agenda-items.csv](2024/agenda-items.csv) | 2024-01-02 | 2024-12-16 | 540 |
 | [2025/agenda-items.csv](2025/agenda-items.csv) | 2025-01-06 | 2025-12-15 | 536 |
-| [2026/agenda-items.csv](2026/agenda-items.csv) | 2026-01-05 | 2026-10-07 | 549 |
+| [2026/agenda-items.csv](2026/agenda-items.csv) | 2026-01-05 | 2026-10-07 | 562 |
 
 ## public-comment
 
@@ -24,7 +24,7 @@ Every public comment speaker.
 |---|---|---|---|
 | [2024/public-comment.csv](2024/public-comment.csv) | 2024-01-02 | 2024-12-16 | 368 |
 | [2025/public-comment.csv](2025/public-comment.csv) | 2025-01-06 | 2025-12-15 | 363 |
-| [2026/public-comment.csv](2026/public-comment.csv) | 2026-01-05 | 2026-10-07 | 705 |
+| [2026/public-comment.csv](2026/public-comment.csv) | 2026-01-05 | 2026-10-07 | 710 |
 
 ## public-comment-topics
 
@@ -35,7 +35,7 @@ Every topic each public comment speaker mentioned, with time and quote.
 | [2024/public-comment-topics.csv](2024/public-comment-topics.csv) | 2024-01-02 | 2024-12-16 | 920 |
 | [2025/public-comment-topics.csv](2025/public-comment-topics.csv) | 2025-01-06 | 2025-12-15 | 976 |
 | [2026/public-comment-topics-part1.csv](2026/public-comment-topics-part1.csv) | 2026-01-05 | 2026-07-20 | 1506 |
-| [2026/public-comment-topics-part2.csv](2026/public-comment-topics-part2.csv) | 2026-08-10 | 2026-10-07 | 771 |
+| [2026/public-comment-topics-part2.csv](2026/public-comment-topics-part2.csv) | 2026-08-10 | 2026-10-07 | 784 |
 
 ## commissioner-comments
 
@@ -45,7 +45,7 @@ Every topic each Commissioner raised in commissioner comments, with time and quo
 |---|---|---|---|
 | [2024/commissioner-comments.csv](2024/commissioner-comments.csv) | 2024-01-02 | 2024-12-16 | 320 |
 | [2025/commissioner-comments.csv](2025/commissioner-comments.csv) | 2025-01-06 | 2025-12-15 | 343 |
-| [2026/commissioner-comments.csv](2026/commissioner-comments.csv) | 2026-01-05 | 2026-10-07 | 369 |
+| [2026/commissioner-comments.csv](2026/commissioner-comments.csv) | 2026-01-05 | 2026-10-07 | 378 |
 
 ## votes
 
@@ -55,7 +55,7 @@ Every Commissioner's vote on every item.
 |---|---|---|---|
 | [2024/votes.csv](2024/votes.csv) | 2024-01-02 | 2024-12-16 | 3045 |
 | [2025/votes.csv](2025/votes.csv) | 2025-01-06 | 2025-12-15 | 2779 |
-| [2026/votes.csv](2026/votes.csv) | 2026-01-05 | 2026-10-07 | 2564 |
+| [2026/votes.csv](2026/votes.csv) | 2026-01-05 | 2026-10-07 | 2588 |
 
 ## attendance
 
@@ -65,7 +65,7 @@ Every Commissioner at every meeting: present, absent, late or left early.
 |---|---|---|---|
 | [2024/attendance.csv](2024/attendance.csv) | 2024-01-02 | 2024-12-16 | 336 |
 | [2025/attendance.csv](2025/attendance.csv) | 2025-01-06 | 2025-12-15 | 357 |
-| [2026/attendance.csv](2026/attendance.csv) | 2026-01-05 | 2026-10-07 | 330 |
+| [2026/attendance.csv](2026/attendance.csv) | 2026-01-05 | 2026-10-07 | 336 |
 
 ## appointments
 

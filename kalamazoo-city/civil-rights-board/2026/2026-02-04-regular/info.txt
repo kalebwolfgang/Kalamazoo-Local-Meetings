@@ -1,0 +1,37 @@
+Government: City of Kalamazoo
+Board: Civil Rights Board
+Meeting: Regular Meeting
+Date: 2026-02-04
+Scheduled start: 5:00 PM
+Called to order: 5:00 PM (per minutes)
+Adjourned: 5:54 PM (per minutes)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=AyZ7Xlchn0g
+Note: the meeting starts about 4 minutes and 41 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/2600/files/agenda/4680
+Agenda packet: none posted
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/2600/files/agenda/4915
+Minutes document number: none (these minutes have no document number)
+Minutes approved: 2026-04-01 (item C1 at the April 1, 2026 Regular Meeting, per those minutes)
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 274 blocks, each sentence timestamped (504 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (5 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (13 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (13 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per board member (6 rows): present, absent, arrived late or left early
+  votes.csv           one row per board member per vote (24 rows), worked out from the counts and names in agenda-items.csv
+  commissioner-comments.csv one row per topic in board member comments (9 rows), with time and exact quote
+
+Notes:
+  Staff record issue: the minutes spell the DEI Director's name "Hewittt-Smith" once (Ordinance Review Subcommittee update); elsewhere the same minutes say "Hewitt-Smith". Who made it: the minutes list Lal Tluangi as Recording Secretary. Who approved it: the board approved these minutes on April 1, 2026 (per those minutes).
+  Possible staff record issue: the minutes list Commissioner Hoffman (ex officio) as absent, but on video the roll call says "Commissioner Hoffman present" (0:05:24). Only possible: the captions could be wrong. Who made it: the minutes list Lal Tluangi as Recording Secretary. Who approved it: the board approved these minutes on April 1, 2026.
+  Possible staff record issue: the minutes say "following the resignation of Director Calderon, there is a vacancy on the Education Subcommittee and an open board seat". On video the Chair says Director Calderon resigned from the Education Subcommittee (0:35:06), and Director Calderon stayed on the board (present at later meetings). Only possible: the sentence may mean the subcommittee only. Who made it: the minutes list Lal Tluangi as Recording Secretary. Who approved it: the board approved these minutes on April 1, 2026.
+  Elections: Cathy Phason continues as Chair; Willow Sipling was elected Vice-Chair, replacing Director Lukeman (both 6-0). In attendance.csv and votes.csv, titles are those at the start of the meeting (Director Lukeman as Vice Chair).
+  Six members sat on the board, all present; one seat was open. Vote counts are the 6 members present; the minutes say "unanimous".
+  Assistant City Attorney Marcia Jones attended (per minutes). The Chair thanked City Manager Hankins for attending (0:56:43).
+  Public comment: 5 speakers; topics are AI-assigned. The minutes give only first names for three speakers (Tristian, Caleb, Linea).

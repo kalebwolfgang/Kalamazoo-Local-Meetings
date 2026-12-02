@@ -17,8 +17,9 @@ for p in range(1, n + 1):
         if not ls: continue
         if any(k in " ".join(ls) for k in KEEP) and len(ls) <= 6 and not any(len(l) > 95 for l in ls):
             paras.append("\n".join(ls)); continue
-        s = " ".join(ls)
-        s = re.sub(r"(\w)- (\w)", lambda m: m.group(1) + "-" + m.group(2) if m.group(2)[0].isupper() else m.group(0), s)
+        s = ""
+        for l in ls:  # a line that ends in a hyphen joins the next line without a space ("Vice-" + "Chair")
+            s += l if (not s or s.endswith("-")) else " " + l
         paras.append(re.sub(r"\s+", " ", s))
     parts.append(f"--- page {p} ---\n\n" + "\n\n".join(paras) + "\n")
 txt = "\n".join(parts).replace("—", " - ")
