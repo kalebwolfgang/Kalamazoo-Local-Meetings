@@ -213,16 +213,16 @@ Goal: every City of Kalamazoo Civil Rights Board meeting since the board started
 ### Summary
 
 - Done: 36
-- Done, waiting on minutes: 6
+- Done, waiting on minutes: 7
 - Partly done: 1
-- Not started: 3
+- Not started: 2
 - Cancelled: 4
 
 ### Still needed
 
 - 2020-11-23 Regular Meeting: not started (Video only: no agenda or minutes found on CivicClerk or the city website (checked 2026-12-01).)
 - 2020-12-23 Regular Meeting: not started (Video only: no agenda or minutes found on CivicClerk or the city website (checked 2026-12-01).)
-- 2021-01-06 Regular Meeting: not started (Video only: no agenda or minutes found on CivicClerk or the city website (checked 2026-12-01).)
+- 2021-01-06 Regular Meeting: add minutes once the city posts them
 - 2021-02-03 Regular Meeting: add minutes once the city posts them
 - 2021-03-03 Regular Meeting: add minutes once the city posts them
 - 2021-03-19 Special Meeting: add minutes once the city posts them
@@ -237,7 +237,7 @@ Goal: every City of Kalamazoo Civil Rights Board meeting since the board started
 |---|---|---|---|---|---|---|---|---|---|
 | 2020-11-23 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | Video only: no agenda or minutes found on CivicClerk or the city website (checked 2026-12-01). |
 | 2020-12-23 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | Video only: no agenda or minutes found on CivicClerk or the city website (checked 2026-12-01). |
-| 2021-01-06 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | Video only: no agenda or minutes found on CivicClerk or the city website (checked 2026-12-01). |
+| 2021-01-06 | Regular Meeting | Done, waiting on minutes | yes | yes | none posted | not posted yet | yes | yes | Video only (no agenda or minutes found). Zoom meeting; all 7 members present. Approved the December 23, 2020 minutes. Discussed the board's parameters, expanding protected classes and the complaint investigation process (continued to February), and public awareness. 1 voicemail comment. See info.txt and audit.csv for staff record issues. |
 | 2021-02-03 | Regular Meeting | Done, waiting on minutes | yes | yes | none posted | not posted yet | yes | yes | Video only (no agenda or minutes found). Zoom meeting; Chair Houston absent and excused, Vice Chair De La Cruz presided; Director Harrington joined after the roll call. Board involvement in investigations; complaint form; housing vouchers; reading of Chapter 18 Articles 1 and 2. 4 voicemail comments (3 on legal status as a protected class). See info.txt and audit.csv for staff record issues. |
 | 2021-03-03 | Regular Meeting | Done, waiting on minutes | yes | yes | none posted | not posted yet | yes | yes | Video only (no agenda or minutes found). Zoom meeting; all 7 members present. Reviewed Chapter 18 Articles 3 to 6; fair housing training feedback; created a community education subcommittee (Beach, Harrington, Brown); Open Meetings Act overview by the City Attorney. No public comment. See info.txt and audit.csv for staff record issues. |
 | 2021-03-19 | Special Meeting | Done, waiting on minutes | yes | yes | none posted | not posted yet | yes | yes | Video only (no agenda or minutes found). Zoom special meeting called on short notice; Chair Houston absent and excused. DEI Director presented the complaint process and the board's domain, and responded on disability representation; a motion to put the board name on the April agenda; media spokesperson to go on the April agenda. 2 voicemail comments. See info.txt and audit.csv for staff record issues. |
