@@ -212,8 +212,8 @@ Goal: every City of Kalamazoo Civil Rights Board meeting since the board started
 
 ### Summary
 
-- Done: 13
-- Not started: 33
+- Done: 14
+- Not started: 32
 - Cancelled: 4
 
 ### Still needed
@@ -247,7 +247,6 @@ Goal: every City of Kalamazoo Civil Rights Board meeting since the board started
 - 2023-11-01 Regular Meeting: not started
 - 2023-12-06 Regular Meeting: not started
 - 2024-02-07 Regular Meeting: not started
-- 2024-04-03 Regular Meeting: not started
 - 2024-06-05 Regular Meeting: not started
 - 2024-10-02 Regular Meeting: not started (Video has no captions. No minutes posted on CivicClerk (checked 2026-12-01).)
 - 2024-12-04 Regular Meeting: not started (No video found and no minutes posted on CivicClerk (checked 2026-12-01).)
@@ -288,7 +287,7 @@ Goal: every City of Kalamazoo Civil Rights Board meeting since the board started
 | 2024-01-03 | Regular Meeting | Cancelled | n/a | n/a | n/a | n/a | n/a | n/a | Cancelled or not held: the CivicClerk event has no files and no video was found (checked 2026-12-01). |
 | 2024-02-07 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
 | 2024-03-06 | Regular Meeting | Cancelled | n/a | n/a | n/a | n/a | n/a | n/a | Cancelled or not held: the CivicClerk event has no files and no video was found (checked 2026-12-01). |
-| 2024-04-03 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
+| 2024-04-03 | Regular Meeting | Done | yes | yes | none posted | yes | yes | yes | 1 public comment speaker. Vice-Chair Lukeman chaired; Chair Phason and Director Burpee excused (3 of 5 present). Ordinance draft going to the City Attorney's office. See info.txt and audit.csv for staff record issues. |
 | 2024-06-05 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
 | 2024-08-07 | Regular Meeting | Done | yes | yes | none posted | yes | yes | yes | No quorum (3 of 5 members present); adjourned at 5:06 p.m. The posted agenda is dated June 5, 2024. See info.txt and audit.csv for staff record issues. |
 | 2024-10-02 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | Video has no captions. No minutes posted on CivicClerk (checked 2026-12-01). |

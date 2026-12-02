@@ -1,0 +1,35 @@
+Government: City of Kalamazoo
+Board: Civil Rights Board
+Meeting: Regular Meeting
+Date: 2024-04-03
+Scheduled start: 5:00 PM
+Called to order: 5:04 PM (per minutes)
+Adjourned: 5:15 PM (per minutes)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=ouv106OKGWA
+Note: the meeting starts about 4 minutes and 46 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/1044/files/agenda/2748
+Agenda packet: none posted
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/1044/files/agenda/3036
+Minutes document number: none (these minutes have no document number)
+Minutes approved: 2024-06-05 (item 4 at the June 5, 2024 Regular Meeting, per those minutes)
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 90 blocks, each sentence timestamped (91 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (1 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (2 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (11 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per board member (5 rows): present, absent, arrived late or left early
+  votes.csv           one row per board member per vote (15 rows), worked out from the counts and names in agenda-items.csv
+  commissioner-comments.csv one row per topic in board member comments (0 rows), with time and exact quote
+
+Notes:
+  Possible staff record issue: the minutes say the public commenter "discussed the need for applicants to fill the board"; on video the second point is that application fees charged to applicants in Kalamazoo are still very high (0:14:12 to 0:14:37). Only possible: the captions could be misheard. Who made it: the minutes list Lal Tluangi as Recording Secretary. Who approved it: the board approved these minutes on June 5, 2024 (per those minutes).
+  Vice-Chair Lukeman chaired the meeting; Chair Phason and Director Burpee were excused. Three of five members were present (a quorum). Vote counts are the 3 members present; the minutes say "unanimous".
+  On video Commissioner Hoffman (ex officio) is present at the roll call (0:05:21).
+  Captions for this meeting have almost no punctuation, so transcript.txt has one timestamp per caption line. The video starts about 4 minutes before the meeting.
+  Assistant City Attorney Marcia Jones attended (per minutes).
