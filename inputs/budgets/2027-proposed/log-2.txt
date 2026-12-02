@@ -1,0 +1,17 @@
+pages 64
+PAGE 03 Transmittal Letter imgs 0 embeds 0
+PAGE 11 Projected Fund Balance imgs 0 embeds 0
+EMBED 19 1 graph rows shown 9 rows opened 21 clicks 9 csv embed-01-export.csv
+PAGE 19 Special Revenue Fund - Foundation for Excellence imgs 0 embeds 1
+EMBED 27 1 graph rows shown 4 rows opened 26 clicks 12 csv embed-01-export.csv
+PAGE 27 City Attorney's Office imgs 1 embeds 1
+EMBED 35 1 graph rows shown 4 rows opened 32 clicks 15 csv embed-01-export.csv
+PAGE 35 Management Services imgs 1 embeds 1
+EMBED 43 1 graph rows shown 11 rows opened 63 clicks 20 csv embed-01-export.csv
+EMBED 43 2 graph rows shown 11 rows opened 28 clicks 10 csv embed-02-export.csv
+EMBED 43 3 graph rows shown 5 rows opened 6 clicks 1 csv embed-03-export.csv
+PAGE 43 Public Services  - Special Revenue Funds imgs 0 embeds 3
+PAGE 51 Local Streets Capital Program imgs 1 embeds 0
+EMBED 59 1 table rows shown 9 rows opened 41 clicks 15 csv embed-01-export.csv
+PAGE 59 Economic Development Corporation (EDC) imgs 0 embeds 1
+DONE
