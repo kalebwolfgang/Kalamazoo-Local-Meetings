@@ -1,0 +1,39 @@
+Government: City of Kalamazoo
+Board: Civil Rights Board
+Meeting: Regular Meeting
+Date: 2021-10-06
+Scheduled start: not printed on the agenda (7:00 PM per minutes)
+Called to order: 7:00 PM (per minutes)
+Adjourned: 7:51 PM (per minutes)
+Location: via Zoom (per minutes)
+
+Video: https://www.youtube.com/watch?v=nuHxWWHCybY
+Note: the meeting starts about 8 seconds into the video.
+
+Agenda: https://www.kalamazoocity.org/files/assets/public/minutes-amp-agendas/civil-rights-board/october-6-2021-agenda.pdf
+Agenda packet: none posted
+Minutes: https://www.kalamazoocity.org/files/assets/public/minutes-amp-agendas/civil-rights-board/crbm20211006regdraft.pdf
+Minutes document number: none (these minutes have no document number)
+Minutes approved: 2022-01-20 (at the January 20, 2022 Special Meeting, per those minutes)
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 379 blocks, each sentence timestamped (381 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer on the city website, checked against the page images)
+  public-comment.csv  one row per public comment speaker (0 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (0 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (14 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per board member (4 rows): present, absent, arrived late or left early
+  votes.csv           one row per board member per vote (8 rows), worked out from the counts and names in agenda-items.csv
+  commissioner-comments.csv one row per topic in board member comments (2 rows), with time and exact quote
+
+Notes:
+  Staff record issue: under Minutes, these minutes say the board approved the "minutes from October 6, 2021", the date of this meeting. On video the board approves "the minutes from the last meeting" (0:44:41 to 0:44:55), and the September 1, 2021 minutes are pages 2-3 of this meeting's agenda file on the city website. Who made it: the minutes list Tinessa Patterson as Recording Secretary. Who approved it: the board, on 2022-01-20 (per those minutes).
+  Staff record issue: the Vacant Board Positions notes say a nominating committee "was voted on at the October meeting" with Directors Glynn and Brown; the September 1, 2021 minutes record that vote. The Complaint Update says the City received "21 complaints" and then "out of the 23" (pages 1-2, text layer and page images). Who made it: the minutes list Tinessa Patterson as Recording Secretary. Who approved it: the board, on 2022-01-20.
+  Possible staff record issue: the minutes say "Opening Remarks: Attorney Robinson advised the board that they did not have a quorum and cannot take action during this meeting", but they also record the agenda and minutes as adopted by unanimous vote and do not say that Vice Mayor Griffin joined. On video the City Attorney said there was a quorum once Vice Mayor Griffin joined (0:43:29 to 0:43:53). Only possible: the minutes leave out that step rather than misstate it. Who made it: the minutes list Tinessa Patterson as Recording Secretary. Who approved it: the board, on 2022-01-20.
+  The city website files the September 1, 2021 minutes inside this meeting's agenda PDF (pages 2-3); agenda.txt holds all three pages. The minutes file name ends in "draft", but the page images have no DRAFT stamp.
+  Vice Chair Harrington chaired the meeting; the board had no Chair (per minutes). Three of four seated members were present (Vice Chair Harrington and Directors Beach and Glynn); Director Brown was absent, unexcused (per minutes). Counted this way the board had four members, so City Attorney Robinson said on video that the board was down by three (0:02:05).
+  Vice Mayor Patrese Griffin was the City Commission liaison (per minutes sign-off) and joined late (0:43:29).
+  Meeting held by Zoom.
+  Board member comments in commissioner-comments.csv follow the minutes; the captions name both speakers.
+  Captions for this meeting have almost no punctuation, so transcript.txt has one timestamp per caption line.

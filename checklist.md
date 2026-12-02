@@ -212,9 +212,9 @@ Goal: every City of Kalamazoo Civil Rights Board meeting since the board started
 
 ### Summary
 
-- Done: 33
+- Done: 34
 - Done, waiting on minutes: 2
-- Not started: 11
+- Not started: 10
 - Cancelled: 4
 
 ### Still needed
@@ -229,7 +229,6 @@ Goal: every City of Kalamazoo Civil Rights Board meeting since the board started
 - 2021-06-02 Regular Meeting: not started (Agenda and minutes from the city website. CivicClerk has three empty events for this date (489, 491, 492).)
 - 2021-06-30 Special Meeting: not started (Agenda and minutes from the city website.)
 - 2021-09-01 Regular Meeting: not started (No minutes found on CivicClerk or the city website (checked 2026-12-01).)
-- 2021-10-06 Regular Meeting: not started (Agenda and DRAFT minutes from the city website.)
 - 2022-01-05 Regular Meeting: add minutes once the city posts them
 - 2022-02-04 Regular Meeting: add minutes once the city posts them
 
@@ -247,7 +246,7 @@ Goal: every City of Kalamazoo Civil Rights Board meeting since the board started
 | 2021-06-02 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | Agenda and minutes from the city website. CivicClerk has three empty events for this date (489, 491, 492). |
 | 2021-06-30 | Special Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | Agenda and minutes from the city website. |
 | 2021-09-01 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | No minutes found on CivicClerk or the city website (checked 2026-12-01). |
-| 2021-10-06 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | Agenda and DRAFT minutes from the city website. |
+| 2021-10-06 | Regular Meeting | Done | yes | yes | none posted | yes | yes | yes | Zoom meeting. No quorum at first; votes taken after Vice Mayor Griffin joined. Board discussed filling vacancies, an acting Chair (Vice Chair Harrington) and education sessions. No public comment. 3 of 4 members present. The September 1, 2021 minutes are inside this meeting's agenda file. See info.txt and audit.csv for staff record issues. |
 | 2022-01-05 | Regular Meeting | Done, waiting on minutes | no video | yes | none posted | not posted yet | yes | yes | Agenda only (city website): no minutes, no video. The record does not show whether the meeting was held; the January 20, 2022 Special Meeting took up the same business. See info.txt and audit.csv for staff record issues. |
 | 2022-01-20 | Special Meeting | Done | no video | yes | none posted | yes | yes | yes | Minutes only (city website); no agenda or video found. Director Harrington confirmed as Chair and Director Beach as Vice Chair; meetings every other month from February 2022; nominating committee set up. All 4 members present. 1 public comment. See info.txt and audit.csv for staff record issues. |
 | 2022-02-04 | Regular Meeting | Done, waiting on minutes | no video | yes | none posted | not posted yet | yes | yes | Agenda only (city website): no minutes or video found. The May 9, 2022 minutes approve February 2022 minutes that were never posted. See info.txt and audit.csv for staff record issues. |
