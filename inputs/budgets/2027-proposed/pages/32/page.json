@@ -1,0 +1,311 @@
+{
+ "n": 32,
+ "page_id": "6aa2f3b02ae8a179986eda32",
+ "title": "Diversity, Equity, & Inclusion",
+ "url": "https://stories.opengov.com/kalamazoocity/published/qXRb_PtLMLl",
+ "toc_section_guess": "03.00 - Department Budgets",
+ "images": [
+  {
+   "file": "img-01.png",
+   "src": "https://stories.opengov.com/kalamazoocity/uploads/51de18b7fcd2-DEI_Headcount.png",
+   "alt": ""
+  }
+ ],
+ "embeds": [
+  {
+   "k": 1,
+   "src": "\n\nhttps://kalamazoocity.opengov.com/transparency/#/192168/accountType=expenses&embed=graph&breakdown=types&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=desc&proration=true&saved_view=851508&selection=C17F2BE122AB7DD84244E59F276987F3&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2027&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest\n\n",
+   "shown_as": "graph",
+   "as_shown": {
+    "cols": [
+     "Expand All",
+     "2025 Actuals",
+     "2026 Adopted Budget",
+     "2026 Amended Budget",
+     "2027 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "PERSONNEL SERVICES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "$ 289,385",
+       "$ 285,652",
+       "$ 285,652",
+       "$ 309,732"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "OTHER SERVICES AND CHARGES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "48,521",
+       "92,582",
+       "92,596",
+       "90,782"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "SUPPLIES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "326",
+       "1,300",
+       "1,300",
+       "3,100"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "CAPITAL OUTLAY",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "343",
+       "0",
+       "0",
+       "0"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 1 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nExpenses\nGENERAL FUND\nDIVERSITY EQUITY AND INCLUSION\nData\nExpand All\t2025 Actuals\t2026 Adopted Budget\t2026 Amended Budget\t2027 Proposed Budget\nPERSONNEL SERVICES\t$ 289,385\t$ 285,652\t$ 285,652\t$ 309,732\nOTHER SERVICES AND CHARGES\t48,521\t92,582\t92,596\t90,782\nSUPPLIES\t326\t1,300\t1,300\t3,100\nCAPITAL OUTLAY\t343\t0\t0\t0\nTotal\t$ 338,574\t$ 379,534\t$ 379,548\t$ 403,614\n2027 Proposed Budget"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2025 Actuals",
+     "2026 Adopted Budget",
+     "2026 Amended Budget",
+     "2027 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "PERSONNEL SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 289,385",
+       "$ 285,652",
+       "$ 285,652",
+       "$ 309,732"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "SALARIES & WAGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "232,008",
+       "229,219",
+       "229,219",
+       "251,488"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "BASE PAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "224,419",
+       "222,419",
+       "222,419",
+       "243,488"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "(702.001) BASE PAY - FULL TIME",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "224,419",
+       "222,419",
+       "222,419",
+       "243,488"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER PAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "7,590",
+       "6,800",
+       "6,800",
+       "8,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "FRINGE BENEFITS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "57,377",
+       "56,433",
+       "56,433",
+       "58,244"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "OTHER SERVICES AND CHARGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "48,521",
+       "92,582",
+       "92,596",
+       "90,782"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "16,781",
+       "68,000",
+       "68,014",
+       "67,750"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "PROFESSIONAL AND CONTRACTUAL SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "16,781",
+       "68,000",
+       "68,014",
+       "67,750"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER OPERATIONAL CHARGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "30,733",
+       "23,550",
+       "23,550",
+       "22,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "PROFESSIONAL DEVELOPMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "22,799",
+       "10,000",
+       "10,000",
+       "13,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "(811.000) PROFESSIONAL DEVELOPMENT",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "22,799",
+       "10,000",
+       "10,000",
+       "13,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER OPERATIONAL",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "7,934",
+       "13,550",
+       "13,550",
+       "9,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "COMMUNICATIONS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,006",
+       "1,032",
+       "1,032",
+       "1,032"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "SUPPLIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "326",
+       "1,300",
+       "1,300",
+       "3,100"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OPERATING SUPPLIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "326",
+       "1,300",
+       "1,300",
+       "3,100"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "CAPITAL OUTLAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "343",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "CAPITAL OUTLAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "343",
+       "0",
+       "0",
+       "0"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 1 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nExpenses\nGENERAL FUND\nDIVERSITY EQUITY AND INCLUSION\nData\nCollapse All\t2025 Actuals\t2026 Adopted Budget\t2026 Amended Budget\t2027 Proposed Budget\nPERSONNEL SERVICES\t$ 289,385\t$ 285,652\t$ 285,652\t$ 309,732\nSALARIES & WAGES\t232,008\t229,219\t229,219\t251,488\nBASE PAY\t224,419\t222,419\t222,419\t243,488\n\n(702.001) BASE PAY - FULL TIME\n\t224,419\t222,419\t222,419\t243,488\nOTHER PAY\t7,590\t6,800\t6,800\t8,000\nFRINGE BENEFITS\t57,377\t56,433\t56,433\t58,244\nOTHER SERVICES AND CHARGES\t48,521\t92,582\t92,596\t90,782\nSERVICES\t16,781\t68,000\t68,014\t67,750\nPRO"
+   },
+   "clicks": 9,
+   "export_csv": "embed-01-export.csv"
+  }
+ ]
+}
