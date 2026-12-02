@@ -1,0 +1,37 @@
+Government: City of Kalamazoo
+Board: Civil Rights Board
+Meeting: Regular Meeting
+Date: 2025-10-01
+Scheduled start: 5:00 PM
+Called to order: 5:00 PM (per minutes)
+Adjourned: 5:45 PM (per minutes)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=tlmv3vpCP7A
+Note: the meeting starts about 47 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/2470/files/agenda/4300
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/2470/files/agenda/4301
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/2470/files/agenda/4700
+Minutes document number: none (these minutes have no document number)
+Minutes approved: 2025-12-03 (item C1 at the December 3, 2025 Regular Meeting, per those minutes)
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 115 blocks, each sentence timestamped (245 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (2 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (4 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (10 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per board member (7 rows): present, absent, arrived late or left early
+  votes.csv           one row per board member per vote (21 rows), worked out from the counts and names in agenda-items.csv
+  commissioner-comments.csv one row per topic in board member comments (7 rows), with time and exact quote
+  packet/         full agenda packet split into 1 agenda items and 1 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Directors Moore-Doyle and Burpee were excused (per minutes and video). Seven members sat on the board. Vote counts are the 5 members present; the minutes say "unanimous".
+  The August 6, 2025 minutes were approved with corrections to Director DeBoer's name. The packet copy (pages 2-3) spells "Joshau" and "Boer"; the posted August 6 minutes read "Joshua" and "DeBoer", so the correction was made.
+  In board member comments, the speaker at 0:43:36 is not named in the captions; the row is matched to Commissioner Hoffman from the minutes and marked not confirmed.
+  Assistant City Attorney Marcia Jones attended (per minutes).
+  Public comment: 2 speakers; topics are AI-assigned. Residency is not stated in the minutes or on video.
