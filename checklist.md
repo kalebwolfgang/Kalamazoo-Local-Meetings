@@ -212,10 +212,10 @@ Goal: every City of Kalamazoo Civil Rights Board meeting since the board started
 
 ### Summary
 
-- Done: 34
+- Done: 35
 - Done, waiting on minutes: 2
 - Partly done: 1
-- Not started: 9
+- Not started: 8
 - Cancelled: 4
 
 ### Still needed
@@ -228,7 +228,6 @@ Goal: every City of Kalamazoo Civil Rights Board meeting since the board started
 - 2021-03-19 Special Meeting: not started (Video only (a Friday meeting, so listed as special until the video says otherwise): no agenda or minutes found (checked 2026-12-01).)
 - 2021-04-07 Regular Meeting: not started (Video only: no agenda or minutes found on CivicClerk or the city website (checked 2026-12-01).)
 - 2021-06-02 Regular Meeting: not started (Agenda and minutes from the city website. CivicClerk has three empty events for this date (489, 491, 492).)
-- 2021-06-30 Special Meeting: not started (Agenda and minutes from the city website.)
 - 2021-09-01 Regular Meeting: missing Packet
 - 2022-01-05 Regular Meeting: add minutes once the city posts them
 - 2022-02-04 Regular Meeting: add minutes once the city posts them
@@ -245,7 +244,7 @@ Goal: every City of Kalamazoo Civil Rights Board meeting since the board started
 | 2021-03-19 | Special Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | Video only (a Friday meeting, so listed as special until the video says otherwise): no agenda or minutes found (checked 2026-12-01). |
 | 2021-04-07 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | Video only: no agenda or minutes found on CivicClerk or the city website (checked 2026-12-01). |
 | 2021-06-02 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | Agenda and minutes from the city website. CivicClerk has three empty events for this date (489, 491, 492). |
-| 2021-06-30 | Special Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | Agenda and minutes from the city website. |
+| 2021-06-30 | Special Meeting | Done | yes | yes | none posted | yes | yes | yes | Zoom meeting. City Attorney Robinson read the draft complaint investigation procedures to the board. April 7, 2021 minutes re-approved. No public comment. Director Brown excused (6 of 7 present). See info.txt and audit.csv for staff record issues. |
 | 2021-09-01 | Regular Meeting | Partly done | yes | yes | **missing** | yes | yes | yes | Zoom meeting. Director De La Cruz elected Chair and Director Harrington Vice Chair; nominating subcommittee formed (4-1); name discussion postponed. 2 public comments (phone messages). All 5 members present. Minutes never posted on their own: the text is in the October 6, 2021 agenda file. See info.txt and audit.csv for staff record issues. |
 | 2021-10-06 | Regular Meeting | Done | yes | yes | none posted | yes | yes | yes | Zoom meeting. No quorum at first; votes taken after Vice Mayor Griffin joined. Board discussed filling vacancies, an acting Chair (Vice Chair Harrington) and education sessions. No public comment. 3 of 4 members present. The September 1, 2021 minutes are inside this meeting's agenda file. See info.txt and audit.csv for staff record issues. |
 | 2022-01-05 | Regular Meeting | Done, waiting on minutes | no video | yes | none posted | not posted yet | yes | yes | Agenda only (city website): no minutes, no video. The record does not show whether the meeting was held; the January 20, 2022 Special Meeting took up the same business. See info.txt and audit.csv for staff record issues. |

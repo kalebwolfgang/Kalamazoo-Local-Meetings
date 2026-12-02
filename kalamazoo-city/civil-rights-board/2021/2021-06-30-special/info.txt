@@ -1,0 +1,35 @@
+Government: City of Kalamazoo
+Board: Civil Rights Board
+Meeting: Special Meeting
+Date: 2021-06-30
+Scheduled start: 7:00 PM
+Called to order: 7:02 PM (per minutes)
+Adjourned: 7:57 PM (per minutes)
+Location: via Zoom (per minutes)
+
+Video: https://www.youtube.com/watch?v=USQ7p0DgKKk
+Note: the meeting starts about 25 seconds into the video.
+
+Agenda: https://www.kalamazoocity.org/files/assets/public/minutes-amp-agendas/civil-rights-board/crba20210630spc.pdf
+Agenda packet: none posted
+Minutes: https://www.kalamazoocity.org/files/assets/public/minutes-amp-agendas/civil-rights-board/crbm20210630spc.pdf
+Minutes document number: none (these minutes have no document number)
+Minutes approved: 2021-09-01 (item 4 at the September 1, 2021 Regular Meeting, with an attendance correction, per those minutes)
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 407 blocks, each sentence timestamped (409 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer on the city website, checked against the page images)
+  public-comment.csv  one row per public comment speaker (0 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (0 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (8 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per board member (7 rows): present, absent, arrived late or left early
+  votes.csv           one row per board member per vote (14 rows), worked out from the counts and names in agenda-items.csv
+  commissioner-comments.csv one row per topic in board member comments (0 rows), with time and exact quote
+
+Notes:
+  Staff record issue: the agenda lists item 3a as "Re-approve April 2020 minutes"; the board did not meet until November 2020, and the minutes and video show the board approving the April 7, 2021 minutes. The Chair also said "april 2020" on video (0:03:10). Who made it: the record does not say who prepared the agenda (posted on the city website). Who approved it: the board adopted the agenda with the added item (item 3).
+  Chair Houston chaired the meeting. Six of seven members were present; Director Brown was excused (per minutes). Vote counts are the 6 members present; the minutes say "unanimous".
+  The April 7, 2021 minutes were approved twice: at the June 2, 2021 meeting and again here ("re-approve", per the agenda). Neither the minutes nor the video says why.
+  Meeting held by Zoom. Public comment was by voicemail message; none were left.
+  Captions for this meeting have almost no punctuation, so transcript.txt has one timestamp per caption line.
