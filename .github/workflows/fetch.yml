@@ -19,10 +19,14 @@ jobs:
             [ -f "$d/done.txt" ] && continue  # finished meeting, PDFs deleted on purpose
             mkdir -p "$d"
             for pair in "agenda:$agenda" "packet:$packet" "minutes:$minutes"; do
-              name=${pair%%:*}; id=${pair##*:}
+              name=${pair%%:*}; id=${pair#*:}
               [ -z "$id" ] && continue
               if [ -f "$d/$name.pdf" ] || compgen -G "$d/$name-part*.pdf" >/dev/null; then continue; fi  # already downloaded
-              curl -sSfL --retry 3 -o "$d/$name.pdf" "https://kalamazoomi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=$id,plainText=false)" || echo "FAILED $name" >> "$d/log.txt"
+              case "$id" in
+                https://www.kalamazoocity.org/*) url="$id" ;;  # older boards' files on the city website, given as a full link
+                *) url="https://kalamazoomi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=$id,plainText=false)" ;;
+              esac
+              curl -sSfL --retry 3 -o "$d/$name.pdf" "$url" || echo "FAILED $name" >> "$d/log.txt"
             done
             find "$d" -name '*.pdf' -size +95M | while read -r big; do
               # Split into parts of whole pages, each under about 90 MB: measure each page alone, then group neighbours.
