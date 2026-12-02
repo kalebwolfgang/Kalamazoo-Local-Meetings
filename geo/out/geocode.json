@@ -1,0 +1,860 @@
+{
+"A:100 E Michigan Ave": {
+"lat": 42.291618384654,
+"lon": -85.583143334602,
+"src": "census",
+"match": "100 E MICHIGAN AVE, KALAMAZOO, MI, 49007"
+},
+"A:1005 Newton Ct": {
+"lat": 42.281308797502,
+"lon": -85.594261402476,
+"src": "census",
+"match": "1005 NEWTON CT, KALAMAZOO, MI, 49008"
+},
+"A:1009 Newton Ct": {
+"lat": 42.281289800102,
+"lon": -85.594261369534,
+"src": "census",
+"match": "1009 NEWTON CT, KALAMAZOO, MI, 49008"
+},
+"A:107 Reed Ave": {
+"lat": 42.274209574038,
+"lon": -85.582614956884,
+"src": "census",
+"match": "107 REED AVE, KALAMAZOO, MI, 49001"
+},
+"A:108 E Frank St": {
+"lat": 42.298930554101,
+"lon": -85.583259909126,
+"src": "census",
+"match": "108 E FRANK ST, KALAMAZOO, MI, 49007"
+},
+"A:111 Portage St": {
+"lat": 42.291317457818,
+"lon": -85.581209896245,
+"src": "census",
+"match": "111 PORTAGE ST, KALAMAZOO, MI, 49007"
+},
+"A:1156 S Burdick St": {
+"lat": 42.279953717506,
+"lon": -85.583034467289,
+"src": "census",
+"match": "1156 S BURDICK ST, KALAMAZOO, MI, 49001"
+},
+"A:116 W Cedar St": {
+"lat": 42.287513164835,
+"lon": -85.583982622055,
+"src": "census",
+"match": "116 W CEDAR ST, KALAMAZOO, MI, 49007"
+},
+"A:1216 S Burdick St": {
+"lat": 42.279163915596,
+"lon": -85.583035919144,
+"src": "census",
+"match": "1216 S BURDICK ST, KALAMAZOO, MI, 49001"
+},
+"A:1220 Howard St": {
+"lat": 42.274285223922,
+"lon": -85.601099468287,
+"src": "census",
+"match": "1220 HOWARD ST, KALAMAZOO, MI, 49008"
+},
+"A:125 S Kalamazoo Mall": {
+"lat": 42.291130624306,
+"lon": -85.58313659988,
+"src": "census",
+"match": "125 S KALAMAZOO MALL, KALAMAZOO, MI, 49007"
+},
+"A:1316 S Park St": {
+"lat": 42.278616727387,
+"lon": -85.587326876603,
+"src": "census",
+"match": "1316 S PARK ST, KALAMAZOO, MI, 49001"
+},
+"A:1341 Theatre Dr": {
+"lat": 42.2782155,
+"lon": -85.6161601,
+"src": "nominatim",
+"match": "Theatre Drive, Kalamazoo, Kalamazoo County, Michigan, 49008, United States",
+"type": "unclassified"
+},
+"A:1400 N Drake Rd": {
+"lat": 42.304907973994,
+"lon": -85.64803110756,
+"src": "census",
+"match": "1400 N DRAKE RD, KALAMAZOO, MI, 49006"
+},
+"A:144 N 33rd St, Galesburg": {
+"lat": 42.289271344895,
+"lon": -85.443542453018,
+"src": "census",
+"match": "144 N 33RD ST, GALESBURG, MI, 49053"
+},
+"A:150 E Crosstown Pkwy": {
+"lat": 42.280655757519,
+"lon": -85.582067992256,
+"src": "census",
+"match": "150 E CROSSTOWN PKWY, KALAMAZOO, MI, 49001"
+},
+"A:1500 E Kilgore Rd": {
+"lat": 42.245804960531,
+"lon": -85.563046424589,
+"src": "census",
+"match": "1500 E KILGORE RD, KALAMAZOO, MI, 49001"
+},
+"A:1500 N Pitcher St": {
+"lat": 42.311794776015,
+"lon": -85.579018259772,
+"src": "census",
+"match": "1500 N PITCHER ST, KALAMAZOO, MI, 49007"
+},
+"A:1502 S Westnedge Ave": {
+"lat": 42.276931769354,
+"lon": -85.58968199887,
+"src": "census",
+"match": "1502 S WESTNEDGE AVE, KALAMAZOO, MI, 49008"
+},
+"A:1505 Grand Ave": {
+"lat": 42.291732753059,
+"lon": -85.605747091233,
+"src": "census",
+"match": "1505 GRAND AVE, KALAMAZOO, MI, 49006"
+},
+"A:1517 S Park St": {
+"lat": 42.276357871337,
+"lon": -85.587190645276,
+"src": "census",
+"match": "1517 S PARK ST, KALAMAZOO, MI, 49001"
+},
+"A:1609 Whites Rd": {
+"lat": 42.260409484814,
+"lon": -85.605906689638,
+"src": "census",
+"match": "1609 WHITES RD, KALAMAZOO, MI, 49008"
+},
+"A:162 E Water St": {
+"lat": 42.292845605318,
+"lon": -85.582074941005,
+"src": "census",
+"match": "162 E WATER ST, KALAMAZOO, MI, 49007"
+},
+"A:1631 S Westnedge Ave": {
+"lat": 42.275772343245,
+"lon": -85.589534973899,
+"src": "census",
+"match": "1631 S WESTNEDGE AVE, KALAMAZOO, MI, 49008"
+},
+"A:1700 Bronson Way": {
+"lat": 42.301513012505,
+"lon": -85.656806633003,
+"src": "census",
+"match": "1700 BRONSON WAY, KALAMAZOO, MI, 49009"
+},
+"A:202 S Kalamazoo Mall": {
+"lat": 42.290407239156,
+"lon": -85.583261011723,
+"src": "census",
+"match": "202 S KALAMAZOO MALL, KALAMAZOO, MI, 49007"
+},
+"A:211 E Water St": {
+"lat": 42.292517959264,
+"lon": -85.584980457733,
+"src": "census",
+"match": "211 W WATER ST, KALAMAZOO, MI, 49007"
+},
+"A:215 E Michigan Ave": {
+"lat": 42.292075692937,
+"lon": -85.581327745546,
+"src": "census",
+"match": "215 E MICHIGAN AVE, KALAMAZOO, MI, 49007"
+},
+"A:2152 Portage St": {
+"lat": 42.269290410256,
+"lon": -85.571558452292,
+"src": "census",
+"match": "2152 PORTAGE ST, KALAMAZOO, MI, 49001"
+},
+"A:2203 S Burdick St": {
+"lat": 42.268649468917,
+"lon": -85.581316111265,
+"src": "census",
+"match": "2203 S BURDICK ST, KALAMAZOO, MI, 49001"
+},
+"A:224 E Michigan Ave": {
+"lat": 42.291877432728,
+"lon": -85.581450051122,
+"src": "census",
+"match": "224 E MICHIGAN AVE, KALAMAZOO, MI, 49007"
+},
+"A:227 W Michigan Ave": {
+"lat": 42.291559932997,
+"lon": -85.585132751957,
+"src": "census",
+"match": "227 W MICHIGAN AVE, KALAMAZOO, MI, 49007"
+},
+"A:2276 S 11th St": {
+"lat": 42.268511690105,
+"lon": -85.658122181203,
+"src": "census",
+"match": "2276 S 11TH ST, KALAMAZOO, MI, 49009"
+},
+"A:229 E Michigan Ave": {
+"lat": 42.292147049143,
+"lon": -85.581183364434,
+"src": "census",
+"match": "229 E MICHIGAN AVE, KALAMAZOO, MI, 49007"
+},
+"A:232 Balch St": {
+"lat": 42.276139072417,
+"lon": -85.584910052455,
+"src": "census",
+"match": "232 BALCH ST, KALAMAZOO, MI, 49001"
+},
+"A:234 E Michigan Ave": {
+"lat": 42.291949205006,
+"lon": -85.581304828137,
+"src": "census",
+"match": "234 E MICHIGAN AVE, KALAMAZOO, MI, 49007"
+},
+"A:234 W Cedar St": {
+"lat": 42.287524509987,
+"lon": -85.585987550193,
+"src": "census",
+"match": "234 W CEDAR ST, KALAMAZOO, MI, 49007"
+},
+"A:2400 Portage St": {
+"lat": 42.266760835547,
+"lon": -85.570138437572,
+"src": "census",
+"match": "2400 PORTAGE ST, KALAMAZOO, MI, 49001"
+},
+"A:241 W South St": {
+"lat": 42.289711825207,
+"lon": -85.585233713047,
+"src": "census",
+"match": "241 W SOUTH ST, KALAMAZOO, MI, 49007"
+},
+"A:245 N Rose St": {
+"lat": 42.293015593075,
+"lon": -85.584884139217,
+"src": "census",
+"match": "245 N ROSE ST, KALAMAZOO, MI, 49007"
+},
+"A:2509 Emerald Ave": {
+"lat": 42.265806089439,
+"lon": -85.550442515602,
+"src": "census",
+"match": "2509 EMERALD DR, KALAMAZOO, MI, 49001"
+},
+"A:260 E Michigan Ave": {
+"lat": 42.292135812928,
+"lon": -85.580927248377,
+"src": "census",
+"match": "260 E MICHIGAN AVE, KALAMAZOO, MI, 49007"
+},
+"A:261 E Kalamazoo Ave": {
+"lat": 42.294619131657,
+"lon": -85.580622273172,
+"src": "census",
+"match": "261 E KALAMAZOO AVE, KALAMAZOO, MI, 49007"
+},
+"A:266 E Michigan Ave": {
+"lat": 42.292178876295,
+"lon": -85.580840114586,
+"src": "census",
+"match": "266 E MICHIGAN AVE, KALAMAZOO, MI, 49007"
+},
+"A:277 S Rose St": {
+"lat": 42.290016570955,
+"lon": -85.584630307995,
+"src": "census",
+"match": "277 S ROSE ST, KALAMAZOO, MI, 49007"
+},
+"A:2800 E Cork St": {
+"lat": 42.259497388941,
+"lon": -85.54567104186,
+"src": "census",
+"match": "2800 E CORK ST, KALAMAZOO, MI, 49001"
+},
+"A:3003 Oakland Dr": {
+"lat": 42.261465673287,
+"lon": -85.612784217798,
+"src": "census",
+"match": "3003 OAKLAND DR, KALAMAZOO, MI, 49008"
+},
+"A:301 N Westnedge Ave": {
+"lat": 42.293513488964,
+"lon": -85.589890539402,
+"src": "census",
+"match": "301 N WESTNEDGE AVE, KALAMAZOO, MI, 49007"
+},
+"A:305 W Hopkins Ave": {
+"lat": 42.308736204069,
+"lon": -85.586649476974,
+"src": "census",
+"match": "305 W HOPKINS ST, KALAMAZOO, MI, 49007"
+},
+"A:3100 Stadium Dr": {
+"lat": 42.272043215123,
+"lon": -85.628159242238,
+"src": "census",
+"match": "3100 STADIUM DR, KALAMAZOO, MI, 49008"
+},
+"A:3210 Virginia Ave": {
+"lat": 42.322757731567,
+"lon": -85.559523419016,
+"src": "census",
+"match": "3210 VIRGINIA AVE, KALAMAZOO, MI, 49004"
+},
+"A:322 E Stockbridge Ave": {
+"lat": 42.277460951177,
+"lon": -85.578784679203,
+"src": "census",
+"match": "322 E STOCKBRIDGE AVE, KALAMAZOO, MI, 49001"
+},
+"A:333 E Alcott St": {
+"lat": 42.270355688227,
+"lon": -85.579047540258,
+"src": "census",
+"match": "333 E ALCOTT ST, KALAMAZOO, MI, 49001"
+},
+"A:3405 Duke St": {
+"lat": 42.257724734827,
+"lon": -85.594431352858,
+"src": "census",
+"match": "3405 DUKE ST, KALAMAZOO, MI, 49008"
+},
+"A:3414 Lovers Ln": {
+"lat": 42.257744333508,
+"lon": -85.56792140085,
+"src": "census",
+"match": "3414 LOVERS LN, KALAMAZOO, MI, 49001"
+},
+"A:355 E Kalamazoo Ave": {
+"lat": 42.294652870655,
+"lon": -85.578806870697,
+"src": "census",
+"match": "355 E KALAMAZOO AVE, KALAMAZOO, MI, 49007"
+},
+"A:3601 Arboretum Pkwy": {
+"lat": 42.287918929734,
+"lon": -85.629186211212,
+"src": "census",
+"match": "3601 ARBORETUM PKWY, KALAMAZOO, MI, 49009"
+},
+"A:3601 Covington Rd": {
+"lat": 42.250629518921,
+"lon": -85.533659882711,
+"src": "census",
+"match": "3601 COVINGTON RD, KALAMAZOO, MI, 49001"
+},
+"A:3625 W Michigan Ave": {
+"lat": 42.278105855355,
+"lon": -85.63393760449,
+"src": "census",
+"match": "3625 W MICHIGAN AVE, KALAMAZOO, MI, 49006"
+},
+"A:3680 Stadium Pkwy": {
+"lat": 42.271330168504,
+"lon": -85.635255148091,
+"src": "census",
+"match": "3680 STADIUM DR, KALAMAZOO, MI, 49008"
+},
+"A:4015 Emerald Dr": {
+"lat": 42.253204783542,
+"lon": -85.54972136003,
+"src": "census",
+"match": "4015 EMERALD DR, KALAMAZOO, MI, 49001"
+},
+"A:412 W Crosstown Pkwy": {
+"lat": 42.276411214121,
+"lon": -85.587468374548,
+"src": "census",
+"match": "412 W CROSSTOWN PKWY, KALAMAZOO, MI, 49001"
+},
+"A:415 E Stockbridge Ave": {
+"lat": 42.277566552965,
+"lon": -85.577078124931,
+"src": "census",
+"match": "415 E STOCKBRIDGE AVE, KALAMAZOO, MI, 49001"
+},
+"A:421 E Michigan Ave": {
+"lat": 42.293230284527,
+"lon": -85.578696750362,
+"src": "census",
+"match": "421 E MICHIGAN AVE, KALAMAZOO, MI, 49007"
+},
+"A:4213 Portage St": {
+"lat": 42.248968095801,
+"lon": -85.560173894586,
+"src": "census",
+"match": "4213 PORTAGE ST, KALAMAZOO, MI, 49001"
+},
+"A:4301 Stadium Dr": {
+"lat": 42.270499462605,
+"lon": -85.642316245088,
+"src": "census",
+"match": "4301 STADIUM DR, KALAMAZOO, MI, 49008"
+},
+"A:440 N Church St": {
+"lat": 42.294921012141,
+"lon": -85.586080175088,
+"src": "census",
+"match": "440 N CHURCH ST, KALAMAZOO, MI, 49007"
+},
+"A:4401 Siesta St": {
+"lat": 42.247558158627,
+"lon": -85.64409108231,
+"src": "census",
+"match": "4401 SIESTA ST, KALAMAZOO, MI, 49009"
+},
+"A:447 W North St": {
+"lat": 42.297723552598,
+"lon": -85.58922636786,
+"src": "census",
+"match": "447 W NORTH ST, KALAMAZOO, MI, 49007"
+},
+"A:459 N Burdick St": {
+"lat": 42.295164451309,
+"lon": -85.583415257097,
+"src": "census",
+"match": "459 N BURDICK ST, KALAMAZOO, MI, 49007"
+},
+"A:459 N Rose St": {
+"lat": 42.295122130706,
+"lon": -85.584937771643,
+"src": "census",
+"match": "459 N ROSE ST, KALAMAZOO, MI, 49007"
+},
+"A:4740 Campus Dr": {
+"lat": 42.2574462,
+"lon": -85.6459454,
+"src": "nominatim",
+"match": "4740, Campus Drive, Colony Farm, Kalamazoo, Kalamazoo County, Michigan, 49008, United States",
+"type": "house"
+},
+"A:502 Lawrence St": {
+"lat": 42.299422348599,
+"lon": -85.589989975289,
+"src": "census",
+"match": "502 LAWRENCE ST, KALAMAZOO, MI, 49007"
+},
+"A:508 Harrison St": {
+"lat": 42.296502919624,
+"lon": -85.574640276168,
+"src": "census",
+"match": "508 HARRISON ST, KALAMAZOO, MI, 49007"
+},
+"A:510 Lawrence St": {
+"lat": 42.299421231937,
+"lon": -85.590120594378,
+"src": "census",
+"match": "510 LAWRENCE ST, KALAMAZOO, MI, 49007"
+},
+"A:5100 Century Ave": {
+"lat": 42.271007678049,
+"lon": -85.649972574311,
+"src": "census",
+"match": "5100 CENTURY AVE, KALAMAZOO, MI, 49006"
+},
+"A:512 N Park St": {
+"lat": 42.295814216329,
+"lon": -85.587344097552,
+"src": "census",
+"match": "512 N PARK ST, KALAMAZOO, MI, 49007"
+},
+"A:5135 Portage Rd": {
+"lat": 42.2421177,
+"lon": -85.5600373,
+"src": "nominatim",
+"match": "5135, Portage Road, Kalamazoo, Kalamazoo County, Michigan, 49002, United States",
+"type": "house"
+},
+"A:522 Eleanor St": {
+"lat": 42.293509255315,
+"lon": -85.590219293635,
+"src": "census",
+"match": "522 ELEANOR ST, KALAMAZOO, MI, 49007"
+},
+"A:5235 Portage Rd": {
+"lat": 42.2320645,
+"lon": -85.5601234,
+"src": "nominatim",
+"match": "5235, Portage Road, Kalamazoo, Kalamazoo County, Michigan, 49002, United States",
+"type": "house"
+},
+"A:5295 Voyager Ln": null,
+"A:530 S Rose St": {
+"lat": 42.286711492371,
+"lon": -85.584756617171,
+"src": "census",
+"match": "530 S ROSE ST, KALAMAZOO, MI, 49007"
+},
+"A:5380 International Dr": null,
+"A:550 W Crosstown Pkwy": {
+"lat": 42.276002984529,
+"lon": -85.590642032492,
+"src": "census",
+"match": "550 W CROSSTOWN PKWY, KALAMAZOO, MI, 49008"
+},
+"A:551 Phelps Ave": {
+"lat": 42.296904312971,
+"lon": -85.559917342359,
+"src": "census",
+"match": "551 PHELPS AVE, KALAMAZOO, MI, 49048"
+},
+"A:5933 W KL Ave": {
+"lat": 42.281336025144,
+"lon": -85.666394824249,
+"src": "census",
+"match": "5933 W KL AVE, KALAMAZOO, MI, 49009"
+},
+"A:6086 E Michigan Ave": {
+"lat": 42.288332329706,
+"lon": -85.510558325219,
+"src": "census",
+"match": "6086 E MICHIGAN AVE, KALAMAZOO, MI, 49048"
+},
+"A:619 Porter St": {
+"lat": 42.297216851515,
+"lon": -85.578532634312,
+"src": "census",
+"match": "619 PORTER ST, KALAMAZOO, MI, 49007"
+},
+"A:6289 W Main St": {
+"lat": 42.29576395784,
+"lon": -85.673656609749,
+"src": "census",
+"match": "6289 W MAIN ST, KALAMAZOO, MI, 49009"
+},
+"A:6400 W Main St": {
+"lat": 42.295864249734,
+"lon": -85.675979937469,
+"src": "census",
+"match": "6400 W MAIN ST, KALAMAZOO, MI, 49009"
+},
+"A:6660 W Main St": {
+"lat": 42.295830675003,
+"lon": -85.681370384556,
+"src": "census",
+"match": "6660 W MAIN ST, KALAMAZOO, MI, 49009"
+},
+"A:708 N Burdick St": {
+"lat": 42.298035708085,
+"lon": -85.583362166628,
+"src": "census",
+"match": "708 N BURDICK ST, KALAMAZOO, MI, 49007"
+},
+"A:7110 W Main St": {
+"lat": 42.295785202613,
+"lon": -85.689587662476,
+"src": "census",
+"match": "7110 W MAIN ST, KALAMAZOO, MI, 49009"
+},
+"A:730 N Burdick St": {
+"lat": 42.298253784672,
+"lon": -85.583367990285,
+"src": "census",
+"match": "730 N BURDICK ST, KALAMAZOO, MI, 49007"
+},
+"A:731 Pioneer St": {
+"lat": 42.27694510298,
+"lon": -85.592867172442,
+"src": "census",
+"match": "731 PIONEER ST, KALAMAZOO, MI, 49008"
+},
+"A:736 E Crosstown Pkwy": {
+"lat": 42.285649090048,
+"lon": -85.573105005624,
+"src": "census",
+"match": "736 E CROSSTOWN PKWY, KALAMAZOO, MI, 49001"
+},
+"A:773 W Michigan Ave": {
+"lat": 42.290668702774,
+"lon": -85.594418752816,
+"src": "census",
+"match": "773 W MICHIGAN AVE, KALAMAZOO, MI, 49007"
+},
+"A:7992 N 34th St": {
+"lat": 42.3761009,
+"lon": -85.435463,
+"src": "nominatim",
+"match": "7992, North 34th Street, Richland Township, Kalamazoo County, Michigan, 49083, United States",
+"type": "house"
+},
+"A:802 N Westnedge Ave": {
+"lat": 42.298957973506,
+"lon": -85.589788116791,
+"src": "census",
+"match": "802 N WESTNEDGE AVE, KALAMAZOO, MI, 49007"
+},
+"A:802 S Burdick St": {
+"lat": 42.283921239243,
+"lon": -85.583025132861,
+"src": "census",
+"match": "802 S BURDICK ST, KALAMAZOO, MI, 49001"
+},
+"A:802 Wheaton Ave": {
+"lat": 42.280862285134,
+"lon": -85.594432231715,
+"src": "census",
+"match": "802 WHEATON AVE, KALAMAZOO, MI, 49008"
+},
+"A:808 Simpson St": {
+"lat": 42.298632583774,
+"lon": -85.5935090225,
+"src": "census",
+"match": "808 SIMPSON ST, KALAMAZOO, MI, 49007"
+},
+"A:825 Porter St": {
+"lat": 42.299366428452,
+"lon": -85.578604778738,
+"src": "census",
+"match": "825 PORTER ST, KALAMAZOO, MI, 49007"
+},
+"A:847 Portage St": {
+"lat": 42.283625877877,
+"lon": -85.573374445323,
+"src": "census",
+"match": "847 PORTAGE ST, KALAMAZOO, MI, 49001"
+},
+"A:8801 Miller Dr": {
+"lat": 42.2776042,
+"lon": -85.4140394,
+"src": "nominatim",
+"match": "Miller Drive, Charleston Township, Kalamazoo County, Michigan, 49053, United States",
+"type": "residential"
+},
+"A:912 N Burdick St": {
+"lat": 42.300076870346,
+"lon": -85.583412056584,
+"src": "census",
+"match": "912 N BURDICK ST, KALAMAZOO, MI, 49007"
+},
+"A:939 Charlotte Ave": {
+"lat": 42.301492842741,
+"lon": -85.56428395926,
+"src": "census",
+"match": "939 CHARLOTTE AVE, KALAMAZOO, MI, 49048"
+},
+"A:980 N 9th St": {
+"lat": 42.29754946127,
+"lon": -85.682142106074,
+"src": "census",
+"match": "980 N 9TH ST, KALAMAZOO, MI, 49009"
+},
+"P:Al Sabo Land Preserve": {
+"lat": 42.2251565,
+"lon": -85.6702647,
+"src": "nominatim",
+"match": "Al Sabo Land Preserve, Texas Charter Township, Kalamazoo County, Michigan, United States",
+"type": "nature_reserve"
+},
+"P:Arcadia Creek Festival Place": null,
+"P:Bronson Park": {
+"lat": 42.2902208,
+"lon": -85.5860029,
+"src": "nominatim",
+"match": "Bronson Park, 200, Kalamazoo, Kalamazoo County, Michigan, 49007, United States",
+"type": "park"
+},
+"P:Campbell Lake": {
+"lat": 42.323692,
+"lon": -85.464791,
+"src": "nominatim",
+"match": "Campbell Lake, Comstock Charter Township, Kalamazoo County, Michigan, United States",
+"type": "lake"
+},
+"P:Epic Center": {
+"lat": 42.2891449,
+"lon": -85.5827338,
+"src": "nominatim",
+"match": "Epic Center, 359, Kalamazoo Mall, Kalamazoo, Kalamazoo County, Michigan, 49001, United States",
+"type": "arts_centre"
+},
+"P:Farmers Market": null,
+"P:Homer Stryker Field": {
+"lat": 42.2902666,
+"lon": -85.5626596,
+"src": "nominatim",
+"match": "Homer Stryker Field, Walnut Street, Kalamazoo, Kalamazoo County, Michigan, 49001, United States",
+"type": "pitch"
+},
+"P:Hyames Field": {
+"lat": 42.2848279,
+"lon": -85.6026602,
+"src": "nominatim",
+"match": "Hyames Field, Stadium Drive, West Main Hill, Kalamazoo, Kalamazoo County, Michigan, 49009, United States",
+"type": "pitch"
+},
+"P:Kalamazoo College": {
+"lat": 42.2907574,
+"lon": -85.5993647,
+"src": "nominatim",
+"match": "Kalamazoo College, Davis Street, Vine, Kalamazoo, Kalamazoo County, Michigan, 49008, United States",
+"type": "college"
+},
+"P:Kalamazoo Event Center": null,
+"P:Maple Street Magnet School": {
+"lat": 42.2729638,
+"lon": -85.5963805,
+"src": "nominatim",
+"match": "Maple Street Magnet School for the Arts, 922, West Maple Street, Westnedge Hill Neigborhood, Kalamazoo, Kalamazoo County, Michigan, 49008, United Stat",
+"type": "school"
+},
+"P:Mayors Riverfront Park": {
+"lat": 42.2911496,
+"lon": -85.5634687,
+"src": "nominatim",
+"match": "Mayors' Riverfront Park, Kalamazoo, Kalamazoo County, Michigan, United States",
+"type": "park"
+},
+"P:Milham Park": {
+"lat": 42.2489437,
+"lon": -85.5770411,
+"src": "nominatim",
+"match": "Milham Park, Kalamazoo, Kalamazoo County, Michigan, United States",
+"type": "park"
+},
+"P:Mountain Home Cemetery": {
+"lat": 42.2941137,
+"lon": -85.6029507,
+"src": "nominatim",
+"match": "Mountain Home Cemetery, Kalamazoo, Kalamazoo County, Michigan, United States",
+"type": "cemetery"
+},
+"P:Princeton Park": {
+"lat": 42.3063325,
+"lon": -85.5885293,
+"src": "nominatim",
+"match": "Princeton Park, Kalamazoo, Kalamazoo County, Michigan, United States",
+"type": "park"
+},
+"P:Riverside Cemetery": {
+"lat": 42.3060308,
+"lon": -85.5662293,
+"src": "nominatim",
+"match": "Riverside Cemetery, Kalamazoo, Kalamazoo County, Michigan, United States",
+"type": "cemetery"
+},
+"P:Southside Park": {
+"lat": 42.2701879,
+"lon": -85.5686314,
+"src": "nominatim",
+"match": "Southside Park, Kalamazoo, Kalamazoo County, Michigan, United States",
+"type": "park"
+},
+"P:Spring Valley Park": {
+"lat": 42.3143499,
+"lon": -85.5545006,
+"src": "nominatim",
+"match": "Spring Valley Park, Kalamazoo, Kalamazoo County, Michigan, United States",
+"type": "park"
+},
+"P:Verburg Park": {
+"lat": 42.3008765,
+"lon": -85.5732264,
+"src": "nominatim",
+"match": "Verburg Park, Kalamazoo, Kalamazoo County, Michigan, United States",
+"type": "park"
+},
+"P:Waldo Stadium": {
+"lat": 42.2857621,
+"lon": -85.6011197,
+"src": "nominatim",
+"match": "Waldo Stadium, Stadium Drive, West Main Hill, Kalamazoo, Kalamazoo County, Michigan, 49008, United States",
+"type": "stadium"
+},
+"P:Water Reclamation Plant": null,
+"P:Western Michigan University": {
+"lat": 42.2832928,
+"lon": -85.6102812,
+"src": "nominatim",
+"match": "Western Michigan University, 1903, Old Michigan Avenue, West Main Hill, Kalamazoo, Kalamazoo County, Michigan, 49008, United States",
+"type": "university"
+},
+"P:Winchell Elementary School": {
+"lat": 42.2680539,
+"lon": -85.6177597,
+"src": "nominatim",
+"match": "Winchell Elementary School, 2316, Winchell Avenue, Oakland/Winchell, Kalamazoo, Kalamazoo County, Michigan, 49008, United States",
+"type": "school"
+},
+"P:Woods Lake": {
+"lat": 42.2621896,
+"lon": -85.6151756,
+"src": "nominatim",
+"match": "Woods Lake, Kalamazoo, Kalamazoo County, Michigan, United States",
+"type": "lake"
+},
+"T:Comstock Township, Michigan": {
+"lat": 42.2888445,
+"lon": -85.47993,
+"src": "nominatim",
+"match": "Comstock Charter Township, Kalamazoo County, Michigan, United States",
+"type": "administrative"
+},
+"T:Cooper Township, Michigan": {
+"lat": 42.3769016,
+"lon": -85.5903612,
+"src": "nominatim",
+"match": "Cooper Charter Township, Kalamazoo County, Michigan, United States",
+"type": "administrative"
+},
+"T:Galesburg, Michigan": {
+"lat": 42.2886529,
+"lon": -85.418056,
+"src": "nominatim",
+"match": "Galesburg, Kalamazoo County, Michigan, United States",
+"type": "administrative"
+},
+"T:Oshtemo Township, Michigan": {
+"lat": 42.2693687,
+"lon": -85.6588117,
+"src": "nominatim",
+"match": "West Michigan Avenue, Oshtemo Charter Township, Kalamazoo County, Michigan, 49009, United States",
+"type": "tertiary"
+},
+"T:Parchment, Michigan": {
+"lat": 42.3280952,
+"lon": -85.5697296,
+"src": "nominatim",
+"match": "Parchment, Kalamazoo County, Michigan, 49004, United States",
+"type": "administrative"
+},
+"T:Pavilion Township, Michigan": {
+"lat": 42.206527,
+"lon": -85.4718656,
+"src": "nominatim",
+"match": "Pavilion Township, Kalamazoo County, Michigan, 49088, United States",
+"type": "administrative"
+},
+"T:Richland Township, Michigan": {
+"lat": 42.3762422,
+"lon": -85.4737539,
+"src": "nominatim",
+"match": "Richland Township, Kalamazoo County, Michigan, 49083, United States",
+"type": "administrative"
+},
+"T:Richland, Michigan": {
+"lat": 42.3761504,
+"lon": -85.4550054,
+"src": "nominatim",
+"match": "Richland, Kalamazoo County, Michigan, 49083, United States",
+"type": "administrative"
+},
+"T:Ross Township, Michigan": {
+"lat": 42.3726406,
+"lon": -85.3570997,
+"src": "nominatim",
+"match": "Ross Township, Kalamazoo County, Michigan, 49012, United States",
+"type": "administrative"
+},
+"T:Texas Township, Michigan": {
+"lat": 42.20489,
+"lon": -85.7067418,
+"src": "nominatim",
+"match": "Texas Charter Township, Kalamazoo County, Michigan, United States",
+"type": "administrative"
+}
+}
