@@ -1,16 +1,20 @@
 # Checklist
 
-What has been collected and uploaded for each meeting, and what is still needed. Rebuilt by `tools/build_checklist.py` from `meeting-list.csv` and the meeting folders. Last rebuilt 2026-11-30.
+What has been collected and uploaded for each meeting, and what is still needed. Rebuilt by `tools/build_checklist.py` from `meeting-list.csv` and the meeting folders. Last rebuilt 2026-12-01.
 
-Goal: every City of Kalamazoo City Commission meeting back to January 2020. So far the meeting list covers January 2024 to November 2026. Earlier years are added to `meeting-list.csv` as we get to them.
+Boards: [City Commission](#city-commission), [Civil Rights Board](#civil-rights-board). Earlier meetings are added to `meeting-list.csv` as we get to them.
 
-## Summary
+## City Commission
+
+Goal: every City of Kalamazoo City Commission meeting back to January 2020. So far the meeting list covers January 2024 to November 2026.
+
+### Summary
 
 - Done: 105
 - Done, waiting on minutes: 37
 - Cancelled: 5
 
-## Still needed
+### Still needed
 
 - 2024-01-22 Committee of the Whole: add minutes once the city posts them
 - 2024-02-05 Committee of the Whole: add minutes once the city posts them
@@ -50,7 +54,7 @@ Goal: every City of Kalamazoo City Commission meeting back to January 2020. So f
 - 2026-11-16 Business Meeting: add minutes once the city posts them
 - 2026-11-23 Special Business Meeting: add minutes once the city posts them
 
-## Every meeting
+### Every meeting
 
 | Date | Meeting | Status | Transcript | Agenda | Packet | Minutes | Public comment | Agenda items | Notes |
 |---|---|---|---|---|---|---|---|---|---|
@@ -201,3 +205,116 @@ Goal: every City of Kalamazoo City Commission meeting back to January 2020. So f
 | 2026-11-16 | Committee of the Whole | Done, waiting on minutes | yes | yes | same as agenda | not posted yet | yes | yes | Minutes not posted on CivicClerk and not yet on any agenda for approval (checked 2026-11-30). See info.txt and audit.csv for staff record issues. |
 | 2026-11-16 | Business Meeting | Done, waiting on minutes | yes | yes | yes | not posted yet | yes | yes | Minutes not posted on CivicClerk and not yet on any agenda for approval (checked 2026-11-30). See info.txt and audit.csv for staff record issues. |
 | 2026-11-23 | Special Business Meeting | Done, waiting on minutes | yes | yes | yes | not posted yet | yes | yes | Minutes not posted on CivicClerk yet (checked 2026-11-30); no meeting has been held since. See info.txt and audit.csv for staff record issues. |
+
+## Civil Rights Board
+
+Goal: every City of Kalamazoo Civil Rights Board meeting since the board started in late 2020. So far the meeting list covers November 2020 to October 2026.
+
+### Summary
+
+- Done: 1
+- Not started: 45
+- Cancelled: 4
+
+### Still needed
+
+- 2020-11-23 Regular Meeting: not started (Video only: no agenda or minutes found on CivicClerk or the city website (checked 2026-12-01).)
+- 2020-12-23 Regular Meeting: not started (Video only: no agenda or minutes found on CivicClerk or the city website (checked 2026-12-01).)
+- 2021-01-06 Regular Meeting: not started (Video only: no agenda or minutes found on CivicClerk or the city website (checked 2026-12-01).)
+- 2021-02-03 Regular Meeting: not started (Video only: no agenda or minutes found on CivicClerk or the city website (checked 2026-12-01).)
+- 2021-03-03 Regular Meeting: not started (Video only: no agenda or minutes found on CivicClerk or the city website (checked 2026-12-01).)
+- 2021-03-19 Special Meeting: not started (Video only (a Friday meeting, so listed as special until the video says otherwise): no agenda or minutes found (checked 2026-12-01).)
+- 2021-04-07 Regular Meeting: not started (Video only: no agenda or minutes found on CivicClerk or the city website (checked 2026-12-01).)
+- 2021-06-02 Regular Meeting: not started (Agenda and minutes from the city website. CivicClerk has three empty events for this date (489, 491, 492).)
+- 2021-06-30 Special Meeting: not started (Agenda and minutes from the city website.)
+- 2021-09-01 Regular Meeting: not started (No minutes found on CivicClerk or the city website (checked 2026-12-01).)
+- 2021-10-06 Regular Meeting: not started (Agenda and DRAFT minutes from the city website.)
+- 2022-01-05 Regular Meeting: not started (Agenda only (city website); no video or minutes found (checked 2026-12-01).)
+- 2022-01-20 Special Meeting: not started (Minutes only (city website); no agenda or video found (checked 2026-12-01).)
+- 2022-02-04 Regular Meeting: not started (Agenda only (city website); no video or minutes found (checked 2026-12-01).)
+- 2022-05-09 Special Meeting: not started (Minutes from the city website; no agenda found (checked 2026-12-01).)
+- 2022-06-30 Special Meeting: not started (Agenda and minutes from the city website.)
+- 2022-08-03 Regular Meeting: not started (DRAFT minutes from the city website; no agenda found (checked 2026-12-01). The CivicClerk event has no files.)
+- 2022-09-07 Special Meeting: not started (Agenda and DRAFT minutes from the city website.)
+- 2022-10-05 Regular Meeting: not started (Agenda and minutes from the city website.)
+- 2022-12-07 Regular Meeting: not started (Agenda and DRAFT minutes from the city website. The CivicClerk event has no files.)
+- 2023-02-01 Regular Meeting: not started
+- 2023-04-24 Regular Meeting: not started (A second, empty video (cks4bZtoUBY, 0 minutes, no captions) has the same title.)
+- 2023-06-07 Regular Meeting: not started (No minutes posted on CivicClerk (checked 2026-12-01).)
+- 2023-08-02 Regular Meeting: not started
+- 2023-09-06 Regular Meeting: not started (No video found (checked 2026-12-01).)
+- 2023-10-04 Regular Meeting: not started (CivicClerk also has an empty 7:00 PM event (880) for this date.)
+- 2023-11-01 Regular Meeting: not started
+- 2023-12-06 Regular Meeting: not started
+- 2024-02-07 Regular Meeting: not started
+- 2024-04-03 Regular Meeting: not started
+- 2024-06-05 Regular Meeting: not started
+- 2024-08-07 Regular Meeting: not started
+- 2024-10-02 Regular Meeting: not started (Video has no captions. No minutes posted on CivicClerk (checked 2026-12-01).)
+- 2024-12-04 Regular Meeting: not started (No video found and no minutes posted on CivicClerk (checked 2026-12-01).)
+- 2025-02-05 Regular Meeting: not started
+- 2025-04-30 Regular Meeting: not started (Three videos have this title (9QghnWyUTPM 62 minutes, 7omxmVQxqGA 3 minutes, w-GWTtWM7eU 1 minute).)
+- 2025-06-04 Regular Meeting: not started
+- 2025-08-06 Regular Meeting: not started
+- 2025-10-01 Regular Meeting: not started
+- 2025-12-03 Regular Meeting: not started
+- 2026-02-04 Regular Meeting: not started
+- 2026-04-01 Regular Meeting: not started
+- 2026-06-03 Regular Meeting: not started
+- 2026-09-02 Special Meeting: not started (No video found (checked 2026-12-01).)
+- 2026-10-07 Regular Meeting: not started (No minutes posted on CivicClerk yet (checked 2026-12-01).)
+
+### Every meeting
+
+| Date | Meeting | Status | Transcript | Agenda | Packet | Minutes | Public comment | Agenda items | Notes |
+|---|---|---|---|---|---|---|---|---|---|
+| 2020-11-23 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | Video only: no agenda or minutes found on CivicClerk or the city website (checked 2026-12-01). |
+| 2020-12-23 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | Video only: no agenda or minutes found on CivicClerk or the city website (checked 2026-12-01). |
+| 2021-01-06 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | Video only: no agenda or minutes found on CivicClerk or the city website (checked 2026-12-01). |
+| 2021-02-03 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | Video only: no agenda or minutes found on CivicClerk or the city website (checked 2026-12-01). |
+| 2021-03-03 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | Video only: no agenda or minutes found on CivicClerk or the city website (checked 2026-12-01). |
+| 2021-03-19 | Special Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | Video only (a Friday meeting, so listed as special until the video says otherwise): no agenda or minutes found (checked 2026-12-01). |
+| 2021-04-07 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | Video only: no agenda or minutes found on CivicClerk or the city website (checked 2026-12-01). |
+| 2021-06-02 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | Agenda and minutes from the city website. CivicClerk has three empty events for this date (489, 491, 492). |
+| 2021-06-30 | Special Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | Agenda and minutes from the city website. |
+| 2021-09-01 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | No minutes found on CivicClerk or the city website (checked 2026-12-01). |
+| 2021-10-06 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | Agenda and DRAFT minutes from the city website. |
+| 2022-01-05 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | Agenda only (city website); no video or minutes found (checked 2026-12-01). |
+| 2022-01-20 | Special Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | Minutes only (city website); no agenda or video found (checked 2026-12-01). |
+| 2022-02-04 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | Agenda only (city website); no video or minutes found (checked 2026-12-01). |
+| 2022-05-09 | Special Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | Minutes from the city website; no agenda found (checked 2026-12-01). |
+| 2022-06-01 | Regular Meeting | Cancelled | n/a | n/a | n/a | n/a | n/a | n/a | Cancelled or not held: the CivicClerk event has no files and no video was found (checked 2026-12-01). |
+| 2022-06-30 | Special Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | Agenda and minutes from the city website. |
+| 2022-08-03 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | DRAFT minutes from the city website; no agenda found (checked 2026-12-01). The CivicClerk event has no files. |
+| 2022-09-07 | Special Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | Agenda and DRAFT minutes from the city website. |
+| 2022-10-05 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | Agenda and minutes from the city website. |
+| 2022-12-07 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | Agenda and DRAFT minutes from the city website. The CivicClerk event has no files. |
+| 2023-02-01 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
+| 2023-04-24 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | A second, empty video (cks4bZtoUBY, 0 minutes, no captions) has the same title. |
+| 2023-06-07 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | No minutes posted on CivicClerk (checked 2026-12-01). |
+| 2023-08-02 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
+| 2023-09-06 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | No video found (checked 2026-12-01). |
+| 2023-10-04 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | CivicClerk also has an empty 7:00 PM event (880) for this date. |
+| 2023-11-01 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
+| 2023-12-06 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
+| 2024-01-03 | Regular Meeting | Cancelled | n/a | n/a | n/a | n/a | n/a | n/a | Cancelled or not held: the CivicClerk event has no files and no video was found (checked 2026-12-01). |
+| 2024-02-07 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
+| 2024-03-06 | Regular Meeting | Cancelled | n/a | n/a | n/a | n/a | n/a | n/a | Cancelled or not held: the CivicClerk event has no files and no video was found (checked 2026-12-01). |
+| 2024-04-03 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
+| 2024-06-05 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
+| 2024-08-07 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
+| 2024-10-02 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | Video has no captions. No minutes posted on CivicClerk (checked 2026-12-01). |
+| 2024-12-04 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | No video found and no minutes posted on CivicClerk (checked 2026-12-01). |
+| 2025-02-05 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
+| 2025-04-02 | Regular Meeting | Cancelled | n/a | n/a | n/a | n/a | n/a | n/a | Cancelled (CivicClerk cancellation notice, file 3802). |
+| 2025-04-30 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | Three videos have this title (9QghnWyUTPM 62 minutes, 7omxmVQxqGA 3 minutes, w-GWTtWM7eU 1 minute). |
+| 2025-06-04 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
+| 2025-08-06 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
+| 2025-10-01 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
+| 2025-12-03 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
+| 2026-02-04 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
+| 2026-04-01 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
+| 2026-06-03 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
+| 2026-08-05 | Regular Meeting | Done | yes | yes | none posted | yes | yes | yes | 2 public comment speakers. Board appointment tabled until the Nomination Committee gives a recommendation; Chapter 18 ordinance edits sent to the City Attorney and then the City Commission (5-0, 1 absent); bylaw change on meeting location (5-0, 1 absent). Director Dickason arrived after the first two votes (video). See info.txt and audit.csv for staff record issues. |
+| 2026-09-02 | Special Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | No video found (checked 2026-12-01). |
+| 2026-10-07 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | No minutes posted on CivicClerk yet (checked 2026-12-01). |

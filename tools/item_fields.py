@@ -34,7 +34,7 @@ def outcome_type(o):
     s = o.lower()
     if s.startswith("not recorded"): return "not recorded"
     if s.startswith("denied") or "motion failed" in s or s.startswith("failed"): return "denied"
-    if s.startswith(("postponed", "pulled", "not taken up")): return "postponed"
+    if s.startswith(("postponed", "pulled", "not taken up", "tabled")): return "postponed"
     if s.startswith("removed"): return "removed"
     if "withdrawn" in s and ("no action" in s or "made and then withdrawn" in s): return "withdrawn"
     if "first reading" in s: return "first reading"

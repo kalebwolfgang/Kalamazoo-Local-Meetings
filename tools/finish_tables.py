@@ -19,6 +19,7 @@ import re
 import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import item_fields
+import boards  # BOARD picks the board (tools/boards.py); the absent count uses its member count
 
 mdir, vid, topics_path = sys.argv[1:4]
 CATS = {r["topic"]: r["category"].split("; ") for r in csv.DictReader(open(topics_path, encoding="utf-8"))}
@@ -123,8 +124,9 @@ for a in arows:
         m = _re.fullmatch(r"(\d+)-(\d+)(?:, (\d+) abstaining)?(?:, (\d+) absent)?", v)
         assert m, f'vote must look like "6-0", "5-0, 1 abstaining" or "6-0, 1 absent": {a["item"]} {v}'
         y, n, ab, _ = [int(x or 0) for x in m.groups()]
-        absent = 7 - (y + n + ab)   # the City Commission has 7 members
-        assert absent >= 0, f'vote adds up to more than 7: {a["item"]} {v}'
+        size = 7 if boards.current()["board"] == "City Commission" else boards.size(a["meeting_date"] + "-" + boards.type_for_label(a["meeting"]))
+        absent = size - (y + n + ab)   # members seated at this meeting (the City Commission has 7)
+        assert absent >= 0, f'vote adds up to more than {size}: {a["item"]} {v}'
         a["vote"] = f"{y}-{n}" + (f", {ab} abstaining" if ab else "") + (f", {absent} absent" if absent else "")
     a["categories"] = "; ".join(cats_for(a["topics (AI-assigned)"].split("; ")))
     a["outcome_type"] = item_fields.outcome_type(a["outcome"])

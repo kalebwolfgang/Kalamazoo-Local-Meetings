@@ -15,6 +15,8 @@ with OVERRIDES.json (default: rosters/vote-overrides/FOLDER.json, kept in the re
 Names are last names. An item override replaces what was worked out for that item.
 """
 import csv, glob, json, os, re, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import boards
+B = boards.current()  # BOARD picks the board (tools/boards.py)
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 d = sys.argv[1].rstrip("/")
 folder = os.path.basename(d)
@@ -25,11 +27,9 @@ ORDER = {"committee-of-the-whole": 0, "special-committee-of-the-whole": 1, "retr
 def key(f):
     t = f[11:]
     return (f[:10], ORDER.get(re.sub(r"-\d+$", "", t), 9), f)
-seats = []
-for r in csv.DictReader(open(os.path.join(ROOT, "rosters", "commission-seats.csv"), encoding="utf-8")):
-    if key(r["from_meeting"]) <= key(folder) and (not r["to_meeting"] or key(folder) <= key(r["to_meeting"])):
-        seats.append(r)
-assert len(seats) == 7, f"{folder}: commission-seats.csv gives {len(seats)} members, not 7"
+seats = boards.seats(folder)
+if B["board"] == "City Commission": assert len(seats) == 7, f"{folder}: commission-seats.csv gives {len(seats)} members, not 7"
+assert seats, f"{folder}: {B['seats']} has nobody seated at this meeting"
 LAST = lambda n: n.split()[-1]
 mem = [s["member"] for s in seats]; title = {s["member"]: s["title"] for s in seats}
 def names_in(s): return [LAST(x) for x in mem if re.search(r"\b" + LAST(x) + r"\b", s)]
@@ -39,7 +39,7 @@ has_min = os.path.exists(f"{d}/minutes.txt")
 source = "minutes" if has_min else "video"
 absent, late, src_line = set(), set(), None
 if has_min:
-    m = re.search(r"^(?:COMMISSIONERS )?ABSENT:\s*(.*)$", open(f"{d}/minutes.txt", encoding="utf-8").read(), re.M)
+    m = re.search(r"^(?:COMMISSIONERS |MEMBERS )?ABSENT:\s*(.*)$", open(f"{d}/minutes.txt", encoding="utf-8").read(), re.M)
     if m:
         src_line = m.group(1)
         for x in mem:
@@ -107,7 +107,7 @@ if problems:
 base = {k: items[0][k] for k in H} if items else None
 if base is None:
     meeting = re.search(r"^Meeting: (.*)$", info, re.M).group(1)
-    base = {"meeting_date": folder[:10], "government": "City of Kalamazoo", "board": "City Commission", "meeting": meeting}
+    base = {"meeting_date": folder[:10], "government": B["government"], "board": B["board"], "meeting": meeting}
 arows = []
 mn = ov.get("member_notes", {})
 for x in mem:

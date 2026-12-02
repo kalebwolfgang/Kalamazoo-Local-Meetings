@@ -75,6 +75,18 @@ Work in a scratch folder (for example `/home/claude/w/DATE/TYPE/`) with `raw/` (
 
 Commit as "Claude" and end the message with the session attribution lines. To push from this workspace, the repo must be added with push access first. The repo is `kalebwolfgang/Kalamazoo-Local-Meetings` (capital letters).
 
+## Civil Rights Board (started Dec 1, 2026)
+
+- Kaleb (Dec 1, 2026): backlog the Civil Rights Board as far back as possible (the board started in late 2020), using CivicClerk, the city website's older minutes and agendas, and the city YouTube channel.
+- Folders: `kalamazoo-city/civil-rights-board/YEAR/DATE-regular` or `DATE-special`. On `raw-inputs` the input folders are `inputs/DATE-civil-rights-board` and `inputs/DATE-civil-rights-board-special`.
+- Every tool works on one board at a time, picked with the `BOARD` environment variable (`BOARD=civil-rights-board`); default is the City Commission. Board settings (folder, roster, seat list, meeting types) are in `tools/boards.py`.
+- Rosters: `rosters/kalamazoo-civil-rights-board.csv` (name fixes) and `rosters/civil-rights-board-seats.csv` (voting members only; the DEI Director and the City Commission liaison are ex officio and not seated). Vote counts and attendance use the number of members seated at that meeting, which changes with vacancies. Move `from_meeting` back as older meetings are added.
+- Inventory (checked Dec 1, 2026) is in meeting-list.csv: 50 rows from 2020-11-23 to 2026-10-07. 2020 to April 2021 meetings have video only. The city website (Boards and Commissions, Minutes and Agendas page) has agendas and minutes for June 2021 to December 2022; CivicClerk has the rest. Those links are stored as full URLs in the file ID columns, and the download job takes full `https://www.kalamazoocity.org/` links in `requests.csv`. The old iqm2 portal has nothing after 2016.
+- Minutes: text-layer PDFs with no document number and no signatures (typed sign-off names). Members are called "Director" in the minutes. Votes are usually "by unanimous vote" with no count: record the count of members present at the time and say so in the notes. A motion that "passed" with no count is a voice vote.
+- Em dashes in originals are written as " - " (say so in the minutes.txt header).
+- `build_votes.py` needs the installed folder (its name gives the date), so run it after `install_meeting.py`. `tools/finish_board_meeting.sh` runs the steps in order (tables script, checks, install, votes, comments, info.txt, appointments).
+- Agenda headings added to `tools/vocab.py`: Hearings, Public comment, Board member comments, Adjournment. A tabled item counts as "postponed".
+
 ## Minutes
 
 - Minutes are the official record. When the video and the minutes disagree, follow the minutes and add a note. Do not guess who said something when the captions are unclear.
@@ -207,7 +219,9 @@ Things to look for:
 - Commissioner comments were backfilled for every meeting (Kaleb asked, Nov 30, 2026), except Feb 19, 2024 Business (no captions, action minutes). Rows with names taken from captions or not confirmed say so in the note.
 - Jan 2, 2024 H1 (§2-237 pension ordinance): the minutes say "first reading", but on video it was adopted (Kaleb confirmed on Nov 30, 2026). When December 2023 is processed, check whether the first reading was then; if so, update the Jan 2 H1 row (info.txt, agenda-items.csv, audit.csv) to say the minutes are wrong, not out of date. Kaleb wants it flagged as possible until then.
 
-## Next step (updated Nov 30, 2026)
+## Next step (updated Dec 1, 2026)
+
+- Civil Rights Board backlog in progress (Kaleb, Dec 1, 2026): Aug 5, 2026 done first as the model; then the rest, newest to oldest, back to Nov 23, 2020.
 
 - Done: January 2024 to November 23, 2026 (all City Commission meetings held through Nov 30, 2026).
 - Order Kaleb agreed on Nov 30, 2026:

@@ -12,9 +12,14 @@ CATS = {r["topic"]: r["category"].split("; ") for r in csv.DictReader(open(os.pa
 p = os.path.join(d, "commissioner-comments.csv")
 rows = list(csv.DictReader(open(p, encoding="utf-8"))); cols = list(csv.DictReader(open(p, encoding="utf-8")).fieldnames)
 seats = {r["member"] for r in csv.DictReader(open(os.path.join(d, "attendance.csv"), encoding="utf-8"))}
+# other boards: ex officio members (for example the City Commission liaison) also speak in board member comments
+sys.path.insert(0, T); import boards
+if boards.current()["board"] != "City Commission":
+    seats |= {r["official_name"] for r in csv.DictReader(open(os.path.join(T, "..", boards.current()["roster"]), encoding="utf-8")) if "ex officio" in r["title"]}
 # at an Oath of Office meeting the newly sworn members can speak before the Business Meeting where their seat starts
 if d.endswith("-oath-of-office"):
-    seats |= {r["member"] for r in csv.DictReader(open(os.path.join(T, "..", "rosters", "commission-seats.csv"), encoding="utf-8"))
+    sys.path.insert(0, T); import boards
+    seats |= {r["member"] for r in csv.DictReader(open(os.path.join(T, "..", boards.current()["seats"]), encoding="utf-8"))
               if r.get("from_meeting", "").startswith(os.path.basename(d)[:10] + "-business")}
 def load(tp):
     plain, times, vid = "", [], ""

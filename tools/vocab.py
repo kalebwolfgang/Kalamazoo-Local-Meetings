@@ -8,7 +8,8 @@ SECTIONS = ["Call to order/roll call", "Opening ceremony", "Proclamation", "Rema
             "Approval of minutes", "Communications", "Before the public hearing", "Public hearing", "Consent agenda",
             "Regular agenda", "Reports and legislation", "Unfinished business", "New business", "Policy items",
             "Special agenda items", "Discussion topics/action items", "Work session", "Committee of the Whole",
-            "Report of the Board of Canvassers", "Commissioner comments", "Closed session", "Adjournment sine die"]
+            "Report of the Board of Canvassers", "Commissioner comments", "Closed session", "Adjournment sine die",
+            "Hearings", "Public comment", "Board member comments", "Adjournment"]  # the last four: Civil Rights Board agendas
 # public-comment.csv "spoke_about (from minutes)" when the minutes do not give one
 SPOKE_PLACEHOLDERS = ["(no minutes posted)", "(not in the action minutes)"]
 RESIDENCY = ["City resident", "Non-resident", "not stated"]  # other values only when the minutes say so (for example "unhoused")

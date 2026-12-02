@@ -1,6 +1,7 @@
 """Update roster: roster.py DATE "Name1,Name2" [new rows as JSON list]"""
 import os, csv, sys, json
-p=os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),'rosters','kalamazoo-city-commission.csv')
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))); import boards
+p=os.path.join(boards.ROOT,boards.current()['roster'])  # BOARD picks the board (tools/boards.py)
 date=sys.argv[1]; present=set(x.strip() for x in sys.argv[2].split(',') if x.strip())
 new=json.loads(sys.argv[3]) if len(sys.argv)>3 else []
 rows=list(csv.DictReader(open(p,encoding='utf-8'))); f=list(rows[0].keys())

@@ -8,7 +8,12 @@ DESC = [("attendance.csv", "one row per Commissioner ({n} rows): present, absent
         ("commissioner-comments.csv", "one row per topic in commissioner comments ({n} rows), with time and exact quote")]
 def lines(d, cnt=None):
     c = cnt or (lambda f: sum(1 for _ in csv.DictReader(open(os.path.join(d, f), encoding="utf-8"))))
-    return [f"  {f:<20}{t.format(n=c(f))}" for f, t in DESC if os.path.exists(os.path.join(d, f))]
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import boards
+    if boards.by_folder(d)[1]["board"] == "City Commission":
+        return [f"  {f:<20}{t.format(n=c(f))}" for f, t in DESC if os.path.exists(os.path.join(d, f))]
+    # other boards: say "board member", and keep a space after long file names
+    return [f"  {f:<19} " + t.format(n=c(f)).replace("per Commissioner", "per board member").replace("commissioner comments", "board member comments")
+            for f, t in DESC if os.path.exists(os.path.join(d, f))]
 if __name__ == "__main__":
     for d in sys.argv[1:]:
         p = os.path.join(d, "info.txt"); t = open(p, encoding="utf-8").read()

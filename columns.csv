@@ -57,14 +57,14 @@ commissioner-comments.csv,mentioned_at,Video time (h:mm:ss) of the sentence hold
 commissioner-comments.csv,video_link,YouTube link to that moment.,transcript,
 commissioner-comments.csv,quote (exact words from transcript),Short exact words from the transcript. Captions can contain errors.,transcript,
 commissioner-comments.csv,note,"What an Other topic is, where a name came from, or other details.",AI-written,
-attendance.csv,member,Commissioner holding a seat at this meeting.,rosters/commission-seats.csv,
-attendance.csv,title,Their title at this meeting.,rosters/commission-seats.csv,Mayor; Vice Mayor; Commissioner
+attendance.csv,member,"Member holding a seat at this meeting (a Commissioner, or a member of another board).","rosters/commission-seats.csv (other boards: their own seat list, such as rosters/civil-rights-board-seats.csv)",
+attendance.csv,title,Their title at this meeting.,"rosters/commission-seats.csv (other boards: their own seat list, such as rosters/civil-rights-board-seats.csv)",Mayor; Vice Mayor; Commissioner; Chair; Vice Chair; Board member
 attendance.csv,status,Whether they were there.,minutes roll call; video,present; absent; arrived late; left early; left and returned
 attendance.csv,source,Where the status came from.,,minutes; video
 attendance.csv,note,"Details, for example the time someone arrived.",AI-written,
 votes.csv,item,"Agenda item number, matching agenda-items.csv.",agenda,
-votes.csv,member,Commissioner.,rosters/commission-seats.csv,
-votes.csv,title,Their title at this meeting.,rosters/commission-seats.csv,
+votes.csv,member,"Member holding a seat at this meeting (a Commissioner, or a member of another board).","rosters/commission-seats.csv (other boards: their own seat list, such as rosters/civil-rights-board-seats.csv)",
+votes.csv,title,Their title at this meeting.,"rosters/commission-seats.csv (other boards: their own seat list, such as rosters/civil-rights-board-seats.csv)",
 votes.csv,vote,"How the member voted. 'absent' means not there for that vote (absent, not yet arrived, or already left).","worked out by tools/build_votes.py from the vote count, no_votes and attendance",yes; no; abstain; absent
 votes.csv,source,Where the vote came from.,,minutes; video
 votes.csv,note,"Details, for example a voice vote or a setting from rosters/vote-overrides/.",AI-written,
@@ -128,6 +128,11 @@ rosters/commission-seats.csv,title,Title held.,minutes,Mayor; Vice Mayor; Commis
 rosters/commission-seats.csv,from_meeting,First meeting folder in this seat and title.,,
 rosters/commission-seats.csv,to_meeting,Last meeting folder in this seat and title; blank if still serving.,,
 rosters/commission-seats.csv,note,Details.,,
+rosters/civil-rights-board-seats.csv,member,Civil Rights Board member.,"minutes (roll call), or the video when no minutes were posted",
+rosters/civil-rights-board-seats.csv,title,Title held.,minutes,Chair; Vice Chair; Board member
+rosters/civil-rights-board-seats.csv,from_meeting,First meeting folder in this archive where the person sat on the board with this title.,,
+rosters/civil-rights-board-seats.csv,to_meeting,Last meeting folder in this archive where the person sat on the board with this title; blank if still serving.,,
+rosters/civil-rights-board-seats.csv,note,"Details, including where the dates come from.",,
 rosters/kalamazoo-city-commission.csv,type,Kind of person.,,member; staff; guest; place
 rosters/kalamazoo-city-commission.csv,official_name,Name as the minutes spell it.,minutes,
 rosters/kalamazoo-city-commission.csv,title,Title or role.,minutes,
@@ -137,6 +142,15 @@ rosters/kalamazoo-city-commission.csv,fix_only_after,"Titles that must come righ
 rosters/kalamazoo-city-commission.csv,wrong_spellings,"Caption misspellings that get fixed, separated by |.",,
 rosters/kalamazoo-city-commission.csv,verified_from,Record used to check the spelling.,,
 rosters/kalamazoo-city-commission.csv,notes,Details.,,
+rosters/kalamazoo-civil-rights-board.csv,type,Kind of person.,,member; staff; guest; place
+rosters/kalamazoo-civil-rights-board.csv,official_name,Name as the minutes spell it.,minutes,
+rosters/kalamazoo-civil-rights-board.csv,title,Title or role.,minutes,
+rosters/kalamazoo-civil-rights-board.csv,first_seen,First meeting date in this archive where the person appears in this role.,,
+rosters/kalamazoo-civil-rights-board.csv,last_seen,Last meeting date in this archive where the person appears in this role.,,
+rosters/kalamazoo-civil-rights-board.csv,fix_only_after,"Titles that must come right before a misspelling for the transcript cleaner to fix it, separated by |.",,
+rosters/kalamazoo-civil-rights-board.csv,wrong_spellings,"Caption misspellings that get fixed, separated by |.",,
+rosters/kalamazoo-civil-rights-board.csv,verified_from,Record used to check the spelling.,,
+rosters/kalamazoo-civil-rights-board.csv,notes,Details.,,
 rosters/name-variants.csv,name_group,"Group of spellings that are probably the same person. A search aid, not a merge.",,
 rosters/name-variants.csv,spelling,"One spelling, exactly as a record gives it.",minutes; captions,
 rosters/name-variants.csv,kind,Where the spelling comes from.,,public speaker; captions only; staff; minutes (invocation)

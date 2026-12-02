@@ -1,34 +1,40 @@
 """info.py OUTDIR DATE TYPE EVENT AGENDA PACKET MINUTES VIDEO START_VIDEO CALLED ADJ MINDOC APPROVED NOTES_FILE RELATED"""
 import sys,os,csv,re,datetime
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))); import boards
+B=boards.current()  # BOARD picks the board (tools/boards.py)
+# Optional environment settings for boards other than the City Commission: SCHED (start time printed on the agenda),
+# LOCATION (where it met, e.g. a virtual meeting), NOMIN (the Minutes line when none were ever posted), NOVIDEO (the Video line).
+# AGENDA, PACKET and MINUTES may be full links (older files on the city website) instead of CivicClerk file IDs.
 (d,date,typ,ev,ag,pk,mn,vid,start,called,adj,mindoc,appr,notesf,related)=sys.argv[1:16]
-label={'committee-of-the-whole':'Committee of the Whole','business':'Business Meeting','retreat':'Planning Retreat','special-committee-of-the-whole':'Special Committee of the Whole','special-business':'Special Business Meeting','oath-of-office':'Business Meeting and Oath of Office Ceremony','budget-work-session':'Budget Work Session'}[typ]
-sched={'committee-of-the-whole':'5:00 PM','business':'7:00 PM','retreat':'','special-committee-of-the-whole':'','special-business':'5:00 PM','oath-of-office':'5:00 PM','budget-work-session':'5:00 PM'}[typ]
-u=lambda f:f"https://kalamazoomi.portal.civicclerk.com/event/{ev}/files/agenda/{f}"
+label=boards.label(typ)
+sched=os.environ.get('SCHED',B['types'][typ][1])
+u=lambda f:f if f.startswith('http') else f"https://kalamazoomi.portal.civicclerk.com/event/{ev}/files/agenda/{f}"
 def cnt(f): return sum(1 for _ in csv.DictReader(open(f'{d}/{f}',encoding='utf-8')))
-L=["Government: City of Kalamazoo","Board: City Commission",f"Meeting: {label}",f"Date: {date}",f"Scheduled start: {sched}",
+L=[f"Government: {B['government']}",f"Board: {B['board']}",f"Meeting: {label}",f"Date: {date}",f"Scheduled start: {sched}",
    f"Called to order: {called} (per minutes)" if called else "Called to order: not recorded (minutes not posted yet)",
    f"Adjourned: {adj} (per minutes)" if adj else "Adjourned: not recorded (minutes not posted yet)",
-   "Location: City Commission Chambers, City Hall, 241 West South Street",""]
+   f"Location: {os.environ.get('LOCATION',B['location'])}",""]
 if vid:
     h,m,s=map(int,start.split(':'))
     parts=[f"{h} hour"+("s" if h>1 else "")] if h else []
     if m: parts.append(f"{m} minute"+("s" if m!=1 else ""))
     if s: parts.append(f"{s} second"+("s" if s!=1 else ""))
     L+= [f"Video: https://www.youtube.com/watch?v={vid}", f"Note: the meeting starts about {' and '.join(parts)} into the video.",""]
-else: L+=["Video: none found on the city's YouTube channel",""]
+else: L+=[os.environ.get("NOVIDEO","Video: none found on the city's YouTube channel"),""]
 haspk=os.path.isdir(f'{d}/packet')
-L.append(f"Agenda: {u(ag)}")
+L.append(f"Agenda: {u(ag)}" if ag else os.environ.get("NOAGENDA","Agenda: none posted"))
 if haspk:
     import subprocess
     L.append(f"Agenda packet: {u(pk)}")
-else: L.append(f"Agenda packet: {u(pk)} (same as the agenda, no attachments; not stored separately)")
+elif pk: L.append(f"Agenda packet: {u(pk)} (same as the agenda, no attachments; not stored separately)")
+else: L.append("Agenda packet: none posted")
 if mn: L+= [f"Minutes: {u(mn)}", f"Minutes document number: {mindoc}", f"Minutes approved: {appr}"]
-else: L+= ["Minutes: not posted on CivicClerk yet (checked 2026-11-27). Add them when they are posted."]
+else: L+= [os.environ.get("NOMIN","Minutes: not posted on CivicClerk yet (checked 2026-11-27). Add them when they are posted.")]
 L+=["","Files in this folder:"]
 if os.path.exists(f'{d}/transcript.txt'):
     t=open(f'{d}/transcript.txt').read()
     L.append(f"  transcript.txt  cleaned YouTube automatic captions; {len(re.findall(r'^--- ',t,re.M))} blocks, each sentence timestamped ({len(re.findall(r'\[\d+:\d\d:\d\d\]',t))} timestamps)")
-L.append("  agenda.txt      full agenda text")
+if os.path.exists(f'{d}/agenda.txt'): L.append("  agenda.txt      full agenda text")
 if os.path.exists(f'{d}/minutes.txt'):
     src=next((l for l in open(f'{d}/minutes.txt',encoding='utf-8').read().splitlines()[:10] if l.startswith('# Source')),'')
     if 'text layer' in src: L.append("  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)")

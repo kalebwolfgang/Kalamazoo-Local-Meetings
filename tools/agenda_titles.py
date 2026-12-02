@@ -2,7 +2,7 @@
 import re,sys
 t=open(sys.argv[1]).read()
 t=re.sub(r'--- page \d+ ---','',t)
-t=re.sub(r'City Commission Agenda\s+Page \d+ of \d+\s+\w+ \d+, \d{4}','',t)
+t=re.sub(r'(?:City Commission|Civil Rights Board) Agenda\s+Page \d+ of \d+\s+\w+ \d+, \d{4}','',t)
 t=t.split('ADDITIONAL INFORMATION')[0]
 sec=None; items={}; cur=None
 for line in t.splitlines():

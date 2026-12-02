@@ -8,7 +8,7 @@ Exits with status 1 if there are any PROBLEM lines.
 """
 import csv, glob, os, re, collections, difflib, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import vocab
+import vocab, boards
 os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 EM = chr(0x2014)  # the em dash character
 problems, notes = [], []
@@ -41,6 +41,7 @@ def sec(t):
     h, m, s = map(int, t.split(":")); return h * 3600 + m * 60 + s
 for f in folders:
     n = os.path.basename(f.rstrip("/")); m = mlf.get(n)
+    _bk, _b = boards.by_folder(f); SIZE = boards.size(n, _b)
     if not m: bad(f"{n}: folder is not in meeting-list.csv"); continue
     for p in glob.glob(f + "*.csv") + glob.glob(f + "packet/*.csv"):
         raw = open(p, "rb").read()
@@ -96,12 +97,12 @@ for f in folders:
                 mm = VOTE.fullmatch(v)
                 if not mm: bad(f"{n} {r['item']}: vote {v!r} is not in the usual form"); continue
                 y, no, ab, ad = [int(x or 0) for x in mm.groups()]
-                if y + no + ab + ad != 7: bad(f"{n} {r['item']}: vote {v!r} does not add up to 7 members")
+                if y + no + ab + ad != SIZE: bad(f"{n} {r['item']}: vote {v!r} does not add up to {SIZE} members")
             for k, l in (("introduced_at", "introduced_link"), ("vote_at", "vote_link")):
                 if r[k] and f"t={sec(r[k])}s" not in r[l]: bad(f"{n} {r['item']}: {k} link does not match the time")
     if os.path.exists(f + "attendance.csv"):
         att = rd(f + "attendance.csv")
-        if len(att) != 7: bad(f"{n}: attendance.csv has {len(att)} rows, not 7")
+        if len(att) != SIZE: bad(f"{n}: attendance.csv has {len(att)} rows, not {SIZE}")
         for r in att:
             if r["status"] not in vocab.ATTENDANCE: bad(f"{n}: attendance status {r['status']!r}")
     if os.path.exists(f + "votes.csv"):
@@ -110,7 +111,7 @@ for f in folders:
             if r["vote"] not in vocab.VOTES: bad(f"{n}: vote {r['vote']!r}")
             vc[r["item"]] += 1
         for it, k in vc.items():
-            if k != 7: bad(f"{n}: votes.csv has {k} rows for {it}, not 7")
+            if k != SIZE: bad(f"{n}: votes.csv has {k} rows for {it}, not {SIZE}")
 for x in audit:
     pronouns("audit.csv", x["issue"]); pronouns("audit.csv", x["evidence"])
 # every column of every table is explained in columns.csv
