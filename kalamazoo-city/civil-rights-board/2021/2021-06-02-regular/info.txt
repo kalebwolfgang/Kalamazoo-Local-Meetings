@@ -1,0 +1,36 @@
+Government: City of Kalamazoo
+Board: Civil Rights Board
+Meeting: Regular Meeting
+Date: 2021-06-02
+Scheduled start: 7:00 PM
+Called to order: 7:05 PM (per minutes)
+Adjourned: 7:44 PM (per minutes)
+Location: via Zoom (per minutes)
+
+Video: https://www.youtube.com/watch?v=6Dmekq8PFpc
+Note: the meeting starts about 39 seconds into the video.
+
+Agenda: https://www.kalamazoocity.org/files/assets/public/minutes-amp-agendas/civil-rights-board/crba20210602reg.pdf
+Agenda packet: none posted
+Minutes: https://www.kalamazoocity.org/files/assets/public/minutes-amp-agendas/civil-rights-board/crbm20210602reg.pdf
+Minutes document number: none (these minutes have no document number)
+Minutes approved: not recorded (no later posted minutes approve them)
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 281 blocks, each sentence timestamped (282 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer on the city website, checked against the page images)
+  public-comment.csv  one row per public comment speaker (0 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (0 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (12 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per board member (7 rows): present, absent, arrived late or left early
+  votes.csv           one row per board member per vote (21 rows), worked out from the counts and names in agenda-items.csv
+  commissioner-comments.csv one row per topic in board member comments (3 rows), with time and exact quote
+
+Notes:
+  Possible staff record issue: no approval of these minutes is recorded. The next posted minutes (June 30, 2021) re-approve the April 7, 2021 minutes, which this meeting had already approved, and the September 1, 2021 meeting approved the June 30 minutes. Only possible: the June 30 approval may have been meant for these minutes. Who made it: the minutes list Tinessa Patterson as Recording Secretary. Who approved it: not recorded.
+  Possible staff record issue: on video the board voted to accept the absences of Directors Harrington, Brown and Graham-Williams (0:02:22 to 0:03:06); the minutes do not record this vote. Only possible: the minutes may leave out procedural votes. Who made it: the minutes list Tinessa Patterson as Recording Secretary. Who approved it: not recorded.
+  Chair Houston chaired the meeting. Four of seven members were present at the roll call; Directors Graham-Williams and Harrington were excused, and Director Brown joined at 7:08 p.m. (per minutes). Vote counts for the agenda and minutes are the 5 members present by then; the minutes say "unanimous".
+  The minutes put the name change discussion under New Business and the investigation process under Old Business; the agenda has them the other way around. On video the minutes were approved before the amended agenda.
+  Meeting held by Zoom.
+  Captions for this meeting have almost no punctuation, so transcript.txt has one timestamp per caption line.
