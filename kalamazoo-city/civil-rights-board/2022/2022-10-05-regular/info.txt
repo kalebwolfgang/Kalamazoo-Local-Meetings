@@ -1,0 +1,35 @@
+Government: City of Kalamazoo
+Board: Civil Rights Board
+Meeting: Regular Meeting
+Date: 2022-10-05
+Scheduled start: not printed on the agenda (7:00 PM per minutes)
+Called to order: 7:02 PM (per minutes)
+Adjourned: 8:11 PM (per minutes)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=5R_ebltfDfw
+Note: the meeting starts about 3 minutes and 2 seconds into the video.
+
+Agenda: https://www.kalamazoocity.org/files/assets/public/minutes-amp-agendas/civil-rights-board/crba20221005reg.pdf
+Agenda packet: none posted
+Minutes: https://www.kalamazoocity.org/files/assets/public/minutes-amp-agendas/civil-rights-board/crbm20221005reg.pdf
+Minutes document number: none (these minutes have no document number)
+Minutes approved: 2022-12-07 (item 4 at the December 7, 2022 Regular Meeting, per those minutes)
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 505 blocks, each sentence timestamped (505 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer on the city website, checked against the page images)
+  public-comment.csv  one row per public comment speaker (2 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (2 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (11 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per board member (7 rows): present, absent, arrived late or left early
+  votes.csv           one row per board member per vote (21 rows), worked out from the counts and names in agenda-items.csv
+  commissioner-comments.csv one row per topic in board member comments (3 rows), with time and exact quote
+
+Notes:
+  Staff record issue: under Minutes, these minutes say the board approved the "minutes from August 3, 2022", but those minutes had already been approved on September 7, 2022 (per those minutes). On video the Chair asks for a motion to approve the minutes "from our last meeting our special meeting in September" and calls the vote on "the minutes from the September special meeting" (0:04:36 to 0:05:09). Who made it: the minutes list Lal Tluangi as Recording Secretary. Who approved it: the board, on 2022-12-07 (per those minutes).
+  Possible staff record issue: under item 6c the board reviewed a draft of the amended Chapter 18 ordinance page by page (the minutes cite pages 10 to 15), but that draft is not posted with the agenda on the city website (checked 2026-12-01). Only possible: the September 7, 2022 minutes say the draft was to be sent to board members, and the minutes do not say it was filed with the papers. Who made it: the City Attorney's office (Assistant City Attorney Jones, per the September 7, 2022 minutes). Who approved it: not voted on at this meeting.
+  Possible staff record issue: the December 7, 2022 minutes approve these minutes "with the correction of including Director Lyonel LaGrone as a member present", but this posted copy already lists Director LaGrone as present. Only possible: the posted copy may be the corrected one. Who made it: the minutes list Lal Tluangi as Recording Secretary. Who approved it: the board, on 2022-12-07.
+  Chair Harrington chaired the meeting. Five of seven members were present; Director Brown was absent, unexcused, and Director Beach was excused (per minutes). This was Director LaGrone's first meeting. Vote counts are the 5 members present; the minutes say "unanimous".
+  Board member comments in commissioner-comments.csv follow the minutes; the captions name each speaker.
