@@ -1,0 +1,40 @@
+City of Kalamazoo 2027 Proposed Budget (fiscal year January 1 to December 31, 2027)
+
+Kind: Proposed budget, as an OpenGov online budget book (no PDF version was found).
+Original: https://stories.opengov.com/kalamazoocity/6d8e8ce4-fa63-4e24-8eed-d02554a49a35/published/txZ28Vovf
+Linked from: the City's Budgets and Financial Reports page ("2027 Proposed Budget"), and the agenda for the November 9, 2026 Committee of the Whole (item F1, "Proposed FY 2027 Budget Book").
+Transmittal letter: from City Manager Malcolm Hankins, dated October 26, 2026 (page 3).
+Saved: December 2, 2026, by the raw-inputs download job. The book was still labeled "Proposed" that day.
+
+Where it came up at the City Commission (see those meeting folders):
+- November 9, 2026 Committee of the Whole, F1: review of the proposed FY2027 budget (presentation and discussion, no action).
+- November 9, 2026 Business Meeting, G9: resolution setting the public hearing for November 16, 2026 (approved).
+- November 16, 2026 Business Meeting, F1: public hearing on the proposed FY2027 budget (no action).
+- The budget vote is scheduled for December 7, 2026 (not held yet when this was saved).
+
+Why this copy matters: the agenda links for the FY2025 and FY2026 proposed budgets (December 9, 2024 and December 8, 2025 budget work sessions) point to the same OpenGov books the City now lists as the 2025 and 2026 Adopted Budgets. The City appears to update the proposed book in place once the budget is adopted, so this may be the only saved copy of the 2027 proposed version.
+
+What is here:
+- pages/: all 64 pages of the book in table of contents order (01-cover-page.md to 64-summary-of-document-changes.md). Each page has its text, every table typed out in full where it sits on the page, and every picture described or typed in. index.csv lists the pages with their section, link, and number of tables and pictures.
+- tables/: every OpenGov table on its own, one CSV per table (105 tables). Tables are named by page and order, for example 09-3-summary-of-expenditures-by-activity.csv is the third table on page 9.
+- pictures.csv: the 68 pictures (charts, the organization chart, the debt tables, photos), typed in or described by hand from the picture files on December 2, 2026.
+- checks.txt: the check of every table against OpenGov's own export.
+
+How the tables were read:
+- 102 tables are OpenGov "breakdown" tables or charts. When a page opens they show only the top lines; each line can be opened to show the lines under it. The download job opened every line, down to the lowest level OpenGov offers, and saved the full table. The column "shown_when_page_opens" says which lines a reader sees before opening anything. For a chart, the numbers behind the chart are saved as a table.
+- The Total line at the foot of each table comes from OpenGov's spreadsheet export of the same table.
+- 3 tables on page 12 are OpenGov data lists (full-time positions, part-time positions, and the 485-line Position Details 2025-2027). Every row was saved; the row counts match the count OpenGov shows ("Showing 485 rows").
+- Tables written into the page itself (for example the five-year plans on pages 45 to 53) are typed out from the page as they are.
+
+Checks (December 2, 2026):
+- All 102 breakdown tables match OpenGov's own spreadsheet export of the same table, number for number.
+- The debt tables on page 14 (typed in from three pictures) add up row by row and to the Grand Total, except that three subtotals (Water Revenue & Refunding, Water DWSRF and Capital Improvement Bonds) differ by $1 from the sum of their rows, in both years; this looks like rounding of amounts with cents.
+- The legal debt margin table (pages 5 and 14, the same picture) adds up.
+- The headcount charts on the department pages match the position tables on page 12, except as noted below.
+- The CIP list PDF for 2027 (kalamazoo-city/budgets/2027/cip/) was compared line by line with this book's capital program pages: 234 of 235 project lines match exactly (see below).
+
+Possible record issues (only possible; they may have a plain explanation):
+- Possible record issue: project wat0500461 "35TH/MICH AVE: GALESBURG LOOP" is $3,824,544 for 2027 in this book (page 53) and $3,824,545 in the 2027 CIP list PDF (page 5), and the "TOTAL WATER INFRASTRUCTURE" line differs by the same $1 (22,324,544 here, 22,324,545 in the PDF). This is only possible: it looks like rounding. Who made it: City of Kalamazoo staff (the book and the CIP list are City documents; no preparer is named). Who approved it: not yet approved (proposed budget).
+- Possible record issue: the Community Planning & Economic Development headcount chart (page 36) shows full-time positions only (50, 49, 49), while the part-time table on page 12 lists 1, 2 and 2 part-time positions for that department. This is only possible: page 36 covers the department's General Fund part, and the part-time positions may be paid from other funds. Who made it: City of Kalamazoo staff (no preparer is named). Who approved it: not yet approved (proposed budget).
+
+Not covered: the line-item detail OpenGov holds beyond what these tables open to. Every table was opened to its lowest level; no extra views were built.

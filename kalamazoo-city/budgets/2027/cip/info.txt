@@ -1,0 +1,17 @@
+City of Kalamazoo Capital Improvement Program List 2027 (covers 2027 to 2032)
+
+Kind: Capital Improvement Program (CIP) list, a 7-page PDF with a text layer.
+Original: https://www.kalamazoocity.org/files/assets/public/v/1/financial-documents/cip/2027-capital-improvement-program.pdf
+Linked from: the City's Budgets and Financial Reports page ("Capital Improvement Program List 2027").
+PDF dates: created October 8, 2026, changed October 9, 2026 (from the file's own information).
+Saved: December 2, 2026. The PDF itself is not kept here (the City hosts the original).
+
+What is here:
+- cip.txt: the full text of all 7 pages, with the layout kept so the columns line up. Pages: 1 General Capital Improvement Fund; 2 Local Streets Fund; 3 and 4 Major Streets Fund; 5 and 6 Water Fund; 7 Wastewater Fund.
+- checks.txt: every project line compared with the capital program pages of the 2027 Proposed Budget book (kalamazoo-city/budgets/2027/proposed/pages/49 to 53).
+
+Checks (December 2, 2026): 234 of the 235 project lines match a line in the budget book exactly (code, name and all six years). The one that differs is in the Possible record issues below.
+
+Possible record issues:
+- Possible record issue: project wat0500461 "35TH/MICH AVE: GALESBURG LOOP" is $3,824,545 for 2027 here (page 5) and $3,824,544 in the 2027 Proposed Budget book (page 53); "TOTAL WATER INFRASTRUCTURE" differs by the same $1. On page 5 the five Water section totals for 2027 add to $52,028,896, while "TOTAL WATER CAPITAL IMPROVEMENT PROJECTS" is printed as $52,028,895. This is only possible: it looks like rounding. Who made it: City of Kalamazoo staff (no preparer is named). Who approved it: not yet approved (part of the proposed budget).
+- The original spells "CAPTIAL OUTLAY" on page 5; it is kept as printed.

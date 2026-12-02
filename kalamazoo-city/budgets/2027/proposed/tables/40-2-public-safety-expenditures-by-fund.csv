@@ -1,0 +1,10 @@
+page,page_title,table,table_title,row,level,path,line,shown_when_page_opens,2025 Actuals,2026 Adopted Budget,2026 Amended Budget,2027 Proposed Budget
+40,Public Safety - General Fund,40.2,Public Safety - Expenditures by Fund,1,0,GENERAL FUND,GENERAL FUND,yes,"$ 40,007,889","$ 41,130,423","$ 41,165,705","$ 43,025,784"
+40,Public Safety - General Fund,40.2,Public Safety - Expenditures by Fund,2,1,GENERAL FUND > (101) GENERAL FUND,(101) GENERAL FUND,yes,"40,007,889","41,130,423","41,165,705","43,025,784"
+40,Public Safety - General Fund,40.2,Public Safety - Expenditures by Fund,3,0,GRANTS AND DONATIONS,GRANTS AND DONATIONS,yes,"895,250",0,"4,647,558",0
+40,Public Safety - General Fund,40.2,Public Safety - Expenditures by Fund,4,1,GRANTS AND DONATIONS > (232) GRANT FUND,(232) GRANT FUND,no,"870,527",0,"4,269,587",0
+40,Public Safety - General Fund,40.2,Public Safety - Expenditures by Fund,5,1,GRANTS AND DONATIONS > (233) DONATIONS FUND,(233) DONATIONS FUND,no,"24,723",0,"377,971",0
+40,Public Safety - General Fund,40.2,Public Safety - Expenditures by Fund,6,0,OTHER SPECIAL REVENUE,OTHER SPECIAL REVENUE,yes,"428,718","201,633","201,633","581,288"
+40,Public Safety - General Fund,40.2,Public Safety - Expenditures by Fund,7,1,OTHER SPECIAL REVENUE > (265) DRUG LAW ENFORCEMENT FUND,(265) DRUG LAW ENFORCEMENT FUND,no,"428,718","201,633","201,633","281,288"
+40,Public Safety - General Fund,40.2,Public Safety - Expenditures by Fund,8,1,OTHER SPECIAL REVENUE > (284) OPIOID SETTLEMENT FUND,(284) OPIOID SETTLEMENT FUND,no,0,0,0,"300,000"
+40,Public Safety - General Fund,40.2,Public Safety - Expenditures by Fund,9,,Total,Total,yes (Total line at the foot of the table),"$ 41,331,858","$ 41,332,056","$ 46,014,896","$ 43,607,072"

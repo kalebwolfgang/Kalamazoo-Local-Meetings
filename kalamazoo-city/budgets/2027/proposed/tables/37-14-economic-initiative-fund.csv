@@ -1,0 +1,6 @@
+page,page_title,table,table_title,row,level,path,line,shown_when_page_opens,2025 Actuals,2026 Adopted Budget,2026 Amended Budget,2027 Proposed Budget
+37,Community Planning & Economic Development - Special Revenue,37.14,Economic Initiative Fund,1,0,Revenues,Revenues,yes,"$ 69,921","$ 62,922","$ 62,922","$ 102,922"
+37,Community Planning & Economic Development - Special Revenue,37.14,Economic Initiative Fund,2,1,Revenues > INTEREST AND RENTALS,INTEREST AND RENTALS,no,"69,921","62,922","62,922","62,922"
+37,Community Planning & Economic Development - Special Revenue,37.14,Economic Initiative Fund,3,2,Revenues > INTEREST AND RENTALS > INTEREST AND INVESTMENT EARNINGS,INTEREST AND INVESTMENT EARNINGS,no,"69,921","62,922","62,922","62,922"
+37,Community Planning & Economic Development - Special Revenue,37.14,Economic Initiative Fund,4,1,Revenues > OTHER REVENUE,OTHER REVENUE,no,0,0,0,"40,000"
+37,Community Planning & Economic Development - Special Revenue,37.14,Economic Initiative Fund,5,,Revenues Less Expenses,Revenues Less Expenses,yes (Total line at the foot of the table),"$ 69,921","$ 62,922","$ 62,922","$ 102,922"

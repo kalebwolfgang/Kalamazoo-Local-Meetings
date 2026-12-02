@@ -1,0 +1,17 @@
+page,page_title,table,table_title,row,level,path,line,shown_when_page_opens,2025 Actuals,2026 Adopted Budget,2026 Amended Budget,2027 Proposed Budget
+42,Public Services - General Fund,42.2,Public Services - Expenditures by Fund,1,0,PROPRIETARY,PROPRIETARY,no,"$ 59,249,951","$ 69,011,622","$ 72,156,127","$ 76,512,048"
+42,Public Services - General Fund,42.2,Public Services - Expenditures by Fund,2,1,PROPRIETARY > ENTERPRISE FUNDS,ENTERPRISE FUNDS,no,"59,249,951","69,011,622","72,156,127","76,512,048"
+42,Public Services - General Fund,42.2,Public Services - Expenditures by Fund,3,0,GOVERNMENTAL,GOVERNMENTAL,no,"20,691,514","21,567,746","35,339,619","23,246,729"
+42,Public Services - General Fund,42.2,Public Services - Expenditures by Fund,4,1,GOVERNMENTAL > SPECIAL REVENUE FUNDS,SPECIAL REVENUE FUNDS,no,"13,550,746","13,393,848","26,635,946","14,537,282"
+42,Public Services - General Fund,42.2,Public Services - Expenditures by Fund,5,2,GOVERNMENTAL > SPECIAL REVENUE FUNDS > MAJOR STREETS,MAJOR STREETS,no,"4,827,157","5,194,442","5,234,985","5,641,240"
+42,Public Services - General Fund,42.2,Public Services - Expenditures by Fund,6,3,GOVERNMENTAL > SPECIAL REVENUE FUNDS > MAJOR STREETS > (202) MAJOR STREET FUND,(202) MAJOR STREET FUND,no,"4,827,157","5,194,442","5,234,985","5,641,240"
+42,Public Services - General Fund,42.2,Public Services - Expenditures by Fund,7,2,GOVERNMENTAL > SPECIAL REVENUE FUNDS > SOLID WASTE,SOLID WASTE,no,"4,340,263","4,662,376","4,736,566","5,050,614"
+42,Public Services - General Fund,42.2,Public Services - Expenditures by Fund,8,3,GOVERNMENTAL > SPECIAL REVENUE FUNDS > SOLID WASTE > (226) RUBBISH COLLECTION FUND,(226) RUBBISH COLLECTION FUND,no,"4,340,263","4,662,376","4,736,566","5,050,614"
+42,Public Services - General Fund,42.2,Public Services - Expenditures by Fund,9,2,GOVERNMENTAL > SPECIAL REVENUE FUNDS > GRANTS AND DONATIONS,GRANTS AND DONATIONS,no,"1,127,163",0,"13,124,557",0
+42,Public Services - General Fund,42.2,Public Services - Expenditures by Fund,10,3,GOVERNMENTAL > SPECIAL REVENUE FUNDS > GRANTS AND DONATIONS > (232) GRANT FUND,(232) GRANT FUND,no,"1,127,163",0,"13,114,894",0
+42,Public Services - General Fund,42.2,Public Services - Expenditures by Fund,11,3,GOVERNMENTAL > SPECIAL REVENUE FUNDS > GRANTS AND DONATIONS > (233) DONATIONS FUND,(233) DONATIONS FUND,no,0,0,"9,663",0
+42,Public Services - General Fund,42.2,Public Services - Expenditures by Fund,12,2,GOVERNMENTAL > SPECIAL REVENUE FUNDS > LOCAL STREETS,LOCAL STREETS,no,"2,718,695","2,866,398","2,869,206","3,033,912"
+42,Public Services - General Fund,42.2,Public Services - Expenditures by Fund,13,3,GOVERNMENTAL > SPECIAL REVENUE FUNDS > LOCAL STREETS > (203) LOCAL STREET FUND,(203) LOCAL STREET FUND,no,"2,718,695","2,866,398","2,869,206","3,033,912"
+42,Public Services - General Fund,42.2,Public Services - Expenditures by Fund,14,2,GOVERNMENTAL > SPECIAL REVENUE FUNDS > OTHER SPECIAL REVENUE,OTHER SPECIAL REVENUE,no,"537,468","670,632","670,632","811,516"
+42,Public Services - General Fund,42.2,Public Services - Expenditures by Fund,15,1,GOVERNMENTAL > GENERAL FUNDS,GENERAL FUNDS,no,"7,140,768","8,173,898","8,703,673","8,709,447"
+42,Public Services - General Fund,42.2,Public Services - Expenditures by Fund,16,,Total,Total,yes (Total line at the foot of the table),"$ 79,941,465","$ 90,579,368","$ 107,495,746","$ 99,758,777"

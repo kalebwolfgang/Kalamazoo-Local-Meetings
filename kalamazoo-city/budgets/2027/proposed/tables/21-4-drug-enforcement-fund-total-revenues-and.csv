@@ -1,0 +1,18 @@
+page,page_title,table,table_title,row,level,path,line,shown_when_page_opens,2025 Actuals,2026 Adopted Budget,2026 Amended Budget,2027 Proposed Budget
+21,Special Revenue Fund - Other Special Revenue Funds,21.4,Drug Enforcement Fund - Total Revenues and Expenditures,1,0,Revenues,Revenues,yes,"$ 359,312","$ 223,200","$ 223,200","$ 223,200"
+21,Special Revenue Fund - Other Special Revenue Funds,21.4,Drug Enforcement Fund - Total Revenues and Expenditures,2,1,Revenues > FINES AND FORFEITS,FINES AND FORFEITS,yes,"92,497","187,200","187,200","187,200"
+21,Special Revenue Fund - Other Special Revenue Funds,21.4,Drug Enforcement Fund - Total Revenues and Expenditures,3,2,Revenues > FINES AND FORFEITS > FINES AND FORFEITS,FINES AND FORFEITS,no,"92,497","187,200","187,200","187,200"
+21,Special Revenue Fund - Other Special Revenue Funds,21.4,Drug Enforcement Fund - Total Revenues and Expenditures,4,1,Revenues > FEDERAL GRANTS,FEDERAL GRANTS,yes,"197,302","36,000","36,000","36,000"
+21,Special Revenue Fund - Other Special Revenue Funds,21.4,Drug Enforcement Fund - Total Revenues and Expenditures,5,2,Revenues > FEDERAL GRANTS > FEDERAL GRANTS AND REVENUES,FEDERAL GRANTS AND REVENUES,no,"197,302","36,000","36,000","36,000"
+21,Special Revenue Fund - Other Special Revenue Funds,21.4,Drug Enforcement Fund - Total Revenues and Expenditures,6,1,Revenues > CHARGES FOR SERVICES,CHARGES FOR SERVICES,yes,"45,010",0,0,0
+21,Special Revenue Fund - Other Special Revenue Funds,21.4,Drug Enforcement Fund - Total Revenues and Expenditures,7,2,Revenues > CHARGES FOR SERVICES > SALES,SALES,no,"45,010",0,0,0
+21,Special Revenue Fund - Other Special Revenue Funds,21.4,Drug Enforcement Fund - Total Revenues and Expenditures,8,1,Revenues > INTEREST AND RENTALS,INTEREST AND RENTALS,yes,"24,503",0,0,0
+21,Special Revenue Fund - Other Special Revenue Funds,21.4,Drug Enforcement Fund - Total Revenues and Expenditures,9,0,Expenses,Expenses,yes,"428,718","201,633","201,633","281,288"
+21,Special Revenue Fund - Other Special Revenue Funds,21.4,Drug Enforcement Fund - Total Revenues and Expenditures,10,1,Expenses > CAPITAL OUTLAY,CAPITAL OUTLAY,yes,"381,320","145,000","145,000","225,000"
+21,Special Revenue Fund - Other Special Revenue Funds,21.4,Drug Enforcement Fund - Total Revenues and Expenditures,11,2,Expenses > CAPITAL OUTLAY > CAPITAL OUTLAY,CAPITAL OUTLAY,no,"381,320","145,000","145,000","225,000"
+21,Special Revenue Fund - Other Special Revenue Funds,21.4,Drug Enforcement Fund - Total Revenues and Expenditures,12,1,Expenses > PERSONNEL SERVICES,PERSONNEL SERVICES,yes,"29,386","41,557","41,557","41,557"
+21,Special Revenue Fund - Other Special Revenue Funds,21.4,Drug Enforcement Fund - Total Revenues and Expenditures,13,2,Expenses > PERSONNEL SERVICES > SALARIES & WAGES,SALARIES & WAGES,no,"25,703","36,000","36,000","36,000"
+21,Special Revenue Fund - Other Special Revenue Funds,21.4,Drug Enforcement Fund - Total Revenues and Expenditures,14,3,Expenses > PERSONNEL SERVICES > SALARIES & WAGES > OVERTIME,OVERTIME,no,"25,703","36,000","36,000","36,000"
+21,Special Revenue Fund - Other Special Revenue Funds,21.4,Drug Enforcement Fund - Total Revenues and Expenditures,15,2,Expenses > PERSONNEL SERVICES > FRINGE BENEFITS,FRINGE BENEFITS,no,"3,683","5,557","5,557","5,557"
+21,Special Revenue Fund - Other Special Revenue Funds,21.4,Drug Enforcement Fund - Total Revenues and Expenditures,16,1,Expenses > OTHER SERVICES AND CHARGES,OTHER SERVICES AND CHARGES,yes,"18,012","15,076","15,076","14,731"
+21,Special Revenue Fund - Other Special Revenue Funds,21.4,Drug Enforcement Fund - Total Revenues and Expenditures,17,,Revenues Less Expenses,Revenues Less Expenses,yes (Total line at the foot of the table),"$ -69,406","$ 21,567","$ 21,567","$ -58,088"

@@ -1,0 +1,18 @@
+page,page_title,table,table_title,row,level,path,line,shown_when_page_opens,2025 Actuals,2026 Adopted Budget,2026 Amended Budget,2027 Proposed Budget
+21,Special Revenue Fund - Other Special Revenue Funds,21.6,Historical Commission Fund,1,0,Revenues,Revenues,yes,"$ 1,230","$ 26,345","$ 26,345","$ 15,011"
+21,Special Revenue Fund - Other Special Revenue Funds,21.6,Historical Commission Fund,2,1,Revenues > OTHER REVENUE,OTHER REVENUE,yes,"1,230","26,345","26,345","15,011"
+21,Special Revenue Fund - Other Special Revenue Funds,21.6,Historical Commission Fund,3,0,Expenses,Expenses,yes,"2,142","26,345","26,345","15,011"
+21,Special Revenue Fund - Other Special Revenue Funds,21.6,Historical Commission Fund,4,1,Expenses > OTHER SERVICES AND CHARGES,OTHER SERVICES AND CHARGES,yes,"2,142","23,045","23,045","11,711"
+21,Special Revenue Fund - Other Special Revenue Funds,21.6,Historical Commission Fund,5,2,Expenses > OTHER SERVICES AND CHARGES > MISCELLANEOUS,MISCELLANEOUS,no,0,"10,000","10,000",0
+21,Special Revenue Fund - Other Special Revenue Funds,21.6,Historical Commission Fund,6,3,Expenses > OTHER SERVICES AND CHARGES > MISCELLANEOUS > GRANTS,GRANTS,no,0,"10,000","10,000",0
+21,Special Revenue Fund - Other Special Revenue Funds,21.6,Historical Commission Fund,7,2,Expenses > OTHER SERVICES AND CHARGES > COMMUNITY PROMOTION,COMMUNITY PROMOTION,no,0,"10,000","10,000",0
+21,Special Revenue Fund - Other Special Revenue Funds,21.6,Historical Commission Fund,8,3,Expenses > OTHER SERVICES AND CHARGES > COMMUNITY PROMOTION > SPONSORSHIPS,SPONSORSHIPS,no,0,"10,000","10,000",0
+21,Special Revenue Fund - Other Special Revenue Funds,21.6,Historical Commission Fund,9,2,Expenses > OTHER SERVICES AND CHARGES > SERVICES,SERVICES,no,757,500,500,"7,500"
+21,Special Revenue Fund - Other Special Revenue Funds,21.6,Historical Commission Fund,10,3,Expenses > OTHER SERVICES AND CHARGES > SERVICES > PROFESSIONAL AND CONTRACTUAL SERVICES,PROFESSIONAL AND CONTRACTUAL SERVICES,no,757,500,500,"7,500"
+21,Special Revenue Fund - Other Special Revenue Funds,21.6,Historical Commission Fund,11,2,Expenses > OTHER SERVICES AND CHARGES > OTHER OPERATIONAL CHARGES,OTHER OPERATIONAL CHARGES,no,"1,385","2,545","2,545","2,545"
+21,Special Revenue Fund - Other Special Revenue Funds,21.6,Historical Commission Fund,12,3,Expenses > OTHER SERVICES AND CHARGES > OTHER OPERATIONAL CHARGES > PROFESSIONAL DEVELOPMENT,PROFESSIONAL DEVELOPMENT,no,"1,385","2,200","2,200","2,200"
+21,Special Revenue Fund - Other Special Revenue Funds,21.6,Historical Commission Fund,13,4,Expenses > OTHER SERVICES AND CHARGES > OTHER OPERATIONAL CHARGES > PROFESSIONAL DEVELOPMENT > (811.000) PROFESSIONAL DEVELOPMENT,(811.000) PROFESSIONAL DEVELOPMENT,no,"1,385","2,200","2,200","2,200"
+21,Special Revenue Fund - Other Special Revenue Funds,21.6,Historical Commission Fund,14,3,Expenses > OTHER SERVICES AND CHARGES > OTHER OPERATIONAL CHARGES > OTHER OPERATIONAL,OTHER OPERATIONAL,no,0,345,345,345
+21,Special Revenue Fund - Other Special Revenue Funds,21.6,Historical Commission Fund,15,2,Expenses > OTHER SERVICES AND CHARGES > OTHER SERVICES AND FEES,OTHER SERVICES AND FEES,no,0,0,0,"1,666"
+21,Special Revenue Fund - Other Special Revenue Funds,21.6,Historical Commission Fund,16,1,Expenses > SUPPLIES,SUPPLIES,yes,0,"3,300","3,300","3,300"
+21,Special Revenue Fund - Other Special Revenue Funds,21.6,Historical Commission Fund,17,,Revenues Less Expenses,Revenues Less Expenses,yes (Total line at the foot of the table),$ -912,$ 0,$ 0,$ 0

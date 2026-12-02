@@ -1,0 +1,23 @@
+page,page_title,table,table_title,row,level,path,line,shown_when_page_opens,2025 Actuals,2026 Adopted Budget,2026 Amended Budget,2027 Proposed Budget
+17,Special Revenue Fund - Local and Major Streets,17.4,Local Streets - Capital Improvement Summary,1,0,Revenues,Revenues,yes,"$ 30,000","$ 1,610,150","$ 3,616,920","$ 2,319,166"
+17,Special Revenue Fund - Local and Major Streets,17.4,Local Streets - Capital Improvement Summary,2,1,Revenues > OTHER FINANCING SOURCES,OTHER FINANCING SOURCES,yes,"30,000","1,610,150","1,610,150","2,319,166"
+17,Special Revenue Fund - Local and Major Streets,17.4,Local Streets - Capital Improvement Summary,3,2,Revenues > OTHER FINANCING SOURCES > DEBT FINANCING,DEBT FINANCING,yes,0,"1,527,500","1,527,500","2,319,166"
+17,Special Revenue Fund - Local and Major Streets,17.4,Local Streets - Capital Improvement Summary,4,3,Revenues > OTHER FINANCING SOURCES > DEBT FINANCING > PROCEEDS FROM SALE OF BONDS/NOTES,PROCEEDS FROM SALE OF BONDS/NOTES,no,0,"1,527,500","1,527,500","2,319,166"
+17,Special Revenue Fund - Local and Major Streets,17.4,Local Streets - Capital Improvement Summary,5,2,Revenues > OTHER FINANCING SOURCES > INTERFUND TRANSFERS IN,INTERFUND TRANSFERS IN,yes,"30,000","82,650","82,650",0
+17,Special Revenue Fund - Local and Major Streets,17.4,Local Streets - Capital Improvement Summary,6,1,Revenues > OTHER REVENUE,OTHER REVENUE,yes,0,0,"2,006,770",0
+17,Special Revenue Fund - Local and Major Streets,17.4,Local Streets - Capital Improvement Summary,7,0,Expenses,Expenses,yes,"250,151","1,610,150","3,616,920","2,319,166"
+17,Special Revenue Fund - Local and Major Streets,17.4,Local Streets - Capital Improvement Summary,8,1,Expenses > CAPITAL OUTLAY,CAPITAL OUTLAY,yes,"207,691","1,610,150","3,616,920","2,319,166"
+17,Special Revenue Fund - Local and Major Streets,17.4,Local Streets - Capital Improvement Summary,9,2,Expenses > CAPITAL OUTLAY > CAPITAL OUTLAY,CAPITAL OUTLAY,no,"207,691","1,610,150","3,616,920","2,319,166"
+17,Special Revenue Fund - Local and Major Streets,17.4,Local Streets - Capital Improvement Summary,10,1,Expenses > SUPPLIES,SUPPLIES,yes,"20,128",0,0,0
+17,Special Revenue Fund - Local and Major Streets,17.4,Local Streets - Capital Improvement Summary,11,2,Expenses > SUPPLIES > OPERATING SUPPLIES,OPERATING SUPPLIES,no,"20,128",0,0,0
+17,Special Revenue Fund - Local and Major Streets,17.4,Local Streets - Capital Improvement Summary,12,1,Expenses > PERSONNEL SERVICES,PERSONNEL SERVICES,yes,"16,578",0,0,0
+17,Special Revenue Fund - Local and Major Streets,17.4,Local Streets - Capital Improvement Summary,13,2,Expenses > PERSONNEL SERVICES > SALARIES & WAGES,SALARIES & WAGES,no,"11,664",0,0,0
+17,Special Revenue Fund - Local and Major Streets,17.4,Local Streets - Capital Improvement Summary,14,3,Expenses > PERSONNEL SERVICES > SALARIES & WAGES > BASE PAY,BASE PAY,no,"11,595",0,0,0
+17,Special Revenue Fund - Local and Major Streets,17.4,Local Streets - Capital Improvement Summary,15,4,Expenses > PERSONNEL SERVICES > SALARIES & WAGES > BASE PAY > (702.001) BASE PAY - FULL TIME,(702.001) BASE PAY - FULL TIME,no,"11,483",0,0,0
+17,Special Revenue Fund - Local and Major Streets,17.4,Local Streets - Capital Improvement Summary,16,4,Expenses > PERSONNEL SERVICES > SALARIES & WAGES > BASE PAY > (702.014) TEMPORARY PAY - REGULAR,(702.014) TEMPORARY PAY - REGULAR,no,112,0,0,0
+17,Special Revenue Fund - Local and Major Streets,17.4,Local Streets - Capital Improvement Summary,17,3,Expenses > PERSONNEL SERVICES > SALARIES & WAGES > OTHER PAY,OTHER PAY,no,54,0,0,0
+17,Special Revenue Fund - Local and Major Streets,17.4,Local Streets - Capital Improvement Summary,18,4,Expenses > PERSONNEL SERVICES > SALARIES & WAGES > OTHER PAY > (709.001) PREMIUM PAY,(709.001) PREMIUM PAY,no,54,0,0,0
+17,Special Revenue Fund - Local and Major Streets,17.4,Local Streets - Capital Improvement Summary,19,3,Expenses > PERSONNEL SERVICES > SALARIES & WAGES > OVERTIME,OVERTIME,no,16,0,0,0
+17,Special Revenue Fund - Local and Major Streets,17.4,Local Streets - Capital Improvement Summary,20,2,Expenses > PERSONNEL SERVICES > FRINGE BENEFITS,FRINGE BENEFITS,no,"4,913",0,0,0
+17,Special Revenue Fund - Local and Major Streets,17.4,Local Streets - Capital Improvement Summary,21,1,Expenses > OTHER SERVICES AND CHARGES,OTHER SERVICES AND CHARGES,yes,"5,754",0,0,0
+17,Special Revenue Fund - Local and Major Streets,17.4,Local Streets - Capital Improvement Summary,22,,Revenues Less Expenses,Revenues Less Expenses,yes (Total line at the foot of the table),"$ -220,151",$ 0,$ 0,$ 0

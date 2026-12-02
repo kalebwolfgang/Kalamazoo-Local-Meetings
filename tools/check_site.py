@@ -18,7 +18,7 @@ rd = lambda p: list(csv.DictReader(open(p, encoding="utf-8")))
 ml = rd("meeting-list.csv"); mlf = {r["folder"]: r for r in ml}
 audit = rd("audit.csv")
 topics = {r["topic"] for r in rd("topics.csv")}
-folders = sorted(glob.glob("kalamazoo-city/*/*/*/"))
+folders = sorted(f for f in glob.glob("kalamazoo-city/*/*/*/") if not f.startswith("kalamazoo-city/budgets/"))  # budgets are not meetings
 names = {os.path.basename(f.rstrip("/")) for f in folders}
 for r in ml:
     if r["folder"] not in names and "Cancelled" not in r["notes"]:

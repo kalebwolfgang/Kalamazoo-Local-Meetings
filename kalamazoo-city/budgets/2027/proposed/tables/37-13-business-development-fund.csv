@@ -1,0 +1,6 @@
+page,page_title,table,table_title,row,level,path,line,shown_when_page_opens,2025 Actuals,2026 Adopted Budget,2026 Amended Budget,2027 Proposed Budget
+37,Community Planning & Economic Development - Special Revenue,37.13,Business Development Fund,1,0,Revenues,Revenues,yes,"$ 7,932",$ 0,$ 0,$ 0
+37,Community Planning & Economic Development - Special Revenue,37.13,Business Development Fund,2,1,Revenues > INTEREST AND RENTALS,INTEREST AND RENTALS,yes,"7,932",0,0,0
+37,Community Planning & Economic Development - Special Revenue,37.13,Business Development Fund,3,0,Expenses,Expenses,yes,"34,176",0,0,0
+37,Community Planning & Economic Development - Special Revenue,37.13,Business Development Fund,4,1,Expenses > OTHER SERVICES AND CHARGES,OTHER SERVICES AND CHARGES,no,"34,176",0,0,0
+37,Community Planning & Economic Development - Special Revenue,37.13,Business Development Fund,5,,Revenues Less Expenses,Revenues Less Expenses,yes (Total line at the foot of the table),"$ -26,244",$ 0,$ 0,$ 0

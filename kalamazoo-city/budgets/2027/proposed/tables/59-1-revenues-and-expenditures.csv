@@ -1,0 +1,43 @@
+page,page_title,table,table_title,row,level,path,line,shown_when_page_opens,2025 Actuals,2026 Adopted Budget,2026 Amended Budget,2027 Proposed Budget
+59,Economic Development Corporation (EDC),59.1,Revenues and Expenditures,1,0,Revenues,Revenues,yes,"$ 397,508","$ 329,586","$ 408,809","$ 302,130"
+59,Economic Development Corporation (EDC),59.1,Revenues and Expenditures,2,1,Revenues > CONTRIBUTION FROM LOCAL UNITS,CONTRIBUTION FROM LOCAL UNITS,yes,"305,379","326,586","326,586","298,130"
+59,Economic Development Corporation (EDC),59.1,Revenues and Expenditures,3,2,Revenues > CONTRIBUTION FROM LOCAL UNITS > CONTRIBUTION FROM LOCAL UNITS,CONTRIBUTION FROM LOCAL UNITS,no,"305,379","326,586","326,586","298,130"
+59,Economic Development Corporation (EDC),59.1,Revenues and Expenditures,4,1,Revenues > STATE GRANTS,STATE GRANTS,yes,"7,695",0,"79,223",0
+59,Economic Development Corporation (EDC),59.1,Revenues and Expenditures,5,2,Revenues > STATE GRANTS > STATE GRANTS AND REVENUES,STATE GRANTS AND REVENUES,no,"7,695",0,"79,223",0
+59,Economic Development Corporation (EDC),59.1,Revenues and Expenditures,6,1,Revenues > CHARGES FOR SERVICES,CHARGES FOR SERVICES,yes,"58,500","3,000","3,000","4,000"
+59,Economic Development Corporation (EDC),59.1,Revenues and Expenditures,7,2,Revenues > CHARGES FOR SERVICES > SERVICES AND FEES,SERVICES AND FEES,no,"58,500","3,000","3,000","4,000"
+59,Economic Development Corporation (EDC),59.1,Revenues and Expenditures,8,1,Revenues > INTEREST AND RENTALS,INTEREST AND RENTALS,yes,"25,934",0,0,0
+59,Economic Development Corporation (EDC),59.1,Revenues and Expenditures,9,0,Expenses,Expenses,yes,"395,971","429,589","508,812","377,451"
+59,Economic Development Corporation (EDC),59.1,Revenues and Expenditures,10,1,Expenses > OTHER SERVICES AND CHARGES,OTHER SERVICES AND CHARGES,yes,"363,327","400,155","479,266","345,500"
+59,Economic Development Corporation (EDC),59.1,Revenues and Expenditures,11,2,Expenses > OTHER SERVICES AND CHARGES > SERVICES,SERVICES,no,"336,070","353,000","432,111","316,000"
+59,Economic Development Corporation (EDC),59.1,Revenues and Expenditures,12,3,Expenses > OTHER SERVICES AND CHARGES > SERVICES > PROFESSIONAL AND CONTRACTUAL SERVICES,PROFESSIONAL AND CONTRACTUAL SERVICES,no,"314,251","323,000","402,111","304,000"
+59,Economic Development Corporation (EDC),59.1,Revenues and Expenditures,13,4,Expenses > OTHER SERVICES AND CHARGES > SERVICES > PROFESSIONAL AND CONTRACTUAL SERVICES > (801.000) PROFESSIONAL AND CONTRACTUAL SERVICES,(801.000) PROFESSIONAL AND CONTRACTUAL SERVICES,no,"314,251","323,000","402,111","304,000"
+59,Economic Development Corporation (EDC),59.1,Revenues and Expenditures,14,3,Expenses > OTHER SERVICES AND CHARGES > SERVICES > LEGAL SERVICES AND FEES,LEGAL SERVICES AND FEES,no,"21,818","30,000","30,000","12,000"
+59,Economic Development Corporation (EDC),59.1,Revenues and Expenditures,15,2,Expenses > OTHER SERVICES AND CHARGES > COMMUNITY PROMOTION,COMMUNITY PROMOTION,no,"10,000","25,000","25,000","15,000"
+59,Economic Development Corporation (EDC),59.1,Revenues and Expenditures,16,3,Expenses > OTHER SERVICES AND CHARGES > COMMUNITY PROMOTION > PROMOTION AND ADVERTISTING,PROMOTION AND ADVERTISTING,no,"10,000","25,000","25,000","15,000"
+59,Economic Development Corporation (EDC),59.1,Revenues and Expenditures,17,2,Expenses > OTHER SERVICES AND CHARGES > OTHER SERVICES AND FEES,OTHER SERVICES AND FEES,no,"7,248","9,155","9,155","9,000"
+59,Economic Development Corporation (EDC),59.1,Revenues and Expenditures,18,3,Expenses > OTHER SERVICES AND CHARGES > OTHER SERVICES AND FEES > INTERNAL SERVICES AND FEES,INTERNAL SERVICES AND FEES,no,"7,248","9,155","9,155","9,000"
+59,Economic Development Corporation (EDC),59.1,Revenues and Expenditures,19,2,Expenses > OTHER SERVICES AND CHARGES > OTHER OPERATIONAL CHARGES,OTHER OPERATIONAL CHARGES,no,0,"10,000","10,000","2,500"
+59,Economic Development Corporation (EDC),59.1,Revenues and Expenditures,20,3,Expenses > OTHER SERVICES AND CHARGES > OTHER OPERATIONAL CHARGES > PROFESSIONAL DEVELOPMENT,PROFESSIONAL DEVELOPMENT,no,0,"7,000","7,000","1,000"
+59,Economic Development Corporation (EDC),59.1,Revenues and Expenditures,21,4,Expenses > OTHER SERVICES AND CHARGES > OTHER OPERATIONAL CHARGES > PROFESSIONAL DEVELOPMENT > (811.000) PROFESSIONAL DEVELOPMENT,(811.000) PROFESSIONAL DEVELOPMENT,no,0,"7,000","7,000","1,000"
+59,Economic Development Corporation (EDC),59.1,Revenues and Expenditures,22,3,Expenses > OTHER SERVICES AND CHARGES > OTHER OPERATIONAL CHARGES > OTHER OPERATIONAL,OTHER OPERATIONAL,no,0,"3,000","3,000","1,500"
+59,Economic Development Corporation (EDC),59.1,Revenues and Expenditures,23,2,Expenses > OTHER SERVICES AND CHARGES > RENTALS,RENTALS,no,"2,815","3,000","3,000","3,000"
+59,Economic Development Corporation (EDC),59.1,Revenues and Expenditures,24,3,Expenses > OTHER SERVICES AND CHARGES > RENTALS > RENTAL/LEASE EQUIPMENT,RENTAL/LEASE EQUIPMENT,no,"2,815","3,000","3,000","3,000"
+59,Economic Development Corporation (EDC),59.1,Revenues and Expenditures,25,2,Expenses > OTHER SERVICES AND CHARGES > MISCELLANEOUS,MISCELLANEOUS,no,"7,194",0,0,0
+59,Economic Development Corporation (EDC),59.1,Revenues and Expenditures,26,1,Expenses > PERSONNEL SERVICES,PERSONNEL SERVICES,yes,"32,644","29,134","29,247","31,751"
+59,Economic Development Corporation (EDC),59.1,Revenues and Expenditures,27,2,Expenses > PERSONNEL SERVICES > SALARIES & WAGES,SALARIES & WAGES,no,"24,929","22,120","22,120","24,161"
+59,Economic Development Corporation (EDC),59.1,Revenues and Expenditures,28,3,Expenses > PERSONNEL SERVICES > SALARIES & WAGES > BASE PAY,BASE PAY,no,"24,929","22,120","22,120","24,161"
+59,Economic Development Corporation (EDC),59.1,Revenues and Expenditures,29,2,Expenses > PERSONNEL SERVICES > FRINGE BENEFITS,FRINGE BENEFITS,no,"7,828","7,014","7,014","7,590"
+59,Economic Development Corporation (EDC),59.1,Revenues and Expenditures,30,3,Expenses > PERSONNEL SERVICES > FRINGE BENEFITS > EMPLOYEE BENEFITS,EMPLOYEE BENEFITS,no,"5,860","5,321","5,321","5,741"
+59,Economic Development Corporation (EDC),59.1,Revenues and Expenditures,31,4,Expenses > PERSONNEL SERVICES > FRINGE BENEFITS > EMPLOYEE BENEFITS > (711.001) HEALTH BENEFIT ALLOCATION,(711.001) HEALTH BENEFIT ALLOCATION,no,"3,254","3,180","3,180","3,180"
+59,Economic Development Corporation (EDC),59.1,Revenues and Expenditures,32,4,Expenses > PERSONNEL SERVICES > FRINGE BENEFITS > EMPLOYEE BENEFITS > (711.051) DEFINED RETIREE HEALTH CONTRIBUTION,(711.051) DEFINED RETIREE HEALTH CONTRIBUTION,no,698,650,650,650
+59,Economic Development Corporation (EDC),59.1,Revenues and Expenditures,33,4,Expenses > PERSONNEL SERVICES > FRINGE BENEFITS > EMPLOYEE BENEFITS > (711.012) OTHER FRINGE BENEFIT ALLOCATION,(711.012) OTHER FRINGE BENEFIT ALLOCATION,no,522,454,454,496
+59,Economic Development Corporation (EDC),59.1,Revenues and Expenditures,34,4,Expenses > PERSONNEL SERVICES > FRINGE BENEFITS > EMPLOYEE BENEFITS > (711.020) WORKERS COMPENSATION ALLOCATION,(711.020) WORKERS COMPENSATION ALLOCATION,no,698,124,124,621
+59,Economic Development Corporation (EDC),59.1,Revenues and Expenditures,35,4,Expenses > PERSONNEL SERVICES > FRINGE BENEFITS > EMPLOYEE BENEFITS > (711.050) DEFERRED COMPENSATION,(711.050) DEFERRED COMPENSATION,no,373,332,332,363
+59,Economic Development Corporation (EDC),59.1,Revenues and Expenditures,36,4,Expenses > PERSONNEL SERVICES > FRINGE BENEFITS > EMPLOYEE BENEFITS > (711.002) HSA CONTRIBUTION,(711.002) HSA CONTRIBUTION,no,135,300,300,150
+59,Economic Development Corporation (EDC),59.1,Revenues and Expenditures,37,4,Expenses > PERSONNEL SERVICES > FRINGE BENEFITS > EMPLOYEE BENEFITS > (711.010) DENTAL INSURANCE ALLOCATION,(711.010) DENTAL INSURANCE ALLOCATION,no,17,224,224,224
+59,Economic Development Corporation (EDC),59.1,Revenues and Expenditures,38,4,Expenses > PERSONNEL SERVICES > FRINGE BENEFITS > EMPLOYEE BENEFITS > (711.011) GROUP LIFE INSURANCE ALLOCATION,(711.011) GROUP LIFE INSURANCE ALLOCATION,no,163,57,57,57
+59,Economic Development Corporation (EDC),59.1,Revenues and Expenditures,39,3,Expenses > PERSONNEL SERVICES > FRINGE BENEFITS > PAYROLL TAXES,PAYROLL TAXES,no,"1,968","1,693","1,693","1,849"
+59,Economic Development Corporation (EDC),59.1,Revenues and Expenditures,40,2,Expenses > PERSONNEL SERVICES > SALARY RESERVES,SALARY RESERVES,no,-113,0,113,0
+59,Economic Development Corporation (EDC),59.1,Revenues and Expenditures,41,1,Expenses > SUPPLIES,SUPPLIES,yes,0,300,300,200
+59,Economic Development Corporation (EDC),59.1,Revenues and Expenditures,42,,Revenues Less Expenses,Revenues Less Expenses,yes (Total line at the foot of the table),"$ 1,536","$ -100,003","$ -100,003","$ -75,321"

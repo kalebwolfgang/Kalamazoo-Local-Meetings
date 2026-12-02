@@ -1,0 +1,399 @@
+# Enterprise Fund - Wastewater Fund
+# Budget: City of Kalamazoo 2027 Proposed Budget
+# Section: 02.00 - Fund Budgets
+# Page 24 of 64 in the book's table of contents
+# Link: https://stories.opengov.com/kalamazoocity/6d8e8ce4-fa63-4e24-8eed-d02554a49a35/published/txZ28Vovf?currentPageId=6ada0005f35174a7d4e78e2c
+# Source: OpenGov budget book page, saved by the raw-inputs download job; every table was opened to the lowest level OpenGov offers.
+
+## Enterprise Fund - Wastewater Fund
+
+Wastewater Fund is used to account for the operations and maintenance of the Wastewater treatment system, capital additions and improvements to the system, and retirement of revenue bonds. Fund expenditures are primarily financed by charges billed to residential, commercial, municipal, and industrial users of the system.
+
+The Budget is separated below into:
+
+- Operating Budget which is the funding and expenditures for administering, treating, and maintaining the City's wastewater system.
+- Capital Improvement Program which is the planned improvements for the plant and infrastructure of the system.
+### Table 24.1: Enterprise Fund - Wastewater Fund
+
+[OpenGov table. Shown on the page as a table. When the page opens it shows 11 lines; with every line opened it has 89. All 89 are below; Level 0 is the top level, then the Total line. Full table: tables/24-1-enterprise-fund-wastewater-fund.csv]
+
+| Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
+|---|---|---|---|---|---|---|
+| 0 | Revenues | yes | $ 48,937,736 | $ 49,303,804 | $ 49,303,804 | $ 55,180,278 |
+| 1 | CHARGES FOR SERVICES | yes | 46,994,633 | 48,876,302 | 48,876,302 | 54,751,646 |
+| 2 | UTILITY SERVICES | no | 46,994,633 | 48,876,302 | 48,876,302 | 54,751,646 |
+| 1 | INTEREST AND RENTALS | yes | 1,600,948 | 50,502 | 50,502 | 51,632 |
+| 2 | INTEREST AND INVESTMENT EARNINGS | no | 1,600,948 | 50,502 | 50,502 | 51,632 |
+| 1 | OTHER FINANCING SOURCES | yes | 324,000 | 372,000 | 372,000 | 372,000 |
+| 2 | INTERFUND TRANSFERS IN | no | 324,000 | 372,000 | 372,000 | 372,000 |
+| 1 | OTHER REVENUE | yes | 18,154 | 5,000 | 5,000 | 5,000 |
+| 0 | Expenses | yes | 43,920,592 | 50,655,492 | 51,953,045 | 54,720,908 |
+| 1 | OTHER SERVICES AND CHARGES | yes | 21,078,383 | 24,872,314 | 24,848,522 | 27,814,120 |
+| 2 | SERVICES | no | 12,764,472 | 15,774,000 | 15,259,216 | 18,212,810 |
+| 3 | PROFESSIONAL AND CONTRACTUAL SERVICES | no | 12,695,184 | 15,674,000 | 15,159,216 | 18,112,810 |
+| 4 | (801.000) PROFESSIONAL AND CONTRACTUAL SERVICES | no | 13,101,206 | 15,247,000 | 14,953,860 | 17,652,810 |
+| 4 | (801.010) PLANNING AND STUDIES | no | 114,655 | 222,000 | 158,356 | 250,000 |
+| 4 | (801.003) CONSULTING FEES | no | 0 | 205,000 | 107,000 | 205,000 |
+| 4 | (801.001) BANK FEES | no | 4,921 | 0 | -60,000 | 5,000 |
+| 4 | (801.005) CONTRACT RETAINAGE | no | -525,598 | 0 | 0 | 0 |
+| 3 | LEGAL SERVICES AND FEES | no | 69,288 | 100,000 | 100,000 | 100,000 |
+| 2 | OTHER SERVICES AND FEES | no | 4,347,574 | 4,703,698 | 4,987,511 | 4,923,278 |
+| 3 | INTERNAL SERVICES AND FEES | no | 4,347,574 | 4,703,698 | 4,987,511 | 4,923,278 |
+| 2 | UTILITIES | no | 2,812,563 | 2,875,400 | 2,875,400 | 2,937,400 |
+| 3 | UTILITIES | no | 2,812,563 | 2,875,400 | 2,875,400 | 2,937,400 |
+| 2 | OTHER OPERATIONAL CHARGES | no | 547,683 | 793,916 | 918,082 | 918,332 |
+| 3 | SOFTWARE AND APPLICATIONS | no | 328,217 | 586,000 | 632,268 | 611,000 |
+| 4 | (815.000) SOFTWARE AND APPLICATIONS | no | 328,217 | 586,000 | 632,268 | 611,000 |
+| 3 | PROFESSIONAL DEVELOPMENT | no | 129,970 | 143,500 | 148,038 | 242,500 |
+| 4 | (811.000) PROFESSIONAL DEVELOPMENT | no | 129,970 | 143,500 | 148,038 | 242,500 |
+| 3 | OTHER OPERATIONAL | no | 89,496 | 64,416 | 137,776 | 64,832 |
+| 2 | REPAIRS | no | 317,851 | 303,000 | 421,013 | 353,500 |
+| 3 | REPAIRS AND MAINTENANCE SERVICES | no | 317,851 | 303,000 | 421,013 | 353,500 |
+| 2 | RENTALS | no | 179,689 | 329,100 | 294,100 | 386,600 |
+| 3 | RENTAL/LEASE EQUIPMENT | no | 178,510 | 323,100 | 288,100 | 380,600 |
+| 4 | (941.000) RENTAL/LEASE EQUIPMENT | no | 114,337 | 172,100 | 137,100 | 267,600 |
+| 4 | (941.001) RENTAL/LEASE VEHICULAR EQUIPMENT | no | 64,173 | 151,000 | 151,000 | 113,000 |
+| 3 | RENTAL/LEASE PROPERTY | no | 1,180 | 6,000 | 6,000 | 6,000 |
+| 2 | COMMUNICATIONS | no | 42,427 | 57,700 | 57,700 | 46,200 |
+| 3 | COMMUNICATION AND NETWORK SERVICES | no | 42,427 | 57,700 | 57,700 | 46,200 |
+| 2 | LOSSES AND ADJUSTMENTS | no | 65,788 | 35,000 | 35,000 | 35,000 |
+| 3 | BAD DEBTS | no | 41,851 | 25,000 | 25,000 | 25,000 |
+| 4 | (965.001) BAD DEBTS EXPENSE | no | 41,851 | 25,000 | 25,000 | 25,000 |
+| 3 | INVENTORY | no | 23,937 | 10,000 | 10,000 | 10,000 |
+| 2 | PRINTING AND PUBLISHING | no | 336 | 500 | 500 | 1,000 |
+| 1 | PERSONNEL SERVICES | yes | 8,240,257 | 8,298,040 | 8,298,040 | 8,630,693 |
+| 2 | SALARIES & WAGES | no | 5,692,779 | 6,152,245 | 6,152,245 | 6,474,391 |
+| 3 | BASE PAY | no | 4,991,164 | 5,487,795 | 5,487,795 | 5,739,431 |
+| 4 | (702.001) BASE PAY - FULL TIME | no | 4,977,164 | 5,437,795 | 5,437,795 | 5,689,431 |
+| 4 | (702.014) TEMPORARY PAY - REGULAR | no | 14,001 | 50,000 | 50,000 | 50,000 |
+| 3 | OTHER PAY | no | 347,225 | 341,450 | 341,450 | 358,460 |
+| 4 | (709.001) PREMIUM PAY | no | 339,778 | 329,250 | 329,250 | 350,650 |
+| 4 | (709.010) BONUS PAY | no | 7,345 | 12,050 | 12,050 | 7,730 |
+| 4 | (709.020) ALLOWANCES | no | 102 | 150 | 150 | 80 |
+| 3 | OVERTIME | no | 354,390 | 323,000 | 323,000 | 376,500 |
+| 2 | FRINGE BENEFITS | no | 2,127,628 | 2,102,395 | 2,102,395 | 2,191,302 |
+| 3 | EMPLOYEE BENEFITS | no | 1,647,843 | 1,686,395 | 1,686,395 | 1,756,053 |
+| 4 | (711.001) HEALTH BENEFIT ALLOCATION | no | 1,003,363 | 1,093,722 | 1,093,722 | 1,115,978 |
+| 4 | (711.020) WORKERS COMPENSATION ALLOCATION | no | 231,804 | 202,970 | 202,970 | 229,071 |
+| 4 | (711.051) DEFINED RETIREE HEALTH CONTRIBUTION | no | 169,143 | 192,660 | 192,660 | 210,730 |
+| 4 | (711.050) DEFERRED COMPENSATION | no | 58,417 | 75,845 | 75,845 | 79,363 |
+| 4 | (711.010) DENTAL INSURANCE ALLOCATION | no | 55,678 | 71,548 | 71,548 | 72,871 |
+| 4 | (711.002) HSA CONTRIBUTION | no | 34,820 | 30,800 | 30,800 | 30,300 |
+| 4 | (711.012) OTHER FRINGE BENEFIT ALLOCATION | no | 75,195 | 5,485 | 5,485 | 4,259 |
+| 4 | (711.011) GROUP LIFE INSURANCE ALLOCATION | no | 19,424 | 13,365 | 13,365 | 13,481 |
+| 3 | PAYROLL TAXES | no | 421,266 | 416,000 | 416,000 | 435,249 |
+| 4 | (710.001) EMPLOYER SOCIAL SECURITY | no | 421,266 | 416,000 | 416,000 | 435,249 |
+| 3 | ACCRUED LEAVE | no | 58,519 | 0 | 0 | 0 |
+| 2 | RETIREMENT BENEFITS | no | 419,850 | 78,400 | 78,400 | 0 |
+| 3 | OPEB | no | 419,850 | 78,400 | 78,400 | 0 |
+| 2 | SALARY RESERVES | no | 0 | -35,000 | -35,000 | -35,000 |
+| 1 | SUPPLIES | yes | 6,081,764 | 8,192,700 | 8,392,432 | 7,587,490 |
+| 2 | OPERATING SUPPLIES | no | 5,870,198 | 7,768,700 | 7,908,342 | 7,107,000 |
+| 3 | OPERATING SUPPLIES | no | 5,851,042 | 7,748,700 | 7,888,342 | 7,087,000 |
+| 4 | (729.006) CHEMICALS | no | 4,579,278 | 6,521,000 | 6,609,842 | 5,830,000 |
+| 4 | (729.000) OPERATING SUPPLIES | no | 1,269,584 | 1,222,700 | 1,273,500 | 1,246,000 |
+| 4 | (729.001) CLOTHING/UNIFORMS | no | 2,180 | 5,000 | 5,000 | 11,000 |
+| 3 | GENERAL SUPPLIES | no | 19,156 | 20,000 | 20,000 | 20,000 |
+| 2 | OTHER | no | 217,441 | 304,000 | 364,090 | 360,490 |
+| 3 | REPAIR AND MAINTENANCE | no | 160,976 | 150,000 | 210,090 | 191,890 |
+| 4 | (750.000) REPAIR AND MAINTENANCE SUPPLIES | no | 160,976 | 150,000 | 210,090 | 191,890 |
+| 3 | EQUIPMENT (NOT CAPITAL) | no | 56,465 | 154,000 | 154,000 | 168,600 |
+| 2 | CITY EQUIPMENT SUPPLIES | no | -5,875 | 120,000 | 120,000 | 120,000 |
+| 1 | DEBT SERVICE | yes | 6,857,029 | 7,337,438 | 7,337,438 | 8,070,105 |
+| 2 | BOND INTEREST AND COSTS | no | 3,862,611 | 4,213,678 | 4,213,678 | 4,602,003 |
+| 3 | DEBT SERVICE - INTEREST EXPENSE | no | 3,939,314 | 3,734,678 | 3,734,678 | 4,123,003 |
+| 4 | (993.001) INTEREST EXPENSE - BONDS | no | 3,415,139 | 3,290,544 | 3,290,544 | 3,674,119 |
+| 4 | (993.005) INTEREST EXPENSE - OPEB BONDS | no | 375,529 | 338,407 | 338,407 | 328,629 |
+| 4 | (993.007) INTEREST EXPENSE - CWSRF BONDS | no | 148,645 | 105,727 | 105,727 | 120,255 |
+| 3 | DEBT ISSUANCE COSTS AND SERVICES | no | -76,703 | 479,000 | 479,000 | 479,000 |
+| 2 | BOND PRINCIPAL | no | 2,994,419 | 3,123,760 | 3,123,760 | 3,468,102 |
+| 1 | CAPITAL OUTLAY | yes | 1,663,159 | 1,955,000 | 3,076,613 | 2,618,500 |
+|  | Revenues Less Expenses | yes (Total line at the foot of the table) | $ 5,017,143 | $ -1,351,688 | $ -2,649,241 | $ 459,370 |
+
+### Table 24.2: Wastewater Fund - Operating Budget - Revenues and Expenditures
+
+[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 11 lines; with every line opened it has 89. All 89 are below; Level 0 is the top level, then the Total line. Full table: tables/24-2-wastewater-fund-operating-budget-revenue.csv]
+
+| Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
+|---|---|---|---|---|---|---|
+| 0 | Revenues | yes | $ 48,937,736 | $ 49,303,804 | $ 49,303,804 | $ 55,180,278 |
+| 1 | CHARGES FOR SERVICES | yes | 46,994,633 | 48,876,302 | 48,876,302 | 54,751,646 |
+| 2 | UTILITY SERVICES | no | 46,994,633 | 48,876,302 | 48,876,302 | 54,751,646 |
+| 1 | INTEREST AND RENTALS | yes | 1,600,948 | 50,502 | 50,502 | 51,632 |
+| 2 | INTEREST AND INVESTMENT EARNINGS | no | 1,600,948 | 50,502 | 50,502 | 51,632 |
+| 1 | OTHER FINANCING SOURCES | yes | 324,000 | 372,000 | 372,000 | 372,000 |
+| 2 | INTERFUND TRANSFERS IN | no | 324,000 | 372,000 | 372,000 | 372,000 |
+| 1 | OTHER REVENUE | yes | 18,154 | 5,000 | 5,000 | 5,000 |
+| 0 | Expenses | yes | 43,920,592 | 50,655,492 | 51,953,045 | 54,720,908 |
+| 1 | OTHER SERVICES AND CHARGES | yes | 21,078,383 | 24,872,314 | 24,848,522 | 27,814,120 |
+| 2 | SERVICES | no | 12,764,472 | 15,774,000 | 15,259,216 | 18,212,810 |
+| 3 | PROFESSIONAL AND CONTRACTUAL SERVICES | no | 12,695,184 | 15,674,000 | 15,159,216 | 18,112,810 |
+| 4 | (801.000) PROFESSIONAL AND CONTRACTUAL SERVICES | no | 13,101,206 | 15,247,000 | 14,953,860 | 17,652,810 |
+| 4 | (801.010) PLANNING AND STUDIES | no | 114,655 | 222,000 | 158,356 | 250,000 |
+| 4 | (801.003) CONSULTING FEES | no | 0 | 205,000 | 107,000 | 205,000 |
+| 4 | (801.001) BANK FEES | no | 4,921 | 0 | -60,000 | 5,000 |
+| 4 | (801.005) CONTRACT RETAINAGE | no | -525,598 | 0 | 0 | 0 |
+| 3 | LEGAL SERVICES AND FEES | no | 69,288 | 100,000 | 100,000 | 100,000 |
+| 2 | OTHER SERVICES AND FEES | no | 4,347,574 | 4,703,698 | 4,987,511 | 4,923,278 |
+| 3 | INTERNAL SERVICES AND FEES | no | 4,347,574 | 4,703,698 | 4,987,511 | 4,923,278 |
+| 2 | UTILITIES | no | 2,812,563 | 2,875,400 | 2,875,400 | 2,937,400 |
+| 3 | UTILITIES | no | 2,812,563 | 2,875,400 | 2,875,400 | 2,937,400 |
+| 2 | OTHER OPERATIONAL CHARGES | no | 547,683 | 793,916 | 918,082 | 918,332 |
+| 3 | SOFTWARE AND APPLICATIONS | no | 328,217 | 586,000 | 632,268 | 611,000 |
+| 4 | (815.000) SOFTWARE AND APPLICATIONS | no | 328,217 | 586,000 | 632,268 | 611,000 |
+| 3 | PROFESSIONAL DEVELOPMENT | no | 129,970 | 143,500 | 148,038 | 242,500 |
+| 4 | (811.000) PROFESSIONAL DEVELOPMENT | no | 129,970 | 143,500 | 148,038 | 242,500 |
+| 3 | OTHER OPERATIONAL | no | 89,496 | 64,416 | 137,776 | 64,832 |
+| 2 | REPAIRS | no | 317,851 | 303,000 | 421,013 | 353,500 |
+| 3 | REPAIRS AND MAINTENANCE SERVICES | no | 317,851 | 303,000 | 421,013 | 353,500 |
+| 2 | RENTALS | no | 179,689 | 329,100 | 294,100 | 386,600 |
+| 3 | RENTAL/LEASE EQUIPMENT | no | 178,510 | 323,100 | 288,100 | 380,600 |
+| 4 | (941.000) RENTAL/LEASE EQUIPMENT | no | 114,337 | 172,100 | 137,100 | 267,600 |
+| 4 | (941.001) RENTAL/LEASE VEHICULAR EQUIPMENT | no | 64,173 | 151,000 | 151,000 | 113,000 |
+| 3 | RENTAL/LEASE PROPERTY | no | 1,180 | 6,000 | 6,000 | 6,000 |
+| 2 | COMMUNICATIONS | no | 42,427 | 57,700 | 57,700 | 46,200 |
+| 3 | COMMUNICATION AND NETWORK SERVICES | no | 42,427 | 57,700 | 57,700 | 46,200 |
+| 2 | LOSSES AND ADJUSTMENTS | no | 65,788 | 35,000 | 35,000 | 35,000 |
+| 3 | BAD DEBTS | no | 41,851 | 25,000 | 25,000 | 25,000 |
+| 4 | (965.001) BAD DEBTS EXPENSE | no | 41,851 | 25,000 | 25,000 | 25,000 |
+| 3 | INVENTORY | no | 23,937 | 10,000 | 10,000 | 10,000 |
+| 2 | PRINTING AND PUBLISHING | no | 336 | 500 | 500 | 1,000 |
+| 1 | PERSONNEL SERVICES | yes | 8,240,257 | 8,298,040 | 8,298,040 | 8,630,693 |
+| 2 | SALARIES & WAGES | no | 5,692,779 | 6,152,245 | 6,152,245 | 6,474,391 |
+| 3 | BASE PAY | no | 4,991,164 | 5,487,795 | 5,487,795 | 5,739,431 |
+| 4 | (702.001) BASE PAY - FULL TIME | no | 4,977,164 | 5,437,795 | 5,437,795 | 5,689,431 |
+| 4 | (702.014) TEMPORARY PAY - REGULAR | no | 14,001 | 50,000 | 50,000 | 50,000 |
+| 3 | OTHER PAY | no | 347,225 | 341,450 | 341,450 | 358,460 |
+| 4 | (709.001) PREMIUM PAY | no | 339,778 | 329,250 | 329,250 | 350,650 |
+| 4 | (709.010) BONUS PAY | no | 7,345 | 12,050 | 12,050 | 7,730 |
+| 4 | (709.020) ALLOWANCES | no | 102 | 150 | 150 | 80 |
+| 3 | OVERTIME | no | 354,390 | 323,000 | 323,000 | 376,500 |
+| 2 | FRINGE BENEFITS | no | 2,127,628 | 2,102,395 | 2,102,395 | 2,191,302 |
+| 3 | EMPLOYEE BENEFITS | no | 1,647,843 | 1,686,395 | 1,686,395 | 1,756,053 |
+| 4 | (711.001) HEALTH BENEFIT ALLOCATION | no | 1,003,363 | 1,093,722 | 1,093,722 | 1,115,978 |
+| 4 | (711.020) WORKERS COMPENSATION ALLOCATION | no | 231,804 | 202,970 | 202,970 | 229,071 |
+| 4 | (711.051) DEFINED RETIREE HEALTH CONTRIBUTION | no | 169,143 | 192,660 | 192,660 | 210,730 |
+| 4 | (711.050) DEFERRED COMPENSATION | no | 58,417 | 75,845 | 75,845 | 79,363 |
+| 4 | (711.010) DENTAL INSURANCE ALLOCATION | no | 55,678 | 71,548 | 71,548 | 72,871 |
+| 4 | (711.002) HSA CONTRIBUTION | no | 34,820 | 30,800 | 30,800 | 30,300 |
+| 4 | (711.012) OTHER FRINGE BENEFIT ALLOCATION | no | 75,195 | 5,485 | 5,485 | 4,259 |
+| 4 | (711.011) GROUP LIFE INSURANCE ALLOCATION | no | 19,424 | 13,365 | 13,365 | 13,481 |
+| 3 | PAYROLL TAXES | no | 421,266 | 416,000 | 416,000 | 435,249 |
+| 4 | (710.001) EMPLOYER SOCIAL SECURITY | no | 421,266 | 416,000 | 416,000 | 435,249 |
+| 3 | ACCRUED LEAVE | no | 58,519 | 0 | 0 | 0 |
+| 2 | RETIREMENT BENEFITS | no | 419,850 | 78,400 | 78,400 | 0 |
+| 3 | OPEB | no | 419,850 | 78,400 | 78,400 | 0 |
+| 2 | SALARY RESERVES | no | 0 | -35,000 | -35,000 | -35,000 |
+| 1 | SUPPLIES | yes | 6,081,764 | 8,192,700 | 8,392,432 | 7,587,490 |
+| 2 | OPERATING SUPPLIES | no | 5,870,198 | 7,768,700 | 7,908,342 | 7,107,000 |
+| 3 | OPERATING SUPPLIES | no | 5,851,042 | 7,748,700 | 7,888,342 | 7,087,000 |
+| 4 | (729.006) CHEMICALS | no | 4,579,278 | 6,521,000 | 6,609,842 | 5,830,000 |
+| 4 | (729.000) OPERATING SUPPLIES | no | 1,269,584 | 1,222,700 | 1,273,500 | 1,246,000 |
+| 4 | (729.001) CLOTHING/UNIFORMS | no | 2,180 | 5,000 | 5,000 | 11,000 |
+| 3 | GENERAL SUPPLIES | no | 19,156 | 20,000 | 20,000 | 20,000 |
+| 2 | OTHER | no | 217,441 | 304,000 | 364,090 | 360,490 |
+| 3 | REPAIR AND MAINTENANCE | no | 160,976 | 150,000 | 210,090 | 191,890 |
+| 4 | (750.000) REPAIR AND MAINTENANCE SUPPLIES | no | 160,976 | 150,000 | 210,090 | 191,890 |
+| 3 | EQUIPMENT (NOT CAPITAL) | no | 56,465 | 154,000 | 154,000 | 168,600 |
+| 2 | CITY EQUIPMENT SUPPLIES | no | -5,875 | 120,000 | 120,000 | 120,000 |
+| 1 | DEBT SERVICE | yes | 6,857,029 | 7,337,438 | 7,337,438 | 8,070,105 |
+| 2 | BOND INTEREST AND COSTS | no | 3,862,611 | 4,213,678 | 4,213,678 | 4,602,003 |
+| 3 | DEBT SERVICE - INTEREST EXPENSE | no | 3,939,314 | 3,734,678 | 3,734,678 | 4,123,003 |
+| 4 | (993.001) INTEREST EXPENSE - BONDS | no | 3,415,139 | 3,290,544 | 3,290,544 | 3,674,119 |
+| 4 | (993.005) INTEREST EXPENSE - OPEB BONDS | no | 375,529 | 338,407 | 338,407 | 328,629 |
+| 4 | (993.007) INTEREST EXPENSE - CWSRF BONDS | no | 148,645 | 105,727 | 105,727 | 120,255 |
+| 3 | DEBT ISSUANCE COSTS AND SERVICES | no | -76,703 | 479,000 | 479,000 | 479,000 |
+| 2 | BOND PRINCIPAL | no | 2,994,419 | 3,123,760 | 3,123,760 | 3,468,102 |
+| 1 | CAPITAL OUTLAY | yes | 1,663,159 | 1,955,000 | 3,076,613 | 2,618,500 |
+|  | Revenues Less Expenses | yes (Total line at the foot of the table) | $ 5,017,143 | $ -1,351,688 | $ -2,649,241 | $ 459,370 |
+
+### Table 24.3: Wastewater Fund - Operating Expenditures - by Activity
+
+[OpenGov table. Shown on the page as a table. When the page opens it shows 16 lines; with every line opened it has 54. All 54 are below; Level 0 is the top level, then the Total line. Full table: tables/24-3-wastewater-fund-operating-expenditures-b.csv]
+
+| Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
+|---|---|---|---|---|---|---|
+| 0 | PUBLIC SERVICES | yes | $ 37,522,208 | $ 43,738,781 | $ 45,036,334 | $ 47,091,058 |
+| 1 | PUBLIC WORKS - UTILITIES | yes | 36,774,686 | 41,809,381 | 42,713,952 | 45,127,252 |
+| 2 | 542 - WASTEWATER TREATMENT | yes | 21,229,869 | 24,953,140 | 24,541,982 | 26,084,371 |
+| 3 | SOLIDS | no | 14,547,478 | 16,267,667 | 15,856,509 | 17,523,072 |
+| 4 | (542-03.000) SOLIDS | no | 14,547,478 | 16,267,667 | 15,856,509 | 17,523,072 |
+| 3 | SECONDARY TREATMENT | no | 3,214,858 | 3,341,182 | 3,341,182 | 3,143,045 |
+| 4 | (542-02.000) SECONDARY TREATMENT | no | 3,214,858 | 3,341,182 | 3,341,182 | 3,143,045 |
+| 3 | TERTIARY TREATMENT | no | 1,015,220 | 1,849,131 | 1,849,131 | 1,761,195 |
+| 4 | (542-04.000) TERTIARY TREATMENT | no | 1,015,220 | 1,849,131 | 1,849,131 | 1,761,195 |
+| 3 | WASTEWATER TREATMENT | no | 329,381 | 1,493,354 | 1,493,354 | 1,507,406 |
+| 4 | (542-00.000) WASTEWATER TREATMENT | no | 329,381 | 1,493,354 | 1,493,354 | 1,507,406 |
+| 3 | PRIMARY TREATMENT | no | 1,083,983 | 989,281 | 989,281 | 1,083,745 |
+| 4 | (542-01.000) PRIMARY TREATMENT | no | 1,083,983 | 989,281 | 989,281 | 1,083,745 |
+| 3 | PLANT TREATMENT | no | 1,038,950 | 1,012,525 | 1,012,525 | 1,065,908 |
+| 2 | 536 - WATER AND SEWER SYSTEMS | yes | 6,158,358 | 6,751,796 | 6,889,146 | 7,820,669 |
+| 3 | WATER AND SEWER SYSTEMS ADMINISTRATION | no | 6,158,358 | 6,751,796 | 6,889,146 | 7,820,669 |
+| 2 | 543 - PLANT MAINTENANCE | yes | 3,206,335 | 2,946,134 | 3,852,659 | 3,523,655 |
+| 3 | PLANT MAINTENANCE | no | 1,445,969 | 1,477,836 | 1,614,483 | 1,642,302 |
+| 4 | (543-00.000) PLANT MAINTENANCE | no | 1,445,969 | 1,477,836 | 1,614,483 | 1,642,302 |
+| 3 | EQUIPMENT MAINTENANCE | no | 1,082,829 | 950,374 | 1,723,452 | 1,158,868 |
+| 4 | (543-01.000) EQUIPMENT MAINTENANCE | no | 1,082,829 | 950,374 | 1,723,452 | 1,158,868 |
+| 3 | SEWER LIFT STATION MAINTENANCE | no | 485,056 | 414,724 | 414,724 | 652,685 |
+| 4 | (543-06.000) SEWER LIFT STATION MAINTENANCE | no | 485,056 | 414,724 | 414,724 | 652,685 |
+| 3 | NON-EQUIPMENT MAINTENANCE | no | 192,480 | 103,200 | 100,000 | 69,800 |
+| 2 | 541 - WASTEWATER COLLECTIONS | yes | 2,829,927 | 2,982,692 | 3,124,511 | 3,162,082 |
+| 3 | SEWER MAINTENANCE | no | 1,270,354 | 1,101,744 | 1,122,339 | 1,178,261 |
+| 4 | (541-02.000) SEWER MAINTENANCE | no | 1,270,354 | 1,101,744 | 1,122,339 | 1,178,261 |
+| 3 | WASTEWATER COLLECTIONS | no | 895,912 | 1,171,083 | 1,292,307 | 1,181,271 |
+| 4 | (541-00.000) WASTEWATER COLLECTIONS | no | 895,912 | 1,171,083 | 1,292,307 | 1,181,271 |
+| 3 | SEWER REPAIR | no | 663,661 | 709,865 | 709,865 | 802,550 |
+| 2 | 545 - ENVIRONMENTAL SERVICES | yes | 1,856,671 | 2,366,338 | 2,460,984 | 2,630,862 |
+| 3 | SAMPLING AND ANALYSIS | no | 1,023,913 | 1,262,380 | 1,262,380 | 1,478,437 |
+| 4 | (545-02.000) SAMPLING AND ANALYSIS | no | 1,023,913 | 1,262,380 | 1,262,380 | 1,478,437 |
+| 3 | ENVIRONMENTAL SERVICES | no | 538,460 | 576,057 | 576,057 | 490,465 |
+| 4 | (545-00.000) ENVIRONMENTAL SERVICES | no | 538,460 | 576,057 | 576,057 | 490,465 |
+| 3 | REGULATORY COMPLIANCE | no | 164,141 | 313,130 | 402,820 | 437,493 |
+| 4 | (545-03.000) REGULATORY COMPLIANCE | no | 164,141 | 313,130 | 402,820 | 437,493 |
+| 3 | STORMWATER ENVIRONMENTAL SERVICES | no | 124,185 | 179,771 | 184,727 | 194,467 |
+| 4 | (545-05.000) STORMWATER ENVIRONMENTAL SERVICES | no | 124,185 | 179,771 | 184,727 | 194,467 |
+| 3 | ENVIRONMENTAL ASSESSMENT AND RESPONSE | no | 5,972 | 35,000 | 35,000 | 30,000 |
+| 2 | 544 - PROCESS CONTROL | yes | 1,406,813 | 1,731,206 | 1,731,595 | 1,748,774 |
+| 3 | PREVENTATIVE MAINTENANCE | no | 806,436 | 885,764 | 845,994 | 881,280 |
+| 4 | (544-02.000) PREVENTATIVE MAINTENANCE | no | 806,436 | 885,764 | 845,994 | 881,280 |
+| 3 | PROCESS CONTROL | no | 600,376 | 845,442 | 885,601 | 867,494 |
+| 2 | 537 - UTILITIES INVENTORY CONTROL | yes | 86,714 | 78,075 | 78,075 | 80,459 |
+| 3 | UTILITIES INVENTORY CONTROL | no | 86,714 | 78,075 | 78,075 | 80,459 |
+| 2 | 538 - UTILITIES ADMIN BUILDING AND GROUNDS | yes | 0 | 0 | 35,000 | 76,380 |
+| 1 | PUBLIC WORKS | yes | 747,522 | 1,929,400 | 2,322,382 | 1,963,806 |
+| 2 | 580 - CITY EQUIPMENT | yes | 747,522 | 1,929,400 | 2,322,382 | 1,956,656 |
+| 3 | CITY EQUIPMENT OPERATIONS | no | 747,522 | 1,929,400 | 2,322,382 | 1,956,656 |
+| 2 | 592 - WEATHER & EMERGENCY EVENTS | yes | 0 | 0 | 0 | 7,150 |
+| 0 | GENERAL GOVERNMENT | yes | 6,398,384 | 6,916,711 | 6,916,711 | 7,629,850 |
+| 1 | DEBT SERVICE | yes | 6,398,384 | 6,916,711 | 6,916,711 | 7,629,850 |
+| 2 | 906 - DEBT SERVICE | yes | 6,398,384 | 6,916,711 | 6,916,711 | 7,629,850 |
+|  | Total | yes (Total line at the foot of the table) | $ 43,920,592 | $ 50,655,492 | $ 51,953,045 | $ 54,720,908 |
+
+### Table 24.4: Wastewater Fund - Capital Improvement Summary
+
+[OpenGov table. Shown on the page as a table. When the page opens it shows 8 lines; with every line opened it has 14. All 14 are below; Level 0 is the top level, then the Total line. Full table: tables/24-4-wastewater-fund-capital-improvement-summ.csv]
+
+| Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
+|---|---|---|---|---|---|---|
+| 0 | Revenues | yes | $ 11,054,524 | $ 26,286,250 | $ 54,565,446 | $ 20,286,475 |
+| 1 | OTHER FINANCING SOURCES | yes | 11,050,174 | 26,286,250 | 26,286,250 | 20,286,475 |
+| 2 | DEBT FINANCING | no | 11,050,174 | 26,286,250 | 26,286,250 | 20,286,475 |
+| 1 | OTHER REVENUE | yes | 4,350 | 0 | 28,042,445 | 0 |
+| 2 | USE OF RESERVES (BUDGET ONLY) | no | 0 | 0 | 28,042,445 | 0 |
+| 3 | USE OF RESERVES (BUDGET ONLY) | no | 0 | 0 | 28,042,445 | 0 |
+| 2 | CONTRIBUTIONS AND DONATIONS | no | 4,350 | 0 | 0 | 0 |
+| 1 | STATE GRANTS | yes | 0 | 0 | 236,751 | 0 |
+| 0 | Expenses | yes | 12,337,085 | 26,286,250 | 54,565,446 | 20,286,475 |
+| 1 | CAPITAL OUTLAY | yes | 11,918,643 | 26,286,250 | 54,559,723 | 20,286,475 |
+| 2 | CAPITAL OUTLAY | no | 11,918,643 | 26,286,250 | 54,559,723 | 20,286,475 |
+| 1 | OTHER SERVICES AND CHARGES | yes | 400,914 | 0 | 4,264 | 0 |
+| 2 | SERVICES | no | 400,914 | 0 | 4,264 | 0 |
+| 1 | SUPPLIES | yes | 17,528 | 0 | 1,460 | 0 |
+|  | Revenues Less Expenses | yes (Total line at the foot of the table) | $ -1,282,560 | $ 0 | $ 0 | $ 0 |
+
+### Wastewater Fund Positions
+
+### Table 24.5: Wastewater Fund - Total Revenues and Expenditures
+
+[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 12 lines; with every line opened it has 97. All 97 are below; Level 0 is the top level, then the Total line. Full table: tables/24-5-wastewater-fund-total-revenues-and-expen.csv]
+
+| Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
+|---|---|---|---|---|---|---|
+| 0 | Revenues | yes | $ 59,992,260 | $ 75,590,054 | $ 103,869,250 | $ 75,466,753 |
+| 1 | CHARGES FOR SERVICES | yes | 46,994,633 | 48,876,302 | 48,876,302 | 54,751,646 |
+| 2 | UTILITY SERVICES | no | 46,994,633 | 48,876,302 | 48,876,302 | 54,751,646 |
+| 1 | OTHER FINANCING SOURCES | yes | 11,374,174 | 26,658,250 | 26,658,250 | 20,658,475 |
+| 2 | DEBT FINANCING | no | 11,050,174 | 26,286,250 | 26,286,250 | 20,286,475 |
+| 3 | PROCEEDS FROM SALE OF BONDS/NOTES | no | 10,150,000 | 26,286,250 | 26,286,250 | 20,286,475 |
+| 4 | (696.001) BOND PROCEEDS | no | 10,150,000 | 26,286,250 | 26,286,250 | 20,286,475 |
+| 3 | PREMIUM ON BONDS OR NOTES | no | 900,174 | 0 | 0 | 0 |
+| 2 | INTERFUND TRANSFERS IN | no | 324,000 | 372,000 | 372,000 | 372,000 |
+| 1 | OTHER REVENUE | yes | 22,504 | 5,000 | 28,047,445 | 5,000 |
+| 2 | USE OF RESERVES (BUDGET ONLY) | no | 0 | 0 | 28,042,445 | 0 |
+| 3 | USE OF RESERVES (BUDGET ONLY) | no | 0 | 0 | 28,042,445 | 0 |
+| 2 | OTHER | no | 22,127 | 5,000 | 5,000 | 5,000 |
+| 3 | OTHER REVENUES | no | 18,579 | 5,000 | 5,000 | 5,000 |
+| 4 | (680.000) OTHER REVENUES | no | 18,579 | 5,000 | 5,000 | 5,000 |
+| 3 | REIMBURSEMENTS | no | 3,548 | 0 | 0 | 0 |
+| 2 | CONTRIBUTIONS AND DONATIONS | no | 4,350 | 0 | 0 | 0 |
+| 3 | OTHER CONTRIBUTIONS | no | 4,350 | 0 | 0 | 0 |
+| 2 | GAIN/LOSS ON ASSETS | no | -3,974 | 0 | 0 | 0 |
+| 1 | INTEREST AND RENTALS | yes | 1,600,948 | 50,502 | 50,502 | 51,632 |
+| 2 | INTEREST AND INVESTMENT EARNINGS | no | 1,600,948 | 50,502 | 50,502 | 51,632 |
+| 1 | STATE GRANTS | yes | 0 | 0 | 236,751 | 0 |
+| 0 | Expenses | yes | 56,257,677 | 76,941,742 | 106,518,491 | 75,007,383 |
+| 1 | CAPITAL OUTLAY | yes | 13,581,803 | 28,241,250 | 57,636,336 | 22,904,975 |
+| 2 | CAPITAL OUTLAY | no | 13,581,803 | 28,241,250 | 57,636,336 | 22,904,975 |
+| 1 | OTHER SERVICES AND CHARGES | yes | 21,479,296 | 24,872,314 | 24,852,786 | 27,814,120 |
+| 2 | SERVICES | no | 13,165,385 | 15,774,000 | 15,263,480 | 18,212,810 |
+| 3 | PROFESSIONAL AND CONTRACTUAL SERVICES | no | 13,096,098 | 15,674,000 | 15,163,480 | 18,112,810 |
+| 4 | (801.000) PROFESSIONAL AND CONTRACTUAL SERVICES | no | 13,502,120 | 15,247,000 | 14,958,124 | 17,652,810 |
+| 4 | (801.010) PLANNING AND STUDIES | no | 114,655 | 222,000 | 158,356 | 250,000 |
+| 4 | (801.003) CONSULTING FEES | no | 0 | 205,000 | 107,000 | 205,000 |
+| 4 | (801.001) BANK FEES | no | 4,921 | 0 | -60,000 | 5,000 |
+| 4 | (801.005) CONTRACT RETAINAGE | no | -525,598 | 0 | 0 | 0 |
+| 3 | LEGAL SERVICES AND FEES | no | 69,288 | 100,000 | 100,000 | 100,000 |
+| 2 | OTHER SERVICES AND FEES | no | 4,347,574 | 4,703,698 | 4,987,511 | 4,923,278 |
+| 3 | INTERNAL SERVICES AND FEES | no | 4,347,574 | 4,703,698 | 4,987,511 | 4,923,278 |
+| 2 | UTILITIES | no | 2,812,563 | 2,875,400 | 2,875,400 | 2,937,400 |
+| 3 | UTILITIES | no | 2,812,563 | 2,875,400 | 2,875,400 | 2,937,400 |
+| 2 | OTHER OPERATIONAL CHARGES | no | 547,683 | 793,916 | 918,082 | 918,332 |
+| 3 | SOFTWARE AND APPLICATIONS | no | 328,217 | 586,000 | 632,268 | 611,000 |
+| 4 | (815.000) SOFTWARE AND APPLICATIONS | no | 328,217 | 586,000 | 632,268 | 611,000 |
+| 3 | PROFESSIONAL DEVELOPMENT | no | 129,970 | 143,500 | 148,038 | 242,500 |
+| 4 | (811.000) PROFESSIONAL DEVELOPMENT | no | 129,970 | 143,500 | 148,038 | 242,500 |
+| 3 | OTHER OPERATIONAL | no | 89,496 | 64,416 | 137,776 | 64,832 |
+| 2 | REPAIRS | no | 317,851 | 303,000 | 421,013 | 353,500 |
+| 3 | REPAIRS AND MAINTENANCE SERVICES | no | 317,851 | 303,000 | 421,013 | 353,500 |
+| 2 | RENTALS | no | 179,689 | 329,100 | 294,100 | 386,600 |
+| 3 | RENTAL/LEASE EQUIPMENT | no | 178,510 | 323,100 | 288,100 | 380,600 |
+| 4 | (941.000) RENTAL/LEASE EQUIPMENT | no | 114,337 | 172,100 | 137,100 | 267,600 |
+| 4 | (941.001) RENTAL/LEASE VEHICULAR EQUIPMENT | no | 64,173 | 151,000 | 151,000 | 113,000 |
+| 3 | RENTAL/LEASE PROPERTY | no | 1,180 | 6,000 | 6,000 | 6,000 |
+| 2 | COMMUNICATIONS | no | 42,427 | 57,700 | 57,700 | 46,200 |
+| 3 | COMMUNICATION AND NETWORK SERVICES | no | 42,427 | 57,700 | 57,700 | 46,200 |
+| 2 | LOSSES AND ADJUSTMENTS | no | 65,788 | 35,000 | 35,000 | 35,000 |
+| 3 | BAD DEBTS | no | 41,851 | 25,000 | 25,000 | 25,000 |
+| 4 | (965.001) BAD DEBTS EXPENSE | no | 41,851 | 25,000 | 25,000 | 25,000 |
+| 3 | INVENTORY | no | 23,937 | 10,000 | 10,000 | 10,000 |
+| 2 | PRINTING AND PUBLISHING | no | 336 | 500 | 500 | 1,000 |
+| 1 | PERSONNEL SERVICES | yes | 8,240,257 | 8,298,040 | 8,298,040 | 8,630,693 |
+| 2 | SALARIES & WAGES | no | 5,692,779 | 6,152,245 | 6,152,245 | 6,474,391 |
+| 3 | BASE PAY | no | 4,991,164 | 5,487,795 | 5,487,795 | 5,739,431 |
+| 4 | (702.001) BASE PAY - FULL TIME | no | 4,977,164 | 5,437,795 | 5,437,795 | 5,689,431 |
+| 4 | (702.014) TEMPORARY PAY - REGULAR | no | 14,001 | 50,000 | 50,000 | 50,000 |
+| 3 | OTHER PAY | no | 347,225 | 341,450 | 341,450 | 358,460 |
+| 4 | (709.001) PREMIUM PAY | no | 339,778 | 329,250 | 329,250 | 350,650 |
+| 4 | (709.010) BONUS PAY | no | 7,345 | 12,050 | 12,050 | 7,730 |
+| 4 | (709.020) ALLOWANCES | no | 102 | 150 | 150 | 80 |
+| 3 | OVERTIME | no | 354,390 | 323,000 | 323,000 | 376,500 |
+| 2 | FRINGE BENEFITS | no | 2,127,628 | 2,102,395 | 2,102,395 | 2,191,302 |
+| 3 | EMPLOYEE BENEFITS | no | 1,647,843 | 1,686,395 | 1,686,395 | 1,756,053 |
+| 4 | (711.001) HEALTH BENEFIT ALLOCATION | no | 1,003,363 | 1,093,722 | 1,093,722 | 1,115,978 |
+| 4 | (711.020) WORKERS COMPENSATION ALLOCATION | no | 231,804 | 202,970 | 202,970 | 229,071 |
+| 4 | (711.051) DEFINED RETIREE HEALTH CONTRIBUTION | no | 169,143 | 192,660 | 192,660 | 210,730 |
+| 4 | (711.050) DEFERRED COMPENSATION | no | 58,417 | 75,845 | 75,845 | 79,363 |
+| 4 | (711.010) DENTAL INSURANCE ALLOCATION | no | 55,678 | 71,548 | 71,548 | 72,871 |
+| 4 | (711.002) HSA CONTRIBUTION | no | 34,820 | 30,800 | 30,800 | 30,300 |
+| 4 | (711.012) OTHER FRINGE BENEFIT ALLOCATION | no | 75,195 | 5,485 | 5,485 | 4,259 |
+| 4 | (711.011) GROUP LIFE INSURANCE ALLOCATION | no | 19,424 | 13,365 | 13,365 | 13,481 |
+| 3 | PAYROLL TAXES | no | 421,266 | 416,000 | 416,000 | 435,249 |
+| 4 | (710.001) EMPLOYER SOCIAL SECURITY | no | 421,266 | 416,000 | 416,000 | 435,249 |
+| 3 | ACCRUED LEAVE | no | 58,519 | 0 | 0 | 0 |
+| 2 | RETIREMENT BENEFITS | no | 419,850 | 78,400 | 78,400 | 0 |
+| 3 | OPEB | no | 419,850 | 78,400 | 78,400 | 0 |
+| 2 | SALARY RESERVES | no | 0 | -35,000 | -35,000 | -35,000 |
+| 1 | SUPPLIES | yes | 6,099,292 | 8,192,700 | 8,393,892 | 7,587,490 |
+| 2 | OPERATING SUPPLIES | no | 5,868,739 | 7,768,700 | 7,909,802 | 7,107,000 |
+| 3 | OPERATING SUPPLIES | no | 5,849,583 | 7,748,700 | 7,889,802 | 7,087,000 |
+| 4 | (729.006) CHEMICALS | no | 4,579,278 | 6,521,000 | 6,609,842 | 5,830,000 |
+| 4 | (729.000) OPERATING SUPPLIES | no | 1,268,124 | 1,222,700 | 1,274,960 | 1,246,000 |
+| 4 | (729.001) CLOTHING/UNIFORMS | no | 2,180 | 5,000 | 5,000 | 11,000 |
+| 3 | GENERAL SUPPLIES | no | 19,156 | 20,000 | 20,000 | 20,000 |
+| 2 | OTHER | no | 236,428 | 304,000 | 364,090 | 360,490 |
+| 3 | REPAIR AND MAINTENANCE | no | 160,976 | 150,000 | 210,090 | 191,890 |
+| 4 | (750.000) REPAIR AND MAINTENANCE SUPPLIES | no | 160,976 | 150,000 | 210,090 | 191,890 |
+| 3 | EQUIPMENT (NOT CAPITAL) | no | 75,452 | 154,000 | 154,000 | 168,600 |
+| 2 | CITY EQUIPMENT SUPPLIES | no | -5,875 | 120,000 | 120,000 | 120,000 |
+| 1 | DEBT SERVICE | yes | 6,857,029 | 7,337,438 | 7,337,438 | 8,070,105 |
+|  | Revenues Less Expenses | yes (Total line at the foot of the table) | $ 3,734,583 | $ -1,351,688 | $ -2,649,241 | $ 459,370 |
