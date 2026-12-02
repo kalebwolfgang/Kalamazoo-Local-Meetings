@@ -212,8 +212,8 @@ Goal: every City of Kalamazoo Civil Rights Board meeting since the board started
 
 ### Summary
 
-- Done: 6
-- Not started: 40
+- Done: 7
+- Not started: 39
 - Cancelled: 4
 
 ### Still needed
@@ -257,7 +257,6 @@ Goal: every City of Kalamazoo Civil Rights Board meeting since the board started
 - 2025-06-04 Regular Meeting: not started
 - 2025-08-06 Regular Meeting: not started
 - 2025-10-01 Regular Meeting: not started
-- 2025-12-03 Regular Meeting: not started
 
 ### Every meeting
 
@@ -306,7 +305,7 @@ Goal: every City of Kalamazoo Civil Rights Board meeting since the board started
 | 2025-06-04 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
 | 2025-08-06 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
 | 2025-10-01 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
-| 2025-12-03 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
+| 2025-12-03 | Regular Meeting | Done | yes | yes | none posted | yes | yes | yes | 3 public comment speakers. Imagine Kalamazoo 2035 presentation; 2026 meeting schedule approved (5-0, 1 absent). Chair elections set for February 2026. Director Sipling excused. See info.txt and audit.csv for staff record issues. |
 | 2026-02-04 | Regular Meeting | Done | yes | yes | none posted | yes | yes | yes | 5 public comment speakers. Cathy Phason re-elected Chair and Willow Sipling elected Vice-Chair (both 6-0). Tenant and landlord brochures presented. See info.txt and audit.csv for staff record issues. |
 | 2026-04-01 | Regular Meeting | Done | yes | yes | none posted | yes | yes | yes | 3 public comment speakers. Nominee Keshia Dickason sent to the City Commission (5-0, 1 absent). Complaint update: two formal complaints in 2026. Director Lukeman excused. See info.txt and audit.csv for staff record issues. |
 | 2026-06-03 | Regular Meeting | Done | yes | yes | none posted | yes | yes | yes | 3 public comment speakers. Meetings moved to the Crosstown Parkway public safety building (6-0 roll call, 1 absent). Director Dickason's first meeting. Counts follow the video for Director Moore-Doyle (excused on video, present in the minutes). See info.txt and audit.csv for staff record issues. |
