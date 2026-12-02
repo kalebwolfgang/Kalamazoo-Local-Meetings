@@ -10,7 +10,7 @@ python3 - "$F" "$NOTES" <<'PY'
 import csv, sys
 p='meeting-list.csv'; rows=list(csv.DictReader(open(p,encoding='utf-8'))); cols=list(rows[0].keys())
 for r in rows:
-    if r['folder']==sys.argv[1]: r['notes']=sys.argv[2]
+    if r['folder']==sys.argv[1] and sys.argv[2]: r['notes']=sys.argv[2]  # empty NOTES keeps the existing notes
 with open(p,'w',encoding='utf-8',newline='') as fh:
     w=csv.DictWriter(fh,fieldnames=cols,lineterminator='\n'); w.writeheader(); w.writerows(rows)
 PY
