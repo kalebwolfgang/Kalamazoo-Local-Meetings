@@ -19,7 +19,7 @@ The City Commission budget is an activity within the General Fund budget.
 
 ### Table 26.1: Expenditures by Type - General Fund
 
-[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 3 lines; with every line opened it has 17. All 17 are below; Level 0 is the top level, then the Total line. Full table: tables/26-1-expenditures-by-type-general-fund.csv]
+[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 3 lines; with every line opened it has 17. All 17 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/26-1-expenditures-by-type-general-fund.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -40,7 +40,7 @@ The City Commission budget is an activity within the General Fund budget.
 | 1 | FRINGE BENEFITS | no | 4,964 | 4,934 | 4,934 | 4,934 |
 | 0 | SUPPLIES | yes | 102 | 350 | 350 | 350 |
 | 1 | OPERATING SUPPLIES | no | 102 | 350 | 350 | 350 |
-|  | Total | yes (Total line at the foot of the table) | $ 227,881 | $ 199,880 | $ 320,066 | $ 199,880 |
+|  | Total | yes (line at the foot of the table) | $ 227,881 | $ 199,880 | $ 320,066 | $ 199,880 |
 
 ## City Commission Initiative Projects
 

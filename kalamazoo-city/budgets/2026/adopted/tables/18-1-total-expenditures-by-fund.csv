@@ -1,0 +1,8 @@
+page,page_title,table,table_title,row,level,path,line,shown_when_page_opens,2024 Actuals,2025 Amended Budget,2025 Adopted Budget,2026 Proposed Budget
+18,Enterprise Funds,18.1,Total Expenditures by Fund,1,0,WATER,WATER,yes,"$ 62,875,978","$ 234,417,755","$ 177,520,200","$ 78,479,431"
+18,Enterprise Funds,18.1,Total Expenditures by Fund,2,1,WATER > (591) WATER FUND,(591) WATER FUND,no,"62,875,978","234,417,755","177,520,200","78,479,431"
+18,Enterprise Funds,18.1,Total Expenditures by Fund,3,0,WASTEWATER,WASTEWATER,yes,"55,805,013","90,584,919","61,755,402","76,941,742"
+18,Enterprise Funds,18.1,Total Expenditures by Fund,4,1,WASTEWATER > (590) SEWER FUND,(590) SEWER FUND,no,"55,805,013","90,584,919","61,755,402","76,941,742"
+18,Enterprise Funds,18.1,Total Expenditures by Fund,5,0,PARKING,PARKING,yes,"2,817,789","2,904,719","2,879,681","3,000,321"
+18,Enterprise Funds,18.1,Total Expenditures by Fund,6,1,PARKING > (514) PARKING SYSTEM FUND,(514) PARKING SYSTEM FUND,no,"2,817,789","2,904,719","2,879,681","3,000,321"
+18,Enterprise Funds,18.1,Total Expenditures by Fund,7,,Total,Total,yes (line at the foot of the table),"$ 121,498,780","$ 327,907,393","$ 242,155,283","$ 158,421,494"

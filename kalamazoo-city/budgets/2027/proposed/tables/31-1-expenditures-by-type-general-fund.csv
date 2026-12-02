@@ -22,4 +22,4 @@ page,page_title,table,table_title,row,level,path,line,shown_when_page_opens,2025
 31,311 Customer Service,31.1,Expenditures by Type - General Fund,21,1,SUPPLIES > OPERATING SUPPLIES,OPERATING SUPPLIES,no,"5,129","5,700","5,700","6,200"
 31,311 Customer Service,31.1,Expenditures by Type - General Fund,22,0,CAPITAL OUTLAY,CAPITAL OUTLAY,yes,0,200,200,200
 31,311 Customer Service,31.1,Expenditures by Type - General Fund,23,1,CAPITAL OUTLAY > CAPITAL OUTLAY,CAPITAL OUTLAY,no,0,200,200,200
-31,311 Customer Service,31.1,Expenditures by Type - General Fund,24,,Total,Total,yes (Total line at the foot of the table),"$ 799,750","$ 872,738","$ 872,738","$ 931,792"
+31,311 Customer Service,31.1,Expenditures by Type - General Fund,24,,Total,Total,yes (line at the foot of the table),"$ 799,750","$ 872,738","$ 872,738","$ 931,792"

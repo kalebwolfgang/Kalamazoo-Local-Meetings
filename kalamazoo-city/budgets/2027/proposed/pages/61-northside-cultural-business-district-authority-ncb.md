@@ -23,7 +23,7 @@ The projected deficit below represents the use of fund balance.
 
 ### Table 61.1: Revenues and Expenditures
 
-[OpenGov table. Shown on the page as a table. When the page opens it shows 4 lines; with every line opened it has 16. All 16 are below; Level 0 is the top level, then the Total line. Full table: tables/61-1-revenues-and-expenditures.csv]
+[OpenGov table. Shown on the page as a table. When the page opens it shows 4 lines; with every line opened it has 16. All 16 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/61-1-revenues-and-expenditures.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -43,4 +43,4 @@ The projected deficit below represents the use of fund balance.
 | 3 | SPONSORSHIPS | no | 0 | 2,240 | 2,240 | 0 |
 | 2 | OTHER SERVICES AND FEES | no | 500 | 500 | 500 | 500 |
 | 1 | SUPPLIES | yes | 0 | 150 | 150 | 1,300 |
-|  | Revenues Less Expenses | yes (Total line at the foot of the table) | $ 19,134 | $ -20,170 | $ -30,121 | $ -56,608 |
+|  | Revenues Less Expenses | yes (line at the foot of the table) | $ 19,134 | $ -20,170 | $ -30,121 | $ -56,608 |

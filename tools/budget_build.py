@@ -124,12 +124,15 @@ for p in pages:
         foot = [dict(r, level='', path=clean(r['label']), total_from='table') for r in (opened.get('foot') or [])]
         ex_ = e.get('export_csv')
         if not foot and ex_ and (pdir / ex_).exists():
-            for er in csv.reader(open(pdir / ex_, encoding='utf-8-sig')):
-                if er and er[0].strip().lower() == 'total':
+            # the footer lines (Total, and on some tables Revenues Less Expenses) follow the last blank line of the export
+            erows = list(csv.reader(open(pdir / ex_, encoding='utf-8-sig')))
+            blanks = [i for i, er in enumerate(erows) if not any(c.strip() for c in er)]
+            for er in (erows[blanks[-1] + 1:] if blanks else []):
+                if er and er[0].strip():
                     vals = [v.strip() for v in er[len(er) - len(cols):]]
-                    foot.append({'label': 'Total', 'values': vals, 'level': '', 'path': 'Total', 'total_from': 'export'})
+                    foot.append({'label': er[0].strip(), 'values': vals, 'level': '', 'path': er[0].strip(), 'total_from': 'export'})
         for r in foot:
-            r['shown'] = 'yes (Total line at the foot of the table)' + ('' if r['total_from'] == 'table' else "; numbers from OpenGov's export of the same table")
+            r['shown'] = 'yes (line at the foot of the table)' + ('' if r['total_from'] == 'table' else "; numbers from OpenGov's export of the same table")
         shown_paths = {r['path'] for r in with_paths([dict(r) for r in shown.get('rows', [])])}
         tfile = f"{tag}-{n_tables}-{slug(title, 40)}.csv"
         with open(out / 'tables' / tfile, 'w', newline='', encoding='utf-8') as f:
@@ -148,7 +151,7 @@ for p in pages:
         body.append(f"### Table {tno}: {title}\n")
         note = (f"[OpenGov {kind}. Shown on the page as a {kind}" + (" (the numbers behind the chart are below)" if kind == 'chart' else '') +
                 f". When the page opens it shows {len(shown.get('rows', []))} lines; with every line opened it has {len(rows)}. "
-                f"All {len(rows)} are below; Level 0 is the top level" + (", then the Total line" if foot else '') + f". Full table: tables/{tfile}]")
+                f"All {len(rows)} are below; Level 0 is the top level" + (", then the line(s) at the foot of the table" if foot else '') + f". Full table: tables/{tfile}]")
         body.append(note + '\n')
         body.append('| Level | Line | Shown when page opens | ' + ' | '.join(cols) + ' |')
         body.append('|' + '---|' * (3 + len(cols)))

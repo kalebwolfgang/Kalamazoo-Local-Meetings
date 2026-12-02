@@ -28,7 +28,7 @@ The Department of Diversity, Equity, and Inclusion is an activity within the Gen
 
 ### Table 32.1: Expenditures by Type - General Fund
 
-[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 4 lines; with every line opened it has 18. All 18 are below; Level 0 is the top level, then the Total line. Full table: tables/32-1-expenditures-by-type-general-fund.csv]
+[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 4 lines; with every line opened it has 18. All 18 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/32-1-expenditures-by-type-general-fund.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -50,7 +50,7 @@ The Department of Diversity, Equity, and Inclusion is an activity within the Gen
 | 1 | OPERATING SUPPLIES | no | 326 | 1,300 | 1,300 | 3,100 |
 | 0 | CAPITAL OUTLAY | yes | 343 | 0 | 0 | 0 |
 | 1 | CAPITAL OUTLAY | no | 343 | 0 | 0 | 0 |
-|  | Total | yes (Total line at the foot of the table) | $ 338,574 | $ 379,534 | $ 379,548 | $ 403,614 |
+|  | Total | yes (line at the foot of the table) | $ 338,574 | $ 379,534 | $ 379,548 | $ 403,614 |
 
 ## Department Positions
 

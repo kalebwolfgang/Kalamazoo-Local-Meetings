@@ -1,0 +1,10 @@
+page,page_title,table,table_title,row,level,path,line,shown_when_page_opens,2024 Actuals,2025 Amended Budget,2025 Adopted Budget,2026 Proposed Budget
+16,Special Revenue Funds,16.8,Economic Development Programs - Revenues and Expenditures by Type,1,0,Revenues,Revenues,yes,"$ 110,705",$ 0,$ 0,"$ 62,922"
+16,Special Revenue Funds,16.8,Economic Development Programs - Revenues and Expenditures by Type,2,1,Revenues > INTEREST AND RENTALS,INTEREST AND RENTALS,yes,"76,250",0,0,"62,922"
+16,Special Revenue Funds,16.8,Economic Development Programs - Revenues and Expenditures by Type,3,2,Revenues > INTEREST AND RENTALS > INTEREST AND INVESTMENT EARNINGS,INTEREST AND INVESTMENT EARNINGS,no,"76,250",0,0,"62,922"
+16,Special Revenue Funds,16.8,Economic Development Programs - Revenues and Expenditures by Type,4,1,Revenues > CHARGES FOR SERVICES,CHARGES FOR SERVICES,yes,"34,455",0,0,0
+16,Special Revenue Funds,16.8,Economic Development Programs - Revenues and Expenditures by Type,5,2,Revenues > CHARGES FOR SERVICES > SERVICES AND FEES,SERVICES AND FEES,no,"34,455",0,0,0
+16,Special Revenue Funds,16.8,Economic Development Programs - Revenues and Expenditures by Type,6,1,Revenues > OTHER REVENUE,OTHER REVENUE,yes,0,0,0,0
+16,Special Revenue Funds,16.8,Economic Development Programs - Revenues and Expenditures by Type,7,0,Expenses,Expenses,yes,0,"34,176",0,0
+16,Special Revenue Funds,16.8,Economic Development Programs - Revenues and Expenditures by Type,8,1,Expenses > OTHER SERVICES AND CHARGES,OTHER SERVICES AND CHARGES,yes,0,"34,176",0,0
+16,Special Revenue Funds,16.8,Economic Development Programs - Revenues and Expenditures by Type,9,,Revenues Less Expenses,Revenues Less Expenses,yes (line at the foot of the table),"$ 110,705","$ -34,176",$ 0,"$ 62,922"

@@ -126,4 +126,4 @@ page,page_title,table,table_title,row,level,path,line,shown_when_page_opens,2025
 8,Budget Overview,8.3,General Fund - Expenditures by Type,125,3,CAPITAL OUTLAY > RIGHT TO USE - LEASED CAPITAL OUTLAY > LEASED EQUIPMENT > (985.002) LEASED RIGHT TO USE - EQUIPMENT,(985.002) LEASED RIGHT TO USE - EQUIPMENT,no,"68,951",0,0,0
 8,Budget Overview,8.3,General Fund - Expenditures by Type,126,2,CAPITAL OUTLAY > RIGHT TO USE - LEASED CAPITAL OUTLAY > LEASED BUILDINGS,LEASED BUILDINGS,no,"52,317",0,0,0
 8,Budget Overview,8.3,General Fund - Expenditures by Type,127,1,CAPITAL OUTLAY > RIGHT TO USE-SBITA CAPITAL OUTLAY,RIGHT TO USE-SBITA CAPITAL OUTLAY,no,"460,164",0,0,0
-8,Budget Overview,8.3,General Fund - Expenditures by Type,128,,Total,Total,yes (Total line at the foot of the table),"$ 86,547,222","$ 87,079,820","$ 90,322,856","$ 88,198,387"
+8,Budget Overview,8.3,General Fund - Expenditures by Type,128,,Total,Total,yes (line at the foot of the table),"$ 86,547,222","$ 87,079,820","$ 90,322,856","$ 88,198,387"

@@ -15,7 +15,7 @@ Details of individual departments are included on their own pages within the bud
 
 ### Table 15.1: General Fund - Revenue & Expenditures by Type
 
-[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 16 lines; with every line opened it has 194. All 194 are below; Level 0 is the top level, then the Total line. Full table: tables/15-1-general-fund-revenue-expenditures-by-typ.csv]
+[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 16 lines; with every line opened it has 194. All 194 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/15-1-general-fund-revenue-expenditures-by-typ.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -213,11 +213,11 @@ Details of individual departments are included on their own pages within the bud
 | 3 | CITY EQUIPMENT SUPPLIES - OTHER | no | 749,491 | 577,000 | 672,000 | 628,500 |
 | 2 | OTHER | no | 747,676 | 588,752 | 691,676 | 598,238 |
 | 1 | CAPITAL OUTLAY | yes | 2,825,933 | 1,131,700 | 2,076,544 | 1,192,700 |
-|  | Revenues Less Expenses | yes (Total line at the foot of the table) | $ -1,128,368 | $ -1,005,670 | $ -2,719,924 | $ 0 |
+|  | Revenues Less Expenses | yes (line at the foot of the table) | $ -1,128,368 | $ -1,005,670 | $ -2,719,924 | $ 0 |
 
 ### Table 15.2: General Fund - Expenditure by Department
 
-[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 16 lines; with every line opened it has 66. All 66 are below; Level 0 is the top level, then the Total line. Full table: tables/15-2-general-fund-expenditure-by-department.csv]
+[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 16 lines; with every line opened it has 66. All 66 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/15-2-general-fund-expenditure-by-department.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -287,7 +287,7 @@ Details of individual departments are included on their own pages within the bud
 | 1 | GENERAL GOVERNMENT | no | 227,881 | 199,880 | 320,066 | 199,880 |
 | 0 | INTERNAL AUDIT | yes | 113,826 | 120,359 | 120,359 | 124,549 |
 | 1 | GENERAL GOVERNMENT | no | 113,826 | 120,359 | 120,359 | 124,549 |
-|  | Total | yes (Total line at the foot of the table) | $ 86,547,222 | $ 87,079,820 | $ 90,322,856 | $ 88,198,387 |
+|  | Total | yes (line at the foot of the table) | $ 86,547,222 | $ 87,079,820 | $ 90,322,856 | $ 88,198,387 |
 
 ### General Fund - Department Budgets
 

@@ -15,7 +15,7 @@ The Budget is separated below into:
 - Capital Improvement Program which is the planned improvements for the plant and infrastructure of the system.
 ### Table 23.1: Water Fund - Operating Budget - Revenues and Expenditures
 
-[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 13 lines; with every line opened it has 131. All 131 are below; Level 0 is the top level, then the Total line. Full table: tables/23-1-water-fund-operating-budget-revenues-and.csv]
+[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 13 lines; with every line opened it has 131. All 131 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/23-1-water-fund-operating-budget-revenues-and.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -150,11 +150,11 @@ The Budget is separated below into:
 | 3 | REPAIR AND MAINTENANCE | no | 42,965 | 110,000 | 110,000 | 110,000 |
 | 2 | CITY EQUIPMENT SUPPLIES | no | 52,648 | 190,200 | 190,200 | 176,700 |
 | 1 | CAPITAL OUTLAY | yes | 691,628 | 1,240,000 | 1,213,833 | 1,050,000 |
-|  | Revenues Less Expenses | yes (Total line at the foot of the table) | $ 20,231,799 | $ 8,996,683 | $ 7,149,731 | $ 5,663,483 |
+|  | Revenues Less Expenses | yes (line at the foot of the table) | $ 20,231,799 | $ 8,996,683 | $ 7,149,731 | $ 5,663,483 |
 
 ### Table 23.2: Water Fund - Operating Budget - Revenues and Expenditures
 
-[OpenGov table. Shown on the page as a table. When the page opens it shows 13 lines; with every line opened it has 131. All 131 are below; Level 0 is the top level, then the Total line. Full table: tables/23-2-water-fund-operating-budget-revenues-and.csv]
+[OpenGov table. Shown on the page as a table. When the page opens it shows 13 lines; with every line opened it has 131. All 131 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/23-2-water-fund-operating-budget-revenues-and.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -289,11 +289,11 @@ The Budget is separated below into:
 | 3 | REPAIR AND MAINTENANCE | no | 42,965 | 110,000 | 110,000 | 110,000 |
 | 2 | CITY EQUIPMENT SUPPLIES | no | 52,648 | 190,200 | 190,200 | 176,700 |
 | 1 | CAPITAL OUTLAY | yes | 691,628 | 1,240,000 | 1,213,833 | 1,050,000 |
-|  | Revenues Less Expenses | yes (Total line at the foot of the table) | $ 20,231,799 | $ 8,996,683 | $ 7,149,731 | $ 5,663,483 |
+|  | Revenues Less Expenses | yes (line at the foot of the table) | $ 20,231,799 | $ 8,996,683 | $ 7,149,731 | $ 5,663,483 |
 
 ### Table 23.3: Water Fund - Operating Expenditures - by Activity
 
-[OpenGov table. Shown on the page as a table. When the page opens it shows 16 lines; with every line opened it has 52. All 52 are below; Level 0 is the top level, then the Total line. Full table: tables/23-3-water-fund-operating-expenditures-by-act.csv]
+[OpenGov table. Shown on the page as a table. When the page opens it shows 16 lines; with every line opened it has 52. All 52 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/23-3-water-fund-operating-expenditures-by-act.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -349,11 +349,11 @@ The Budget is separated below into:
 | 0 | GENERAL GOVERNMENT | yes | 10,162,947 | 10,403,590 | 10,403,590 | 12,639,223 |
 | 1 | DEBT SERVICE | yes | 10,162,947 | 10,403,590 | 10,403,590 | 12,639,223 |
 | 2 | 906 - DEBT SERVICE | yes | 10,162,947 | 10,403,590 | 10,403,590 | 12,639,223 |
-|  | Total | yes (Total line at the foot of the table) | $ 31,890,690 | $ 35,676,431 | $ 37,523,383 | $ 42,060,213 |
+|  | Total | yes (line at the foot of the table) | $ 31,890,690 | $ 35,676,431 | $ 37,523,383 | $ 42,060,213 |
 
 ### Table 23.4: Water Fund - Capital Improvement Summary
 
-[OpenGov table. Shown on the page as a table. When the page opens it shows 10 lines; with every line opened it has 26. All 26 are below; Level 0 is the top level, then the Total line. Full table: tables/23-4-water-fund-capital-improvement-summary.csv]
+[OpenGov table. Shown on the page as a table. When the page opens it shows 10 lines; with every line opened it has 26. All 26 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/23-4-water-fund-capital-improvement-summary.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -383,13 +383,13 @@ The Budget is separated below into:
 | 3 | OTHER PAY | no | 8,438 | 0 | 0 | 0 |
 | 2 | FRINGE BENEFITS | no | 71,286 | 0 | 0 | 0 |
 | 1 | SUPPLIES | yes | 4,465 | 0 | 0 | 0 |
-|  | Revenues Less Expenses | yes (Total line at the foot of the table) | $ -11,789,398 | $ 0 | $ 42 | $ 0 |
+|  | Revenues Less Expenses | yes (line at the foot of the table) | $ -11,789,398 | $ 0 | $ 42 | $ 0 |
 
 ### Water Fund Positions
 
 ### Table 23.5: Water Fund - Total Revenues and Expenditures
 
-[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 13 lines; with every line opened it has 124. All 124 are below; Level 0 is the top level, then the Total line. Full table: tables/23-5-water-fund-total-revenues-and-expenditur.csv]
+[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 13 lines; with every line opened it has 124. All 124 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/23-5-water-fund-total-revenues-and-expenditur.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -517,4 +517,4 @@ The Budget is separated below into:
 | 3 | OPEB | no | 354,870 | 60,371 | 60,371 | 0 |
 | 2 | SALARY RESERVES | no | 0 | -700,000 | -700,000 | -700,000 |
 | 1 | SUPPLIES | yes | 2,325,352 | 2,844,700 | 3,643,749 | 4,967,200 |
-|  | Revenues Less Expenses | yes (Total line at the foot of the table) | $ 8,442,401 | $ 8,996,683 | $ 7,149,773 | $ 5,663,483 |
+|  | Revenues Less Expenses | yes (line at the foot of the table) | $ 8,442,401 | $ 8,996,683 | $ 7,149,773 | $ 5,663,483 |

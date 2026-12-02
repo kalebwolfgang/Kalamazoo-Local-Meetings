@@ -89,4 +89,4 @@ page,page_title,table,table_title,row,level,path,line,shown_when_page_opens,2025
 8,Budget Overview,8.2,General Fund - Revenue by Type,88,1,FINES AND FORFEITS > FINES AND FORFEITS,FINES AND FORFEITS,no,"321,211","235,488","235,488","226,731"
 8,Budget Overview,8.2,General Fund - Revenue by Type,89,0,CONTRIBUTION FROM LOCAL UNITS,CONTRIBUTION FROM LOCAL UNITS,yes,"31,060","90,000","90,000","90,000"
 8,Budget Overview,8.2,General Fund - Revenue by Type,90,1,CONTRIBUTION FROM LOCAL UNITS > CONTRIBUTION FROM LOCAL UNITS,CONTRIBUTION FROM LOCAL UNITS,no,"31,060","90,000","90,000","90,000"
-8,Budget Overview,8.2,General Fund - Revenue by Type,91,,Total,Total,yes (Total line at the foot of the table),"$ 85,418,853","$ 86,074,150","$ 87,602,932","$ 88,198,387"
+8,Budget Overview,8.2,General Fund - Revenue by Type,91,,Total,Total,yes (line at the foot of the table),"$ 85,418,853","$ 86,074,150","$ 87,602,932","$ 88,198,387"

@@ -11,7 +11,7 @@ The Special Revenue funds are used to account for specific governmental revenues
 
 ### Table 16.1: Special Revenue - Revenues by Fund - Operating Only
 
-[OpenGov table. Shown on the page as a table. When the page opens it shows 15 lines; with every line opened it has 27. All 27 are below; Level 0 is the top level, then the Total line. Full table: tables/16-1-special-revenue-revenues-by-fund-operati.csv]
+[OpenGov table. Shown on the page as a table. When the page opens it shows 15 lines; with every line opened it has 27. All 27 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/16-1-special-revenue-revenues-by-fund-operati.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -42,11 +42,11 @@ The Special Revenue funds are used to account for specific governmental revenues
 | 0 | ECONOMIC DEVELOPMENT | yes | 77,853 | 62,922 | 62,922 | 102,922 |
 | 1 | (272) ECONOMIC INITIATIVE FUND | no | 69,921 | 62,922 | 62,922 | 102,922 |
 | 1 | (273) BUSINESS DEVELOPMENT FUND | no | 7,932 | 0 | 0 | 0 |
-|  | Total | yes (Total line at the foot of the table) | $ 44,189,930 | $ 34,142,459 | $ 68,393,234 | $ 36,724,553 |
+|  | Total | yes (line at the foot of the table) | $ 44,189,930 | $ 34,142,459 | $ 68,393,234 | $ 36,724,553 |
 
 ### Table 16.2: Special Revenue - Expenditures by Fund - Operating Only
 
-[OpenGov table. Shown on the page as a table. When the page opens it shows 15 lines; with every line opened it has 27. All 27 are below; Level 0 is the top level, then the Total line. Full table: tables/16-2-special-revenue-expenditures-by-fund-ope.csv]
+[OpenGov table. Shown on the page as a table. When the page opens it shows 15 lines; with every line opened it has 27. All 27 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/16-2-special-revenue-expenditures-by-fund-ope.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -77,7 +77,7 @@ The Special Revenue funds are used to account for specific governmental revenues
 | 1 | (275) HOUSING PROGRAMS | no | 0 | 0 | 970 | 0 |
 | 0 | ECONOMIC DEVELOPMENT | yes | 34,176 | 0 | 0 | 0 |
 | 1 | (273) BUSINESS DEVELOPMENT FUND | no | 34,176 | 0 | 0 | 0 |
-|  | Total | yes (Total line at the foot of the table) | $ 41,647,852 | $ 31,196,382 | $ 71,047,522 | $ 33,404,559 |
+|  | Total | yes (line at the foot of the table) | $ 41,647,852 | $ 31,196,382 | $ 71,047,522 | $ 33,404,559 |
 
 ## Special Revenue Funds - By Fund
 

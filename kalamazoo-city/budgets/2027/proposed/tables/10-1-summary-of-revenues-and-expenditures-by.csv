@@ -344,4 +344,4 @@ page,page_title,table,table_title,row,level,path,line,shown_when_page_opens,2025
 10,Revenue & Expenditures by Type,10.1,Summary of Revenues and Expenditures by Type - All Funds,343,3,Expenses > DEBT SERVICE > OTHER DEBT PRINCIPAL > OTHER DEBT PRINCIPAL,OTHER DEBT PRINCIPAL,no,"107,770",0,0,0
 10,Revenue & Expenditures by Type,10.1,Summary of Revenues and Expenditures by Type - All Funds,344,2,Expenses > DEBT SERVICE > OTHER DEBT INTEREST AND COSTS,OTHER DEBT INTEREST AND COSTS,no,"16,172",0,0,0
 10,Revenue & Expenditures by Type,10.1,Summary of Revenues and Expenditures by Type - All Funds,345,1,Expenses > SUPPLIES,SUPPLIES,yes,"13,964,604","16,086,387","18,196,956","17,744,497"
-10,Revenue & Expenditures by Type,10.1,Summary of Revenues and Expenditures by Type - All Funds,346,,Revenues Less Expenses,Revenues Less Expenses,yes (Total line at the foot of the table),"$ 23,008,894","$ 5,866,177","$ -3,749,704","$ 8,301,267"
+10,Revenue & Expenditures by Type,10.1,Summary of Revenues and Expenditures by Type - All Funds,346,,Revenues Less Expenses,Revenues Less Expenses,yes (line at the foot of the table),"$ 23,008,894","$ 5,866,177","$ -3,749,704","$ 8,301,267"

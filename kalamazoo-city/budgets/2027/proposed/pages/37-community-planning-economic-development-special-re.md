@@ -36,7 +36,7 @@ Unexpended grant funds that are not expired will carry forward into the next fis
 
 ### Table 37.1: Community Development - Revenues and Expenditures
 
-[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 11 lines; with every line opened it has 40. All 40 are below; Level 0 is the top level, then the Total line. Full table: tables/37-1-community-development-revenues-and-expen.csv]
+[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 11 lines; with every line opened it has 40. All 40 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/37-1-community-development-revenues-and-expen.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -80,11 +80,11 @@ Unexpended grant funds that are not expired will carry forward into the next fis
 | 1 | OTHER FINANCING USES | yes | 247,136 | 0 | 24,908 | 0 |
 | 2 | TRANSFERS OUT | no | 247,136 | 0 | 24,908 | 0 |
 | 1 | SUPPLIES | yes | 7,986 | 0 | 12,715 | 0 |
-|  | Revenues Less Expenses | yes (Total line at the foot of the table) | $ -393,028 | $ -154,205 | $ -970 | $ -272,868 |
+|  | Revenues Less Expenses | yes (line at the foot of the table) | $ -393,028 | $ -154,205 | $ -970 | $ -272,868 |
 
 ### Table 37.2: Community Development - Revenue and Expenditure by Type
 
-[OpenGov table. Shown on the page as a table. When the page opens it shows 11 lines; with every line opened it has 40. All 40 are below; Level 0 is the top level, then the Total line. Full table: tables/37-2-community-development-revenue-and-expend.csv]
+[OpenGov table. Shown on the page as a table. When the page opens it shows 11 lines; with every line opened it has 40. All 40 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/37-2-community-development-revenue-and-expend.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -128,22 +128,22 @@ Unexpended grant funds that are not expired will carry forward into the next fis
 | 1 | OTHER FINANCING USES | yes | 247,136 | 0 | 24,908 | 0 |
 | 2 | TRANSFERS OUT | no | 247,136 | 0 | 24,908 | 0 |
 | 1 | SUPPLIES | yes | 7,986 | 0 | 12,715 | 0 |
-|  | Revenues Less Expenses | yes (Total line at the foot of the table) | $ -393,028 | $ -154,205 | $ -970 | $ -272,868 |
+|  | Revenues Less Expenses | yes (line at the foot of the table) | $ -393,028 | $ -154,205 | $ -970 | $ -272,868 |
 
 ### Table 37.3: Community Development - Expenditures by Fund
 
-[OpenGov table. Shown on the page as a table. When the page opens it shows 3 lines; with every line opened it has 3. All 3 are below; Level 0 is the top level, then the Total line. Full table: tables/37-3-community-development-expenditures-by-fu.csv]
+[OpenGov table. Shown on the page as a table. When the page opens it shows 3 lines; with every line opened it has 3. All 3 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/37-3-community-development-expenditures-by-fu.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
 | 0 | (299) CDBG GRANT | yes | $ 1,815,288 | $ 124,883 | $ 3,983,084 | $ 149,522 |
 | 0 | (298) HOME GRANT | yes | 1,069,650 | 29,322 | 3,839,355 | 123,346 |
 | 0 | (275) HOUSING PROGRAMS | yes | 0 | 0 | 970 | 0 |
-|  | Total | yes (Total line at the foot of the table) | $ 2,884,938 | $ 154,205 | $ 7,823,410 | $ 272,868 |
+|  | Total | yes (line at the foot of the table) | $ 2,884,938 | $ 154,205 | $ 7,823,410 | $ 272,868 |
 
 ### Table 37.4: CDBG Grant - Revenues and Expenditures By Type
 
-[OpenGov table. Shown on the page as a table. When the page opens it shows 10 lines; with every line opened it has 30. All 30 are below; Level 0 is the top level, then the Total line. Full table: tables/37-4-cdbg-grant-revenues-and-expenditures-by.csv]
+[OpenGov table. Shown on the page as a table. When the page opens it shows 10 lines; with every line opened it has 30. All 30 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/37-4-cdbg-grant-revenues-and-expenditures-by.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -177,11 +177,11 @@ Unexpended grant funds that are not expired will carry forward into the next fis
 | 1 | OTHER FINANCING USES | yes | 247,136 | 0 | 24,908 | 0 |
 | 2 | TRANSFERS OUT | no | 247,136 | 0 | 24,908 | 0 |
 | 1 | SUPPLIES | yes | 7,986 | 0 | 12,715 | 0 |
-|  | Revenues Less Expenses | yes (Total line at the foot of the table) | $ -165,074 | $ -124,883 | $ 0 | $ -149,522 |
+|  | Revenues Less Expenses | yes (line at the foot of the table) | $ -165,074 | $ -124,883 | $ 0 | $ -149,522 |
 
 ### Table 37.5: CDBG HOME - Revenues and Expenditures by Type
 
-[OpenGov table. Shown on the page as a table. When the page opens it shows 7 lines; with every line opened it has 20. All 20 are below; Level 0 is the top level, then the Total line. Full table: tables/37-5-cdbg-home-revenues-and-expenditures-by-t.csv]
+[OpenGov table. Shown on the page as a table. When the page opens it shows 7 lines; with every line opened it has 20. All 20 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/37-5-cdbg-home-revenues-and-expenditures-by-t.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -205,7 +205,7 @@ Unexpended grant funds that are not expired will carry forward into the next fis
 | 3 | INTERNAL SERVICES AND FEES | no | 11,076 | 29,322 | 18,240 | 24,234 |
 | 2 | OTHER OPERATIONAL CHARGES | no | 12,075 | 0 | 50,677 | 0 |
 | 1 | PERSONNEL SERVICES | yes | 109,512 | 0 | 153,707 | 99,112 |
-|  | Revenues Less Expenses | yes (Total line at the foot of the table) | $ -227,954 | $ -29,322 | $ 0 | $ -123,346 |
+|  | Revenues Less Expenses | yes (line at the foot of the table) | $ -227,954 | $ -29,322 | $ 0 | $ -123,346 |
 
 ## Grants and Donations
 
@@ -219,7 +219,7 @@ Unexpended grant funds that are not expired will carry forward into the next fis
 
 ### Table 37.6: Revenues and Expenditures
 
-[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 11 lines; with every line opened it has 38. All 38 are below; Level 0 is the top level, then the Total line. Full table: tables/37-6-revenues-and-expenditures.csv]
+[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 11 lines; with every line opened it has 38. All 38 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/37-6-revenues-and-expenditures.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -261,11 +261,11 @@ Unexpended grant funds that are not expired will carry forward into the next fis
 | 3 | PAYROLL TAXES | no | 4,697 | 0 | 8,726 | 0 |
 | 2 | SALARY RESERVES | no | 20,094 | 0 | 28,363 | 0 |
 | 1 | SUPPLIES | yes | 1,366 | 0 | 1,805 | 0 |
-|  | Revenues Less Expenses | yes (Total line at the foot of the table) | $ -92,974 | $ 0 | $ -118,064 | $ 0 |
+|  | Revenues Less Expenses | yes (line at the foot of the table) | $ -92,974 | $ 0 | $ -118,064 | $ 0 |
 
 ### Table 37.7: CPED - Grants and Donations - Revenues and Expenditures by Type
 
-[OpenGov table. Shown on the page as a table. When the page opens it shows 11 lines; with every line opened it has 38. All 38 are below; Level 0 is the top level, then the Total line. Full table: tables/37-7-cped-grants-and-donations-revenues-and-e.csv]
+[OpenGov table. Shown on the page as a table. When the page opens it shows 11 lines; with every line opened it has 38. All 38 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/37-7-cped-grants-and-donations-revenues-and-e.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -307,11 +307,11 @@ Unexpended grant funds that are not expired will carry forward into the next fis
 | 3 | PAYROLL TAXES | no | 4,697 | 0 | 8,726 | 0 |
 | 2 | SALARY RESERVES | no | 20,094 | 0 | 28,363 | 0 |
 | 1 | SUPPLIES | yes | 1,366 | 0 | 1,805 | 0 |
-|  | Revenues Less Expenses | yes (Total line at the foot of the table) | $ -92,974 | $ 0 | $ -118,064 | $ 0 |
+|  | Revenues Less Expenses | yes (line at the foot of the table) | $ -92,974 | $ 0 | $ -118,064 | $ 0 |
 
 ### Table 37.8: CPED - Grants and Donations - Expenditures by Activity
 
-[OpenGov table. Shown on the page as a table. When the page opens it shows 9 lines; with every line opened it has 16. All 16 are below; Level 0 is the top level, then the Total line. Full table: tables/37-8-cped-grants-and-donations-expenditures-b.csv]
+[OpenGov table. Shown on the page as a table. When the page opens it shows 9 lines; with every line opened it has 16. All 16 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/37-8-cped-grants-and-donations-expenditures-b.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -331,7 +331,7 @@ Unexpended grant funds that are not expired will carry forward into the next fis
 | 1 | 727 - COMMUNITY DEVELOPMENT DONATIONS | yes | 3,094 | 0 | 11,171 | 0 |
 | 0 | RECREATION AND CULTURE | yes | 0 | 0 | 82,232 | 0 |
 | 1 | 803 - HISTORIC COMMISSION | yes | 0 | 0 | 82,232 | 0 |
-|  | Total | yes (Total line at the foot of the table) | $ 604,927 | $ 0 | $ 5,220,991 | $ 0 |
+|  | Total | yes (line at the foot of the table) | $ 604,927 | $ 0 | $ 5,220,991 | $ 0 |
 
 ## Other Special Revenue Funds
 
@@ -341,7 +341,7 @@ The Building Department Fund was created in 2026 in accordance to the State Cons
 
 ### Table 37.9: Building Department Fund - Total Revenues and Expenditures
 
-[OpenGov table. Shown on the page as a table. When the page opens it shows 8 lines; with every line opened it has 28. All 28 are below; Level 0 is the top level, then the Total line. Full table: tables/37-9-building-department-fund-total-revenues.csv]
+[OpenGov table. Shown on the page as a table. When the page opens it shows 8 lines; with every line opened it has 28. All 28 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/37-9-building-department-fund-total-revenues.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -373,7 +373,7 @@ The Building Department Fund was created in 2026 in accordance to the State Cons
 | 3 | PROFESSIONAL DEVELOPMENT | no | 0 | 5,270 | 5,270 | 5,270 |
 | 2 | COMMUNICATIONS | no | 0 | 4,608 | 4,608 | 4,608 |
 | 1 | SUPPLIES | yes | 0 | 9,600 | 9,600 | 12,100 |
-|  | Revenues Less Expenses | yes (Total line at the foot of the table) | $ 0 | $ 514,201 | $ 514,201 | $ 816,410 |
+|  | Revenues Less Expenses | yes (line at the foot of the table) | $ 0 | $ 514,201 | $ 514,201 | $ 816,410 |
 
 ### Blight Abatement Fund
 
@@ -383,7 +383,7 @@ The City's Blight Abatement Fund is only used when funds from the Community Deve
 
 ### Table 37.10: Blight Abatement Fund
 
-[OpenGov table. Shown on the page as a table. When the page opens it shows 4 lines; with every line opened it has 4. All 4 are below; Level 0 is the top level, then the Total line. Full table: tables/37-10-blight-abatement-fund.csv]
+[OpenGov table. Shown on the page as a table. When the page opens it shows 4 lines; with every line opened it has 4. All 4 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/37-10-blight-abatement-fund.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -391,7 +391,7 @@ The City's Blight Abatement Fund is only used when funds from the Community Deve
 | 1 | INTEREST AND RENTALS | yes | 27,463 | 0 | 0 | 0 |
 | 0 | Expenses | yes | 168 | 31 | 13,148 | 132 |
 | 1 | OTHER SERVICES AND CHARGES | yes | 168 | 31 | 13,148 | 132 |
-|  | Revenues Less Expenses | yes (Total line at the foot of the table) | $ 27,295 | $ -31 | $ -13,148 | $ -132 |
+|  | Revenues Less Expenses | yes (line at the foot of the table) | $ 27,295 | $ -31 | $ -13,148 | $ -132 |
 
 ### Historical Commission Fund
 
@@ -399,7 +399,7 @@ The Historical Commission Fund was created in 2022 with the update of the Michig
 
 ### Table 37.11: Historical Commission Fund
 
-[OpenGov table. Shown on the page as a table. When the page opens it shows 5 lines; with every line opened it has 16. All 16 are below; Level 0 is the top level, then the Total line. Full table: tables/37-11-historical-commission-fund.csv]
+[OpenGov table. Shown on the page as a table. When the page opens it shows 5 lines; with every line opened it has 16. All 16 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/37-11-historical-commission-fund.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -419,7 +419,7 @@ The Historical Commission Fund was created in 2022 with the update of the Michig
 | 3 | OTHER OPERATIONAL | no | 0 | 345 | 345 | 345 |
 | 2 | OTHER SERVICES AND FEES | no | 0 | 0 | 0 | 1,666 |
 | 1 | SUPPLIES | yes | 0 | 3,300 | 3,300 | 3,300 |
-|  | Revenues Less Expenses | yes (Total line at the foot of the table) | $ -912 | $ 0 | $ 0 | $ 0 |
+|  | Revenues Less Expenses | yes (line at the foot of the table) | $ -912 | $ 0 | $ 0 | $ 0 |
 
 ## Economic Development
 
@@ -429,7 +429,7 @@ The loan distributions and loan principal repayments do not get reported as expe
 
 ### Table 37.12: Economic Development Programs - Revenues and Expenditures by Type
 
-[OpenGov table. Shown on the page as a table. When the page opens it shows 5 lines; with every line opened it has 6. All 6 are below; Level 0 is the top level, then the Total line. Full table: tables/37-12-economic-development-programs-revenues-a.csv]
+[OpenGov table. Shown on the page as a table. When the page opens it shows 5 lines; with every line opened it has 6. All 6 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/37-12-economic-development-programs-revenues-a.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -439,11 +439,11 @@ The loan distributions and loan principal repayments do not get reported as expe
 | 1 | OTHER REVENUE | yes | 0 | 0 | 0 | 40,000 |
 | 0 | Expenses | yes | 34,176 | 0 | 0 | 0 |
 | 1 | OTHER SERVICES AND CHARGES | yes | 34,176 | 0 | 0 | 0 |
-|  | Revenues Less Expenses | yes (Total line at the foot of the table) | $ 43,678 | $ 62,922 | $ 62,922 | $ 102,922 |
+|  | Revenues Less Expenses | yes (line at the foot of the table) | $ 43,678 | $ 62,922 | $ 62,922 | $ 102,922 |
 
 ### Table 37.13: Business Development Fund
 
-[OpenGov table. Shown on the page as a table. When the page opens it shows 3 lines; with every line opened it has 4. All 4 are below; Level 0 is the top level, then the Total line. Full table: tables/37-13-business-development-fund.csv]
+[OpenGov table. Shown on the page as a table. When the page opens it shows 3 lines; with every line opened it has 4. All 4 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/37-13-business-development-fund.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -451,11 +451,11 @@ The loan distributions and loan principal repayments do not get reported as expe
 | 1 | INTEREST AND RENTALS | yes | 7,932 | 0 | 0 | 0 |
 | 0 | Expenses | yes | 34,176 | 0 | 0 | 0 |
 | 1 | OTHER SERVICES AND CHARGES | no | 34,176 | 0 | 0 | 0 |
-|  | Revenues Less Expenses | yes (Total line at the foot of the table) | $ -26,244 | $ 0 | $ 0 | $ 0 |
+|  | Revenues Less Expenses | yes (line at the foot of the table) | $ -26,244 | $ 0 | $ 0 | $ 0 |
 
 ### Table 37.14: Economic Initiative Fund
 
-[OpenGov table. Shown on the page as a table. When the page opens it shows 1 lines; with every line opened it has 4. All 4 are below; Level 0 is the top level, then the Total line. Full table: tables/37-14-economic-initiative-fund.csv]
+[OpenGov table. Shown on the page as a table. When the page opens it shows 1 lines; with every line opened it has 4. All 4 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/37-14-economic-initiative-fund.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -463,4 +463,4 @@ The loan distributions and loan principal repayments do not get reported as expe
 | 1 | INTEREST AND RENTALS | no | 69,921 | 62,922 | 62,922 | 62,922 |
 | 2 | INTEREST AND INVESTMENT EARNINGS | no | 69,921 | 62,922 | 62,922 | 62,922 |
 | 1 | OTHER REVENUE | no | 0 | 0 | 0 | 40,000 |
-|  | Revenues Less Expenses | yes (Total line at the foot of the table) | $ 69,921 | $ 62,922 | $ 62,922 | $ 102,922 |
+|  | Revenues Less Expenses | yes (line at the foot of the table) | $ 69,921 | $ 62,922 | $ 62,922 | $ 102,922 |

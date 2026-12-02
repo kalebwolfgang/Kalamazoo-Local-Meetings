@@ -68,7 +68,7 @@ Complete Neighborhoods
 - Sports Courts & Trail Surface Maintenance
 ### Table 60.1: Total Revenues and Expenditures
 
-[OpenGov table. Shown on the page as a table. When the page opens it shows 18 lines; with every line opened it has 35. All 35 are below; Level 0 is the top level, then the Total line. Full table: tables/60-1-total-revenues-and-expenditures.csv]
+[OpenGov table. Shown on the page as a table. When the page opens it shows 18 lines; with every line opened it has 35. All 35 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/60-1-total-revenues-and-expenditures.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -107,4 +107,4 @@ Complete Neighborhoods
 | 1 | FRINGE BENEFITS | no | 33,588 | 33,926 | 33,926 | 34,985 |
 | 0 | SUPPLIES | yes | 316 | 9,050 | 9,050 | 11,250 |
 | 1 | OPERATING SUPPLIES | no | 316 | 9,050 | 9,050 | 11,250 |
-|  | Total | yes (Total line at the foot of the table) | $ 21,972,664 | $ 27,871,816 | $ 27,896,316 | $ 29,355,026 |
+|  | Total | yes (line at the foot of the table) | $ 21,972,664 | $ 27,871,816 | $ 27,896,316 | $ 29,355,026 |

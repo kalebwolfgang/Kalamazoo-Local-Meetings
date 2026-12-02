@@ -22,7 +22,7 @@ Projected deficit indicates use of fund balance.
 
 ### Table 59.1: Revenues and Expenditures
 
-[OpenGov table. Shown on the page as a table. When the page opens it shows 9 lines; with every line opened it has 41. All 41 are below; Level 0 is the top level, then the Total line. Full table: tables/59-1-revenues-and-expenditures.csv]
+[OpenGov table. Shown on the page as a table. When the page opens it shows 9 lines; with every line opened it has 41. All 41 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/59-1-revenues-and-expenditures.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -67,4 +67,4 @@ Projected deficit indicates use of fund balance.
 | 3 | PAYROLL TAXES | no | 1,968 | 1,693 | 1,693 | 1,849 |
 | 2 | SALARY RESERVES | no | -113 | 0 | 113 | 0 |
 | 1 | SUPPLIES | yes | 0 | 300 | 300 | 200 |
-|  | Revenues Less Expenses | yes (Total line at the foot of the table) | $ 1,536 | $ -100,003 | $ -100,003 | $ -75,321 |
+|  | Revenues Less Expenses | yes (line at the foot of the table) | $ 1,536 | $ -100,003 | $ -100,003 | $ -75,321 |

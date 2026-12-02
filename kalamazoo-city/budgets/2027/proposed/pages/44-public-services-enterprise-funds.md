@@ -56,7 +56,7 @@ The Wastewater Divisions provides an environmentally sound, convenient, and cont
 
 ### Table 44.1: Wastewater - Operating Expenditures by Division
 
-[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 16 lines; with every line opened it has 54. All 54 are below; Level 0 is the top level, then the Total line. Full table: tables/44-1-wastewater-operating-expenditures-by-div.csv]
+[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 16 lines; with every line opened it has 54. All 54 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/44-1-wastewater-operating-expenditures-by-div.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -114,7 +114,7 @@ The Wastewater Divisions provides an environmentally sound, convenient, and cont
 | 0 | GENERAL GOVERNMENT | yes | 6,398,384 | 6,916,711 | 6,916,711 | 7,629,850 |
 | 1 | DEBT SERVICE | yes | 6,398,384 | 6,916,711 | 6,916,711 | 7,629,850 |
 | 2 | 906 - DEBT SERVICE | yes | 6,398,384 | 6,916,711 | 6,916,711 | 7,629,850 |
-|  | Total | yes (Total line at the foot of the table) | $ 43,920,592 | $ 50,655,492 | $ 51,953,045 | $ 54,720,908 |
+|  | Total | yes (line at the foot of the table) | $ 43,920,592 | $ 50,655,492 | $ 51,953,045 | $ 54,720,908 |
 
 ## Wastewater Positions
 
@@ -133,7 +133,7 @@ The Water Division provides a safe and continuous water supply service to the pu
 - Water Programs
 ### Table 44.2: Water - Operating Expenditures by Division
 
-[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 16 lines; with every line opened it has 52. All 52 are below; Level 0 is the top level, then the Total line. Full table: tables/44-2-water-operating-expenditures-by-division.csv]
+[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 16 lines; with every line opened it has 52. All 52 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/44-2-water-operating-expenditures-by-division.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -189,7 +189,7 @@ The Water Division provides a safe and continuous water supply service to the pu
 | 0 | GENERAL GOVERNMENT | yes | 10,162,947 | 10,403,590 | 10,403,590 | 12,639,223 |
 | 1 | DEBT SERVICE | yes | 10,162,947 | 10,403,590 | 10,403,590 | 12,639,223 |
 | 2 | 906 - DEBT SERVICE | yes | 10,162,947 | 10,403,590 | 10,403,590 | 12,639,223 |
-|  | Total | yes (Total line at the foot of the table) | $ 31,890,690 | $ 35,676,431 | $ 37,523,383 | $ 42,060,213 |
+|  | Total | yes (line at the foot of the table) | $ 31,890,690 | $ 35,676,431 | $ 37,523,383 | $ 42,060,213 |
 
 ## Water Expenditures
 

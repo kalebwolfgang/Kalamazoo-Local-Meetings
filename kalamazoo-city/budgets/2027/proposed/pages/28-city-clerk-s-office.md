@@ -33,7 +33,7 @@ The three divisions within the City Clerk's Office are activities within the Gen
 
 ### Table 28.1: Expenditures by Type - General Fund
 
-[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 4 lines; with every line opened it has 40. All 40 are below; Level 0 is the top level, then the Total line. Full table: tables/28-1-expenditures-by-type-general-fund.csv]
+[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 4 lines; with every line opened it has 40. All 40 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/28-1-expenditures-by-type-general-fund.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -77,7 +77,7 @@ The three divisions within the City Clerk's Office are activities within the Gen
 | 1 | OTHER | no | 70,655 | 0 | 0 | 4,500 |
 | 0 | CAPITAL OUTLAY | yes | 16,680 | 0 | 0 | 0 |
 | 1 | CAPITAL OUTLAY | no | 16,680 | 0 | 0 | 0 |
-|  | Total | yes (Total line at the foot of the table) | $ 1,297,976 | $ 1,882,777 | $ 1,882,777 | $ 1,516,803 |
+|  | Total | yes (line at the foot of the table) | $ 1,297,976 | $ 1,882,777 | $ 1,882,777 | $ 1,516,803 |
 
 ## Department Positions
 

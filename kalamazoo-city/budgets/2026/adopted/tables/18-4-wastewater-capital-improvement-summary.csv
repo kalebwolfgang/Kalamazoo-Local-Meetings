@@ -1,0 +1,18 @@
+page,page_title,table,table_title,row,level,path,line,shown_when_page_opens,2024 Actuals,2025 Amended Budget,2025 Adopted Budget,2026 Proposed Budget
+18,Enterprise Funds,18.4,Wastewater - Capital Improvement Summary,1,0,Revenues,Revenues,yes,"$ 10,674,850","$ 40,616,280","$ 12,269,688","$ 26,286,250"
+18,Enterprise Funds,18.4,Wastewater - Capital Improvement Summary,2,1,Revenues > OTHER FINANCING SOURCES,OTHER FINANCING SOURCES,yes,"10,667,460",0,"12,269,688","26,286,250"
+18,Enterprise Funds,18.4,Wastewater - Capital Improvement Summary,3,2,Revenues > OTHER FINANCING SOURCES > DEBT FINANCING,DEBT FINANCING,no,"10,667,460",0,"12,269,688","26,286,250"
+18,Enterprise Funds,18.4,Wastewater - Capital Improvement Summary,4,1,Revenues > OTHER REVENUE,OTHER REVENUE,yes,"7,390","39,609,552",0,0
+18,Enterprise Funds,18.4,Wastewater - Capital Improvement Summary,5,2,Revenues > OTHER REVENUE > USE OF RESERVES (BUDGET ONLY),USE OF RESERVES (BUDGET ONLY),no,0,"39,609,552",0,0
+18,Enterprise Funds,18.4,Wastewater - Capital Improvement Summary,6,3,Revenues > OTHER REVENUE > USE OF RESERVES (BUDGET ONLY) > USE OF RESERVES (BUDGET ONLY),USE OF RESERVES (BUDGET ONLY),no,0,"39,609,552",0,0
+18,Enterprise Funds,18.4,Wastewater - Capital Improvement Summary,7,2,Revenues > OTHER REVENUE > CONTRIBUTIONS AND DONATIONS,CONTRIBUTIONS AND DONATIONS,no,"7,390",0,0,0
+18,Enterprise Funds,18.4,Wastewater - Capital Improvement Summary,8,1,Revenues > STATE GRANTS,STATE GRANTS,yes,0,"1,006,728",0,0
+18,Enterprise Funds,18.4,Wastewater - Capital Improvement Summary,9,0,Expenses,Expenses,yes,"13,250,369","40,616,280","12,269,688","26,286,250"
+18,Enterprise Funds,18.4,Wastewater - Capital Improvement Summary,10,1,Expenses > CAPITAL OUTLAY,CAPITAL OUTLAY,yes,"11,585,733","40,408,997","12,269,688","26,286,250"
+18,Enterprise Funds,18.4,Wastewater - Capital Improvement Summary,11,2,Expenses > CAPITAL OUTLAY > CAPITAL OUTLAY,CAPITAL OUTLAY,no,"11,585,733","40,408,997","12,269,688","26,286,250"
+18,Enterprise Funds,18.4,Wastewater - Capital Improvement Summary,12,1,Expenses > OTHER SERVICES AND CHARGES,OTHER SERVICES AND CHARGES,yes,"1,550,400","188,296",0,0
+18,Enterprise Funds,18.4,Wastewater - Capital Improvement Summary,13,2,Expenses > OTHER SERVICES AND CHARGES > SERVICES,SERVICES,no,"1,543,134","188,296",0,0
+18,Enterprise Funds,18.4,Wastewater - Capital Improvement Summary,14,3,Expenses > OTHER SERVICES AND CHARGES > SERVICES > PROFESSIONAL AND CONTRACTUAL SERVICES,PROFESSIONAL AND CONTRACTUAL SERVICES,no,"1,543,134","188,296",0,0
+18,Enterprise Funds,18.4,Wastewater - Capital Improvement Summary,15,2,Expenses > OTHER SERVICES AND CHARGES > RENTALS,RENTALS,no,"7,266",0,0,0
+18,Enterprise Funds,18.4,Wastewater - Capital Improvement Summary,16,1,Expenses > SUPPLIES,SUPPLIES,yes,"114,236","18,987",0,0
+18,Enterprise Funds,18.4,Wastewater - Capital Improvement Summary,17,,Revenues Less Expenses,Revenues Less Expenses,yes (line at the foot of the table),"$ -2,575,520",$ 0,$ 0,$ 0

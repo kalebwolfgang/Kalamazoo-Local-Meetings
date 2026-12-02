@@ -28,7 +28,7 @@ Projected deficit indicates use of fund balance.
 
 ### Table 56.1: Brownfield Redevelopment Authority (BRA) - Revenues and Expenditures
 
-[OpenGov table. Shown on the page as a table. When the page opens it shows 11 lines; with every line opened it has 58. All 58 are below; Level 0 is the top level, then the Total line. Full table: tables/56-1-brownfield-redevelopment-authority-bra-r.csv]
+[OpenGov table. Shown on the page as a table. When the page opens it shows 11 lines; with every line opened it has 58. All 58 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/56-1-brownfield-redevelopment-authority-bra-r.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -90,7 +90,7 @@ Projected deficit indicates use of fund balance.
 | 3 | OTHER DEBT PRINCIPAL | no | 14,781 | 15,003 | 15,003 | 15,228 |
 | 2 | OTHER DEBT INTEREST AND COSTS | no | 1,624 | 1,402 | 1,402 | 1,177 |
 | 1 | SUPPLIES | yes | 180 | 5,000 | 5,000 | 1,500 |
-|  | Revenues Less Expenses | yes (Total line at the foot of the table) | $ 61,072 | $ -30,582 | $ -51,362 | $ 68,773 |
+|  | Revenues Less Expenses | yes (line at the foot of the table) | $ 61,072 | $ -30,582 | $ -51,362 | $ 68,773 |
 
 ## Local Brownfield Revolving Fund (LBRF)
 
@@ -100,7 +100,7 @@ Projected deficit indicates use of fund balance.
 
 ### Table 56.2: Local Brownfield Revolving Fund (LBRF) - Revenues and Expenditures
 
-[OpenGov table. Shown on the page as a table. When the page opens it shows 5 lines; with every line opened it has 6. All 6 are below; Level 0 is the top level, then the Total line. Full table: tables/56-2-local-brownfield-revolving-fund-lbrf-rev.csv]
+[OpenGov table. Shown on the page as a table. When the page opens it shows 5 lines; with every line opened it has 6. All 6 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/56-2-local-brownfield-revolving-fund-lbrf-rev.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -110,4 +110,4 @@ Projected deficit indicates use of fund balance.
 | 1 | INTEREST AND RENTALS | yes | 201,235 | 128,000 | 128,000 | 126,000 |
 | 0 | Expenses | yes | 33,795 | 1,640,000 | 1,640,000 | 1,315,000 |
 | 1 | OTHER SERVICES AND CHARGES | yes | 33,795 | 1,640,000 | 1,640,000 | 1,315,000 |
-|  | Revenues Less Expenses | yes (Total line at the foot of the table) | $ 502,049 | $ -1,270,982 | $ -1,270,982 | $ -953,308 |
+|  | Revenues Less Expenses | yes (line at the foot of the table) | $ 502,049 | $ -1,270,982 | $ -1,270,982 | $ -953,308 |

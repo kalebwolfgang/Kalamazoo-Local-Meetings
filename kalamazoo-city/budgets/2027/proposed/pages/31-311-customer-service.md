@@ -27,7 +27,7 @@ Established to simplify access to City services, Kalamazoo 311 provides a single
 
 ### Table 31.1: Expenditures by Type - General Fund
 
-[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 4 lines; with every line opened it has 23. All 23 are below; Level 0 is the top level, then the Total line. Full table: tables/31-1-expenditures-by-type-general-fund.csv]
+[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 4 lines; with every line opened it has 23. All 23 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/31-1-expenditures-by-type-general-fund.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -54,7 +54,7 @@ Established to simplify access to City services, Kalamazoo 311 provides a single
 | 1 | OPERATING SUPPLIES | no | 5,129 | 5,700 | 5,700 | 6,200 |
 | 0 | CAPITAL OUTLAY | yes | 0 | 200 | 200 | 200 |
 | 1 | CAPITAL OUTLAY | no | 0 | 200 | 200 | 200 |
-|  | Total | yes (Total line at the foot of the table) | $ 799,750 | $ 872,738 | $ 872,738 | $ 931,792 |
+|  | Total | yes (line at the foot of the table) | $ 799,750 | $ 872,738 | $ 872,738 | $ 931,792 |
 
 ## Department Positions
 

@@ -26,7 +26,7 @@ The facilities maintained are the Harrison Facility, Stockbridge Facility, Water
 
 ### Table 42.1: Expenditures by Type - General Fund
 
-[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 4 lines; with every line opened it has 53. All 53 are below; Level 0 is the top level, then the Total line. Full table: tables/42-1-expenditures-by-type-general-fund.csv]
+[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 4 lines; with every line opened it has 53. All 53 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/42-1-expenditures-by-type-general-fund.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -83,7 +83,7 @@ The facilities maintained are the Harrison Facility, Stockbridge Facility, Water
 | 1 | OTHER | no | 16,332 | 30,500 | 120,500 | 128,300 |
 | 0 | CAPITAL OUTLAY | yes | 75,255 | 138,000 | 178,000 | 158,000 |
 | 1 | CAPITAL OUTLAY | no | 75,255 | 138,000 | 178,000 | 158,000 |
-|  | Total | yes (Total line at the foot of the table) | $ 7,140,768 | $ 8,173,898 | $ 8,703,673 | $ 8,709,447 |
+|  | Total | yes (line at the foot of the table) | $ 7,140,768 | $ 8,173,898 | $ 8,703,673 | $ 8,709,447 |
 
 ## Department Positions
 
@@ -108,7 +108,7 @@ The graph and table below does not include debt service (other financing sources
 
 ### Table 42.2: Public Services - Expenditures by Fund
 
-[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 5 lines; with every line opened it has 15. All 15 are below; Level 0 is the top level, then the Total line. Full table: tables/42-2-public-services-expenditures-by-fund.csv]
+[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 5 lines; with every line opened it has 15. All 15 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/42-2-public-services-expenditures-by-fund.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -127,4 +127,4 @@ The graph and table below does not include debt service (other financing sources
 | 3 | (203) LOCAL STREET FUND | no | 2,718,695 | 2,866,398 | 2,869,206 | 3,033,912 |
 | 2 | OTHER SPECIAL REVENUE | no | 537,468 | 670,632 | 670,632 | 811,516 |
 | 1 | GENERAL FUNDS | no | 7,140,768 | 8,173,898 | 8,703,673 | 8,709,447 |
-|  | Total | yes (Total line at the foot of the table) | $ 79,941,465 | $ 90,579,368 | $ 107,495,746 | $ 99,758,777 |
+|  | Total | yes (line at the foot of the table) | $ 79,941,465 | $ 90,579,368 | $ 107,495,746 | $ 99,758,777 |

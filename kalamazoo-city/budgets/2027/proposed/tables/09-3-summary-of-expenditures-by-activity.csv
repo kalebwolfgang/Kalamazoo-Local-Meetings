@@ -504,4 +504,4 @@ page,page_title,table,table_title,row,level,path,line,shown_when_page_opens,2025
 9,Expenditure Summary by Fund,9.3,Summary of Expenditures - by Activity,503,0,INTERNAL AUDIT,INTERNAL AUDIT,yes,"113,826","120,359","120,359","124,549"
 9,Expenditure Summary by Fund,9.3,Summary of Expenditures - by Activity,504,1,INTERNAL AUDIT > GENERAL GOVERNMENT,GENERAL GOVERNMENT,yes,"113,826","120,359","120,359","124,549"
 9,Expenditure Summary by Fund,9.3,Summary of Expenditures - by Activity,505,2,INTERNAL AUDIT > GENERAL GOVERNMENT > 223 - INTERNAL AUDIT,223 - INTERNAL AUDIT,yes,"113,826","120,359","120,359","124,549"
-9,Expenditure Summary by Fund,9.3,Summary of Expenditures - by Activity,506,,Total,Total,yes (Total line at the foot of the table),"$ 276,904,220","$ 344,425,510","$ 634,232,682","$ 328,593,488"
+9,Expenditure Summary by Fund,9.3,Summary of Expenditures - by Activity,506,,Total,Total,yes (line at the foot of the table),"$ 276,904,220","$ 344,425,510","$ 634,232,682","$ 328,593,488"

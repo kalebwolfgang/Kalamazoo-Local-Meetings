@@ -11,7 +11,7 @@ This page provides the summary of all expenditures for all funds budgeted by the
 
 ### Table 9.1: Expenditure Summary - All Funds
 
-[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 30 lines; with every line opened it has 41. All 41 are below; Level 0 is the top level, then the Total line. Full table: tables/09-1-expenditure-summary-all-funds.csv]
+[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 30 lines; with every line opened it has 41. All 41 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/09-1-expenditure-summary-all-funds.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -56,11 +56,11 @@ This page provides the summary of all expenditures for all funds budgeted by the
 | 2 | CAPITAL IMPROVEMENT PROGRAM | yes | 17,120,855 | 9,159,111 | 34,589,039 | 9,001,489 |
 | 3 | (401) CAPITAL PROJECTS FUND | no | 17,120,855 | 9,159,111 | 34,589,039 | 9,001,489 |
 | 2 | STREETS | yes | 1,061,408 | 2,258,872 | 2,258,872 | 0 |
-|  | Total | yes (Total line at the foot of the table) | $ 276,904,220 | $ 344,425,510 | $ 634,232,682 | $ 328,593,488 |
+|  | Total | yes (line at the foot of the table) | $ 276,904,220 | $ 344,425,510 | $ 634,232,682 | $ 328,593,488 |
 
 ### Table 9.2: Summary of Expenditures - by Fund
 
-[OpenGov table. Shown on the page as a table. When the page opens it shows 30 lines; with every line opened it has 41. All 41 are below; Level 0 is the top level, then the Total line. Full table: tables/09-2-summary-of-expenditures-by-fund.csv]
+[OpenGov table. Shown on the page as a table. When the page opens it shows 30 lines; with every line opened it has 41. All 41 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/09-2-summary-of-expenditures-by-fund.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -105,11 +105,11 @@ This page provides the summary of all expenditures for all funds budgeted by the
 | 2 | CAPITAL IMPROVEMENT PROGRAM | yes | 17,120,855 | 9,159,111 | 34,589,039 | 9,001,489 |
 | 3 | (401) CAPITAL PROJECTS FUND | no | 17,120,855 | 9,159,111 | 34,589,039 | 9,001,489 |
 | 2 | STREETS | yes | 1,061,408 | 2,258,872 | 2,258,872 | 0 |
-|  | Total | yes (Total line at the foot of the table) | $ 276,904,220 | $ 344,425,510 | $ 634,232,682 | $ 328,593,488 |
+|  | Total | yes (line at the foot of the table) | $ 276,904,220 | $ 344,425,510 | $ 634,232,682 | $ 328,593,488 |
 
 ### Table 9.3: Summary of Expenditures - by Activity
 
-[OpenGov table. Shown on the page as a table. When the page opens it shows 161 lines; with every line opened it has 505. All 505 are below; Level 0 is the top level, then the Total line. Full table: tables/09-3-summary-of-expenditures-by-activity.csv]
+[OpenGov table. Shown on the page as a table. When the page opens it shows 161 lines; with every line opened it has 505. All 505 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/09-3-summary-of-expenditures-by-activity.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -618,7 +618,7 @@ This page provides the summary of all expenditures for all funds budgeted by the
 | 0 | INTERNAL AUDIT | yes | 113,826 | 120,359 | 120,359 | 124,549 |
 | 1 | GENERAL GOVERNMENT | yes | 113,826 | 120,359 | 120,359 | 124,549 |
 | 2 | 223 - INTERNAL AUDIT | yes | 113,826 | 120,359 | 120,359 | 124,549 |
-|  | Total | yes (Total line at the foot of the table) | $ 276,904,220 | $ 344,425,510 | $ 634,232,682 | $ 328,593,488 |
+|  | Total | yes (line at the foot of the table) | $ 276,904,220 | $ 344,425,510 | $ 634,232,682 | $ 328,593,488 |
 
 Further information on these funds are included within this budget document through these links:
 

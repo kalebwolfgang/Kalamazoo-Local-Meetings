@@ -65,4 +65,4 @@ page,page_title,table,table_title,row,level,path,line,shown_when_page_opens,2025
 8,Budget Overview,8.4,General Fund - Expenditures by Department,64,1,CITY COMMISSION > GENERAL GOVERNMENT,GENERAL GOVERNMENT,no,"227,881","199,880","320,066","199,880"
 8,Budget Overview,8.4,General Fund - Expenditures by Department,65,0,INTERNAL AUDIT,INTERNAL AUDIT,yes,"113,826","120,359","120,359","124,549"
 8,Budget Overview,8.4,General Fund - Expenditures by Department,66,1,INTERNAL AUDIT > GENERAL GOVERNMENT,GENERAL GOVERNMENT,no,"113,826","120,359","120,359","124,549"
-8,Budget Overview,8.4,General Fund - Expenditures by Department,67,,Total,Total,yes (Total line at the foot of the table),"$ 86,547,222","$ 87,079,820","$ 90,322,856","$ 88,198,387"
+8,Budget Overview,8.4,General Fund - Expenditures by Department,67,,Total,Total,yes (line at the foot of the table),"$ 86,547,222","$ 87,079,820","$ 90,322,856","$ 88,198,387"

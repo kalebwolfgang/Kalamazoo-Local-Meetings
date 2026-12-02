@@ -11,7 +11,7 @@ The Downtown Economic Growth Authority was created as a tax-increment financing 
 
 ### Table 58.1: Downtown Economic Growth Authority (DEGA) - Revenues and Expenditures
 
-[OpenGov table. Shown on the page as a table. When the page opens it shows 11 lines; with every line opened it has 49. All 49 are below; Level 0 is the top level, then the Total line. Full table: tables/58-1-downtown-economic-growth-authority-dega.csv]
+[OpenGov table. Shown on the page as a table. When the page opens it shows 11 lines; with every line opened it has 49. All 49 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/58-1-downtown-economic-growth-authority-dega.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -64,4 +64,4 @@ The Downtown Economic Growth Authority was created as a tax-increment financing 
 | 3 | BASE PAY | no | 0 | 57,582 | 56,082 | 159,999 |
 | 2 | FRINGE BENEFITS | no | 0 | 22,418 | 22,418 | 22,401 |
 | 1 | SUPPLIES | yes | 152 | 0 | 0 | 2,500 |
-|  | Revenues Less Expenses | yes (Total line at the foot of the table) | $ 170,390 | $ -153,205 | $ -109,705 | $ 914 |
+|  | Revenues Less Expenses | yes (line at the foot of the table) | $ 170,390 | $ -153,205 | $ -109,705 | $ 914 |

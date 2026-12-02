@@ -11,7 +11,7 @@ These funds are used to account for operations that provide services financed pr
 
 ### Table 22.1: Total Expenditures by Fund
 
-[OpenGov table. Shown on the page as a table. When the page opens it shows 3 lines; with every line opened it has 6. All 6 are below; Level 0 is the top level, then the Total line. Full table: tables/22-1-total-expenditures-by-fund.csv]
+[OpenGov table. Shown on the page as a table. When the page opens it shows 3 lines; with every line opened it has 6. All 6 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/22-1-total-expenditures-by-fund.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -21,11 +21,11 @@ These funds are used to account for operations that provide services financed pr
 | 1 | (590) SEWER FUND | no | 56,257,677 | 76,941,742 | 106,518,491 | 75,007,383 |
 | 0 | PARKING | yes | 2,627,221 | 3,000,321 | 3,000,321 | 2,969,939 |
 | 1 | (514) PARKING SYSTEM FUND | no | 2,627,221 | 3,000,321 | 3,000,321 | 2,969,939 |
-|  | Total | yes (Total line at the foot of the table) | $ 126,436,836 | $ 158,421,494 | $ 350,908,147 | $ 172,066,431 |
+|  | Total | yes (line at the foot of the table) | $ 126,436,836 | $ 158,421,494 | $ 350,908,147 | $ 172,066,431 |
 
 ### Table 22.2: Total Enterprise Funds - Revenues and Expenditures
 
-[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 15 lines; with every line opened it has 168. All 168 are below; Level 0 is the top level, then the Total line. Full table: tables/22-2-total-enterprise-funds-revenues-and-expe.csv]
+[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 15 lines; with every line opened it has 168. All 168 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/22-2-total-enterprise-funds-revenues-and-expe.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -197,11 +197,11 @@ These funds are used to account for operations that provide services financed pr
 | 3 | REPAIR AND MAINTENANCE | no | 203,941 | 260,000 | 320,090 | 301,890 |
 | 2 | CITY EQUIPMENT SUPPLIES | no | 46,773 | 310,200 | 310,200 | 296,700 |
 | 1 | OTHER FINANCING USES | yes | 933,066 | 973,614 | 973,614 | 962,982 |
-|  | Revenues Less Expenses | yes (Total line at the foot of the table) | $ 11,579,250 | $ 6,674,767 | $ 3,530,304 | $ 5,249,982 |
+|  | Revenues Less Expenses | yes (line at the foot of the table) | $ 11,579,250 | $ 6,674,767 | $ 3,530,304 | $ 5,249,982 |
 
 ### Table 22.3: Enterprise Funds Total Revenue and Expenditures - by Type
 
-[OpenGov table. Shown on the page as a table. When the page opens it shows 15 lines; with every line opened it has 168. All 168 are below; Level 0 is the top level, then the Total line. Full table: tables/22-3-enterprise-funds-total-revenue-and-expen.csv]
+[OpenGov table. Shown on the page as a table. When the page opens it shows 15 lines; with every line opened it has 168. All 168 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/22-3-enterprise-funds-total-revenue-and-expen.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -373,7 +373,7 @@ These funds are used to account for operations that provide services financed pr
 | 3 | REPAIR AND MAINTENANCE | no | 203,941 | 260,000 | 320,090 | 301,890 |
 | 2 | CITY EQUIPMENT SUPPLIES | no | 46,773 | 310,200 | 310,200 | 296,700 |
 | 1 | OTHER FINANCING USES | yes | 933,066 | 973,614 | 973,614 | 962,982 |
-|  | Revenues Less Expenses | yes (Total line at the foot of the table) | $ 11,579,250 | $ 6,674,767 | $ 3,530,304 | $ 5,249,982 |
+|  | Revenues Less Expenses | yes (line at the foot of the table) | $ 11,579,250 | $ 6,674,767 | $ 3,530,304 | $ 5,249,982 |
 
 ### Enterprise Funds - By Fund
 

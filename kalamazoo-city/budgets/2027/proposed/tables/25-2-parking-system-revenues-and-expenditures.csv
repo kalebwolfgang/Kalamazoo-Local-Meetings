@@ -31,4 +31,4 @@ page,page_title,table,table_title,row,level,path,line,shown_when_page_opens,2025
 25,Enterprise Fund - Parking System,25.2,Parking System - Revenues and Expenditures,30,1,Expenses > SUPPLIES,SUPPLIES,yes,0,"18,720","18,720","17,640"
 25,Enterprise Fund - Parking System,25.2,Parking System - Revenues and Expenditures,31,2,Expenses > SUPPLIES > OTHER,OTHER,no,0,"18,720","18,720","17,640"
 25,Enterprise Fund - Parking System,25.2,Parking System - Revenues and Expenditures,32,1,Expenses > DEBT SERVICE,DEBT SERVICE,yes,750,0,0,0
-25,Enterprise Fund - Parking System,25.2,Parking System - Revenues and Expenditures,33,,Revenues Less Expenses,Revenues Less Expenses,yes (Total line at the foot of the table),"$ -597,734","$ -970,228","$ -970,228","$ -872,871"
+25,Enterprise Fund - Parking System,25.2,Parking System - Revenues and Expenditures,33,,Revenues Less Expenses,Revenues Less Expenses,yes (line at the foot of the table),"$ -597,734","$ -970,228","$ -970,228","$ -872,871"

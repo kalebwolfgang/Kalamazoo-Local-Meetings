@@ -25,4 +25,4 @@ page,page_title,table,table_title,row,level,path,line,shown_when_page_opens,2025
 27,City Attorney's Office,27.1,Expenditures by Type - General Fund,24,1,SUPPLIES > OTHER,OTHER,no,398,"2,500","2,500","2,500"
 27,City Attorney's Office,27.1,Expenditures by Type - General Fund,25,0,CAPITAL OUTLAY,CAPITAL OUTLAY,yes,120,0,0,0
 27,City Attorney's Office,27.1,Expenditures by Type - General Fund,26,1,CAPITAL OUTLAY > CAPITAL OUTLAY,CAPITAL OUTLAY,no,120,0,0,0
-27,City Attorney's Office,27.1,Expenditures by Type - General Fund,27,,Total,Total,yes (Total line at the foot of the table),"$ 1,173,881","$ 1,218,623","$ 1,218,623","$ 1,252,932"
+27,City Attorney's Office,27.1,Expenditures by Type - General Fund,27,,Total,Total,yes (line at the foot of the table),"$ 1,173,881","$ 1,218,623","$ 1,218,623","$ 1,252,932"

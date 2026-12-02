@@ -112,7 +112,7 @@ The photo above is of two fire fighters at a firetruck removing the fire hose wh
 
 ### Table 40.1: Expenditures by Type - General Fund
 
-[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 5 lines; with every line opened it has 66. All 66 are below; Level 0 is the top level, then the Total line. Full table: tables/40-1-expenditures-by-type-general-fund.csv]
+[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 5 lines; with every line opened it has 66. All 66 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/40-1-expenditures-by-type-general-fund.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -182,7 +182,7 @@ The photo above is of two fire fighters at a firetruck removing the fire hose wh
 | 1 | CAPITAL OUTLAY | no | 842,200 | 550,500 | 572,858 | 575,100 |
 | 0 | OTHER FINANCING USES | yes | 19,598 | 0 | 0 | 0 |
 | 1 | TRANSFERS OUT | no | 19,598 | 0 | 0 | 0 |
-|  | Total | yes (Total line at the foot of the table) | $ 40,007,889 | $ 41,130,423 | $ 41,165,705 | $ 43,025,784 |
+|  | Total | yes (line at the foot of the table) | $ 40,007,889 | $ 41,130,423 | $ 41,165,705 | $ 43,025,784 |
 
 ## Department Positions
 
@@ -205,7 +205,7 @@ In addition to the General Fund, the Public Safety department manages several pr
 
 ### Table 40.2: Public Safety - Expenditures by Fund
 
-[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 4 lines; with every line opened it has 8. All 8 are below; Level 0 is the top level, then the Total line. Full table: tables/40-2-public-safety-expenditures-by-fund.csv]
+[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 4 lines; with every line opened it has 8. All 8 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/40-2-public-safety-expenditures-by-fund.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -217,4 +217,4 @@ In addition to the General Fund, the Public Safety department manages several pr
 | 0 | OTHER SPECIAL REVENUE | yes | 428,718 | 201,633 | 201,633 | 581,288 |
 | 1 | (265) DRUG LAW ENFORCEMENT FUND | no | 428,718 | 201,633 | 201,633 | 281,288 |
 | 1 | (284) OPIOID SETTLEMENT FUND | no | 0 | 0 | 0 | 300,000 |
-|  | Total | yes (Total line at the foot of the table) | $ 41,331,858 | $ 41,332,056 | $ 46,014,896 | $ 43,607,072 |
+|  | Total | yes (line at the foot of the table) | $ 41,331,858 | $ 41,332,056 | $ 46,014,896 | $ 43,607,072 |

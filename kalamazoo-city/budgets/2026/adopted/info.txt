@@ -1,0 +1,36 @@
+City of Kalamazoo 2026 Adopted Budget (fiscal year January 1 to December 31, 2026)
+
+Kind: Adopted budget, as an OpenGov online budget book (no PDF version was found).
+Original: https://stories.opengov.com/kalamazoocity/833ae5bf-8315-45e6-bafe-fd995ab3b5cf/published/8Z2S0lyqU
+Linked from: the City's Budgets and Financial Reports page ("2026 Adopted Budget"). The agenda for the December 8, 2025 budget work session (item F1, "Proposed FY 2026 Budget Book") links to this same book, so the proposed version was updated in place and is not available separately.
+Transmittal letter: from James K. Ritsema, ICMA-CM, City Manager, dated November 18, 2025 (page 3).
+Saved: December 2, 2026, by the raw-inputs download job.
+
+Where it came up at the City Commission (see those meeting folders):
+- November 17, 2025 Business Meeting, G5: resolution setting the public hearing for December 15, 2025 (approved 7-0).
+- December 8, 2025 Budget Work Session, F1: review of the proposed FY2026 budget (presentation and questions, no action).
+- December 15, 2025 Business Meeting, F1: public hearing on the proposed FY2026 budget (no action; a subcommittee was created by consensus).
+- January 5, 2026 Business Meeting, H1: resolution adopting the 2026 appropriation and millage (Resolution 26-04, approved 7-0), with the component unit budgets as H1a to H1e.
+
+What is here:
+- pages/: all 57 pages of the book in table of contents order, with every table typed out in full where it sits on the page and every picture typed in or described. index.csv lists the pages with their section and link.
+- tables/: every OpenGov table on its own, one CSV per table (85 tables, including 3 data lists).
+- pictures.csv: the 144 pictures. This year's book puts many tables in as pictures (fund structure, fund balance, tax levy, debt schedule, the five-year plans and assumptions, performance measures, prior year project measures, and the capital program and approved project lists), so they are typed in here in full.
+- checks.txt: the check of every OpenGov table against OpenGov's own export.
+
+How the tables and pictures were read:
+- 82 OpenGov breakdown tables and charts were opened to the lowest level OpenGov offers (see the 2027 Proposed Budget info.txt for how). The 3 data lists (full-time and part-time headcount, and the 502-line Position Details 2024-2026) were read row by row; the row counts match the count OpenGov shows.
+- Table pictures: the text was read by software and then checked against each picture by eye on December 2, 2026. Every capital program picture (pages 42 to 46) was also matched line by line to the 2026 CIP list PDF: all 252 project lines match (code, name, start year, funding source and all six years). Numeric tables were checked for arithmetic (rows to totals, revenue less expenditure, beginning plus change to ending balance).
+- Photos are described briefly; people are not named unless the page names them.
+
+Checks (December 2, 2026):
+- 81 of the 82 breakdown tables match OpenGov's own export number for number. Table 10.1 shows "Revenues Less Expenses" for 2026 Adopted as -9,250,500 on the page, while OpenGov's export of the same table says -9,250,501 ($1, rounding).
+- The typed table pictures add up, apart from $1 rounding differences listed in each picture's note, and these points:
+  - General Fund five year plan (page 38): for 2025 Projected Year End, the ending fund balance (20,731,431) is $219,351 more than the beginning balance (21,670,557) plus the deficit (1,158,477). The difference is all in the designated balance (4,520,775 to 4,740,126). The table does not explain it.
+  - Capital funding charts (page 8): both charts add to $128,184,321. (The 2027 Proposed Budget shows the 2026 Adopted capital total as $128,184,371 in its table 9.3.)
+- During reading, the software misread several numbers (for example 2,900,000 for 2,500,000, 506,832,591 for 596,832,591); each was caught by the checks and fixed from the picture.
+
+Possible record issues (only possible; they may have a plain explanation):
+- Possible record issue: the transmittal letter is from "James K. Ritsema, ICMA-CM, City Manager" and dated November 18, 2025. This archive's records show Jim Ritsema as City Manager through the November 17, 2025 Business Meeting, where the Commission approved an employment agreement with Patsy Moore as Interim City Manager (2025-11-17 minutes). This is only possible: the letter may have been written before the change and dated later, or the change may have taken effect after November 18. Who made it: the City Manager's Office (signed James K. Ritsema). Who approved it: it introduces the budget the City Commission adopted on January 5, 2026 (Resolution 26-04, 7-0).
+
+Note: the book was updated after adoption. Its organization chart (page 4) shows staff hired in 2026 (Assistant City Manager Rebekah Kik, Community Planning and Economic Development Director Antonio Mitchell, Information Technology Director Tim Dubois), so some pages reflect 2026, not the date of adoption.

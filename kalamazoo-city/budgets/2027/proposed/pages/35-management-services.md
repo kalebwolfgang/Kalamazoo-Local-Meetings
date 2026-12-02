@@ -49,7 +49,7 @@ The above divisions are all activities within the General Fund budget, except th
 
 ### Table 35.1: Expenditures by Type - General Fund
 
-[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 4 lines; with every line opened it has 32. All 32 are below; Level 0 is the top level, then the Total line. Full table: tables/35-1-expenditures-by-type-general-fund.csv]
+[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 4 lines; with every line opened it has 32. All 32 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/35-1-expenditures-by-type-general-fund.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -85,7 +85,7 @@ The above divisions are all activities within the General Fund budget, except th
 | 1 | OTHER | no | 21,815 | 5,745 | 5,745 | 5,745 |
 | 0 | CAPITAL OUTLAY | yes | 6,283 | 5,000 | 5,000 | 5,000 |
 | 1 | CAPITAL OUTLAY | no | 6,283 | 5,000 | 5,000 | 5,000 |
-|  | Total | yes (Total line at the foot of the table) | $ 4,268,857 | $ 4,609,804 | $ 4,636,806 | $ 4,778,206 |
+|  | Total | yes (line at the foot of the table) | $ 4,268,857 | $ 4,609,804 | $ 4,636,806 | $ 4,778,206 |
 
 ## Department Positions
 

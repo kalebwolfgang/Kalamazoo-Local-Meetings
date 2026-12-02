@@ -21,7 +21,7 @@ The Internal Audit Department is an activity within the General Fund budget.
 - Provide quality control, accountability, and aim to deter and prevent fraud and abuse.
 ### Table 30.1: Department Expenditures - General Fund
 
-[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 3 lines; with every line opened it has 12. All 12 are below; Level 0 is the top level, then the Total line. Full table: tables/30-1-department-expenditures-general-fund.csv]
+[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 3 lines; with every line opened it has 12. All 12 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/30-1-department-expenditures-general-fund.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -37,7 +37,7 @@ The Internal Audit Department is an activity within the General Fund budget.
 | 1 | COMMUNICATIONS | no | 528 | 690 | 690 | 690 |
 | 0 | SUPPLIES | yes | 64 | 200 | 200 | 200 |
 | 1 | OPERATING SUPPLIES | no | 64 | 200 | 200 | 200 |
-|  | Total | yes (Total line at the foot of the table) | $ 113,826 | $ 120,359 | $ 120,359 | $ 124,549 |
+|  | Total | yes (line at the foot of the table) | $ 113,826 | $ 120,359 | $ 120,359 | $ 124,549 |
 
 ## Department Positions
 

@@ -11,7 +11,7 @@ Internal Service Funds are used to account for the financing of goods or service
 
 ### Table 55.1: Insurance Fund - Revenue and Expenditures
 
-[OpenGov table. Shown on the page as a table. When the page opens it shows 10 lines; with every line opened it has 68. All 68 are below; Level 0 is the top level, then the Total line. Full table: tables/55-1-insurance-fund-revenue-and-expenditures.csv]
+[OpenGov table. Shown on the page as a table. When the page opens it shows 10 lines; with every line opened it has 68. All 68 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/55-1-insurance-fund-revenue-and-expenditures.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -83,11 +83,11 @@ Internal Service Funds are used to account for the financing of goods or service
 | 1 | OTHER FINANCING USES | yes | 2,175,000 | 2,500,000 | 2,500,000 | 2,500,000 |
 | 2 | TRANSFERS OUT | no | 2,175,000 | 2,500,000 | 2,500,000 | 2,500,000 |
 | 1 | SUPPLIES | yes | 15,454 | 25,000 | 25,000 | 25,000 |
-|  | Revenues Less Expenses | yes (Total line at the foot of the table) | $ -1,177,817 | $ -3,588,703 | $ -3,773,532 | $ -1,370,344 |
+|  | Revenues Less Expenses | yes (line at the foot of the table) | $ -1,177,817 | $ -3,588,703 | $ -3,773,532 | $ -1,370,344 |
 
 ### Table 55.2: Insurance Fund by Program
 
-[OpenGov table. Shown on the page as a table. When the page opens it shows 4 lines; with every line opened it has 20. All 20 are below; Level 0 is the top level, then the Total line. Full table: tables/55-2-insurance-fund-by-program.csv]
+[OpenGov table. Shown on the page as a table. When the page opens it shows 4 lines; with every line opened it has 20. All 20 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/55-2-insurance-fund-by-program.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -111,4 +111,4 @@ Internal Service Funds are used to account for the financing of goods or service
 | 0 | GENERAL GOVERNMENT | yes | 2,175,000 | 2,500,000 | 2,500,000 | 2,500,000 |
 | 1 | TRANSFERS OUT AND OTHER FINANCING USES | yes | 2,175,000 | 2,500,000 | 2,500,000 | 2,500,000 |
 | 2 | 970 - TRANSFERS OUT - OPERATING | yes | 2,175,000 | 2,500,000 | 2,500,000 | 2,500,000 |
-|  | Total | yes (Total line at the foot of the table) | $ 19,942,356 | $ 21,740,112 | $ 21,930,441 | $ 19,432,760 |
+|  | Total | yes (line at the foot of the table) | $ 19,942,356 | $ 21,740,112 | $ 21,930,441 | $ 19,432,760 |

@@ -1,0 +1,45 @@
+page,page_title,table,table_title,row,level,path,line,shown_when_page_opens,2024 Actuals,2025 Amended Budget,2025 Adopted Budget,2026 Proposed Budget
+18,Enterprise Funds,18.10,Parking System - Revenues and Expenditures,1,0,Revenues,Revenues,yes,"$ 2,850,180","$ 2,030,093","$ 2,030,093","$ 2,030,093"
+18,Enterprise Funds,18.10,Parking System - Revenues and Expenditures,2,1,Revenues > CHARGES FOR SERVICES,CHARGES FOR SERVICES,yes,"1,304,679","1,888,430","1,888,430","1,736,697"
+18,Enterprise Funds,18.10,Parking System - Revenues and Expenditures,3,2,Revenues > CHARGES FOR SERVICES > USE AND ADMISSION FEES,USE AND ADMISSION FEES,no,"1,304,561","1,888,430","1,888,430","1,736,697"
+18,Enterprise Funds,18.10,Parking System - Revenues and Expenditures,4,3,Revenues > CHARGES FOR SERVICES > USE AND ADMISSION FEES > PARKING FEES,PARKING FEES,no,"1,304,561","1,888,430","1,888,430","1,736,697"
+18,Enterprise Funds,18.10,Parking System - Revenues and Expenditures,5,2,Revenues > CHARGES FOR SERVICES > SERVICES AND FEES,SERVICES AND FEES,no,117,0,0,0
+18,Enterprise Funds,18.10,Parking System - Revenues and Expenditures,6,1,Revenues > OTHER FINANCING SOURCES,OTHER FINANCING SOURCES,yes,"1,360,088",0,0,0
+18,Enterprise Funds,18.10,Parking System - Revenues and Expenditures,7,2,Revenues > OTHER FINANCING SOURCES > INTERFUND TRANSFERS IN,INTERFUND TRANSFERS IN,no,"1,360,088",0,0,0
+18,Enterprise Funds,18.10,Parking System - Revenues and Expenditures,8,1,Revenues > FINES AND FORFEITS,FINES AND FORFEITS,yes,"292,919","141,663","141,663","293,396"
+18,Enterprise Funds,18.10,Parking System - Revenues and Expenditures,9,2,Revenues > FINES AND FORFEITS > FINES AND FORFEITS,FINES AND FORFEITS,no,"292,919","141,663","141,663","293,396"
+18,Enterprise Funds,18.10,Parking System - Revenues and Expenditures,10,1,Revenues > OTHER REVENUE,OTHER REVENUE,yes,"-107,506",0,0,0
+18,Enterprise Funds,18.10,Parking System - Revenues and Expenditures,11,0,Expenses,Expenses,yes,"2,817,789","2,904,719","2,879,681","3,000,321"
+18,Enterprise Funds,18.10,Parking System - Revenues and Expenditures,12,1,Expenses > OTHER SERVICES AND CHARGES,OTHER SERVICES AND CHARGES,no,"1,718,257","1,970,903","1,970,903","2,007,987"
+18,Enterprise Funds,18.10,Parking System - Revenues and Expenditures,13,2,Expenses > OTHER SERVICES AND CHARGES > SERVICES,SERVICES,no,"1,489,713","1,844,500","1,844,500","1,847,629"
+18,Enterprise Funds,18.10,Parking System - Revenues and Expenditures,14,3,Expenses > OTHER SERVICES AND CHARGES > SERVICES > OPERATING CONTRACTS,OPERATING CONTRACTS,no,"1,373,083","1,729,500","1,729,500","1,709,976"
+18,Enterprise Funds,18.10,Parking System - Revenues and Expenditures,15,4,Expenses > OTHER SERVICES AND CHARGES > SERVICES > OPERATING CONTRACTS > (803.002) OPERATING CONTRACT COST OF SERVICE,(803.002) OPERATING CONTRACT COST OF SERVICE,no,"1,275,595","1,579,500","1,579,500","1,559,976"
+18,Enterprise Funds,18.10,Parking System - Revenues and Expenditures,16,4,Expenses > OTHER SERVICES AND CHARGES > SERVICES > OPERATING CONTRACTS > (803.001) OPERATING CONTRACT MANAGEMENT FEES,(803.001) OPERATING CONTRACT MANAGEMENT FEES,no,"97,487","150,000","150,000","150,000"
+18,Enterprise Funds,18.10,Parking System - Revenues and Expenditures,17,3,Expenses > OTHER SERVICES AND CHARGES > SERVICES > PROFESSIONAL AND CONTRACTUAL SERVICES,PROFESSIONAL AND CONTRACTUAL SERVICES,no,"116,631","105,000","105,000","127,653"
+18,Enterprise Funds,18.10,Parking System - Revenues and Expenditures,18,4,Expenses > OTHER SERVICES AND CHARGES > SERVICES > PROFESSIONAL AND CONTRACTUAL SERVICES > (801.006) SUPPORT SERVICES,(801.006) SUPPORT SERVICES,no,"44,654","75,000","75,000","97,653"
+18,Enterprise Funds,18.10,Parking System - Revenues and Expenditures,19,4,Expenses > OTHER SERVICES AND CHARGES > SERVICES > PROFESSIONAL AND CONTRACTUAL SERVICES > (801.004) AUDIT FEES,(801.004) AUDIT FEES,no,"8,760","15,000","15,000","15,000"
+18,Enterprise Funds,18.10,Parking System - Revenues and Expenditures,20,4,Expenses > OTHER SERVICES AND CHARGES > SERVICES > PROFESSIONAL AND CONTRACTUAL SERVICES > (801.001) BANK FEES,(801.001) BANK FEES,no,"6,892","15,000","15,000","15,000"
+18,Enterprise Funds,18.10,Parking System - Revenues and Expenditures,21,4,Expenses > OTHER SERVICES AND CHARGES > SERVICES > PROFESSIONAL AND CONTRACTUAL SERVICES > (801.010) PLANNING AND STUDIES,(801.010) PLANNING AND STUDIES,no,"45,755",0,0,0
+18,Enterprise Funds,18.10,Parking System - Revenues and Expenditures,22,4,Expenses > OTHER SERVICES AND CHARGES > SERVICES > PROFESSIONAL AND CONTRACTUAL SERVICES > (801.000) PROFESSIONAL AND CONTRACTUAL SERVICES,(801.000) PROFESSIONAL AND CONTRACTUAL SERVICES,no,"10,570",0,0,0
+18,Enterprise Funds,18.10,Parking System - Revenues and Expenditures,23,3,Expenses > OTHER SERVICES AND CHARGES > SERVICES > LEGAL SERVICES AND FEES,LEGAL SERVICES AND FEES,no,0,"10,000","10,000","10,000"
+18,Enterprise Funds,18.10,Parking System - Revenues and Expenditures,24,2,Expenses > OTHER SERVICES AND CHARGES > UTILITIES,UTILITIES,no,"97,199","110,000","110,000","110,000"
+18,Enterprise Funds,18.10,Parking System - Revenues and Expenditures,25,3,Expenses > OTHER SERVICES AND CHARGES > UTILITIES > UTILITIES,UTILITIES,no,"97,199","110,000","110,000","110,000"
+18,Enterprise Funds,18.10,Parking System - Revenues and Expenditures,26,2,Expenses > OTHER SERVICES AND CHARGES > OTHER SERVICES AND FEES,OTHER SERVICES AND FEES,no,"99,996","10,103","10,103","6,678"
+18,Enterprise Funds,18.10,Parking System - Revenues and Expenditures,27,3,Expenses > OTHER SERVICES AND CHARGES > OTHER SERVICES AND FEES > INTERNAL SERVICES AND FEES,INTERNAL SERVICES AND FEES,no,"99,996","10,103","10,103","6,678"
+18,Enterprise Funds,18.10,Parking System - Revenues and Expenditures,28,2,Expenses > OTHER SERVICES AND CHARGES > OTHER OPERATIONAL CHARGES,OTHER OPERATIONAL CHARGES,no,0,0,0,"43,680"
+18,Enterprise Funds,18.10,Parking System - Revenues and Expenditures,29,3,Expenses > OTHER SERVICES AND CHARGES > OTHER OPERATIONAL CHARGES > SOFTWARE AND APPLICATIONS,SOFTWARE AND APPLICATIONS,no,0,0,0,"43,680"
+18,Enterprise Funds,18.10,Parking System - Revenues and Expenditures,30,2,Expenses > OTHER SERVICES AND CHARGES > CONTRIBUTIONS TO OTHER GOVERNMENTS,CONTRIBUTIONS TO OTHER GOVERNMENTS,no,"20,000",0,0,0
+18,Enterprise Funds,18.10,Parking System - Revenues and Expenditures,31,3,Expenses > OTHER SERVICES AND CHARGES > CONTRIBUTIONS TO OTHER GOVERNMENTS > CONTRIBUTIONS TO COMPONENT UNITS,CONTRIBUTIONS TO COMPONENT UNITS,no,"20,000",0,0,0
+18,Enterprise Funds,18.10,Parking System - Revenues and Expenditures,32,2,Expenses > OTHER SERVICES AND CHARGES > INSURANCE SERVICES,INSURANCE SERVICES,no,0,"6,300","6,300",0
+18,Enterprise Funds,18.10,Parking System - Revenues and Expenditures,33,3,Expenses > OTHER SERVICES AND CHARGES > INSURANCE SERVICES > INSURANCE PREMIUMS,INSURANCE PREMIUMS,no,0,"6,300","6,300",0
+18,Enterprise Funds,18.10,Parking System - Revenues and Expenditures,34,2,Expenses > OTHER SERVICES AND CHARGES > LOSSES AND ADJUSTMENTS,LOSSES AND ADJUSTMENTS,no,"5,834",0,0,0
+18,Enterprise Funds,18.10,Parking System - Revenues and Expenditures,35,3,Expenses > OTHER SERVICES AND CHARGES > LOSSES AND ADJUSTMENTS > BAD DEBTS,BAD DEBTS,no,"5,834",0,0,0
+18,Enterprise Funds,18.10,Parking System - Revenues and Expenditures,36,2,Expenses > OTHER SERVICES AND CHARGES > RENTALS,RENTALS,no,"5,515",0,0,0
+18,Enterprise Funds,18.10,Parking System - Revenues and Expenditures,37,1,Expenses > OTHER FINANCING USES,OTHER FINANCING USES,no,"870,181","933,816","908,778","973,614"
+18,Enterprise Funds,18.10,Parking System - Revenues and Expenditures,38,2,Expenses > OTHER FINANCING USES > TRANSFERS OUT,TRANSFERS OUT,no,"870,181","933,816","908,778","973,614"
+18,Enterprise Funds,18.10,Parking System - Revenues and Expenditures,39,1,Expenses > CAPITAL OUTLAY,CAPITAL OUTLAY,no,"228,601",0,0,0
+18,Enterprise Funds,18.10,Parking System - Revenues and Expenditures,40,2,Expenses > CAPITAL OUTLAY > CAPITAL OUTLAY,CAPITAL OUTLAY,no,"228,601",0,0,0
+18,Enterprise Funds,18.10,Parking System - Revenues and Expenditures,41,1,Expenses > SUPPLIES,SUPPLIES,no,0,0,0,"18,720"
+18,Enterprise Funds,18.10,Parking System - Revenues and Expenditures,42,2,Expenses > SUPPLIES > OTHER,OTHER,no,0,0,0,"18,720"
+18,Enterprise Funds,18.10,Parking System - Revenues and Expenditures,43,1,Expenses > DEBT SERVICE,DEBT SERVICE,no,750,0,0,0
+18,Enterprise Funds,18.10,Parking System - Revenues and Expenditures,44,,Revenues Less Expenses,Revenues Less Expenses,yes (line at the foot of the table),"$ 32,391","$ -874,626","$ -849,588","$ -970,228"

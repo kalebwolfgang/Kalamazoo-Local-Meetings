@@ -15,7 +15,7 @@ This report provides further information on the operating expenditures within th
 
 ### Table 38.1: CPED Enterprise Fund - Parking System - Revenues and Expenditures
 
-[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 10 lines; with every line opened it has 32. All 32 are below; Level 0 is the top level, then the Total line. Full table: tables/38-1-cped-enterprise-fund-parking-system-reve.csv]
+[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 10 lines; with every line opened it has 32. All 32 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/38-1-cped-enterprise-fund-parking-system-reve.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -51,6 +51,6 @@ This report provides further information on the operating expenditures within th
 | 1 | SUPPLIES | yes | 0 | 18,720 | 18,720 | 17,640 |
 | 2 | OTHER | no | 0 | 18,720 | 18,720 | 17,640 |
 | 1 | DEBT SERVICE | yes | 750 | 0 | 0 | 0 |
-|  | Revenues Less Expenses | yes (Total line at the foot of the table) | $ -597,734 | $ -970,228 | $ -970,228 | $ -872,871 |
+|  | Revenues Less Expenses | yes (line at the foot of the table) | $ -597,734 | $ -970,228 | $ -970,228 | $ -872,871 |
 
 ### CPED Enterprise Funds - Parking System - Expenditures by Type

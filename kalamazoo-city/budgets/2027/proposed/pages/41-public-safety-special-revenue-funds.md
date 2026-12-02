@@ -21,7 +21,7 @@ Revenue is received through the distribution of forfeited assets associated with
 
 ### Table 41.1: Drug Enforcement Fund - Total Revenues and Expenditures
 
-[OpenGov table. Shown on the page as a table. When the page opens it shows 9 lines; with every line opened it has 16. All 16 are below; Level 0 is the top level, then the Total line. Full table: tables/41-1-drug-enforcement-fund-total-revenues-and.csv]
+[OpenGov table. Shown on the page as a table. When the page opens it shows 9 lines; with every line opened it has 16. All 16 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/41-1-drug-enforcement-fund-total-revenues-and.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -41,7 +41,7 @@ Revenue is received through the distribution of forfeited assets associated with
 | 3 | OVERTIME | no | 25,703 | 36,000 | 36,000 | 36,000 |
 | 2 | FRINGE BENEFITS | no | 3,683 | 5,557 | 5,557 | 5,557 |
 | 1 | OTHER SERVICES AND CHARGES | yes | 18,012 | 15,076 | 15,076 | 14,731 |
-|  | Revenues Less Expenses | yes (Total line at the foot of the table) | $ -69,406 | $ 21,567 | $ 21,567 | $ -58,088 |
+|  | Revenues Less Expenses | yes (line at the foot of the table) | $ -69,406 | $ 21,567 | $ 21,567 | $ -58,088 |
 
 ## Opioid Settlement Fund
 
@@ -53,7 +53,7 @@ The deficit below represents use of available fund balance.
 
 ### Table 41.2: Opioid Settlement Fund - Total Revenues and Expenditures
 
-[OpenGov table. Shown on the page as a table. When the page opens it shows 5 lines; with every line opened it has 6. All 6 are below; Level 0 is the top level, then the Total line. Full table: tables/41-2-opioid-settlement-fund-total-revenues-an.csv]
+[OpenGov table. Shown on the page as a table. When the page opens it shows 5 lines; with every line opened it has 6. All 6 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/41-2-opioid-settlement-fund-total-revenues-an.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -63,4 +63,4 @@ The deficit below represents use of available fund balance.
 | 1 | OTHER SERVICES AND CHARGES | yes | 0 | 0 | 0 | 250,000 |
 | 2 | SERVICES | no | 0 | 0 | 0 | 250,000 |
 | 1 | CAPITAL OUTLAY | yes | 0 | 0 | 0 | 50,000 |
-|  | Revenues Less Expenses | yes (Total line at the foot of the table) | $ 83,373 | $ 0 | $ 0 | $ -300,000 |
+|  | Revenues Less Expenses | yes (line at the foot of the table) | $ 83,373 | $ 0 | $ 0 | $ -300,000 |

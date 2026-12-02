@@ -23,7 +23,7 @@ The Human Resources (HR) Department provides comprehensive employee and labor re
 
 ### Table 33.1: Expenditures by Type
 
-[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 4 lines; with every line opened it has 40. All 40 are below; Level 0 is the top level, then the Total line. Full table: tables/33-1-expenditures-by-type.csv]
+[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 4 lines; with every line opened it has 40. All 40 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/33-1-expenditures-by-type.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -67,7 +67,7 @@ The Human Resources (HR) Department provides comprehensive employee and labor re
 | 1 | OTHER | no | 3,376 | 750 | 750 | 750 |
 | 0 | CAPITAL OUTLAY | yes | 60 | 0 | 0 | 0 |
 | 1 | CAPITAL OUTLAY | no | 60 | 0 | 0 | 0 |
-|  | Total | yes (Total line at the foot of the table) | $ 1,175,047 | $ 1,285,392 | $ 1,293,413 | $ 1,524,235 |
+|  | Total | yes (line at the foot of the table) | $ 1,175,047 | $ 1,285,392 | $ 1,293,413 | $ 1,524,235 |
 
 ## Department Positions
 

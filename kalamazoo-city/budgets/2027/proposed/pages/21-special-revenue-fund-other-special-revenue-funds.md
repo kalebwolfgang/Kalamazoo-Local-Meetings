@@ -13,7 +13,7 @@ The Kalamazoo Municipal Golf Association Fund accounts for monies used for the o
 
 ### Table 21.1: Kalamazoo Municipal Golf Association (KMGA) - Total Revenues and Expenditures
 
-[OpenGov table. Shown on the page as a table. When the page opens it shows 7 lines; with every line opened it has 10. All 10 are below; Level 0 is the top level, then the Total line. Full table: tables/21-1-kalamazoo-municipal-golf-association-kmg.csv]
+[OpenGov table. Shown on the page as a table. When the page opens it shows 7 lines; with every line opened it has 10. All 10 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/21-1-kalamazoo-municipal-golf-association-kmg.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -27,7 +27,7 @@ The Kalamazoo Municipal Golf Association Fund accounts for monies used for the o
 | 1 | CAPITAL OUTLAY | yes | 482,849 | 0 | 0 | 0 |
 | 2 | CAPITAL OUTLAY | no | 482,849 | 0 | 0 | 0 |
 | 1 | DEBT SERVICE | yes | 123,943 | 0 | 0 | 0 |
-|  | Revenues Less Expenses | yes (Total line at the foot of the table) | $ -482,849 | $ 0 | $ 0 | $ 0 |
+|  | Revenues Less Expenses | yes (line at the foot of the table) | $ -482,849 | $ 0 | $ 0 | $ 0 |
 
 ## Building Department Fund
 
@@ -35,7 +35,7 @@ The Building Department Fund was created in 2026 in accordance to the State Cons
 
 ### Table 21.2: Building Department Fund - Total Revenues and Expenditures
 
-[OpenGov table. Shown on the page as a table. When the page opens it shows 8 lines; with every line opened it has 28. All 28 are below; Level 0 is the top level, then the Total line. Full table: tables/21-2-building-department-fund-total-revenues.csv]
+[OpenGov table. Shown on the page as a table. When the page opens it shows 8 lines; with every line opened it has 28. All 28 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/21-2-building-department-fund-total-revenues.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -67,7 +67,7 @@ The Building Department Fund was created in 2026 in accordance to the State Cons
 | 3 | PROFESSIONAL DEVELOPMENT | no | 0 | 5,270 | 5,270 | 5,270 |
 | 2 | COMMUNICATIONS | no | 0 | 4,608 | 4,608 | 4,608 |
 | 1 | SUPPLIES | yes | 0 | 9,600 | 9,600 | 12,100 |
-|  | Revenues Less Expenses | yes (Total line at the foot of the table) | $ 0 | $ 514,201 | $ 514,201 | $ 816,410 |
+|  | Revenues Less Expenses | yes (line at the foot of the table) | $ 0 | $ 514,201 | $ 514,201 | $ 816,410 |
 
 ### Building Department Fund - Positions by FTE
 
@@ -77,7 +77,7 @@ The Cemetery Fund is used to account for the earmarked revenues set aside for th
 
 ### Table 21.3: Cemeteries - Total Revenues and Expenditures
 
-[OpenGov table. Shown on the page as a table. When the page opens it shows 18 lines; with every line opened it has 44. All 44 are below; Level 0 is the top level, then the Total line. Full table: tables/21-3-cemeteries-total-revenues-and-expenditur.csv]
+[OpenGov table. Shown on the page as a table. When the page opens it shows 18 lines; with every line opened it has 44. All 44 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/21-3-cemeteries-total-revenues-and-expenditur.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -125,7 +125,7 @@ The Cemetery Fund is used to account for the earmarked revenues set aside for th
 | 1 | CAPITAL OUTLAY | yes | 143,828 | 40,000 | 93,531 | 0 |
 | 2 | CAPITAL OUTLAY | no | 143,828 | 40,000 | 93,531 | 0 |
 | 1 | SUPPLIES | yes | 15,802 | 27,000 | 38,653 | 27,000 |
-|  | Revenues Less Expenses | yes (Total line at the foot of the table) | $ -120,273 | $ 0 | $ 0 | $ 0 |
+|  | Revenues Less Expenses | yes (line at the foot of the table) | $ -120,273 | $ 0 | $ 0 | $ 0 |
 
 ### Cemetery Fund - Positions by FTE
 
@@ -135,7 +135,7 @@ The Drug Enforcement Fund is used to account for all proceeds of forfeited prope
 
 ### Table 21.4: Drug Enforcement Fund - Total Revenues and Expenditures
 
-[OpenGov table. Shown on the page as a table. When the page opens it shows 9 lines; with every line opened it has 16. All 16 are below; Level 0 is the top level, then the Total line. Full table: tables/21-4-drug-enforcement-fund-total-revenues-and.csv]
+[OpenGov table. Shown on the page as a table. When the page opens it shows 9 lines; with every line opened it has 16. All 16 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/21-4-drug-enforcement-fund-total-revenues-and.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -155,7 +155,7 @@ The Drug Enforcement Fund is used to account for all proceeds of forfeited prope
 | 3 | OVERTIME | no | 25,703 | 36,000 | 36,000 | 36,000 |
 | 2 | FRINGE BENEFITS | no | 3,683 | 5,557 | 5,557 | 5,557 |
 | 1 | OTHER SERVICES AND CHARGES | yes | 18,012 | 15,076 | 15,076 | 14,731 |
-|  | Revenues Less Expenses | yes (Total line at the foot of the table) | $ -69,406 | $ 21,567 | $ 21,567 | $ -58,088 |
+|  | Revenues Less Expenses | yes (line at the foot of the table) | $ -69,406 | $ 21,567 | $ 21,567 | $ -58,088 |
 
 ## Opioid Settlement Fund
 
@@ -165,7 +165,7 @@ The deficit below represents use of available fund balance.
 
 ### Table 21.5: Opioid Settlement Fund - Total Revenues and Expenditures
 
-[OpenGov table. Shown on the page as a table. When the page opens it shows 5 lines; with every line opened it has 6. All 6 are below; Level 0 is the top level, then the Total line. Full table: tables/21-5-opioid-settlement-fund-total-revenues-an.csv]
+[OpenGov table. Shown on the page as a table. When the page opens it shows 5 lines; with every line opened it has 6. All 6 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/21-5-opioid-settlement-fund-total-revenues-an.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -175,7 +175,7 @@ The deficit below represents use of available fund balance.
 | 1 | OTHER SERVICES AND CHARGES | yes | 0 | 0 | 0 | 250,000 |
 | 2 | SERVICES | no | 0 | 0 | 0 | 250,000 |
 | 1 | CAPITAL OUTLAY | yes | 0 | 0 | 0 | 50,000 |
-|  | Revenues Less Expenses | yes (Total line at the foot of the table) | $ 83,373 | $ 0 | $ 0 | $ -300,000 |
+|  | Revenues Less Expenses | yes (line at the foot of the table) | $ 83,373 | $ 0 | $ 0 | $ -300,000 |
 
 ## Historical Commission Fund
 
@@ -183,7 +183,7 @@ The Historical Commission Fund was created in 2022 with the update of the Michig
 
 ### Table 21.6: Historical Commission Fund
 
-[OpenGov table. Shown on the page as a table. When the page opens it shows 5 lines; with every line opened it has 16. All 16 are below; Level 0 is the top level, then the Total line. Full table: tables/21-6-historical-commission-fund.csv]
+[OpenGov table. Shown on the page as a table. When the page opens it shows 5 lines; with every line opened it has 16. All 16 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/21-6-historical-commission-fund.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -203,7 +203,7 @@ The Historical Commission Fund was created in 2022 with the update of the Michig
 | 3 | OTHER OPERATIONAL | no | 0 | 345 | 345 | 345 |
 | 2 | OTHER SERVICES AND FEES | no | 0 | 0 | 0 | 1,666 |
 | 1 | SUPPLIES | yes | 0 | 3,300 | 3,300 | 3,300 |
-|  | Revenues Less Expenses | yes (Total line at the foot of the table) | $ -912 | $ 0 | $ 0 | $ 0 |
+|  | Revenues Less Expenses | yes (line at the foot of the table) | $ -912 | $ 0 | $ 0 | $ 0 |
 
 ## Blight Abatement Fund
 
@@ -213,7 +213,7 @@ The City's Blight Abatement Fund is only used when funds from the Community Deve
 
 ### Table 21.7: Blight Abatement Fund
 
-[OpenGov table. Shown on the page as a table. When the page opens it shows 4 lines; with every line opened it has 4. All 4 are below; Level 0 is the top level, then the Total line. Full table: tables/21-7-blight-abatement-fund.csv]
+[OpenGov table. Shown on the page as a table. When the page opens it shows 4 lines; with every line opened it has 4. All 4 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/21-7-blight-abatement-fund.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -221,4 +221,4 @@ The City's Blight Abatement Fund is only used when funds from the Community Deve
 | 1 | INTEREST AND RENTALS | yes | 27,463 | 0 | 0 | 0 |
 | 0 | Expenses | yes | 168 | 31 | 13,148 | 132 |
 | 1 | OTHER SERVICES AND CHARGES | yes | 168 | 31 | 13,148 | 132 |
-|  | Revenues Less Expenses | yes (Total line at the foot of the table) | $ 27,295 | $ -31 | $ -13,148 | $ -132 |
+|  | Revenues Less Expenses | yes (line at the foot of the table) | $ 27,295 | $ -31 | $ -13,148 | $ -132 |

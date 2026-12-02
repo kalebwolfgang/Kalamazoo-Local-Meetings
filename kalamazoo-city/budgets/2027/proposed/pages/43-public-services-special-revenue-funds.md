@@ -51,7 +51,7 @@ The Streets operating budget accounts for the activities such as repair, mainten
 
 ### Table 43.1: Major Streets and Local Streets - Operating Expenditures by Division
 
-[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 11 lines; with every line opened it has 63. All 63 are below; Level 0 is the top level, then the Total line. Full table: tables/43-1-major-streets-and-local-streets-operatin.csv]
+[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 11 lines; with every line opened it has 63. All 63 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/43-1-major-streets-and-local-streets-operatin.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -118,7 +118,7 @@ The Streets operating budget accounts for the activities such as repair, mainten
 | 3 | TRANSFERS OUT - OPERATING | no | 1,388,568 | 1,400,000 | 1,400,000 | 1,400,000 |
 | 2 | 975 - TRANSFERS OUT- OPEB DEBT FUNDING | no | 141,265 | 141,365 | 141,365 | 141,263 |
 | 1 | DEBT SERVICE | yes | 52,370 | 95,000 | 95,000 | 95,000 |
-|  | Total | yes (Total line at the foot of the table) | $ 14,415,191 | $ 15,369,380 | $ 15,412,731 | $ 16,457,775 |
+|  | Total | yes (line at the foot of the table) | $ 14,415,191 | $ 15,369,380 | $ 15,412,731 | $ 16,457,775 |
 
 ## Major Streets and Local Streets Positions
 
@@ -135,7 +135,7 @@ The Solid Waste budget provides a variety of curbside collections including leaf
 
 ### Table 43.2: Solid Waste - Operating Expenditures by Division
 
-[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 11 lines; with every line opened it has 28. All 28 are below; Level 0 is the top level, then the Total line. Full table: tables/43-2-solid-waste-operating-expenditures-by-di.csv]
+[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 11 lines; with every line opened it has 28. All 28 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/43-2-solid-waste-operating-expenditures-by-di.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -167,7 +167,7 @@ The Solid Waste budget provides a variety of curbside collections including leaf
 | 0 | GENERAL GOVERNMENT | yes | 81,584 | 81,641 | 81,641 | 81,582 |
 | 1 | TRANSFERS OUT AND OTHER FINANCING USES | yes | 81,584 | 81,641 | 81,641 | 81,582 |
 | 2 | 975 - TRANSFERS OUT- OPEB DEBT FUNDING | yes | 81,584 | 81,641 | 81,641 | 81,582 |
-|  | Total | yes (Total line at the foot of the table) | $ 4,421,847 | $ 4,744,017 | $ 4,818,207 | $ 5,132,196 |
+|  | Total | yes (line at the foot of the table) | $ 4,421,847 | $ 4,744,017 | $ 4,818,207 | $ 5,132,196 |
 
 ## Solid Waste Positions
 
@@ -187,7 +187,7 @@ The Cemeteries Department provides a variety of cemetery services at Riverside a
 
 ### Table 43.3: Cemeteries - Operating Expenditures by Division
 
-[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 5 lines; with every line opened it has 6. All 6 are below; Level 0 is the top level, then the Total line. Full table: tables/43-3-cemeteries-operating-expenditures-by-div.csv]
+[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 5 lines; with every line opened it has 6. All 6 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/43-3-cemeteries-operating-expenditures-by-div.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -197,7 +197,7 @@ The Cemeteries Department provides a variety of cemetery services at Riverside a
 | 3 | CEMETERY | yes | 314,262 | 520,632 | 539,632 | 684,166 |
 | 4 | (567-00.000) CEMETERY | no | 314,262 | 520,632 | 539,632 | 684,166 |
 | 3 | CEMETERY MAINTENANCE | yes | 223,206 | 150,000 | 131,000 | 127,350 |
-|  | Total | yes (Total line at the foot of the table) | $ 537,468 | $ 670,632 | $ 670,632 | $ 811,516 |
+|  | Total | yes (line at the foot of the table) | $ 537,468 | $ 670,632 | $ 670,632 | $ 811,516 |
 
 ## Cemeteries Positions
 

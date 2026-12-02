@@ -39,4 +39,4 @@ page,page_title,table,table_title,row,level,path,line,shown_when_page_opens,2025
 33,Human Resources,33.1,Expenditures by Type,38,1,SUPPLIES > OTHER,OTHER,no,"3,376",750,750,750
 33,Human Resources,33.1,Expenditures by Type,39,0,CAPITAL OUTLAY,CAPITAL OUTLAY,yes,60,0,0,0
 33,Human Resources,33.1,Expenditures by Type,40,1,CAPITAL OUTLAY > CAPITAL OUTLAY,CAPITAL OUTLAY,no,60,0,0,0
-33,Human Resources,33.1,Expenditures by Type,41,,Total,Total,yes (Total line at the foot of the table),"$ 1,175,047","$ 1,285,392","$ 1,293,413","$ 1,524,235"
+33,Human Resources,33.1,Expenditures by Type,41,,Total,Total,yes (line at the foot of the table),"$ 1,175,047","$ 1,285,392","$ 1,293,413","$ 1,524,235"

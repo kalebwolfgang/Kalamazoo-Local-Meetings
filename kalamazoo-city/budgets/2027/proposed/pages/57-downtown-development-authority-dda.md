@@ -11,7 +11,7 @@ The Downtown Development Authority was created as a tax-increment financing (TIF
 
 ### Table 57.1: Downtown Development Authority (DDA) - Revenue and Expenditures
 
-[OpenGov table. Shown on the page as a table. When the page opens it shows 10 lines; with every line opened it has 37. All 37 are below; Level 0 is the top level, then the Total line. Full table: tables/57-1-downtown-development-authority-dda-reven.csv]
+[OpenGov table. Shown on the page as a table. When the page opens it shows 10 lines; with every line opened it has 37. All 37 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/57-1-downtown-development-authority-dda-reven.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -52,4 +52,4 @@ The Downtown Development Authority was created as a tax-increment financing (TIF
 | 3 | GRANTS | no | 14,830 | 0 | 0 | 0 |
 | 2 | OTHER PROJECTS (NOT CAPITAL) | no | 13,170 | 0 | 0 | 0 |
 | 1 | SUPPLIES | yes | 113 | 0 | 0 | 0 |
-|  | Revenues Less Expenses | yes (Total line at the foot of the table) | $ 445,012 | $ 2,243 | $ 2,243 | $ 3,628 |
+|  | Revenues Less Expenses | yes (line at the foot of the table) | $ 445,012 | $ 2,243 | $ 2,243 | $ 3,628 |

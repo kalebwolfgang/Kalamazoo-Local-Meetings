@@ -25,7 +25,7 @@ The City Attorney department has an activity within the General Fund budget.
 
 ### Table 27.1: Expenditures by Type - General Fund
 
-[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 4 lines; with every line opened it has 26. All 26 are below; Level 0 is the top level, then the Total line. Full table: tables/27-1-expenditures-by-type-general-fund.csv]
+[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 4 lines; with every line opened it has 26. All 26 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/27-1-expenditures-by-type-general-fund.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -55,7 +55,7 @@ The City Attorney department has an activity within the General Fund budget.
 | 1 | OTHER | no | 398 | 2,500 | 2,500 | 2,500 |
 | 0 | CAPITAL OUTLAY | yes | 120 | 0 | 0 | 0 |
 | 1 | CAPITAL OUTLAY | no | 120 | 0 | 0 | 0 |
-|  | Total | yes (Total line at the foot of the table) | $ 1,173,881 | $ 1,218,623 | $ 1,218,623 | $ 1,252,932 |
+|  | Total | yes (line at the foot of the table) | $ 1,173,881 | $ 1,218,623 | $ 1,218,623 | $ 1,252,932 |
 
 ## Department Positions
 

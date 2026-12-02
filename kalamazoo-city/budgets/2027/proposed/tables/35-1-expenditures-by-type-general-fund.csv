@@ -31,4 +31,4 @@ page,page_title,table,table_title,row,level,path,line,shown_when_page_opens,2025
 35,Management Services,35.1,Expenditures by Type - General Fund,30,1,SUPPLIES > OTHER,OTHER,no,"21,815","5,745","5,745","5,745"
 35,Management Services,35.1,Expenditures by Type - General Fund,31,0,CAPITAL OUTLAY,CAPITAL OUTLAY,yes,"6,283","5,000","5,000","5,000"
 35,Management Services,35.1,Expenditures by Type - General Fund,32,1,CAPITAL OUTLAY > CAPITAL OUTLAY,CAPITAL OUTLAY,no,"6,283","5,000","5,000","5,000"
-35,Management Services,35.1,Expenditures by Type - General Fund,33,,Total,Total,yes (Total line at the foot of the table),"$ 4,268,857","$ 4,609,804","$ 4,636,806","$ 4,778,206"
+35,Management Services,35.1,Expenditures by Type - General Fund,33,,Total,Total,yes (line at the foot of the table),"$ 4,268,857","$ 4,609,804","$ 4,636,806","$ 4,778,206"

@@ -11,7 +11,7 @@ The Solid Waste Fund accounts for revenues provided by a special tax millage for
 
 ### Table 20.1: Solid Waste - Total Revenues and Expenditures
 
-[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 14 lines; with every line opened it has 77. All 77 are below; Level 0 is the top level, then the Total line. Full table: tables/20-1-solid-waste-total-revenues-and-expenditu.csv]
+[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 14 lines; with every line opened it has 77. All 77 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/20-1-solid-waste-total-revenues-and-expenditu.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -92,11 +92,11 @@ The Solid Waste Fund accounts for revenues provided by a special tax millage for
 | 1 | OTHER FINANCING USES | yes | 81,584 | 81,641 | 81,641 | 81,582 |
 | 2 | TRANSFERS OUT | no | 81,584 | 81,641 | 81,641 | 81,582 |
 | 1 | CAPITAL OUTLAY | yes | 11,880 | 0 | 0 | 42,000 |
-|  | Revenues Less Expenses | yes (Total line at the foot of the table) | $ 487,425 | $ -17,547 | $ -91,737 | $ -63,563 |
+|  | Revenues Less Expenses | yes (line at the foot of the table) | $ 487,425 | $ -17,547 | $ -91,737 | $ -63,563 |
 
 ### Table 20.2: Solid Waste - Total Revenues and Expenditures
 
-[OpenGov table. Shown on the page as a table. When the page opens it shows 14 lines; with every line opened it has 77. All 77 are below; Level 0 is the top level, then the Total line. Full table: tables/20-2-solid-waste-total-revenues-and-expenditu.csv]
+[OpenGov table. Shown on the page as a table. When the page opens it shows 14 lines; with every line opened it has 77. All 77 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/20-2-solid-waste-total-revenues-and-expenditu.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -177,11 +177,11 @@ The Solid Waste Fund accounts for revenues provided by a special tax millage for
 | 1 | OTHER FINANCING USES | yes | 81,584 | 81,641 | 81,641 | 81,582 |
 | 2 | TRANSFERS OUT | no | 81,584 | 81,641 | 81,641 | 81,582 |
 | 1 | CAPITAL OUTLAY | yes | 11,880 | 0 | 0 | 42,000 |
-|  | Revenues Less Expenses | yes (Total line at the foot of the table) | $ 487,425 | $ -17,547 | $ -91,737 | $ -63,563 |
+|  | Revenues Less Expenses | yes (line at the foot of the table) | $ 487,425 | $ -17,547 | $ -91,737 | $ -63,563 |
 
 ### Table 20.3: Solid Waste - By Activity
 
-[OpenGov table. Shown on the page as a table. When the page opens it shows 11 lines; with every line opened it has 28. All 28 are below; Level 0 is the top level, then the Total line. Full table: tables/20-3-solid-waste-by-activity.csv]
+[OpenGov table. Shown on the page as a table. When the page opens it shows 11 lines; with every line opened it has 28. All 28 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/20-3-solid-waste-by-activity.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -213,6 +213,6 @@ The Solid Waste Fund accounts for revenues provided by a special tax millage for
 | 0 | GENERAL GOVERNMENT | yes | 81,584 | 81,641 | 81,641 | 81,582 |
 | 1 | TRANSFERS OUT AND OTHER FINANCING USES | yes | 81,584 | 81,641 | 81,641 | 81,582 |
 | 2 | 975 - TRANSFERS OUT- OPEB DEBT FUNDING | yes | 81,584 | 81,641 | 81,641 | 81,582 |
-|  | Total | yes (Total line at the foot of the table) | $ 4,421,847 | $ 4,744,017 | $ 4,818,207 | $ 5,132,196 |
+|  | Total | yes (line at the foot of the table) | $ 4,421,847 | $ 4,744,017 | $ 4,818,207 | $ 5,132,196 |
 
 ### Solid Waste Positions - by FTE

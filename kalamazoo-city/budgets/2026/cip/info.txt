@@ -1,0 +1,15 @@
+City of Kalamazoo Capital Improvement Program List 2026 (covers 2026 to 2031)
+
+Kind: Capital Improvement Program (CIP) list, a 14-page PDF with a text layer (made in Excel).
+Original: https://www.kalamazoocity.org/files/assets/public/v/1/financial-documents/cip/2026-capital-improvement-program.pdf
+Linked from: the City's Budgets and Financial Reports page ("Capital Improvement Program List 2026").
+PDF dates: created and changed November 24, 2025 (from the file's own information).
+Saved: December 2, 2026. The PDF itself is not kept here (the City hosts the original).
+
+What is here:
+- cip.txt: the full text of all 14 pages, with the layout kept so the columns line up.
+- checks.txt: how it compares with the 2026 Adopted Budget book.
+
+Checks (December 2, 2026): the capital program tables in the 2026 Adopted Budget book are pictures (pages 42 to 46). Each picture was read by software and matched line by line to this PDF: all 252 project lines here appear in the pictures with the same code, name, start year, funding source and all six yearly amounts, and so do the section totals and the totals by funding source. The book's capital funding charts (page 8) match the 2026 fund totals here.
+
+Spelling is as printed (for example "REPALCEMENT", "MICHGAN", "CAPTIAL").

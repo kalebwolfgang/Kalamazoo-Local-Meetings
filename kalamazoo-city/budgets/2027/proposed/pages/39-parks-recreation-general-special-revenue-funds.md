@@ -81,7 +81,7 @@ The picture above is of several kids playing a game during the Gold Shoe competi
 
 ### Table 39.1: Expenditures by Type - General Fund
 
-[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 4 lines; with every line opened it has 42. All 42 are below; Level 0 is the top level, then the Total line. Full table: tables/39-1-expenditures-by-type-general-fund.csv]
+[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 4 lines; with every line opened it has 42. All 42 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/39-1-expenditures-by-type-general-fund.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -127,7 +127,7 @@ The picture above is of several kids playing a game during the Gold Shoe competi
 | 1 | OTHER | no | 79,397 | 46,257 | 46,257 | 103,043 |
 | 0 | CAPITAL OUTLAY | yes | 134,198 | 78,000 | 102,516 | 34,400 |
 | 1 | CAPITAL OUTLAY | no | 134,198 | 78,000 | 102,516 | 34,400 |
-|  | Total | yes (Total line at the foot of the table) | $ 3,695,415 | $ 3,617,428 | $ 3,629,713 | $ 3,781,180 |
+|  | Total | yes (line at the foot of the table) | $ 3,695,415 | $ 3,617,428 | $ 3,629,713 | $ 3,781,180 |
 
 ## Department Positions
 
@@ -150,11 +150,11 @@ In addition to the General Fund, the Parks and Recreation department manages sev
 
 ### Table 39.2: Parks & Recreation - Expenditures by Fund
 
-[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 3 lines; with every line opened it has 3. All 3 are below; Level 0 is the top level, then the Total line. Full table: tables/39-2-parks-recreation-expenditures-by-fund.csv]
+[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 3 lines; with every line opened it has 3. All 3 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/39-2-parks-recreation-expenditures-by-fund.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
 | 0 | (101) GENERAL FUND | yes | $ 3,695,415 | $ 3,617,428 | $ 3,629,713 | $ 3,781,180 |
 | 0 | (232) GRANT FUND | yes | 1,517,281 | 0 | 2,270,282 | 0 |
 | 0 | (233) DONATIONS FUND | yes | 30,736 | 0 | 242,633 | 0 |
-|  | Total | yes (Total line at the foot of the table) | $ 5,243,432 | $ 3,617,428 | $ 6,142,628 | $ 3,781,180 |
+|  | Total | yes (line at the foot of the table) | $ 5,243,432 | $ 3,617,428 | $ 6,142,628 | $ 3,781,180 |

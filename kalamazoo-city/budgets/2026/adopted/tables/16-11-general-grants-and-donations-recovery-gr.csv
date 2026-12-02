@@ -1,0 +1,29 @@
+page,page_title,table,table_title,row,level,path,line,shown_when_page_opens,2024 Actuals,2025 Amended Budget,2025 Adopted Budget,2026 Proposed Budget
+16,Special Revenue Funds,16.11,General Grants and Donations - Recovery Grants & Programs (ARPA),1,0,Revenues,Revenues,yes,"$ 17,496,326","$ 10,171,918",$ 0,$ 0
+16,Special Revenue Funds,16.11,General Grants and Donations - Recovery Grants & Programs (ARPA),2,1,Revenues > FEDERAL GRANTS,FEDERAL GRANTS,yes,"16,749,190","9,671,918",0,0
+16,Special Revenue Funds,16.11,General Grants and Donations - Recovery Grants & Programs (ARPA),3,2,Revenues > FEDERAL GRANTS > FEDERAL GRANTS AND REVENUES,FEDERAL GRANTS AND REVENUES,yes,"16,749,190","9,671,918",0,0
+16,Special Revenue Funds,16.11,General Grants and Donations - Recovery Grants & Programs (ARPA),4,3,Revenues > FEDERAL GRANTS > FEDERAL GRANTS AND REVENUES > FEDERAL GRANTS - OTHER,FEDERAL GRANTS - OTHER,yes,"16,749,190","9,671,918",0,0
+16,Special Revenue Funds,16.11,General Grants and Donations - Recovery Grants & Programs (ARPA),5,1,Revenues > INTEREST AND RENTALS,INTEREST AND RENTALS,yes,"747,137",0,0,0
+16,Special Revenue Funds,16.11,General Grants and Donations - Recovery Grants & Programs (ARPA),6,2,Revenues > INTEREST AND RENTALS > INTEREST AND INVESTMENT EARNINGS,INTEREST AND INVESTMENT EARNINGS,no,"747,137",0,0,0
+16,Special Revenue Funds,16.11,General Grants and Donations - Recovery Grants & Programs (ARPA),7,1,Revenues > OTHER REVENUE,OTHER REVENUE,yes,0,"500,000",0,0
+16,Special Revenue Funds,16.11,General Grants and Donations - Recovery Grants & Programs (ARPA),8,0,Expenses,Expenses,yes,"18,359,663","10,186,918","500,000","182,000"
+16,Special Revenue Funds,16.11,General Grants and Donations - Recovery Grants & Programs (ARPA),9,1,Expenses > OTHER SERVICES AND CHARGES,OTHER SERVICES AND CHARGES,yes,"6,441,265","7,171,918","500,000","182,000"
+16,Special Revenue Funds,16.11,General Grants and Donations - Recovery Grants & Programs (ARPA),10,2,Expenses > OTHER SERVICES AND CHARGES > SERVICES,SERVICES,no,"6,125,794","6,881,982","500,000","182,000"
+16,Special Revenue Funds,16.11,General Grants and Donations - Recovery Grants & Programs (ARPA),11,3,Expenses > OTHER SERVICES AND CHARGES > SERVICES > PROFESSIONAL AND CONTRACTUAL SERVICES,PROFESSIONAL AND CONTRACTUAL SERVICES,no,"3,666,794","3,166,032",0,"182,000"
+16,Special Revenue Funds,16.11,General Grants and Donations - Recovery Grants & Programs (ARPA),12,4,Expenses > OTHER SERVICES AND CHARGES > SERVICES > PROFESSIONAL AND CONTRACTUAL SERVICES > (801.000) PROFESSIONAL AND CONTRACTUAL SERVICES,(801.000) PROFESSIONAL AND CONTRACTUAL SERVICES,no,"3,498,402","3,166,032",0,"182,000"
+16,Special Revenue Funds,16.11,General Grants and Donations - Recovery Grants & Programs (ARPA),13,4,Expenses > OTHER SERVICES AND CHARGES > SERVICES > PROFESSIONAL AND CONTRACTUAL SERVICES > (801.010) PLANNING AND STUDIES,(801.010) PLANNING AND STUDIES,no,"120,563",0,0,0
+16,Special Revenue Funds,16.11,General Grants and Donations - Recovery Grants & Programs (ARPA),14,4,Expenses > OTHER SERVICES AND CHARGES > SERVICES > PROFESSIONAL AND CONTRACTUAL SERVICES > (801.001) BANK FEES,(801.001) BANK FEES,no,"47,829",0,0,0
+16,Special Revenue Funds,16.11,General Grants and Donations - Recovery Grants & Programs (ARPA),15,3,Expenses > OTHER SERVICES AND CHARGES > SERVICES > SUBRECIPIENT AGREEMENTS & CONTRACTS,SUBRECIPIENT AGREEMENTS & CONTRACTS,no,"2,459,000","3,715,950","500,000",0
+16,Special Revenue Funds,16.11,General Grants and Donations - Recovery Grants & Programs (ARPA),16,2,Expenses > OTHER SERVICES AND CHARGES > MISCELLANEOUS,MISCELLANEOUS,no,"315,471","289,936",0,0
+16,Special Revenue Funds,16.11,General Grants and Donations - Recovery Grants & Programs (ARPA),17,1,Expenses > OTHER FINANCING USES,OTHER FINANCING USES,yes,"10,567,458","3,015,000",0,0
+16,Special Revenue Funds,16.11,General Grants and Donations - Recovery Grants & Programs (ARPA),18,2,Expenses > OTHER FINANCING USES > TRANSFERS OUT,TRANSFERS OUT,no,"10,567,458","3,015,000",0,0
+16,Special Revenue Funds,16.11,General Grants and Donations - Recovery Grants & Programs (ARPA),19,1,Expenses > PERSONNEL SERVICES,PERSONNEL SERVICES,yes,"819,296",0,0,0
+16,Special Revenue Funds,16.11,General Grants and Donations - Recovery Grants & Programs (ARPA),20,2,Expenses > PERSONNEL SERVICES > SALARIES & WAGES,SALARIES & WAGES,no,"758,844",0,0,0
+16,Special Revenue Funds,16.11,General Grants and Donations - Recovery Grants & Programs (ARPA),21,3,Expenses > PERSONNEL SERVICES > SALARIES & WAGES > OTHER PAY,OTHER PAY,no,"598,067",0,0,0
+16,Special Revenue Funds,16.11,General Grants and Donations - Recovery Grants & Programs (ARPA),22,4,Expenses > PERSONNEL SERVICES > SALARIES & WAGES > OTHER PAY > (709.010) BONUS PAY,(709.010) BONUS PAY,no,"598,067",0,0,0
+16,Special Revenue Funds,16.11,General Grants and Donations - Recovery Grants & Programs (ARPA),23,3,Expenses > PERSONNEL SERVICES > SALARIES & WAGES > BASE PAY,BASE PAY,no,"160,777",0,0,0
+16,Special Revenue Funds,16.11,General Grants and Donations - Recovery Grants & Programs (ARPA),24,2,Expenses > PERSONNEL SERVICES > FRINGE BENEFITS,FRINGE BENEFITS,no,"60,452",0,0,0
+16,Special Revenue Funds,16.11,General Grants and Donations - Recovery Grants & Programs (ARPA),25,1,Expenses > CAPITAL OUTLAY,CAPITAL OUTLAY,yes,"401,085",0,0,0
+16,Special Revenue Funds,16.11,General Grants and Donations - Recovery Grants & Programs (ARPA),26,2,Expenses > CAPITAL OUTLAY > CAPITAL OUTLAY,CAPITAL OUTLAY,no,"401,085",0,0,0
+16,Special Revenue Funds,16.11,General Grants and Donations - Recovery Grants & Programs (ARPA),27,1,Expenses > SUPPLIES,SUPPLIES,yes,"130,558",0,0,0
+16,Special Revenue Funds,16.11,General Grants and Donations - Recovery Grants & Programs (ARPA),28,,Revenues Less Expenses,Revenues Less Expenses,yes (line at the foot of the table),"$ -863,336","$ -15,000","$ -500,000","$ -182,000"

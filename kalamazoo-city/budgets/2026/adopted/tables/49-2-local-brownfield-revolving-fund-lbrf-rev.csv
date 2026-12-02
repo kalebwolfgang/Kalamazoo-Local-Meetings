@@ -1,0 +1,8 @@
+page,page_title,table,table_title,row,level,path,line,shown_when_page_opens,2024 Actuals,2025 Amended Budget,2025 Adopted Budget,2026 Proposed Budget
+49,Brownfield Redevelopment & Local Brownfield Revolving Funds,49.2,Local Brownfield Revolving Fund (LBRF) - Revenues and Expenditures,1,0,Revenues,Revenues,yes,"$ 531,126","$ 361,758","$ 361,758","$ 369,018"
+49,Brownfield Redevelopment & Local Brownfield Revolving Funds,49.2,Local Brownfield Revolving Fund (LBRF) - Revenues and Expenditures,2,1,Revenues > TAXES,TAXES,yes,"327,172","240,000","240,000","241,018"
+49,Brownfield Redevelopment & Local Brownfield Revolving Funds,49.2,Local Brownfield Revolving Fund (LBRF) - Revenues and Expenditures,3,2,Revenues > TAXES > PROPERTY TAXES,PROPERTY TAXES,no,"327,172","240,000","240,000","241,018"
+49,Brownfield Redevelopment & Local Brownfield Revolving Funds,49.2,Local Brownfield Revolving Fund (LBRF) - Revenues and Expenditures,4,1,Revenues > INTEREST AND RENTALS,INTEREST AND RENTALS,yes,"203,954","121,758","121,758","128,000"
+49,Brownfield Redevelopment & Local Brownfield Revolving Funds,49.2,Local Brownfield Revolving Fund (LBRF) - Revenues and Expenditures,5,0,Expenses,Expenses,yes,0,"1,515,000","1,515,000","1,640,000"
+49,Brownfield Redevelopment & Local Brownfield Revolving Funds,49.2,Local Brownfield Revolving Fund (LBRF) - Revenues and Expenditures,6,1,Expenses > OTHER SERVICES AND CHARGES,OTHER SERVICES AND CHARGES,yes,0,"1,515,000","1,515,000","1,640,000"
+49,Brownfield Redevelopment & Local Brownfield Revolving Funds,49.2,Local Brownfield Revolving Fund (LBRF) - Revenues and Expenditures,7,,Revenues Less Expenses,Revenues Less Expenses,yes (line at the foot of the table),"$ 531,126","$ -1,153,242","$ -1,153,242","$ -1,270,982"

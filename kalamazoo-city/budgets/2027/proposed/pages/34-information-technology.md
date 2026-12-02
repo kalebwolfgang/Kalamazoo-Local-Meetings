@@ -28,7 +28,7 @@ The Information Technology Department is an activity within the General Fund bud
 
 ### Table 34.1: Expenditures by Type - General Fund
 
-[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 4 lines; with every line opened it has 29. All 29 are below; Level 0 is the top level, then the Total line. Full table: tables/34-1-expenditures-by-type-general-fund.csv]
+[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 4 lines; with every line opened it has 29. All 29 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/34-1-expenditures-by-type-general-fund.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -61,7 +61,7 @@ The Information Technology Department is an activity within the General Fund bud
 | 1 | OTHER | no | 269,770 | 225,000 | 225,000 | 200,000 |
 | 2 | EQUIPMENT (NOT CAPITAL) | no | 269,770 | 225,000 | 225,000 | 200,000 |
 | 1 | OPERATING SUPPLIES | no | 11,024 | 17,600 | 17,600 | 17,600 |
-|  | Total | yes (Total line at the foot of the table) | $ 5,420,404 | $ 6,699,477 | $ 7,171,779 | $ 6,726,341 |
+|  | Total | yes (line at the foot of the table) | $ 5,420,404 | $ 6,699,477 | $ 7,171,779 | $ 6,726,341 |
 
 ## Department Positions
 

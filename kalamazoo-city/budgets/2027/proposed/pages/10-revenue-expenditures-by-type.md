@@ -11,7 +11,7 @@ This page provides summary information on the City's primary resources and how t
 
 ### Table 10.1: Summary of Revenues and Expenditures by Type - All Funds
 
-[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 18 lines; with every line opened it has 345. All 345 are below; Level 0 is the top level, then the Total line. Full table: tables/10-1-summary-of-revenues-and-expenditures-by.csv]
+[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 18 lines; with every line opened it has 345. All 345 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/10-1-summary-of-revenues-and-expenditures-by.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -360,13 +360,13 @@ This page provides summary information on the City's primary resources and how t
 | 3 | OTHER DEBT PRINCIPAL | no | 107,770 | 0 | 0 | 0 |
 | 2 | OTHER DEBT INTEREST AND COSTS | no | 16,172 | 0 | 0 | 0 |
 | 1 | SUPPLIES | yes | 13,964,604 | 16,086,387 | 18,196,956 | 17,744,497 |
-|  | Revenues Less Expenses | yes (Total line at the foot of the table) | $ 23,008,894 | $ 5,866,177 | $ -3,749,704 | $ 8,301,267 |
+|  | Revenues Less Expenses | yes (line at the foot of the table) | $ 23,008,894 | $ 5,866,177 | $ -3,749,704 | $ 8,301,267 |
 
 The following schedule provides revenue and expenditure information by type and fund category for the 2027 Budget. The Special Revenue category now includes grants and donations due to the state requirements change to our chart of accounts.
 
 ### Table 10.2: Revenues and Expenditures by Type and Fund Category
 
-[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 18 lines; with every line opened it has 263. All 263 are below; Level 0 is the top level, then the Total line. Full table: tables/10-2-revenues-and-expenditures-by-type-and-fu.csv]
+[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 18 lines; with every line opened it has 263. All 263 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/10-2-revenues-and-expenditures-by-type-and-fu.csv]
 
 | Level | Line | Shown when page opens | 2027 General Fund | 2027 CIP Fund | 2027 Special Revenue | 2027 Enterprise Fund | 2027 Total by Category |
 |---|---|---|---|---|---|---|---|
@@ -633,7 +633,7 @@ The following schedule provides revenue and expenditure information by type and 
 | 3 | DEBT ISSUANCE COSTS AND SERVICES | no | 0 | 150,000 | 95,000 | 931,500 | 1,176,500 |
 | 2 | BOND PRINCIPAL | no | 0 | 0 | 0 | 10,540,221 | 10,540,221 |
 | 1 | SUPPLIES | yes | 3,574,767 | 0 | 1,597,400 | 12,572,330 | 17,769,497 |
-|  | Revenues Less Expenses | yes (Total line at the foot of the table) | $ 0 | $ -168,709 | $ 3,219,994 | $ 5,249,982 | $ 6,930,923 |
+|  | Revenues Less Expenses | yes (line at the foot of the table) | $ 0 | $ -168,709 | $ 3,219,994 | $ 5,249,982 | $ 6,930,923 |
 
 Further details on each fund category is provided in the following sections:
 

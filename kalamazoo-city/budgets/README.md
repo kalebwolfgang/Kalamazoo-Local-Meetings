@@ -12,7 +12,7 @@ To cite: name the year, the document, the page title (or CIP page) and the table
 | Year | Proposed | Adopted | CIP list |
 |---|---|---|---|
 | 2027 | Done (saved Dec 2, 2026, before the Dec 7 vote) | Not adopted yet | Done |
-| 2026 | Not online (see note) | To do | To do |
+| 2026 | Not online (see note) | Done (adopted Jan 5, 2026) | Done |
 | 2025 | Not online (see note) | To do | To do |
 | 2024 | Not online (see note) | To do | To do |
 | 2023 | Not online (see note) | To do | To do |

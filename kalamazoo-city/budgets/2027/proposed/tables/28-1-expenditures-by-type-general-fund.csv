@@ -39,4 +39,4 @@ page,page_title,table,table_title,row,level,path,line,shown_when_page_opens,2025
 28,City Clerk's Office,28.1,Expenditures by Type - General Fund,38,1,SUPPLIES > OTHER,OTHER,no,"70,655",0,0,"4,500"
 28,City Clerk's Office,28.1,Expenditures by Type - General Fund,39,0,CAPITAL OUTLAY,CAPITAL OUTLAY,yes,"16,680",0,0,0
 28,City Clerk's Office,28.1,Expenditures by Type - General Fund,40,1,CAPITAL OUTLAY > CAPITAL OUTLAY,CAPITAL OUTLAY,no,"16,680",0,0,0
-28,City Clerk's Office,28.1,Expenditures by Type - General Fund,41,,Total,Total,yes (Total line at the foot of the table),"$ 1,297,976","$ 1,882,777","$ 1,882,777","$ 1,516,803"
+28,City Clerk's Office,28.1,Expenditures by Type - General Fund,41,,Total,Total,yes (line at the foot of the table),"$ 1,297,976","$ 1,882,777","$ 1,882,777","$ 1,516,803"

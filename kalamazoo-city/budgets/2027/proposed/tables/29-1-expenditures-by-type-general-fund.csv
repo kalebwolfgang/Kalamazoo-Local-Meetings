@@ -39,4 +39,4 @@ page,page_title,table,table_title,row,level,path,line,shown_when_page_opens,2025
 29,City Managers Office,29.1,Expenditures by Type - General Fund,38,3,SUPPLIES > OPERATING SUPPLIES > GENERAL SUPPLIES > (727.000) GENERAL SUPPLIES,(727.000) GENERAL SUPPLIES,no,684,"2,000","2,000",0
 29,City Managers Office,29.1,Expenditures by Type - General Fund,39,2,SUPPLIES > OPERATING SUPPLIES > OPERATING SUPPLIES,OPERATING SUPPLIES,no,"3,215",0,300,"2,700"
 29,City Managers Office,29.1,Expenditures by Type - General Fund,40,1,SUPPLIES > OTHER,OTHER,no,"3,365","10,000","10,000","10,000"
-29,City Managers Office,29.1,Expenditures by Type - General Fund,41,,Total,Total,yes (Total line at the foot of the table),"$ 2,242,459","$ 2,319,516","$ 2,442,324","$ 2,466,753"
+29,City Managers Office,29.1,Expenditures by Type - General Fund,41,,Total,Total,yes (line at the foot of the table),"$ 2,242,459","$ 2,319,516","$ 2,442,324","$ 2,466,753"

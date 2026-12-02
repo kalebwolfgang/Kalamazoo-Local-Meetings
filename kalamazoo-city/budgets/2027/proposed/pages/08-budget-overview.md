@@ -36,7 +36,7 @@ The 2026 amended budget within the charts and graphs below includes carryforward
 
 ### Table 8.1: Total Budget
 
-[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 30 lines; with every line opened it has 41. All 41 are below; Level 0 is the top level, then the Total line. Full table: tables/08-1-total-budget.csv]
+[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 30 lines; with every line opened it has 41. All 41 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/08-1-total-budget.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -81,7 +81,7 @@ The 2026 amended budget within the charts and graphs below includes carryforward
 | 2 | CAPITAL IMPROVEMENT PROGRAM | yes | 17,120,855 | 9,159,111 | 34,589,039 | 9,001,489 |
 | 3 | (401) CAPITAL PROJECTS FUND | no | 17,120,855 | 9,159,111 | 34,589,039 | 9,001,489 |
 | 2 | STREETS | yes | 1,061,408 | 2,258,872 | 2,258,872 | 0 |
-|  | Total | yes (Total line at the foot of the table) | $ 276,904,220 | $ 344,425,510 | $ 634,232,682 | $ 328,593,488 |
+|  | Total | yes (line at the foot of the table) | $ 276,904,220 | $ 344,425,510 | $ 634,232,682 | $ 328,593,488 |
 
 ## General Fund Overview
 
@@ -91,7 +91,7 @@ General Fund revenue is projected to be $88.2 million in the 2027 Budget, which 
 
 ### Table 8.2: General Fund - Revenue by Type
 
-[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 9 lines; with every line opened it has 90. All 90 are below; Level 0 is the top level, then the Total line. Full table: tables/08-2-general-fund-revenue-by-type.csv]
+[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 9 lines; with every line opened it has 90. All 90 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/08-2-general-fund-revenue-by-type.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -185,7 +185,7 @@ General Fund revenue is projected to be $88.2 million in the 2027 Budget, which 
 | 1 | FINES AND FORFEITS | no | 321,211 | 235,488 | 235,488 | 226,731 |
 | 0 | CONTRIBUTION FROM LOCAL UNITS | yes | 31,060 | 90,000 | 90,000 | 90,000 |
 | 1 | CONTRIBUTION FROM LOCAL UNITS | no | 31,060 | 90,000 | 90,000 | 90,000 |
-|  | Total | yes (Total line at the foot of the table) | $ 85,418,853 | $ 86,074,150 | $ 87,602,932 | $ 88,198,387 |
+|  | Total | yes (line at the foot of the table) | $ 85,418,853 | $ 86,074,150 | $ 87,602,932 | $ 88,198,387 |
 
 ### Property Taxes
 
@@ -240,7 +240,7 @@ The City’s programs are divided into Governance Programs and Community Program
 
 ### Table 8.3: General Fund - Expenditures by Type
 
-[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 5 lines; with every line opened it has 127. All 127 are below; Level 0 is the top level, then the Total line. Full table: tables/08-3-general-fund-expenditures-by-type.csv]
+[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 5 lines; with every line opened it has 127. All 127 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/08-3-general-fund-expenditures-by-type.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -371,11 +371,11 @@ The City’s programs are divided into Governance Programs and Community Program
 | 3 | (985.002) LEASED RIGHT TO USE - EQUIPMENT | no | 68,951 | 0 | 0 | 0 |
 | 2 | LEASED BUILDINGS | no | 52,317 | 0 | 0 | 0 |
 | 1 | RIGHT TO USE-SBITA CAPITAL OUTLAY | no | 460,164 | 0 | 0 | 0 |
-|  | Total | yes (Total line at the foot of the table) | $ 86,547,222 | $ 87,079,820 | $ 90,322,856 | $ 88,198,387 |
+|  | Total | yes (line at the foot of the table) | $ 86,547,222 | $ 87,079,820 | $ 90,322,856 | $ 88,198,387 |
 
 ### Table 8.4: General Fund - Expenditures by Department
 
-[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 16 lines; with every line opened it has 66. All 66 are below; Level 0 is the top level, then the Total line. Full table: tables/08-4-general-fund-expenditures-by-department.csv]
+[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 16 lines; with every line opened it has 66. All 66 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/08-4-general-fund-expenditures-by-department.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -445,7 +445,7 @@ The City’s programs are divided into Governance Programs and Community Program
 | 1 | GENERAL GOVERNMENT | no | 227,881 | 199,880 | 320,066 | 199,880 |
 | 0 | INTERNAL AUDIT | yes | 113,826 | 120,359 | 120,359 | 124,549 |
 | 1 | GENERAL GOVERNMENT | no | 113,826 | 120,359 | 120,359 | 124,549 |
-|  | Total | yes (Total line at the foot of the table) | $ 86,547,222 | $ 87,079,820 | $ 90,322,856 | $ 88,198,387 |
+|  | Total | yes (line at the foot of the table) | $ 86,547,222 | $ 87,079,820 | $ 90,322,856 | $ 88,198,387 |
 
 ## Projected General Fund
 

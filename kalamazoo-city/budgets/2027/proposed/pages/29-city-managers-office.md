@@ -24,7 +24,7 @@ The City Managers Office is responsible for two activities within the General Fu
 
 ### Table 29.1: Expenditures by Type - General Fund
 
-[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 3 lines; with every line opened it has 40. All 40 are below; Level 0 is the top level, then the Total line. Full table: tables/29-1-expenditures-by-type-general-fund.csv]
+[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 3 lines; with every line opened it has 40. All 40 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/29-1-expenditures-by-type-general-fund.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -68,7 +68,7 @@ The City Managers Office is responsible for two activities within the General Fu
 | 3 | (727.000) GENERAL SUPPLIES | no | 684 | 2,000 | 2,000 | 0 |
 | 2 | OPERATING SUPPLIES | no | 3,215 | 0 | 300 | 2,700 |
 | 1 | OTHER | no | 3,365 | 10,000 | 10,000 | 10,000 |
-|  | Total | yes (Total line at the foot of the table) | $ 2,242,459 | $ 2,319,516 | $ 2,442,324 | $ 2,466,753 |
+|  | Total | yes (line at the foot of the table) | $ 2,242,459 | $ 2,319,516 | $ 2,442,324 | $ 2,466,753 |
 
 ## Department Positions
 

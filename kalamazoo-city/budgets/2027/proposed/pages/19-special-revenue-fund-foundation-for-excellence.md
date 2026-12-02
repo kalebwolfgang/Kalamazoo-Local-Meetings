@@ -115,7 +115,7 @@ Aspirational projects to be funded in 2027 are listed in the chart below:
 
 ### Table 19.1: Foundation for Excellence Expenditures by Priority Program Areas
 
-[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 9 lines; with every line opened it has 21. All 21 are below; Level 0 is the top level, then the Total line. Full table: tables/19-1-foundation-for-excellence-expenditures-b.csv]
+[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 9 lines; with every line opened it has 21. All 21 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/19-1-foundation-for-excellence-expenditures-b.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -140,4 +140,4 @@ Aspirational projects to be funded in 2027 are listed in the chart below:
 | 1 | INVITING PUBLIC SPACES | no | 10,000 | 150,000 | 40,000 | 100,000 |
 | 0 | ENVIRONMENTAL RESPONSIBILITY | yes | 80,365 | 0 | 82,587 | 0 |
 | 1 | ENVIRONMENTAL RESPONSIBILITY | no | 80,365 | 0 | 82,587 | 0 |
-|  | Total | yes (Total line at the foot of the table) | $ 2,053,395 | $ 5,016,000 | $ 9,907,212 | $ 5,003,363 |
+|  | Total | yes (line at the foot of the table) | $ 2,053,395 | $ 5,016,000 | $ 9,907,212 | $ 5,003,363 |

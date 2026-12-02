@@ -15,7 +15,7 @@ The Budget is separated below into:
 - Capital Improvement Program which is the planned improvements for the plant and infrastructure of the system.
 ### Table 24.1: Enterprise Fund - Wastewater Fund
 
-[OpenGov table. Shown on the page as a table. When the page opens it shows 11 lines; with every line opened it has 89. All 89 are below; Level 0 is the top level, then the Total line. Full table: tables/24-1-enterprise-fund-wastewater-fund.csv]
+[OpenGov table. Shown on the page as a table. When the page opens it shows 11 lines; with every line opened it has 89. All 89 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/24-1-enterprise-fund-wastewater-fund.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -108,11 +108,11 @@ The Budget is separated below into:
 | 3 | DEBT ISSUANCE COSTS AND SERVICES | no | -76,703 | 479,000 | 479,000 | 479,000 |
 | 2 | BOND PRINCIPAL | no | 2,994,419 | 3,123,760 | 3,123,760 | 3,468,102 |
 | 1 | CAPITAL OUTLAY | yes | 1,663,159 | 1,955,000 | 3,076,613 | 2,618,500 |
-|  | Revenues Less Expenses | yes (Total line at the foot of the table) | $ 5,017,143 | $ -1,351,688 | $ -2,649,241 | $ 459,370 |
+|  | Revenues Less Expenses | yes (line at the foot of the table) | $ 5,017,143 | $ -1,351,688 | $ -2,649,241 | $ 459,370 |
 
 ### Table 24.2: Wastewater Fund - Operating Budget - Revenues and Expenditures
 
-[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 11 lines; with every line opened it has 89. All 89 are below; Level 0 is the top level, then the Total line. Full table: tables/24-2-wastewater-fund-operating-budget-revenue.csv]
+[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 11 lines; with every line opened it has 89. All 89 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/24-2-wastewater-fund-operating-budget-revenue.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -205,11 +205,11 @@ The Budget is separated below into:
 | 3 | DEBT ISSUANCE COSTS AND SERVICES | no | -76,703 | 479,000 | 479,000 | 479,000 |
 | 2 | BOND PRINCIPAL | no | 2,994,419 | 3,123,760 | 3,123,760 | 3,468,102 |
 | 1 | CAPITAL OUTLAY | yes | 1,663,159 | 1,955,000 | 3,076,613 | 2,618,500 |
-|  | Revenues Less Expenses | yes (Total line at the foot of the table) | $ 5,017,143 | $ -1,351,688 | $ -2,649,241 | $ 459,370 |
+|  | Revenues Less Expenses | yes (line at the foot of the table) | $ 5,017,143 | $ -1,351,688 | $ -2,649,241 | $ 459,370 |
 
 ### Table 24.3: Wastewater Fund - Operating Expenditures - by Activity
 
-[OpenGov table. Shown on the page as a table. When the page opens it shows 16 lines; with every line opened it has 54. All 54 are below; Level 0 is the top level, then the Total line. Full table: tables/24-3-wastewater-fund-operating-expenditures-b.csv]
+[OpenGov table. Shown on the page as a table. When the page opens it shows 16 lines; with every line opened it has 54. All 54 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/24-3-wastewater-fund-operating-expenditures-b.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -267,11 +267,11 @@ The Budget is separated below into:
 | 0 | GENERAL GOVERNMENT | yes | 6,398,384 | 6,916,711 | 6,916,711 | 7,629,850 |
 | 1 | DEBT SERVICE | yes | 6,398,384 | 6,916,711 | 6,916,711 | 7,629,850 |
 | 2 | 906 - DEBT SERVICE | yes | 6,398,384 | 6,916,711 | 6,916,711 | 7,629,850 |
-|  | Total | yes (Total line at the foot of the table) | $ 43,920,592 | $ 50,655,492 | $ 51,953,045 | $ 54,720,908 |
+|  | Total | yes (line at the foot of the table) | $ 43,920,592 | $ 50,655,492 | $ 51,953,045 | $ 54,720,908 |
 
 ### Table 24.4: Wastewater Fund - Capital Improvement Summary
 
-[OpenGov table. Shown on the page as a table. When the page opens it shows 8 lines; with every line opened it has 14. All 14 are below; Level 0 is the top level, then the Total line. Full table: tables/24-4-wastewater-fund-capital-improvement-summ.csv]
+[OpenGov table. Shown on the page as a table. When the page opens it shows 8 lines; with every line opened it has 14. All 14 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/24-4-wastewater-fund-capital-improvement-summ.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -289,13 +289,13 @@ The Budget is separated below into:
 | 1 | OTHER SERVICES AND CHARGES | yes | 400,914 | 0 | 4,264 | 0 |
 | 2 | SERVICES | no | 400,914 | 0 | 4,264 | 0 |
 | 1 | SUPPLIES | yes | 17,528 | 0 | 1,460 | 0 |
-|  | Revenues Less Expenses | yes (Total line at the foot of the table) | $ -1,282,560 | $ 0 | $ 0 | $ 0 |
+|  | Revenues Less Expenses | yes (line at the foot of the table) | $ -1,282,560 | $ 0 | $ 0 | $ 0 |
 
 ### Wastewater Fund Positions
 
 ### Table 24.5: Wastewater Fund - Total Revenues and Expenditures
 
-[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 12 lines; with every line opened it has 97. All 97 are below; Level 0 is the top level, then the Total line. Full table: tables/24-5-wastewater-fund-total-revenues-and-expen.csv]
+[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 12 lines; with every line opened it has 97. All 97 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/24-5-wastewater-fund-total-revenues-and-expen.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -396,4 +396,4 @@ The Budget is separated below into:
 | 3 | EQUIPMENT (NOT CAPITAL) | no | 75,452 | 154,000 | 154,000 | 168,600 |
 | 2 | CITY EQUIPMENT SUPPLIES | no | -5,875 | 120,000 | 120,000 | 120,000 |
 | 1 | DEBT SERVICE | yes | 6,857,029 | 7,337,438 | 7,337,438 | 8,070,105 |
-|  | Revenues Less Expenses | yes (Total line at the foot of the table) | $ 3,734,583 | $ -1,351,688 | $ -2,649,241 | $ 459,370 |
+|  | Revenues Less Expenses | yes (line at the foot of the table) | $ 3,734,583 | $ -1,351,688 | $ -2,649,241 | $ 459,370 |

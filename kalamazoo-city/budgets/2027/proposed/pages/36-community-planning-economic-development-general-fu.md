@@ -47,7 +47,7 @@ The reduction in the expenditures below is due to the Building Inspection Depart
 
 ### Table 36.1: Expenditures by Type - General Fund
 
-[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 4 lines; with every line opened it has 65. All 65 are below; Level 0 is the top level, then the Total line. Full table: tables/36-1-expenditures-by-type-general-fund.csv]
+[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 4 lines; with every line opened it has 65. All 65 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/36-1-expenditures-by-type-general-fund.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -116,7 +116,7 @@ The reduction in the expenditures below is due to the Building Inspection Depart
 | 1 | OTHER | no | 4,134 | 3,500 | 3,500 | 3,500 |
 | 0 | OTHER FINANCING USES | yes | 122,046 | 0 | 0 | 0 |
 | 1 | TRANSFERS OUT | no | 122,046 | 0 | 0 | 0 |
-|  | Total | yes (Total line at the foot of the table) | $ 4,189,172 | $ 3,596,639 | $ 3,660,897 | $ 3,617,058 |
+|  | Total | yes (line at the foot of the table) | $ 4,189,172 | $ 3,596,639 | $ 3,660,897 | $ 3,617,058 |
 
 ## Department Positions
 
@@ -141,7 +141,7 @@ In addition to the General Fund, the Community Planning and Economic Development
 
 ### Table 36.2: Community Planning and Economic Development - Expenditures by Fund
 
-[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 7 lines; with every line opened it has 18. All 18 are below; Level 0 is the top level, then the Total line. Full table: tables/36-2-community-planning-and-economic-developm.csv]
+[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 7 lines; with every line opened it has 18. All 18 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/36-2-community-planning-and-economic-developm.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -163,4 +163,4 @@ In addition to the General Fund, the Community Planning and Economic Development
 | 1 | (225) BLIGHT ABATEMENT FUND | no | 168 | 31 | 13,148 | 132 |
 | 0 | ECONOMIC DEVELOPMENT | yes | 34,176 | 0 | 0 | 0 |
 | 1 | (273) BUSINESS DEVELOPMENT FUND | no | 34,176 | 0 | 0 | 0 |
-|  | Total | yes (Total line at the foot of the table) | $ 9,408,926 | $ 7,466,066 | $ 20,433,637 | $ 7,687,436 |
+|  | Total | yes (line at the foot of the table) | $ 9,408,926 | $ 7,466,066 | $ 20,433,637 | $ 7,687,436 |

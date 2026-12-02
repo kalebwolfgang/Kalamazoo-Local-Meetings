@@ -17,7 +17,7 @@ The Budget is separated below into:
 - Capital Improvement Program which is the planned improvements of the City's Local Streets.
 ### Table 17.1: Local Streets - Operating Budget - Revenues and Expenditures
 
-[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 23 lines; with every line opened it has 66. All 66 are below; Level 0 is the top level, then the Total line. Full table: tables/17-1-local-streets-operating-budget-revenues.csv]
+[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 23 lines; with every line opened it has 66. All 66 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/17-1-local-streets-operating-budget-revenues.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -87,11 +87,11 @@ The Budget is separated below into:
 | 3 | GENERAL SUPPLIES | no | 371 | 0 | 0 | 0 |
 | 2 | OTHER | no | 1,000 | 0 | 0 | 0 |
 | 1 | DEBT SERVICE | yes | 6,941 | 20,000 | 20,000 | 20,000 |
-|  | Revenues Less Expenses | yes (Total line at the foot of the table) | $ 323,015 | $ 681,294 | $ 678,486 | $ 669,785 |
+|  | Revenues Less Expenses | yes (line at the foot of the table) | $ 323,015 | $ 681,294 | $ 678,486 | $ 669,785 |
 
 ### Table 17.2: Local Streets - Operating Budget - Revenues and Expenditures
 
-[OpenGov table. Shown on the page as a table. When the page opens it shows 23 lines; with every line opened it has 66. All 66 are below; Level 0 is the top level, then the Total line. Full table: tables/17-2-local-streets-operating-budget-revenues.csv]
+[OpenGov table. Shown on the page as a table. When the page opens it shows 23 lines; with every line opened it has 66. All 66 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/17-2-local-streets-operating-budget-revenues.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -161,11 +161,11 @@ The Budget is separated below into:
 | 3 | GENERAL SUPPLIES | no | 371 | 0 | 0 | 0 |
 | 2 | OTHER | no | 1,000 | 0 | 0 | 0 |
 | 1 | DEBT SERVICE | yes | 6,941 | 20,000 | 20,000 | 20,000 |
-|  | Revenues Less Expenses | yes (Total line at the foot of the table) | $ 323,015 | $ 681,294 | $ 678,486 | $ 669,785 |
+|  | Revenues Less Expenses | yes (line at the foot of the table) | $ 323,015 | $ 681,294 | $ 678,486 | $ 669,785 |
 
 ### Table 17.3: Local Streets - Operating Budget - By Activity
 
-[OpenGov table. Shown on the page as a table. When the page opens it shows 12 lines; with every line opened it has 40. All 40 are below; Level 0 is the top level, then the Total line. Full table: tables/17-3-local-streets-operating-budget-by-activi.csv]
+[OpenGov table. Shown on the page as a table. When the page opens it shows 12 lines; with every line opened it has 40. All 40 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/17-3-local-streets-operating-budget-by-activi.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -209,11 +209,11 @@ The Budget is separated below into:
 | 2 | 975 - TRANSFERS OUT- OPEB DEBT FUNDING | yes | 67,895 | 67,943 | 67,943 | 67,894 |
 | 1 | DEBT SERVICE | yes | 6,941 | 20,000 | 20,000 | 20,000 |
 | 2 | 906 - DEBT SERVICE | yes | 6,941 | 20,000 | 20,000 | 20,000 |
-|  | Total | yes (Total line at the foot of the table) | $ 4,066,009 | $ 4,250,771 | $ 4,253,579 | $ 4,629,838 |
+|  | Total | yes (line at the foot of the table) | $ 4,066,009 | $ 4,250,771 | $ 4,253,579 | $ 4,629,838 |
 
 ### Table 17.4: Local Streets - Capital Improvement Summary
 
-[OpenGov table. Shown on the page as a table. When the page opens it shows 10 lines; with every line opened it has 21. All 21 are below; Level 0 is the top level, then the Total line. Full table: tables/17-4-local-streets-capital-improvement-summar.csv]
+[OpenGov table. Shown on the page as a table. When the page opens it shows 10 lines; with every line opened it has 21. All 21 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/17-4-local-streets-capital-improvement-summar.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -238,7 +238,7 @@ The Budget is separated below into:
 | 3 | OVERTIME | no | 16 | 0 | 0 | 0 |
 | 2 | FRINGE BENEFITS | no | 4,913 | 0 | 0 | 0 |
 | 1 | OTHER SERVICES AND CHARGES | yes | 5,754 | 0 | 0 | 0 |
-|  | Revenues Less Expenses | yes (Total line at the foot of the table) | $ -220,151 | $ 0 | $ 0 | $ 0 |
+|  | Revenues Less Expenses | yes (line at the foot of the table) | $ -220,151 | $ 0 | $ 0 | $ 0 |
 
 ### Local Streets Positions
 
@@ -254,7 +254,7 @@ The Budget is separated below into:
 - Capital Improvement Program which is the planned improvements of the City's Major Streets.
 ### Table 17.5: Major Streets - Operating Budget - Revenues and Expenditures
 
-[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 25 lines; with every line opened it has 78. All 78 are below; Level 0 is the top level, then the Total line. Full table: tables/17-5-major-streets-operating-budget-revenues.csv]
+[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 25 lines; with every line opened it has 78. All 78 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/17-5-major-streets-operating-budget-revenues.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -336,11 +336,11 @@ The Budget is separated below into:
 | 1 | DEBT SERVICE | yes | 45,429 | 75,000 | 75,000 | 75,000 |
 | 2 | BOND INTEREST AND COSTS | no | 45,429 | 75,000 | 75,000 | 75,000 |
 | 1 | CAPITAL OUTLAY | yes | 2,323 | 0 | 0 | 0 |
-|  | Revenues Less Expenses | yes (Total line at the foot of the table) | $ 4,855,397 | $ 2,019,876 | $ 2,010,146 | $ 2,595,528 |
+|  | Revenues Less Expenses | yes (line at the foot of the table) | $ 4,855,397 | $ 2,019,876 | $ 2,010,146 | $ 2,595,528 |
 
 ### Table 17.6: Major Streets - Operating Budget - Revenues and Expenditures
 
-[OpenGov table. Shown on the page as a table. When the page opens it shows 25 lines; with every line opened it has 78. All 78 are below; Level 0 is the top level, then the Total line. Full table: tables/17-6-major-streets-operating-budget-revenues.csv]
+[OpenGov table. Shown on the page as a table. When the page opens it shows 25 lines; with every line opened it has 78. All 78 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/17-6-major-streets-operating-budget-revenues.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -422,11 +422,11 @@ The Budget is separated below into:
 | 1 | DEBT SERVICE | yes | 45,429 | 75,000 | 75,000 | 75,000 |
 | 2 | BOND INTEREST AND COSTS | no | 45,429 | 75,000 | 75,000 | 75,000 |
 | 1 | CAPITAL OUTLAY | yes | 2,323 | 0 | 0 | 0 |
-|  | Revenues Less Expenses | yes (Total line at the foot of the table) | $ 4,855,397 | $ 2,019,876 | $ 2,010,146 | $ 2,595,528 |
+|  | Revenues Less Expenses | yes (line at the foot of the table) | $ 4,855,397 | $ 2,019,876 | $ 2,010,146 | $ 2,595,528 |
 
 ### Table 17.7: Major Streets - Operating Budget - By Activity
 
-[OpenGov table. Shown on the page as a table. When the page opens it shows 15 lines; with every line opened it has 61. All 61 are below; Level 0 is the top level, then the Total line. Full table: tables/17-7-major-streets-operating-budget-by-activi.csv]
+[OpenGov table. Shown on the page as a table. When the page opens it shows 15 lines; with every line opened it has 61. All 61 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/17-7-major-streets-operating-budget-by-activi.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -491,11 +491,11 @@ The Budget is separated below into:
 | 4 | (453-04.315) ICE CONTROL | no | 13,843 | 12,550 | 12,500 | 12,500 |
 | 3 | TRUNKLINE - BUSINESS LOOP 94 | no | 7,742 | 7,550 | 7,500 | 7,500 |
 | 2 | 460 - BILLABLE STREETS PROJECTS | yes | 20,450 | 12,000 | 12,000 | 12,000 |
-|  | Total | yes (Total line at the foot of the table) | $ 10,349,182 | $ 11,118,609 | $ 11,159,152 | $ 11,827,937 |
+|  | Total | yes (line at the foot of the table) | $ 10,349,182 | $ 11,118,609 | $ 11,159,152 | $ 11,827,937 |
 
 ### Table 17.8: Major Streets - Capital Improvement Summary
 
-[OpenGov table. Shown on the page as a table. When the page opens it shows 15 lines; with every line opened it has 27. All 27 are below; Level 0 is the top level, then the Total line. Full table: tables/17-8-major-streets-capital-improvement-summar.csv]
+[OpenGov table. Shown on the page as a table. When the page opens it shows 15 lines; with every line opened it has 27. All 27 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/17-8-major-streets-capital-improvement-summar.csv]
 
 | Level | Line | Shown when page opens | 2025 Actuals | 2026 Adopted Budget | 2026 Amended Budget | 2027 Proposed Budget |
 |---|---|---|---|---|---|---|
@@ -526,6 +526,6 @@ The Budget is separated below into:
 | 2 | RENTALS | no | 1,399 | 0 | 0 | 0 |
 | 1 | PERSONNEL SERVICES | yes | 0 | 50 | 0 | 0 |
 | 2 | FRINGE BENEFITS | yes | 0 | 50 | 0 | 0 |
-|  | Revenues Less Expenses | yes (Total line at the foot of the table) | $ -2,015,081 | $ -100,050 | $ -100,000 | $ -100,000 |
+|  | Revenues Less Expenses | yes (line at the foot of the table) | $ -2,015,081 | $ -100,050 | $ -100,000 | $ -100,000 |
 
 ### Major Streets Positions
