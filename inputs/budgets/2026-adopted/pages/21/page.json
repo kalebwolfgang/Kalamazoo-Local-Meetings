@@ -1,0 +1,608 @@
+{
+ "n": 21,
+ "page_id": "68e4247262cd1c05d0e0b246",
+ "title": "City Clerk's Office",
+ "url": "https://stories.opengov.com/kalamazoocity/published/ssVZmDhW0e",
+ "toc_section_guess": "03.00 - Department Budgets",
+ "images": [
+  {
+   "file": "img-01.jpg",
+   "src": "https://stories.opengov.com/kalamazoocity/uploads/3452931120ab-DSC00195.jpg",
+   "alt": "This image displays a yard sign with and arrow stating to "
+  },
+  {
+   "file": "img-02.jpg",
+   "src": "https://stories.opengov.com/kalamazoocity/uploads/d42e5a258d14-DSCF9131.jpg",
+   "alt": "This image displays a shipping box filled with Absent Voter Ballots"
+  },
+  {
+   "file": "img-03.jpg",
+   "src": "https://stories.opengov.com/kalamazoocity/uploads/9b6901ccd384-DSC00186.jpg",
+   "alt": "This image displays a drop box for absentee ballot submissions"
+  }
+ ],
+ "embeds": [
+  {
+   "k": 1,
+   "src": "https://kalamazoocity.opengov.com/transparency/#/162203/accountType=expenses&embed=graph&breakdown=types&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=desc&proration=true&saved_view=786518&selection=D32D95622FA74B5E7322A79A948CA155&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2026&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "graph",
+   "title": "Kalamazoo / FY26 Proposed Budget for Budget Book",
+   "as_shown": {
+    "cols": [
+     "Expand All",
+     "2024 Actuals",
+     "2025 Amended Budget",
+     "2025 Adopted Budget",
+     "2026 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "PERSONNEL SERVICES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "$ 1,067,117",
+       "$ 1,017,299",
+       "$ 1,009,948",
+       "$ 1,203,172"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "OTHER SERVICES AND CHARGES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "384,621",
+       "266,300",
+       "266,300",
+       "507,935"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "SUPPLIES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "128,472",
+       "202,450",
+       "202,450",
+       "171,670"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "CAPITAL OUTLAY",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "5,951",
+       "15,000",
+       "15,000",
+       "0"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 1,586,161",
+       "$ 1,501,049",
+       "$ 1,493,698",
+       "$ 1,882,777"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 1 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nExpenses\nGENERAL FUND\nGENERAL GOVERNMENT\nData\nExpand All\t2024 Actuals\t2025 Amended Budget\t2025 Adopted Budget\t2026 Proposed Budget\nPERSONNEL SERVICES\t$ 1,067,117\t$ 1,017,299\t$ 1,009,948\t$ 1,203,172\nOTHER SERVICES AND CHARGES\t384,621\t266,300\t266,300\t507,935\nSUPPLIES\t128,472\t202,450\t202,450\t171,670\nCAPITAL OUTLAY\t5,951\t15,000\t15,000\t0\nTotal\t$ 1,586,161\t$ 1,501,049\t$ 1,493,698\t$ 1,882,777\n2026 Proposed Budget"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2024 Actuals",
+     "2025 Amended Budget",
+     "2025 Adopted Budget",
+     "2026 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "PERSONNEL SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 1,067,117",
+       "$ 1,017,299",
+       "$ 1,009,948",
+       "$ 1,203,172"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "SALARIES & WAGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "895,509",
+       "817,763",
+       "810,412",
+       "995,205"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "BASE PAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "870,620",
+       "799,313",
+       "791,962",
+       "964,505"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "(702.001) BASE PAY - FULL TIME",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "582,727",
+       "643,313",
+       "635,962",
+       "671,709"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "(702.014) TEMPORARY PAY - REGULAR",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "287,893",
+       "156,000",
+       "156,000",
+       "292,796"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OVERTIME",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "18,143",
+       "15,000",
+       "15,000",
+       "24,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "(703.001) OVERTIME- FULL TIME",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "16,733",
+       "14,000",
+       "14,000",
+       "24,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "(703.014) TEMPORARY PAY - OVERTIME",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1,410",
+       "1,000",
+       "1,000",
+       "0"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER PAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "6,746",
+       "3,450",
+       "3,450",
+       "6,700"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "FRINGE BENEFITS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "171,608",
+       "199,536",
+       "199,536",
+       "207,967"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "OTHER SERVICES AND CHARGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "384,621",
+       "266,300",
+       "266,300",
+       "507,935"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "220,495",
+       "132,880",
+       "132,880",
+       "314,430"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "PROFESSIONAL AND CONTRACTUAL SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "216,218",
+       "128,380",
+       "128,380",
+       "308,430"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "(801.000) PROFESSIONAL AND CONTRACTUAL SERVICES",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "216,218",
+       "128,380",
+       "128,380",
+       "308,430"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "LEGAL SERVICES AND FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "4,277",
+       "4,500",
+       "4,500",
+       "6,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "RENTALS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "86,852",
+       "61,350",
+       "61,350",
+       "88,570"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "RENTAL/LEASE PROPERTY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "81,430",
+       "54,750",
+       "54,750",
+       "77,901"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "(940.000) RENTAL/LEASE PROPERTY",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "81,430",
+       "54,750",
+       "54,750",
+       "77,901"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "RENTAL/LEASE EQUIPMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "5,422",
+       "6,600",
+       "6,600",
+       "10,669"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER OPERATIONAL CHARGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "54,916",
+       "51,390",
+       "51,390",
+       "54,305"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "SOFTWARE AND APPLICATIONS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "19,000",
+       "21,190",
+       "21,190",
+       "23,290"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "(815.000) SOFTWARE AND APPLICATIONS",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "19,000",
+       "21,190",
+       "21,190",
+       "23,290"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "PROFESSIONAL DEVELOPMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "19,888",
+       "22,500",
+       "22,500",
+       "16,350"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "(811.000) PROFESSIONAL DEVELOPMENT",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "19,888",
+       "22,500",
+       "22,500",
+       "16,350"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER OPERATIONAL",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "16,027",
+       "7,700",
+       "7,700",
+       "14,665"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "UTILITIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "6,987",
+       "8,805",
+       "8,805",
+       "10,730"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "UTILITIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "6,987",
+       "8,805",
+       "8,805",
+       "10,730"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "COMMUNICATIONS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "8,056",
+       "5,700",
+       "5,700",
+       "8,250"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "COMMUNICATION AND NETWORK SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "8,056",
+       "5,700",
+       "5,700",
+       "8,250"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER SERVICES AND FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "5,412",
+       "5,400",
+       "5,400",
+       "5,400"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "INTERNAL SERVICES AND FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "5,412",
+       "5,400",
+       "5,400",
+       "5,400"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "REPAIRS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,904",
+       "775",
+       "775",
+       "16,250"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "REPAIRS AND MAINTENANCE SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,904",
+       "775",
+       "775",
+       "16,250"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "PRINTING AND PUBLISHING",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "10,000"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "SUPPLIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "128,472",
+       "202,450",
+       "202,450",
+       "171,670"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OPERATING SUPPLIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "109,832",
+       "102,450",
+       "102,450",
+       "171,670"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "GENERAL SUPPLIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "109,832",
+       "102,450",
+       "102,450",
+       "171,670"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "18,640",
+       "100,000",
+       "100,000",
+       "0"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "CAPITAL OUTLAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "5,951",
+       "15,000",
+       "15,000",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "CAPITAL OUTLAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "5,951",
+       "15,000",
+       "15,000",
+       "0"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 1,586,161",
+       "$ 1,501,049",
+       "$ 1,493,698",
+       "$ 1,882,777"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 1 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nExpenses\nGENERAL FUND\nGENERAL GOVERNMENT\nData\nCollapse All\t2024 Actuals\t2025 Amended Budget\t2025 Adopted Budget\t2026 Proposed Budget\nPERSONNEL SERVICES\t$ 1,067,117\t$ 1,017,299\t$ 1,009,948\t$ 1,203,172\nSALARIES & WAGES\t895,509\t817,763\t810,412\t995,205\nBASE PAY\t870,620\t799,313\t791,962\t964,505\n\n(702.001) BASE PAY - FULL TIME\n\t582,727\t643,313\t635,962\t671,709\n\n(702.014) TEMPORARY PAY - REGULAR\n\t287,893\t156,000\t156,000\t292,796\nOVERTIME\t18,143\t15,000\t15,000\t24,000\n\n(703.001) OVERTIME- FULL TIME\n\t16,733\t14,000\t14,000\t24,000\n\n(703.014) T"
+   },
+   "clicks": 19,
+   "export_csv": "embed-01-export.csv"
+  }
+ ]
+}
