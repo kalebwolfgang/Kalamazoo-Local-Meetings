@@ -212,8 +212,8 @@ Goal: every City of Kalamazoo Civil Rights Board meeting since the board started
 
 ### Summary
 
-- Done: 25
-- Not started: 21
+- Done: 26
+- Not started: 20
 - Cancelled: 4
 
 ### Still needed
@@ -238,7 +238,6 @@ Goal: every City of Kalamazoo Civil Rights Board meeting since the board started
 - 2022-09-07 Special Meeting: not started (Agenda and DRAFT minutes from the city website.)
 - 2022-10-05 Regular Meeting: not started (Agenda and minutes from the city website.)
 - 2022-12-07 Regular Meeting: not started (Agenda and DRAFT minutes from the city website. The CivicClerk event has no files.)
-- 2023-12-06 Regular Meeting: not started
 
 ### Every meeting
 
@@ -272,7 +271,7 @@ Goal: every City of Kalamazoo Civil Rights Board meeting since the board started
 | 2023-09-06 | Regular Meeting | Done | no video | yes | none posted | yes | yes | yes | No quorum (3 members present); adjourned at 5:02 p.m. with no business. No video found. Minutes posted only as a DRAFT though approved. See info.txt and audit.csv for staff record issues. |
 | 2023-10-04 | Regular Meeting | Done | yes | yes | none posted | yes | yes | yes | 3 public comment speakers. Director Phason elected Chair; Jena Lovelace not recommended (2-2); Sharda Sims recommended to the City Commission; community experts appointed to the Ordinance Review Subcommittee. Director Burpee's first meeting; all 4 members present. Minutes posted only as a DRAFT though approved. See info.txt and audit.csv for staff record issues. |
 | 2023-11-01 | Regular Meeting | Done | yes | yes | none posted | yes | yes | yes | No quorum (3 of 4 members present; Director Burpee absent): agenda and minutes not adopted, but updates, 3 public comments (one by phone) and board comments were heard. Minutes posted only as a DRAFT though approved. See info.txt and audit.csv for staff record issues. |
-| 2023-12-06 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
+| 2023-12-06 | Regular Meeting | Done | yes | yes | none posted | yes | yes | yes | 3 public comment speakers. Director Sims's first meeting; October and November minutes approved; DEI staff reported 30 complaints in 2023. All 5 members present. Minutes posted only as a DRAFT though approved. See info.txt and audit.csv for staff record issues. |
 | 2024-01-03 | Regular Meeting | Cancelled | n/a | n/a | n/a | n/a | n/a | n/a | Cancelled or not held: the CivicClerk event has no files and no video was found (checked 2026-12-01). |
 | 2024-02-07 | Regular Meeting | Done | yes | yes | none posted | yes | yes | yes | 1 public comment speaker. Board voted to meet every other month (from April 3, 2024). Director Sims excused (4 of 5 present). Minutes posted only as a DRAFT though approved. See info.txt and audit.csv for staff record issues. |
 | 2024-03-06 | Regular Meeting | Cancelled | n/a | n/a | n/a | n/a | n/a | n/a | Cancelled or not held: the CivicClerk event has no files and no video was found (checked 2026-12-01). |

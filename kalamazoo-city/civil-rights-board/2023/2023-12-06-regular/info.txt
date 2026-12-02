@@ -1,0 +1,37 @@
+Government: City of Kalamazoo
+Board: Civil Rights Board
+Meeting: Regular Meeting
+Date: 2023-12-06
+Scheduled start: 5:00 PM (per minutes; the agenda prints no time)
+Called to order: 5:01 PM (per minutes)
+Adjourned: 5:30 PM (per minutes)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=WY_WPU4DmmU
+Note: the meeting starts about 3 minutes and 28 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/882/files/agenda/2397
+Agenda packet: none posted
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/882/files/agenda/3034
+Minutes document number: none (these minutes have no document number)
+Minutes approved: 2024-02-07 (item 4 at the February 7, 2024 Regular Meeting, per those minutes)
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 204 blocks, each sentence timestamped (206 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (3 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (4 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (13 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per board member (5 rows): present, absent, arrived late or left early
+  votes.csv           one row per board member per vote (15 rows), worked out from the counts and names in agenda-items.csv
+  commissioner-comments.csv one row per topic in board member comments (6 rows), with time and exact quote
+
+Notes:
+  Staff record issue: the board approved these minutes on 2024-02-07 (item 4 at the February 7, 2024 Regular Meeting, per those minutes), but the copy posted on CivicClerk (file 3034, published 2024-07-23) is still stamped DRAFT on both pages, with no signatures (checked 2026-12-01). The stamp is only in the page images. Who made it: the minutes list Lal Tluangi as Recording Secretary. Who approved it: the board, on 2024-02-07; City staff posted the DRAFT copy.
+  Staff record issue: the minutes give the next meeting as "January 3rd, 2023 at 5:00 pm", a date eleven months before this meeting; the next meeting date on CivicClerk is January 3, 2024. Who made it: the minutes list Lal Tluangi as Recording Secretary. Who approved it: the board, on 2024-02-07.
+  Possible staff record issue: on video the roll call ends "all are present except for commissioner Hoffman and Tanya Hewitt Smith" (0:04:12), but the minutes list both under Ex-Officio Members without saying either was absent. This is only possible: a turn in the board comments matches what the minutes say Commissioner Hoffman said (0:28:33), so Commissioner Hoffman may have arrived late. Who made it: the minutes list Lal Tluangi as Recording Secretary. Who approved it: the board, on 2024-02-07.
+  Chair Phason chaired the meeting. All five seated members were present (Chair Phason, Vice-Chair Lukeman and Directors Calderon, Burpee and Sims); this was Director Sims's first meeting. Vote counts are the 5 members present; the minutes say "unanimous".
+  The minutes spell the first public commenter "Joe Willams"; the captions say "Joe Sean Williams". The minutes spelling is used.
+  The January 3, 2024 meeting on CivicClerk (event 1041) has no files and no video was found.
+  Board member comments in commissioner-comments.csv follow the minutes; the captions name none of the speakers, so each row is marked "not confirmed".
