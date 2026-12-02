@@ -1,0 +1,33 @@
+Government: City of Kalamazoo
+Board: Civil Rights Board
+Meeting: Regular Meeting
+Date: 2024-10-02
+Scheduled start: 5:00 PM
+Called to order: not recorded (no minutes were posted and the video has no captions)
+Adjourned: not recorded (no minutes were posted and the video has no captions)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=-HHCaV8nAbc
+Note: the picture of the room starts about 2 minutes and 40 seconds into the video; the video has no captions and is 10 minutes 35 seconds long.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/1050/files/agenda/3179
+Agenda packet: none posted
+Minutes: none posted on CivicClerk (checked 2026-12-01), and none approved at a later meeting. The on-screen banner says the meeting was adjourned for lack of quorum.
+
+Files in this folder:
+  transcript.txt  no captions: the file only says so and lists the on-screen banners
+  agenda.txt      full agenda text
+  public-comment.csv  one row per public comment speaker (0 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (0 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (10 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per board member (5 rows): present, absent, arrived late or left early
+  votes.csv           one row per board member per vote (0 rows), worked out from the counts and names in agenda-items.csv
+  commissioner-comments.csv one row per topic in board member comments (0 rows), with time and exact quote
+
+Notes:
+  Staff record issue: no minutes for this meeting are posted on CivicClerk (event 1050 has only the agenda, checked 2026-12-01), and no later Civil Rights Board minutes approve minutes for October 2, 2024 (the February 5, 2025 meeting approved the June 5 and August 7, 2024 minutes only). The August 7, 2024 meeting, also adjourned for lack of quorum, did get minutes. Who made it: the DEI Department keeps the board's minutes (Lal Tluangi was Recording Secretary in 2024). Who approved it: no approval is recorded.
+  Staff record issue: the video's on-screen banner reads "Next meeting Tuesday, November 6" (about 0:10:00), but November 6, 2024 was a Wednesday. Possibly also wrong as a date: CivicClerk has no Civil Rights Board meeting on November 6, 2024 (the next posted agenda is December 4, 2024), and the board voted on February 7, 2024 to meet every other month. Who made it: Public Media Network (its name is on the banner); the video is on the city's YouTube channel. Who approved it: not recorded.
+  What this record holds: the agenda (posted 2024-10-01) and a 10 minute 35 second video with no captions. No minutes were posted. Everything about what happened comes from looking at the video picture, and nothing is confirmed by a roll call or a vote.
+  On-screen banner (Public Media Network): "Regular Business meeting" from about 0:02:40, "pending quorum" by about 0:04:40, "adjourned for lack of quorum" by about 0:08:55, "Next meeting Tuesday, November 6" by about 0:10:00.
+  From the picture only: people are seated at the dais behind the nameplates of Commissioner Hoffman (ex officio), Assistant City Attorney Marcia K. Jones, DEI Director Tanya Hewitt-Smith (ex officio), Cathryn Phason and Madison Lukeman. The seats behind the nameplates of Sharda Sims and Sandra Calderon are empty, and no nameplate for Pamela Burpee is seen. attendance.csv follows this (2 of 5 members at the dais), with notes saying it is from the picture only.
+  The agenda items were probably not taken up (lack of quorum), so agenda-items.csv says "Not recorded" for each one. The same agenda items (ordinance review, attendance bylaw) were on the December 4, 2024 agenda.
