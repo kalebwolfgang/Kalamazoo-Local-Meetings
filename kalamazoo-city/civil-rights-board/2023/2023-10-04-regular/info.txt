@@ -1,0 +1,39 @@
+Government: City of Kalamazoo
+Board: Civil Rights Board
+Meeting: Regular Meeting
+Date: 2023-10-04
+Scheduled start: 5:00 PM (per minutes; the agenda prints no time)
+Called to order: 5:01 PM (per minutes)
+Adjourned: 6:17 PM (per minutes)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=ez7bJo5V5NM
+Note: the meeting starts about 1 minute and 28 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/870/files/agenda/2253
+Agenda packet: none posted
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/870/files/agenda/3030
+Minutes document number: none (these minutes have no document number)
+Minutes approved: 2023-12-06 (item 4 at the December 6, 2023 Regular Meeting, per those minutes)
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 440 blocks, each sentence timestamped (445 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (3 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (6 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (14 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per board member (4 rows): present, absent, arrived late or left early
+  votes.csv           one row per board member per vote (20 rows), worked out from the counts and names in agenda-items.csv
+  commissioner-comments.csv one row per topic in board member comments (6 rows), with time and exact quote
+
+Notes:
+  Staff record issue: the board approved these minutes on 2023-12-06 (item 4 at the December 6, 2023 Regular Meeting, per those minutes), but the copy posted on CivicClerk (file 3030, published 2024-07-23) is still stamped DRAFT on both pages, with no signatures (checked 2026-12-01). The stamp is only in the page images. Who made it: the minutes list Lal Tluangi as Recording Secretary. Who approved it: the board, on 2023-12-06; City staff posted the DRAFT copy.
+  Staff record issue: the minutes give the adjournment as 6:17 pm (the same time as the August 2, 2023 minutes), but on video the Chair says the meeting is adjourned "at 6:05 p.m." (1:05:16). The video bears this out: the call to order at 5:01 p.m. is at 0:01:28, so 1:05:16 is about 6:05 p.m. Who made it: the minutes list Lal Tluangi as Recording Secretary. Who approved it: the board, on 2023-12-06.
+  Staff record issue: under New Board Member Nominations the minutes spell the nominee "Jena Lovelac" once and "Jena Lovelace" twice, spell Director Calderon "Calderson" twice, and say "Vice-Chair Lukeman mentioned to recommend" where the board then voted on a motion (page 1, text layer and page image). Who made it: the minutes list Lal Tluangi as Recording Secretary. Who approved it: the board, on 2023-12-06.
+  Vice-Chair Lukeman called the meeting to order; Director Phason was elected Chair (added item) and chaired the rest of the meeting. All four seated members were present (Vice-Chair Lukeman and Directors Phason, Calderon and Burpee); this was Director Burpee's first meeting. Vote counts are the 4 members present; the minutes say "unanimous", except item 6a1 (2-2: Directors Calderon and Phason voted no, per minutes).
+  The Chair election is not on the printed agenda, which was adopted as printed (per minutes).
+  Vice-Chair Lukeman said on video that the nominee under item 6a1 is a cousin (0:06:47) and that Chris Shepard, considered under item 6c, is a family member (0:30:17).
+  The phone line for public comment did not work; callers were asked to email the DEI office (video 0:58:06, and the minutes).
+  The minutes list Tanya Hewitt-Smith as an ex officio member but not under City Staff Present.
+  Board member comments in commissioner-comments.csv follow the minutes; turns the captions do not name are marked "not confirmed".
