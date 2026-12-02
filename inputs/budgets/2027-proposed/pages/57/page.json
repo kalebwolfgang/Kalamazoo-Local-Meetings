@@ -1,0 +1,628 @@
+{
+ "n": 57,
+ "page_id": "6aa2f3b0dfdf822a0b61b23c",
+ "title": "Downtown Development Authority (DDA)",
+ "url": "https://stories.opengov.com/kalamazoocity/published/hr9EurPB4n",
+ "toc_section_guess": "06.00 - Informational",
+ "images": [],
+ "embeds": [
+  {
+   "k": 1,
+   "src": "https://kalamazoocity.opengov.com/transparency/#/192168/accountType=revenuesVersusExpenses&embed=table&breakdown=types&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=desc&proration=true&saved_view=851452&selection=F527AEA6C3B21E6EDDCF898AB0D66A39&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2027&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "table",
+   "title": "Kalamazoo / FY27 Proposed Budget for Budget Book",
+   "as_shown": {
+    "cols": [
+     "Collapse All",
+     "2025 Actuals",
+     "2026 Adopted Budget",
+     "2026 Amended Budget",
+     "2027 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Revenues",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 1,314,662",
+       "$ 276,000",
+       "$ 380,748",
+       "$ 380,748"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "TAXES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "284,301",
+       "276,000",
+       "276,000",
+       "276,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "CONTRIBUTION FROM LOCAL UNITS",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "514,636",
+       "0",
+       "104,748",
+       "104,748"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER FINANCING SOURCES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "483,000",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "INTEREST AND RENTALS",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "31,227",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "STATE GRANTS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,498",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Expenses",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "869,650",
+       "273,757",
+       "378,505",
+       "377,120"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "DEBT SERVICE",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "664,913",
+       "135,257",
+       "240,005",
+       "239,995"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER SERVICES AND CHARGES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "204,624",
+       "138,500",
+       "138,500",
+       "137,125"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "SUPPLIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "113",
+       "0",
+       "0",
+       "0"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Revenues Less Expenses",
+      "values": [
+       "$ 445,012",
+       "$ 2,243",
+       "$ 2,243",
+       "$ 3,628"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 1 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nTypes\nDOWNTOWN DEVELOPMENT AUTHORITY FUND\nData\nCollapse All\t2025 Actuals\t2026 Adopted Budget\t2026 Amended Budget\t2027 Proposed Budget\n\nRevenues\n\t$ 1,314,662\t$ 276,000\t$ 380,748\t$ 380,748\nTAXES\t284,301\t276,000\t276,000\t276,000\nCONTRIBUTION FROM LOCAL UNITS\t514,636\t0\t104,748\t104,748\nOTHER FINANCING SOURCES\t483,000\t0\t0\t0\nINTEREST AND RENTALS\t31,227\t0\t0\t0\nSTATE GRANTS\t1,498\t0\t0\t0\n\nExpenses\n\t869,650\t273,757\t378,505\t377,120\nDEBT SERVICE\t664,913\t135,257\t240,005\t239,995\nOTHER SERVICES AND CHARGES\t204,624\t138,500\t138,500\t137,125\nSUPPLIE"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2025 Actuals",
+     "2026 Adopted Budget",
+     "2026 Amended Budget",
+     "2027 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Revenues",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 1,314,662",
+       "$ 276,000",
+       "$ 380,748",
+       "$ 380,748"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "TAXES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "284,301",
+       "276,000",
+       "276,000",
+       "276,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "PROPERTY TAXES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "281,643",
+       "274,000",
+       "274,000",
+       "274,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "CURRENT TAXES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "278,786",
+       "274,000",
+       "274,000",
+       "274,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(405.000) LOCAL TAX CAPTURE",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "0",
+       "274,000",
+       "274,000",
+       "274,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(402.000) CURRENT REAL PROPERTY TAXES (AV)",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "244,133",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(410.000) CURRENT PERSONAL PROPERTY TAXES (AV)",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "34,653",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "DELINQUENT AND PRIOR YEAR",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2,857",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER TAXES AND FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2,658",
+       "2,000",
+       "2,000",
+       "2,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "CONTRIBUTION FROM LOCAL UNITS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "514,636",
+       "0",
+       "104,748",
+       "104,748"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "CONTRIBUTION FROM LOCAL UNITS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "514,636",
+       "0",
+       "104,748",
+       "104,748"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER FINANCING SOURCES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "483,000",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "DEBT FINANCING",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "483,000",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "INTEREST AND RENTALS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "31,227",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "INTEREST AND INVESTMENT EARNINGS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "31,227",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "STATE GRANTS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,498",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Expenses",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "869,650",
+       "273,757",
+       "378,505",
+       "377,120"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "DEBT SERVICE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "664,913",
+       "135,257",
+       "240,005",
+       "239,995"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER DEBT PRINCIPAL",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "641,657",
+       "93,601",
+       "185,213",
+       "190,783"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "OTHER DEBT PRINCIPAL",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "641,657",
+       "93,601",
+       "185,213",
+       "190,783"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER DEBT INTEREST AND COSTS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "23,256",
+       "41,656",
+       "54,792",
+       "49,212"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER SERVICES AND CHARGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "204,624",
+       "138,500",
+       "138,500",
+       "137,125"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER SERVICES AND FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "125,000",
+       "62,500",
+       "62,500",
+       "62,500"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "INTERNAL SERVICES AND FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "125,000",
+       "62,500",
+       "62,500",
+       "62,500"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "38,719",
+       "30,000",
+       "30,000",
+       "32,500"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "PROFESSIONAL AND CONTRACTUAL SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "24,750",
+       "20,000",
+       "20,000",
+       "22,500"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(801.004) AUDIT FEES",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "12,800",
+       "13,400",
+       "13,400",
+       "12,500"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(801.000) PROFESSIONAL AND CONTRACTUAL SERVICES",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "11,950",
+       "6,600",
+       "6,600",
+       "10,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "LEGAL SERVICES AND FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "13,969",
+       "10,000",
+       "10,000",
+       "10,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "REPAIRS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "33,500",
+       "33,500",
+       "25,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "REPAIRS AND MAINTENANCE SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "33,500",
+       "33,500",
+       "25,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "UTILITIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "12,905",
+       "12,500",
+       "12,500",
+       "17,125"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "UTILITIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "12,905",
+       "12,500",
+       "12,500",
+       "17,125"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "MISCELLANEOUS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "14,830",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "GRANTS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "14,830",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER PROJECTS (NOT CAPITAL)",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "13,170",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "SUPPLIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "113",
+       "0",
+       "0",
+       "0"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Revenues Less Expenses",
+      "values": [
+       "$ 445,012",
+       "$ 2,243",
+       "$ 2,243",
+       "$ 3,628"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 1 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nTypes\nDOWNTOWN DEVELOPMENT AUTHORITY FUND\nData\nCollapse All\t2025 Actuals\t2026 Adopted Budget\t2026 Amended Budget\t2027 Proposed Budget\n\nRevenues\n\t$ 1,314,662\t$ 276,000\t$ 380,748\t$ 380,748\nTAXES\t284,301\t276,000\t276,000\t276,000\nPROPERTY TAXES\t281,643\t274,000\t274,000\t274,000\nCURRENT TAXES\t278,786\t274,000\t274,000\t274,000\n\n(405.000) LOCAL TAX CAPTURE\n\t0\t274,000\t274,000\t274,000\n\n(402.000) CURRENT REAL PROPERTY TAXES (AV)\n\t244,133\t0\t0\t0\n\n(410.000) CURRENT PERSONAL PROPERTY TAXES (AV)\n\t34,653\t0\t0\t0\nDELINQUENT AND PRIOR YEAR\t2,857\t0\t0\t0"
+   },
+   "clicks": 15,
+   "export_csv": "embed-01-export.csv"
+  }
+ ]
+}

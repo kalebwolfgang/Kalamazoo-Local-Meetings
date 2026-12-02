@@ -1,0 +1,27 @@
+pages 64
+PAGE 01 Cover Page imgs 1 embeds 0
+EMBED 09 1 graph rows shown 30 rows opened 41 clicks 9 csv embed-01-export.csv
+EMBED 09 2 table rows shown 30 rows opened 41 clicks 9 csv embed-02-export.csv
+EMBED 09 3 table rows shown 161 rows opened 505 clicks 173 csv embed-03-export.csv
+PAGE 09 Expenditure Summary by Fund imgs 0 embeds 3
+EMBED 17 1 graph rows shown 23 rows opened 66 clicks 21 csv embed-01-export.csv
+EMBED 17 2 table rows shown 23 rows opened 66 clicks 21 csv embed-02-export.csv
+EMBED 17 3 table rows shown 12 rows opened 40 clicks 11 csv embed-03-export.csv
+EMBED 17 4 table rows shown 10 rows opened 21 clicks 6 csv embed-04-export.csv
+EMBED 17 5 graph rows shown 25 rows opened 78 clicks 29 csv embed-05-export.csv
+EMBED 17 6 table rows shown 25 rows opened 78 clicks 29 csv embed-06-export.csv
+EMBED 17 7 table rows shown 15 rows opened 61 clicks 19 csv embed-07-export.csv
+EMBED 17 8 table rows shown 15 rows opened 27 clicks 8 csv embed-08-export.csv
+PAGE 17 Special Revenue Fund - Local and Major Streets imgs 0 embeds 8
+EMBED 25 1 graph rows shown 10 rows opened 32 clicks 12 csv embed-01-export.csv
+EMBED 25 2 table rows shown 10 rows opened 32 clicks 12 csv embed-02-export.csv
+PAGE 25 Enterprise Fund - Parking System imgs 0 embeds 2
+EMBED 33 1 graph rows shown 4 rows opened 40 clicks 17 csv embed-01-export.csv
+PAGE 33 Human Resources imgs 1 embeds 1
+EMBED 41 1 table rows shown 9 rows opened 16 clicks 6 csv embed-01-export.csv
+EMBED 41 2 table rows shown 5 rows opened 6 clicks 1 csv embed-02-export.csv
+PAGE 41 Public Safety - Special Revenue Funds imgs 0 embeds 2
+PAGE 49 General Fund Capital Program imgs 0 embeds 0
+EMBED 57 1 table rows shown 10 rows opened 37 clicks 15 csv embed-01-export.csv
+PAGE 57 Downtown Development Authority (DDA) imgs 0 embeds 1
+DONE
