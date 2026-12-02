@@ -7,7 +7,7 @@ from bs4 import BeautifulSoup
 from playwright.sync_api import sync_playwright
 
 book, out = sys.argv[1], pathlib.Path(sys.argv[2])
-only = set(sys.argv[3].split(',')) if len(sys.argv) > 3 and sys.argv[3] else None
+only = set(re.split('[;,]', sys.argv[3])) if len(sys.argv) > 3 and sys.argv[3] else None
 shard, shards = (int(x) for x in os.environ.get('SHARD', '0/1').split('/'))
 out.mkdir(parents=True, exist_ok=True)
 UA = {'User-Agent': 'Mozilla/5.0 (archive of public budget documents)'}
@@ -66,6 +66,18 @@ OPEN_ONE_JS = r"""(done) => {
   return null;
 }"""
 
+GRID_JS = r"""async () => {
+  const vp = document.querySelector('.slick-viewport');
+  const head = [...document.querySelectorAll('.slick-header-column')].map(h => h.innerText.trim());
+  const got = new Map();
+  for (let y = 0; y <= vp.scrollHeight + 300; y += 300) {
+    vp.scrollTop = y; await new Promise(r => setTimeout(r, 150));
+    for (const r of vp.querySelectorAll('.slick-row')) got.set(parseInt(r.style.top || '0'), [...r.querySelectorAll('.slick-cell')].map(c => c.innerText.trim()));
+  }
+  const rows = [...got.entries()].sort((a, b) => a[0] - b[0]).map(x => x[1]).filter(r => r.some(c => c));
+  return {head, rows};
+}"""
+
 def wait_table(pg, tries=40):
     last = -1
     for _ in range(tries):
@@ -98,7 +110,12 @@ with sync_playwright() as p:
             ext = (re.search(r'\.(png|jpe?g|gif|svg|webp)', src.lower()) or [None, 'img'])[1]
             fn = f'img-{i+1:02d}.{ext}'
             try:
-                r = requests.get(src, headers=UA, timeout=60); r.raise_for_status()
+                for attempt in range(4):
+                    try:
+                        r = requests.get(src, headers=UA, timeout=120); r.raise_for_status(); break
+                    except Exception:
+                        if attempt == 3: raise
+                        time.sleep(5)
                 (pdir / fn).write_bytes(r.content); imgs.append({'file': fn, 'src': src, 'alt': im.get('alt', '')})
             except Exception as e:
                 say('IMG FAILED', tag, src, e)
@@ -114,15 +131,14 @@ with sync_playwright() as p:
                     pg.goto('about:blank'); pg.goto(src, wait_until='networkidle', timeout=90000)
                     pg.wait_for_selector('text=/Showing [0-9,]+ rows?/', timeout=60000); time.sleep(1.5)
                     e['data_view'] = {'title': pg.title(), 'text': pg.evaluate("() => document.body.innerText")}
-                    try:
-                        pg.click('text=Download', timeout=5000)
-                        with pg.expect_download(timeout=30000) as dl:
-                            pg.click('text=Export Current View', timeout=5000)
-                        fn = f'embed-{k+1:02d}-export.csv'
-                        dl.value.save_as(str(pdir / fn)); e['export_csv'] = fn
-                    except Exception as ex:
-                        e['export_error'] = str(ex)[:200]
-                    say('DATA EMBED', tag, k + 1, e['data_view']['title'], 'csv', e.get('export_csv', e.get('export_error')))
+                    grid = pg.evaluate(GRID_JS)
+                    e['data_view']['cols'] = grid['head']; e['data_view']['rows'] = grid['rows']
+                    fn = f'embed-{k+1:02d}-grid.csv'
+                    import csv as _csv
+                    with open(pdir / fn, 'w', newline='', encoding='utf-8') as f:
+                        w_ = _csv.writer(f); w_.writerow(grid['head']); w_.writerows(grid['rows'])
+                    e['export_csv'] = fn
+                    say('DATA EMBED', tag, k + 1, e['data_view']['title'], 'rows', len(grid['rows']), (re.search(r'Showing [0-9,]+ rows?', e['data_view']['text']) or [''])[0])
                 except Exception as ex:
                     e['error'] = str(ex)[:300]; say('EMBED FAILED', tag, k + 1, ex)
                 continue
