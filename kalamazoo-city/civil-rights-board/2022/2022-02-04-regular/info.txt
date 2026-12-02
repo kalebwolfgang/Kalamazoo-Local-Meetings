@@ -1,0 +1,30 @@
+Government: City of Kalamazoo
+Board: Civil Rights Board
+Meeting: Regular Meeting
+Date: 2022-02-04
+Scheduled start: not printed on the agenda
+Called to order: not recorded (no minutes were posted and no video was found)
+Adjourned: not recorded (no minutes were posted and no video was found)
+Location: not printed on the agenda
+
+Video: none found on the city's YouTube channel (checked 2026-12-01)
+
+Agenda: https://www.kalamazoocity.org/files/assets/public/minutes-amp-agendas/civil-rights-board/february-4-2022-agenda.pdf
+Agenda packet: none posted
+Minutes: none found on the city website or CivicClerk (checked 2026-12-01). The May 9, 2022 minutes say the board approved the February 2022 minutes.
+Minutes approved: 2022-05-09 (per the May 9, 2022 minutes; the approved minutes were never posted)
+
+Files in this folder:
+  agenda.txt      full agenda text
+  public-comment.csv  one row per public comment speaker (0 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (0 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (11 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      headers only: the record does not show who attended
+  votes.csv           headers only: no votes are recorded
+  commissioner-comments.csv one row per topic in board member comments (0 rows), with time and exact quote
+
+Notes:
+  Staff record issue: the May 9, 2022 minutes say the board approved the "minutes from February 2022", but no February 2022 minutes are posted on the city website or CivicClerk (checked 2026-12-01). Who made it: the record does not say (Lal Tluangi was Recording Secretary in January 2022). Who approved it: the board, on 2022-05-09 (per those minutes); the approved minutes were never posted.
+  Possible staff record issue: no video of this meeting was found on the city's YouTube channel (checked 2026-12-01). Only possible: the record does not show whether it was recorded. Who made it: not applicable (no video).
+  What this record holds: only the agenda (city website, created 2022-02-02). No minutes and no video were found, so attendance.csv and votes.csv have headers only and every agenda item says "Not recorded". The May 9, 2022 minutes show that a February 2022 meeting was held and had minutes, but not its date: the January 20, 2022 minutes give the next meeting as February 2, 2022, and this agenda is dated Friday, February 4, 2022.
+  The agenda prints no time or place.
