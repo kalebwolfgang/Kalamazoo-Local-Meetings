@@ -1,0 +1,304 @@
+{
+ "n": 54,
+ "page_id": "68e424737771b3c62d5c799d",
+ "title": "Northside Cultural Business District Authority (NCBDA)",
+ "url": "https://stories.opengov.com/kalamazoocity/published/NH2E99_1e9",
+ "toc_section_guess": "06.00 - Informational",
+ "images": [],
+ "embeds": [
+  {
+   "k": 1,
+   "src": "https://kalamazoocity.opengov.com/transparency/#/162203/accountType=revenuesVersusExpenses&embed=table&breakdown=types&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=desc&proration=true&saved_view=786461&selection=C9F0F1D402EE06B26BCB2DDBA3C8F86D&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2026&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "table",
+   "title": "Kalamazoo / FY26 Proposed Budget for Budget Book",
+   "as_shown": {
+    "cols": [
+     "Collapse All",
+     "2024 Actuals",
+     "2025 Amended Budget",
+     "2025 Adopted Budget",
+     "2026 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Revenues",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "$ 11,515",
+       "$ 20,000",
+       "$ 20,000",
+       "$ 20,696"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Expenses",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "527",
+       "28,888",
+       "17,900",
+       "40,866"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER SERVICES AND CHARGES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "500",
+       "26,088",
+       "17,500",
+       "40,716"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "SUPPLIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "27",
+       "2,800",
+       "400",
+       "150"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Revenues Less Expenses",
+      "values": [
+       "$ 10,988",
+       "$ -8,888",
+       "$ 2,100",
+       "$ -20,170"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 1 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nTypes\nNORTHSIDE CULTURAL BUSINESS DIST AUTH\nData\nCollapse All\t2024 Actuals\t2025 Amended Budget\t2025 Adopted Budget\t2026 Proposed Budget\nRevenues\t$ 11,515\t$ 20,000\t$ 20,000\t$ 20,696\nExpenses\t527\t28,888\t17,900\t40,866\nOTHER SERVICES AND CHARGES\t500\t26,088\t17,500\t40,716\nSUPPLIES\t27\t2,800\t400\t150\nRevenues Less Expenses\t$ 10,988\t$ -8,888\t$ 2,100\t$ -20,170\n2026 Proposed Budget"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2024 Actuals",
+     "2025 Amended Budget",
+     "2025 Adopted Budget",
+     "2026 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Revenues",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 11,515",
+       "$ 20,000",
+       "$ 20,000",
+       "$ 20,696"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "TAXES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "11,515",
+       "20,000",
+       "20,000",
+       "20,696"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Expenses",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "527",
+       "28,888",
+       "17,900",
+       "40,866"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER SERVICES AND CHARGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "500",
+       "26,088",
+       "17,500",
+       "40,716"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER PROJECTS (NOT CAPITAL)",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "25,696"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "DEVELOPMENT AND RESALE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "25,696"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "10,000",
+       "7,000",
+       "5,760"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "PROFESSIONAL AND CONTRACTUAL SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "10,000",
+       "7,000",
+       "5,760"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER OPERATIONAL CHARGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "7,588",
+       "5,000",
+       "5,760"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "PROFESSIONAL DEVELOPMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "7,588",
+       "5,000",
+       "5,760"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "COMMUNITY PROMOTION",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "7,500",
+       "5,000",
+       "3,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "PROMOTION AND ADVERTISTING",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "7,500",
+       "5,000",
+       "760"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(880.000) PROMOTION AND ADVERTISTING",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "0",
+       "7,500",
+       "5,000",
+       "760"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "SPONSORSHIPS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "2,240"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER SERVICES AND FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "500",
+       "1,000",
+       "500",
+       "500"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "SUPPLIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "27",
+       "2,800",
+       "400",
+       "150"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Revenues Less Expenses",
+      "values": [
+       "$ 10,988",
+       "$ -8,888",
+       "$ 2,100",
+       "$ -20,170"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 1 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nTypes\nNORTHSIDE CULTURAL BUSINESS DIST AUTH\nData\nCollapse All\t2024 Actuals\t2025 Amended Budget\t2025 Adopted Budget\t2026 Proposed Budget\nRevenues\t$ 11,515\t$ 20,000\t$ 20,000\t$ 20,696\nTAXES\t11,515\t20,000\t20,000\t20,696\nExpenses\t527\t28,888\t17,900\t40,866\nOTHER SERVICES AND CHARGES\t500\t26,088\t17,500\t40,716\nOTHER PROJECTS (NOT CAPITAL)\t0\t0\t0\t25,696\nDEVELOPMENT AND RESALE\t0\t0\t0\t25,696\nSERVICES\t0\t10,000\t7,000\t5,760\nPROFESSIONAL AND CONTRACTUAL SERVICES\t0\t10,000\t7,000\t5,760\nOTHER OPERATIONAL CHARGES\t0\t7,588\t5,000\t5,760\nPROFESSIONAL DEVEL"
+   },
+   "clicks": 7,
+   "export_csv": "embed-01-export.csv"
+  }
+ ]
+}
