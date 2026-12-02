@@ -11,7 +11,7 @@ Video: https://www.youtube.com/watch?v=9PTI_HSJnSA
 Note: the video starts at the call to order.
 
 Agenda: https://kalamazoomi.portal.civicclerk.com/event/506/files/agenda/984
-Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/506/files/agenda/986 (the agenda plus the June 30, 2021 minutes for approval; not stored separately)
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/506/files/agenda/986 (the agenda plus the June 30, 2021 minutes for approval)
 Minutes: https://www.kalamazoocity.org/files/assets/public/minutes-amp-agendas/civil-rights-board/october-6-2021-agenda.pdf
 Minutes document number: none (these minutes have no document number)
 Minutes approved: 2021-10-06 (item 4 at the October 6, 2021 Regular Meeting, on video)
@@ -26,6 +26,8 @@ Files in this folder:
   attendance.csv      one row per board member (5 rows): present, absent, arrived late or left early
   votes.csv           one row per board member per vote (15 rows), worked out from the counts and names in agenda-items.csv
   commissioner-comments.csv one row per topic in board member comments (2 rows), with time and exact quote
+  packet/         full agenda packet split into 1 agenda items and 1 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
 
 Notes:
   Staff record issue: these minutes were never posted on their own on CivicClerk or the city website (checked 2026-12-01). The only copy is pages 2-3 of the October 6, 2021 agenda file on the city website, and minutes.txt is taken from it. Who made it: the minutes list Tinessa Patterson as Recording Secretary. Who approved it: the board, on 2021-10-06 (on video; those minutes misdate them as "October 6, 2021").

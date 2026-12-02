@@ -212,9 +212,8 @@ Goal: every City of Kalamazoo Civil Rights Board meeting since the board started
 
 ### Summary
 
-- Done: 36
+- Done: 37
 - Done, waiting on minutes: 9
-- Partly done: 1
 - Cancelled: 4
 
 ### Still needed
@@ -226,7 +225,6 @@ Goal: every City of Kalamazoo Civil Rights Board meeting since the board started
 - 2021-03-03 Regular Meeting: add minutes once the city posts them
 - 2021-03-19 Special Meeting: add minutes once the city posts them
 - 2021-04-07 Regular Meeting: add minutes once the city posts them
-- 2021-09-01 Regular Meeting: missing Packet
 - 2022-01-05 Regular Meeting: add minutes once the city posts them
 - 2022-02-04 Regular Meeting: add minutes once the city posts them
 
@@ -243,7 +241,7 @@ Goal: every City of Kalamazoo Civil Rights Board meeting since the board started
 | 2021-04-07 | Regular Meeting | Done, waiting on minutes | yes | yes | none posted | not posted yet | yes | yes | Video only (no agenda or minutes found). Zoom meeting; all 7 members on the roll call. City Attorney reviewed Chapters 18 and 18A; name change put on the next agenda; Chair and Vice Chair to review complaints; monthly meetings kept. 1 voicemail comment. See info.txt and audit.csv for staff record issues. |
 | 2021-06-02 | Regular Meeting | Done | yes | yes | none posted | yes | yes | yes | Zoom meeting. Board name change discussed; draft complaint investigation process to be read at a special meeting. No public comment. Directors Graham-Williams and Harrington excused; Director Brown joined late. CivicClerk has three empty events for this date (489, 491, 492). See info.txt and audit.csv for staff record issues. |
 | 2021-06-30 | Special Meeting | Done | yes | yes | none posted | yes | yes | yes | Zoom meeting. City Attorney Robinson read the draft complaint investigation procedures to the board. April 7, 2021 minutes re-approved. No public comment. Director Brown excused (6 of 7 present). See info.txt and audit.csv for staff record issues. |
-| 2021-09-01 | Regular Meeting | Partly done | yes | yes | **missing** | yes | yes | yes | Zoom meeting. Director De La Cruz elected Chair and Director Harrington Vice Chair; nominating subcommittee formed (4-1); name discussion postponed. 2 public comments (phone messages). All 5 members present. Minutes never posted on their own: the text is in the October 6, 2021 agenda file. See info.txt and audit.csv for staff record issues. |
+| 2021-09-01 | Regular Meeting | Done | yes | yes | yes | yes | yes | yes | Zoom meeting. Director De La Cruz elected Chair and Director Harrington Vice Chair; nominating subcommittee formed (4-1); name discussion postponed. 2 public comments (phone messages). All 5 members present. Minutes never posted on their own: the text is in the October 6, 2021 agenda file. See info.txt and audit.csv for staff record issues. |
 | 2021-10-06 | Regular Meeting | Done | yes | yes | none posted | yes | yes | yes | Zoom meeting. No quorum at first; votes taken after Vice Mayor Griffin joined. Board discussed filling vacancies, an acting Chair (Vice Chair Harrington) and education sessions. No public comment. 3 of 4 members present. The September 1, 2021 minutes are inside this meeting's agenda file. See info.txt and audit.csv for staff record issues. |
 | 2022-01-05 | Regular Meeting | Done, waiting on minutes | no video | yes | none posted | not posted yet | yes | yes | Agenda only (city website): no minutes, no video. The record does not show whether the meeting was held; the January 20, 2022 Special Meeting took up the same business. See info.txt and audit.csv for staff record issues. |
 | 2022-01-20 | Special Meeting | Done | no video | yes | none posted | yes | yes | yes | Minutes only (city website); no agenda or video found. Director Harrington confirmed as Chair and Director Beach as Vice Chair; meetings every other month from February 2022; nominating committee set up. All 4 members present. 1 public comment. See info.txt and audit.csv for staff record issues. |
