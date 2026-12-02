@@ -212,8 +212,8 @@ Goal: every City of Kalamazoo Civil Rights Board meeting since the board started
 
 ### Summary
 
-- Done: 8
-- Not started: 38
+- Done: 9
+- Not started: 37
 - Cancelled: 4
 
 ### Still needed
@@ -255,7 +255,6 @@ Goal: every City of Kalamazoo Civil Rights Board meeting since the board started
 - 2025-02-05 Regular Meeting: not started
 - 2025-04-30 Regular Meeting: not started (Three videos have this title (9QghnWyUTPM 62 minutes, 7omxmVQxqGA 3 minutes, w-GWTtWM7eU 1 minute).)
 - 2025-06-04 Regular Meeting: not started
-- 2025-08-06 Regular Meeting: not started
 
 ### Every meeting
 
@@ -302,7 +301,7 @@ Goal: every City of Kalamazoo Civil Rights Board meeting since the board started
 | 2025-04-02 | Regular Meeting | Cancelled | n/a | n/a | n/a | n/a | n/a | n/a | Cancelled (CivicClerk cancellation notice, file 3802). |
 | 2025-04-30 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | Three videos have this title (9QghnWyUTPM 62 minutes, 7omxmVQxqGA 3 minutes, w-GWTtWM7eU 1 minute). |
 | 2025-06-04 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
-| 2025-08-06 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
+| 2025-08-06 | Regular Meeting | Done | yes | yes | none posted | yes | yes | yes | 2 public comment speakers. First meeting with a full board (7 members); Directors DeBoer and Sipling welcomed; subcommittee appointments; complaint log update. |
 | 2025-10-01 | Regular Meeting | Done | yes | yes | yes | yes | yes | yes | 2 public comment speakers. Education and Ordinance Review subcommittee updates; no action items. Directors Moore-Doyle and Burpee excused. |
 | 2025-12-03 | Regular Meeting | Done | yes | yes | none posted | yes | yes | yes | 3 public comment speakers. Imagine Kalamazoo 2035 presentation; 2026 meeting schedule approved (5-0, 1 absent). Chair elections set for February 2026. Director Sipling excused. See info.txt and audit.csv for staff record issues. |
 | 2026-02-04 | Regular Meeting | Done | yes | yes | none posted | yes | yes | yes | 5 public comment speakers. Cathy Phason re-elected Chair and Willow Sipling elected Vice-Chair (both 6-0). Tenant and landlord brochures presented. See info.txt and audit.csv for staff record issues. |

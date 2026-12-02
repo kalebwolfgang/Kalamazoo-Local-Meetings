@@ -1,0 +1,35 @@
+Government: City of Kalamazoo
+Board: Civil Rights Board
+Meeting: Regular Meeting
+Date: 2025-08-06
+Scheduled start: 5:00 PM
+Called to order: 5:00 PM (per minutes)
+Adjourned: 5:56 PM (per minutes)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=wyMIZJ_dFrY
+Note: the meeting starts about 1 minute and 22 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/2468/files/agenda/4116
+Agenda packet: none posted
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/2468/files/agenda/4707
+Minutes document number: none (these minutes have no document number)
+Minutes approved: 2025-10-01 (item C1 at the October 1, 2025 Regular Meeting, per those minutes), with corrections to Director DeBoer's name
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 154 blocks, each sentence timestamped (309 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (2 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (4 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (13 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per board member (7 rows): present, absent, arrived late or left early
+  votes.csv           one row per board member per vote (21 rows), worked out from the counts and names in agenda-items.csv
+  commissioner-comments.csv one row per topic in board member comments (8 rows), with time and exact quote
+
+Notes:
+  All 7 members were present; the Chair said it was the first time the board had been full (0:04:54). Directors DeBoer and Sipling were new (appointed by the City Commission on June 16, 2025, item G13). Vote counts are the 7 members present; the minutes say "unanimous".
+  The agenda uses numbers (1 to 9, with 6a to 6e) instead of the letters used from late 2025 on; agenda-items.csv uses the printed numbers.
+  The June 4, 2025 minutes were approved with a correction to Director Moore-Doyle's name (see that meeting's notes).
+  Assistant City Attorney Marcia Jones attended (per minutes).
+  Public comment: 2 speakers; topics are AI-assigned. Residency for Maggie Adams comes from the video; the minutes give no residency. The minutes spell "Tobi Hanna-Davies" here and "Tobi Hanna-Davis" at later meetings.
