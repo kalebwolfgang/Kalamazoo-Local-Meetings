@@ -1,0 +1,508 @@
+{
+ "n": 27,
+ "page_id": "68e4247256c1f7e3de348c0a",
+ "title": "Information Technology",
+ "url": "https://stories.opengov.com/kalamazoocity/published/dexTtePxLT",
+ "toc_section_guess": "03.00 - Department Budgets",
+ "images": [],
+ "embeds": [
+  {
+   "k": 1,
+   "src": "https://kalamazoocity.opengov.com/transparency/#/162203/accountType=expenses&embed=graph&breakdown=types&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=desc&proration=true&saved_view=786523&selection=117A72B210E7FE8F372BE58CDB8547EE&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2026&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "graph",
+   "title": "Kalamazoo / FY26 Proposed Budget for Budget Book",
+   "as_shown": {
+    "cols": [
+     "Expand All",
+     "2024 Actuals",
+     "2025 Amended Budget",
+     "2025 Adopted Budget",
+     "2026 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "OTHER SERVICES AND CHARGES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "$ 4,015,674",
+       "$ 4,083,805",
+       "$ 4,047,192",
+       "$ 4,171,447"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "PERSONNEL SERVICES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "1,658,410",
+       "1,783,821",
+       "1,820,434",
+       "1,925,430"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "CAPITAL OUTLAY",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "249,409",
+       "423,000",
+       "705,000",
+       "360,000"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "SUPPLIES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "110,386",
+       "287,100",
+       "5,100",
+       "242,600"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 6,033,879",
+       "$ 6,577,726",
+       "$ 6,577,726",
+       "$ 6,699,477"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 1 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nExpenses\nGENERAL FUND\nGENERAL GOVERNMENT\nData\nExpand All\t2024 Actuals\t2025 Amended Budget\t2025 Adopted Budget\t2026 Proposed Budget\nOTHER SERVICES AND CHARGES\t$ 4,015,674\t$ 4,083,805\t$ 4,047,192\t$ 4,171,447\nPERSONNEL SERVICES\t1,658,410\t1,783,821\t1,820,434\t1,925,430\nCAPITAL OUTLAY\t249,409\t423,000\t705,000\t360,000\nSUPPLIES\t110,386\t287,100\t5,100\t242,600\nTotal\t$ 6,033,879\t$ 6,577,726\t$ 6,577,726\t$ 6,699,477\n2026 Proposed Budget"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2024 Actuals",
+     "2025 Amended Budget",
+     "2025 Adopted Budget",
+     "2026 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "OTHER SERVICES AND CHARGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 4,015,674",
+       "$ 4,083,805",
+       "$ 4,047,192",
+       "$ 4,171,447"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER OPERATIONAL CHARGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3,566,318",
+       "3,253,190",
+       "3,153,190",
+       "3,338,697"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "SOFTWARE AND APPLICATIONS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3,494,471",
+       "3,151,367",
+       "3,051,367",
+       "3,251,132"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "(815.000) SOFTWARE AND APPLICATIONS",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "2,016,095",
+       "1,628,567",
+       "1,528,567",
+       "1,499,792"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "(815.001) ENTERPRISE SOFTWARE",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1,478,376",
+       "1,522,800",
+       "1,522,800",
+       "1,751,340"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "PROFESSIONAL DEVELOPMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "69,900",
+       "99,123",
+       "99,123",
+       "85,950"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "(811.000) PROFESSIONAL DEVELOPMENT",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "69,900",
+       "99,123",
+       "99,123",
+       "85,950"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER OPERATIONAL",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,947",
+       "2,700",
+       "2,700",
+       "1,615"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "163,303",
+       "482,163",
+       "545,550",
+       "587,050"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "PROFESSIONAL AND CONTRACTUAL SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "163,303",
+       "482,163",
+       "545,550",
+       "587,050"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "COMMUNICATIONS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "159,969",
+       "207,800",
+       "207,800",
+       "114,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "COMMUNICATION AND NETWORK SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "159,969",
+       "207,800",
+       "207,800",
+       "114,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "RENTALS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "111,888",
+       "126,452",
+       "126,452",
+       "117,500"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "RENTAL/LEASE OTHER",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "108,964",
+       "109,952",
+       "109,952",
+       "115,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "(942.001) RENTAL/LEASE NETWORK FIBER",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "108,964",
+       "109,952",
+       "109,952",
+       "115,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "RENTAL/LEASE EQUIPMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2,924",
+       "16,500",
+       "16,500",
+       "2,500"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER SERVICES AND FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "14,196",
+       "14,200",
+       "14,200",
+       "14,200"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "PERSONNEL SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,658,410",
+       "1,783,821",
+       "1,820,434",
+       "1,925,430"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "SALARIES & WAGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,286,602",
+       "1,377,059",
+       "1,405,803",
+       "1,491,731"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "BASE PAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,264,994",
+       "1,363,280",
+       "1,392,024",
+       "1,471,581"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "(702.001) BASE PAY - FULL TIME",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1,264,994",
+       "1,363,280",
+       "1,392,024",
+       "1,471,581"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER PAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "21,512",
+       "13,779",
+       "13,779",
+       "20,150"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "(709.020) ALLOWANCES",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "11,683",
+       "7,500",
+       "7,500",
+       "10,750"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "(709.001) PREMIUM PAY",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "9,049",
+       "5,500",
+       "5,500",
+       "8,600"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "(709.010) BONUS PAY",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "780",
+       "779",
+       "779",
+       "800"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OVERTIME",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "96",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "FRINGE BENEFITS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "371,808",
+       "406,762",
+       "414,631",
+       "433,699"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "CAPITAL OUTLAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "249,409",
+       "423,000",
+       "705,000",
+       "360,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "CAPITAL OUTLAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "249,409",
+       "423,000",
+       "705,000",
+       "360,000"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "SUPPLIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "110,386",
+       "287,100",
+       "5,100",
+       "242,600"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "96,031",
+       "282,000",
+       "0",
+       "225,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "EQUIPMENT (NOT CAPITAL)",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "96,031",
+       "282,000",
+       "0",
+       "225,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OPERATING SUPPLIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "14,355",
+       "5,100",
+       "5,100",
+       "17,600"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 6,033,879",
+       "$ 6,577,726",
+       "$ 6,577,726",
+       "$ 6,699,477"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 1 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nExpenses\nGENERAL FUND\nGENERAL GOVERNMENT\nData\nCollapse All\t2024 Actuals\t2025 Amended Budget\t2025 Adopted Budget\t2026 Proposed Budget\nOTHER SERVICES AND CHARGES\t$ 4,015,674\t$ 4,083,805\t$ 4,047,192\t$ 4,171,447\nOTHER OPERATIONAL CHARGES\t3,566,318\t3,253,190\t3,153,190\t3,338,697\nSOFTWARE AND APPLICATIONS\t3,494,471\t3,151,367\t3,051,367\t3,251,132\n\n(815.000) SOFTWARE AND APPLICATIONS\n\t2,016,095\t1,628,567\t1,528,567\t1,499,792\n\n(815.001) ENTERPRISE SOFTWARE\n\t1,478,376\t1,522,800\t1,522,800\t1,751,340\nPROFESSIONAL DEVELOPMENT\t69,900\t99,123\t99,"
+   },
+   "clicks": 15,
+   "export_csv": "embed-01-export.csv"
+  }
+ ]
+}
