@@ -99,7 +99,7 @@ meeting-list.csv,agenda_published,Date CivicClerk shows the agenda as published.
 meeting-list.csv,packet_published,Date CivicClerk shows the packet as published.,civicclerk-files.csv,
 meeting-list.csv,minutes_published,Date CivicClerk shows the minutes as published.,civicclerk-files.csv,
 meeting-list.csv,minutes_status,What kind of minutes exist.,minutes.txt header,official; DRAFT; unsigned; action minutes; packet copy only; not posted
-meeting-list.csv,minutes_approved_on,Date a later meeting approved the minutes.,later agendas and minutes,a date; not approved; not yet
+meeting-list.csv,minutes_approved_on,Date a later meeting approved the minutes.,later agendas and minutes,a date; not approved; not yet; not recorded
 meeting-list.csv,captions,Whether the video has YouTube captions.,YouTube,yes; no; no video
 meeting-list.csv,called_to_order,"Start time, per the minutes.",minutes,
 meeting-list.csv,adjourned,"End time, per the minutes.",minutes,

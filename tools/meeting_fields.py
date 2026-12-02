@@ -41,7 +41,7 @@ for r in rows:
     m = re.search(r"^Minutes approved: (.*)$", info, re.M)
     a = m.group(1) if m else ""
     r["minutes_approved_on"] = (re.match(r"\d{4}-\d\d-\d\d", a).group(0) if re.match(r"\d{4}-\d\d-\d\d", a)
-                                else "not yet" if a.startswith("not yet") else "not approved" if a.startswith("not approved")
+                                else "not yet" if a.startswith("not yet") else "not recorded" if a.startswith("not recorded") else "not approved" if a.startswith("not approved")
                                 else "not approved" if r["minutes_status"] == "not posted" else "")
     tp = os.path.join(d, "transcript.txt")
     if re.search(r"^Videos?: none found", info, re.M) or not os.path.exists(tp): r["captions"] = "no video"

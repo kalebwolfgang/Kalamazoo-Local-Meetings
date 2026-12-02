@@ -1,0 +1,35 @@
+Government: City of Kalamazoo
+Board: Civil Rights Board
+Meeting: Special Meeting
+Date: 2022-01-20
+Scheduled start: 6:45 PM (minutes heading; no agenda found)
+Called to order: 7:00 PM (per minutes)
+Adjourned: 7:47 PM (per minutes)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: none found on the city's YouTube channel (checked 2026-12-01)
+
+Agenda: none found on the city website or CivicClerk (checked 2026-12-01)
+Agenda packet: none posted
+Minutes: https://www.kalamazoocity.org/files/assets/public/minutes-amp-agendas/civil-rights-board/january-20-2022-minutes-special-meeting.pdf
+Minutes document number: none (these minutes have no document number)
+Minutes approved: not recorded (no later posted minutes approve them; the February 2022 minutes were never posted)
+
+Files in this folder:
+  minutes.txt     full minutes text (from the PDF's text layer on the city website, checked against the page images)
+  public-comment.csv  one row per public comment speaker (1 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (2 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (11 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per board member (4 rows): present, absent, arrived late or left early
+  votes.csv           one row per board member per vote (20 rows), worked out from the counts and names in agenda-items.csv
+  commissioner-comments.csv one row per topic in board member comments (2 rows), with time and exact quote
+
+Notes:
+  Staff record issue: the minutes heading says "Monday, January 20, 2022"; January 20, 2022 was a Thursday. The minutes say "January 20th" again under Public Announcements, and the city website file is named for January 20, 2022. Who made it: the minutes list Lal Tluangi as Recording Secretary. Who approved it: no approval is recorded (see the next note).
+  Possible staff record issue: no approval of these minutes is recorded. The next posted minutes (May 9, 2022) approve "minutes from February 2022", and the February 2022 minutes were never posted on the city website or CivicClerk (checked 2026-12-01). Who made it: the minutes list Lal Tluangi as Recording Secretary. Only possible: the missing February 2022 minutes may record an approval. Who approved it: not recorded.
+  Possible staff record issue: no video of this meeting was found on the city's YouTube channel (checked 2026-12-01), though the public commenter mentioned public comments being "off on YouTube" (per minutes). Only possible: the record does not show whether the meeting was recorded. Who made it: not applicable (no video).
+  Possible staff record issue: no agenda for this meeting was found on the city website or CivicClerk (checked 2026-12-01). The minutes say the board adopted an agenda. Only possible: the January 5, 2022 agenda lists the same business, and this meeting may have used it. Who made it: not applicable (no agenda found).
+  What this record holds: the minutes only (city website). There is no agenda and no video, so there are no video times or quotes; names, votes and comments come from the minutes.
+  Chair Harrington chaired the meeting. All four seated members were present (Chair Harrington and Directors Beach, Glynn and Brown); the minutes list no one absent. Vote counts are the 4 members present; the minutes say "unanimous" or "4 votes".
+  The minutes spell Director Beach "Beech" twice and Director Brown "Janneen" in the roll call.
+  The minutes give the public commenter as "Richard S." only.

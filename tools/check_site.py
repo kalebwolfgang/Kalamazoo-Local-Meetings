@@ -31,7 +31,7 @@ for r in ml:
     if r["folder"] not in names: continue
     for c, allowed in (("minutes_status", vocab.MINUTES_STATUS), ("captions", vocab.CAPTIONS)):
         if r.get(c) not in allowed: bad(f"meeting-list.csv {r['folder']}: {c} {r.get(c)!r} (run tools/meeting_fields.py)")
-    if not re.fullmatch(r"\d{4}-\d\d-\d\d|not approved|not yet", r.get("minutes_approved_on", "")): bad(f"meeting-list.csv {r['folder']}: minutes_approved_on {r.get('minutes_approved_on')!r}")
+    if not re.fullmatch(r"\d{4}-\d\d-\d\d|not approved|not yet|not recorded", r.get("minutes_approved_on", "")): bad(f"meeting-list.csv {r['folder']}: minutes_approved_on {r.get('minutes_approved_on')!r}")
 HESHE = re.compile(r"\b(he|she|him|her|his|hers|himself|herself)\b", re.I)
 unq = lambda t: re.sub(r'"[^"]*"|\u201c[^\u201d]*\u201d', "", t)
 def pronouns(where, text):

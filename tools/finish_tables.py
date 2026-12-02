@@ -146,6 +146,9 @@ if os.path.exists(f"{mdir}/commissioner-comments.csv"):
     ccols, crows = read("commissioner-comments.csv")
     for r in crows:
         q = r[QUOTE]
+        if not q:  # no video or no words in the captions: the comment comes from the minutes
+            assert "minutes" in r["note"], f"a board comment row with no quote must say it comes from the minutes: {r['member']}"
+            r["categories"] = "; ".join(cats_for([r["topic"]])); continue
         hits = [m.start() for m in re.finditer(re.escape(q), plain)]
         if not hits and q and any(q in re.sub(r"\[\d+:\d{2}:\d{2}\] ", "", open(x, encoding="utf-8").read()).replace("\n", " ")
                                   for x in __import__("glob").glob(f"{mdir}/transcript-*.txt")):

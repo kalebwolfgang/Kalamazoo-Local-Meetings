@@ -212,8 +212,8 @@ Goal: every City of Kalamazoo Civil Rights Board meeting since the board started
 
 ### Summary
 
-- Done: 26
-- Not started: 20
+- Done: 27
+- Not started: 19
 - Cancelled: 4
 
 ### Still needed
@@ -230,7 +230,6 @@ Goal: every City of Kalamazoo Civil Rights Board meeting since the board started
 - 2021-09-01 Regular Meeting: not started (No minutes found on CivicClerk or the city website (checked 2026-12-01).)
 - 2021-10-06 Regular Meeting: not started (Agenda and DRAFT minutes from the city website.)
 - 2022-01-05 Regular Meeting: not started (Agenda only (city website); no video or minutes found (checked 2026-12-01).)
-- 2022-01-20 Special Meeting: not started (Minutes only (city website); no agenda or video found (checked 2026-12-01).)
 - 2022-02-04 Regular Meeting: not started (Agenda only (city website); no video or minutes found (checked 2026-12-01).)
 - 2022-05-09 Special Meeting: not started (Minutes from the city website; no agenda found (checked 2026-12-01).)
 - 2022-06-30 Special Meeting: not started (Agenda and minutes from the city website.)
@@ -255,7 +254,7 @@ Goal: every City of Kalamazoo Civil Rights Board meeting since the board started
 | 2021-09-01 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | No minutes found on CivicClerk or the city website (checked 2026-12-01). |
 | 2021-10-06 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | Agenda and DRAFT minutes from the city website. |
 | 2022-01-05 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | Agenda only (city website); no video or minutes found (checked 2026-12-01). |
-| 2022-01-20 | Special Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | Minutes only (city website); no agenda or video found (checked 2026-12-01). |
+| 2022-01-20 | Special Meeting | Done | no video | yes | none posted | yes | yes | yes | Minutes only (city website); no agenda or video found. Director Harrington confirmed as Chair and Director Beach as Vice Chair; meetings every other month from February 2022; nominating committee set up. All 4 members present. 1 public comment. See info.txt and audit.csv for staff record issues. |
 | 2022-02-04 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | Agenda only (city website); no video or minutes found (checked 2026-12-01). |
 | 2022-05-09 | Special Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | Minutes from the city website; no agenda found (checked 2026-12-01). |
 | 2022-06-01 | Regular Meeting | Cancelled | n/a | n/a | n/a | n/a | n/a | n/a | Cancelled or not held: the CivicClerk event has no files and no video was found (checked 2026-12-01). |

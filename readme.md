@@ -124,7 +124,7 @@ Counting rules:
 - Counts are of speakers or agenda items, not of every time a word was said.
 
 **meeting-list.csv**
-One row per meeting expected, including cancelled ones and ones not processed yet. Besides the CivicClerk file IDs and the video ID it gives the CivicClerk event number; the dates CivicClerk shows the agenda, packet and minutes as published (a replaced file shows its replacement date); `minutes_status` (official, DRAFT, unsigned, action minutes, packet copy only, or not posted); `minutes_approved_on` (a date, "not approved" when no later agenda approves them, or "not yet"); `captions` (yes, no, or no video); and the start and end times from the minutes.
+One row per meeting expected, including cancelled ones and ones not processed yet. Besides the CivicClerk file IDs and the video ID it gives the CivicClerk event number; the dates CivicClerk shows the agenda, packet and minutes as published (a replaced file shows its replacement date); `minutes_status` (official, DRAFT, unsigned, action minutes, packet copy only, or not posted); `minutes_approved_on` (a date, "not approved" when no later agenda approves them, "not yet", or "not recorded" when later minutes that could show an approval are missing); `captions` (yes, no, or no video); and the start and end times from the minutes.
 
 **info.txt**
 The meeting date, type, and links to the YouTube video and the original PDFs, plus notes about anything unusual: absences, agenda changes, where the video and the minutes disagree, and staff record issues.
