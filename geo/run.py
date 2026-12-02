@@ -20,10 +20,10 @@ for row in csv.DictReader(open('geo/queries.csv')):
             if r: out={'lat':float(r[0]['lat']),'lon':float(r[0]['lon']),'src':'nominatim','match':r[0].get('display_name','')[:150],'type':r[0].get('type')}
     except Exception as e: L('err',k,q,e)
     res[k+':'+q]=out; L(k,q,'->',out and (round(out['lat'],5),round(out['lon'],5),out['src'],out['match'][:80]))
-json.dump(res,open('geo/out/geocode.json','w'),indent=0)
+json.dump(res,open('geo/out/geocode2.json' if os.path.exists('geo/skip_osm.txt') else 'geo/out/geocode.json','w'),indent=0)
 # OSM roads and water
 Q='[out:json][timeout:600];(way["highway"]["name"](42.10,-85.85,42.45,-85.30);way["waterway"]["name"~"Portage Creek|Kalamazoo River|Arcadia Creek"](42.10,-85.85,42.45,-85.30););out tags geom;'
-for url in ['https://overpass-api.de/api/interpreter','https://overpass.kumi.systems/api/interpreter']:
+for url in ([] if os.path.exists('geo/skip_osm.txt') else ['https://overpass-api.de/api/interpreter','https://overpass.kumi.systems/api/interpreter']):
     try:
         r=S.post(url,data={'data':Q},timeout=900)
         d=r.json(); ways=[]
