@@ -1,0 +1,16 @@
+pages 64
+IMG FAILED 06 https://stories.opengov.com/kalamazoocity/uploads/087475b08078-DJI_0793.jpg HTTPSConnectionPool(host='stories.opengov.com', port=443): Read timed out. (read timeout=60)
+PAGE 06 Community Profile imgs 18 embeds 0
+PAGE 14 Debt Service Summary imgs 4 embeds 0
+EMBED 22 1 table rows shown 3 rows opened 6 clicks 3 csv embed-01-export.csv
+EMBED 22 2 graph rows shown 15 rows opened 168 clicks 59 csv embed-02-export.csv
+EMBED 22 3 table rows shown 15 rows opened 168 clicks 59 csv embed-03-export.csv
+PAGE 22 Enterprise Funds - Overview imgs 0 embeds 3
+EMBED 30 1 graph rows shown 3 rows opened 12 clicks 6 csv embed-01-export.csv
+PAGE 30 Internal Auditor imgs 1 embeds 1
+EMBED 38 1 graph rows shown 10 rows opened 32 clicks 12 csv embed-01-export.csv
+PAGE 38 Community Planning & Economic Development - Enterprise Fund imgs 0 embeds 1
+PAGE 46 Major Streets Budget Summary imgs 0 embeds 0
+PAGE 54 Pension & Other Post-Employment Benefits (OPEB) imgs 0 embeds 0
+PAGE 62 Acronyms imgs 0 embeds 0
+DONE
