@@ -1,0 +1,3622 @@
+{
+ "n": 15,
+ "page_id": "6aa2f3b0507f1378d73c3b6d",
+ "title": "General Fund",
+ "url": "https://stories.opengov.com/kalamazoocity/published/Xqnz_YERd3S",
+ "toc_section_guess": "02.00 - Fund Budgets",
+ "images": [],
+ "embeds": [
+  {
+   "k": 1,
+   "src": "https://kalamazoocity.opengov.com/transparency/#/192168/accountType=revenuesVersusExpenses&embed=graph&breakdown=types&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=desc&proration=true&saved_view=851458&selection=75DF77A7415BA4D90ADB88E2905CC515&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2027&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "graph",
+   "title": "Kalamazoo / FY27 Proposed Budget for Budget Book",
+   "as_shown": {
+    "cols": [
+     "Collapse All",
+     "2025 Actuals",
+     "2026 Adopted Budget",
+     "2026 Amended Budget",
+     "2027 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Revenues",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 85,418,853",
+       "$ 86,074,150",
+       "$ 87,602,932",
+       "$ 88,198,387"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "TAXES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "28,232,671",
+       "28,777,883",
+       "28,777,883",
+       "30,042,002"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER REVENUE",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "21,138,689",
+       "22,219,283",
+       "22,234,283",
+       "22,827,486"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "STATE GRANTS",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "17,270,712",
+       "17,629,332",
+       "17,629,332",
+       "17,233,566"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "CHARGES FOR SERVICES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "10,666,013",
+       "12,995,201",
+       "12,995,201",
+       "13,702,246"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER FINANCING SOURCES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "2,965,212",
+       "1,774,000",
+       "3,287,782",
+       "1,774,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "LICENSES AND PERMITS",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "3,677,105",
+       "1,270,066",
+       "1,270,066",
+       "1,226,444"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "INTEREST AND RENTALS",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "1,116,180",
+       "1,082,897",
+       "1,082,897",
+       "1,075,912"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "FINES AND FORFEITS",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "321,211",
+       "235,488",
+       "235,488",
+       "226,731"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "CONTRIBUTION FROM LOCAL UNITS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "31,060",
+       "90,000",
+       "90,000",
+       "90,000"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Expenses",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "86,547,222",
+       "87,079,820",
+       "90,322,856",
+       "88,198,387"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "PERSONNEL SERVICES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "54,650,468",
+       "55,379,365",
+       "55,390,188",
+       "57,631,944"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER SERVICES AND CHARGES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "16,117,542",
+       "17,125,477",
+       "18,203,606",
+       "16,986,502"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER FINANCING USES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "9,247,740",
+       "9,883,911",
+       "10,701,926",
+       "8,812,474"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "SUPPLIES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "3,705,538",
+       "3,559,367",
+       "3,950,593",
+       "3,574,767"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "CAPITAL OUTLAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2,825,933",
+       "1,131,700",
+       "2,076,544",
+       "1,192,700"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Revenues Less Expenses",
+      "values": [
+       "$ -1,128,368",
+       "$ -1,005,670",
+       "$ -2,719,924",
+       "$ 0"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 1 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nTypes\nGENERAL FUND\nData\nCollapse All\t2025 Actuals\t2026 Adopted Budget\t2026 Amended Budget\t2027 Proposed Budget\n\nRevenues\n\t$ 85,418,853\t$ 86,074,150\t$ 87,602,932\t$ 88,198,387\nTAXES\t28,232,671\t28,777,883\t28,777,883\t30,042,002\nOTHER REVENUE\t21,138,689\t22,219,283\t22,234,283\t22,827,486\nSTATE GRANTS\t17,270,712\t17,629,332\t17,629,332\t17,233,566\nCHARGES FOR SERVICES\t10,666,013\t12,995,201\t12,995,201\t13,702,246\nOTHER FINANCING SOURCES\t2,965,212\t1,774,000\t3,287,782\t1,774,000\nLICENSES AND PERMITS\t3,677,105\t1,270,066\t1,270,066\t1,226,444\nINT"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2025 Actuals",
+     "2026 Adopted Budget",
+     "2026 Amended Budget",
+     "2027 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Revenues",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 85,418,853",
+       "$ 86,074,150",
+       "$ 87,602,932",
+       "$ 88,198,387"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "TAXES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "28,232,671",
+       "28,777,883",
+       "28,777,883",
+       "30,042,002"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "PROPERTY TAXES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "24,858,564",
+       "25,696,707",
+       "25,696,707",
+       "26,993,616"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "CURRENT TAXES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "24,209,308",
+       "25,696,707",
+       "25,696,707",
+       "26,993,616"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(402.000) CURRENT REAL PROPERTY TAXES (AV)",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "21,966,448",
+       "23,651,121",
+       "23,651,121",
+       "24,866,207"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(410.000) CURRENT PERSONAL PROPERTY TAXES (AV)",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "2,242,861",
+       "2,045,586",
+       "2,045,586",
+       "2,127,409"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "DELINQUENT AND PRIOR YEAR",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "649,256",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER TAXES AND FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2,791,955",
+       "2,562,813",
+       "2,562,813",
+       "2,530,023"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "PENALTIES INTEREST AND FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,496,327",
+       "1,310,313",
+       "1,310,313",
+       "1,377,523"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(447.000) PROPERTY TAX ADMINISTRATION FEE",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1,370,037",
+       "1,240,313",
+       "1,240,313",
+       "1,277,523"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(445.000) PENALTIES AND INTEREST ON TAXES",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "126,291",
+       "70,000",
+       "70,000",
+       "100,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "MARIJUANA TAX",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,107,908",
+       "1,100,000",
+       "1,100,000",
+       "1,000,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(439.001) MI RECREATIONAL DISTRIBUTION (IL1 2018)",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1,107,908",
+       "1,100,000",
+       "1,100,000",
+       "1,000,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "PAYMENT IN LIEU OF TAXES (PILOT)",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "185,012",
+       "150,000",
+       "150,000",
+       "150,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(432.001) PRIVATE PILOT",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "185,012",
+       "150,000",
+       "150,000",
+       "150,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "OTHER",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2,708",
+       "2,500",
+       "2,500",
+       "2,500"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "PROPERTY TAX LIENS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "582,152",
+       "500,000",
+       "500,000",
+       "500,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "CURRENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "582,152",
+       "500,000",
+       "500,000",
+       "500,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "INDUSTRIAL FACILITIES TAX",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "18,363",
+       "18,363",
+       "18,363"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER REVENUE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "21,138,689",
+       "22,219,283",
+       "22,234,283",
+       "22,827,486"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "CONTRIBUTIONS AND DONATIONS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "20,935,111",
+       "21,763,833",
+       "21,778,833",
+       "22,657,436"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "PRIVATE CONTRIBUTIONS AND DONATIONS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "20,935,111",
+       "21,763,833",
+       "21,778,833",
+       "22,657,436"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "203,578",
+       "455,450",
+       "455,450",
+       "170,050"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "STATE GRANTS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "17,270,712",
+       "17,629,332",
+       "17,629,332",
+       "17,233,566"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "STATE GRANTS AND REVENUES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "17,270,712",
+       "17,629,332",
+       "17,629,332",
+       "17,233,566"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "CHARGES FOR SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "10,666,013",
+       "12,995,201",
+       "12,995,201",
+       "13,702,246"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "INTERNAL SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "9,495,019",
+       "11,805,067",
+       "11,805,067",
+       "12,533,332"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "INTERNAL CHARGES FOR SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "9,495,019",
+       "11,805,067",
+       "11,805,067",
+       "12,533,332"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "SERVICES AND FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "660,479",
+       "657,059",
+       "657,059",
+       "624,120"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "CHARGES FOR SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "611,700",
+       "616,509",
+       "616,509",
+       "588,100"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(626.001) CHARGES FOR SERVICES",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "535,628",
+       "600,000",
+       "600,000",
+       "560,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(626.002) FREEDOM OF INFORMATION",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "23,962",
+       "16,509",
+       "16,509",
+       "20,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(626.005) DOWNTOWN DOLLARS PROGRAM",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "52,110",
+       "0",
+       "0",
+       "8,100"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "35,746",
+       "40,000",
+       "40,000",
+       "35,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(607.005) PUBLIC SAFETY FEES",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "35,746",
+       "40,000",
+       "40,000",
+       "35,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "INSPECTION FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "12,523",
+       "550",
+       "550",
+       "1,020"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(627.001) TECHNICAL CODE INSPECTION",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "12,181",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(627.002) HOUSING CODE INSPECTION",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "342",
+       "550",
+       "550",
+       "1,020"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "GARNISHMENTS & RESTITUTIONS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "509",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "USE AND ADMISSION FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "466,374",
+       "473,075",
+       "473,075",
+       "484,794"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "USE & ADMISSION FEES-PARKS & RECREATION",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "457,394",
+       "473,075",
+       "473,075",
+       "484,794"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(653.006) REC. ACT. - YOUTH PROGRAMS",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "214,630",
+       "201,730",
+       "201,730",
+       "218,922"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(653.004) REC. ACT.-NIK KIK POOL FEES",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "71,896",
+       "67,682",
+       "67,682",
+       "73,333"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(653.013) MRP COMPLEX USER FEES",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "47,914",
+       "70,000",
+       "70,000",
+       "48,872"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(653.001) PARKS USER FEES",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "29,887",
+       "31,598",
+       "31,598",
+       "46,098"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(653.012) PARKS SPORTS FIELD FEES",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "21,949",
+       "25,750",
+       "25,750",
+       "22,387"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(653.022) RECREATION FACILITY RENTAL",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "19,517",
+       "20,000",
+       "20,000",
+       "20,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(653.002) BRONSON PARK USER FEES",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "11,915",
+       "13,575",
+       "13,575",
+       "13,575"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(653.010) CONCESSIONS REVENUE",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "11,635",
+       "11,000",
+       "11,000",
+       "11,867"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(653.003) RECREATION FAMILY/SPECIAL EVENTS",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "9,555",
+       "11,040",
+       "11,040",
+       "11,040"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(653.018) VERSLUIS/DICKINSON MAINT. AGREEMENT",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "7,800",
+       "7,800",
+       "7,800",
+       "7,800"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(653.017) PROGRAM SPONSORSHIP - PARKS & RECREATION",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "4,000",
+       "5,000",
+       "5,000",
+       "5,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(653.021) PARKS AND REC MISC CHARGES FOR SERVICES",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "2,091",
+       "4,500",
+       "4,500",
+       "2,500"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(653.011) ADULT SPORTS ACTIVITIES",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "4,020",
+       "3,000",
+       "3,000",
+       "3,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(653.019) REFUND FEES - PARKS & RECREATION",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "585",
+       "400",
+       "400",
+       "400"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "OTHER USE AND ADMISSION FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "8,980",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "SALES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "44,141",
+       "60,000",
+       "60,000",
+       "60,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER FINANCING SOURCES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2,965,212",
+       "1,774,000",
+       "3,287,782",
+       "1,774,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "INTERFUND TRANSFERS IN",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,566,218",
+       "1,724,000",
+       "3,237,782",
+       "1,724,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "TRANSFER FROM INTERNAL SERVICE FUNDS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,500,000",
+       "1,724,000",
+       "1,724,000",
+       "1,724,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(699.677) TRANSFER FROM SELF-INSURANCE FUND",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1,500,000",
+       "1,724,000",
+       "1,724,000",
+       "1,724,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "TRANSFER FROM SPECIAL REVENUE FUNDS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "66,218",
+       "0",
+       "1,513,782",
+       "0"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "LEASE AND SBITA FINANCING",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,196,206",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "OTHER FINANCING SOURCES\u2013 LEASE FINANCING",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "736,042",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(691.000) OTHER FINANCING SOURCES\u2013 LEASE FINANCING",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "736,042",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "OTHER FINANCING SOURCES-SBITA FINANCING",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "460,164",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "SALE OF CAPITAL",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "202,788",
+       "50,000",
+       "50,000",
+       "50,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "LICENSES AND PERMITS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3,677,105",
+       "1,270,066",
+       "1,270,066",
+       "1,226,444"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "BUSINESS LICENSES AND PERMITS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,176,506",
+       "1,170,483",
+       "1,170,483",
+       "1,118,252"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "RENTAL PROPERTY FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "648,214",
+       "532,684",
+       "532,684",
+       "543,252"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(478.001) RENTAL REGISTRATION FEE",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "362,380",
+       "359,184",
+       "359,184",
+       "366,180"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(478.002) RENTAL CERTIF. REINSPECTION",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "279,374",
+       "165,000",
+       "165,000",
+       "168,300"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(478.003) RENTAL CERTIF.INSP.-MULTIPLE",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "6,461",
+       "8,500",
+       "8,500",
+       "8,772"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "CABLE TV FRANCHISE FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "438,517",
+       "468,849",
+       "468,849",
+       "450,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(477.000) CABLE TV FRANCHISE FEES",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "438,517",
+       "468,849",
+       "468,849",
+       "450,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "MARIJUANA BUSINESS LICENSES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "86,750",
+       "165,950",
+       "165,950",
+       "120,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(479.000) MARIJUANA BUSINESS LICENSES",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "86,750",
+       "165,950",
+       "165,950",
+       "120,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "BUSINESS LICENSES AND PERMITS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3,025",
+       "3,000",
+       "3,000",
+       "5,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "NON-BUSINESS LICENSES AND PERMITS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2,500,598",
+       "99,583",
+       "99,583",
+       "108,192"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "INTEREST AND RENTALS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,116,180",
+       "1,082,897",
+       "1,082,897",
+       "1,075,912"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "INTEREST AND INVESTMENT EARNINGS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,103,038",
+       "1,082,897",
+       "1,082,897",
+       "1,075,912"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "INTEREST",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "963,015",
+       "1,082,897",
+       "1,082,897",
+       "1,075,912"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(665.001) INTEREST ON INVESTMENTS",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "962,603",
+       "1,000,000",
+       "1,000,000",
+       "1,000,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(665.002) INTEREST - LOANS",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "0",
+       "82,897",
+       "82,897",
+       "75,912"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(665.005) INTEREST - LEASES",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "412",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "INVESTMENT GAINS AND LOSSES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "140,023",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "RENT AND LEASE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "13,142",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "FINES AND FORFEITS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "321,211",
+       "235,488",
+       "235,488",
+       "226,731"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "FINES AND FORFEITS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "321,211",
+       "235,488",
+       "235,488",
+       "226,731"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "CONTRIBUTION FROM LOCAL UNITS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "31,060",
+       "90,000",
+       "90,000",
+       "90,000"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Expenses",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "86,547,222",
+       "87,079,820",
+       "90,322,856",
+       "88,198,387"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "PERSONNEL SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "54,650,468",
+       "55,379,365",
+       "55,390,188",
+       "57,631,944"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "SALARIES & WAGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "41,168,849",
+       "44,040,677",
+       "44,014,439",
+       "46,587,584"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "BASE PAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "38,744,986",
+       "41,381,197",
+       "41,353,861",
+       "43,786,014"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(702.001) BASE PAY - FULL TIME",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "37,758,288",
+       "40,204,533",
+       "40,175,047",
+       "42,643,628"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(702.014) TEMPORARY PAY - REGULAR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "860,796",
+       "1,115,607",
+       "1,117,757",
+       "1,058,260"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(702.010) BASE PAY - PART TIME",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "125,902",
+       "61,057",
+       "61,057",
+       "84,126"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "OVERTIME",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,498,757",
+       "1,693,480",
+       "1,694,578",
+       "1,746,480"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(703.001) OVERTIME- FULL TIME",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1,490,539",
+       "1,690,980",
+       "1,692,078",
+       "1,742,980"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(703.014) TEMPORARY PAY - OVERTIME",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "8,168",
+       "2,500",
+       "2,500",
+       "3,500"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(703.010) OVERTIME - PART TIME",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "50",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "OTHER PAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "925,107",
+       "966,000",
+       "966,000",
+       "1,055,090"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "FRINGE BENEFITS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "11,265,488",
+       "11,830,733",
+       "11,867,794",
+       "12,255,639"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "EMPLOYEE BENEFITS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "9,574,943",
+       "10,133,455",
+       "10,175,256",
+       "10,481,452"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(711.001) HEALTH BENEFIT ALLOCATION",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "5,254,216",
+       "5,809,800",
+       "5,836,093",
+       "5,835,872"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(711.020) WORKERS COMPENSATION ALLOCATION",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1,886,747",
+       "1,777,708",
+       "1,786,371",
+       "1,922,106"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(711.051) DEFINED RETIREE HEALTH CONTRIBUTION",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "830,750",
+       "914,680",
+       "918,776",
+       "983,450"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(711.012) OTHER FRINGE BENEFIT ALLOCATION",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "829,356",
+       "821,516",
+       "825,450",
+       "872,328"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(711.010) DENTAL INSURANCE ALLOCATION",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "294,225",
+       "382,435",
+       "383,286",
+       "384,578"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(711.050) DEFERRED COMPENSATION",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "236,626",
+       "259,147",
+       "257,280",
+       "271,552"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(711.002) HSA CONTRIBUTION",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "158,944",
+       "110,950",
+       "110,950",
+       "154,280"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(711.011) GROUP LIFE INSURANCE ALLOCATION",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "84,078",
+       "57,219",
+       "57,050",
+       "57,286"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "PAYROLL TAXES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,538,812",
+       "1,574,346",
+       "1,569,606",
+       "1,651,255"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(710.001) EMPLOYER SOCIAL SECURITY",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1,538,812",
+       "1,574,346",
+       "1,569,606",
+       "1,651,255"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "OTHER BENEFITS AND TESTING",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "151,733",
+       "122,932",
+       "122,932",
+       "122,932"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "RETIREMENT BENEFITS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2,405,201",
+       "776,771",
+       "776,771",
+       "0"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "OPEB",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2,405,201",
+       "776,771",
+       "776,771",
+       "0"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "SALARY RESERVES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "-189,070",
+       "-1,268,816",
+       "-1,268,816",
+       "-1,211,279"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER SERVICES AND CHARGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "16,117,542",
+       "17,125,477",
+       "18,203,606",
+       "16,986,502"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER OPERATIONAL CHARGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "4,429,603",
+       "5,187,796",
+       "5,279,597",
+       "5,268,237"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "SOFTWARE AND APPLICATIONS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3,395,610",
+       "4,019,509",
+       "4,139,099",
+       "4,172,123"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(815.000) SOFTWARE AND APPLICATIONS",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1,786,662",
+       "2,268,169",
+       "2,387,759",
+       "2,407,348"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(815.001) ENTERPRISE SOFTWARE",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1,608,948",
+       "1,751,340",
+       "1,751,340",
+       "1,764,775"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "PROFESSIONAL DEVELOPMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "706,947",
+       "807,291",
+       "778,291",
+       "772,633"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(811.000) PROFESSIONAL DEVELOPMENT",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "657,109",
+       "722,291",
+       "718,291",
+       "729,593"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(811.002) KDPS STATE PA302 TRAINING FUNDS",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "42,809",
+       "30,000",
+       "30,000",
+       "40,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(811.001) TRAINING PROGRAMS",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "7,030",
+       "55,000",
+       "30,000",
+       "3,040"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "OTHER OPERATIONAL",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "327,045",
+       "360,996",
+       "362,207",
+       "323,481"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "4,283,318",
+       "4,720,508",
+       "5,505,904",
+       "4,327,681"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "PROFESSIONAL AND CONTRACTUAL SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3,838,311",
+       "4,405,373",
+       "5,125,672",
+       "3,920,546"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(801.000) PROFESSIONAL AND CONTRACTUAL SERVICES",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "3,574,518",
+       "4,090,773",
+       "4,696,072",
+       "3,669,346"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(801.001) BANK FEES",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "123,974",
+       "150,800",
+       "150,800",
+       "150,800"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(801.004) AUDIT FEES",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "80,200",
+       "83,800",
+       "83,800",
+       "87,900"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(801.010) PLANNING AND STUDIES",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "55,718",
+       "80,000",
+       "195,000",
+       "0"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(801.003) CONSULTING FEES",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "12,500"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(801.006) SUPPORT SERVICES",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "3,901",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "ENVIRONMENTAL SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "207,060",
+       "155,775",
+       "208,050",
+       "208,775"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(804.002) ENVIRONMENTAL REMEDIATION",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "207,060",
+       "155,775",
+       "208,050",
+       "208,775"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "LEGAL SERVICES AND FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "237,947",
+       "159,360",
+       "172,182",
+       "198,360"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "UTILITIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2,779,737",
+       "2,711,559",
+       "2,723,694",
+       "2,782,285"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "UTILITIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2,779,737",
+       "2,711,559",
+       "2,723,694",
+       "2,782,285"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER SERVICES AND FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,086,768",
+       "1,282,887",
+       "1,282,887",
+       "1,416,670"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "INTERNAL SERVICES AND FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "892,272",
+       "1,053,151",
+       "1,053,151",
+       "1,196,170"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(830.004) GENERAL INSURANCE FUND",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "571,608",
+       "566,100",
+       "566,100",
+       "566,100"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(830.002) PUBLIC SERVICES OVERHEAD",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "320,664",
+       "487,051",
+       "487,051",
+       "630,070"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "OTHER SERVICES AND FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "194,496",
+       "229,736",
+       "229,736",
+       "220,500"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "RENTALS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,056,862",
+       "1,138,426",
+       "1,138,426",
+       "972,864"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "RENTAL/LEASE EQUIPMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "581,255",
+       "727,860",
+       "727,860",
+       "712,760"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(941.001) RENTAL/LEASE VEHICULAR EQUIPMENT",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "477,703",
+       "610,000",
+       "610,000",
+       "600,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(941.000) RENTAL/LEASE EQUIPMENT",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "103,552",
+       "117,860",
+       "117,860",
+       "112,760"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "RENTAL/LEASE PROPERTY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "371,254",
+       "295,566",
+       "295,566",
+       "140,056"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(940.000) RENTAL/LEASE PROPERTY",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "371,254",
+       "295,566",
+       "295,566",
+       "140,056"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "RENTAL/LEASE OTHER",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "104,353",
+       "115,000",
+       "115,000",
+       "120,048"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "REPAIRS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "883,944",
+       "930,837",
+       "994,776",
+       "1,113,085"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "REPAIRS AND MAINTENANCE SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "591,164",
+       "681,337",
+       "695,276",
+       "876,585"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(930.001) GROUNDS MAINTENANCE",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "348,185",
+       "355,800",
+       "355,800",
+       "406,835"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(930.000) REPAIRS AND MAINTENANCE SERVICES",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "242,980",
+       "325,537",
+       "339,476",
+       "469,750"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "CITY EQUIPMENT MAINTENANCE SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "292,780",
+       "249,500",
+       "299,500",
+       "236,500"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "CONTRIBUTIONS TO OTHER GOVERNMENTS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "857,641",
+       "435,796",
+       "435,796",
+       "407,340"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "CONTRIBUTIONS TO COMPONENT UNITS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "807,641",
+       "385,796",
+       "385,796",
+       "357,340"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(959.244) CONTRIBUTION TO ECONOMIC DEVELOPMENT COR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "305,379",
+       "326,586",
+       "326,586",
+       "298,130"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(959.248) CONTRIBUTION TO DOWNTOWN DEVELOP AUTH",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "462,262",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(959.251) CONTRIBUTION TO DOWNTWN ECON GROWTH AUTH",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "40,000",
+       "59,210",
+       "59,210",
+       "59,210"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "CONTRIBUTIONS TO OTHER GOVERNMENTS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "50,000",
+       "50,000",
+       "50,000",
+       "50,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "COMMUNICATIONS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "324,532",
+       "318,392",
+       "350,214",
+       "315,540"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "COMMUNICATION AND NETWORK SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "324,532",
+       "318,392",
+       "350,214",
+       "315,540"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "MISCELLANEOUS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "205,250",
+       "205,250",
+       "205,250",
+       "205,250"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "GRANTS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "205,250",
+       "205,250",
+       "205,250",
+       "205,250"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER PROJECTS (NOT CAPITAL)",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "128,005",
+       "100,000",
+       "193,036",
+       "100,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "CITY COMMISSION INTIATIVES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "128,005",
+       "100,000",
+       "193,036",
+       "100,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "PRINTING AND PUBLISHING",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "42,933",
+       "56,026",
+       "56,026",
+       "34,550"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "PRINTING AND PUBLISHING",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "42,933",
+       "56,026",
+       "56,026",
+       "34,550"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "COMMUNITY PROMOTION",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "28,537",
+       "28,000",
+       "28,000",
+       "33,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "PROMOTION AND ADVERTISTING",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "23,537",
+       "28,000",
+       "28,000",
+       "33,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(880.000) PROMOTION AND ADVERTISTING",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "23,537",
+       "28,000",
+       "28,000",
+       "33,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "SPONSORSHIPS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "5,000",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "LOSSES AND ADJUSTMENTS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "10,412",
+       "10,000",
+       "10,000",
+       "10,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER FINANCING USES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "9,247,740",
+       "9,883,911",
+       "10,701,926",
+       "8,812,474"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "TRANSFERS OUT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "9,247,740",
+       "9,883,911",
+       "10,701,926",
+       "8,812,474"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "SUPPLIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3,705,538",
+       "3,559,367",
+       "3,950,593",
+       "3,574,767"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OPERATING SUPPLIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,378,121",
+       "1,569,615",
+       "1,619,917",
+       "1,526,029"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "OPERATING SUPPLIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,138,658",
+       "1,204,439",
+       "1,207,233",
+       "1,179,939"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(729.000) OPERATING SUPPLIES",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "719,681",
+       "761,889",
+       "764,683",
+       "736,589"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(729.001) CLOTHING/UNIFORMS",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "289,062",
+       "332,550",
+       "332,550",
+       "333,350"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(729.003) AMMUNITION",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "129,914",
+       "110,000",
+       "110,000",
+       "110,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "GENERAL SUPPLIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "239,464",
+       "365,176",
+       "412,684",
+       "346,090"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "CITY EQUIPMENT SUPPLIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,579,741",
+       "1,401,000",
+       "1,639,000",
+       "1,450,500"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "CITY EQUIPMENT SUPPLIES - FUEL",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "830,250",
+       "824,000",
+       "967,000",
+       "822,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(730.001) EQUIPMENT FUEL - GASOLINE",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "606,549",
+       "592,000",
+       "735,000",
+       "592,500"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(730.003) EQUIPMENT SUPPLIES - BIO DIESEL",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "165,223",
+       "171,000",
+       "171,000",
+       "171,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(730.002) EQUIPMENT FUEL - DIESEL",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "58,477",
+       "61,000",
+       "61,000",
+       "58,500"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "CITY EQUIPMENT SUPPLIES - OTHER",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "749,491",
+       "577,000",
+       "672,000",
+       "628,500"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "747,676",
+       "588,752",
+       "691,676",
+       "598,238"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "CAPITAL OUTLAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2,825,933",
+       "1,131,700",
+       "2,076,544",
+       "1,192,700"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Revenues Less Expenses",
+      "values": [
+       "$ -1,128,368",
+       "$ -1,005,670",
+       "$ -2,719,924",
+       "$ 0"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 1 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nTypes\nGENERAL FUND\nData\nCollapse All\t2025 Actuals\t2026 Adopted Budget\t2026 Amended Budget\t2027 Proposed Budget\n\nRevenues\n\t$ 85,418,853\t$ 86,074,150\t$ 87,602,932\t$ 88,198,387\nTAXES\t28,232,671\t28,777,883\t28,777,883\t30,042,002\nPROPERTY TAXES\t24,858,564\t25,696,707\t25,696,707\t26,993,616\nCURRENT TAXES\t24,209,308\t25,696,707\t25,696,707\t26,993,616\n\n(402.000) CURRENT REAL PROPERTY TAXES (AV)\n\t21,966,448\t23,651,121\t23,651,121\t24,866,207\n\n(410.000) CURRENT PERSONAL PROPERTY TAXES (AV)\n\t2,242,861\t2,045,586\t2,045,586\t2,127,409\nDELINQUENT AN"
+   },
+   "clicks": 70,
+   "export_csv": "embed-01-export.csv"
+  },
+  {
+   "k": 2,
+   "src": "https://kalamazoocity.opengov.com/transparency/#/192168/accountType=expenses&embed=graph&breakdown=2a3f3b47-ffec-4b05-9811-2fa687c6626c&currentYearAmount=cumulative&currentYearPeriod=years&graph=pie&legendSort=desc&proration=true&saved_view=851498&selection=59C27BAF42080083C0E140E9F0C6EAF8&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2027&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "graph",
+   "title": "Kalamazoo / FY27 Proposed Budget for Budget Book",
+   "as_shown": {
+    "cols": [
+     "Expand All",
+     "2025 Actuals",
+     "2026 Adopted Budget",
+     "2026 Amended Budget",
+     "2027 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "PUBLIC SAFETY",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "$ 40,007,889",
+       "$ 41,130,423",
+       "$ 41,165,705",
+       "$ 43,025,784"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "GENERAL GOVERNMENT",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "13,259,116",
+       "10,973,332",
+       "12,824,434",
+       "9,139,813"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "PUBLIC SERVICES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "7,140,768",
+       "8,173,898",
+       "8,703,673",
+       "8,709,447"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "INFORMATION TECHNOLOGY",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "5,420,404",
+       "6,699,477",
+       "7,171,779",
+       "6,726,341"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "MANAGEMENT SERVICES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "4,268,857",
+       "4,609,804",
+       "4,636,806",
+       "4,778,206"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "COMMUNITY PLANNING & ECONOMIC DEVELOPMENT",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "4,189,172",
+       "3,596,639",
+       "3,660,897",
+       "3,617,058"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "PARKS AND RECREATION",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "3,695,415",
+       "3,617,428",
+       "3,629,713",
+       "3,781,180"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "CITY MANAGERS OFFICE",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "2,242,459",
+       "2,319,516",
+       "2,442,324",
+       "2,466,753"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "CITY CLERK",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "1,297,976",
+       "1,882,777",
+       "1,882,777",
+       "1,516,803"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "HUMAN RESOURCES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "1,175,047",
+       "1,285,392",
+       "1,293,413",
+       "1,524,235"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "CITY ATTORNEY",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "1,173,881",
+       "1,218,623",
+       "1,218,623",
+       "1,252,932"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "311 CUSTOMER SERVICE",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "799,750",
+       "872,738",
+       "872,738",
+       "931,792"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "DIVERSITY EQUITY AND INCLUSION",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "338,574",
+       "379,534",
+       "379,548",
+       "403,614"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "CAPITAL IMPROVEMENT PROGRAM",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "1,196,206",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "CITY COMMISSION",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "227,881",
+       "199,880",
+       "320,066",
+       "199,880"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "INTERNAL AUDIT",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "113,826",
+       "120,359",
+       "120,359",
+       "124,549"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 86,547,222",
+       "$ 87,079,820",
+       "$ 90,322,856",
+       "$ 88,198,387"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 1 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nDepartments\nGENERAL FUND\nExpenses\nData\nExpand All\t2025 Actuals\t2026 Adopted Budget\t2026 Amended Budget\t2027 Proposed Budget\nPUBLIC SAFETY\t$ 40,007,889\t$ 41,130,423\t$ 41,165,705\t$ 43,025,784\nGENERAL GOVERNMENT\t13,259,116\t10,973,332\t12,824,434\t9,139,813\nPUBLIC SERVICES\t7,140,768\t8,173,898\t8,703,673\t8,709,447\nINFORMATION TECHNOLOGY\t5,420,404\t6,699,477\t7,171,779\t6,726,341\nMANAGEMENT SERVICES\t4,268,857\t4,609,804\t4,636,806\t4,778,206\nCOMMUNITY PLANNING & ECONOMIC DEVELOPMENT\t4,189,172\t3,596,639\t3,660,897\t3,617,058\nPARKS AND RECREATIO"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2025 Actuals",
+     "2026 Adopted Budget",
+     "2026 Amended Budget",
+     "2027 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "PUBLIC SAFETY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 40,007,889",
+       "$ 41,130,423",
+       "$ 41,165,705",
+       "$ 43,025,784"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "PUBLIC SAFETY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "40,007,889",
+       "41,130,423",
+       "41,165,705",
+       "43,025,784"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "GENERAL GOVERNMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "13,259,116",
+       "10,973,332",
+       "12,824,434",
+       "9,139,813"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "TRANSFERS OUT AND OTHER FINANCING USES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "9,411,476",
+       "10,210,497",
+       "11,028,512",
+       "9,110,604"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "971 - TRANSFERS OUT - CAPITAL FUNDING",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "5,271,265",
+       "5,638,856",
+       "5,638,856",
+       "4,692,451"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "TRANSFERS OUT - CAPITAL FUNDING",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "5,271,265",
+       "5,638,856",
+       "5,638,856",
+       "4,692,451"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "975 - TRANSFERS OUT- OPEB DEBT FUNDING",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3,834,832",
+       "3,836,752",
+       "3,836,752",
+       "3,833,974"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "TRANSFERS OUT- OPEB DEBT FUNDING",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3,834,832",
+       "3,836,752",
+       "3,836,752",
+       "3,833,974"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "970 - TRANSFERS OUT - OPERATING",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "305,379",
+       "734,889",
+       "1,552,904",
+       "584,179"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "GENERAL GOVERNMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3,444,588",
+       "762,835",
+       "1,795,922",
+       "29,209"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "274 - RETIREMENT/VEBA BOARD DEPARTMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2,405,201",
+       "776,771",
+       "776,771",
+       "0"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "RETIREMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2,405,201",
+       "776,771",
+       "776,771",
+       "0"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "271 - OTHER GENERAL GOVERNMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,038,867",
+       "155,000",
+       "1,213,087",
+       "0"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "OTHER GENERAL GOVERNMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,038,867",
+       "155,000",
+       "1,213,087",
+       "0"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "272 - EMERGENCY RECOVERY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "650",
+       "650",
+       "0"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "EMERGENCY RECOVERY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "650",
+       "650",
+       "0"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "214 - BUDGETARY RESERVES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "520",
+       "-169,586",
+       "-194,586",
+       "29,209"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "DEBT SERVICE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "403,052",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "PUBLIC SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "7,140,768",
+       "8,173,898",
+       "8,703,673",
+       "8,709,447"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "PUBLIC WORKS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "5,247,008",
+       "5,919,217",
+       "6,213,917",
+       "6,125,727"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "580 - CITY EQUIPMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3,145,467",
+       "3,425,752",
+       "3,720,252",
+       "3,560,554"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "CITY EQUIPMENT OPERATIONS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,227,156",
+       "2,007,602",
+       "2,007,602",
+       "2,084,474"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(580-00.000) CITY EQUIPMENT",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1,227,156",
+       "2,007,602",
+       "2,007,602",
+       "2,084,474"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "EQUIPMENT MAINTENANCE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,918,311",
+       "1,418,150",
+       "1,712,650",
+       "1,476,080"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "448 - STREET LIGHTING",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,428,363",
+       "1,424,307",
+       "1,424,307",
+       "1,419,840"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "STREET LIGHTING",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,428,363",
+       "1,424,307",
+       "1,424,307",
+       "1,419,840"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "443 - FORESTRY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "358,507",
+       "578,738",
+       "578,938",
+       "671,978"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "FORESTRY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "358,507",
+       "578,738",
+       "578,938",
+       "671,978"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "441 - PUBLIC WORKS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "314,671",
+       "490,420",
+       "490,420",
+       "473,355"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "GENERAL GOVERNMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,611,917",
+       "2,018,906",
+       "2,201,706",
+       "2,294,945"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "265 - BUILDING AND GROUNDS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,611,917",
+       "2,018,906",
+       "2,201,706",
+       "2,294,945"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "HEALTH AND WELFARE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "281,843",
+       "235,775",
+       "288,050",
+       "288,775"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "INFORMATION TECHNOLOGY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "5,420,404",
+       "6,699,477",
+       "7,171,779",
+       "6,726,341"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "GENERAL GOVERNMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "5,420,404",
+       "6,699,477",
+       "7,171,779",
+       "6,726,341"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "MANAGEMENT SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "4,268,857",
+       "4,609,804",
+       "4,636,806",
+       "4,778,206"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "MANAGEMENT SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "4,268,857",
+       "4,609,804",
+       "4,636,806",
+       "4,778,206"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "COMMUNITY PLANNING & ECONOMIC DEVELOPMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "4,189,172",
+       "3,596,639",
+       "3,660,897",
+       "3,617,058"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "COMMUNITY DEVELOPMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2,759,781",
+       "2,931,163",
+       "2,995,421",
+       "2,955,666"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "701 - PLANNING",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,103,923",
+       "1,335,703",
+       "1,393,621",
+       "1,387,673"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "PLANNING",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,103,923",
+       "1,335,703",
+       "1,393,621",
+       "1,387,673"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "715 - CPED ADMINISTRATION",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "819,305",
+       "917,968",
+       "924,308",
+       "746,062"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "CPED ADMINISTRATION",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "819,305",
+       "917,968",
+       "924,308",
+       "746,062"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "728 - ECONOMIC DEVELOPMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "534,158",
+       "444,524",
+       "444,524",
+       "458,469"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "ECONOMIC DEVELOPMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "534,158",
+       "444,524",
+       "444,524",
+       "458,469"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "724 - COMMUNITY DEVELOPMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "302,395",
+       "232,968",
+       "232,968",
+       "363,462"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "PUBLIC SAFETY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,429,391",
+       "665,476",
+       "665,476",
+       "661,392"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "PARKS AND RECREATION",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3,695,415",
+       "3,617,428",
+       "3,629,713",
+       "3,781,180"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "RECREATION AND CULTURE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3,695,415",
+       "3,617,428",
+       "3,629,713",
+       "3,781,180"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "CITY MANAGERS OFFICE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2,242,459",
+       "2,319,516",
+       "2,442,324",
+       "2,466,753"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "GENERAL GOVERNMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2,242,459",
+       "2,319,516",
+       "2,442,324",
+       "2,466,753"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "CITY CLERK",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,297,976",
+       "1,882,777",
+       "1,882,777",
+       "1,516,803"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "GENERAL GOVERNMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,297,976",
+       "1,882,777",
+       "1,882,777",
+       "1,516,803"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "HUMAN RESOURCES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,175,047",
+       "1,285,392",
+       "1,293,413",
+       "1,524,235"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "GENERAL GOVERNMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,175,047",
+       "1,285,392",
+       "1,293,413",
+       "1,524,235"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "CITY ATTORNEY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,173,881",
+       "1,218,623",
+       "1,218,623",
+       "1,252,932"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "GENERAL GOVERNMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,173,881",
+       "1,218,623",
+       "1,218,623",
+       "1,252,932"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "311 CUSTOMER SERVICE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "799,750",
+       "872,738",
+       "872,738",
+       "931,792"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "GENERAL GOVERNMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "799,750",
+       "872,738",
+       "872,738",
+       "931,792"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "DIVERSITY EQUITY AND INCLUSION",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "338,574",
+       "379,534",
+       "379,548",
+       "403,614"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "GENERAL GOVERNMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "338,574",
+       "379,534",
+       "379,548",
+       "403,614"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "CAPITAL IMPROVEMENT PROGRAM",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,196,206",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "CAPITAL OUTLAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,196,206",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "CITY COMMISSION",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "227,881",
+       "199,880",
+       "320,066",
+       "199,880"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "GENERAL GOVERNMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "227,881",
+       "199,880",
+       "320,066",
+       "199,880"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "INTERNAL AUDIT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "113,826",
+       "120,359",
+       "120,359",
+       "124,549"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "GENERAL GOVERNMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "113,826",
+       "120,359",
+       "120,359",
+       "124,549"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 86,547,222",
+       "$ 87,079,820",
+       "$ 90,322,856",
+       "$ 88,198,387"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 1 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nDepartments\nGENERAL FUND\nExpenses\nData\nCollapse All\t2025 Actuals\t2026 Adopted Budget\t2026 Amended Budget\t2027 Proposed Budget\nPUBLIC SAFETY\t$ 40,007,889\t$ 41,130,423\t$ 41,165,705\t$ 43,025,784\nPUBLIC SAFETY\t40,007,889\t41,130,423\t41,165,705\t43,025,784\nGENERAL GOVERNMENT\t13,259,116\t10,973,332\t12,824,434\t9,139,813\nTRANSFERS OUT AND OTHER FINANCING USES\t9,411,476\t10,210,497\t11,028,512\t9,110,604\n971 - TRANSFERS OUT - CAPITAL FUNDING\t5,271,265\t5,638,856\t5,638,856\t4,692,451\nTRANSFERS OUT - CAPITAL FUNDING\t5,271,265\t5,638,856\t5,638,856"
+   },
+   "clicks": 33,
+   "export_csv": "embed-02-export.csv"
+  }
+ ]
+}

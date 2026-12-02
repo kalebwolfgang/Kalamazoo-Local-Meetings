@@ -1,0 +1,394 @@
+{
+ "n": 31,
+ "page_id": "6aa2f3b06ce1da2ca7b91fd4",
+ "title": "311 Customer Service",
+ "url": "https://stories.opengov.com/kalamazoocity/published/OIiO0Jcz-g4",
+ "toc_section_guess": "03.00 - Department Budgets",
+ "images": [
+  {
+   "file": "img-01.png",
+   "src": "https://stories.opengov.com/kalamazoocity/uploads/fdefe4ea2670-311_Headcount.png",
+   "alt": ""
+  }
+ ],
+ "embeds": [
+  {
+   "k": 1,
+   "src": "https://kalamazoocity.opengov.com/transparency/#/192168/accountType=expenses&embed=graph&breakdown=types&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=desc&proration=true&saved_view=851501&selection=B48654DE10AFBFD370BFD6F66C875740&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2027&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "graph",
+   "title": "Kalamazoo / FY27 Proposed Budget for Budget Book",
+   "as_shown": {
+    "cols": [
+     "Expand All",
+     "2025 Actuals",
+     "2026 Adopted Budget",
+     "2026 Amended Budget",
+     "2027 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "PERSONNEL SERVICES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "$ 768,316",
+       "$ 832,738",
+       "$ 832,738",
+       "$ 889,092"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "OTHER SERVICES AND CHARGES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "26,306",
+       "34,100",
+       "34,100",
+       "36,300"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "SUPPLIES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "5,129",
+       "5,700",
+       "5,700",
+       "6,200"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "CAPITAL OUTLAY",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "0",
+       "200",
+       "200",
+       "200"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 799,750",
+       "$ 872,738",
+       "$ 872,738",
+       "$ 931,792"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 1 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nExpenses\nGENERAL FUND\n311 CUSTOMER SERVICE\nData\nExpand All\t2025 Actuals\t2026 Adopted Budget\t2026 Amended Budget\t2027 Proposed Budget\nPERSONNEL SERVICES\t$ 768,316\t$ 832,738\t$ 832,738\t$ 889,092\nOTHER SERVICES AND CHARGES\t26,306\t34,100\t34,100\t36,300\nSUPPLIES\t5,129\t5,700\t5,700\t6,200\nCAPITAL OUTLAY\t0\t200\t200\t200\nTotal\t$ 799,750\t$ 872,738\t$ 872,738\t$ 931,792\n2027 Proposed Budget"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2025 Actuals",
+     "2026 Adopted Budget",
+     "2026 Amended Budget",
+     "2027 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "PERSONNEL SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 768,316",
+       "$ 832,738",
+       "$ 832,738",
+       "$ 889,092"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "SALARIES & WAGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "556,933",
+       "610,751",
+       "610,751",
+       "647,730"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "BASE PAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "547,362",
+       "605,651",
+       "605,651",
+       "637,630"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "(702.001) BASE PAY - FULL TIME",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "547,362",
+       "605,651",
+       "605,651",
+       "637,630"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER PAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "7,038",
+       "2,600",
+       "2,600",
+       "7,100"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "(709.001) PREMIUM PAY",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "6,258",
+       "1,950",
+       "1,950",
+       "6,300"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "(709.010) BONUS PAY",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "780",
+       "650",
+       "650",
+       "800"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OVERTIME",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2,534",
+       "2,500",
+       "2,500",
+       "3,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "FRINGE BENEFITS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "211,383",
+       "221,987",
+       "221,987",
+       "241,362"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "OTHER SERVICES AND CHARGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "26,306",
+       "34,100",
+       "34,100",
+       "36,300"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER OPERATIONAL CHARGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "23,857",
+       "29,400",
+       "29,400",
+       "31,100"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "PROFESSIONAL DEVELOPMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "22,496",
+       "26,800",
+       "26,800",
+       "29,500"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "(811.000) PROFESSIONAL DEVELOPMENT",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "22,496",
+       "26,800",
+       "26,800",
+       "29,500"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER OPERATIONAL",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,361",
+       "2,600",
+       "2,600",
+       "1,600"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "COMMUNICATIONS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,566",
+       "3,000",
+       "3,000",
+       "4,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "COMMUNICATION AND NETWORK SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,566",
+       "3,000",
+       "3,000",
+       "4,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "RENTALS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "882",
+       "1,200",
+       "1,200",
+       "1,200"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "RENTAL/LEASE EQUIPMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "882",
+       "1,200",
+       "1,200",
+       "1,200"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "PRINTING AND PUBLISHING",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "500",
+       "500",
+       "0"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "SUPPLIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "5,129",
+       "5,700",
+       "5,700",
+       "6,200"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OPERATING SUPPLIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "5,129",
+       "5,700",
+       "5,700",
+       "6,200"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "CAPITAL OUTLAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "200",
+       "200",
+       "200"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "CAPITAL OUTLAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "200",
+       "200",
+       "200"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 799,750",
+       "$ 872,738",
+       "$ 872,738",
+       "$ 931,792"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 1 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nExpenses\nGENERAL FUND\n311 CUSTOMER SERVICE\nData\nCollapse All\t2025 Actuals\t2026 Adopted Budget\t2026 Amended Budget\t2027 Proposed Budget\nPERSONNEL SERVICES\t$ 768,316\t$ 832,738\t$ 832,738\t$ 889,092\nSALARIES & WAGES\t556,933\t610,751\t610,751\t647,730\nBASE PAY\t547,362\t605,651\t605,651\t637,630\n\n(702.001) BASE PAY - FULL TIME\n\t547,362\t605,651\t605,651\t637,630\nOTHER PAY\t7,038\t2,600\t2,600\t7,100\n\n(709.001) PREMIUM PAY\n\t6,258\t1,950\t1,950\t6,300\n\n(709.010) BONUS PAY\n\t780\t650\t650\t800\nOVERTIME\t2,534\t2,500\t2,500\t3,000\nFRINGE BENEFITS\t211,383\t221,98"
+   },
+   "clicks": 11,
+   "export_csv": "embed-01-export.csv"
+  }
+ ]
+}
