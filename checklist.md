@@ -212,8 +212,8 @@ Goal: every City of Kalamazoo Civil Rights Board meeting since the board started
 
 ### Summary
 
-- Done: 4
-- Not started: 42
+- Done: 5
+- Not started: 41
 - Cancelled: 4
 
 ### Still needed
@@ -259,7 +259,6 @@ Goal: every City of Kalamazoo Civil Rights Board meeting since the board started
 - 2025-10-01 Regular Meeting: not started
 - 2025-12-03 Regular Meeting: not started
 - 2026-02-04 Regular Meeting: not started
-- 2026-04-01 Regular Meeting: not started
 
 ### Every meeting
 
@@ -310,7 +309,7 @@ Goal: every City of Kalamazoo Civil Rights Board meeting since the board started
 | 2025-10-01 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
 | 2025-12-03 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
 | 2026-02-04 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
-| 2026-04-01 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
+| 2026-04-01 | Regular Meeting | Done | yes | yes | none posted | yes | yes | yes | 3 public comment speakers. Nominee Keshia Dickason sent to the City Commission (5-0, 1 absent). Complaint update: two formal complaints in 2026. Director Lukeman excused. See info.txt and audit.csv for staff record issues. |
 | 2026-06-03 | Regular Meeting | Done | yes | yes | none posted | yes | yes | yes | 3 public comment speakers. Meetings moved to the Crosstown Parkway public safety building (6-0 roll call, 1 absent). Director Dickason's first meeting. Counts follow the video for Director Moore-Doyle (excused on video, present in the minutes). See info.txt and audit.csv for staff record issues. |
 | 2026-08-05 | Regular Meeting | Done | yes | yes | none posted | yes | yes | yes | 2 public comment speakers. Board appointment tabled until the Nomination Committee gives a recommendation; Chapter 18 ordinance edits sent to the City Attorney and then the City Commission (5-0, 1 absent); bylaw change on meeting location (5-0, 1 absent). Director Dickason arrived after the first two votes (video). See info.txt and audit.csv for staff record issues. |
 | 2026-09-02 | Special Meeting | Done | no video | yes | yes | yes | yes | yes | No quorum (2 of 5 members present); adjourned at 5:01 p.m. with no business. No video found. Held in the City Hall Community Room. See info.txt and audit.csv for staff record issues. |
