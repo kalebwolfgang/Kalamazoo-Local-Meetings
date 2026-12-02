@@ -16,6 +16,7 @@ Minutes document number: none (these minutes have no document number)
 Minutes approved: not recorded (no later posted minutes approve them; the February 2022 minutes were never posted)
 
 Files in this folder:
+  agenda.txt      a note that no agenda was found
   minutes.txt     full minutes text (from the PDF's text layer on the city website, checked against the page images)
   public-comment.csv  one row per public comment speaker (1 rows)
   public-comment-topics.csv  one row per topic each speaker mentioned (2 rows), with time and exact quote
