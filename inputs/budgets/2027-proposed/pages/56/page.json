@@ -1,0 +1,1078 @@
+{
+ "n": 56,
+ "page_id": "6aa2f3b0c048588d57f0e4dc",
+ "title": "Brownfield Redevelopment & Local Brownfield Revolving Funds",
+ "url": "https://stories.opengov.com/kalamazoocity/published/jIctPipaeA",
+ "toc_section_guess": "06.00 - Informational",
+ "images": [],
+ "embeds": [
+  {
+   "k": 1,
+   "src": "https://kalamazoocity.opengov.com/transparency/#/192168/accountType=revenuesVersusExpenses&embed=table&breakdown=types&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=desc&proration=true&saved_view=851450&selection=8ACF18DA41B97B77FA881E7A294147EA&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2027&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "table",
+   "title": "Kalamazoo / FY27 Proposed Budget for Budget Book",
+   "as_shown": {
+    "cols": [
+     "Collapse All",
+     "2025 Actuals",
+     "2026 Adopted Budget",
+     "2026 Amended Budget",
+     "2027 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Revenues",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 3,433,639",
+       "$ 3,442,435",
+       "$ 5,558,762",
+       "$ 3,410,173"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "TAXES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "2,815,836",
+       "3,003,260",
+       "3,003,260",
+       "3,030,173"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "STATE GRANTS",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "460,431",
+       "0",
+       "2,116,327",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "CHARGES FOR SERVICES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "31,165",
+       "380,000",
+       "380,000",
+       "280,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "INTEREST AND RENTALS",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "126,208",
+       "25,505",
+       "25,505",
+       "100,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER REVENUE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "33,670",
+       "33,670",
+       "0"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Expenses",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3,372,567",
+       "3,473,017",
+       "5,610,124",
+       "3,341,400"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER SERVICES AND CHARGES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "3,239,029",
+       "3,299,520",
+       "5,436,627",
+       "3,166,535"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "PERSONNEL SERVICES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "116,953",
+       "152,092",
+       "152,092",
+       "156,960"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "DEBT SERVICE",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "16,405",
+       "16,405",
+       "16,405",
+       "16,405"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "SUPPLIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "180",
+       "5,000",
+       "5,000",
+       "1,500"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Revenues Less Expenses",
+      "values": [
+       "$ 61,072",
+       "$ -30,582",
+       "$ -51,362",
+       "$ 68,773"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 1 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nTypes\nBROWNFIELD REDEVELOPMENT AUTHORITY FUND\nData\nCollapse All\t2025 Actuals\t2026 Adopted Budget\t2026 Amended Budget\t2027 Proposed Budget\n\nRevenues\n\t$ 3,433,639\t$ 3,442,435\t$ 5,558,762\t$ 3,410,173\nTAXES\t2,815,836\t3,003,260\t3,003,260\t3,030,173\nSTATE GRANTS\t460,431\t0\t2,116,327\t0\nCHARGES FOR SERVICES\t31,165\t380,000\t380,000\t280,000\nINTEREST AND RENTALS\t126,208\t25,505\t25,505\t100,000\nOTHER REVENUE\t0\t33,670\t33,670\t0\n\nExpenses\n\t3,372,567\t3,473,017\t5,610,124\t3,341,400\nOTHER SERVICES AND CHARGES\t3,239,029\t3,299,520\t5,436,627\t3,166,535\nP"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2025 Actuals",
+     "2026 Adopted Budget",
+     "2026 Amended Budget",
+     "2027 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Revenues",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 3,433,639",
+       "$ 3,442,435",
+       "$ 5,558,762",
+       "$ 3,410,173"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "TAXES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2,815,836",
+       "3,003,260",
+       "3,003,260",
+       "3,030,173"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "PROPERTY TAXES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2,815,836",
+       "3,003,260",
+       "3,003,260",
+       "3,030,173"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "STATE GRANTS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "460,431",
+       "0",
+       "2,116,327",
+       "0"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "STATE GRANTS AND REVENUES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "460,431",
+       "0",
+       "2,116,327",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "CHARGES FOR SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "31,165",
+       "380,000",
+       "380,000",
+       "280,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "SALES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,400",
+       "350,000",
+       "350,000",
+       "250,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "SALES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,400",
+       "350,000",
+       "350,000",
+       "250,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "SERVICES AND FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "29,765",
+       "30,000",
+       "30,000",
+       "30,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "INTEREST AND RENTALS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "126,208",
+       "25,505",
+       "25,505",
+       "100,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "INTEREST AND INVESTMENT EARNINGS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "126,208",
+       "25,505",
+       "25,505",
+       "100,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER REVENUE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "33,670",
+       "33,670",
+       "0"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Expenses",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3,372,567",
+       "3,473,017",
+       "5,610,124",
+       "3,341,400"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER SERVICES AND CHARGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3,239,029",
+       "3,299,520",
+       "5,436,627",
+       "3,166,535"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER PROJECTS (NOT CAPITAL)",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2,453,556",
+       "2,600,000",
+       "2,600,000",
+       "2,506,448"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "DEVELOPMENT AND RESALE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2,453,556",
+       "2,600,000",
+       "2,600,000",
+       "2,506,448"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "153,862",
+       "465,750",
+       "2,602,857",
+       "428,400"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "PROFESSIONAL AND CONTRACTUAL SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "115,939",
+       "332,250",
+       "2,469,357",
+       "282,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(801.000) PROFESSIONAL AND CONTRACTUAL SERVICES",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "115,939",
+       "332,250",
+       "2,469,357",
+       "282,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "LEGAL SERVICES AND FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "37,924",
+       "133,500",
+       "133,500",
+       "146,400"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "CONTRIBUTIONS TO OTHER GOVERNMENTS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "94,212",
+       "121,207",
+       "121,207",
+       "123,624"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "CONTRIBUTIONS TO PRIMARY GOVERNMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "94,212",
+       "121,207",
+       "121,207",
+       "123,624"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "MISCELLANEOUS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "447,921",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "GRANTS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "447,921",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "REPAIRS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "35,947",
+       "40,000",
+       "40,000",
+       "44,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "REPAIRS AND MAINTENANCE SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "35,947",
+       "40,000",
+       "40,000",
+       "44,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER SERVICES AND FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "39,384",
+       "35,663",
+       "35,663",
+       "35,663"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "INTERNAL SERVICES AND FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "39,384",
+       "35,663",
+       "35,663",
+       "35,663"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER OPERATIONAL CHARGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "9,662",
+       "20,500",
+       "20,500",
+       "17,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "PROFESSIONAL DEVELOPMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "8,278",
+       "10,000",
+       "10,000",
+       "10,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(811.000) PROFESSIONAL DEVELOPMENT",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "8,278",
+       "10,000",
+       "10,000",
+       "10,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "SOFTWARE AND APPLICATIONS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "7,500",
+       "7,500",
+       "5,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(815.000) SOFTWARE AND APPLICATIONS",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "0",
+       "7,500",
+       "7,500",
+       "5,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "OTHER OPERATIONAL",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,384",
+       "3,000",
+       "3,000",
+       "2,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "COMMUNITY PROMOTION",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "10,000",
+       "10,000",
+       "5,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "PROMOTION AND ADVERTISTING",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "10,000",
+       "10,000",
+       "5,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "UTILITIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,669",
+       "3,400",
+       "3,400",
+       "3,400"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "UTILITIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,669",
+       "3,400",
+       "3,400",
+       "3,400"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "RENTALS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2,815",
+       "3,000",
+       "3,000",
+       "3,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "PERSONNEL SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "116,953",
+       "152,092",
+       "152,092",
+       "156,960"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "SALARIES & WAGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "93,855",
+       "107,406",
+       "107,406",
+       "113,397"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "BASE PAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "93,855",
+       "107,406",
+       "107,406",
+       "113,397"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "FRINGE BENEFITS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "22,986",
+       "44,686",
+       "44,686",
+       "43,563"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "EMPLOYEE BENEFITS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "15,590",
+       "36,469",
+       "36,469",
+       "35,790"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(711.001) HEALTH BENEFIT ALLOCATION",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "8,721",
+       "24,800",
+       "24,800",
+       "25,750"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(711.051) DEFINED RETIREE HEALTH CONTRIBUTION",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1,869",
+       "5,070",
+       "5,070",
+       "4,420"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(711.012) OTHER FRINGE BENEFIT ALLOCATION",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1,954",
+       "2,202",
+       "2,202",
+       "2,083"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(711.050) DEFERRED COMPENSATION",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1,408",
+       "1,612",
+       "1,612",
+       "1,367"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(711.010) DENTAL INSURANCE ALLOCATION",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "5",
+       "1,742",
+       "1,742",
+       "1,373"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(711.020) WORKERS COMPENSATION ALLOCATION",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1,217",
+       "602",
+       "602",
+       "569"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(711.011) GROUP LIFE INSURANCE ALLOCATION",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "416",
+       "441",
+       "441",
+       "228"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "PAYROLL TAXES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "7,396",
+       "8,217",
+       "8,217",
+       "7,773"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "SALARY RESERVES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "113",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "DEBT SERVICE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "16,405",
+       "16,405",
+       "16,405",
+       "16,405"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER DEBT PRINCIPAL",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "14,781",
+       "15,003",
+       "15,003",
+       "15,228"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "OTHER DEBT PRINCIPAL",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "14,781",
+       "15,003",
+       "15,003",
+       "15,228"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER DEBT INTEREST AND COSTS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,624",
+       "1,402",
+       "1,402",
+       "1,177"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "SUPPLIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "180",
+       "5,000",
+       "5,000",
+       "1,500"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Revenues Less Expenses",
+      "values": [
+       "$ 61,072",
+       "$ -30,582",
+       "$ -51,362",
+       "$ 68,773"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 1 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nTypes\nBROWNFIELD REDEVELOPMENT AUTHORITY FUND\nData\nCollapse All\t2025 Actuals\t2026 Adopted Budget\t2026 Amended Budget\t2027 Proposed Budget\n\nRevenues\n\t$ 3,433,639\t$ 3,442,435\t$ 5,558,762\t$ 3,410,173\nTAXES\t2,815,836\t3,003,260\t3,003,260\t3,030,173\nPROPERTY TAXES\t2,815,836\t3,003,260\t3,003,260\t3,030,173\nSTATE GRANTS\t460,431\t0\t2,116,327\t0\nSTATE GRANTS AND REVENUES\t460,431\t0\t2,116,327\t0\nCHARGES FOR SERVICES\t31,165\t380,000\t380,000\t280,000\nSALES\t1,400\t350,000\t350,000\t250,000\nSALES\t1,400\t350,000\t350,000\t250,000\nSERVICES AND FEES\t29,765\t30"
+   },
+   "clicks": 24,
+   "export_csv": "embed-01-export.csv"
+  },
+  {
+   "k": 2,
+   "src": "https://kalamazoocity.opengov.com/transparency/#/192168/accountType=revenuesVersusExpenses&embed=table&breakdown=types&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=desc&proration=true&saved_view=851451&selection=1F631B10127B40C752132205CEF92540&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2027&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "table",
+   "title": "Kalamazoo / FY27 Proposed Budget for Budget Book",
+   "as_shown": {
+    "cols": [
+     "Collapse All",
+     "2025 Actuals",
+     "2026 Adopted Budget",
+     "2026 Amended Budget",
+     "2027 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Revenues",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 535,844",
+       "$ 369,018",
+       "$ 369,018",
+       "$ 361,692"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "TAXES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "334,609",
+       "241,018",
+       "241,018",
+       "235,692"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "INTEREST AND RENTALS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "201,235",
+       "128,000",
+       "128,000",
+       "126,000"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Expenses",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "33,795",
+       "1,640,000",
+       "1,640,000",
+       "1,315,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER SERVICES AND CHARGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "33,795",
+       "1,640,000",
+       "1,640,000",
+       "1,315,000"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Revenues Less Expenses",
+      "values": [
+       "$ 502,049",
+       "$ -1,270,982",
+       "$ -1,270,982",
+       "$ -953,308"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 1 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nTypes\nLOCAL BROWNFIELD REVOLVING FUND\nData\nCollapse All\t2025 Actuals\t2026 Adopted Budget\t2026 Amended Budget\t2027 Proposed Budget\n\nRevenues\n\t$ 535,844\t$ 369,018\t$ 369,018\t$ 361,692\nTAXES\t334,609\t241,018\t241,018\t235,692\nINTEREST AND RENTALS\t201,235\t128,000\t128,000\t126,000\nExpenses\t33,795\t1,640,000\t1,640,000\t1,315,000\nOTHER SERVICES AND CHARGES\t33,795\t1,640,000\t1,640,000\t1,315,000\nRevenues Less Expenses\t$ 502,049\t$ -1,270,982\t$ -1,270,982\t$ -953,308\n2027 Proposed Budget"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2025 Actuals",
+     "2026 Adopted Budget",
+     "2026 Amended Budget",
+     "2027 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Revenues",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 535,844",
+       "$ 369,018",
+       "$ 369,018",
+       "$ 361,692"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "TAXES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "334,609",
+       "241,018",
+       "241,018",
+       "235,692"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "PROPERTY TAXES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "334,609",
+       "241,018",
+       "241,018",
+       "235,692"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "INTEREST AND RENTALS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "201,235",
+       "128,000",
+       "128,000",
+       "126,000"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Expenses",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "33,795",
+       "1,640,000",
+       "1,640,000",
+       "1,315,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER SERVICES AND CHARGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "33,795",
+       "1,640,000",
+       "1,640,000",
+       "1,315,000"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Revenues Less Expenses",
+      "values": [
+       "$ 502,049",
+       "$ -1,270,982",
+       "$ -1,270,982",
+       "$ -953,308"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 1 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nTypes\nLOCAL BROWNFIELD REVOLVING FUND\nData\nCollapse All\t2025 Actuals\t2026 Adopted Budget\t2026 Amended Budget\t2027 Proposed Budget\n\nRevenues\n\t$ 535,844\t$ 369,018\t$ 369,018\t$ 361,692\nTAXES\t334,609\t241,018\t241,018\t235,692\nPROPERTY TAXES\t334,609\t241,018\t241,018\t235,692\nINTEREST AND RENTALS\t201,235\t128,000\t128,000\t126,000\nExpenses\t33,795\t1,640,000\t1,640,000\t1,315,000\nOTHER SERVICES AND CHARGES\t33,795\t1,640,000\t1,640,000\t1,315,000\nRevenues Less Expenses\t$ 502,049\t$ -1,270,982\t$ -1,270,982\t$ -953,308\n2027 Proposed Budget"
+   },
+   "clicks": 1,
+   "export_csv": "embed-02-export.csv"
+  }
+ ]
+}
