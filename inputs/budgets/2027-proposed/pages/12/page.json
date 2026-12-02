@@ -1,0 +1,33 @@
+{
+ "n": 12,
+ "page_id": "6aa2f3b07f5cca88dc89075f",
+ "title": "Position Comparison",
+ "url": "https://stories.opengov.com/kalamazoocity/published/ReOdLqTY7yz",
+ "toc_section_guess": "01.00 - Introduction",
+ "images": [
+  {
+   "file": "img-01.png",
+   "src": "https://stories.opengov.com/kalamazoocity/uploads/85659ff1030b-Positions_by_Headcount_Graph.png",
+   "alt": "Image is of a graph that shows total position headcount for the last three years"
+  }
+ ],
+ "embeds": [
+  {
+   "k": 1,
+   "src": "\n\nhttps://kalamazoocity.opengov.com/transparency/#/192595/query=DC6F8A1E853E4DF49911E82B9562A431&embed=table\n\n",
+   "shown_as": "table",
+   "as_shown": null,
+   "opened_all": null,
+   "clicks": 0,
+   "export_error": "Page.click: Timeout 5000ms exceeded.\nCall log:\n  - waiting for locator(\"text=Spreadsheet (.csv)\")\n"
+  },
+  {
+   "k": 2,
+   "src": "\n\nhttps://kalamazoocity.opengov.com/data/#/192596/query=3C279A6BD77C4C14A440912A0F394AAF&embed=table\n\n"
+  },
+  {
+   "k": 3,
+   "src": "https://kalamazoocity.opengov.com/data/#/192496/query=6C7209EB028E50F698B866E29F1BE5BE&embed=table"
+  }
+ ]
+}

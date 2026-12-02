@@ -1,0 +1,683 @@
+{
+ "n": 60,
+ "page_id": "6aa2f3b08b2b5b4793979f38",
+ "title": "Foundation for Excellence Endowment (FFE)",
+ "url": "https://stories.opengov.com/kalamazoocity/published/L5z4vK1Ri-",
+ "toc_section_guess": "06.00 - Informational",
+ "images": [
+  {
+   "file": "img-01.png",
+   "src": "https://stories.opengov.com/kalamazoocity/uploads/9a47bc8ef7f7-image.png",
+   "alt": ""
+  }
+ ],
+ "embeds": [
+  {
+   "k": 1,
+   "src": "\n\nhttps://kalamazoocity.opengov.com/transparency/#/192168/accountType=expenses&embed=table&breakdown=types&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=desc&proration=true&saved_view=851455&selection=B411B572A52B8C58581E4FD061425EAE&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2027&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest\n\n",
+   "shown_as": "table",
+   "as_shown": {
+    "cols": [
+     "Collapse All",
+     "2025 Actuals",
+     "2026 Adopted Budget",
+     "2026 Amended Budget",
+     "2027 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "OTHER SERVICES AND CHARGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 21,774,174",
+       "$ 27,658,333",
+       "$ 27,682,833",
+       "$ 29,127,574"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "CONTRIBUTIONS TO OTHER GOVERNMENTS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "20,878,459",
+       "26,776,733",
+       "26,776,733",
+       "27,657,599"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "CONTRIBUTIONS TO PRIMARY GOVERNMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "20,878,459",
+       "26,776,733",
+       "26,776,733",
+       "27,657,599"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "(960.101) CONTRIBUTION TO GENERAL FUND",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "20,878,459",
+       "21,760,733",
+       "21,760,733",
+       "22,654,236"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "(960.234) CONTRIBUTION TO FFE ASPIRATIONAL PROJECTS FUND",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "0",
+       "5,016,000",
+       "5,016,000",
+       "5,003,363"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "797,937",
+       "749,000",
+       "749,000",
+       "1,309,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "PROFESSIONAL AND CONTRACTUAL SERVICES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "783,458",
+       "669,000",
+       "669,000",
+       "1,229,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "LEGAL SERVICES AND FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "14,479",
+       "80,000",
+       "80,000",
+       "80,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER SERVICES AND FEES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "51,504",
+       "55,000",
+       "55,000",
+       "56,650"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "INSURANCE SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "30,698",
+       "42,000",
+       "42,000",
+       "39,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "INSURANCE PREMIUMS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "30,698",
+       "42,000",
+       "42,000",
+       "39,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER OPERATIONAL CHARGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "15,576",
+       "35,600",
+       "35,600",
+       "39,600"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER OPERATIONAL",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "5,172",
+       "20,400",
+       "20,400",
+       "20,400"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "SOFTWARE AND APPLICATIONS",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "9,728",
+       "7,200",
+       "7,200",
+       "11,200"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "PROFESSIONAL DEVELOPMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "677",
+       "8,000",
+       "8,000",
+       "8,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "PRINTING AND PUBLISHING",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "0",
+       "24,500",
+       "25,725"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "PERSONNEL SERVICES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "198,175",
+       "204,433",
+       "204,433",
+       "216,202"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "SUPPLIES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "316",
+       "9,050",
+       "9,050",
+       "11,250"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 1 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nExpenses\nFOUNDATION FOR EXCELLENCE ENDOWMENT\nData\nCollapse All\t2025 Actuals\t2026 Adopted Budget\t2026 Amended Budget\t2027 Proposed Budget\nOTHER SERVICES AND CHARGES\t$ 21,774,174\t$ 27,658,333\t$ 27,682,833\t$ 29,127,574\nCONTRIBUTIONS TO OTHER GOVERNMENTS\t20,878,459\t26,776,733\t26,776,733\t27,657,599\nCONTRIBUTIONS TO PRIMARY GOVERNMENT\t20,878,459\t26,776,733\t26,776,733\t27,657,599\n\n(960.101) CONTRIBUTION TO GENERAL FUND\n\t20,878,459\t21,760,733\t21,760,733\t22,654,236\n\n(960.234) CONTRIBUTION TO FFE ASPIRATIONAL PROJECTS FUND\n\t0\t5,016,000\t5"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2025 Actuals",
+     "2026 Adopted Budget",
+     "2026 Amended Budget",
+     "2027 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "OTHER SERVICES AND CHARGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 21,774,174",
+       "$ 27,658,333",
+       "$ 27,682,833",
+       "$ 29,127,574"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "CONTRIBUTIONS TO OTHER GOVERNMENTS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "20,878,459",
+       "26,776,733",
+       "26,776,733",
+       "27,657,599"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "CONTRIBUTIONS TO PRIMARY GOVERNMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "20,878,459",
+       "26,776,733",
+       "26,776,733",
+       "27,657,599"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "(960.101) CONTRIBUTION TO GENERAL FUND",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "20,878,459",
+       "21,760,733",
+       "21,760,733",
+       "22,654,236"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "(960.234) CONTRIBUTION TO FFE ASPIRATIONAL PROJECTS FUND",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "0",
+       "5,016,000",
+       "5,016,000",
+       "5,003,363"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "797,937",
+       "749,000",
+       "749,000",
+       "1,309,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "PROFESSIONAL AND CONTRACTUAL SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "783,458",
+       "669,000",
+       "669,000",
+       "1,229,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "(801.002) INVESTMENT MANAGEMENT FEES",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "402,997",
+       "300,000",
+       "300,000",
+       "800,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "(801.003) CONSULTING FEES",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "180,000",
+       "180,000",
+       "180,000",
+       "180,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "(801.007) CUSTODIAN FEES",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "166,576",
+       "170,000",
+       "170,000",
+       "180,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "(801.004) AUDIT FEES",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "16,100",
+       "18,000",
+       "18,000",
+       "18,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "(801.000) PROFESSIONAL AND CONTRACTUAL SERVICES",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "17,071",
+       "0",
+       "0",
+       "50,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "(801.001) BANK FEES",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "713",
+       "1,000",
+       "1,000",
+       "1,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "LEGAL SERVICES AND FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "14,479",
+       "80,000",
+       "80,000",
+       "80,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER SERVICES AND FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "51,504",
+       "55,000",
+       "55,000",
+       "56,650"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "INTERNAL SERVICES AND FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "51,504",
+       "55,000",
+       "55,000",
+       "56,650"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "INSURANCE SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "30,698",
+       "42,000",
+       "42,000",
+       "39,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "INSURANCE PREMIUMS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "30,698",
+       "42,000",
+       "42,000",
+       "39,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER OPERATIONAL CHARGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "15,576",
+       "35,600",
+       "35,600",
+       "39,600"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER OPERATIONAL",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "5,172",
+       "20,400",
+       "20,400",
+       "20,400"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "(810.007) DUE DILIGENCE",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "4,930",
+       "20,000",
+       "20,000",
+       "20,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "(810.003) MEMBERSHIPS AND SUBSCRIPTIONS",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "200",
+       "400",
+       "400",
+       "400"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "(810.001) BUSINESS AND EMERGENCY MEALS",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "42",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "SOFTWARE AND APPLICATIONS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "9,728",
+       "7,200",
+       "7,200",
+       "11,200"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "(815.000) SOFTWARE AND APPLICATIONS",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "9,728",
+       "7,200",
+       "7,200",
+       "11,200"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "PROFESSIONAL DEVELOPMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "677",
+       "8,000",
+       "8,000",
+       "8,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "PRINTING AND PUBLISHING",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "0",
+       "24,500",
+       "25,725"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "PERSONNEL SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "198,175",
+       "204,433",
+       "204,433",
+       "216,202"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "SALARIES & WAGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "164,586",
+       "170,507",
+       "170,507",
+       "181,217"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "BASE PAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "159,155",
+       "165,307",
+       "165,307",
+       "175,217"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "(702.001) BASE PAY - FULL TIME",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "159,155",
+       "165,307",
+       "165,307",
+       "175,217"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER PAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "5,432",
+       "5,200",
+       "5,200",
+       "6,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "FRINGE BENEFITS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "33,588",
+       "33,926",
+       "33,926",
+       "34,985"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "SUPPLIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "316",
+       "9,050",
+       "9,050",
+       "11,250"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OPERATING SUPPLIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "316",
+       "9,050",
+       "9,050",
+       "11,250"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 1 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nExpenses\nFOUNDATION FOR EXCELLENCE ENDOWMENT\nData\nCollapse All\t2025 Actuals\t2026 Adopted Budget\t2026 Amended Budget\t2027 Proposed Budget\nOTHER SERVICES AND CHARGES\t$ 21,774,174\t$ 27,658,333\t$ 27,682,833\t$ 29,127,574\nCONTRIBUTIONS TO OTHER GOVERNMENTS\t20,878,459\t26,776,733\t26,776,733\t27,657,599\nCONTRIBUTIONS TO PRIMARY GOVERNMENT\t20,878,459\t26,776,733\t26,776,733\t27,657,599\n\n(960.101) CONTRIBUTION TO GENERAL FUND\n\t20,878,459\t21,760,733\t21,760,733\t22,654,236\n\n(960.234) CONTRIBUTION TO FFE ASPIRATIONAL PROJECTS FUND\n\t0\t5,016,000\t5"
+   },
+   "clicks": 8,
+   "export_csv": "embed-01-export.csv"
+  }
+ ]
+}
