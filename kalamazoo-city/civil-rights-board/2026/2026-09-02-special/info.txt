@@ -1,0 +1,36 @@
+Government: City of Kalamazoo
+Board: Civil Rights Board
+Meeting: Special Meeting
+Date: 2026-09-02
+Scheduled start: 5:00 PM
+Called to order: 5:00 PM (per minutes)
+Adjourned: 5:01 PM (per minutes)
+Location: Community Room, City Hall, 241 West South Street
+
+Video: none found on the city's YouTube channel or the Public Media Network channel (checked 2026-12-01)
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/2773/files/agenda/5357
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/2773/files/agenda/5358
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/2773/files/agenda/5485
+Minutes document number: none (these minutes have no document number)
+Minutes approved: 2026-10-07 (item C1 at the October 7, 2026 Regular Meeting, on video)
+
+Files in this folder:
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (0 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (0 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (10 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per board member (5 rows): present, absent, arrived late or left early
+  votes.csv           one row per board member per vote (0 rows), worked out from the counts and names in agenda-items.csv
+  commissioner-comments.csv one row per topic in board member comments (0 rows), with time and exact quote
+  packet/         full agenda packet split into 1 agenda items and 1 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Possible staff record issue: no video of this special meeting was found on the city's YouTube channel or the Public Media Network channel. Only possible: the record does not show whether the meeting was recorded; it lasted about one minute. Who made it: not applicable (no video).
+  No quorum: only Chair Phason and Vice-Chair Sipling were present; Directors Calderon, DeBoer and Dickason were excused (per minutes). The meeting was adjourned at 5:01 p.m. and no business was taken up.
+  Video: none found on the city's YouTube channel or the Public Media Network channel (checked 2026-12-01).
+  The meeting was held in the Community Room at City Hall (per the agenda and minutes), not the City Commission Chambers.
+  Director Moore-Doyle is not listed in these minutes; on October 7, 2026 the Chair said Director Moore-Doyle resigned between meetings (video, 0:23:42 of that meeting).
+  The packet holds the agenda and the August 5, 2026 minutes for approval; the packet copy matches the posted August 5 minutes word for word.
