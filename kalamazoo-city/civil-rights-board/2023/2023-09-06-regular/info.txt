@@ -1,0 +1,34 @@
+Government: City of Kalamazoo
+Board: Civil Rights Board
+Meeting: Regular Meeting
+Date: 2023-09-06
+Scheduled start: 5:00 PM (per minutes; the agenda prints no time)
+Called to order: 5:02 PM (per minutes)
+Adjourned: 5:02 PM (per minutes)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: none found on the city's YouTube channel (checked 2026-12-01)
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/879/files/agenda/2195
+Agenda packet: none posted
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/879/files/agenda/2948
+Minutes document number: none (these minutes have no document number)
+Minutes approved: 2023-10-04 (item 4 at the October 4, 2023 Regular Meeting, per those minutes)
+
+Files in this folder:
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (0 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (0 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (12 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per board member (3 rows): present, absent, arrived late or left early
+  votes.csv           one row per board member per vote (0 rows), worked out from the counts and names in agenda-items.csv
+  commissioner-comments.csv one row per topic in board member comments (0 rows), with time and exact quote
+
+Notes:
+  Staff record issue: the board approved these minutes on 2023-10-04 (item 4 at the October 4, 2023 Regular Meeting, per those minutes), but the copy posted on CivicClerk (file 2948, published 2024-06-14) is still stamped DRAFT, with no signatures (checked 2026-12-01). The stamp is only in the page image. Who made it: the minutes list Lal Tluangi as Recording Secretary. Who approved it: the board, on 2023-10-04; City staff posted the DRAFT copy.
+  Possible staff record issue: no video of this meeting was found on the city's YouTube channel (checked 2026-12-01). Only possible: the record does not show whether the meeting was recorded; it lasted under a minute. Who made it: not applicable (no video).
+  No quorum: Vice-Chair Lukeman and Directors Phason and Calderon were present; the minutes list no members absent. The meeting was called to order and adjourned at 5:02 p.m. and no business was taken up.
+  Chair Corwin is not listed in these minutes as present or absent, and the board elected a new Chair on October 4, 2023. The record does not say when Director Corwin left the board; the seat list ends Director Corwin's seat at August 2, 2023.
+  Commissioner Hoffman (ex officio) was absent (per minutes).
+  The agenda does not print a time or place; the minutes give 5:00 p.m. in the City Commission Chambers.

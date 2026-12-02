@@ -212,8 +212,8 @@ Goal: every City of Kalamazoo Civil Rights Board meeting since the board started
 
 ### Summary
 
-- Done: 22
-- Not started: 24
+- Done: 23
+- Not started: 23
 - Cancelled: 4
 
 ### Still needed
@@ -238,7 +238,6 @@ Goal: every City of Kalamazoo Civil Rights Board meeting since the board started
 - 2022-09-07 Special Meeting: not started (Agenda and DRAFT minutes from the city website.)
 - 2022-10-05 Regular Meeting: not started (Agenda and minutes from the city website.)
 - 2022-12-07 Regular Meeting: not started (Agenda and DRAFT minutes from the city website. The CivicClerk event has no files.)
-- 2023-09-06 Regular Meeting: not started (No video found (checked 2026-12-01).)
 - 2023-10-04 Regular Meeting: not started (CivicClerk also has an empty 7:00 PM event (880) for this date.)
 - 2023-11-01 Regular Meeting: not started
 - 2023-12-06 Regular Meeting: not started
@@ -272,7 +271,7 @@ Goal: every City of Kalamazoo Civil Rights Board meeting since the board started
 | 2023-04-24 | Regular Meeting | Done | yes | yes | yes | yes | yes | yes | 2 public comment speakers. Chair Harrington resigned as Chair and Director LaGrone was elected Chair; two applicants recommended to the City Commission. Directors Corwin and Calderon excused (5 of 7 present). The agenda is dated April 5, 2023. A second, empty video (cks4bZtoUBY) has the same title. See info.txt and audit.csv for staff record issues. |
 | 2023-06-07 | Regular Meeting | Done | yes | yes | none posted | none posted | yes | yes | No minutes posted (approved 2023-08-02 per those minutes). 1 public comment speaker. Director Corwin elected Chair (4-0 roll call); meetings moved to the first Wednesday of every other month at 5:00 p.m. Director Brown absent (4 of 5 present). Names and votes from the video. See info.txt and audit.csv for staff record issues. |
 | 2023-08-02 | Regular Meeting | Done | yes | yes | yes | yes | yes | yes | 1 public comment speaker. Director Lukeman elected Vice-Chair; Pamela Burpee recommended to the City Commission; monthly meetings approved; voucher edits tabled. Director Brown's resignation announced. All 4 members present. Minutes posted only as a DRAFT though approved. See info.txt and audit.csv for staff record issues. |
-| 2023-09-06 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | No video found (checked 2026-12-01). |
+| 2023-09-06 | Regular Meeting | Done | no video | yes | none posted | yes | yes | yes | No quorum (3 members present); adjourned at 5:02 p.m. with no business. No video found. Minutes posted only as a DRAFT though approved. See info.txt and audit.csv for staff record issues. |
 | 2023-10-04 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** | CivicClerk also has an empty 7:00 PM event (880) for this date. |
 | 2023-11-01 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
 | 2023-12-06 | Regular Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
