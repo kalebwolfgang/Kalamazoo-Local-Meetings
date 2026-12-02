@@ -8,9 +8,10 @@ from playwright.sync_api import sync_playwright
 
 book, out = sys.argv[1], pathlib.Path(sys.argv[2])
 only = set(sys.argv[3].split(',')) if len(sys.argv) > 3 and sys.argv[3] else None
+shard, shards = (int(x) for x in os.environ.get('SHARD', '0/1').split('/'))
 out.mkdir(parents=True, exist_ok=True)
 UA = {'User-Agent': 'Mozilla/5.0 (archive of public budget documents)'}
-log = open(out / 'log.txt', 'a', encoding='utf-8')
+log = open(out / f'log-{shard}.txt', 'a', encoding='utf-8')
 def say(*a):
     print(*a); log.write(' '.join(str(x) for x in a) + '\n'); log.flush()
 
@@ -81,6 +82,7 @@ with sync_playwright() as p:
     for page in pages:
         tag = f"{page['n']:02d}"
         if only and tag not in only: continue
+        if (page['n'] - 1) % shards != shard: continue
         pdir = out / 'pages' / tag
         pdir.mkdir(parents=True, exist_ok=True)
         h = requests.get(page['url'], headers=UA, timeout=60).text
@@ -115,7 +117,11 @@ with sync_playwright() as p:
                     key = pg.evaluate(OPEN_ONE_JS, done)
                     if not key: break
                     done.append(key); clicks += 1
-                    time.sleep(0.4); wait_table(pg, 10)
+                    n0 = pg.evaluate("() => document.querySelectorAll('table tr').length")
+                    for _ in range(24):
+                        time.sleep(0.25)
+                        if pg.evaluate("() => document.querySelectorAll('table tr').length") != n0: break
+                    time.sleep(0.2)
                 e['opened_all'] = pg.evaluate(ROWS_JS)
                 e['clicks'] = clicks
                 # OpenGov's own spreadsheet export of this view
@@ -135,5 +141,5 @@ with sync_playwright() as p:
         (pdir / 'page.json').write_text(json.dumps(page, indent=1), encoding='utf-8')
         say('PAGE', tag, page['title'], 'imgs', len(imgs), 'embeds', len(embeds))
     br.close()
-(out / 'pages.json').write_text(json.dumps([{k: v for k, v in pg_.items() if k not in ('embeds', 'images')} for pg_ in pages], indent=1), encoding='utf-8')
+if shard == 0: (out / 'pages.json').write_text(json.dumps([{k: v for k, v in pg_.items() if k not in ('embeds', 'images')} for pg_ in pages], indent=1), encoding='utf-8')
 say('DONE')
