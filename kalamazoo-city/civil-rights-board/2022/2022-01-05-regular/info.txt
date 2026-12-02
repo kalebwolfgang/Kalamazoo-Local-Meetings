@@ -1,0 +1,30 @@
+Government: City of Kalamazoo
+Board: Civil Rights Board
+Meeting: Regular Meeting
+Date: 2022-01-05
+Scheduled start: not printed on the agenda
+Called to order: not recorded (no minutes were posted and no video was found)
+Adjourned: not recorded (no minutes were posted and no video was found)
+Location: not printed on the agenda
+
+Video: none found on the city's YouTube channel (checked 2026-12-01)
+
+Agenda: https://www.kalamazoocity.org/files/assets/public/minutes-amp-agendas/civil-rights-board/january-5-2022-agenda.pdf
+Agenda packet: none posted
+Minutes: none found on the city website or CivicClerk (checked 2026-12-01), and none approved at a later meeting.
+
+Files in this folder:
+  agenda.txt      full agenda text
+  public-comment.csv  one row per public comment speaker (0 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (0 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (11 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      headers only: the record does not show who attended
+  votes.csv           headers only: no votes are recorded
+  commissioner-comments.csv one row per topic in board member comments (0 rows), with time and exact quote
+
+Notes:
+  What this record holds: only the agenda (city website, created 2022-01-04). No minutes, no video. The record does not show whether the meeting was held, who attended, or what happened, so attendance.csv and votes.csv have headers only and every agenda item says "Not recorded".
+  Possible staff record issue: no minutes for this meeting were found on the city website or CivicClerk (checked 2026-12-01), and no later minutes approve minutes for January 5, 2022 (the January 20, 2022 minutes approve the October 6, 2021 minutes). Only possible: the meeting may not have been held. Who made it: not applicable (no minutes found). Who approved it: no approval is recorded.
+  Possible staff record issue: no video of this meeting was found on the city's YouTube channel (checked 2026-12-01). Only possible: the record does not show whether the meeting was held or recorded. Who made it: not applicable (no video).
+  The January 20, 2022 Special Meeting took up the same three business items (meeting schedule, Chair and Vice Chair, nominating committee) and approved the October 6, 2021 minutes. This fits the January 5 meeting not being held, but it is only possible: the record does not say.
+  The agenda prints no time or place.
