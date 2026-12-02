@@ -1,0 +1,545 @@
+{
+ "n": 38,
+ "page_id": "6aa2f3b05fc09fa721ddcbb8",
+ "title": "Community Planning & Economic Development - Enterprise Fund",
+ "url": "https://stories.opengov.com/kalamazoocity/published/e-X_DoWmBgs",
+ "toc_section_guess": "03.00 - Department Budgets",
+ "images": [],
+ "embeds": [
+  {
+   "k": 1,
+   "src": "\n\nhttps://kalamazoocity.opengov.com/transparency/#/192168/accountType=revenuesVersusExpenses&embed=graph&breakdown=types&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=desc&proration=true&saved_view=851492&selection=9912197A37F9110D23C153BF0A97A00D&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2027&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest\n\n",
+   "shown_as": "graph",
+   "as_shown": {
+    "cols": [
+     "Collapse All",
+     "2025 Actuals",
+     "2026 Adopted Budget",
+     "2026 Amended Budget",
+     "2027 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Revenues",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 2,029,487",
+       "$ 2,030,093",
+       "$ 2,030,093",
+       "$ 2,097,068"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "CHARGES FOR SERVICES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "1,480,243",
+       "1,736,697",
+       "1,736,697",
+       "1,678,250"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "FINES AND FORFEITS",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "385,081",
+       "293,396",
+       "293,396",
+       "418,818"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "INTEREST AND RENTALS",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "163,932",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER REVENUE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "231",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Expenses",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2,627,221",
+       "3,000,321",
+       "3,000,321",
+       "2,969,939"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER SERVICES AND CHARGES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "1,693,405",
+       "2,007,987",
+       "2,007,987",
+       "1,989,317"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER FINANCING USES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "933,066",
+       "973,614",
+       "973,614",
+       "962,982"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "SUPPLIES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "0",
+       "18,720",
+       "18,720",
+       "17,640"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "DEBT SERVICE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "750",
+       "0",
+       "0",
+       "0"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 1 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nTypes\nPARKING SYSTEM FUND\nData\nCollapse All\t2025 Actuals\t2026 Adopted Budget\t2026 Amended Budget\t2027 Proposed Budget\n\nRevenues\n\t$ 2,029,487\t$ 2,030,093\t$ 2,030,093\t$ 2,097,068\nCHARGES FOR SERVICES\t1,480,243\t1,736,697\t1,736,697\t1,678,250\nFINES AND FORFEITS\t385,081\t293,396\t293,396\t418,818\nINTEREST AND RENTALS\t163,932\t0\t0\t0\nOTHER REVENUE\t231\t0\t0\t0\n\nExpenses\n\t2,627,221\t3,000,321\t3,000,321\t2,969,939\nOTHER SERVICES AND CHARGES\t1,693,405\t2,007,987\t2,007,987\t1,989,317\nOTHER FINANCING USES\t933,066\t973,614\t973,614\t962,982\nSUPPLIES\t0\t18"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2025 Actuals",
+     "2026 Adopted Budget",
+     "2026 Amended Budget",
+     "2027 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Revenues",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 2,029,487",
+       "$ 2,030,093",
+       "$ 2,030,093",
+       "$ 2,097,068"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "CHARGES FOR SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,480,243",
+       "1,736,697",
+       "1,736,697",
+       "1,678,250"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "USE AND ADMISSION FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,480,243",
+       "1,736,697",
+       "1,736,697",
+       "1,678,250"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "FINES AND FORFEITS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "385,081",
+       "293,396",
+       "293,396",
+       "418,818"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "FINES AND FORFEITS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "385,081",
+       "293,396",
+       "293,396",
+       "418,818"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "INTEREST AND RENTALS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "163,932",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "INTEREST AND INVESTMENT EARNINGS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "126,545",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "INTEREST",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "126,545",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "RENT AND LEASE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "37,387",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER REVENUE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "231",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Expenses",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2,627,221",
+       "3,000,321",
+       "3,000,321",
+       "2,969,939"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER SERVICES AND CHARGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,693,405",
+       "2,007,987",
+       "2,007,987",
+       "1,989,317"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,537,026",
+       "1,847,629",
+       "1,847,629",
+       "1,785,063"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "OPERATING CONTRACTS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,460,494",
+       "1,709,976",
+       "1,709,976",
+       "1,698,283"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(803.002) OPERATING CONTRACT COST OF SERVICE",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1,318,294",
+       "1,559,976",
+       "1,559,976",
+       "1,548,283"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(803.001) OPERATING CONTRACT MANAGEMENT FEES",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "142,200",
+       "150,000",
+       "150,000",
+       "150,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "PROFESSIONAL AND CONTRACTUAL SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "76,532",
+       "127,653",
+       "127,653",
+       "76,780"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(801.006) SUPPORT SERVICES",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "75,532",
+       "97,653",
+       "97,653",
+       "69,280"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(801.001) BANK FEES",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "0",
+       "15,000",
+       "15,000",
+       "7,500"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(801.004) AUDIT FEES",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "0",
+       "15,000",
+       "15,000",
+       "0"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(801.000) PROFESSIONAL AND CONTRACTUAL SERVICES",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1,000",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "LEGAL SERVICES AND FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "10,000",
+       "10,000",
+       "10,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "UTILITIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "105,114",
+       "110,000",
+       "110,000",
+       "110,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "UTILITIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "105,114",
+       "110,000",
+       "110,000",
+       "110,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER OPERATIONAL CHARGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "41,160",
+       "43,680",
+       "43,680",
+       "45,816"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "SOFTWARE AND APPLICATIONS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "41,160",
+       "43,680",
+       "43,680",
+       "45,816"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER SERVICES AND FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "10,104",
+       "6,678",
+       "6,678",
+       "48,438"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER FINANCING USES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "933,066",
+       "973,614",
+       "973,614",
+       "962,982"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "TRANSFERS OUT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "933,066",
+       "973,614",
+       "973,614",
+       "962,982"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "SUPPLIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "18,720",
+       "18,720",
+       "17,640"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "18,720",
+       "18,720",
+       "17,640"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "DEBT SERVICE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "750",
+       "0",
+       "0",
+       "0"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 1 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nTypes\nPARKING SYSTEM FUND\nData\nCollapse All\t2025 Actuals\t2026 Adopted Budget\t2026 Amended Budget\t2027 Proposed Budget\n\nRevenues\n\t$ 2,029,487\t$ 2,030,093\t$ 2,030,093\t$ 2,097,068\nCHARGES FOR SERVICES\t1,480,243\t1,736,697\t1,736,697\t1,678,250\nUSE AND ADMISSION FEES\t1,480,243\t1,736,697\t1,736,697\t1,678,250\nFINES AND FORFEITS\t385,081\t293,396\t293,396\t418,818\nFINES AND FORFEITS\t385,081\t293,396\t293,396\t418,818\nINTEREST AND RENTALS\t163,932\t0\t0\t0\nINTEREST AND INVESTMENT EARNINGS\t126,545\t0\t0\t0\nINTEREST\t126,545\t0\t0\t0\nRENT AND LEASE\t37,387\t0\t"
+   },
+   "clicks": 12,
+   "export_csv": "embed-01-export.csv"
+  }
+ ]
+}

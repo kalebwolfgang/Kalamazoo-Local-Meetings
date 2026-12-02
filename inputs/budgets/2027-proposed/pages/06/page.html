@@ -1,0 +1,637 @@
+
+    <!DOCTYPE html>
+    <html id="story_custom_css_scope" lang="en">
+      <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+        <title>Community Profile</title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+        <meta property="og:title" content="Community Profile">
+        <meta property="og:type" content="website">
+        <meta property="og:site_name" content="Community Profile">
+        <meta property="og:image" content="https://stories.opengov.com/undefined">
+        <meta property="og:description" content="">
+        <meta name="twitter:title" content="Community Profile">
+        <meta name="twitter:description" content="">
+        <meta name="twitter:card" content="summary">
+        <meta name="twitter:image" content="https://stories.opengov.com/undefined">
+        <meta name="author" content="OpenGov">
+        <meta name="robots" content="index, follow">
+        
+  <style>
+    @font-face {
+      font-family: 'Benton';
+      font-style: normal;
+      font-weight: 400;
+      src: url(https://stories.opengov.com/resources/fonts/Benton-Sans-Condensed-Regular.otf) format('OpenType'),
+           url(https://stories.opengov.com/resources/fonts/Benton-Sans-Condensed-Regular.woff) format('woff');
+    }
+
+    @font-face {
+      font-family: 'Benton';
+      font-style: bold;
+      font-weight: 700;
+      src: url(https://stories.opengov.com/resources/fonts/Benton-Sans-Condensed-Bold.otf) format('OpenType'),
+           url(https://stories.opengov.com/resources/fonts/Benton-Sans-Condensed-Bold.woff) format('woff');
+    }
+
+    @font-face {
+      font-family: "ProximaNova";
+      font-style: normal;
+      font-weight: 400;
+      src:  url('https://stories.opengov.com/resources/fonts/ProximaNova-Regular.woff2') format('woff2'),
+            url('https://stories.opengov.com/resources/fonts/ProximaNova-Regular.woff') format('woff');
+    }
+
+    @font-face {
+      font-family: "ProximaNova";
+      font-style: bold;
+      font-weight: 700;
+      src:  url('https://stories.opengov.com/resources/fonts/ProximaNova-Bold.woff2') format('woff2'),
+            url('https://stories.opengov.com/resources/fonts/ProximaNova-Bold.woff') format('woff');
+    }
+  </style>
+
+    <link href="https://fonts.googleapis.com/css?family=Arial Black|Book Antiqua|Courier New|Georgia|Helvetica|Impact|Tahoma|Times New Roman|Trebuchet MS|Verdana" rel="stylesheet" />
+  
+      <link href="https://fonts.googleapis.com/css?family=Lato|Merriweather|Montserrat|Open Sans|Roboto|Slabo 27px" rel="stylesheet" />
+    
+            <script async src="https://www.googletagmanager.com/gtag/js?id=UA-33531311-2"></script>
+            <script>
+              window.dataLayer = window.dataLayer || [];
+              function gtag(){dataLayer.push(arguments);}
+              gtag('js', new Date());
+              gtag('config', 'UA-33531311-2');
+            </script>
+          
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/es5-shim/4.5.7/es5-shim.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/es5-shim/4.5.7/es5-sham.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/json3/3.3.2/json3.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/es6-shim/0.34.2/es6-shim.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/es6-shim/0.34.2/es6-sham.min.js"></script>
+      <link rel="stylesheet" type="text/css" href="https://controlpanel.opengov.com/stories/assets/story-modules.css" media="screen" />
+        <style>
+          @media print {
+            .powered-by {
+              text-align: left;
+              background: white;
+              padding: 0.5rem 3rem;
+              page-break-after: always;
+            }
+            .powered-by a {
+              color: #000;
+            }
+            .follow-container{
+             display:none;
+            }  
+
+            .has-media, .flex-with-media, footer, .media-wrapper, .grid, .graph, [class^="container"]{
+              page-break-inside: avoid;
+            }
+
+            section.contains-media-block .has-media, .table {
+              page-break-inside: auto;
+            }
+            .print-toc {
+              page-break-after: always;
+            }
+
+            .powered-by a::before {
+              content: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2097%2097%22%3E%3Ctitle%3Eog%3C%2Ftitle%3E%3Cpath%20d%3D%22M48.5%2C0A48.5%2C48.5%2C0%2C1%2C0%2C97%2C48.5%2C48.5%2C48.5%2C0%2C0%2C0%2C48.5%2C0h0Zm0%2C84.88A36.38%2C36.38%2C0%2C1%2C1%2C84.88%2C48.5%2C36.37%2C36.37%2C0%2C0%2C1%2C48.5%2C84.88ZM68%2C35.09H29a1.75%2C1.75%2C0%2C0%2C0-.91%2C3.24L46.74%2C49.78v20.9A1.76%2C1.76%2C0%2C0%2C0%2C48%2C72.37a2%2C2%2C0%2C0%2C0%2C.46.06A1.74%2C1.74%2C0%2C0%2C0%2C50%2C71.55L69.55%2C37.72A1.75%2C1.75%2C0%2C0%2C0%2C68%2C35.09Z%22%20style%3D%22fill%3A%23000%22%2F%3E%3C%2Fsvg%3E");
+            }
+
+            [class*='col-3'] {
+              width: 31.33% !important;
+            }
+
+            .three-columns .container {
+              display: flex;
+              flex-direction: row;
+              flex-wrap: wrap;
+            }
+
+            .three-columns .container:not(.flex):not(.flex-with-media) {
+              .col-3:nth-of-type(2) {
+                margin-left: 3%;
+                margin-right: 3%;
+              }
+            }
+
+            .three-columns .container.flex {
+              display: flex;
+              flex-direction: row;
+              flex-wrap: wrap;
+              .col-3:nth-of-type(1) {
+                order: 1;
+              }
+              .col-3:nth-of-type(3) {
+                order: 2;
+              }
+              .col-3:nth-of-type(5) {
+                order: 3;
+              }
+              .col-3:nth-of-type(2) {
+                order: 4;
+              }
+              .col-3:nth-of-type(4) {
+                order: 5;
+              }
+              .col-3:nth-of-type(6) {
+                order: 6;
+              }
+
+              [class*='col-'][class*='col-3']:nth-of-type(2) {
+                margin-left: 0;
+                margin-right: 0;
+              }
+              [class*='col-'][class*='col-3']:nth-of-type(3),
+              [class*='col-'][class*='col-3']:nth-of-type(4) {
+                margin-left: 3%;
+                margin-right: 3%;
+              }
+            }
+
+            .three-columns .container.flex-with-media {
+              display: flex;
+              flex-direction: row;
+              flex-wrap: wrap;
+              .col-3:nth-of-type(1) {
+                order: 1;
+              }
+              .col-3:nth-of-type(4) {
+                order: 2;
+              }
+              .col-3:nth-of-type(7) {
+                order: 3;
+              }
+              .col-3:nth-of-type(2) {
+                order: 4;
+              }
+              .col-3:nth-of-type(5) {
+                order: 5;
+              }
+              .col-3:nth-of-type(8) {
+                order: 6;
+              }
+              .col-3:nth-of-type(3) {
+                order: 7;
+              }
+              .col-3:nth-of-type(6) {
+                order: 8;
+              }
+              .col-3:nth-of-type(9) {
+                order: 9;
+              }
+
+              [class*='col-3']:nth-of-type(2) {
+                margin-left: 0;
+                margin-right: 0;
+              }
+              [class*='col-3']:nth-of-type(4),
+              [class*='col-3']:nth-of-type(5),
+              [class*='col-3']:nth-of-type(6) {
+                margin-left: 3%;
+                margin-right: 3%;
+              }
+            }
+            }
+            /* SYNC: keep in sync with generateBookHtml.ts div.editable print rules */
+            @media print {
+              div.editable {
+                overflow: visible !important;
+              }
+              div.editable table {
+                max-width: 100% !important;
+                table-layout: auto;
+              }
+              div.editable td,
+              div.editable th {
+                word-wrap: break-word;
+              }
+            }
+            div.editable {
+              white-space: normal;
+              overflow: hidden;
+              overflow-x: auto;
+            }
+            .align-left { text-align: left; }
+            .align-right { text-align: right; }
+            .align-center { text-align: center }
+            .align-justify { text-align: justify; }
+            audio, img, table, video { text-align: inherit; }
+            audio.align-left, img.align-left, table.align-left, video.align-left { float: left; margin-right: 12px }
+            audio.align-center, img.align-center, table.align-center, video.align-center, audio.align-justify, img.align-justify, table.align-justify, video.align-justify { float: none; display: block; margin: 0 auto; }
+            table.align-center, table.align-justify { display: table; }
+            audio.align-right, img.align-right, table.align-right, video.align-right { float: right; margin-left: 12px; }
+        </style>
+      </head>
+      <body>
+      <div id="community-react-root"></div>
+       <div id="follow-container-6aa2f3b0ba893c201351962a" class="follow-container"></div>
+        
+        <script src="https://controlpanel.opengov.com/embed-sdk/assets/main.embed.js"></script>
+      
+      <main role="main">
+        <section class="full-width" style="background-color: rgb(115, 115, 115); padding-top: 15px; padding-bottom: 0px;" id="storyContent-68e424756f875d0c9c5a0318" data-is-custom-padding-top="true" data-is-custom-padding-bottom="true"><div class="full-width-content"><div class="editable editable-content" style="font-family: ProximaNova; color: rgb(68, 68, 68);"><h1><span style="color: rgb(255, 255, 255);">Community Profile</span></h1></div></div></section><section data-is-custom-padding-top="true" data-is-custom-padding-bottom="true" class="left-right contains-media-block" id="storyContent-68e42475fed7d70c9c5b2631" style="background-color: rgb(255, 255, 255); padding-top: 15px; padding-bottom: 15px;"><div class="grid container flip"><div class="col-2"><div class="left-right-content"><div class="editable" style="color:rgb(68, 68, 68);font-family:ProximaNova"><h2>History</h2></div><div class="editable" style="color:rgb(68, 68, 68);font-family:ProximaNova"><p>Kalamazoo began during the late 18th and early 19th centuries when European fur traders made their way to the area to set up trading posts. The Pottawatomie inhabited the area, but by the 1820âs pioneers began making permanent settlements in the vicinity. The first plat of land was recorded in March of 1831 for the village of Bronson, which included a jail and academy squares.</p>
+<p>&nbsp;</p>
+<p>In 1884, Kalamazoo was the largest village in the United States. The 16,500 citizens voted in April of that year to become the City of Kalamazoo. Banker and entrepreneur, Allen Potter, was elected the Cityâs first Mayor. The City of Kalamazoo was incorporated as a commission-manager form of government in 1918, which establishes the City Commission as the legislative and governing body of the City.</p>
+<p>&nbsp;</p>
+<p>In 1959 the City closed sections of Burdick Street to create the nationâs first open-air pedestrian shopping mall, earning Kalamazoo the nickname âMall Cityâ.</p>
+<p>&nbsp;</p>
+<p>Today, Kalamazoo hosts the Kalamazoo Promise, three higher learning institutions, two nationally recognized healthcare systems, diverse housing, award winning water and wastewater reclamation systems, and many parks, lakes, and golf courses. A wide variety of industries and businesses call Kalamazoo home, including major players in the pharmaceutical, medical science, and craft beer industries. The City also offers an assortment of cultural attractions that you might only expect to find in larger metropolitan areas including music, visual art, dance, and theatre.</p>
+<p>&nbsp;</p>
+<p>For more information about Kalamazooâs history, the Kalamazoo Public Library has an award winning collection of local history resources available online at <a href="https://www.kpl.gov/local-history/" target="_blank" rel="noopener noreferrer"><strong>https://www.kpl.gov/local-history/</strong></a><strong>.</strong></p></div></div></div><div class="col-2"><div class="media-block has-media" data-media-type="image" data-media-index="1"><img src="https://stories.opengov.com/kalamazoocity/uploads/b95c8b42652d-City_Map_sorce_-GIS_Website.png" alt=""></div></div></div></section><section data-is-custom-padding-top="true" data-is-custom-padding-bottom="true" class="full-width" id="storyContent-68e4247566a4be0c9c89d267" style="background-color: rgb(255, 255, 255); padding-top: 15px; padding-bottom: 15px;"><div class="full-width-content"><div class="editable editable-header" style="color:rgb(68, 68, 68);font-family:ProximaNova"><h2>Location</h2></div><div class="editable editable-content" style="color:rgb(68, 68, 68);font-family:ProximaNova"><p>Kalamazoo encompasses approximately 26 square miles in southwestern Michigan, approximately 136 miles west of Detroit, 73 miles southwest of Lansing, and 145 miles east of Chicago. The City is the county seat of Kalamazoo County and is easily accessible from both I-94 and U.S. 131.</p></div></div></section><section data-is-custom-padding-top="true" data-is-custom-padding-bottom="true" class="full-width" id="storyContent-68e42475277f870c9cd0bbf8" style="background-color: rgb(115, 115, 115); padding-top: 15px; padding-bottom: 0px;"><div class="full-width-content"><div class="editable editable-content" style="color:rgb(68, 68, 68);font-family:ProximaNova"><h1><span style="color: #ffffff;">Demographics</span></h1></div></div></section><section data-is-custom-padding-top="true" data-is-custom-padding-bottom="true" class="left-right contains-media-block" id="storyContent-6aa2f3b083f4e4289ad79535" style="background-color: rgb(255, 255, 255); padding-top: 15px; padding-bottom: 15px;"><div class="grid container flip"><div class="col-2"><div class="left-right-content"><div class="editable" style="color:rgb(68, 68, 68);font-family:ProximaNova"></div><div class="editable" style="color:rgb(68, 68, 68);font-family:ProximaNova"><h2 style="text-align: left;" data-text-align="left">Population</h2>
+<ul>
+<li>
+<div class="list-item-child">Kalamazooâs population is approximately 73,598 residents, a less than 3.3% decrease from 2020 population data of 76,106</div>
+</li>
+<li>
+<div class="list-item-child">Around 89.4%, a 1.5% decrease from 2020, of Kalamazoo residents over the age of 25 have a high school diploma</div>
+</li>
+<li>
+<div class="list-item-child">47.9%, a 4.5% increase from 2020, of Kalamazoo residents over the aga of 25 have a bachelorâs degree or higher</div>
+</li>
+</ul></div></div></div><div class="col-2"><div class="media-block has-media" data-media-index="1" data-media-type="image"><img alt="Image shows number of residents (73,598), percentage of residents over 25 that have a high school diploma (89.4%) and percentage of residents over age 25 have a Bachelor's Degree (47.9%)" src="https://stories.opengov.com/kalamazoocity/uploads/085a8417eea8-Residents.png"></div></div></div></section><section data-is-custom-padding-top="true" data-is-custom-padding-bottom="true" class="two-columns contains-media-block" id="storyContent-6aa2f3b0ba809b74ea3b37e0" style="background-color: rgb(255, 255, 255); padding-top: 15px; padding-bottom: 15px;"><div class="grid container flex-with-media"><div class="col-2"><div class="editable" style="color:rgb(68, 68, 68);font-family:ProximaNova"><h2 style="text-align: left;" data-text-align="left">Housing</h2></div></div><div class="col-2"><div class="media-block has-media" data-media-index="1" data-media-type="image"><img alt="Image shows percentage of owner-occupied housing (43.2%) and the median value of homes ($196,100)" src="https://stories.opengov.com/kalamazoocity/uploads/955cd70b04c8-Housing.png"></div></div><div class="col-2"><div class="two-columns-content"><div class="editable" style="color:rgb(68, 68, 68);font-family:ProximaNova"><p>Kalamazooâs owner-occupied housing unit rate is 43.2%, with a median home value of $196,100 (an increase of $82,400 from 2020). Median gross rent is $825 vs. median monthly ownersâ costs of $1,028 for homeowners with a mortgage. Increasing housing stock in the city is a priority of the City Commission and the Foundation for Excellence, which is investing heavily in affordable housing.</p></div></div></div><div class="col-2"><div class="editable" style="color:rgb(68, 68, 68);font-family:ProximaNova"><h2 style="text-align: left;" data-text-align="left">Income</h2></div></div><div class="col-2"><div class="media-block has-media" data-media-index="2" data-media-type="image"><img alt="image shows the median household income ($59,226) and the percentage of residents below poverty line (18.9%)" src="https://stories.opengov.com/kalamazoocity/uploads/bad45da820d0-Household_income.png"></div></div><div class="col-2"><div class="two-columns-content"><div class="editable" style="color:rgb(68, 68, 68);font-family:ProximaNova"><p>The City of Kalamazoo has an estimated median household income of $59,226 (a 37% increase from 2020) with 18.9% of the population living below the poverty line. That's a 8.6% decrease from 2020 data. Efforts to share prosperity more broadly and alleviate poverty are goals that were established by the community through the Imagine Kalamazoo 2025 planning process. These goals are also supported by the Foundation for Excellence, which was established in 2017.&nbsp; These goals are also present in the Imagine Kalamazoo 2035 planning process.</p></div></div></div></div></section><section data-is-custom-padding-top="true" data-is-custom-padding-bottom="true" class="full-width" id="storyContent-68e42475ea56bb0c9ce6d547" style="background-color: rgb(115, 115, 115); padding-top: 15px; padding-bottom: 0px;"><div class="full-width-content"><div class="editable editable-content" style="color:rgb(68, 68, 68);font-family:ProximaNova"><h1><span style="color: #ffffff;">City Profile</span></h1></div></div></section><section data-is-custom-padding-top="true" data-is-custom-padding-bottom="true" class="left-right contains-media-block" id="storyContent-68e424759ca9910c9c490f8c" style="background-color: rgb(255, 255, 255); padding-top: 15px; padding-bottom: 15px;"><div class="grid container"><div class="col-2"><div class="media-block has-media" data-media-type="image" data-media-index="1"><img src="https://stories.opengov.com/kalamazoocity/uploads/655091dc938d-Kalamazoo_Promise.png" alt=""></div></div><div class="col-2"><div class="left-right-content"><div class="editable" style="color:rgb(68, 68, 68);font-family:ProximaNova"><h2>Education</h2></div><div class="editable" style="color:rgb(68, 68, 68);font-family:ProximaNova"><p>The Kalamazoo Public School System offers classes at 25 facilities with a total enrollment of over 12,000 students. In 2005, the introduction of the Kalamazoo Promise scholarship brought state and national recognition to the Kalamazoo Public School System. The program covers up to 100 percent of tuition and mandatory fees for up to 130 credits at Michiganâs public, private and community colleges.</p>
+<p>&nbsp;</p>
+<p>There are several colleges, universities, and trade schools within the City limits including Western Michigan University, Kalamazoo College, and Kalamazoo Valley Community College. During the school year the Cityâs population includes between 20,000 and 30,000 college students.</p></div></div></div></div></section><section data-is-custom-padding-top="true" data-is-custom-padding-bottom="true" class="two-columns" id="storyContent-6aa2f3b05a3a663a240845d0" style="background-color: rgb(255, 255, 255); padding-top: 15px; padding-bottom: 15px;"><div class="grid container flex"><div class="col-2"><div class="editable" style="color:rgb(68, 68, 68);font-family:ProximaNova"><h2 style="text-align: left;" data-text-align="left">Employment</h2></div></div><div class="col-2"><div class="editable" style="color:rgb(68, 68, 68);font-family:ProximaNova"><p>Industries in Kalamazoo include pharmaceuticals, healthcare, education, banking, brewing, and insurance. Among the areaâs largest employers are Bronson Methodist Hospital, Beacon Health System (formerly Borgess Hospital, Western Michigan University, Stryker, and Pfizer. The unemployment rate for the City of Kalamazoo was 4.5% as of Aug 2026 (BLS).&nbsp; This is down .2% from August 2024.</p></div></div><div class="col-2"><div class="editable" style="color:rgb(68, 68, 68);font-family:ProximaNova"><h2>Healthcare</h2></div></div><div class="col-2"><div class="editable" style="color:rgb(68, 68, 68);font-family:ProximaNova"><p>Residents of Kalamazoo are served by Bronson Methodist Hospital and Borgess Medical Center. Bronson Hospital has been a Level I Trauma Center since 1989 and was the first accredited Chest Pain Emergency Center in Southwest Michigan. The hospital was awarded the Magnet Recognition for Nursing excellence considered the gold standard in nursing care, a distinction held by only 7% of the nationâs hospitals. The community is also served by the Family Health Center, which provides care to historically underserved patients in Kalamazoo County. The Family Health Center open in 1971 and celebrated the opening of an additional location in 2017.</p></div></div></div></section><section class="left-right contains-media-block" style="background-color: rgb(255, 255, 255); padding-top: 15px; padding-bottom: 15px;" id="storyContent-690e63cae906c0172c0a4492" data-is-custom-padding-top="true" data-is-custom-padding-bottom="true">
+	<div class="grid container flip">
+		<div class="col-2">
+			<div class="left-right-content">
+				<div class="editable" style="font-family: ProximaNova; color: rgb(68, 68, 68);"></div>
+				<div class="editable" style="font-family: ProximaNova; color: rgb(68, 68, 68);"><h2>&nbsp;</h2>
+<h2>Planes, Trains and Automobiles</h2>
+<p>&nbsp;</p>
+<p>The Kalamazoo/Battle Creek International Airport located within the City limits is a non-hub, commercial services airport that serves area.</p>
+<p>&nbsp;</p>
+<p>A major east-west Amtrak rail line also passes through the City providing daily rail passenger service.</p>
+<p>&nbsp;</p>
+<p>Metro buses and Metro Connect service operates seven days a week throughout the Kalamazoo urbanized area. There are currently 64 buses that provide service fixed route service for Metro with 13 being hybrid electric. The Metro Connect program operates with 65 paratransit vehicles. Metro provides more than two million rides to the entirety of Kalamazoo County annually.</p></div>
+			</div>
+		</div>
+		<div class="col-2">
+			<div class="media-block has-media" data-media-index="1" data-media-type="image"><img alt="" src="https://stories.opengov.com/kalamazoocity/uploads/175961158723-Metro.jpg"></div>
+		</div>
+	</div>
+</section><section class="two-columns contains-media-block" style="background-color: rgb(255, 255, 255); padding-top: 15px; padding-bottom: 15px;" id="storyContent-690e655ca3b6e71a1e1c40ae" data-is-custom-padding-top="true" data-is-custom-padding-bottom="true">
+	<div class="grid container flex-with-media">
+		<div class="col-2">
+			<div class="editable" style="font-family: ProximaNova; color: rgb(68, 68, 68);"><h2>Public Safety</h2>
+<p>The City of Kalamazoo provides police, fire and emergency medical services (EMS) through the Kalamazoo Department of Public Safety (KDPS). KDPS is one of the largest fully integrated police, fire and EMS department in the United States. KDPS provides a range of services to ensure that the residents and visitors of Kalamazoo can maintain a high quality of life.</p></div>
+		</div>
+		<div class="col-2">
+			<div class="media-block has-media" data-media-index="1" data-media-type="image"><img alt="" src="https://stories.opengov.com/kalamazoocity/uploads/6ff077694974-Public_Safety.jpg"></div>
+		</div>
+		<div class="col-2">
+			<div class="two-columns-content">
+				<div class="editable" style="font-family: ProximaNova; color: rgb(68, 68, 68);"></div>
+			</div>
+		</div>
+		<div class="col-2">
+			<div class="editable" style="font-family: ProximaNova; color: rgb(68, 68, 68);"><h2>Public Services</h2>
+<p>The City of Kalamazoo provides a wide variety of services including water, wastewater, street and sidewalk maintenance, traffic operations, and snow removal. The department also administers environmental protection programs, maintains two cemeteries, and offers bulk trash, brush, leaf, and recycling collection throughout the year.</p></div>
+		</div>
+		<div class="col-2">
+			<div class="media-block has-media" data-media-index="2" data-media-type="image"><img alt="" src="https://stories.opengov.com/kalamazoocity/uploads/83414062f8bf-Public_Services.jpg"></div>
+		</div>
+		<div class="col-2">
+			<div class="two-columns-content">
+				<div class="editable" style="font-family: ProximaNova; color: rgb(68, 68, 68);"></div>
+			</div>
+		</div>
+	</div>
+</section><section data-is-custom-padding-top="true" data-is-custom-padding-bottom="true" class="left-right contains-media-block" id="storyContent-68e424752dd8070c9ce5dc57" style="background-color: rgb(255, 255, 255); padding-top: 15px; padding-bottom: 15px;"><div class="grid container"><div class="col-2"><div class="media-block has-media" data-media-index="1" data-media-type="image"><img alt="" src="https://stories.opengov.com/kalamazoocity/uploads/910e53cd0779-lr_DSC03124_(1).jpg"></div></div><div class="col-2"><div class="left-right-content"><div class="editable" style="color:rgb(68, 68, 68);font-family:ProximaNova"><h2>Water</h2></div><div class="editable" style="color:rgb(68, 68, 68);font-family:ProximaNova"><p>The City of Kalamazoo Public Water Supply System is the second largest groundwater-based drinking water system in Michigan and is ranked one of the lowest systems within the state. Kalamazoo has also been designated a Groundwater Guardian Community by the Groundwater Foundation every year since 1998. Kalamazoo's water system provides 20 million gallons of water on an average day to 123,000 customers within 10 jurisdictions.</p>
+<p>&nbsp;</p>
+<ul>
+<li>838 miles of water main</li>
+<li>Approximately 7,000 hydrants</li>
+<li>13 point of entry treatment facilities</li>
+<li>14 wellfields</li>
+<li>94 wells</li>
+<li>11 jurisdictions served</li>
+</ul></div></div></div></div></section><section class="two-columns" style="background-color: rgb(255, 255, 255); padding-top: 15px; padding-bottom: 15px;" id="storyContent-68ff9207a23ea96f45024486" data-is-custom-padding-top="true" data-is-custom-padding-bottom="true">
+	<div class="grid container flex">
+		<div class="col-2">
+			<div class="editable" style="font-family: ProximaNova; color: rgb(68, 68, 68);"><h2>Wastewater</h2></div>
+		</div>
+		<div class="col-2">
+			<div class="editable" style="font-family: ProximaNova; color: rgb(68, 68, 68);"><p>The City of Kalamazoo Water Reclamation Plant (KWRP) provides treatment services to more than 194,000 residents in 18 Kalamazoo-area municipal jurisdictions. The KWRP uses an innovative treatment system to treat a variety of pollutants in concentrations that most other plants cannot. The plant incorporates powdered activated carbon treatment into its secondary process, which enables treatment of wastewater from a variety of industries without the need for pretreatment. Manufacturers that produce pharmaceuticals, organic chemicals, spices, and food additives all benefit from this process. By providing these businesses with state-of-the-art, unique wastewater treatment, the KWRP helps the community attract and retain employers who offer opportunities to residents.</p></div>
+		</div>
+		<div class="col-2">
+			<div class="editable" style="font-family: ProximaNova; color: rgb(68, 68, 68);"></div>
+		</div>
+		<div class="col-2">
+			<div class="editable" style="font-family: ProximaNova; color: rgb(68, 68, 68);"><p>In 2010 the treatment plant added the Biological Nutrient Removal process, which uses Anaerobic Zones, Anoxic Zones, and Aerobic Zones to increase the removal of phosphorus and nitrogen by specialized bacteria.</p>
+<ul>
+<li>53.5 million gal/day treatment plant capacity</li>
+<li>Average flow of 27 million gallons/day</li>
+<li>300 miles of sanitary sewer</li>
+<li>More than 800 miles in service area</li>
+<li>62 lift stations (city and townships)</li>
+<li>Franchise agreements with 20 municipalities</li>
+</ul></div>
+		</div>
+	</div>
+</section><section class="full-width contains-media-block" id="storyContent-68e424752dfdce0c9cab5c54" style="background-color: rgb(255, 255, 255); padding-top: 15px; padding-bottom: 15px;" data-is-custom-padding-top="true" data-is-custom-padding-bottom="true"><div class="media-block large has-media" data-media-type="image" data-media-index="1"><img src="https://stories.opengov.com/kalamazoocity/uploads/1bf20fa25400-wastewater.jpg" alt=""></div></section><section data-is-custom-padding-top="true" data-is-custom-padding-bottom="true" class="two-columns contains-media-block" id="storyContent-68e4247528a1600c9cf051ab" style="background-color: rgb(255, 255, 255); padding-top: 15px; padding-bottom: 15px;"><div class="grid container flex-with-media"><div class="col-2"><div class="editable" style="color:rgb(68, 68, 68);font-family:ProximaNova"><h2 style="text-align: left;" data-text-align="left">Streets</h2></div></div><div class="col-2"><div class="media-block has-media" data-media-index="1" data-media-type="image"><img alt="" src="https://stories.opengov.com/kalamazoocity/uploads/e7018627c63a-DSCF8158.jpg"></div></div><div class="col-2"><div class="two-columns-content"><div class="editable" style="color:rgb(68, 68, 68);font-family:ProximaNova"><p>The City of Kalamazoo operates and maintains approximately 97 miles of major streets and 166 miles of local streets. The City also operates and maintains 123 traffic signal devices in the city and another 88 for adjacent jurisdictions. Public Services staff perform roadway and traffic engineering, roadway paving &amp; patching, tree trimming &amp; removal, concrete repair, signal maintenance, right-of-way permitting and management, and snow removal.</p>
+<p>&nbsp;</p>
+<ul>
+<li>
+<div class="list-item-child">97 miles of major streets</div>
+</li>
+<li>
+<div class="list-item-child">166 miles of local streets</div>
+</li>
+<li>
+<div class="list-item-child">24 bridges</div>
+</li>
+<li>
+<div class="list-item-child">17 culverts</div>
+</li>
+<li>
+<div class="list-item-child">102 signalized intersections</div>
+</li>
+<li>
+<div class="list-item-child">22,287 trees in ROW</div>
+</li>
+</ul></div></div></div><div class="col-2"><div class="editable" style="color:rgb(68, 68, 68);font-family:ProximaNova"><h2 style="text-align: left;" data-text-align="left">Stormwater</h2></div></div><div class="col-2"><div class="media-block has-media" data-media-type="image" data-media-index="2"><img src="https://stories.opengov.com/kalamazoocity/uploads/63eea0dd35ff-Stormwater.jpg" alt=""></div></div><div class="col-2"><div class="two-columns-content"><div class="editable" style="color:rgb(68, 68, 68);font-family:ProximaNova"><p>The City of Kalamazoo has a separate stormwater management system, which discharges its stormwater using thousands of catch basins and inlets, and more than 400 outfalls that primarily discharge into surface water features. Kalamazoo has had an active MDEQ National Pollutant Discharge Elimination System Stormwater Permit since 2003 and continues to be an active partner in watershed improvement projects for the Portage Creek and Arcadia Creek Watersheds (including Axtell Creek), and the Kalamazoo River Mainstem 3 Corridor (including Davis Creek).</p>
+<p>&nbsp;</p>
+<ul>
+<li>228 miles of stormwater drain</li>
+<li>470 total outfalls</li>
+<li>11,616 catch basins/inlets</li>
+<li>4,670 manholes</li>
+</ul></div></div></div></div></section><section data-is-custom-padding-top="true" data-is-custom-padding-bottom="true" class="two-columns contains-media-block" id="storyContent-6aa2f3b0f9e93b77e78a7ce9" style="background-color: rgb(255, 255, 255); padding-top: 15px; padding-bottom: 15px;"><div class="grid container flex-with-media"><div class="col-2"><div class="editable" style="color:rgb(68, 68, 68);font-family:ProximaNova"><h2>Parks &amp; Recreation</h2></div></div><div class="col-2"><div class="media-block has-media" data-media-index="1" data-media-type="image"><img alt="Bike track at Rockwell Park installed in 2025 meant to teach youth the proper way to ride bikes" src="https://stories.opengov.com/kalamazoocity/uploads/087475b08078-DJI_0793.jpg"></div></div><div class="col-2"><div class="two-columns-content"><div class="editable" style="color:rgb(68, 68, 68);font-family:ProximaNova"><p>Kzoo Parks maintains more than 50 parks and greenspaces for Kalamazoo residents and visitors to enjoy. Most parks have seen a significant increase in use since the pandemic began in March 2020 and that trend continued through 2026.</p>
+<p>&nbsp;</p>
+<p>Phase 2 of the Kalamazoo Farmer's Market was completed in 2025 with the addition of a 9,000 sq ft building which housed our main after school program, a summer camp site for indoor space for all summer camp sites, and also allow the Gamsho Group, LLC to host a winter market to continue operations year-round. This building was completed in the fall of 2025 and made possible through grants from the Irving S. Gilmore Foundation and the State of Michigan MEDC.</p>
+<p>&nbsp;</p>
+<p>In 2026, Verburg Park improvements were completed, including a new pump track, kayak launch, pavilion, and fitness and swings playground structures. Spring Valley Park received improvements to the sports court system, replacing the old courts with 6 pickleball courts.</p>
+<p>&nbsp;</p>
+<p>Safety improvements were made at Homer Stryker Field, including the replacement of standard seating with ADA-compliant seating. Safety netting was also installed. Together, these upgrades ensure that the City of Kalamazoo meets safety and accessibility standards, providing a safe and welcoming amenity for the community to enjoy baseball and community events.</p>
+<p>&nbsp;</p>
+<p>Scheduled Park improvements for 2027 are Milham Park and Arcadia Creek Festival Site, Mayorsâ Riverfront Parking Lot improvements, Audio &amp; Visual equipment will be added to the Don Cooney Cultivation Center.</p>
+<p>&nbsp;</p></div></div></div><div class="col-2"><div class="editable" style="color:rgb(68, 68, 68);font-family:ProximaNova"><h2>&nbsp;</h2></div></div><div class="col-2"><div class="media-block has-media" data-media-index="2" data-media-type="image"><img alt="Updated basketball court at Rockwell Park, installed in 2025, with the bike track" src="https://stories.opengov.com/kalamazoocity/uploads/b2edd05279bd-DJI_0796.jpg"></div></div><div class="col-2"><div class="two-columns-content"><div class="editable" style="color:rgb(68, 68, 68);font-family:ProximaNova"><p>Kzoo Parks hosts several annual events each year, such as the Egg Hunt, Family Scavenger Hunt, Summer Cinema series, Halloween Forest, Youth Talent Show, Lunchtime Live!, and Tree Lighting Ceremony, all are free and open to all community members.</p>
+<p>&nbsp;</p>
+<p>Whether it is promoting bike safety at our Bike Rodeo or providing a safe and fun trick-or-treating experience at Halloween Forest, we continue to grow and enhance our events to provide the best experience for our community. The Halloween Forest event alone draws in 3,000 to 4,000 people, making it a pivotal part of our community engagement efforts.</p>
+<p>&nbsp;</p>
+<p>We offer multiple youth development and recreation options such as after school programming, youth sports, talent shows, and summer camps. There are also several options for teens such as middle school golf, bowling, archery, Councilor In Training, Teen Talent Workshops, and our All- Things Possible summer program. Adult sports such as aquatic fitness is provided at the KIK pool. Leagues are also available through our partnership with a local contractor, City Ball &amp; Kalamazoo Amateur Athletic Federation.</p>
+<p>&nbsp;</p>
+<p>The department also hosts the Police Athletic/Activity League (PAL) program. Designed to foster positive relationship building, PAL strengthens the bond between Kalamazoo youth and the Kalamazoo Department of Public Safety. The program provides local youth with access to organized sports and activities, cultivating long-term positive connections that benefit the entire community. Available activities include a Detroit Lions camp, fishing, basketball, soccer, football, and cheerleading.</p>
+<p>&nbsp;</p>
+<p>&nbsp;Learn more about Kzoo Parks by visiting their website at <a href="http://www.kzooparks.org" target="_blank" rel="noopener"><strong>www.kzooparks.org</strong>.</a></p></div></div></div></div></section><section class="left-right contains-media-block" style="background-color: rgb(255, 255, 255); padding-top: 15px; padding-bottom: 15px;" id="storyContent-6ad24522815a9b3a31c8df95" data-is-custom-padding-top="true" data-is-custom-padding-bottom="true">
+	<div class="grid container flip">
+		<div class="col-2">
+			<div class="left-right-content">
+				<div class="editable" style="font-family: ProximaNova; color: rgb(68, 68, 68);"><h2>Economic Development</h2></div>
+				<div class="editable" style="font-family: ProximaNova; color: rgb(68, 68, 68);"><h3>Advancing Equitable Economic Development and Shared Prosperity</h3>
+<p>The City of Kalamazoo is committed to building a strong, resilient, and inclusive local economy that creates meaningful opportunities for residents, businesses, and neighborhoods. Through strategic investments, business support, neighborhood revitalization, and community wealth-building initiatives, the Economic Development Division works to ensure that economic growth benefits the entire community and that residents have opportunities to participate in and share in Kalamazooâs prosperity.</p>
+<p>&nbsp;</p>
+<p>In October 2024, the City Commission approved Kalamazooâs first comprehensive, citywide economic development strategy in more than a decade. The strategy establishes a coordinated framework for advancing equitable economic development, strengthening neighborhoods, supporting entrepreneurship, and expanding opportunities for community wealth creation. At its core is the principle that economic development should do more than attract investment, it should create lasting benefits for residents, strengthen local businesses, and build a more equitable economic future for the community.</p>
+<p>&nbsp;</p>
+<p>In 2026, the City of Kalamazoo revised its Cannabis Social Equity Policy, broadening its focus to encompass social equity more comprehensively while maintaining support for cannabis businesses. This evolution reflects the Cityâs commitment to applying social equity principles across a wider range of economic development activities and opportunities. The Economic Development Division continues to support equitable participation in the cannabis industry while expanding its focus to include activities that contribute to wealth creation in the Cityâs Shared Prosperity neighborhoods. This includes encouraging local business growth, entrepreneurship, investment, employment opportunities, and pathways to long-term economic security. By connecting social equity priorities with broader economic development initiatives, the City seeks to help ensure that residents and businesses in these neighborhoods can participate in and benefit from Kalamazooâs economic growth.</p></div>
+			</div>
+		</div>
+		<div class="col-2">
+			<div class="media-block has-media" data-media-index="1" data-media-type="image"><img alt="Economic Development Staff at the Childcare Champions of Michigan Conference" src="https://stories.opengov.com/kalamazoocity/uploads/c4164ed2c3a4-IMG_8924.jpeg"></div>
+		</div>
+	</div>
+</section><section class="left-right contains-media-block" style="background-color: rgb(255, 255, 255); padding-top: 0px; padding-bottom: 0px;" id="storyContent-6aa2f3b0d9089ec01da5c904">
+	<div class="grid container">
+		<div class="col-2">
+			<div class="media-block has-media" data-media-index="1" data-media-type="image"><img alt="Ribbon cutting of the Grand Opening of City Centre" src="https://stories.opengov.com/kalamazoocity/uploads/023d2764ece5-IMG_1321.jpeg"></div>
+		</div>
+		<div class="col-2">
+			<div class="left-right-content">
+				<div class="editable" style="color: rgb(68, 68, 68);"></div>
+				<div class="editable" style="font-family: ProximaNova; color: rgb(68, 68, 68);"><p>The Cityâs Economic Development Strategy is organized around four goal areas that guide the Divisionâs work and support equitable, sustainable growth throughout Kalamazoo:</p>
+<ol>
+<li><strong>Foster the Business Environment, Target Markets, and Entrepreneurship.</strong>&nbsp;Strengthen the local business climate, attract investment in targeted industries, and support entrepreneurs, startups, and small businesses through access to resources, mentorship, technical assistance, and financial opportunities.</li>
+<li><strong>Strengthen Neighborhoods and Community Connections.</strong>&nbsp;Enhance neighborhood vitality and quality of life through strategic investments, coordinated programs, stronger community partnerships, and meaningful resident engagement, with an emphasis on expanding opportunities in Shared Prosperity neighborhoods.</li>
+<li><strong>Advance Conditions for Growth.</strong>&nbsp;Prepare for future economic growth by identifying strategic development opportunities, improving infrastructure, strengthening development readiness, and promoting equitable investment that benefits residents and the broader community.</li>
+<li><strong>Improve the Downtown Experience.</strong> Support a vibrant, accessible, and welcoming downtown through mixed-use development, business investment, cultural activities, and public spaces that attract residents and visitors while contributing to the Cityâs economic vitality.</li>
+</ol></div>
+			</div>
+		</div>
+	</div>
+</section><section class="left-right contains-media-block" style="background-color: rgb(255, 255, 255); padding-top: 15px; padding-bottom: 15px;" id="storyContent-6ad246acee58a43b3ccc1915">
+	<div class="grid container flip">
+		<div class="col-2">
+			<div class="left-right-content">
+				<div class="editable" style="color: rgb(68, 68, 68);"></div>
+				<div class="editable" style="font-family: ProximaNova; color: rgb(68, 68, 68);"><div class="editable-paragraph-text" style="font-family: ProximaNova;">
+<p>Each goal area includes strategies that identify projects, programs, and approaches to advance the Cityâs economic development priorities and achieve meaningful community outcomes. Together, these efforts provide a roadmap for aligning investment, strengthening local economic capacity, and expanding access to opportunity across Kalamazoo.</p>
+<p>&nbsp;</p>
+<p>The Economic Development Division will continue to advance high-quality projects and initiatives that align with the Cityâs Economic Development Strategy, reflect Kalamazooâs values and social equity commitments, and support the development of the Imagine Kalamazoo 2035 Vision and Master Plan. Through this work, the Division remains focused on building an economy that is competitive, inclusive, and rooted in shared prosperity, one in which all neighborhoods have opportunities to thrive and residents can build lasting economic security and wealth.</p>
+</div></div>
+			</div>
+		</div>
+		<div class="col-2">
+			<div class="media-block has-media" data-media-index="1" data-media-type="image"><img alt="Staff and customers at the Zoo Scoop" src="https://stories.opengov.com/kalamazoocity/uploads/3631d0035513-IMG_1441.jpeg"></div>
+		</div>
+	</div>
+</section><section class="left-right contains-media-block" style="background-color: rgb(255, 255, 255); padding-top: 30px; padding-bottom: 15px;" id="storyContent-6ad648dc4f08e10656c12c2c" data-is-custom-padding-top="true" data-is-custom-padding-bottom="true">
+	<div class="grid container">
+		<div class="col-2">
+			<div class="media-block has-media" data-media-index="1" data-media-type="image"><img alt="" src="https://stories.opengov.com/kalamazoocity/uploads/2f407e70fff5-Community_Development_digging.png"></div>
+		</div>
+		<div class="col-2">
+			<div class="left-right-content">
+				<div class="editable" style="font-family: ProximaNova; color: rgb(68, 68, 68);"><h2>Community Development</h2></div>
+				<div class="editable" style="font-family: ProximaNova; color: rgb(68, 68, 68);"><div class="editable-paragraph-text">
+<p>The City of Kalamazoo has approved its <strong>5-Year Consolidated Plan (2025-2029)</strong>, which outlines how federal housing and community development funds will be invested to strengthen neighborhoods, expand affordable housing, and support residents across our community. The Program Year 2026 Annual Action Plan outlines year two of the Consolidated Plan.&nbsp;</p>
+<p>&nbsp;</p>
+<p>Each year, the City receives funding from the <strong>U.S. Department of Housing and Urban Development (HUD)</strong> through programs such as the <strong>Community Development Block Grant (CDBG)</strong> and the <strong>HOME Investment Partnership Program (HOME)</strong>. These resources allow the City to partner with nonprofit organizations, housing developers, and community stakeholders to create and preserve affordable housing, improve neighborhood infrastructure, support public services, and enhance quality of life through neighborhood solutions for Kalamazoo residents.</p>
+<p>&nbsp;</p>
+</div></div>
+			</div>
+		</div>
+	</div>
+</section><section class="full-width" style="background-color: rgb(255, 255, 255); padding-top: 15px; padding-bottom: 15px;" id="storyContent-6ad6494e45b46208563e0775" data-is-custom-padding-top="true" data-is-custom-padding-bottom="true">
+  <div class="full-width-content">
+    <div class="editable editable-content" style="font-family: ProximaNova; color: rgb(68, 68, 68);"><div class="editable-paragraph-text">
+<p>Over the 5-Year Consolidated Plan, the City is investing in:</p>
+<p>&nbsp;</p>
+<ul>
+<li><strong>CDBG and HOME funds</strong> directed to nonprofit partners and affordable housing developers that advance the goals of the five-year plan.</li>
+<li><span style="color: inherit;">Program income generated from prior CDBG and HOME-funded activities, such as repayments on loans</span></li>
+<li>Expenditure of prior year resources.</li>
+</ul>
+</div></div>
+  </div>
+</section><section class="left-right contains-media-block" style="background-color: rgb(255, 255, 255); padding-top: 15px; padding-bottom: 15px;" id="storyContent-6ad64917b443790901f9697b" data-is-custom-padding-top="true" data-is-custom-padding-bottom="true">
+	<div class="grid container flip">
+		<div class="col-2">
+			<div class="left-right-content">
+				<div class="editable" style="font-family: ProximaNova; color: rgb(68, 68, 68);"></div>
+				<div class="editable" style="font-family: ProximaNova; color: rgb(68, 68, 68);"><div class="editable-paragraph-text">
+<p>These strategic investments are designed to make every dollar countâbuilding stronger, more equitable neighborhoods where everyone has access to safe, affordable housing and opportunities to thrive. The following Housing Market Strategies have been identified for the City of Kalamazoo.&nbsp;&nbsp;</p>
+<p>&nbsp;</p>
+<ul type="disc">
+<li>Increase Rental Opportunities</li>
+<li>Ensure Housing Supply is Built to Meet Demand</li>
+<li>Remove Barriers to Acquiring and Keeping Homes</li>
+<li>Rehab Existing Housing Stock</li>
+<li>Embrace Housing as a Workforce Development Strategy</li>
+<li>Increase and Coordinate Supportive Services</li>
+<li>Advocate for Housing for All</li>
+</ul>
+<p>The City is committed to transparency, collaboration, and community voice throughout the life of this plan. Residents, partners, and local organizations are encouraged to stay engaged and share their perspectives as projects move forward in the years ahead.</p>
+</div></div>
+			</div>
+		</div>
+		<div class="col-2">
+			<div class="media-block has-media" data-media-index="1" data-media-type="image"><img alt="" src="https://stories.opengov.com/kalamazoocity/uploads/12aad295973b-Comminity_Development_People.png"></div>
+		</div>
+	</div>
+</section><section data-is-custom-padding-top="true" data-is-custom-padding-bottom="true" class="full-width" id="storyContent-6aa2f3b0710ab50b96a9e4fb" style="background-color: rgb(115, 115, 115); padding-top: 15px; padding-bottom: 0px;"><div class="full-width-content"><div class="editable editable-content" style="color:rgb(68, 68, 68);font-family:ProximaNova"><h1><span style="color: #ffffff;">Awards</span></h1></div></div></section><section class="full-width" id="storyContent-6aa2f3b07e295298e7fb33ef" style="background-color: rgb(255, 255, 255); padding-top: 15px; padding-bottom: 15px;" data-is-custom-padding-top="true" data-is-custom-padding-bottom="true"><div class="full-width-content"><div class="editable editable-header" style="color:rgb(68, 68, 68);font-family:ProximaNova"><h2>Annual Awards and Recognitions</h2></div><div class="editable editable-content" style="color:rgb(68, 68, 68);font-family:ProximaNova"><ul>
+<li><strong>GFOA Certificate of Achievement for Excellence in Financial Reporting</strong>, 29 years</li>
+<li>
+<div class="list-item-child"><strong>GFOA Certificate of Excellence in Budgeting</strong>, 28 years</div>
+</li>
+<li>
+<div class="list-item-child"><span style="background-color: rgb(255, 255, 255);"><strong>Groundwater Guardian Community</strong>, The Groundwater Foundation, 28 years</span></div>
+</li>
+<li><span style="background-color: rgb(255, 255, 255);"><strong>Tree City USA</strong>, 33 years, Growth Award has been received for 4 years</span></li>
+</ul></div></div></section><section data-is-custom-padding-top="true" data-is-custom-padding-bottom="true" class="full-width" id="storyContent-6aa2f3b074ae82df2d9f71da" style="background-color: rgb(255, 255, 255); padding-top: 15px; padding-bottom: 15px;"><div class="full-width-content"><div class="editable editable-header" style="color:rgb(68, 68, 68);font-family:ProximaNova"><h2>Program/One-Time Awards</h2></div><div class="editable editable-content" style="color:rgb(68, 68, 68);font-family:ProximaNova"><ul>
+<li><strong>Innovation in CDBG Activity Award,&nbsp;</strong>Community Development Division, 2026</li>
+<li><strong>Childcare Champion,&nbsp;</strong>Michigan Department of Lifelong Education, Advancement, and Potential (MiLEAP) and Early Childhood Investment Corporation (ECIC), 2026</li>
+<li><strong><a href="https://migreencommunities.com/about/" target="_blank" rel="noopener">Michigan Green Communities</a>,</strong> Gold Level Status, 2026</li>
+<li><a href="https://www.fws.gov/program/urban-bird-treaty" target="_blank" rel="noopener"><strong>Urban Bird Treaty</strong></a>, Member, 2026</li>
+<li><strong>Michigan Parks and Recreation Association (MParks), Park Design Award Winner,&nbsp;</strong>Rockwell Park Bicycle Playground, 2025-2026</li>
+<li><strong>ACEC - National Recognition Award for Engineering Excellence,&nbsp;</strong> Tertiary Treatment Process Upgrades, 2026</li>
+<li><strong>ACEC - Engineering and Surveying Excellence Award - Honorable Conceptor,&nbsp;</strong> Tertiary Treatment Process Upgrades, 2026</li>
+<li><strong>MWEA - Public Utility Management Performance (PUMP) Award</strong>, 2026</li>
+<li><strong><a href="https://energy-ready.org/community/kalamazoo-mi" target="_blank" rel="noopener">SolSmart</a>, </strong>Bronze Level Status, 2025</li>
+<li><a href="https://beecityusa.org/current-bee-city-usa-affiliates/" target="_blank" rel="noopener"><strong>Bee City USA</strong></a>, Affiliate, 2025</li>
+<li><strong>Innovative Recreation Programming Award - Park and Recreation "Oddlympics"</strong>, Michigan Recreation and Parks Association (mParks), 2025</li>
+<li><strong>APWA - Southwest Branch of Michigan Chapter Environment Greater than $15M Award -</strong> Tertiary Treatment Process Upgrades, 2024</li>
+<li><strong>Police Accreditation â Kalamazoo Department of Public Safety,&nbsp;</strong>Michigan Law Enforcement Accreditation Commission (MLEAC), 2020; Reaccreditation occurred in 2024</li>
+<li><strong>Class 2 Public Protection Rating (PPC) - Kalamazoo Department of Public Safety, </strong>Insurance Services Office</li>
+<li><strong>Corp Magazine Salute to Diversity Winner</strong> - Diversity, Equity and Inclusion, 2023</li>
+<li><strong>APWA - Southwest Branch of Michigan Chapter Environment Greater than $15M Award -</strong> Water Reclamation Plant Improvements, 2022</li>
+<li><strong>APWA - Southwest Branch of the Michigan Chapter Quality of Life More than $1M Award&nbsp;</strong>- Farmer's Market Renovation, 2022</li>
+<li>
+<div class="list-item-child"><strong>Digital Cities Survey Winner, </strong>Center for Digital Government, 2022</div>
+</li>
+<li>
+<div class="list-item-child"><strong>A - Michigan Chapter Project of the Year for Structures $5 Million to $25 Million</strong> - WPS #22 Elevated Tank and Water Main Project, 2021</div>
+</li>
+<li>
+<div class="list-item-child"><strong>Affordable Project of the Year </strong>â The Kalamazoo Attainable Homes Partnership (KAHP), Michigan Energy Efficiency Contractors Association, 2021</div>
+</li>
+<li>
+<div class="list-item-child"><strong>Southwestern Michigan Branch Quality of Life Award</strong> - WPS #22 Elevated Tank and Water Main Project, 2021</div>
+</li>
+<li>
+<div class="list-item-child"><strong>Recognition for funding the Diversity, Equity and Inclusion Assessment</strong>, the Michigan Department of Civil Rights â 2021</div>
+</li>
+<li>
+<div class="list-item-child"><strong>ASCE Southwestern Michigan Branch Outstanding Civil Engineering Achievement Award</strong>, Public Works and Water Department, City of Kalamazoo, 2021</div>
+</li>
+<li>
+<div class="list-item-child"><strong>APWA â Southwest Branch of the Michigan Chapter Project of the Year for Structure over $1 Million</strong> - WPS #22 Elevated Tank and Water Main Project, 2020</div>
+</li>
+<li>
+<div class="list-item-child"><strong>Outstanding Civil Engineering Achievement Award</strong> - Cork Street Project, Southwest Michigan Branch of the American Society of Civil Engineers, 2020</div>
+</li>
+<li>
+<div class="list-item-child"><strong>Project of the Year </strong>â Siesta Water Tower, Southwest Branch of the Michigan Chapter of the American Public Works Association, 2020</div>
+</li>
+<li>
+<div class="list-item-child"><strong>Daniel L Becker Award for Local Leadership in Preservation</strong>, National Alliance of Preservation Commissions, 2014</div>
+</li>
+<li>
+<div class="list-item-child"><strong>National Exemplary Source Water Protection Award</strong> (Large Groundwater Systems), American Water Works Association, 2014</div>
+</li>
+<li>
+<div class="list-item-child"><strong>Exemplary Wellhead Protection Program Award</strong> (Large Groundwater Systems), American Water Works Association (Michigan Section), 2004 and 2013</div>
+<ul>
+<li>
+<div class="list-item-child">Note name change on Wellhead Protection Program Grant from MDEQ to EGLE for Michigan Department of Environment, Great Lakes and Energy</div>
+</li>
+</ul>
+</li>
+<li>
+<div class="list-item-child"><strong>Citizen Award</strong>, Michigan Historic Preservation Network, 2011</div>
+</li>
+<li>
+<div class="list-item-child"><strong>Richard Husby Public Awareness Award</strong>, American Water Works Association (Michigan Section), 2007</div>
+</li>
+<li>
+<div class="list-item-child"><strong>Silver, Gold, and Platinum Awards for the Wastewater Treatment Plant through the National Association of Clean Water Agencies (NACWA)</strong></div>
+</li>
+<li>
+<div class="list-item-child"><strong>MDEQ Brownfield Grant and Loan Recipient</strong></div>
+</li>
+</ul></div></div></section>
+    
+        <div class="social-wrapper">
+          <a class="facebook-share" href="#" aria-label="Share this story on facebook">
+            <div class="icon-facebook-1"></div>
+          </a>
+          <a class="twitter-share" href="#" aria-label="Share this story on x">
+            <div class="icon-twitter-1"></div>
+          </a>
+        </div>
+      
+        <div class="powered-by">
+          <a href="https://opengov.com" target="_blank" rel="noopener noreferrer">
+            Powered by OpenGov
+          </a>
+        </div>
+      </main>
+    
+    
+      <script>
+        var getWindowOptions = function() {
+          var width = 500;
+          var height = 350;
+          var left = (window.innerWidth / 2) - (width / 2);
+          var top = (window.innerHeight / 2) - (height / 2);
+
+          return [
+            'resizable,scrollbars,status',
+            'height=' + height,
+            'width=' + width,
+            'left=' + left,
+            'top=' + top,
+          ].join();
+        };
+
+        var facebookBtn = document.querySelector('.facebook-share');
+        if (facebookBtn) {
+          var facebookShareUrl = 'http://www.facebook.com/share.php?u=' + location.href;
+          facebookBtn.href = facebookShareUrl;
+          facebookBtn.addEventListener('click', function(e) {
+            e.preventDefault();
+            var win = window.open(facebookShareUrl, 'ShareOnFacebook', getWindowOptions());
+            win.opener = null;
+            
+        gtag('event', 'facebook', {
+           'send_to': ['UA-33531311-2'],
+           'event_category': 'social-share',
+           'event_label': 'ShareOnFacebook'
+          });
+          });
+        }
+
+        var twitterBtn = document.querySelector('.twitter-share');
+        if (twitterBtn) {
+          var twitterShareUrl = 'https://x.com/intent/post?url=' + location.href;
+          twitterBtn.href = twitterShareUrl;
+          twitterBtn.addEventListener('click', function(e) {
+            e.preventDefault();
+            var win = window.open(twitterShareUrl, 'ShareOnTwitter', getWindowOptions());
+            win.opener = null;
+            
+        gtag('event', 'twitter', {
+          'send_to': ['UA-33531311-2'],
+          'event_category': 'social-share',
+          'event_label': 'ShareOnTwitter'
+        });
+          });
+        }
+      </script>
+    
+      </body>
+    </html>
+  
