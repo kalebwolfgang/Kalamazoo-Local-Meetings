@@ -104,15 +104,37 @@ with sync_playwright() as p:
                 say('IMG FAILED', tag, src, e)
         embeds = []
         for k, fr in enumerate(ps.select('iframe')):
-            src = fr.get('src') or fr.get('data-src') or ''
+            src = (fr.get('src') or fr.get('data-src') or '').strip()
             e = {'k': k + 1, 'src': src}
             embeds.append(e)
+            if 'opengov.com/' in src and 'query=' in src:
+                # OpenGov data view (a flat list, for example positions by department)
+                e['shown_as'] = 'data table'
+                try:
+                    pg.goto('about:blank'); pg.goto(src, wait_until='networkidle', timeout=90000)
+                    pg.wait_for_selector('text=/Showing [0-9,]+ rows?/', timeout=60000); time.sleep(1.5)
+                    e['data_view'] = {'title': pg.title(), 'text': pg.evaluate("() => document.body.innerText")}
+                    try:
+                        pg.click('text=Download', timeout=5000)
+                        with pg.expect_download(timeout=30000) as dl:
+                            pg.click('text=Export Current View', timeout=5000)
+                        fn = f'embed-{k+1:02d}-export.csv'
+                        dl.value.save_as(str(pdir / fn)); e['export_csv'] = fn
+                    except Exception as ex:
+                        e['export_error'] = str(ex)[:200]
+                    say('DATA EMBED', tag, k + 1, e['data_view']['title'], 'csv', e.get('export_csv', e.get('export_error')))
+                except Exception as ex:
+                    e['error'] = str(ex)[:300]; say('EMBED FAILED', tag, k + 1, ex)
+                continue
             if 'opengov.com/transparency' not in src:
                 say('OTHER EMBED', tag, k + 1, src[:120]); continue
             e['shown_as'] = 'graph' if 'embed=graph' in src else 'table'
             try:
+                pg.goto('about:blank')  # a fresh load every time, so an earlier table is never read again
                 pg.goto(table_url(src), wait_until='networkidle', timeout=90000)
+                pg.wait_for_selector('table th.row-title', timeout=60000)
                 wait_table(pg)
+                e['title'] = pg.title()
                 e['as_shown'] = pg.evaluate(ROWS_JS)
                 done, clicks = [], 0
                 while clicks < 1500:
