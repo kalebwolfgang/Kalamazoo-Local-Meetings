@@ -1,0 +1,43 @@
+Government: City of Kalamazoo
+Board: Civil Rights Board
+Meeting: Regular Meeting
+Date: 2023-04-24
+Scheduled start: 7:00 PM
+Called to order: 7:04 PM (per minutes)
+Adjourned: 7:51 PM (per minutes)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=Zayq3MQNXP8
+Note: the meeting starts about 4 minutes and 18 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/867/files/agenda/1849
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/867/files/agenda/1852
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/867/files/agenda/2031
+Minutes document number: none (these minutes have no document number)
+Minutes approved: 2023-06-07 (item C1 at the June 7, 2023 Regular Meeting, on video; those minutes were never posted)
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 341 blocks, each sentence timestamped (343 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (2 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (6 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (12 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per board member (7 rows): present, absent, arrived late or left early
+  votes.csv           one row per board member per vote (28 rows), worked out from the counts and names in agenda-items.csv
+  commissioner-comments.csv one row per topic in board member comments (10 rows), with time and exact quote
+  packet/         full agenda packet split into 1 agenda items and 1 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Staff record issue: the posted agenda for this meeting is dated "Wednesday, April 5, 2023", but the meeting was held on Monday, April 24, 2023 (minutes, video, and the CivicClerk event date). The agenda was published 2023-03-24 and the same page is page 1 of the packet. Who made it: the record does not say who prepared the agenda; it was posted by City staff on CivicClerk (event 867). Who approved it: the board adopted the agenda (item B, 5-0, per minutes).
+  Possible staff record issue: the minutes say the election of Director LaGrone as Chair (item F3a) was "approved unanimously", but on video someone says "and I abstain" when the Chair asks for opposed votes (0:27:17). The speaker is not named in the captions. This is only possible: the captions may have misheard, or the remark may not have been a formal abstention. The table follows the minutes. Who made it: the minutes list Lal Tluangi as Recording Secretary. Who approved it: the board, on 2023-06-07 (item C1 at the June 7, 2023 meeting, on video).
+  Chair Harrington chaired the meeting until Director LaGrone was elected Chair (item F3a); Chair LaGrone chaired the rest. Directors Corwin and Calderon were excused. Five of seven members were present. Vote counts are the 5 members present; the minutes say "unanimous".
+  On video Director Harrington said "my term is up" and resigned as board chair (0:23:25 to 0:23:55). The minutes say only that Chair Harrington resigned as board chair; board members thanked Director Harrington for serving on the board.
+  The minutes do not name the two applicants recommended to the City Commission (item F3b). On video they are named as "Jin Sue Bishop" and "Catherine Faison" (captions, not confirmed).
+  The minutes were approved on 2023-06-07 by roll call on video (item C1 of that meeting); the June 7, 2023 minutes were never posted.
+  The agenda packet is the agenda (page 1) plus the February 1, 2023 minutes for approval (pages 2-3). The packet copy spells the public commenter "Andrew Japon"; the posted February 1 minutes say "Andrew Chaponda".
+  A second video on the city channel with the same title (https://www.youtube.com/watch?v=cks4bZtoUBY) is empty (0 minutes, no captions) and is not used.
+  The minutes' sign-off lists "Marissa Harrington, Chair", though Director LaGrone was elected Chair during the meeting.
+  Board member comments in commissioner-comments.csv follow the minutes; turns the captions do not name are marked "not confirmed".
+  Captions for this meeting have almost no punctuation, so transcript.txt has one timestamp per caption line.
