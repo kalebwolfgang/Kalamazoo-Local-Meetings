@@ -86,6 +86,13 @@ Commit as "Claude" and end the message with the session attribution lines. To pu
 - Em dashes in originals are written as " - " (say so in the minutes.txt header).
 - `build_votes.py` needs the installed folder (its name gives the date), so run it after `install_meeting.py`. `tools/finish_board_meeting.sh` runs the steps in order (tables script, checks, install, votes, comments, info.txt, appointments).
 - Agenda headings added to `tools/vocab.py`: Hearings, Public comment, Board member comments, Adjournment. A tabled item counts as "postponed".
+- Steps per meeting (worked for Aug 2025 to Oct 2026): `tools/seat_from.py FOLDER "names"` to move seats back, `update_roster.py`, `prep_meeting.py` (BOARD set), `tools/board_minutes.py` for minutes.txt (then look at the page images: Oct 7, 2026 is stamped DRAFT only in the image), a tables script with `rowhelpers`, notes.txt, a vote-overrides file for absences or late arrivals, `tools/finish_board_meeting.sh`, then audit rows, civicclerk-files.csv, meeting-list.csv notes, link_items, meeting_fields, build_checklist, add_chapters, build_tables, check_site.
+- Judgment calls used so far (tell Kaleb): when the minutes say "unanimous" with no count, the count is the members present at that point on video (late arrivals and members excused on video count as absent, with a possible "Minutes and video differ" row when the minutes list them as present). Ex officio members (DEI Director, City Commission liaison) are in commissioner-comments.csv but not in seats, attendance or votes. Board member remarks the minutes put under "Closing Comments" go in commissioner-comments.csv. A speaker turn the captions do not name is matched to the minutes and marked "not confirmed".
+- Agendas before late 2025 are numbered 1 to 9 (6a, 6b, ...); later ones use letters (A to I, F1, F2, ...). Use the printed numbers; split one printed item into a/b (or 6d1/6d2) when the board voted twice under it.
+- Minutes for approval are sometimes posted on CivicClerk under the next meeting's event (Oct 7, 2026 minutes are file 5627 on the Dec 2, 2026 event).
+- Videos: a meeting can be split over several city videos with the same title (Apr 30, 2025: three). Name them transcript-part1.txt, transcript.txt (main) and transcript-part3.txt in video order and list them in info.txt; finish_tables.py now leaves board comment quotes from another video to finish_cc.py.
+- Public comment topic rows can have no quote when the captions have no words (microphone off); other_note must then say the topic is from the minutes (Feb 5, 2025).
+- Kaleb Beiter spoke at public comment on Feb 5, 2025, Apr 1 and Jun 3, 2026; record it like any speaker, with a note.
 
 ## Minutes
 
@@ -221,7 +228,7 @@ Things to look for:
 
 ## Next step (updated Dec 1, 2026)
 
-- Civil Rights Board backlog in progress (Kaleb, Dec 1, 2026): Aug 5, 2026 done first as the model; then the rest, newest to oldest, back to Nov 23, 2020.
+- Civil Rights Board backlog in progress (Kaleb, Dec 1, 2026): done February 5, 2025 to October 7, 2026 (12 meetings, Dec 1, 2026). Next: 2024 (Dec 4 has no video; Oct 2 video has no captions), then 2023, 2022 (older minutes and agendas from the city website), 2021 and 2020 (video only). Transcripts for those are not copied yet. The Dec 2, 2026 meeting is next for keeping current.
 
 - Done: January 2024 to November 23, 2026 (all City Commission meetings held through Nov 30, 2026).
 - Order Kaleb agreed on Nov 30, 2026:
