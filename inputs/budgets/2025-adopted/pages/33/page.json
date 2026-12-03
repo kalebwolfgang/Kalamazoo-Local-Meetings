@@ -1,0 +1,1082 @@
+{
+ "n": 33,
+ "page_id": "66ad1c7ff32b5516de398d51",
+ "title": "Public Safety (General & Special Revenue Funds)",
+ "url": "https://stories.opengov.com/kalamazoocity/published/2iHvC1A5QV",
+ "toc_section_guess": "03.00 - Department Budgets",
+ "images": [
+  {
+   "file": "img-01.jpg",
+   "src": "https://stories.opengov.com/kalamazoocity/uploads/446cd1d7f370-lr-6803.jpg",
+   "alt": ""
+  },
+  {
+   "file": "img-02.jpg",
+   "src": "https://stories.opengov.com/kalamazoocity/uploads/6e78026a69d9-DSCF9673.jpg",
+   "alt": ""
+  },
+  {
+   "file": "img-03.jpg",
+   "src": "https://stories.opengov.com/kalamazoocity/uploads/f563abe29b17-DSCF3895.jpg",
+   "alt": ""
+  }
+ ],
+ "embeds": [
+  {
+   "k": 1,
+   "src": "https://kalamazoocity.opengov.com/transparency/#/127684/accountType=expenses&embed=graph&breakdown=types&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=desc&proration=true&saved_view=682409&selection=D07F2A3AAC08D0FA01996E1032901199&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2025&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "graph",
+   "title": "Kalamazoo / FY25 Proposed Budget for Budget Book",
+   "as_shown": {
+    "cols": [
+     "Expand All",
+     "2023 Actuals",
+     "2024 Adopted Budget",
+     "2024 Amended Budget",
+     "2025 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "PERSONNEL SERVICES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "$ 31,769,879",
+       "$ 31,672,906",
+       "$ 31,948,906",
+       "$ 34,033,512"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "OTHER SERVICES AND CHARGES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "2,434,738",
+       "3,220,585",
+       "3,295,585",
+       "3,724,214"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "SUPPLIES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "1,301,698",
+       "1,148,750",
+       "1,148,750",
+       "1,270,400"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "CAPITAL OUTLAY",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "759,920",
+       "818,000",
+       "818,000",
+       "134,995"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "OTHER FINANCING USES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "16,517",
+       "0",
+       "0",
+       "0"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 36,282,753",
+       "$ 36,860,241",
+       "$ 37,211,241",
+       "$ 39,163,121"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 3 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nExpenses\nGENERAL FUND\nPUBLIC SAFETY\nData\nExpand All\t2023 Actuals\t2024 Adopted Budget\t2024 Amended Budget\t2025 Proposed Budget\nPERSONNEL SERVICES\t$ 31,769,879\t$ 31,672,906\t$ 31,948,906\t$ 34,033,512\nOTHER SERVICES AND CHARGES\t2,434,738\t3,220,585\t3,295,585\t3,724,214\nSUPPLIES\t1,301,698\t1,148,750\t1,148,750\t1,270,400\nCAPITAL OUTLAY\t759,920\t818,000\t818,000\t134,995\nOTHER FINANCING USES\t16,517\t0\t0\t0\nTotal\t$ 36,282,753\t$ 36,860,241\t$ 37,211,241\t$ 39,163,121\n2025 Proposed Budget"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2023 Actuals",
+     "2024 Adopted Budget",
+     "2024 Amended Budget",
+     "2025 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "PERSONNEL SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 31,769,879",
+       "$ 31,672,906",
+       "$ 31,948,906",
+       "$ 34,033,512"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "SALARIES & WAGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "25,415,271",
+       "26,439,985",
+       "26,715,985",
+       "27,273,970"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "BASE PAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "23,069,781",
+       "24,086,143",
+       "24,086,143",
+       "24,968,470"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "(702.001) BASE PAY - FULL TIME",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "22,926,705",
+       "23,876,739",
+       "23,876,739",
+       "24,735,267"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "(702.014) TEMPORARY PAY - REGULAR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "94,726",
+       "150,000",
+       "150,000",
+       "175,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "(702.010) BASE PAY - PART TIME",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "48,350",
+       "59,404",
+       "59,404",
+       "58,203"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OVERTIME",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,615,677",
+       "1,480,300",
+       "1,756,300",
+       "1,549,500"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "(703.001) OVERTIME- FULL TIME",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1,615,677",
+       "1,480,300",
+       "1,756,300",
+       "1,549,500"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER PAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "729,813",
+       "873,542",
+       "873,542",
+       "756,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "FRINGE BENEFITS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "6,582,670",
+       "7,099,921",
+       "7,099,921",
+       "7,268,042"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "EMPLOYEE BENEFITS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "6,045,626",
+       "6,537,903",
+       "6,537,903",
+       "6,681,174"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "(711.001) HEALTH BENEFIT ALLOCATION",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "3,238,365",
+       "3,573,040",
+       "3,573,040",
+       "3,597,264"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "(711.020) WORKERS COMPENSATION ALLOCATION",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1,529,724",
+       "1,601,678",
+       "1,601,678",
+       "1,645,678"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "(711.051) DEFINED RETIREE HEALTH CONTRIBUTION",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "446,467",
+       "530,400",
+       "530,400",
+       "566,800"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "(711.012) OTHER FRINGE BENEFIT ALLOCATION",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "493,849",
+       "490,693",
+       "490,693",
+       "506,875"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "(711.010) DENTAL INSURANCE ALLOCATION",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "187,079",
+       "244,292",
+       "244,292",
+       "246,077"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "(711.002) HSA CONTRIBUTION",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "64,773",
+       "41,504",
+       "41,504",
+       "58,380"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "(711.050) DEFERRED COMPENSATION",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "65,549",
+       "28,182",
+       "28,182",
+       "31,534"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "(711.011) GROUP LIFE INSURANCE ALLOCATION",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "19,820",
+       "28,114",
+       "28,114",
+       "28,566"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "PAYROLL TAXES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "483,365",
+       "474,688",
+       "474,688",
+       "499,208"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "(710.001) EMPLOYER SOCIAL SECURITY",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "483,365",
+       "474,688",
+       "474,688",
+       "499,208"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER BENEFITS AND TESTING",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "53,680",
+       "87,330",
+       "87,330",
+       "87,660"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "SALARY RESERVES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "-228,062",
+       "-1,867,000",
+       "-1,867,000",
+       "-508,500"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "OTHER SERVICES AND CHARGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2,434,738",
+       "3,220,585",
+       "3,295,585",
+       "3,724,214"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "505,642",
+       "1,119,404",
+       "1,119,404",
+       "1,412,283"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "PROFESSIONAL AND CONTRACTUAL SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "505,642",
+       "1,119,404",
+       "1,119,404",
+       "1,412,283"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER OPERATIONAL CHARGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "786,241",
+       "922,816",
+       "922,816",
+       "1,078,466"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "SOFTWARE AND APPLICATIONS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "330,622",
+       "449,207",
+       "449,207",
+       "545,357"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "(815.000) SOFTWARE AND APPLICATIONS",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "330,622",
+       "449,207",
+       "449,207",
+       "545,357"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "PROFESSIONAL DEVELOPMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "371,508",
+       "392,500",
+       "392,500",
+       "442,500"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "(811.000) PROFESSIONAL DEVELOPMENT",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "334,338",
+       "362,500",
+       "362,500",
+       "412,500"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "(811.002) KDPS STATE PA302 TRAINING FUNDS",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "37,170",
+       "30,000",
+       "30,000",
+       "30,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER OPERATIONAL",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "84,110",
+       "81,109",
+       "81,109",
+       "90,609"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER SERVICES AND FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "390,900",
+       "390,900",
+       "390,900",
+       "390,900"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "INTERNAL SERVICES AND FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "390,900",
+       "390,900",
+       "390,900",
+       "390,900"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "UTILITIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "407,040",
+       "373,365",
+       "373,365",
+       "398,365"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "UTILITIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "407,040",
+       "373,365",
+       "373,365",
+       "398,365"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "REPAIRS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "147,308",
+       "163,000",
+       "238,000",
+       "205,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "CITY EQUIPMENT MAINTENANCE SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "128,205",
+       "155,000",
+       "230,000",
+       "165,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "(931.000) CITY EQUIPMENT MAINTENANCE SERVICES",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "124,229",
+       "145,000",
+       "220,000",
+       "155,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "(931.001) CITY EQUIPMENT TOWING",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "3,976",
+       "10,000",
+       "10,000",
+       "10,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "REPAIRS AND MAINTENANCE SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "19,103",
+       "8,000",
+       "8,000",
+       "40,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "COMMUNICATIONS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "125,401",
+       "115,000",
+       "115,000",
+       "115,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "COMMUNICATION AND NETWORK SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "125,401",
+       "115,000",
+       "115,000",
+       "115,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "RENTALS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "49,707",
+       "108,600",
+       "108,600",
+       "109,200"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "RENTAL/LEASE PROPERTY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "18,100",
+       "62,000",
+       "62,000",
+       "62,600"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "(940.000) RENTAL/LEASE PROPERTY",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "18,100",
+       "62,000",
+       "62,000",
+       "62,600"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "RENTAL/LEASE EQUIPMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "31,607",
+       "46,600",
+       "46,600",
+       "46,600"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "COMMUNITY PROMOTION",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "22,500",
+       "27,500",
+       "27,500",
+       "15,000"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "SUPPLIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,301,698",
+       "1,148,750",
+       "1,148,750",
+       "1,270,400"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OPERATING SUPPLIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "794,096",
+       "723,000",
+       "723,000",
+       "789,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OPERATING SUPPLIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "757,316",
+       "683,000",
+       "683,000",
+       "748,500"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "(729.001) CLOTHING/UNIFORMS",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "351,358",
+       "285,000",
+       "285,000",
+       "329,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "(729.000) OPERATING SUPPLIES",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "308,826",
+       "281,000",
+       "281,000",
+       "289,500"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "(729.003) AMMUNITION",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "97,133",
+       "117,000",
+       "117,000",
+       "130,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "GENERAL SUPPLIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "36,780",
+       "40,000",
+       "40,000",
+       "40,500"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "222,906",
+       "248,250",
+       "248,250",
+       "298,900"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "EQUIPMENT (NOT CAPITAL)",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "222,906",
+       "248,250",
+       "248,250",
+       "298,900"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "CITY EQUIPMENT SUPPLIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "284,696",
+       "177,500",
+       "177,500",
+       "182,500"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "CAPITAL OUTLAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "759,920",
+       "818,000",
+       "818,000",
+       "134,995"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "CAPITAL OUTLAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "759,920",
+       "818,000",
+       "818,000",
+       "134,995"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "OTHER FINANCING USES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "16,517",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "TRANSFERS OUT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "16,517",
+       "0",
+       "0",
+       "0"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 36,282,753",
+       "$ 36,860,241",
+       "$ 37,211,241",
+       "$ 39,163,121"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 3 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nExpenses\nGENERAL FUND\nPUBLIC SAFETY\nData\nCollapse All\t2023 Actuals\t2024 Adopted Budget\t2024 Amended Budget\t2025 Proposed Budget\nPERSONNEL SERVICES\t$ 31,769,879\t$ 31,672,906\t$ 31,948,906\t$ 34,033,512\nSALARIES & WAGES\t25,415,271\t26,439,985\t26,715,985\t27,273,970\nBASE PAY\t23,069,781\t24,086,143\t24,086,143\t24,968,470\n\n(702.001) BASE PAY - FULL TIME\n\t22,926,705\t23,876,739\t23,876,739\t24,735,267\n\n(702.014) TEMPORARY PAY - REGULAR\n\t94,726\t150,000\t150,000\t175,000\n\n(702.010) BASE PAY - PART TIME\n\t48,350\t59,404\t59,404\t58,203\nOVERTIME\t1,615"
+   },
+   "clicks": 25,
+   "export_csv": "embed-01-export.csv"
+  },
+  {
+   "k": 2,
+   "src": "https://kalamazoocity.opengov.com/transparency/#/127684/accountType=expenses&embed=graph&breakdown=b16edfdc-9ffc-48b6-839a-bac23b21f5e4&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=desc&proration=true&saved_view=682413&selection=2B0B74EF4545D325517905052E091958&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2025&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "graph",
+   "title": "Kalamazoo / FY25 Proposed Budget for Budget Book",
+   "as_shown": {
+    "cols": [
+     "Expand All",
+     "2023 Actuals",
+     "2024 Adopted Budget",
+     "2024 Amended Budget",
+     "2025 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "GENERAL FUND",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 36,282,753",
+       "$ 36,860,241",
+       "$ 37,211,241",
+       "$ 39,163,121"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "(101) GENERAL FUND",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "36,282,753",
+       "36,860,241",
+       "37,211,241",
+       "39,163,121"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "GRANTS AND DONATIONS",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "390,456",
+       "2,352",
+       "2,600,925",
+       "1,129,687"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "OTHER SPECIAL REVENUE",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "252,207",
+       "164,664",
+       "164,664",
+       "147,571"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 36,925,415",
+       "$ 37,027,257",
+       "$ 39,976,830",
+       "$ 40,440,379"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 3 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nGOVERNMENTAL*\nPUBLIC SAFETY\nExpenses\nData\nExpand All\t2023 Actuals\t2024 Adopted Budget\t2024 Amended Budget\t2025 Proposed Budget\n\nGENERAL FUND\n\t$ 36,282,753\t$ 36,860,241\t$ 37,211,241\t$ 39,163,121\n\n(101) GENERAL FUND\n\t36,282,753\t36,860,241\t37,211,241\t39,163,121\nGRANTS AND DONATIONS\t390,456\t2,352\t2,600,925\t1,129,687\nOTHER SPECIAL REVENUE\t252,207\t164,664\t164,664\t147,571\nTotal\t$ 36,925,415\t$ 37,027,257\t$ 39,976,830\t$ 40,440,379\n2025 Proposed Budget"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2023 Actuals",
+     "2024 Adopted Budget",
+     "2024 Amended Budget",
+     "2025 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "GENERAL FUND",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 36,282,753",
+       "$ 36,860,241",
+       "$ 37,211,241",
+       "$ 39,163,121"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "(101) GENERAL FUND",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "36,282,753",
+       "36,860,241",
+       "37,211,241",
+       "39,163,121"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "GRANTS AND DONATIONS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "390,456",
+       "2,352",
+       "2,600,925",
+       "1,129,687"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "(232) GRANT FUND",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "312,402",
+       "2,352",
+       "2,301,298",
+       "1,129,687"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "(233) DONATIONS FUND",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "78,053",
+       "0",
+       "299,627",
+       "0"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "OTHER SPECIAL REVENUE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "252,207",
+       "164,664",
+       "164,664",
+       "147,571"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "(265) DRUG LAW ENFORCEMENT FUND",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "252,207",
+       "164,664",
+       "164,664",
+       "147,571"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 36,925,415",
+       "$ 37,027,257",
+       "$ 39,976,830",
+       "$ 40,440,379"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 3 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nGOVERNMENTAL*\nPUBLIC SAFETY\nExpenses\nData\nCollapse All\t2023 Actuals\t2024 Adopted Budget\t2024 Amended Budget\t2025 Proposed Budget\n\nGENERAL FUND\n\t$ 36,282,753\t$ 36,860,241\t$ 37,211,241\t$ 39,163,121\n\n(101) GENERAL FUND\n\t36,282,753\t36,860,241\t37,211,241\t39,163,121\nGRANTS AND DONATIONS\t390,456\t2,352\t2,600,925\t1,129,687\n\n(232) GRANT FUND\n\t312,402\t2,352\t2,301,298\t1,129,687\n\n(233) DONATIONS FUND\n\t78,053\t0\t299,627\t0\nOTHER SPECIAL REVENUE\t252,207\t164,664\t164,664\t147,571\n\n(265) DRUG LAW ENFORCEMENT FUND\n\t252,207\t164,664\t164,664\t147,571\nT"
+   },
+   "clicks": 2,
+   "export_csv": "embed-02-export.csv"
+  }
+ ]
+}
