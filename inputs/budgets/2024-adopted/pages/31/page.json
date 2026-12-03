@@ -1,0 +1,780 @@
+{
+ "n": 31,
+ "page_id": "hUHoJZicooU",
+ "title": "Parks & Recreation - General and Special Revenue Funds",
+ "url": "https://stories.opengov.com/kalamazoocity/published/hUHoJZicooU",
+ "toc_section_guess": "Department Budgets",
+ "images": [
+  {
+   "file": "img-01.png",
+   "src": "https://stories.opengov.com/kalamazoocity/uploads/64ae4c636138-City_of_Kalamazoo_Logo,_white_Resize3.png",
+   "alt": ""
+  },
+  {
+   "file": "img-02.jpg",
+   "src": "https://stories.opengov.com/kalamazoocity/uploads/32fe65d829c6-DSCF9813.jpg",
+   "alt": ""
+  },
+  {
+   "file": "img-03.jpg",
+   "src": "https://stories.opengov.com/kalamazoocity/uploads/2923d5713faf-lr-0972.jpg",
+   "alt": ""
+  },
+  {
+   "file": "img-04.jpg",
+   "src": "https://stories.opengov.com/kalamazoocity/uploads/92f18b48760c-DSC03279.jpg",
+   "alt": ""
+  },
+  {
+   "file": "img-05.jpg",
+   "src": "https://stories.opengov.com/kalamazoocity/uploads/dd1782e1bdc2-lr-5771.jpg",
+   "alt": ""
+  }
+ ],
+ "embeds": [
+  {
+   "k": 1,
+   "src": "https://kalamazoocity.opengov.com/transparency/#/76516/accountType=expenses&embed=graph&breakdown=types&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=desc&proration=true&saved_view=539942&selection=B7DB2F63945274C288000D1113C6CF71&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2024&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "graph",
+   "title": "Kalamazoo / FY24 Proposed Budget For Budget Book",
+   "as_shown": {
+    "cols": [
+     "Expand All",
+     "2022 Actuals",
+     "2023 Amended Budget",
+     "2023 Adopted Budget",
+     "2024 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "PERSONNEL SERVICES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "$ 1,748,096",
+       "$ 1,877,498",
+       "$ 1,877,498",
+       "$ 2,093,847"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "OTHER SERVICES AND CHARGES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "808,117",
+       "1,054,104",
+       "825,234",
+       "905,980"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "SUPPLIES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "190,808",
+       "169,614",
+       "158,553",
+       "180,358"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "CAPITAL OUTLAY",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "34,165",
+       "64,600",
+       "30,000",
+       "31,000"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 2,781,185",
+       "$ 3,165,817",
+       "$ 2,891,285",
+       "$ 3,211,185"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 3 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nExpenses\nGENERAL FUND\nRECREATION AND CULTURE\nData\nExpand All\t2022 Actuals\t2023 Amended Budget\t2023 Adopted Budget\t2024 Proposed Budget\nPERSONNEL SERVICES\t$ 1,748,096\t$ 1,877,498\t$ 1,877,498\t$ 2,093,847\nOTHER SERVICES AND CHARGES\t808,117\t1,054,104\t825,234\t905,980\nSUPPLIES\t190,808\t169,614\t158,553\t180,358\nCAPITAL OUTLAY\t34,165\t64,600\t30,000\t31,000\nTotal\t$ 2,781,185\t$ 3,165,817\t$ 2,891,285\t$ 3,211,185\n2024 Proposed Budget"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2022 Actuals",
+     "2023 Amended Budget",
+     "2023 Adopted Budget",
+     "2024 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "PERSONNEL SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 1,748,096",
+       "$ 1,877,498",
+       "$ 1,877,498",
+       "$ 2,093,847"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "SALARIES & WAGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,365,820",
+       "1,502,047",
+       "1,502,047",
+       "1,664,863"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "BASE PAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,326,217",
+       "1,468,946",
+       "1,468,946",
+       "1,624,971"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "BASE PAY - FULL TIME",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "906,604",
+       "908,774",
+       "908,774",
+       "1,080,943"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "TEMPORARY PAY - REGULAR",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "419,614",
+       "560,172",
+       "560,172",
+       "544,028"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OVERTIME",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "30,781",
+       "24,778",
+       "24,778",
+       "28,758"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "OVERTIME- FULL TIME",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "26,866",
+       "22,778",
+       "22,778",
+       "26,258"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "TEMPORARY PAY - OVERTIME",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "3,914",
+       "2,000",
+       "2,000",
+       "2,500"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER PAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "8,822",
+       "8,323",
+       "8,323",
+       "11,134"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "FRINGE BENEFITS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "382,276",
+       "375,452",
+       "375,452",
+       "428,984"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "OTHER SERVICES AND CHARGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "808,117",
+       "1,054,104",
+       "825,234",
+       "905,980"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "263,076",
+       "612,615",
+       "399,369",
+       "413,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "PROFESSIONAL AND CONTRACTUAL SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "263,076",
+       "612,615",
+       "399,369",
+       "413,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "REPAIRS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "260,123",
+       "185,700",
+       "185,700",
+       "207,700"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "REPAIRS AND MAINTENANCE SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "257,945",
+       "183,000",
+       "183,000",
+       "205,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "GROUNDS MAINTENANCE",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "257,945",
+       "183,000",
+       "183,000",
+       "205,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "CITY EQUIPMENT MAINTENANCE SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2,178",
+       "2,700",
+       "2,700",
+       "2,700"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "UTILITIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "171,275",
+       "135,310",
+       "135,310",
+       "160,800"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "UTILITIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "171,275",
+       "135,310",
+       "135,310",
+       "160,800"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER OPERATIONAL CHARGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "49,724",
+       "35,148",
+       "35,148",
+       "44,240"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "PROFESSIONAL DEVELOPMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "13,094",
+       "20,700",
+       "20,700",
+       "23,650"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "PROFESSIONAL DEVELOPMENT",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "13,094",
+       "20,700",
+       "20,700",
+       "23,650"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "SOFTWARE AND APPLICATIONS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "28,175",
+       "5,944",
+       "5,944",
+       "5,945"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "SOFTWARE AND APPLICATIONS",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "28,175",
+       "5,944",
+       "5,944",
+       "5,945"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER OPERATIONAL",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "8,454",
+       "8,504",
+       "8,504",
+       "14,645"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER SERVICES AND FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "28,404",
+       "28,400",
+       "28,400",
+       "28,400"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "INTERNAL SERVICES AND FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "28,404",
+       "28,400",
+       "28,400",
+       "28,400"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "COMMUNICATIONS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "26,801",
+       "25,766",
+       "25,766",
+       "28,600"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "COMMUNICATION AND NETWORK SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "26,801",
+       "25,766",
+       "25,766",
+       "28,600"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "RENTALS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3,367",
+       "22,540",
+       "7,540",
+       "15,240"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "RENTAL/LEASE EQUIPMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3,367",
+       "18,440",
+       "3,440",
+       "15,240"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "RENTAL/LEASE EQUIPMENT",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "3,367",
+       "18,440",
+       "3,440",
+       "15,240"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "RENTAL/LEASE PROPERTY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "4,100",
+       "4,100",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "COMMUNITY PROMOTION",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "5,347",
+       "8,625",
+       "8,000",
+       "8,000"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "SUPPLIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "190,808",
+       "169,614",
+       "158,553",
+       "180,358"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OPERATING SUPPLIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "167,535",
+       "168,614",
+       "157,553",
+       "166,358"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OPERATING SUPPLIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "163,834",
+       "164,264",
+       "153,203",
+       "163,558"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "OPERATING SUPPLIES",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "163,834",
+       "164,264",
+       "153,203",
+       "157,558"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "CLOTHING/UNIFORMS",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "6,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "GENERAL SUPPLIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3,701",
+       "4,350",
+       "4,350",
+       "2,800"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "23,273",
+       "1,000",
+       "1,000",
+       "14,000"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "CAPITAL OUTLAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "34,165",
+       "64,600",
+       "30,000",
+       "31,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "CAPITAL OUTLAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "34,165",
+       "64,600",
+       "30,000",
+       "31,000"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 2,781,185",
+       "$ 3,165,817",
+       "$ 2,891,285",
+       "$ 3,211,185"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 3 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nExpenses\nGENERAL FUND\nRECREATION AND CULTURE\nData\nCollapse All\t2022 Actuals\t2023 Amended Budget\t2023 Adopted Budget\t2024 Proposed Budget\nPERSONNEL SERVICES\t$ 1,748,096\t$ 1,877,498\t$ 1,877,498\t$ 2,093,847\nSALARIES & WAGES\t1,365,820\t1,502,047\t1,502,047\t1,664,863\nBASE PAY\t1,326,217\t1,468,946\t1,468,946\t1,624,971\n\nBASE PAY - FULL TIME\n\t906,604\t908,774\t908,774\t1,080,943\n\nTEMPORARY PAY - REGULAR\n\t419,614\t560,172\t560,172\t544,028\nOVERTIME\t30,781\t24,778\t24,778\t28,758\n\nOVERTIME- FULL TIME\n\t26,866\t22,778\t22,778\t26,258\n\nTEMPORARY PAY - OVE"
+   },
+   "clicks": 20,
+   "export_csv": "embed-01-export.csv"
+  },
+  {
+   "k": 2,
+   "src": "https://kalamazoocity.opengov.com/transparency/#/76516/accountType=expenses&embed=graph&breakdown=b16edfdc-9ffc-48b6-839a-bac23b21f5e4&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=desc&proration=true&saved_view=539941&selection=53A509B9B8ED3BFE13FD88CC120038FD&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2024&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "graph",
+   "title": "Kalamazoo / FY24 Proposed Budget For Budget Book",
+   "as_shown": {
+    "cols": [
+     "",
+     "2022 Actuals",
+     "2023 Amended Budget",
+     "2023 Adopted Budget",
+     "2024 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "GENERAL FUND",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "$ 2,781,185",
+       "$ 3,165,817",
+       "$ 2,891,285",
+       "$ 3,211,185"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "GRANT FUND",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "27,593",
+       "1,644,795",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "DONATIONS FUND",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "16,529",
+       "146,982",
+       "0",
+       "0"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 2,825,307",
+       "$ 4,957,594",
+       "$ 2,891,285",
+       "$ 3,211,185"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 3 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nGOVERNMENTAL*\nRECREATION AND CULTURE\nExpenses\nData\n\t2022 Actuals\t2023 Amended Budget\t2023 Adopted Budget\t2024 Proposed Budget\n\nGENERAL FUND\n\t$ 2,781,185\t$ 3,165,817\t$ 2,891,285\t$ 3,211,185\n\nGRANT FUND\n\t27,593\t1,644,795\t0\t0\n\nDONATIONS FUND\n\t16,529\t146,982\t0\t0\nTotal\t$ 2,825,307\t$ 4,957,594\t$ 2,891,285\t$ 3,211,185\n2024 Proposed Budget"
+   },
+   "opened_all": {
+    "cols": [
+     "",
+     "2022 Actuals",
+     "2023 Amended Budget",
+     "2023 Adopted Budget",
+     "2024 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "GENERAL FUND",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "$ 2,781,185",
+       "$ 3,165,817",
+       "$ 2,891,285",
+       "$ 3,211,185"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "GRANT FUND",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "27,593",
+       "1,644,795",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "DONATIONS FUND",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "16,529",
+       "146,982",
+       "0",
+       "0"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 2,825,307",
+       "$ 4,957,594",
+       "$ 2,891,285",
+       "$ 3,211,185"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 3 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nGOVERNMENTAL*\nRECREATION AND CULTURE\nExpenses\nData\n\t2022 Actuals\t2023 Amended Budget\t2023 Adopted Budget\t2024 Proposed Budget\n\nGENERAL FUND\n\t$ 2,781,185\t$ 3,165,817\t$ 2,891,285\t$ 3,211,185\n\nGRANT FUND\n\t27,593\t1,644,795\t0\t0\n\nDONATIONS FUND\n\t16,529\t146,982\t0\t0\nTotal\t$ 2,825,307\t$ 4,957,594\t$ 2,891,285\t$ 3,211,185\n2024 Proposed Budget"
+   },
+   "clicks": 0,
+   "export_csv": "embed-02-export.csv"
+  }
+ ]
+}
