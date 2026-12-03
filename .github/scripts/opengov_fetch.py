@@ -31,6 +31,17 @@ for a in soup.select('a.js-toc-story-link'):
             t = prev.get_text(' ', strip=True)
             if t and len(t) < 80: sec = t; break
     pages.append({'n': len(pages) + 1, 'page_id': pid, 'title': a.get_text(' ', strip=True), 'url': url, 'toc_section_guess': sec})
+if not pages:
+    # Older books (2024 and before): the table of contents is itself a story page whose links are
+    # plain <a href="https://stories.opengov.com/.../published/ID"> under <h3> section headings.
+    me = book.split('?')[0].rstrip('/').rsplit('/', 1)[-1]
+    for a in soup.select('a[href*="stories.opengov.com"]'):
+        url = a['href'].split('?')[0]; pid = url.rstrip('/').rsplit('/', 1)[-1]
+        if pid == me or pid in seen or '/published/' not in url: continue
+        seen.add(pid)
+        h = a.find_previous('h3'); sec = h.get_text(' ', strip=True) if h else ''
+        title = a.get_text(' ', strip=True) or '(untitled link in the table of contents)'
+        pages.append({'n': len(pages) + 1, 'page_id': pid, 'title': title, 'url': url, 'toc_section_guess': sec})
 say('pages', len(pages))
 
 ROWS_JS = r"""() => {
