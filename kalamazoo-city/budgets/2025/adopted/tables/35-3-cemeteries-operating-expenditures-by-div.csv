@@ -1,0 +1,8 @@
+page,page_title,table,table_title,row,level,path,line,shown_when_page_opens,2023 Actuals,2024 Adopted Budget,2024 Amended Budget,2025 Proposed Budget
+35,Public Services - Special Revenue Funds,35.3,Cemeteries - Operating Expenditures by Division,1,0,PUBLIC SERVICES,PUBLIC SERVICES,yes,"$ 554,556","$ 586,504","$ 782,165","$ 535,998"
+35,Public Services - Special Revenue Funds,35.3,Cemeteries - Operating Expenditures by Division,2,1,PUBLIC SERVICES > PUBLIC WORKS,PUBLIC WORKS,yes,"554,556","586,504","782,165","535,998"
+35,Public Services - Special Revenue Funds,35.3,Cemeteries - Operating Expenditures by Division,3,2,PUBLIC SERVICES > PUBLIC WORKS > 567 - CEMETERY,567 - CEMETERY,yes,"554,556","586,504","782,165","535,998"
+35,Public Services - Special Revenue Funds,35.3,Cemeteries - Operating Expenditures by Division,4,3,PUBLIC SERVICES > PUBLIC WORKS > 567 - CEMETERY > CEMETERY,CEMETERY,yes,"224,460","293,392","482,618","392,923"
+35,Public Services - Special Revenue Funds,35.3,Cemeteries - Operating Expenditures by Division,5,4,PUBLIC SERVICES > PUBLIC WORKS > 567 - CEMETERY > CEMETERY > (567-00.000) CEMETERY,(567-00.000) CEMETERY,no,"224,460","293,392","482,618","392,923"
+35,Public Services - Special Revenue Funds,35.3,Cemeteries - Operating Expenditures by Division,6,3,PUBLIC SERVICES > PUBLIC WORKS > 567 - CEMETERY > CEMETERY MAINTENANCE,CEMETERY MAINTENANCE,yes,"330,096","293,112","299,547","143,075"
+35,Public Services - Special Revenue Funds,35.3,Cemeteries - Operating Expenditures by Division,7,,Total,Total,yes (line at the foot of the table),"$ 554,556","$ 586,504","$ 782,165","$ 535,998"

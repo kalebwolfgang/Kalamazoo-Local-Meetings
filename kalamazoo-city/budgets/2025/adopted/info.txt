@@ -1,0 +1,40 @@
+City of Kalamazoo 2025 Adopted Budget (fiscal year January 1 to December 31, 2025)
+
+Kind: Adopted budget, as an OpenGov online budget book (no PDF version was found).
+Original: https://stories.opengov.com/kalamazoocity/584da0de-a465-4a8d-a652-3fc7e6204617/published/JPTFqjTOE
+Linked from: the City's Budgets and Financial Reports page. The agenda for the December 9, 2024 budget work session (item F1, "Proposed FY 2025 Budget Book") links to this same book, so the proposed version was updated in place and is not available separately.
+Transmittal letter: from James K. Ritsema, ICMA-CM, City Manager, dated November 15, 2024 (page 2).
+Saved: December 3, 2026, by the raw-inputs download job.
+
+Where it came up at the City Commission (see those meeting folders):
+- November 12, 2024 Committee of the Whole, F1: proposed 2025 water and wastewater utility rates (presentation and questions, no action).
+- November 18, 2024 Business Meeting, G8: resolution setting the public hearing for December 16, 2024 (Resolution 24-72, adopted 6-0, 1 absent).
+- December 9, 2024 Budget Work Session, F1: review of the proposed FY2025 budget (presentation and questions, no action).
+- December 16, 2024 Business Meeting, F1: public hearing on the proposed FY2025 budget (no action).
+- January 6, 2025 Business Meeting, H4: resolution adopting the 2025 appropriation and millage and an interim appropriation for 2026 (Resolution 25-03, adopted 7-0), with the component unit budgets, golf fees and department fee resolutions as H4a to H4i.
+
+What is here:
+- pages/: all 58 pages of the book in table of contents order (this book has no cover page), with every table typed out in full where it sits on the page and every picture typed in or described. index.csv lists the pages with their section and link.
+- tables/: every OpenGov table on its own, one CSV per table (83 tables, including 4 data lists).
+- pictures.csv: the 114 pictures. As in 2026, many tables are pictures (fund structure, fund balance, tax levy, debt schedule, FFE and ARPA project lists, the five-year plans and assumptions, performance measures, prior year project measures, the capital program tables and project descriptions), so they are typed in here in full.
+- checks.txt: the check of every OpenGov table against OpenGov's own export.
+
+How the tables and pictures were read:
+- 79 OpenGov breakdown tables and charts were opened to the lowest level OpenGov offers (see the 2027 Proposed Budget info.txt for how). The 4 data lists (full-time and part-time headcount by department, and the 478-line Position Details 2023-2025, shown on page 11 both as a chart and as a table) were read row by row; the row counts match the count OpenGov shows.
+- Table pictures: the text was read by software and then checked against each picture by eye on December 3, 2026. Every capital program picture (pages 43 to 47) was also matched line by line to the 2025 CIP list PDF (see ../cip/checks.txt). Numeric tables were checked for arithmetic (rows to totals, revenue less expenditure, beginning plus change to ending balance).
+- Photos are described briefly; people are not named unless the page names them.
+
+Checks (December 3, 2026):
+- All 79 breakdown tables match OpenGov's own export number for number.
+- The typed table pictures add up, apart from $1 rounding differences listed in each picture's note, and the points under "Possible record issues" below.
+- During reading, the software misread several numbers (for example 46,052,840 for 46,062,840, 44,049,217 for 41,049,217, 108,480,000 for 103,480,000); each was caught by the checks and fixed from the picture.
+
+Possible record issues (only possible; they may have a plain explanation). For each: who made it: the book does not name who made each page or picture; the Process & Policies page (page 4) says department directors submit their budget requests, Management Services does a technical review, and the City Manager prepares and submits the recommended budget (the transmittal letter is signed by City Manager James K. Ritsema). Who approved it: the City Commission adopted the 2025 budget on January 6, 2025 (H4, Resolution 25-03, 7-0).
+- Possible record issue: Water Capital Program (page 47), picture 4 is not part of the 2025 Water table. It has no title or headings, and every line matches the end of the Water table in the 2024 CIP list (2024 to 2028): for example its total water capital improvement projects are 409,662,114, the 2024 list's total, while the 2025 table in pictures 1 to 3 on the same page totals 492,689,785. A reader sees two different Lead Services and Water General Capital tables on the page. This is only possible as a mistake: the page does not say why the picture is there.
+- Possible record issue: Prior Year Project Performance Measures (page 38): the Community Planning and Economic Development picture under the Foundation for Excellence heading is the same picture file as the one under the American Rescue Plan Act (ARPA) heading, and its project names come from the ARPA project list. This is only possible: the page does not say whether the same projects belong under both headings.
+- Possible record issue: Projected Fund Balance (page 10): the TOTAL SPECIAL REVENUE row does not add up from the rows above it (resources 28,361,005 printed, the rows add to 34,858,464; expenditures 28,168,940 printed, 35,141,581 added; December 31 balance 23,966,405 printed, 23,167,731 added), and within the row 23,253,575 plus 111,427 is not 23,966,405. The TOTAL GOVERNMENTAL and TOTAL ALL FUNDS rows carry the same numbers. Also, the Other Special Revenue Funds row has no resources or expenditures but shows 197,272 in Over/(Under).
+- Possible record issue: General Fund Capital Program (page 43), project description table: PARKS IMPROVEMENT PROGRAM is 3,005,000, but 1,500,000 in the capital program table on the same page and in the CIP list; the Public Services lines add to 13,150,000, but the printed TOTAL PUBLIC SERVICES is 8,750,000; and the printed TOTAL GENERAL CAPITAL IMPROVEMENT (19,139,126) is $40,000 less than the printed section totals add to.
+- Possible record issue: Budget Overview (page 7), capital improvement by fund chart: General CIP is $8,841,110, which matches the CIP list PDF's lower General Capital total (see ../cip/info.txt), while the book's own capital program picture (page 43) and the Capital Improvement Plan Fund five year plan (page 42) give 8,881,110 for 2025.
+- Possible record issue: Major Streets and Local Streets five year plans (pages 40 and 41): Major Streets shows a Transfer to Local Streets of 1,388,569 every year, while Local Streets shows a Transfer From Major Streets of 1,400,000 for 2026 to 2029. The Local Streets operating balances (1,723,939 on January 1, 1,670,508 at year end) are $69 more than the Projected Fund Balance table on page 10 shows (1,723,870 and 1,670,439).
+
+Smaller points noted in the picture descriptions (not counted as record issues): the expenditure assumptions table (page 39) has "2028" printed as the heading of two columns; the taxable value table's footnote marks (a), (b), (c) are not explained; the 2025 General Fund total ending fund balance in the five year plan (15,026,837) is the number page 10 gives as the January 1 balance.

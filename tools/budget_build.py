@@ -13,6 +13,8 @@ Writes:
   index.csv            one row per page: section, title, file, link, tables, pictures
   checks.txt           how each table compares with OpenGov's own spreadsheet export
 """
+import os
+READ_DATE = os.environ.get("READ_DATE", "December 2, 2026")  # date the OpenGov data lists were read
 import csv, json, re, sys, pathlib, urllib.parse
 from bs4 import BeautifulSoup, NavigableString
 
@@ -198,7 +200,8 @@ for p in pages:
             for i, r in enumerate(rows, 1):
                 w.writerow([p['n'], clean(p['title']), tno, title, i] + [clean(v) for v in r])
         dt = (e.get('data_view') or {}).get('title', '')
-        body.append(f"[OpenGov data list \"{clean(dt)}\", {len(rows)} rows, all shown below (every row read from the list on December 2, 2026). Full table: tables/{tfile}]\n")
+        shown = ' Shown on the page as a chart; the numbers behind it are below.' if e.get('shown_as') == 'data chart' else ''
+        body.append(f"[OpenGov data list \"{clean(dt)}\".{shown} {len(rows)} rows, all shown below (every row read from the list on {READ_DATE}). Full table: tables/{tfile}]\n")
         body.append('| ' + ' | '.join(md_cell(c) for c in cols) + ' |')
         body.append('|' + '---|' * len(cols))
         for r in rows:
@@ -236,7 +239,7 @@ for p in pages:
             elif nm == 'iframe':
                 k_iframe += 1
                 e = embeds.get(k_iframe, {'src': el.get('src', '')})
-                if e.get('shown_as') == 'data table':
+                if e.get('shown_as') in ('data table', 'data chart'):
                     emit_data(e)
                 elif 'opengov.com/transparency' in (e.get('src') or ''):
                     emit_embed(e)

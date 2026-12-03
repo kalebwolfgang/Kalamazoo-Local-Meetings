@@ -1,0 +1,14 @@
+page,page_title,table,table_title,row,level,path,line,shown_when_page_opens,2023 Actuals,2024 Adopted Budget,2024 Amended Budget,2025 Proposed Budget
+24,Internal Auditor,24.1,Department Expenditures - General Fund,1,0,PERSONNEL SERVICES,PERSONNEL SERVICES,yes,"$ 104,675","$ 108,808","$ 108,808","$ 113,096"
+24,Internal Auditor,24.1,Department Expenditures - General Fund,2,1,PERSONNEL SERVICES > SALARIES & WAGES,SALARIES & WAGES,no,"81,557","85,472","85,472","89,308"
+24,Internal Auditor,24.1,Department Expenditures - General Fund,3,2,PERSONNEL SERVICES > SALARIES & WAGES > BASE PAY,BASE PAY,no,"81,557","85,472","85,472","89,308"
+24,Internal Auditor,24.1,Department Expenditures - General Fund,4,1,PERSONNEL SERVICES > FRINGE BENEFITS,FRINGE BENEFITS,no,"23,117","23,336","23,336","23,788"
+24,Internal Auditor,24.1,Department Expenditures - General Fund,5,0,OTHER SERVICES AND CHARGES,OTHER SERVICES AND CHARGES,yes,"1,029","1,490","1,490","1,523"
+24,Internal Auditor,24.1,Department Expenditures - General Fund,6,1,OTHER SERVICES AND CHARGES > OTHER OPERATIONAL CHARGES,OTHER OPERATIONAL CHARGES,no,530,800,800,833
+24,Internal Auditor,24.1,Department Expenditures - General Fund,7,2,OTHER SERVICES AND CHARGES > OTHER OPERATIONAL CHARGES > PROFESSIONAL DEVELOPMENT,PROFESSIONAL DEVELOPMENT,no,235,450,450,483
+24,Internal Auditor,24.1,Department Expenditures - General Fund,8,3,OTHER SERVICES AND CHARGES > OTHER OPERATIONAL CHARGES > PROFESSIONAL DEVELOPMENT > (811.000) PROFESSIONAL DEVELOPMENT,(811.000) PROFESSIONAL DEVELOPMENT,no,235,450,450,483
+24,Internal Auditor,24.1,Department Expenditures - General Fund,9,2,OTHER SERVICES AND CHARGES > OTHER OPERATIONAL CHARGES > OTHER OPERATIONAL,OTHER OPERATIONAL,no,295,350,350,350
+24,Internal Auditor,24.1,Department Expenditures - General Fund,10,1,OTHER SERVICES AND CHARGES > COMMUNICATIONS,COMMUNICATIONS,no,499,690,690,690
+24,Internal Auditor,24.1,Department Expenditures - General Fund,11,0,SUPPLIES,SUPPLIES,yes,97,200,200,200
+24,Internal Auditor,24.1,Department Expenditures - General Fund,12,1,SUPPLIES > OPERATING SUPPLIES,OPERATING SUPPLIES,no,97,200,200,200
+24,Internal Auditor,24.1,Department Expenditures - General Fund,13,,Total,Total,yes (line at the foot of the table),"$ 105,800","$ 110,498","$ 110,498","$ 114,819"

@@ -1,0 +1,46 @@
+page,page_title,table,table_title,row,level,path,line,shown_when_page_opens,2023 Actuals,2024 Adopted Budget,2024 Amended Budget,2025 Proposed Budget
+15,Special Revenue Funds,15.12,Cemeteries - Total Revenues and Expenditures,1,0,Revenues,Revenues,yes,"$ 605,601","$ 567,270","$ 1,295,948","$ 533,511"
+15,Special Revenue Funds,15.12,Cemeteries - Total Revenues and Expenditures,2,1,Revenues > OTHER FINANCING SOURCES,OTHER FINANCING SOURCES,yes,"326,542","313,334","821,557","295,244"
+15,Special Revenue Funds,15.12,Cemeteries - Total Revenues and Expenditures,3,2,Revenues > OTHER FINANCING SOURCES > INTERFUND TRANSFERS IN,INTERFUND TRANSFERS IN,yes,"326,542","313,334","821,557","295,244"
+15,Special Revenue Funds,15.12,Cemeteries - Total Revenues and Expenditures,4,1,Revenues > CHARGES FOR SERVICES,CHARGES FOR SERVICES,yes,"210,316","253,936","253,936","238,267"
+15,Special Revenue Funds,15.12,Cemeteries - Total Revenues and Expenditures,5,2,Revenues > CHARGES FOR SERVICES > SERVICES AND FEES,SERVICES AND FEES,no,"113,448","129,455","129,455","118,254"
+15,Special Revenue Funds,15.12,Cemeteries - Total Revenues and Expenditures,6,3,Revenues > CHARGES FOR SERVICES > SERVICES AND FEES > CEMETERY SERVICES,CEMETERY SERVICES,no,"113,448","129,455","129,455","118,254"
+15,Special Revenue Funds,15.12,Cemeteries - Total Revenues and Expenditures,7,2,Revenues > CHARGES FOR SERVICES > SALES,SALES,no,"96,868","124,481","124,481","120,013"
+15,Special Revenue Funds,15.12,Cemeteries - Total Revenues and Expenditures,8,1,Revenues > OTHER REVENUE,OTHER REVENUE,yes,0,0,"220,456",0
+15,Special Revenue Funds,15.12,Cemeteries - Total Revenues and Expenditures,9,2,Revenues > OTHER REVENUE > USE OF RESERVES (BUDGET ONLY),USE OF RESERVES (BUDGET ONLY),no,0,0,"159,000",0
+15,Special Revenue Funds,15.12,Cemeteries - Total Revenues and Expenditures,10,3,Revenues > OTHER REVENUE > USE OF RESERVES (BUDGET ONLY) > USE OF RESERVES (BUDGET ONLY),USE OF RESERVES (BUDGET ONLY),no,0,0,"159,000",0
+15,Special Revenue Funds,15.12,Cemeteries - Total Revenues and Expenditures,11,2,Revenues > OTHER REVENUE > CONTRIBUTIONS AND DONATIONS,CONTRIBUTIONS AND DONATIONS,no,0,0,"61,456",0
+15,Special Revenue Funds,15.12,Cemeteries - Total Revenues and Expenditures,12,1,Revenues > CONTRIBUTION FROM LOCAL UNITS,CONTRIBUTION FROM LOCAL UNITS,yes,"57,145",0,0,0
+15,Special Revenue Funds,15.12,Cemeteries - Total Revenues and Expenditures,13,2,Revenues > CONTRIBUTION FROM LOCAL UNITS > CONTRIBUTION FROM LOCAL UNITS,CONTRIBUTION FROM LOCAL UNITS,no,"57,145",0,0,0
+15,Special Revenue Funds,15.12,Cemeteries - Total Revenues and Expenditures,14,1,Revenues > INTEREST AND RENTALS,INTEREST AND RENTALS,yes,"11,598",0,0,0
+15,Special Revenue Funds,15.12,Cemeteries - Total Revenues and Expenditures,15,0,Expenses,Expenses,yes,"611,302","586,504","1,201,843","535,998"
+15,Special Revenue Funds,15.12,Cemeteries - Total Revenues and Expenditures,16,1,Expenses > OTHER SERVICES AND CHARGES,OTHER SERVICES AND CHARGES,yes,"457,755","232,687","428,348","257,559"
+15,Special Revenue Funds,15.12,Cemeteries - Total Revenues and Expenditures,17,2,Expenses > OTHER SERVICES AND CHARGES > SERVICES,SERVICES,yes,"107,139","150,000","345,661","148,000"
+15,Special Revenue Funds,15.12,Cemeteries - Total Revenues and Expenditures,18,3,Expenses > OTHER SERVICES AND CHARGES > SERVICES > PROFESSIONAL AND CONTRACTUAL SERVICES,PROFESSIONAL AND CONTRACTUAL SERVICES,no,"107,139","150,000","345,661","148,000"
+15,Special Revenue Funds,15.12,Cemeteries - Total Revenues and Expenditures,19,2,Expenses > OTHER SERVICES AND CHARGES > OTHER SERVICES AND FEES,OTHER SERVICES AND FEES,yes,"57,132","74,054","74,054","97,284"
+15,Special Revenue Funds,15.12,Cemeteries - Total Revenues and Expenditures,20,3,Expenses > OTHER SERVICES AND CHARGES > OTHER SERVICES AND FEES > INTERNAL SERVICES AND FEES,INTERNAL SERVICES AND FEES,no,"57,132","74,054","74,054","97,284"
+15,Special Revenue Funds,15.12,Cemeteries - Total Revenues and Expenditures,21,2,Expenses > OTHER SERVICES AND CHARGES > REPAIRS,REPAIRS,yes,"285,890",0,0,0
+15,Special Revenue Funds,15.12,Cemeteries - Total Revenues and Expenditures,22,3,Expenses > OTHER SERVICES AND CHARGES > REPAIRS > REPAIRS AND MAINTENANCE SERVICES,REPAIRS AND MAINTENANCE SERVICES,no,"285,890",0,0,0
+15,Special Revenue Funds,15.12,Cemeteries - Total Revenues and Expenditures,23,2,Expenses > OTHER SERVICES AND CHARGES > UTILITIES,UTILITIES,yes,"6,464","7,108","7,108","6,650"
+15,Special Revenue Funds,15.12,Cemeteries - Total Revenues and Expenditures,24,3,Expenses > OTHER SERVICES AND CHARGES > UTILITIES > UTILITIES,UTILITIES,no,"6,464","7,108","7,108","6,650"
+15,Special Revenue Funds,15.12,Cemeteries - Total Revenues and Expenditures,25,2,Expenses > OTHER SERVICES AND CHARGES > OTHER OPERATIONAL CHARGES,OTHER OPERATIONAL CHARGES,yes,670,"1,000","1,000","5,100"
+15,Special Revenue Funds,15.12,Cemeteries - Total Revenues and Expenditures,26,3,Expenses > OTHER SERVICES AND CHARGES > OTHER OPERATIONAL CHARGES > PROFESSIONAL DEVELOPMENT,PROFESSIONAL DEVELOPMENT,no,670,"1,000","1,000","2,000"
+15,Special Revenue Funds,15.12,Cemeteries - Total Revenues and Expenditures,27,4,Expenses > OTHER SERVICES AND CHARGES > OTHER OPERATIONAL CHARGES > PROFESSIONAL DEVELOPMENT > (811.000) PROFESSIONAL DEVELOPMENT,(811.000) PROFESSIONAL DEVELOPMENT,no,670,"1,000","1,000","2,000"
+15,Special Revenue Funds,15.12,Cemeteries - Total Revenues and Expenditures,28,3,Expenses > OTHER SERVICES AND CHARGES > OTHER OPERATIONAL CHARGES > SOFTWARE AND APPLICATIONS,SOFTWARE AND APPLICATIONS,no,0,0,0,"3,000"
+15,Special Revenue Funds,15.12,Cemeteries - Total Revenues and Expenditures,29,4,Expenses > OTHER SERVICES AND CHARGES > OTHER OPERATIONAL CHARGES > SOFTWARE AND APPLICATIONS > (815.000) SOFTWARE AND APPLICATIONS,(815.000) SOFTWARE AND APPLICATIONS,no,0,0,0,"3,000"
+15,Special Revenue Funds,15.12,Cemeteries - Total Revenues and Expenditures,30,3,Expenses > OTHER SERVICES AND CHARGES > OTHER OPERATIONAL CHARGES > OTHER OPERATIONAL,OTHER OPERATIONAL,no,0,0,0,100
+15,Special Revenue Funds,15.12,Cemeteries - Total Revenues and Expenditures,31,2,Expenses > OTHER SERVICES AND CHARGES > COMMUNICATIONS,COMMUNICATIONS,yes,459,525,525,525
+15,Special Revenue Funds,15.12,Cemeteries - Total Revenues and Expenditures,32,1,Expenses > PERSONNEL SERVICES,PERSONNEL SERVICES,yes,"82,038","227,767","227,767","209,939"
+15,Special Revenue Funds,15.12,Cemeteries - Total Revenues and Expenditures,33,2,Expenses > PERSONNEL SERVICES > SALARIES & WAGES,SALARIES & WAGES,no,"60,998","173,648","173,648","169,406"
+15,Special Revenue Funds,15.12,Cemeteries - Total Revenues and Expenditures,34,3,Expenses > PERSONNEL SERVICES > SALARIES & WAGES > BASE PAY,BASE PAY,no,"56,602","171,181","171,181","163,531"
+15,Special Revenue Funds,15.12,Cemeteries - Total Revenues and Expenditures,35,4,Expenses > PERSONNEL SERVICES > SALARIES & WAGES > BASE PAY > (702.001) BASE PAY - FULL TIME,(702.001) BASE PAY - FULL TIME,no,"48,661","108,781","108,781","98,531"
+15,Special Revenue Funds,15.12,Cemeteries - Total Revenues and Expenditures,36,4,Expenses > PERSONNEL SERVICES > SALARIES & WAGES > BASE PAY > (702.014) TEMPORARY PAY - REGULAR,(702.014) TEMPORARY PAY - REGULAR,no,"7,942","62,400","62,400","65,000"
+15,Special Revenue Funds,15.12,Cemeteries - Total Revenues and Expenditures,37,3,Expenses > PERSONNEL SERVICES > SALARIES & WAGES > OVERTIME,OVERTIME,no,"3,979","2,000","2,000","5,000"
+15,Special Revenue Funds,15.12,Cemeteries - Total Revenues and Expenditures,38,4,Expenses > PERSONNEL SERVICES > SALARIES & WAGES > OVERTIME > (703.001) OVERTIME- FULL TIME,(703.001) OVERTIME- FULL TIME,no,"3,953","2,000","2,000","5,000"
+15,Special Revenue Funds,15.12,Cemeteries - Total Revenues and Expenditures,39,4,Expenses > PERSONNEL SERVICES > SALARIES & WAGES > OVERTIME > (703.014) TEMPORARY PAY - OVERTIME,(703.014) TEMPORARY PAY - OVERTIME,no,26,0,0,0
+15,Special Revenue Funds,15.12,Cemeteries - Total Revenues and Expenditures,40,3,Expenses > PERSONNEL SERVICES > SALARIES & WAGES > OTHER PAY,OTHER PAY,no,417,467,467,875
+15,Special Revenue Funds,15.12,Cemeteries - Total Revenues and Expenditures,41,2,Expenses > PERSONNEL SERVICES > FRINGE BENEFITS,FRINGE BENEFITS,no,"21,041","54,119","54,119","40,533"
+15,Special Revenue Funds,15.12,Cemeteries - Total Revenues and Expenditures,42,1,Expenses > CAPITAL OUTLAY,CAPITAL OUTLAY,yes,"56,745","98,500","518,178","40,000"
+15,Special Revenue Funds,15.12,Cemeteries - Total Revenues and Expenditures,43,2,Expenses > CAPITAL OUTLAY > CAPITAL OUTLAY,CAPITAL OUTLAY,no,"56,745","98,500","518,178","40,000"
+15,Special Revenue Funds,15.12,Cemeteries - Total Revenues and Expenditures,44,1,Expenses > SUPPLIES,SUPPLIES,yes,"14,763","27,550","27,550","28,500"
+15,Special Revenue Funds,15.12,Cemeteries - Total Revenues and Expenditures,45,,Revenues Less Expenses,Revenues Less Expenses,yes (line at the foot of the table),"$ -5,700","$ -19,234","$ 94,105","$ -2,487"

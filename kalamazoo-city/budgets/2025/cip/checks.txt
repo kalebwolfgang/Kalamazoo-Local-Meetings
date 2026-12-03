@@ -1,0 +1,14 @@
+Checks of the 2025 CIP list PDF against the 2025 Adopted Budget book (December 3, 2026)
+
+The capital program tables in the 2025 Adopted Budget book are pictures (pages 43 to 47). Each picture was read by software and every line was matched to this PDF by project code, name and every amount, with each amount kept in its own column (the PDF leaves some cells blank; the pictures leave the same cells blank). Lines that did not match were checked against the picture by eye.
+
+Result: this PDF has 399 project lines and 12 capital outlay lines (590-xxx and 591-xxx). All of them appear in the book's pictures with the same code, start year, funding source and amounts. Some long project names are cut shorter in this PDF than in the pictures (for example "Portage/Vine/Alcott Bridge Preventative Maintena" here, "...Maintenance" in the book).
+
+Section totals and totals by funding source match the book, except:
+- General Capital Improvement Fund (PDF page 1 and 2): TOTAL PARKS AND RECREATION for 2025 is 1,071,126 here (total project budget 11,465,298), but the parks lines above it add to 1,111,126 (and 11,505,298), which is what the book shows. The same $40,000 difference carries into TOTAL GENERAL CAPITAL IMPROVEMENT PROJECTS (7,921,126 and 40,739,669 here; 7,961,126 and 40,779,669 in the book), the BOND funding line (7,921,126 and 30,486,662 here; 7,961,126 and 30,526,662 in the book) and TOTAL BY FUNDING SOURCE. $40,000 is the amount of the FRAYS PARK IMPROVEMENT line (2025), which is in both documents.
+- The PDF has two General Capital funding lines that are not in the book's picture, FOUNDATION FOR EXCELLENCE (FFE) and CAPITAL LEASE, both all dashes.
+- Three cells print as "########" in this PDF (the number is too wide for the cell): the total project budget of KWRP SUSTAINABLE RESIDUAL BIOSOLIDS (Wastewater; the book shows 136,216,667) and of the Water REVENUE BONDS AND RESERVES and DWSRF BONDS funding lines (the book shows 287,875,219 and 191,151,500).
+
+Arithmetic (rows across and lines down to totals) was checked on the book's typed lines; see each picture's note in ../adopted/pictures.csv. The Water fund has several $1 rounding differences, the same in both documents.
+
+The fourth picture on the book's Water Capital Program page is not from this list: its lines match the 2024 CIP list (see ../adopted/info.txt).

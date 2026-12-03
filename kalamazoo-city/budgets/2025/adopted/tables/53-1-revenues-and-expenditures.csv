@@ -1,0 +1,37 @@
+page,page_title,table,table_title,row,level,path,line,shown_when_page_opens,2023 Actuals,2024 Adopted Budget,2024 Amended Budget,2025 Proposed Budget
+53,Economic Development Corporation (EDC),53.1,Revenues and Expenditures,1,0,Revenues,Revenues,yes,"$ 689,044","$ 811,744","$ 956,663","$ 328,817"
+53,Economic Development Corporation (EDC),53.1,Revenues and Expenditures,2,1,Revenues > CONTRIBUTION FROM LOCAL UNITS,CONTRIBUTION FROM LOCAL UNITS,yes,"202,168","780,744","780,744","322,817"
+53,Economic Development Corporation (EDC),53.1,Revenues and Expenditures,3,2,Revenues > CONTRIBUTION FROM LOCAL UNITS > CONTRIBUTION FROM LOCAL UNITS,CONTRIBUTION FROM LOCAL UNITS,no,"202,168","780,744","780,744","322,817"
+53,Economic Development Corporation (EDC),53.1,Revenues and Expenditures,4,1,Revenues > STATE GRANTS,STATE GRANTS,yes,"484,697",0,"144,919",0
+53,Economic Development Corporation (EDC),53.1,Revenues and Expenditures,5,2,Revenues > STATE GRANTS > STATE GRANTS AND REVENUES,STATE GRANTS AND REVENUES,no,"484,697",0,"144,919",0
+53,Economic Development Corporation (EDC),53.1,Revenues and Expenditures,6,1,Revenues > OTHER REVENUE,OTHER REVENUE,yes,0,"25,000","25,000",0
+53,Economic Development Corporation (EDC),53.1,Revenues and Expenditures,7,2,Revenues > OTHER REVENUE > OTHER,OTHER,no,0,"25,000","25,000",0
+53,Economic Development Corporation (EDC),53.1,Revenues and Expenditures,8,1,Revenues > CHARGES FOR SERVICES,CHARGES FOR SERVICES,yes,"1,000","5,000","5,000","5,000"
+53,Economic Development Corporation (EDC),53.1,Revenues and Expenditures,9,2,Revenues > CHARGES FOR SERVICES > SERVICES AND FEES,SERVICES AND FEES,no,"1,000","5,000","5,000","5,000"
+53,Economic Development Corporation (EDC),53.1,Revenues and Expenditures,10,1,Revenues > INTEREST AND RENTALS,INTEREST AND RENTALS,yes,"1,179","1,000","1,000","1,000"
+53,Economic Development Corporation (EDC),53.1,Revenues and Expenditures,11,0,Expenses,Expenses,yes,"609,508","1,111,620","1,266,584","472,718"
+53,Economic Development Corporation (EDC),53.1,Revenues and Expenditures,12,1,Expenses > OTHER SERVICES AND CHARGES,OTHER SERVICES AND CHARGES,yes,"565,524","1,056,779","1,210,604","418,742"
+53,Economic Development Corporation (EDC),53.1,Revenues and Expenditures,13,2,Expenses > OTHER SERVICES AND CHARGES > SERVICES,SERVICES,no,"35,704","529,119","626,082","395,000"
+53,Economic Development Corporation (EDC),53.1,Revenues and Expenditures,14,3,Expenses > OTHER SERVICES AND CHARGES > SERVICES > PROFESSIONAL AND CONTRACTUAL SERVICES,PROFESSIONAL AND CONTRACTUAL SERVICES,no,0,"499,119","596,082","355,000"
+53,Economic Development Corporation (EDC),53.1,Revenues and Expenditures,15,4,Expenses > OTHER SERVICES AND CHARGES > SERVICES > PROFESSIONAL AND CONTRACTUAL SERVICES > (801.000) PROFESSIONAL AND CONTRACTUAL SERVICES,(801.000) PROFESSIONAL AND CONTRACTUAL SERVICES,no,0,"499,119","596,082","355,000"
+53,Economic Development Corporation (EDC),53.1,Revenues and Expenditures,16,3,Expenses > OTHER SERVICES AND CHARGES > SERVICES > LEGAL SERVICES AND FEES,LEGAL SERVICES AND FEES,no,"35,704","30,000","30,000","40,000"
+53,Economic Development Corporation (EDC),53.1,Revenues and Expenditures,17,2,Expenses > OTHER SERVICES AND CHARGES > MISCELLANEOUS,MISCELLANEOUS,no,"482,191","500,000","556,862",0
+53,Economic Development Corporation (EDC),53.1,Revenues and Expenditures,18,3,Expenses > OTHER SERVICES AND CHARGES > MISCELLANEOUS > LOANS,LOANS,no,0,"500,000","500,000",0
+53,Economic Development Corporation (EDC),53.1,Revenues and Expenditures,19,4,Expenses > OTHER SERVICES AND CHARGES > MISCELLANEOUS > LOANS > (957.001) LOAN DISTRIBUTION,(957.001) LOAN DISTRIBUTION,no,"250,000","500,000","500,000",0
+53,Economic Development Corporation (EDC),53.1,Revenues and Expenditures,20,4,Expenses > OTHER SERVICES AND CHARGES > MISCELLANEOUS > LOANS > (957.901) LOAN EXPENSE - CONTRA,(957.901) LOAN EXPENSE - CONTRA,no,"-250,000",0,0,0
+53,Economic Development Corporation (EDC),53.1,Revenues and Expenditures,21,3,Expenses > OTHER SERVICES AND CHARGES > MISCELLANEOUS > GRANTS,GRANTS,no,"482,191",0,"56,862",0
+53,Economic Development Corporation (EDC),53.1,Revenues and Expenditures,22,2,Expenses > OTHER SERVICES AND CHARGES > OTHER OPERATIONAL CHARGES,OTHER OPERATIONAL CHARGES,no,"1,934","16,954","16,954","12,500"
+53,Economic Development Corporation (EDC),53.1,Revenues and Expenditures,23,3,Expenses > OTHER SERVICES AND CHARGES > OTHER OPERATIONAL CHARGES > PROFESSIONAL DEVELOPMENT,PROFESSIONAL DEVELOPMENT,no,"1,782","9,000","9,000","4,500"
+53,Economic Development Corporation (EDC),53.1,Revenues and Expenditures,24,4,Expenses > OTHER SERVICES AND CHARGES > OTHER OPERATIONAL CHARGES > PROFESSIONAL DEVELOPMENT > (811.000) PROFESSIONAL DEVELOPMENT,(811.000) PROFESSIONAL DEVELOPMENT,no,"1,782","9,000","9,000","4,500"
+53,Economic Development Corporation (EDC),53.1,Revenues and Expenditures,25,3,Expenses > OTHER SERVICES AND CHARGES > OTHER OPERATIONAL CHARGES > OTHER OPERATIONAL,OTHER OPERATIONAL,no,152,"7,954","7,954","8,000"
+53,Economic Development Corporation (EDC),53.1,Revenues and Expenditures,26,2,Expenses > OTHER SERVICES AND CHARGES > CONTRIBUTIONS TO OTHER GOVERNMENTS,CONTRIBUTIONS TO OTHER GOVERNMENTS,no,"41,945",0,0,0
+53,Economic Development Corporation (EDC),53.1,Revenues and Expenditures,27,3,Expenses > OTHER SERVICES AND CHARGES > CONTRIBUTIONS TO OTHER GOVERNMENTS > CONTRIBUTIONS TO PRIMARY GOVERNMENT,CONTRIBUTIONS TO PRIMARY GOVERNMENT,no,"41,945",0,0,0
+53,Economic Development Corporation (EDC),53.1,Revenues and Expenditures,28,2,Expenses > OTHER SERVICES AND CHARGES > OTHER SERVICES AND FEES,OTHER SERVICES AND FEES,no,"2,832","4,206","4,206","7,242"
+53,Economic Development Corporation (EDC),53.1,Revenues and Expenditures,29,3,Expenses > OTHER SERVICES AND CHARGES > OTHER SERVICES AND FEES > INTERNAL SERVICES AND FEES,INTERNAL SERVICES AND FEES,no,"2,832","4,206","4,206","7,242"
+53,Economic Development Corporation (EDC),53.1,Revenues and Expenditures,30,2,Expenses > OTHER SERVICES AND CHARGES > COMMUNITY PROMOTION,COMMUNITY PROMOTION,no,918,"6,500","6,500","4,000"
+53,Economic Development Corporation (EDC),53.1,Revenues and Expenditures,31,1,Expenses > PERSONNEL SERVICES,PERSONNEL SERVICES,yes,"43,809","53,591","54,730","53,376"
+53,Economic Development Corporation (EDC),53.1,Revenues and Expenditures,32,2,Expenses > PERSONNEL SERVICES > SALARIES & WAGES,SALARIES & WAGES,no,"33,277","40,695","41,587","40,656"
+53,Economic Development Corporation (EDC),53.1,Revenues and Expenditures,33,3,Expenses > PERSONNEL SERVICES > SALARIES & WAGES > BASE PAY,BASE PAY,no,"33,277","40,695","41,587","40,656"
+53,Economic Development Corporation (EDC),53.1,Revenues and Expenditures,34,2,Expenses > PERSONNEL SERVICES > FRINGE BENEFITS,FRINGE BENEFITS,no,"10,532","12,896","13,143","12,720"
+53,Economic Development Corporation (EDC),53.1,Revenues and Expenditures,35,1,Expenses > SUPPLIES,SUPPLIES,yes,176,"1,250","1,250",600
+53,Economic Development Corporation (EDC),53.1,Revenues and Expenditures,36,,Revenues Less Expenses,Revenues Less Expenses,yes (line at the foot of the table),"$ 79,536","$ -299,876","$ -309,921","$ -143,901"

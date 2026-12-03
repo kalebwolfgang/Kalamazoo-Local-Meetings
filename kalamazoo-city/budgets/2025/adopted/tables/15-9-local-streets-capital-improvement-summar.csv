@@ -1,0 +1,22 @@
+page,page_title,table,table_title,row,level,path,line,shown_when_page_opens,2023 Actuals,2024 Adopted Budget,2024 Amended Budget,2025 Proposed Budget
+15,Special Revenue Funds,15.9,Local Streets - Capital Improvement Summary,1,0,Revenues,Revenues,yes,"$ 2,491,948","$ 2,082,190","$ 4,495,696","$ 829,600"
+15,Special Revenue Funds,15.9,Local Streets - Capital Improvement Summary,2,1,Revenues > OTHER FINANCING SOURCES,OTHER FINANCING SOURCES,yes,"2,491,948","1,242,190","432,190","829,600"
+15,Special Revenue Funds,15.9,Local Streets - Capital Improvement Summary,3,2,Revenues > OTHER FINANCING SOURCES > DEBT FINANCING,DEBT FINANCING,yes,"2,491,948","432,191","432,191","829,600"
+15,Special Revenue Funds,15.9,Local Streets - Capital Improvement Summary,4,3,Revenues > OTHER FINANCING SOURCES > DEBT FINANCING > PROCEEDS FROM SALE OF BONDS/NOTES,PROCEEDS FROM SALE OF BONDS/NOTES,no,"2,285,000","432,191","432,191","829,600"
+15,Special Revenue Funds,15.9,Local Streets - Capital Improvement Summary,5,4,Revenues > OTHER FINANCING SOURCES > DEBT FINANCING > PROCEEDS FROM SALE OF BONDS/NOTES > (696.001) BOND PROCEEDS,(696.001) BOND PROCEEDS,no,"2,285,000","432,191","432,191","829,600"
+15,Special Revenue Funds,15.9,Local Streets - Capital Improvement Summary,6,3,Revenues > OTHER FINANCING SOURCES > DEBT FINANCING > PREMIUM ON BONDS OR NOTES,PREMIUM ON BONDS OR NOTES,no,"206,948",0,0,0
+15,Special Revenue Funds,15.9,Local Streets - Capital Improvement Summary,7,2,Revenues > OTHER FINANCING SOURCES > INTERFUND TRANSFERS IN,INTERFUND TRANSFERS IN,yes,0,"809,999",-1,0
+15,Special Revenue Funds,15.9,Local Streets - Capital Improvement Summary,8,1,Revenues > OTHER REVENUE,OTHER REVENUE,yes,0,0,"3,223,506",0
+15,Special Revenue Funds,15.9,Local Streets - Capital Improvement Summary,9,2,Revenues > OTHER REVENUE > USE OF RESERVES (BUDGET ONLY),USE OF RESERVES (BUDGET ONLY),no,0,0,"3,223,506",0
+15,Special Revenue Funds,15.9,Local Streets - Capital Improvement Summary,10,1,Revenues > STATE GRANTS,STATE GRANTS,yes,0,"840,000","840,000",0
+15,Special Revenue Funds,15.9,Local Streets - Capital Improvement Summary,11,0,Expenses,Expenses,yes,"984,488","2,082,190","4,495,696","829,600"
+15,Special Revenue Funds,15.9,Local Streets - Capital Improvement Summary,12,1,Expenses > CAPITAL OUTLAY,CAPITAL OUTLAY,no,"798,670","2,082,190","4,379,084","829,600"
+15,Special Revenue Funds,15.9,Local Streets - Capital Improvement Summary,13,2,Expenses > CAPITAL OUTLAY > CAPITAL OUTLAY,CAPITAL OUTLAY,no,"798,670","2,082,190","4,379,084","829,600"
+15,Special Revenue Funds,15.9,Local Streets - Capital Improvement Summary,14,1,Expenses > OTHER SERVICES AND CHARGES,OTHER SERVICES AND CHARGES,no,"131,641",0,"10,565",0
+15,Special Revenue Funds,15.9,Local Streets - Capital Improvement Summary,15,2,Expenses > OTHER SERVICES AND CHARGES > SERVICES,SERVICES,no,"122,700",0,"7,930",0
+15,Special Revenue Funds,15.9,Local Streets - Capital Improvement Summary,16,3,Expenses > OTHER SERVICES AND CHARGES > SERVICES > PROFESSIONAL AND CONTRACTUAL SERVICES,PROFESSIONAL AND CONTRACTUAL SERVICES,no,"122,700",0,"7,930",0
+15,Special Revenue Funds,15.9,Local Streets - Capital Improvement Summary,17,2,Expenses > OTHER SERVICES AND CHARGES > RENTALS,RENTALS,no,"8,942",0,"2,635",0
+15,Special Revenue Funds,15.9,Local Streets - Capital Improvement Summary,18,1,Expenses > SUPPLIES,SUPPLIES,no,155,0,"82,939",0
+15,Special Revenue Funds,15.9,Local Streets - Capital Improvement Summary,19,2,Expenses > SUPPLIES > OPERATING SUPPLIES,OPERATING SUPPLIES,no,155,0,"82,939",0
+15,Special Revenue Funds,15.9,Local Streets - Capital Improvement Summary,20,1,Expenses > PERSONNEL SERVICES,PERSONNEL SERVICES,no,"54,021",0,"23,108",0
+15,Special Revenue Funds,15.9,Local Streets - Capital Improvement Summary,21,,Revenues Less Expenses,Revenues Less Expenses,yes (line at the foot of the table),"$ 1,507,460",$ 0,$ 0,$ 0
