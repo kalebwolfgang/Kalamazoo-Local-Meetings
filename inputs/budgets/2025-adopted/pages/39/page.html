@@ -1,0 +1,283 @@
+
+    <!DOCTYPE html>
+    <html id="story_custom_css_scope" lang="en">
+      <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+        <title>General Fund Budget Summary</title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+        <meta property="og:title" content="General Fund Budget Summary">
+        <meta property="og:type" content="website">
+        <meta property="og:site_name" content="General Fund Budget Summary">
+        <meta property="og:image" content="https://stories.opengov.com/undefined">
+        <meta property="og:description" content="">
+        <meta name="twitter:title" content="General Fund Budget Summary">
+        <meta name="twitter:description" content="">
+        <meta name="twitter:card" content="summary">
+        <meta name="twitter:image" content="https://stories.opengov.com/undefined">
+        <meta name="author" content="OpenGov">
+        <meta name="robots" content="index, follow">
+        
+  <style>
+    @font-face {
+      font-family: 'Benton';
+      font-style: normal;
+      font-weight: 400;
+      src: url(https://stories.opengov.com/resources/fonts/Benton-Sans-Condensed-Regular.otf) format('OpenType'),
+           url(https://stories.opengov.com/resources/fonts/Benton-Sans-Condensed-Regular.woff) format('woff');
+    }
+
+    @font-face {
+      font-family: 'Benton';
+      font-style: bold;
+      font-weight: 700;
+      src: url(https://stories.opengov.com/resources/fonts/Benton-Sans-Condensed-Bold.otf) format('OpenType'),
+           url(https://stories.opengov.com/resources/fonts/Benton-Sans-Condensed-Bold.woff) format('woff');
+    }
+
+    @font-face {
+      font-family: "ProximaNova";
+      font-style: normal;
+      font-weight: 400;
+      src:  url('https://stories.opengov.com/resources/fonts/ProximaNova-Regular.woff2') format('woff2'),
+            url('https://stories.opengov.com/resources/fonts/ProximaNova-Regular.woff') format('woff');
+    }
+
+    @font-face {
+      font-family: "ProximaNova";
+      font-style: bold;
+      font-weight: 700;
+      src:  url('https://stories.opengov.com/resources/fonts/ProximaNova-Bold.woff2') format('woff2'),
+            url('https://stories.opengov.com/resources/fonts/ProximaNova-Bold.woff') format('woff');
+    }
+  </style>
+
+    <link href="https://fonts.googleapis.com/css?family=Arial Black|Book Antiqua|Courier New|Georgia|Helvetica|Impact|Tahoma|Times New Roman|Trebuchet MS|Verdana" rel="stylesheet" />
+  
+      <link href="https://fonts.googleapis.com/css?family=Lato|Merriweather|Montserrat|Open Sans|Roboto|Slabo 27px" rel="stylesheet" />
+    
+            <script async src="https://www.googletagmanager.com/gtag/js?id=UA-33531311-2"></script>
+            <script>
+              window.dataLayer = window.dataLayer || [];
+              function gtag(){dataLayer.push(arguments);}
+              gtag('js', new Date());
+              gtag('config', 'UA-33531311-2');
+            </script>
+          
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/es5-shim/4.5.7/es5-shim.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/es5-shim/4.5.7/es5-sham.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/json3/3.3.2/json3.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/es6-shim/0.34.2/es6-shim.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/es6-shim/0.34.2/es6-sham.min.js"></script>
+      <link rel="stylesheet" type="text/css" href="https://controlpanel.opengov.com/stories/assets/story-modules.css" media="screen" />
+        <style>
+          @media print {
+            .powered-by {
+              text-align: left;
+              background: white;
+              padding: 0.5rem 3rem;
+              page-break-after: always;
+            }
+            .powered-by a {
+              color: #000;
+            }
+
+            .has-media, .flex-with-media, footer, .media-wrapper, .grid, .graph, [class^="container"]{
+              page-break-inside: avoid;
+            }
+
+            section.contains-media-block .has-media, .table {
+              page-break-inside: auto;
+            }
+            .print-toc {
+              page-break-after: always;
+            }
+
+            .powered-by a::before {
+              content: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2097%2097%22%3E%3Ctitle%3Eog%3C%2Ftitle%3E%3Cpath%20d%3D%22M48.5%2C0A48.5%2C48.5%2C0%2C1%2C0%2C97%2C48.5%2C48.5%2C48.5%2C0%2C0%2C0%2C48.5%2C0h0Zm0%2C84.88A36.38%2C36.38%2C0%2C1%2C1%2C84.88%2C48.5%2C36.37%2C36.37%2C0%2C0%2C1%2C48.5%2C84.88ZM68%2C35.09H29a1.75%2C1.75%2C0%2C0%2C0-.91%2C3.24L46.74%2C49.78v20.9A1.76%2C1.76%2C0%2C0%2C0%2C48%2C72.37a2%2C2%2C0%2C0%2C0%2C.46.06A1.74%2C1.74%2C0%2C0%2C0%2C50%2C71.55L69.55%2C37.72A1.75%2C1.75%2C0%2C0%2C0%2C68%2C35.09Z%22%20style%3D%22fill%3A%23000%22%2F%3E%3C%2Fsvg%3E");
+            }
+
+            [class*='col-3'] {
+              width: 31.33% !important;
+            }
+
+            .three-columns .container {
+              display: flex;
+              flex-direction: row;
+              flex-wrap: wrap;
+            }
+
+            .three-columns .container:not(.flex):not(.flex-with-media) {
+              .col-3:nth-of-type(2) {
+                margin-left: 3%;
+                margin-right: 3%;
+              }
+            }
+
+            .three-columns .container.flex {
+              display: flex;
+              flex-direction: row;
+              flex-wrap: wrap;
+              .col-3:nth-of-type(1) {
+                order: 1;
+              }
+              .col-3:nth-of-type(3) {
+                order: 2;
+              }
+              .col-3:nth-of-type(5) {
+                order: 3;
+              }
+              .col-3:nth-of-type(2) {
+                order: 4;
+              }
+              .col-3:nth-of-type(4) {
+                order: 5;
+              }
+              .col-3:nth-of-type(6) {
+                order: 6;
+              }
+
+              [class*='col-'][class*='col-3']:nth-of-type(2) {
+                margin-left: 0;
+                margin-right: 0;
+              }
+              [class*='col-'][class*='col-3']:nth-of-type(3),
+              [class*='col-'][class*='col-3']:nth-of-type(4) {
+                margin-left: 3%;
+                margin-right: 3%;
+              }
+            }
+
+            .three-columns .container.flex-with-media {
+              display: flex;
+              flex-direction: row;
+              flex-wrap: wrap;
+              .col-3:nth-of-type(1) {
+                order: 1;
+              }
+              .col-3:nth-of-type(4) {
+                order: 2;
+              }
+              .col-3:nth-of-type(7) {
+                order: 3;
+              }
+              .col-3:nth-of-type(2) {
+                order: 4;
+              }
+              .col-3:nth-of-type(5) {
+                order: 5;
+              }
+              .col-3:nth-of-type(8) {
+                order: 6;
+              }
+              .col-3:nth-of-type(3) {
+                order: 7;
+              }
+              .col-3:nth-of-type(6) {
+                order: 8;
+              }
+              .col-3:nth-of-type(9) {
+                order: 9;
+              }
+
+              [class*='col-3']:nth-of-type(2) {
+                margin-left: 0;
+                margin-right: 0;
+              }
+              [class*='col-3']:nth-of-type(4),
+              [class*='col-3']:nth-of-type(5),
+              [class*='col-3']:nth-of-type(6) {
+                margin-left: 3%;
+                margin-right: 3%;
+              }
+            }
+            }
+            div.editable {
+              white-space: 'normal';
+              overflow: hidden;
+              overflow-x: auto;
+            }
+            .align-left { text-align: left; }
+            .align-right { text-align: right; }
+            .align-center { text-align: center }
+            .align-justify { text-align: justify; }
+            audio, img, table, video { text-align: inherit; }
+            audio.align-left, img.align-left, table.align-left, video.align-left { float: left; margin-right: 12px }
+            audio.align-center, img.align-center, table.align-center, video.align-center, audio.align-justify, img.align-justify, table.align-justify, video.align-justify { float: none; display: block; margin: 0 auto; }
+            table.align-center, table.align-justify { display: table; }
+            audio.align-right, img.align-right, table.align-right, video.align-right { float: right; margin-left: 12px; }
+        </style>
+      </head>
+      <body>
+        
+        <script src="https://controlpanel.opengov.com/embed-sdk/assets/main.embed.js"></script>
+      
+      <main role="main"><section data-is-custom-padding-top="true" data-is-custom-padding-bottom="true" class="full-width" id="storyContent-66ad1c80a3e0ea287719877a" style="background-color: rgb(115, 115, 115); padding-top: 0px; padding-bottom: 0px;"><div class="full-width-content"><div class="editable editable-content" style="color:rgb(68, 68, 68);font-family:ProximaNova"><h1><span style="color: #ffffff;">General Fund Operating Budget &amp; Five-Year Fiscal Plan Summary</span></h1></div></div></section><section data-is-custom-padding-top="true" data-is-custom-padding-bottom="true" class="full-width contains-media-block" id="storyContent-66ad1c8076eccd2877d60d06" style="background-color: rgb(255, 255, 255); padding-top: 0px; padding-bottom: 10px;"><div class="full-width-content"><div class="editable editable-header" style="color:rgb(68, 68, 68);font-family:ProximaNova"></div></div><div class="media-block large has-media" data-media-index="1" data-media-type="image"><img alt="" src="https://stories.opengov.com/kalamazoocity/uploads/82f78b6d0585-GF_5_Year_Plan_1.png"></div></section><section data-is-custom-padding-top="true" data-is-custom-padding-bottom="true" class="full-width contains-media-block" id="storyContent-66ad1c804cf0fb2877f887b7" style="background-color:rgb(255, 255, 255);padding-top:0px;padding-bottom:0px"><div class="media-block large has-media" data-media-index="1" data-media-type="image"><img alt="" src="https://stories.opengov.com/kalamazoocity/uploads/ccad15c39ce9-GF_5_Year_Plan_2.png"></div></section><section data-is-custom-padding-top="true" data-is-custom-padding-bottom="true" class="full-width" id="storyContent-66ad1c801bcf3428773164d8" style="background-color: rgb(115, 115, 115); padding-top: 0px; padding-bottom: 0px;"><div class="full-width-content"><div class="editable editable-content" style="color:rgb(68, 68, 68);font-family:ProximaNova"><h1><span style="color: #ffffff;">Five-Year Fiscal Plan Assumptions</span></h1></div></div></section><section data-is-custom-padding-top="true" data-is-custom-padding-bottom="true" class="full-width contains-media-block" id="storyContent-66ad1c80f75ab9287782e32f" style="background-color:rgb(255, 255, 255);padding-top:0px;padding-bottom:0px"><div class="full-width-content"><div class="editable editable-header" style="color:rgb(68, 68, 68);font-family:ProximaNova"></div></div><div class="media-block large has-media" data-media-index="1" data-media-type="image"><img alt="" src="https://stories.opengov.com/kalamazoocity/uploads/c1ab3cf2841e-Assumptions_1.png"></div></section><section data-is-custom-padding-top="true" data-is-custom-padding-bottom="true" class="full-width contains-media-block" id="storyContent-66ad1c8011314c287781ebbf" style="background-color:rgb(255, 255, 255);padding-top:25px;padding-bottom:25px"><div class="media-block large has-media" data-media-index="1" data-media-type="image"><img alt="" src="https://stories.opengov.com/kalamazoocity/uploads/410c9f0999bd-Assumptions_2.png"></div></section></main>
+      <div class="powered-by">
+      <a href="https://opengov.com" target="_blank" rel="noopener noreferrer">Powered by OpenGov</a>
+      </div>
+    
+        <div class="social-wrapper">
+          <a class="facebook-share" href="#" aria-label="Share this story on facebook">
+            <div class="icon-facebook-1"></div>
+          </a>
+          <a class="twitter-share" href="#" aria-label="Share this story on twitter">
+            <div class="icon-twitter-1"></div>
+          </a>
+        </div>
+      
+      <script>
+        var getWindowOptions = function() {
+          var width = 500;
+          var height = 350;
+          var left = (window.innerWidth / 2) - (width / 2);
+          var top = (window.innerHeight / 2) - (height / 2);
+
+          return [
+            'resizable,scrollbars,status',
+            'height=' + height,
+            'width=' + width,
+            'left=' + left,
+            'top=' + top,
+          ].join();
+        };
+
+        var facebookBtn = document.querySelector('.facebook-share');
+        if (facebookBtn) {
+          var facebookShareUrl = 'http://www.facebook.com/share.php?u=' + location.href;
+          facebookBtn.href = facebookShareUrl;
+          facebookBtn.addEventListener('click', function(e) {
+            e.preventDefault();
+            var win = window.open(facebookShareUrl, 'ShareOnFacebook', getWindowOptions());
+            win.opener = null;
+            
+        gtag('event', 'facebook', {
+           'send_to': ['UA-33531311-2'],
+           'event_category': 'social-share',
+           'event_label': 'ShareOnFacebook'
+          });
+          });
+        }
+
+        var twitterBtn = document.querySelector('.twitter-share');
+        if (twitterBtn) {
+          var twitterShareUrl = 'https://twitter.com/intent/tweet?url=' + location.href;
+          twitterBtn.href = twitterShareUrl;
+          twitterBtn.addEventListener('click', function(e) {
+            e.preventDefault();
+            var win = window.open(twitterShareUrl, 'ShareOnTwitter', getWindowOptions());
+            win.opener = null;
+            
+        gtag('event', 'twitter', {
+          'send_to': ['UA-33531311-2'],
+          'event_category': 'social-share',
+          'event_label': 'ShareOnTwitter'
+        });
+          });
+        }
+      </script>
+    
+      </body>
+    </html>
+  

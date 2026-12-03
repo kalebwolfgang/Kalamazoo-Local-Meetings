@@ -1,0 +1,256 @@
+{
+ "n": 55,
+ "page_id": "66ad1c7eb22331b6e96233ee",
+ "title": "Northside Cultural Business District Authority (NCBDA)",
+ "url": "https://stories.opengov.com/kalamazoocity/published/7fydakYrZma",
+ "toc_section_guess": "06.00 - Informational",
+ "images": [],
+ "embeds": [
+  {
+   "k": 1,
+   "src": "https://kalamazoocity.opengov.com/transparency/#/127684/accountType=revenuesVersusExpenses&embed=table&breakdown=types&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=desc&proration=true&saved_view=682498&selection=C9F0F1D402EE06B26BCB2DDBA3C8F86D&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2025&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "table",
+   "title": "Kalamazoo / FY25 Proposed Budget for Budget Book",
+   "as_shown": {
+    "cols": [
+     "Collapse All",
+     "2023 Actuals",
+     "2024 Adopted Budget",
+     "2024 Amended Budget",
+     "2025 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Revenues",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "$ 0",
+       "$ 10,858",
+       "$ 10,858",
+       "$ 20,000"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Expenses",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "10,858",
+       "10,858",
+       "17,900"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER SERVICES AND CHARGES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "0",
+       "10,458",
+       "10,458",
+       "17,500"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "SUPPLIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "400",
+       "400",
+       "400"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Revenues Less Expenses",
+      "values": [
+       "$ 0",
+       "$ 0",
+       "$ 0",
+       "$ 2,100"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 3 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nTypes\nNORTHSIDE CULTURAL BUSINESS DIST AUTH\nData\nCollapse All\t2023 Actuals\t2024 Adopted Budget\t2024 Amended Budget\t2025 Proposed Budget\nRevenues\t$ 0\t$ 10,858\t$ 10,858\t$ 20,000\nExpenses\t0\t10,858\t10,858\t17,900\nOTHER SERVICES AND CHARGES\t0\t10,458\t10,458\t17,500\nSUPPLIES\t0\t400\t400\t400\nRevenues Less Expenses\t$ 0\t$ 0\t$ 0\t$ 2,100\n2025 Proposed Budget"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2023 Actuals",
+     "2024 Adopted Budget",
+     "2024 Amended Budget",
+     "2025 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Revenues",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 0",
+       "$ 10,858",
+       "$ 10,858",
+       "$ 20,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "TAXES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "10,858",
+       "10,858",
+       "20,000"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Expenses",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "10,858",
+       "10,858",
+       "17,900"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER SERVICES AND CHARGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "10,458",
+       "10,458",
+       "17,500"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "5,000",
+       "5,000",
+       "7,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "PROFESSIONAL AND CONTRACTUAL SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "5,000",
+       "5,000",
+       "7,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "COMMUNITY PROMOTION",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "2,500",
+       "2,500",
+       "5,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "PROMOTION AND ADVERTISTING",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "2,500",
+       "2,500",
+       "5,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER OPERATIONAL CHARGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "2,458",
+       "2,458",
+       "5,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "PROFESSIONAL DEVELOPMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "2,458",
+       "2,458",
+       "5,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER SERVICES AND FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "500",
+       "500",
+       "500"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "SUPPLIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "400",
+       "400",
+       "400"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Revenues Less Expenses",
+      "values": [
+       "$ 0",
+       "$ 0",
+       "$ 0",
+       "$ 2,100"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 3 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nTypes\nNORTHSIDE CULTURAL BUSINESS DIST AUTH\nData\nCollapse All\t2023 Actuals\t2024 Adopted Budget\t2024 Amended Budget\t2025 Proposed Budget\nRevenues\t$ 0\t$ 10,858\t$ 10,858\t$ 20,000\nTAXES\t0\t10,858\t10,858\t20,000\nExpenses\t0\t10,858\t10,858\t17,900\nOTHER SERVICES AND CHARGES\t0\t10,458\t10,458\t17,500\nSERVICES\t0\t5,000\t5,000\t7,000\nPROFESSIONAL AND CONTRACTUAL SERVICES\t0\t5,000\t5,000\t7,000\nCOMMUNITY PROMOTION\t0\t2,500\t2,500\t5,000\nPROMOTION AND ADVERTISTING\t0\t2,500\t2,500\t5,000\nOTHER OPERATIONAL CHARGES\t0\t2,458\t2,458\t5,000\nPROFESSIONAL DEVELOPMENT\t"
+   },
+   "clicks": 5,
+   "export_csv": "embed-01-export.csv"
+  }
+ ]
+}
