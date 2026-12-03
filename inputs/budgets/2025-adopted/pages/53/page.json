@@ -1,0 +1,604 @@
+{
+ "n": 53,
+ "page_id": "66ad1c7ebdd6f64005fa52bd",
+ "title": "Economic Development Corporation (EDC)",
+ "url": "https://stories.opengov.com/kalamazoocity/published/ZnQ4zlx7jRm",
+ "toc_section_guess": "06.00 - Informational",
+ "images": [],
+ "embeds": [
+  {
+   "k": 1,
+   "src": "https://kalamazoocity.opengov.com/transparency/#/127684/accountType=revenuesVersusExpenses&embed=table&breakdown=types&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=desc&proration=true&saved_view=682503&selection=E7D618F6EEE836AA9436123108536252&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2025&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "table",
+   "title": "Kalamazoo / FY25 Proposed Budget for Budget Book",
+   "as_shown": {
+    "cols": [
+     "Collapse All",
+     "2023 Actuals",
+     "2024 Adopted Budget",
+     "2024 Amended Budget",
+     "2025 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Revenues",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 689,044",
+       "$ 811,744",
+       "$ 956,663",
+       "$ 328,817"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "CONTRIBUTION FROM LOCAL UNITS",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "202,168",
+       "780,744",
+       "780,744",
+       "322,817"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "STATE GRANTS",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "484,697",
+       "0",
+       "144,919",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER REVENUE",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "0",
+       "25,000",
+       "25,000",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "CHARGES FOR SERVICES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "1,000",
+       "5,000",
+       "5,000",
+       "5,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "INTEREST AND RENTALS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,179",
+       "1,000",
+       "1,000",
+       "1,000"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Expenses",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "609,508",
+       "1,111,620",
+       "1,266,584",
+       "472,718"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER SERVICES AND CHARGES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "565,524",
+       "1,056,779",
+       "1,210,604",
+       "418,742"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "PERSONNEL SERVICES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "43,809",
+       "53,591",
+       "54,730",
+       "53,376"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "SUPPLIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "176",
+       "1,250",
+       "1,250",
+       "600"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Revenues Less Expenses",
+      "values": [
+       "$ 79,536",
+       "$ -299,876",
+       "$ -309,921",
+       "$ -143,901"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 3 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nTypes\nECONOMIC DEVELOPMENT CORPORATION FUND\nData\nCollapse All\t2023 Actuals\t2024 Adopted Budget\t2024 Amended Budget\t2025 Proposed Budget\nRevenues\t$ 689,044\t$ 811,744\t$ 956,663\t$ 328,817\nCONTRIBUTION FROM LOCAL UNITS\t202,168\t780,744\t780,744\t322,817\nSTATE GRANTS\t484,697\t0\t144,919\t0\nOTHER REVENUE\t0\t25,000\t25,000\t0\nCHARGES FOR SERVICES\t1,000\t5,000\t5,000\t5,000\nINTEREST AND RENTALS\t1,179\t1,000\t1,000\t1,000\nExpenses\t609,508\t1,111,620\t1,266,584\t472,718\nOTHER SERVICES AND CHARGES\t565,524\t1,056,779\t1,210,604\t418,742\nPERSONNEL SERVICES\t43,"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2023 Actuals",
+     "2024 Adopted Budget",
+     "2024 Amended Budget",
+     "2025 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Revenues",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 689,044",
+       "$ 811,744",
+       "$ 956,663",
+       "$ 328,817"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "CONTRIBUTION FROM LOCAL UNITS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "202,168",
+       "780,744",
+       "780,744",
+       "322,817"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "CONTRIBUTION FROM LOCAL UNITS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "202,168",
+       "780,744",
+       "780,744",
+       "322,817"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "STATE GRANTS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "484,697",
+       "0",
+       "144,919",
+       "0"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "STATE GRANTS AND REVENUES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "484,697",
+       "0",
+       "144,919",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER REVENUE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "25,000",
+       "25,000",
+       "0"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "25,000",
+       "25,000",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "CHARGES FOR SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,000",
+       "5,000",
+       "5,000",
+       "5,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "SERVICES AND FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,000",
+       "5,000",
+       "5,000",
+       "5,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "INTEREST AND RENTALS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,179",
+       "1,000",
+       "1,000",
+       "1,000"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Expenses",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "609,508",
+       "1,111,620",
+       "1,266,584",
+       "472,718"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER SERVICES AND CHARGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "565,524",
+       "1,056,779",
+       "1,210,604",
+       "418,742"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "35,704",
+       "529,119",
+       "626,082",
+       "395,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "PROFESSIONAL AND CONTRACTUAL SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "499,119",
+       "596,082",
+       "355,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(801.000) PROFESSIONAL AND CONTRACTUAL SERVICES",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "0",
+       "499,119",
+       "596,082",
+       "355,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "LEGAL SERVICES AND FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "35,704",
+       "30,000",
+       "30,000",
+       "40,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "MISCELLANEOUS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "482,191",
+       "500,000",
+       "556,862",
+       "0"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "LOANS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "500,000",
+       "500,000",
+       "0"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(957.001) LOAN DISTRIBUTION",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "250,000",
+       "500,000",
+       "500,000",
+       "0"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(957.901) LOAN EXPENSE - CONTRA",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "-250,000",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "GRANTS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "482,191",
+       "0",
+       "56,862",
+       "0"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER OPERATIONAL CHARGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,934",
+       "16,954",
+       "16,954",
+       "12,500"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "PROFESSIONAL DEVELOPMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,782",
+       "9,000",
+       "9,000",
+       "4,500"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "(811.000) PROFESSIONAL DEVELOPMENT",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1,782",
+       "9,000",
+       "9,000",
+       "4,500"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "OTHER OPERATIONAL",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "152",
+       "7,954",
+       "7,954",
+       "8,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "CONTRIBUTIONS TO OTHER GOVERNMENTS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "41,945",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "CONTRIBUTIONS TO PRIMARY GOVERNMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "41,945",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER SERVICES AND FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2,832",
+       "4,206",
+       "4,206",
+       "7,242"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "INTERNAL SERVICES AND FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2,832",
+       "4,206",
+       "4,206",
+       "7,242"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "COMMUNITY PROMOTION",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "918",
+       "6,500",
+       "6,500",
+       "4,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "PERSONNEL SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "43,809",
+       "53,591",
+       "54,730",
+       "53,376"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "SALARIES & WAGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "33,277",
+       "40,695",
+       "41,587",
+       "40,656"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "BASE PAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "33,277",
+       "40,695",
+       "41,587",
+       "40,656"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "FRINGE BENEFITS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "10,532",
+       "12,896",
+       "13,143",
+       "12,720"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "SUPPLIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "176",
+       "1,250",
+       "1,250",
+       "600"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Revenues Less Expenses",
+      "values": [
+       "$ 79,536",
+       "$ -299,876",
+       "$ -309,921",
+       "$ -143,901"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 3 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nTypes\nECONOMIC DEVELOPMENT CORPORATION FUND\nData\nCollapse All\t2023 Actuals\t2024 Adopted Budget\t2024 Amended Budget\t2025 Proposed Budget\nRevenues\t$ 689,044\t$ 811,744\t$ 956,663\t$ 328,817\nCONTRIBUTION FROM LOCAL UNITS\t202,168\t780,744\t780,744\t322,817\nCONTRIBUTION FROM LOCAL UNITS\t202,168\t780,744\t780,744\t322,817\nSTATE GRANTS\t484,697\t0\t144,919\t0\nSTATE GRANTS AND REVENUES\t484,697\t0\t144,919\t0\nOTHER REVENUE\t0\t25,000\t25,000\t0\nOTHER\t0\t25,000\t25,000\t0\nCHARGES FOR SERVICES\t1,000\t5,000\t5,000\t5,000\nSERVICES AND FEES\t1,000\t5,000\t5,000\t5,000\nI"
+   },
+   "clicks": 15,
+   "export_csv": "embed-01-export.csv"
+  }
+ ]
+}

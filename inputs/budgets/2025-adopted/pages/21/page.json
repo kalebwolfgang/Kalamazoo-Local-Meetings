@@ -1,0 +1,436 @@
+{
+ "n": 21,
+ "page_id": "66ad1c7e3a3b304484f87dae",
+ "title": "City Attorney's Office",
+ "url": "https://stories.opengov.com/kalamazoocity/published/KQryknef83p",
+ "toc_section_guess": "03.00 - Department Budgets",
+ "images": [],
+ "embeds": [
+  {
+   "k": 1,
+   "src": "https://kalamazoocity.opengov.com/transparency/#/127684/accountType=expenses&embed=graph&breakdown=types&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=desc&proration=true&saved_view=682400&selection=4F011AF7BC24271A40ABD7A45EE378DB&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2025&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "graph",
+   "title": "Kalamazoo / FY25 Proposed Budget for Budget Book",
+   "as_shown": {
+    "cols": [
+     "Expand All",
+     "2023 Actuals",
+     "2024 Adopted Budget",
+     "2024 Amended Budget",
+     "2025 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "PERSONNEL SERVICES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "$ 859,672",
+       "$ 845,725",
+       "$ 906,725",
+       "$ 924,829"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "OTHER SERVICES AND CHARGES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "153,435",
+       "139,850",
+       "139,850",
+       "151,550"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "SUPPLIES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "3,029",
+       "16,400",
+       "16,400",
+       "7,900"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "CAPITAL OUTLAY",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "765",
+       "0",
+       "0",
+       "0"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 1,016,900",
+       "$ 1,001,975",
+       "$ 1,062,975",
+       "$ 1,084,279"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 3 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nExpenses\nGENERAL FUND\nCITY ATTORNEY\nData\nExpand All\t2023 Actuals\t2024 Adopted Budget\t2024 Amended Budget\t2025 Proposed Budget\nPERSONNEL SERVICES\t$ 859,672\t$ 845,725\t$ 906,725\t$ 924,829\nOTHER SERVICES AND CHARGES\t153,435\t139,850\t139,850\t151,550\nSUPPLIES\t3,029\t16,400\t16,400\t7,900\nCAPITAL OUTLAY\t765\t0\t0\t0\nTotal\t$ 1,016,900\t$ 1,001,975\t$ 1,062,975\t$ 1,084,279\n2025 Proposed Budget"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2023 Actuals",
+     "2024 Adopted Budget",
+     "2024 Amended Budget",
+     "2025 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "PERSONNEL SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 859,672",
+       "$ 845,725",
+       "$ 906,725",
+       "$ 924,829"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "SALARIES & WAGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "630,672",
+       "664,625",
+       "725,625",
+       "733,557"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "BASE PAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "623,242",
+       "658,472",
+       "719,472",
+       "727,277"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "(702.001) BASE PAY - FULL TIME",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "579,883",
+       "658,472",
+       "719,472",
+       "727,277"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "(702.010) BASE PAY - PART TIME",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "43,359",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER PAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "7,430",
+       "6,153",
+       "6,153",
+       "6,280"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "FRINGE BENEFITS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "228,999",
+       "181,100",
+       "181,100",
+       "191,272"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "OTHER SERVICES AND CHARGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "153,435",
+       "139,850",
+       "139,850",
+       "151,550"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "133,805",
+       "111,000",
+       "111,000",
+       "121,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "LEGAL SERVICES AND FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "96,729",
+       "100,500",
+       "100,500",
+       "110,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "(802.002) LABOR COUNSEL",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "60,975",
+       "50,000",
+       "50,000",
+       "60,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "(802.001) LEGAL SERVICES",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "35,753",
+       "50,000",
+       "50,000",
+       "50,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "(802.012) WITNESS/JURY FEES",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "0",
+       "500",
+       "500",
+       "0"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "PROFESSIONAL AND CONTRACTUAL SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "37,076",
+       "10,500",
+       "10,500",
+       "11,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER OPERATIONAL CHARGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "8,312",
+       "17,150",
+       "17,150",
+       "18,650"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "PROFESSIONAL DEVELOPMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,588",
+       "10,000",
+       "10,000",
+       "10,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "(811.000) PROFESSIONAL DEVELOPMENT",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1,588",
+       "10,000",
+       "10,000",
+       "10,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER OPERATIONAL",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "6,724",
+       "7,150",
+       "7,150",
+       "8,650"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER SERVICES AND FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "9,504",
+       "9,500",
+       "9,500",
+       "9,500"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "INTERNAL SERVICES AND FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "9,504",
+       "9,500",
+       "9,500",
+       "9,500"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "RENTALS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,815",
+       "2,200",
+       "2,200",
+       "2,400"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "SUPPLIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3,029",
+       "16,400",
+       "16,400",
+       "7,900"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OPERATING SUPPLIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3,029",
+       "12,400",
+       "12,400",
+       "3,900"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "GENERAL SUPPLIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3,029",
+       "12,400",
+       "12,400",
+       "3,900"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "4,000",
+       "4,000",
+       "4,000"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "CAPITAL OUTLAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "765",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "CAPITAL OUTLAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "765",
+       "0",
+       "0",
+       "0"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 1,016,900",
+       "$ 1,001,975",
+       "$ 1,062,975",
+       "$ 1,084,279"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 3 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nExpenses\nGENERAL FUND\nCITY ATTORNEY\nData\nCollapse All\t2023 Actuals\t2024 Adopted Budget\t2024 Amended Budget\t2025 Proposed Budget\nPERSONNEL SERVICES\t$ 859,672\t$ 845,725\t$ 906,725\t$ 924,829\nSALARIES & WAGES\t630,672\t664,625\t725,625\t733,557\nBASE PAY\t623,242\t658,472\t719,472\t727,277\n\n(702.001) BASE PAY - FULL TIME\n\t579,883\t658,472\t719,472\t727,277\n\n(702.010) BASE PAY - PART TIME\n\t43,359\t0\t0\t0\nOTHER PAY\t7,430\t6,153\t6,153\t6,280\nFRINGE BENEFITS\t228,999\t181,100\t181,100\t191,272\nOTHER SERVICES AND CHARGES\t153,435\t139,850\t139,850\t151,550\nSER"
+   },
+   "clicks": 12,
+   "export_csv": "embed-01-export.csv"
+  }
+ ]
+}
