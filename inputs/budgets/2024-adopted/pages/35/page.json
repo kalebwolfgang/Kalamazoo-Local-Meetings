@@ -1,0 +1,1624 @@
+{
+ "n": 35,
+ "page_id": "hmb5DRlnsyl",
+ "title": "Public Services - Enterprise Funds (Water and Wastewater)",
+ "url": "https://stories.opengov.com/kalamazoocity/published/hmb5DRlnsyl",
+ "toc_section_guess": "Department Budgets",
+ "images": [
+  {
+   "file": "img-01.png",
+   "src": "https://stories.opengov.com/kalamazoocity/uploads/64ae4c636138-City_of_Kalamazoo_Logo,_white_Resize3.png",
+   "alt": ""
+  }
+ ],
+ "embeds": [
+  {
+   "k": 1,
+   "src": "https://kalamazoocity.opengov.com/transparency/#/76516/accountType=expenses&embed=graph&breakdown=2a3f3b47-ffec-4b05-9811-2fa687c6626c&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=desc&proration=true&saved_view=539978&selection=8F6DB7295DE6DDB5FFE6119BA2361376&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2024&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "graph",
+   "title": "Kalamazoo / FY24 Proposed Budget For Budget Book",
+   "as_shown": {
+    "cols": [
+     "Collapse All",
+     "2022 Actuals",
+     "2023 Amended Budget",
+     "2023 Adopted Budget",
+     "2024 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "PUBLIC SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 24,794,238",
+       "$ 34,279,061",
+       "$ 32,759,702",
+       "$ 38,487,444"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "PUBLIC WORKS - UTILITIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "24,095,548",
+       "33,365,161",
+       "31,845,802",
+       "37,558,744"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "542 - WASTEWATER TREATMENT",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "13,085,767",
+       "19,606,480",
+       "17,982,994",
+       "22,170,139"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "536 - WATER AND SEWER SYSTEMS",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "4,081,022",
+       "5,375,897",
+       "5,270,526",
+       "6,190,082"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "541 - WASTEWATER COLLECTIONS",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "1,927,354",
+       "2,805,137",
+       "2,805,137",
+       "2,978,138"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "543 - PLANT MAINTENANCE",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "2,288,042",
+       "2,481,247",
+       "2,690,745",
+       "2,812,800"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "545 - ENVIRONMENTAL SERVICES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "1,479,950",
+       "1,578,168",
+       "1,578,168",
+       "1,748,446"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "544 - PROCESS CONTROL",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "1,209,116",
+       "1,455,607",
+       "1,455,607",
+       "1,591,903"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "537 - UTILITIES INVENTORY CONTROL",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "24,298",
+       "62,625",
+       "62,625",
+       "67,236"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "PUBLIC WORKS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "698,690",
+       "913,900",
+       "913,900",
+       "928,700"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "580 - CITY EQUIPMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "698,690",
+       "913,900",
+       "913,900",
+       "928,700"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "GENERAL GOVERNMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3,786,327",
+       "4,820,455",
+       "4,820,455",
+       "6,235,927"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "DEBT SERVICE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3,786,327",
+       "4,820,455",
+       "4,820,455",
+       "6,235,927"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 28,580,564",
+       "$ 39,099,516",
+       "$ 37,580,157",
+       "$ 44,723,371"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 3 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nDepartments*\nSEWER FUND\nExpenses\nData\nCollapse All\t2022 Actuals\t2023 Amended Budget\t2023 Adopted Budget\t2024 Proposed Budget\nPUBLIC SERVICES\t$ 24,794,238\t$ 34,279,061\t$ 32,759,702\t$ 38,487,444\nPUBLIC WORKS - UTILITIES\t24,095,548\t33,365,161\t31,845,802\t37,558,744\n542 - WASTEWATER TREATMENT\t13,085,767\t19,606,480\t17,982,994\t22,170,139\n536 - WATER AND SEWER SYSTEMS\t4,081,022\t5,375,897\t5,270,526\t6,190,082\n541 - WASTEWATER COLLECTIONS\t1,927,354\t2,805,137\t2,805,137\t2,978,138\n543 - PLANT MAINTENANCE\t2,288,042\t2,481,247\t2,690,745\t2,812,"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2022 Actuals",
+     "2023 Amended Budget",
+     "2023 Adopted Budget",
+     "2024 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "PUBLIC SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 24,794,238",
+       "$ 34,279,061",
+       "$ 32,759,702",
+       "$ 38,487,444"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "PUBLIC WORKS - UTILITIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "24,095,548",
+       "33,365,161",
+       "31,845,802",
+       "37,558,744"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "542 - WASTEWATER TREATMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "13,085,767",
+       "19,606,480",
+       "17,982,994",
+       "22,170,139"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "SOLIDS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "7,731,813",
+       "12,930,835",
+       "11,307,349",
+       "14,909,740"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "SOLIDS",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "7,731,813",
+       "12,930,835",
+       "11,307,349",
+       "14,909,740"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "SECONDARY TREATMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2,475,687",
+       "3,091,913",
+       "3,091,913",
+       "3,163,665"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "SECONDARY TREATMENT",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "2,475,687",
+       "3,091,913",
+       "3,091,913",
+       "3,163,665"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "TERTIARY TREATMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,171,916",
+       "1,496,516",
+       "1,496,516",
+       "1,648,250"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "TERTIARY TREATMENT",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1,171,916",
+       "1,496,516",
+       "1,496,516",
+       "1,648,250"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "PRIMARY TREATMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "614,642",
+       "961,640",
+       "961,640",
+       "1,222,223"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PRIMARY TREATMENT",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "614,642",
+       "961,640",
+       "961,640",
+       "1,222,223"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "PLANT TREATMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "865,686",
+       "844,402",
+       "844,402",
+       "972,572"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PLANT TREATMENT",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "865,686",
+       "844,402",
+       "844,402",
+       "972,572"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "WASTEWATER TREATMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "225,273",
+       "281,173",
+       "281,173",
+       "253,689"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "WASTEWATER TREATMENT",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "225,273",
+       "281,173",
+       "281,173",
+       "253,689"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "PILOT PLANT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "750",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "536 - WATER AND SEWER SYSTEMS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "4,081,022",
+       "5,375,897",
+       "5,270,526",
+       "6,190,082"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "WATER AND SEWER SYSTEMS ADMINISTRATION",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "4,081,022",
+       "5,375,897",
+       "5,270,526",
+       "6,190,082"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "541 - WASTEWATER COLLECTIONS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,927,354",
+       "2,805,137",
+       "2,805,137",
+       "2,978,138"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "SEWER MAINTENANCE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "934,445",
+       "1,102,739",
+       "1,102,739",
+       "1,092,646"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "SEWER MAINTENANCE",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "934,445",
+       "1,102,739",
+       "1,102,739",
+       "1,092,646"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "SEWER REPAIR",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "705,955",
+       "908,139",
+       "908,139",
+       "951,247"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "SEWER REPAIR",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "705,955",
+       "908,139",
+       "908,139",
+       "951,247"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "WASTEWATER COLLECTIONS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "286,954",
+       "794,260",
+       "794,260",
+       "934,245"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "543 - PLANT MAINTENANCE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2,288,042",
+       "2,481,247",
+       "2,690,745",
+       "2,812,800"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "PLANT MAINTENANCE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "945,870",
+       "1,149,073",
+       "1,358,571",
+       "1,484,920"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PLANT MAINTENANCE",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "945,870",
+       "1,149,073",
+       "1,358,571",
+       "1,484,920"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "EQUIPMENT MAINTENANCE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "795,444",
+       "628,882",
+       "628,882",
+       "684,479"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "EQUIPMENT MAINTENANCE",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "795,444",
+       "628,882",
+       "628,882",
+       "684,479"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "SEWER LIFT STATION MAINTENANCE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "396,889",
+       "465,758",
+       "465,758",
+       "395,307"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "SEWER LIFT STATION MAINTENANCE",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "396,889",
+       "465,758",
+       "465,758",
+       "395,307"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "NON-EQUIPMENT MAINTENANCE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "149,840",
+       "237,535",
+       "237,535",
+       "248,094"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "545 - ENVIRONMENTAL SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,479,950",
+       "1,578,168",
+       "1,578,168",
+       "1,748,446"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "SAMPLING AND ANALYSIS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "780,617",
+       "759,509",
+       "759,509",
+       "819,009"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "SAMPLING AND ANALYSIS",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "780,617",
+       "759,509",
+       "759,509",
+       "819,009"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "ENVIRONMENTAL SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "344,146",
+       "387,416",
+       "387,416",
+       "445,865"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "ENVIRONMENTAL SERVICES",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "344,146",
+       "387,416",
+       "387,416",
+       "445,865"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "REGULATORY COMPLIANCE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "200,749",
+       "203,444",
+       "203,444",
+       "326,443"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "REGULATORY COMPLIANCE",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "200,749",
+       "203,444",
+       "203,444",
+       "326,443"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "STORMWATER ENVIRONMENTAL SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "108,773",
+       "117,799",
+       "117,799",
+       "122,129"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "STORMWATER ENVIRONMENTAL SERVICES",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "108,773",
+       "117,799",
+       "117,799",
+       "122,129"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "ENVIRONMENTAL ASSESSMENT AND RESPONSE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "45,665",
+       "110,000",
+       "110,000",
+       "35,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "544 - PROCESS CONTROL",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,209,116",
+       "1,455,607",
+       "1,455,607",
+       "1,591,903"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "PROCESS CONTROL",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "519,908",
+       "806,234",
+       "806,234",
+       "912,055"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PROCESS CONTROL",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "519,908",
+       "806,234",
+       "806,234",
+       "912,055"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "PREVENTATIVE MAINTENANCE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "689,208",
+       "649,374",
+       "649,374",
+       "679,848"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "537 - UTILITIES INVENTORY CONTROL",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "24,298",
+       "62,625",
+       "62,625",
+       "67,236"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "PUBLIC WORKS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "698,690",
+       "913,900",
+       "913,900",
+       "928,700"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "580 - CITY EQUIPMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "698,690",
+       "913,900",
+       "913,900",
+       "928,700"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "GENERAL GOVERNMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3,786,327",
+       "4,820,455",
+       "4,820,455",
+       "6,235,927"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "DEBT SERVICE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3,786,327",
+       "4,820,455",
+       "4,820,455",
+       "6,235,927"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 28,580,564",
+       "$ 39,099,516",
+       "$ 37,580,157",
+       "$ 44,723,371"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 3 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nDepartments*\nSEWER FUND\nExpenses\nData\nCollapse All\t2022 Actuals\t2023 Amended Budget\t2023 Adopted Budget\t2024 Proposed Budget\nPUBLIC SERVICES\t$ 24,794,238\t$ 34,279,061\t$ 32,759,702\t$ 38,487,444\nPUBLIC WORKS - UTILITIES\t24,095,548\t33,365,161\t31,845,802\t37,558,744\n542 - WASTEWATER TREATMENT\t13,085,767\t19,606,480\t17,982,994\t22,170,139\nSOLIDS\t7,731,813\t12,930,835\t11,307,349\t14,909,740\n\nSOLIDS\n\t7,731,813\t12,930,835\t11,307,349\t14,909,740\nSECONDARY TREATMENT\t2,475,687\t3,091,913\t3,091,913\t3,163,665\n\nSECONDARY TREATMENT\n\t2,475,687\t3,091"
+   },
+   "clicks": 22,
+   "export_csv": "embed-01-export.csv"
+  },
+  {
+   "k": 2,
+   "src": "https://kalamazoocity.opengov.com/transparency/#/76516/accountType=expenses&embed=graph&breakdown=2a3f3b47-ffec-4b05-9811-2fa687c6626c&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=desc&proration=true&saved_view=539977&selection=8C2B5CC60E9A2281768F6567C0EC5E54&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2024&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "graph",
+   "title": "Kalamazoo / FY24 Proposed Budget For Budget Book",
+   "as_shown": {
+    "cols": [
+     "Collapse All",
+     "2022 Actuals",
+     "2023 Amended Budget",
+     "2023 Adopted Budget",
+     "2024 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "PUBLIC SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 19,846,421",
+       "$ 22,052,278",
+       "$ 21,203,706",
+       "$ 24,094,297"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "PUBLIC WORKS - UTILITIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "19,118,222",
+       "20,409,478",
+       "19,560,906",
+       "22,443,797"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "561 - WATER OPERATIONS (PUMPING/SUPPLY)",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "5,554,720",
+       "6,688,847",
+       "6,510,144",
+       "7,172,197"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "536 - WATER AND SEWER SYSTEMS",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "6,116,597",
+       "6,458,033",
+       "6,458,033",
+       "6,271,372"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "562 - WATER DISTRIBUTION",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "6,231,277",
+       "5,576,271",
+       "5,463,771",
+       "6,719,678"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "538 - UTILITIES ADMIN BUILDING AND GROUNDS",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "685,086",
+       "795,070",
+       "795,070",
+       "710,200"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "539 - UTILITIES SUPPORT SERVICES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "1,115,476"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "560 - WATER OPERATING GRANTS",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "314,773",
+       "629,369",
+       "72,000",
+       "72,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "545 - ENVIRONMENTAL SERVICES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "114,454",
+       "173,000",
+       "173,000",
+       "289,572"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "537 - UTILITIES INVENTORY CONTROL",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "101,315",
+       "88,889",
+       "88,889",
+       "93,302"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "PUBLIC WORKS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "728,199",
+       "1,642,800",
+       "1,642,800",
+       "1,650,500"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "580 - CITY EQUIPMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "728,199",
+       "1,642,800",
+       "1,642,800",
+       "1,650,500"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "GENERAL GOVERNMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "5,488,344",
+       "6,776,846",
+       "6,776,846",
+       "8,649,102"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "DEBT SERVICE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "5,488,344",
+       "6,776,846",
+       "6,776,846",
+       "8,649,102"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 25,334,765",
+       "$ 28,829,124",
+       "$ 27,980,552",
+       "$ 32,743,399"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 3 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nDepartments*\nWATER FUND\nExpenses\nData\nCollapse All\t2022 Actuals\t2023 Amended Budget\t2023 Adopted Budget\t2024 Proposed Budget\nPUBLIC SERVICES\t$ 19,846,421\t$ 22,052,278\t$ 21,203,706\t$ 24,094,297\nPUBLIC WORKS - UTILITIES\t19,118,222\t20,409,478\t19,560,906\t22,443,797\n561 - WATER OPERATIONS (PUMPING/SUPPLY)\t5,554,720\t6,688,847\t6,510,144\t7,172,197\n536 - WATER AND SEWER SYSTEMS\t6,116,597\t6,458,033\t6,458,033\t6,271,372\n562 - WATER DISTRIBUTION\t6,231,277\t5,576,271\t5,463,771\t6,719,678\n538 - UTILITIES ADMIN BUILDING AND GROUNDS\t685,086\t795,"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2022 Actuals",
+     "2023 Amended Budget",
+     "2023 Adopted Budget",
+     "2024 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "PUBLIC SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 19,846,421",
+       "$ 22,052,278",
+       "$ 21,203,706",
+       "$ 24,094,297"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "PUBLIC WORKS - UTILITIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "19,118,222",
+       "20,409,478",
+       "19,560,906",
+       "22,443,797"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "561 - WATER OPERATIONS (PUMPING/SUPPLY)",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "5,554,720",
+       "6,688,847",
+       "6,510,144",
+       "7,172,197"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "WATER PUMPING",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2,605,375",
+       "2,960,345",
+       "2,960,345",
+       "3,129,506"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "WATER PUMPING",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "2,605,375",
+       "2,960,345",
+       "2,960,345",
+       "3,129,506"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "WATER TREATMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "963,271",
+       "1,454,344",
+       "1,454,344",
+       "1,487,984"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "WATER TREATMENT",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "963,271",
+       "1,454,344",
+       "1,454,344",
+       "1,487,984"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "WATER SOURCE MAINTENANCE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,042,352",
+       "1,238,718",
+       "1,172,515",
+       "1,302,780"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "WATER SOURCE MAINTENANCE",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1,042,352",
+       "1,238,718",
+       "1,172,515",
+       "1,302,780"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "WATER SUPPLY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "943,723",
+       "1,035,440",
+       "922,940",
+       "1,251,927"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "536 - WATER AND SEWER SYSTEMS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "6,116,597",
+       "6,458,033",
+       "6,458,033",
+       "6,271,372"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "WATER AND SEWER SYSTEMS ADMINISTRATION",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "6,116,597",
+       "6,458,033",
+       "6,458,033",
+       "6,271,372"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "562 - WATER DISTRIBUTION",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "6,231,277",
+       "5,576,271",
+       "5,463,771",
+       "6,719,678"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "METER MAINTENANCE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2,492,462",
+       "1,919,701",
+       "1,919,701",
+       "2,451,857"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "METER MAINTENANCE",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "2,492,462",
+       "1,919,701",
+       "1,919,701",
+       "2,451,857"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "WATER MAIN MAINTENANCE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,143,002",
+       "1,337,928",
+       "1,337,928",
+       "1,248,713"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "WATER MAIN MAINTENANCE",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1,143,002",
+       "1,337,928",
+       "1,337,928",
+       "1,248,713"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "SERVICE LINE MAINTENANCE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "698,684",
+       "1,119,554",
+       "1,119,554",
+       "1,206,572"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "SERVICE LINE MAINTENANCE",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "698,684",
+       "1,119,554",
+       "1,119,554",
+       "1,206,572"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "UTILITIES STAKING",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "599,786",
+       "645,834",
+       "645,834",
+       "665,645"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "UTILITIES STAKING",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "599,786",
+       "645,834",
+       "645,834",
+       "665,645"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "HYDRANT MAINTENANCE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "503,292",
+       "465,964",
+       "465,964",
+       "524,746"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "HYDRANT MAINTENANCE",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "503,292",
+       "465,964",
+       "465,964",
+       "524,746"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "WATER DISTRIBUTION",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "794,051",
+       "87,289",
+       "-25,211",
+       "622,145"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "538 - UTILITIES ADMIN BUILDING AND GROUNDS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "685,086",
+       "795,070",
+       "795,070",
+       "710,200"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "UTILITIES ADMIN BUILDING AND GROUNDS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "685,086",
+       "795,070",
+       "795,070",
+       "710,200"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "539 - UTILITIES SUPPORT SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "1,115,476"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "UTILITY BILLING SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "799,507"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "UTILITY BILLING SERVICES",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "799,507"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "UTILITIES SUPPORT SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "315,969"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "560 - WATER OPERATING GRANTS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "314,773",
+       "629,369",
+       "72,000",
+       "72,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "WATER OPERATING GRANTS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "244,520",
+       "557,369",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "WATER OPERATING GRANTS",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "244,520",
+       "557,369",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "WELLHEAD PROTECTION GRANTS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "70,252",
+       "72,000",
+       "72,000",
+       "72,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "545 - ENVIRONMENTAL SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "114,454",
+       "173,000",
+       "173,000",
+       "289,572"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "ENVIRONMENTAL SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "79,956",
+       "91,100",
+       "91,100",
+       "135,172"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "ENVIRONMENTAL SERVICES",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "79,956",
+       "91,100",
+       "91,100",
+       "135,172"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "ENVIRONMENTAL ASSESSMENT AND RESPONSE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "19,461",
+       "62,500",
+       "62,500",
+       "62,500"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "ENVIRONMENTAL ASSESSMENT AND RESPONSE",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "19,461",
+       "62,500",
+       "62,500",
+       "62,500"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "SAMPLING AND ANALYSIS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "15,037",
+       "19,400",
+       "19,400",
+       "29,400"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "SAMPLING AND ANALYSIS",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "15,037",
+       "19,400",
+       "19,400",
+       "29,400"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "REGULATORY COMPLIANCE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "62,500"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "537 - UTILITIES INVENTORY CONTROL",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "101,315",
+       "88,889",
+       "88,889",
+       "93,302"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "PUBLIC WORKS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "728,199",
+       "1,642,800",
+       "1,642,800",
+       "1,650,500"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "580 - CITY EQUIPMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "728,199",
+       "1,642,800",
+       "1,642,800",
+       "1,650,500"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "GENERAL GOVERNMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "5,488,344",
+       "6,776,846",
+       "6,776,846",
+       "8,649,102"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "DEBT SERVICE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "5,488,344",
+       "6,776,846",
+       "6,776,846",
+       "8,649,102"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 25,334,765",
+       "$ 28,829,124",
+       "$ 27,980,552",
+       "$ 32,743,399"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 3 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nDepartments*\nWATER FUND\nExpenses\nData\nCollapse All\t2022 Actuals\t2023 Amended Budget\t2023 Adopted Budget\t2024 Proposed Budget\nPUBLIC SERVICES\t$ 19,846,421\t$ 22,052,278\t$ 21,203,706\t$ 24,094,297\nPUBLIC WORKS - UTILITIES\t19,118,222\t20,409,478\t19,560,906\t22,443,797\n561 - WATER OPERATIONS (PUMPING/SUPPLY)\t5,554,720\t6,688,847\t6,510,144\t7,172,197\nWATER PUMPING\t2,605,375\t2,960,345\t2,960,345\t3,129,506\n\nWATER PUMPING\n\t2,605,375\t2,960,345\t2,960,345\t3,129,506\nWATER TREATMENT\t963,271\t1,454,344\t1,454,344\t1,487,984\n\nWATER TREATMENT\n\t963,271\t"
+   },
+   "clicks": 20,
+   "export_csv": "embed-02-export.csv"
+  }
+ ]
+}
