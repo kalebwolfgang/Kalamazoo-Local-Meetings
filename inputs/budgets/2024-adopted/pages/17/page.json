@@ -1,0 +1,1137 @@
+{
+ "n": 17,
+ "page_id": "z_7YofEaWkE",
+ "title": "Special Revenue Funds - Foundation for Excellence",
+ "url": "https://stories.opengov.com/kalamazoocity/published/z_7YofEaWkE",
+ "toc_section_guess": "Fund Budgets",
+ "images": [
+  {
+   "file": "img-01.png",
+   "src": "https://stories.opengov.com/kalamazoocity/uploads/64ae4c636138-City_of_Kalamazoo_Logo,_white_Resize3.png",
+   "alt": ""
+  },
+  {
+   "file": "img-02.jpg",
+   "src": "https://stories.opengov.com/kalamazoocity/uploads/0140cea04df7-2024_Aspirational_Projects.jpg",
+   "alt": ""
+  }
+ ],
+ "embeds": [
+  {
+   "k": 1,
+   "src": "https://kalamazoocity.opengov.com/transparency/#/76516/accountType=revenuesVersusExpenses&embed=graph&breakdown=types&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=desc&proration=true&saved_view=539958&selection=0C95827925F3A2D59F33A3DB96EFCC74&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2024&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "graph",
+   "title": "Kalamazoo / FY24 Proposed Budget For Budget Book",
+   "as_shown": {
+    "cols": [
+     "Expand All",
+     "2022 Actuals",
+     "2023 Amended Budget",
+     "2023 Adopted Budget",
+     "2024 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Revenues",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 10,755,222",
+       "$ 231,760",
+       "$ 206,860",
+       "$ 670,344"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER REVENUE",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "9,945,406",
+       "231,760",
+       "206,860",
+       "670,344"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "INTEREST AND RENTALS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "809,816",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Expenses",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "8,612,992",
+       "9,694,674",
+       "4,457,860",
+       "2,470,009"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Revenues Less Expenses",
+      "values": [
+       "$ 2,142,230",
+       "$ -9,462,914",
+       "$ -4,251,000",
+       "$ -1,799,665"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 3 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nTypes\nFFE ASPIRATIONAL PROJECTS\nData\nExpand All\t2022 Actuals\t2023 Amended Budget\t2023 Adopted Budget\t2024 Proposed Budget\n\nRevenues\n\t$ 10,755,222\t$ 231,760\t$ 206,860\t$ 670,344\nOTHER REVENUE\t9,945,406\t231,760\t206,860\t670,344\nINTEREST AND RENTALS\t809,816\t0\t0\t0\nExpenses\t8,612,992\t9,694,674\t4,457,860\t2,470,009\nRevenues Less Expenses\t$ 2,142,230\t$ -9,462,914\t$ -4,251,000\t$ -1,799,665\n2024 Proposed Budget"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2022 Actuals",
+     "2023 Amended Budget",
+     "2023 Adopted Budget",
+     "2024 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Revenues",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 10,755,222",
+       "$ 231,760",
+       "$ 206,860",
+       "$ 670,344"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER REVENUE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "9,945,406",
+       "231,760",
+       "206,860",
+       "670,344"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "CONTRIBUTIONS AND DONATIONS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "9,945,406",
+       "231,760",
+       "206,860",
+       "670,344"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "INTEREST AND RENTALS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "809,816",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Expenses",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "8,612,992",
+       "9,694,674",
+       "4,457,860",
+       "2,470,009"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER SERVICES AND CHARGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "6,976,654",
+       "7,187,460",
+       "3,871,492",
+       "2,470,009"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "5,531,681",
+       "5,647,476",
+       "3,871,492",
+       "2,394,445"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "PROFESSIONAL AND CONTRACTUAL SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "5,510,456",
+       "5,647,476",
+       "3,871,492",
+       "2,394,445"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PROFESSIONAL AND CONTRACTUAL SERVICES",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "5,409,361",
+       "5,647,476",
+       "3,871,492",
+       "2,394,445"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "CONTRACT RETAINAGE",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "101,095",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "LEGAL SERVICES AND FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "21,225",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "MISCELLANEOUS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,363,651",
+       "1,368,827",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "GRANTS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,363,651",
+       "618,827",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "GRANTS",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1,351,151",
+       "618,827",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "GRANT - WHITE BOX",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "12,500",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "FORGIVABLE LOANS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "375,000",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "FORGIVABLE LOAN - HOUSING",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "375,000",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "LOANS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "-375,000",
+       "750,000",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "CONTRIBUTIONS TO OTHER GOVERNMENTS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "150,000",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "CONTRIBUTIONS TO COMPONENT UNITS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "150,000",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "RENTALS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "69,865",
+       "9,426",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "RENTAL/LEASE EQUIPMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "69,865",
+       "9,426",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER SERVICES AND FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "75,564"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "INTERNAL SERVICES AND FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "75,564"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER PROJECTS (NOT CAPITAL)",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "5,380",
+       "11,730",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "DEVELOPMENT AND RESALE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "5,380",
+       "11,730",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER OPERATIONAL CHARGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "5,857",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "SOFTWARE AND APPLICATIONS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3,301",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "SOFTWARE AND APPLICATIONS",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "3,301",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "OTHER OPERATIONAL",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2,556",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "UTILITIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "220",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "PERSONNEL SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "670,813",
+       "779,471",
+       "586,368",
+       "0"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "SALARIES & WAGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "539,989",
+       "630,818",
+       "454,678",
+       "0"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "BASE PAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "533,757",
+       "626,429",
+       "454,678",
+       "0"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "BASE PAY - FULL TIME",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "376,829",
+       "455,734",
+       "454,678",
+       "0"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "TEMPORARY PAY - REGULAR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "156,927",
+       "170,481",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "BASE PAY - PART TIME",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "0",
+       "214",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "OTHER PAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3,035",
+       "3,300",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "ALLOWANCES",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "3,025",
+       "3,300",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PREMIUM PAY",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "10",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "OVERTIME",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3,197",
+       "1,089",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "FRINGE BENEFITS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "130,824",
+       "148,653",
+       "131,691",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "CAPITAL OUTLAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "54,781",
+       "1,346,377",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "CAPITAL OUTLAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "54,781",
+       "1,346,377",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER FINANCING USES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "835,000",
+       "331,330",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "TRANSFERS OUT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "835,000",
+       "331,330",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "SUPPLIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "75,744",
+       "50,037",
+       "0",
+       "0"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Revenues Less Expenses",
+      "values": [
+       "$ 2,142,230",
+       "$ -9,462,914",
+       "$ -4,251,000",
+       "$ -1,799,665"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 3 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nTypes\nFFE ASPIRATIONAL PROJECTS\nData\nCollapse All\t2022 Actuals\t2023 Amended Budget\t2023 Adopted Budget\t2024 Proposed Budget\n\nRevenues\n\t$ 10,755,222\t$ 231,760\t$ 206,860\t$ 670,344\nOTHER REVENUE\t9,945,406\t231,760\t206,860\t670,344\nCONTRIBUTIONS AND DONATIONS\t9,945,406\t231,760\t206,860\t670,344\nINTEREST AND RENTALS\t809,816\t0\t0\t0\nExpenses\t8,612,992\t9,694,674\t4,457,860\t2,470,009\nOTHER SERVICES AND CHARGES\t6,976,654\t7,187,460\t3,871,492\t2,470,009\nSERVICES\t5,531,681\t5,647,476\t3,871,492\t2,394,445\nPROFESSIONAL AND CONTRACTUAL SERVICES\t5,510,"
+   },
+   "clicks": 20,
+   "export_csv": "embed-01-export.csv"
+  },
+  {
+   "k": 2,
+   "src": "https://kalamazoocity.opengov.com/transparency/#/76787/accountType=expenses&embed=graph&breakdown=2a3f3b47-ffec-4b05-9811-2fa687c6626c&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=desc&proration=true&saved_view=null&selection=B2EDA545E849D6C9A9303F4260709CA9&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2024&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "graph",
+   "title": "Kalamazoo / FY24 FFE Aspirational By Program Areas for Budget Book",
+   "as_shown": {
+    "cols": [
+     "Expand All",
+     "2022 Actuals",
+     "2023 Amended Budget",
+     "2023 Adopted Budget",
+     "2024 Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "COMPLETE NEIGHBORHOODS",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "$ 2,278,215",
+       "$ 2,793,410",
+       "$ 1,851,537",
+       "$ 1,079,063"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "ECONOMIC VITALITY",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "2,957,227",
+       "3,251,786",
+       "630,000",
+       "0"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "YOUTH DEVELOPMENT & EMPLOYMENT",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "1,274,882",
+       "1,328,125",
+       "1,301,870",
+       "1,215,882"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "SHARED PROSPERITY KALAMAZOO",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "614,223",
+       "808,163",
+       "91,363",
+       "0"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "FOUNDATION FOR EXCELLENCE",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "329,055",
+       "448,608",
+       "282,542",
+       "75,564"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "ENVIRONMENTAL RESPONSIBILITY",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "84,646",
+       "406,835",
+       "150,548",
+       "0"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "SAFE COMMUNITY",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "178,139",
+       "280,942",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "INVITING PUBLIC SPACES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "39,641",
+       "201,127",
+       "150,000",
+       "0"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "CONNECTED CITY",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "21,964",
+       "175,677",
+       "0",
+       "99,500"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 7,777,992",
+       "$ 9,694,674",
+       "$ 4,457,860",
+       "$ 2,470,009"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 3 Dec, 2026\nBack\nHistory\nReset\nBroken down by\n740 - FOUNDATION FOR EXCELLENCE\nFFE ASPIRATIONAL PROJECTS\nNo Project\nNone\nExpenses\nData\nExpand All\t2022 Actuals\t2023 Amended Budget\t2023 Adopted Budget\t2024 Budget\nCOMPLETE NEIGHBORHOODS\t$ 2,278,215\t$ 2,793,410\t$ 1,851,537\t$ 1,079,063\nECONOMIC VITALITY\t2,957,227\t3,251,786\t630,000\t0\nYOUTH DEVELOPMENT & EMPLOYMENT\t1,274,882\t1,328,125\t1,301,870\t1,215,882\nSHARED PROSPERITY KALAMAZOO\t614,223\t808,163\t91,363\t0\nFOUNDATION FOR EXCELLENCE\t329,055\t448,608\t282,542\t75,564\nENVIRONMENTAL RESPONSIBILITY\t84,646\t406,835\t150,548\t0\nSAFE COMMUNITY"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2022 Actuals",
+     "2023 Amended Budget",
+     "2023 Adopted Budget",
+     "2024 Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "COMPLETE NEIGHBORHOODS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 2,278,215",
+       "$ 2,793,410",
+       "$ 1,851,537",
+       "$ 1,079,063"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "GREAT NEIGHBORHOODS INFRASTRUCTURE",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1,789,610",
+       "2,564,995",
+       "1,750,000",
+       "1,000,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "NEIGHBORHOOD ENGAGEMENT AND ACTIVATION",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "252,575",
+       "228,415",
+       "101,537",
+       "79,063"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "GREAT NEIGHBORHOODS INFRASTRUCTURE",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "225,974",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "GREAT NEIGHBORHOODS PARKS PROJECTS",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "10,056",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "ECONOMIC VITALITY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2,957,227",
+       "3,251,786",
+       "630,000",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "LISC: AFFORDABLE HOUSING",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1,182,074",
+       "2,677,236",
+       "280,000",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "LISC: ECONOMIC DEVELOPMENT",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1,775,153",
+       "574,550",
+       "350,000",
+       "0"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "YOUTH DEVELOPMENT & EMPLOYMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,274,882",
+       "1,328,125",
+       "1,301,870",
+       "1,215,882"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "YOUTH DEVELOPMENT & EMPLOYMENT",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1,274,882",
+       "1,328,125",
+       "1,301,870",
+       "1,215,882"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "SHARED PROSPERITY KALAMAZOO",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "614,223",
+       "808,163",
+       "91,363",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "SHARED PROSPERITY KALAMAZOO",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "614,223",
+       "808,163",
+       "91,363",
+       "0"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "FOUNDATION FOR EXCELLENCE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "329,055",
+       "448,608",
+       "282,542",
+       "75,564"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "FOUNDATION FOR EXCELLENCE",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "329,055",
+       "448,608",
+       "282,542",
+       "75,564"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "ENVIRONMENTAL RESPONSIBILITY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "84,646",
+       "406,835",
+       "150,548",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "ENVIRONMENTAL RESPONSIBILITY",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "84,646",
+       "406,835",
+       "150,548",
+       "0"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "SAFE COMMUNITY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "178,139",
+       "280,942",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "SAFE COMMUNITY",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "140,058",
+       "280,942",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "LEAD SERVICES REPLACEMENT PROGRAM",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "38,081",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "INVITING PUBLIC SPACES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "39,641",
+       "201,127",
+       "150,000",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "INVITING PUBLIC SPACES",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "39,641",
+       "201,127",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "DOWNTN INVITG & ACCESSIBLE PUBLIC SPACES",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "0",
+       "0",
+       "150,000",
+       "0"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "CONNECTED CITY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "21,964",
+       "175,677",
+       "0",
+       "99,500"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "CONNECTED CITY",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "21,964",
+       "175,677",
+       "0",
+       "99,500"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 7,777,992",
+       "$ 9,694,674",
+       "$ 4,457,860",
+       "$ 2,470,009"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 3 Dec, 2026\nBack\nHistory\nReset\nBroken down by\n740 - FOUNDATION FOR EXCELLENCE\nFFE ASPIRATIONAL PROJECTS\nNo Project\nNone\nExpenses\nData\nCollapse All\t2022 Actuals\t2023 Amended Budget\t2023 Adopted Budget\t2024 Budget\nCOMPLETE NEIGHBORHOODS\t$ 2,278,215\t$ 2,793,410\t$ 1,851,537\t$ 1,079,063\n\nGREAT NEIGHBORHOODS INFRASTRUCTURE\n\t1,789,610\t2,564,995\t1,750,000\t1,000,000\n\nNEIGHBORHOOD ENGAGEMENT AND ACTIVATION\n\t252,575\t228,415\t101,537\t79,063\n\nGREAT NEIGHBORHOODS INFRASTRUCTURE\n\t225,974\t0\t0\t0\n\nGREAT NEIGHBORHOODS PARKS PROJECTS\n\t10,056\t0\t0\t0\nECONOMIC VITALITY\t2,957,227\t3,251,786\t630,000"
+   },
+   "clicks": 9,
+   "export_csv": "embed-02-export.csv"
+  }
+ ]
+}

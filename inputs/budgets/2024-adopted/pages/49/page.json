@@ -1,0 +1,1252 @@
+{
+ "n": 49,
+ "page_id": "S6mKe23F9Jl",
+ "title": "Internal Service Fund",
+ "url": "https://stories.opengov.com/kalamazoocity/published/S6mKe23F9Jl",
+ "toc_section_guess": "Informational",
+ "images": [
+  {
+   "file": "img-01.png",
+   "src": "https://stories.opengov.com/kalamazoocity/uploads/64ae4c636138-City_of_Kalamazoo_Logo,_white_Resize3.png",
+   "alt": ""
+  }
+ ],
+ "embeds": [
+  {
+   "k": 1,
+   "src": "https://kalamazoocity.opengov.com/transparency/#/76516/accountType=revenuesVersusExpenses&embed=table&breakdown=types&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=desc&proration=true&saved_view=539989&selection=4D00A2740732917966F5053D2A0B483F&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2024&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "table",
+   "title": "Kalamazoo / FY24 Proposed Budget For Budget Book",
+   "as_shown": {
+    "cols": [
+     "Collapse All",
+     "2022 Actuals",
+     "2023 Amended Budget",
+     "2023 Adopted Budget",
+     "2024 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Revenues",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 15,966,093",
+       "$ 15,941,663",
+       "$ 15,941,663",
+       "$ 16,520,663"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "CHARGES FOR SERVICES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "15,144,558",
+       "15,166,163",
+       "15,166,163",
+       "15,620,163"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER REVENUE",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "931,875",
+       "675,500",
+       "675,500",
+       "675,500"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "INTEREST AND RENTALS",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "-113,541",
+       "100,000",
+       "100,000",
+       "150,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER FINANCING SOURCES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3,200",
+       "0",
+       "0",
+       "75,000"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Expenses",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "16,568,828",
+       "18,584,834",
+       "18,584,834",
+       "19,897,206"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "PERSONNEL SERVICES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "12,728,208",
+       "14,068,100",
+       "14,068,100",
+       "14,512,800"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER SERVICES AND CHARGES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "2,369,463",
+       "3,034,734",
+       "3,034,734",
+       "3,177,406"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER FINANCING USES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "1,449,996",
+       "1,450,000",
+       "1,450,000",
+       "2,175,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "SUPPLIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "21,161",
+       "32,000",
+       "32,000",
+       "32,000"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Revenues Less Expenses",
+      "values": [
+       "$ -602,735",
+       "$ -2,643,171",
+       "$ -2,643,171",
+       "$ -3,376,543"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 3 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nTypes\nSELF-INSURANCE FUND\nData\nCollapse All\t2022 Actuals\t2023 Amended Budget\t2023 Adopted Budget\t2024 Proposed Budget\nRevenues\t$ 15,966,093\t$ 15,941,663\t$ 15,941,663\t$ 16,520,663\nCHARGES FOR SERVICES\t15,144,558\t15,166,163\t15,166,163\t15,620,163\nOTHER REVENUE\t931,875\t675,500\t675,500\t675,500\nINTEREST AND RENTALS\t-113,541\t100,000\t100,000\t150,000\nOTHER FINANCING SOURCES\t3,200\t0\t0\t75,000\n\nExpenses\n\t16,568,828\t18,584,834\t18,584,834\t19,897,206\nPERSONNEL SERVICES\t12,728,208\t14,068,100\t14,068,100\t14,512,800\nOTHER SERVICES AND CHARGES\t2,"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2022 Actuals",
+     "2023 Amended Budget",
+     "2023 Adopted Budget",
+     "2024 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Revenues",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 15,966,093",
+       "$ 15,941,663",
+       "$ 15,941,663",
+       "$ 16,520,663"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "CHARGES FOR SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "15,144,558",
+       "15,166,163",
+       "15,166,163",
+       "15,620,163"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "INTERNAL SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "15,061,395",
+       "15,083,000",
+       "15,083,000",
+       "15,537,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "RISK MANAGEMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "15,061,395",
+       "15,083,000",
+       "15,083,000",
+       "15,537,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "SALES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "83,163",
+       "83,163",
+       "83,163",
+       "83,163"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER REVENUE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "931,875",
+       "675,500",
+       "675,500",
+       "675,500"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "931,875",
+       "675,500",
+       "675,500",
+       "675,500"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "INTEREST AND RENTALS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "-113,541",
+       "100,000",
+       "100,000",
+       "150,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "INTEREST AND INVESTMENT EARNINGS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "-113,541",
+       "100,000",
+       "100,000",
+       "150,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER FINANCING SOURCES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3,200",
+       "0",
+       "0",
+       "75,000"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Expenses",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "16,568,828",
+       "18,584,834",
+       "18,584,834",
+       "19,897,206"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "PERSONNEL SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "12,728,208",
+       "14,068,100",
+       "14,068,100",
+       "14,512,800"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "FRINGE BENEFITS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "12,604,336",
+       "13,765,100",
+       "13,765,100",
+       "14,209,800"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "BENEFITS AND INSURANCE EXPENSES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "11,967,692",
+       "13,031,000",
+       "13,031,000",
+       "13,373,200"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "HEALTH INSURANCE BENEFITS",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "10,204,246",
+       "10,000,000",
+       "10,000,000",
+       "11,100,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "WORKERS COMPENSATION-PAYMENTS",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "773,718",
+       "1,750,000",
+       "1,750,000",
+       "1,000,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "DENTAL INSURANCE BENEFIT COSTS",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "508,505",
+       "528,000",
+       "528,000",
+       "528,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "VOLUNTARY INSURANCE COSTS",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "343,026",
+       "395,000",
+       "395,000",
+       "386,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "HOSPITALIZATION INS. WAIVER",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "236,754",
+       "280,000",
+       "280,000",
+       "280,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "GROUP LIFE INSURANCE BENEFIT COSTS",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "71,243",
+       "78,000",
+       "78,000",
+       "79,200"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "WORKERS COMP. LT LIAB ADJUST",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "-169,800",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "ACCRUED LEAVE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "522,261",
+       "500,000",
+       "500,000",
+       "600,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "ACCUMULATED SICK PAYOFF",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "522,261",
+       "500,000",
+       "500,000",
+       "600,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "OTHER BENEFITS AND TESTING",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "76,788",
+       "112,000",
+       "112,000",
+       "112,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "OTHER BENEFITS AND TESTING",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "63,750",
+       "80,000",
+       "80,000",
+       "80,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "UNEMPLOYMENT",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "13,038",
+       "32,000",
+       "32,000",
+       "32,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "EMPLOYEE BENEFITS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "35,585",
+       "118,100",
+       "118,100",
+       "120,600"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "HEALTH BENEFIT ALLOCATION",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "21,478",
+       "70,000",
+       "70,000",
+       "70,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "WORKERS COMPENSATION ALLOCATION",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "7,998",
+       "28,000",
+       "28,000",
+       "28,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "DENTAL INSURANCE ALLOCATION",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1,233",
+       "6,000",
+       "6,000",
+       "6,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "DEFINED RETIREE HEALTH CONTRIBUTION",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "2,655",
+       "3,500",
+       "3,500",
+       "6,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "HSA CONTRIBUTION",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "0",
+       "5,000",
+       "5,000",
+       "5,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "OTHER FRINGE BENEFIT ALLOCATION",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "2,037",
+       "4,000",
+       "4,000",
+       "4,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "DEFERRED COMPENSATION",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "87",
+       "900",
+       "900",
+       "900"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "GROUP LIFE INSURANCE ALLOCATION",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "96",
+       "700",
+       "700",
+       "700"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "PAYROLL TAXES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2,009",
+       "4,000",
+       "4,000",
+       "4,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "SALARIES & WAGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "123,872",
+       "303,000",
+       "303,000",
+       "303,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER SERVICES AND CHARGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2,369,463",
+       "3,034,734",
+       "3,034,734",
+       "3,177,406"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "INSURANCE SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,360,983",
+       "1,954,000",
+       "1,954,000",
+       "2,072,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "INSURANCE PREMIUMS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,175,235",
+       "1,280,000",
+       "1,280,000",
+       "1,344,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "LIABILITY INSURANCE",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "583,106",
+       "615,000",
+       "615,000",
+       "663,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "BUILDING/FIRE INSURANCE",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "237,294",
+       "256,000",
+       "256,000",
+       "264,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "WORKERS COMPENSATION ACCIDENT",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "212,458",
+       "255,000",
+       "255,000",
+       "255,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "VEHICLE/FLEET INSURANCE",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "142,377",
+       "154,000",
+       "154,000",
+       "162,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "INSURANCE CLAIMS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "61,379",
+       "539,000",
+       "539,000",
+       "593,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "LIABILITY CLAIMS",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "-22,496",
+       "429,000",
+       "429,000",
+       "472,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "VEHICLE CLAIMS",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "83,875",
+       "110,000",
+       "110,000",
+       "121,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "INSURANCE CONTRACTS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "124,369",
+       "135,000",
+       "135,000",
+       "135,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "817,986",
+       "905,700",
+       "905,700",
+       "899,200"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "PROFESSIONAL AND CONTRACTUAL SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "817,986",
+       "905,700",
+       "905,700",
+       "899,200"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER SERVICES AND FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "131,328",
+       "111,934",
+       "111,934",
+       "139,331"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "INTERNAL SERVICES AND FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "131,328",
+       "111,934",
+       "111,934",
+       "139,331"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "RENTALS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "54,998",
+       "54,000",
+       "54,000",
+       "54,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "RENTAL/LEASE PROPERTY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "54,998",
+       "54,000",
+       "54,000",
+       "54,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "UTILITIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3,790",
+       "9,100",
+       "9,100",
+       "9,200"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "UTILITIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3,790",
+       "9,100",
+       "9,100",
+       "9,200"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER OPERATIONAL CHARGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "379",
+       "0",
+       "0",
+       "3,675"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER FINANCING USES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,449,996",
+       "1,450,000",
+       "1,450,000",
+       "2,175,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "TRANSFERS OUT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,449,996",
+       "1,450,000",
+       "1,450,000",
+       "2,175,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "SUPPLIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "21,161",
+       "32,000",
+       "32,000",
+       "32,000"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Revenues Less Expenses",
+      "values": [
+       "$ -602,735",
+       "$ -2,643,171",
+       "$ -2,643,171",
+       "$ -3,376,543"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 3 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nTypes\nSELF-INSURANCE FUND\nData\nCollapse All\t2022 Actuals\t2023 Amended Budget\t2023 Adopted Budget\t2024 Proposed Budget\nRevenues\t$ 15,966,093\t$ 15,941,663\t$ 15,941,663\t$ 16,520,663\nCHARGES FOR SERVICES\t15,144,558\t15,166,163\t15,166,163\t15,620,163\nINTERNAL SERVICES\t15,061,395\t15,083,000\t15,083,000\t15,537,000\nRISK MANAGEMENT\t15,061,395\t15,083,000\t15,083,000\t15,537,000\nSALES\t83,163\t83,163\t83,163\t83,163\nOTHER REVENUE\t931,875\t675,500\t675,500\t675,500\nOTHER\t931,875\t675,500\t675,500\t675,500\nINTEREST AND RENTALS\t-113,541\t100,000\t100,000\t15"
+   },
+   "clicks": 19,
+   "export_csv": "embed-01-export.csv"
+  },
+  {
+   "k": 2,
+   "src": "https://kalamazoocity.opengov.com/transparency/#/76516/accountType=expenses&embed=table&breakdown=2a3f3b47-ffec-4b05-9811-2fa687c6626c&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=desc&proration=true&saved_view=539990&selection=6C0B629F0C3C09C5905F230D2C63CE71&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2024&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "table",
+   "title": "Kalamazoo / FY24 Proposed Budget For Budget Book",
+   "as_shown": {
+    "cols": [
+     "Collapse All",
+     "2022 Actuals",
+     "2023 Amended Budget",
+     "2023 Adopted Budget",
+     "2024 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "NON-DEPARTMENTAL",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "$ 15,118,832",
+       "$ 17,134,834",
+       "$ 17,134,834",
+       "$ 17,722,206"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "GENERAL GOVERNMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,449,996",
+       "1,450,000",
+       "1,450,000",
+       "2,175,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "TRANSFERS OUT AND OTHER FINANCING USES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,449,996",
+       "1,450,000",
+       "1,450,000",
+       "2,175,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "970 - TRANSFERS OUT - OPERATING",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,449,996",
+       "1,450,000",
+       "1,450,000",
+       "2,175,000"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 16,568,828",
+       "$ 18,584,834",
+       "$ 18,584,834",
+       "$ 19,897,206"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 3 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nDepartments\nSELF-INSURANCE FUND\nExpenses\nData\nCollapse All\t2022 Actuals\t2023 Amended Budget\t2023 Adopted Budget\t2024 Proposed Budget\nNON-DEPARTMENTAL\t$ 15,118,832\t$ 17,134,834\t$ 17,134,834\t$ 17,722,206\nGENERAL GOVERNMENT\t1,449,996\t1,450,000\t1,450,000\t2,175,000\nTRANSFERS OUT AND OTHER FINANCING USES\t1,449,996\t1,450,000\t1,450,000\t2,175,000\n970 - TRANSFERS OUT - OPERATING\t1,449,996\t1,450,000\t1,450,000\t2,175,000\nTotal\t$ 16,568,828\t$ 18,584,834\t$ 18,584,834\t$ 19,897,206\n2024 Proposed Budget"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2022 Actuals",
+     "2023 Amended Budget",
+     "2023 Adopted Budget",
+     "2024 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "NON-DEPARTMENTAL",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 15,118,832",
+       "$ 17,134,834",
+       "$ 17,134,834",
+       "$ 17,722,206"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "GENERAL GOVERNMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "15,118,832",
+       "17,134,834",
+       "17,134,834",
+       "17,722,206"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "240 - RISK MANAGEMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "15,118,832",
+       "17,134,834",
+       "17,134,834",
+       "17,722,206"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "HEALTH",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "11,398,712",
+       "11,297,600",
+       "11,297,600",
+       "12,441,200"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "HEALTH",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "10,529,567",
+       "10,376,000",
+       "10,376,000",
+       "11,476,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "HEALTH CLINIC",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "869,145",
+       "921,600",
+       "921,600",
+       "965,200"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "WORKERS COMPENSATION",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,028,565",
+       "2,485,100",
+       "2,485,100",
+       "1,737,600"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "WORKERS COMPENSATION",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1,028,565",
+       "2,485,100",
+       "2,485,100",
+       "1,737,600"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "GENERAL LIABILITY AND INSURANCE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,026,877",
+       "1,614,000",
+       "1,614,000",
+       "1,685,675"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "GENERAL LIABILITY AND INSURANCE",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1,026,877",
+       "1,614,000",
+       "1,614,000",
+       "1,685,675"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "OTHER FRINGE BENEFITS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "599,406",
+       "612,000",
+       "612,000",
+       "712,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "OTHER FRINGE BENEFITS",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "599,406",
+       "612,000",
+       "612,000",
+       "712,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "DENTAL",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "508,505",
+       "528,000",
+       "528,000",
+       "528,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "DENTAL",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "508,505",
+       "528,000",
+       "528,000",
+       "528,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "VOLUNTARY INSURANCE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "425,440",
+       "486,200",
+       "486,200",
+       "478,400"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "VOLUNTARY INSURANCE",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "425,440",
+       "486,200",
+       "486,200",
+       "478,400"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "RISK MANAGEMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "131,328",
+       "111,934",
+       "111,934",
+       "139,331"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "GENERAL GOVERNMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,449,996",
+       "1,450,000",
+       "1,450,000",
+       "2,175,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "TRANSFERS OUT AND OTHER FINANCING USES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,449,996",
+       "1,450,000",
+       "1,450,000",
+       "2,175,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "970 - TRANSFERS OUT - OPERATING",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,449,996",
+       "1,450,000",
+       "1,450,000",
+       "2,175,000"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 16,568,828",
+       "$ 18,584,834",
+       "$ 18,584,834",
+       "$ 19,897,206"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 3 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nDepartments\nSELF-INSURANCE FUND\nExpenses\nData\nCollapse All\t2022 Actuals\t2023 Amended Budget\t2023 Adopted Budget\t2024 Proposed Budget\nNON-DEPARTMENTAL\t$ 15,118,832\t$ 17,134,834\t$ 17,134,834\t$ 17,722,206\nGENERAL GOVERNMENT\t15,118,832\t17,134,834\t17,134,834\t17,722,206\n240 - RISK MANAGEMENT\t15,118,832\t17,134,834\t17,134,834\t17,722,206\nHEALTH\t11,398,712\t11,297,600\t11,297,600\t12,441,200\n\nHEALTH\n\t10,529,567\t10,376,000\t10,376,000\t11,476,000\n\nHEALTH CLINIC\n\t869,145\t921,600\t921,600\t965,200\nWORKERS COMPENSATION\t1,028,565\t2,485,100\t2,485,10"
+   },
+   "clicks": 7,
+   "export_csv": "embed-02-export.csv"
+  }
+ ]
+}
