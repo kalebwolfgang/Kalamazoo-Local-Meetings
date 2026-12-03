@@ -4,7 +4,7 @@
 import pdfplumber,re,sys,json
 pdf=pdfplumber.open(sys.argv[1]); out=[]
 HEAD=['PRIOR','AMENDED','Y1','Y2','Y3','Y4','Y5','TOTAL']
-cent=None
+cent=None; X_START=245; X_FUND=292
 NUM=re.compile(r'^(\(?[\d,]+\)?|[-‐]|#+)$')
 for pn,p in enumerate(pdf.pages,1):
     ws=p.extract_words(keep_blank_chars=False,use_text_flow=False)
@@ -22,8 +22,14 @@ for pn,p in enumerate(pdf.pages,1):
         elif t=='AMENDED': hdr['AMENDED']=c
         elif t=='TOTAL' and w['top']<140 and 'TOTAL' not in hdr: hdr['TOTAL']=c
         elif re.fullmatch(r'20\d\d',t) and w['top']<140 and w['x0']>440: hdr.setdefault('years',[]).append(c)
+    if 'AMENDED' in hdr and 'years' in hdr:
+        # "AMENDED 2023" (2024 list) puts a year word right after AMENDED: it is not a year column
+        hdr['years']=[y for y in hdr['years'] if y-hdr['AMENDED']>45]
+    for w in ws:
+        if w['top']<140 and w['text'] in ('START','FUNDING'): hdr[w['text']]=w['x0']
     if 'PRIOR' in hdr and len(hdr.get('years',[]))>=5:
-        ys=sorted(hdr['years'])[:5]; cent=[hdr['PRIOR'],hdr['AMENDED']]+ys+[hdr['TOTAL']]
+        ys=sorted(hdr['years'])[:5]
+        X_START=max(245, hdr.get('START',255)-10); X_FUND=min(292, hdr.get('FUNDING',302)-10); cent=[hdr['PRIOR'],hdr['AMENDED']]+ys+[hdr['TOTAL']]
         out.append(f'--- page {pn} --- columns at '+','.join(str(round(x)) for x in cent))
     else: out.append(f'--- page {pn} ---')
     hashdr='columns' in out[-1]
@@ -48,11 +54,11 @@ for pn,p in enumerate(pdf.pages,1):
         if not code and rest and rest[0]['text'].upper().startswith('TOTAL'):
             name=' '.join(w['text'] for w in rest); start=fund=''
         elif not code:
-            name=' '.join(w['text'] for w in rest if w['x0']<292); start=''; fund=' '.join(w['text'] for w in rest if w['x0']>=292)
+            name=' '.join(w['text'] for w in rest if w['x0']<X_FUND); start=''; fund=' '.join(w['text'] for w in rest if w['x0']>=X_FUND)
         else:
-            name=' '.join(w['text'] for w in rest if w['x0']<245)
-            start=' '.join(w['text'] for w in rest if 245<=w['x0']<292)
-            fund=' '.join(w['text'] for w in rest if w['x0']>=292)
+            name=' '.join(w['text'] for w in rest if w['x0']<X_START)
+            start=' '.join(w['text'] for w in rest if X_START<=w['x0']<X_FUND)
+            fund=' '.join(w['text'] for w in rest if w['x0']>=X_FUND)
         parts=([code] if code else [])+[name]+([start] if start else [])+([fund] if fund else [])
         out.append(' | '.join(parts+cells))
 open(sys.argv[2],'w').write('\n'.join(out)+'\n')

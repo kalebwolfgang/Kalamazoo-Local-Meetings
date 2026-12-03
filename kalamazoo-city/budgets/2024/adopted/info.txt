@@ -1,0 +1,40 @@
+City of Kalamazoo 2024 Adopted Budget (fiscal year January 1 to December 31, 2024)
+
+Kind: Adopted budget, as an OpenGov online budget book (no PDF version was found).
+Original: https://stories.opengov.com/kalamazoocity/published/TSb3ASrY6 (this older book has a table of contents page; each page is its own OpenGov story, linked in index.csv)
+Linked from: the City's City Budgets page ("2024 Adopted Budget").
+Transmittal letter: from James K. Ritsema, ICMA-CM, City Manager, dated December 1, 2023 (page 2).
+Saved: December 3, 2026, by the raw-inputs download job (taught that day to read this older table of contents).
+
+Where it came up at the City Commission (see those meeting folders; the archive starts in January 2024, so the December 2023 budget meetings are not in it yet):
+- January 2, 2024 Business Meeting, F1: public hearing on the Fiscal Year 2024 Proposed Budget (no action).
+- January 22, 2024 Business Meeting, H1: resolution adopting the 2024 appropriation and millage and an interim appropriation for 2025 (adopted 7-0, without the $1.65 million ARPA allocation for Arcadia Creek Festival Place), with the component unit budgets and fee resolutions as H1a to H1i; H2: the 2024 Foundation for Excellence agreement (7-0).
+
+What is here:
+- pages/: all 58 pages of the book in table of contents order, with every table typed out in full where it sits on the page and every picture typed in or described. index.csv lists the pages with their section and link.
+- tables/: every OpenGov table on its own, one CSV per table (70 tables, including 4 data lists).
+- pictures.csv: the 190 pictures (the City logo at the top of 57 pages is one picture file; 36 pictures are the same files as in the 2025 or 2026 Adopted Budget and reuse those descriptions). Many tables are pictures (fund balance, tax levy, debt schedule, FFE and ARPA project lists, the five-year plans and assumptions, performance measures, prior year project measures, the capital program tables and project descriptions, the component unit budgets), so they are typed in here in full.
+- checks.txt: the check of every OpenGov table against OpenGov's own export.
+
+How the tables and pictures were read:
+- 66 OpenGov breakdown tables were opened to the lowest level OpenGov offers, and the 4 data lists (full-time and part-time headcount, and the 460-line position count shown twice on page 11) were read row by row; the row counts match the count OpenGov shows. Four tables differ from the export by one number each, all rounding: 0.05 in the export of tables 16.4 and 18.1, and -516,777 against -516,778 in tables 19.2 and 19.4.
+- Table pictures: the text was read by software and then checked against each picture by eye on December 3, 2026. Every capital program picture (pages 42 to 47) was matched line by line to the 2024 CIP list PDF (see ../cip/checks.txt). Numeric tables were checked for arithmetic (rows to totals, revenue less expenditure, beginning plus change to ending balance).
+- Page 44 is a page from the FY 2021 Adopted Budget (see below). Judgment call (December 3, 2026): its three Local Streets capital tables (2020 to 2025) are described, not typed in line by line; they will be typed in when the 2021 budget is added.
+- Photos are described briefly; people are not named unless the page names them.
+
+Checks (December 3, 2026):
+- All 66 breakdown tables match OpenGov's own export, apart from the four one-number rounding differences above.
+- The typed table pictures add up, apart from $1 rounding differences listed in each picture's note, and the points under "Possible record issues" below.
+
+Possible record issues (only possible; they may have a plain explanation). For each: Who made it: the book does not name who made each page or picture; the Budget Process and Policies page (page 4) says department directors submit their budget requests, Management Services does a technical review, and the City Manager prepares and submits the recommended budget (the transmittal letter, dated December 1, 2023, is from City Manager James K. Ritsema). Who approved it: the City Commission adopted the 2024 budget on January 22, 2024 (H1, 7-0, without the $1.65 million ARPA allocation for Arcadia Creek Festival Place; the action minutes give no resolution number).
+(Each one is also a row in audit.csv: category "Budget mistake", or "CIP list mistake" for the two that are also in the CIP list PDF.)
+- Possible record issue: Projected Fund Balance (page 10): the TOTAL SPECIAL REVENUE row does not add up from the six rows above it (resources 23,702,076 printed, the rows add to 29,879,180; expenditures 23,609,993 printed, 30,250,125 added; over/under (479,446) printed, (370,945) added; December 31 balance 19,246,761 printed, 18,780,341 added), and within the row 19,151,286 plus 23,702,076 less 23,609,993 is 19,243,369, not 19,246,761. The TOTAL GOVERNMENTAL and TOTAL ALL FUNDS rows are built on the printed numbers. The 2025 Adopted Budget has the same kind of problem in the same row.
+- Possible record issue: Budget Overview (page 7): the "2024 Capital Funding by Source" chart adds to $77,555,874, but the "Capital Improvement by Fund" chart under it adds to $77,510,874, $45,000 less. The by-fund amounts match the 2024 columns of the capital program tables; the page does not explain the $45,000.
+- Possible record issue: General Fund Capital Program (page 42), project description table: the TOTAL GENERAL CAPITAL IMPROVEMENT line prints 26,326,010, but its four section totals add to 28,326,010, which is also the 2024 to 2028 total in the capital program table on the same page and in the CIP list. Every project and section amount matches.
+- Possible record issue: Debt Service Summary (page 13), debt service schedule: the 2023 Capital Improvement bonds are shown as "Dated: 9/20/22", the same date as the 2022 Capital Improvement bonds; the 2025 Adopted Budget shows the 2023 bonds dated 10/5/23. This is only possible: the 2024 schedule itself does not show another date.
+- Possible record issue: the table of contents has an empty, untitled link (between "Major Streets Capital Program" and "Local Streets Capital Program") to a page from the FY 2021 Adopted Budget, "17.20 - FY 2021 Adopted Budget - Local Streets Capital Improvement Plan & Fund Summaries" (page 44 here). A reader who follows it sees 2021 Local Streets tables inside the 2024 book.
+- Possible record issue: the Capital Improvement Program five year plan (page 41) shows 2024 resources of 12,682,042 and expenditures of 13,727,557, while the Projected Fund Balance table (page 10) shows the Capital Improvement Program with 13,407,042 and 14,452,557, each $725,000 more. This is only possible: the two tables may count different things, and the book does not say.
+- Possible record issue (also in the CIP list; see ../cip/info.txt): Major Streets capital program (page 43): TWO WAY CONVERSION OVERSIGHT (RAISE), funded by FFE, shows 320,000 for Amended 2023 but no total, so the fund's total project budget leaves the 320,000 out, and the funding source table has no FFE line (its Amended 2023 total is 320,000 less than the project total).
+- Possible record issue (also in the CIP list): Local Streets capital program (page 45): the total project budget of the TOTAL and TOTAL BY FUNDING SOURCE lines (5,281,468) leaves out the Amended 2023 column (2,925,375); the line's own columns and the project totals above it add to 8,206,844.
+
+Smaller points noted in the picture descriptions (not counted as record issues): in the taxable value table the 2024 to 2028 revenue lines are about 0.015% higher than taxable value times the millage; in the General Fund five year plan the Total Other Revenues for 2025 to 2028 are $1 to $4 more than their lines; the 2024 GFOA award certificate on page 3 is the one for the fiscal year beginning January 1, 2023; the Public Services performance measures show major street PASER improvement of 11% (2022) and -13% (2023 through September), and main breaks of 106 (2022) and 74 (2023 through September).

@@ -101,6 +101,9 @@ for p in pages:
         a.decompose()
     sec = section_of.get(p['page_id'], p.get('toc_section_guess', ''))
     link = f"{book_url}?currentPageId={p['page_id']}"
+    # Older books (2024 and before) link each page as its own story (.../kalamazoocity/published/ID)
+    if book_url.split('/published/')[0].rstrip('/').count('/') == 3 and p.get('url'):
+        link = p['url']
     fname = f"{tag}-{slug(p['title'])}.md"
     embeds = {e['k']: e for e in meta.get('embeds', [])}
     images = {im['src']: im for im in meta.get('images', [])}
@@ -172,7 +175,8 @@ for p in pages:
             ours = {num(v) for r in rows + foot for v in r['values'] if num(v)}
             missing = ours - vals
             extra = vals - ours
-            checks.append(f"{tag} table {tno}: {len(rows)} lines; numbers in the table but not in OpenGov's export: {len(missing)}; numbers in the export but not in the table: {len(extra)}")
+            checks.append(f"{tag} table {tno}: {len(rows)} lines; numbers in the table but not in OpenGov's export: {len(missing)}; numbers in the export but not in the table: {len(extra)}"
+                          + (f" (in the table only: {', '.join(str(x) for x in sorted(missing)[:6])}; in the export only: {', '.join(str(x) for x in sorted(extra)[:6])})" if missing or extra else ''))
         else:
             checks.append(f"{tag} table {tno}: {len(rows)} lines; no OpenGov export to compare ({e.get('export_error', 'missing')})")
 

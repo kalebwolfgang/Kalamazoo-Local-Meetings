@@ -1,0 +1,9 @@
+page,page_title,table,table_title,row,level,path,line,shown_when_page_opens,2022 Actuals,2023 Amended Budget,2023 Adopted Budget,2024 Proposed Budget
+32,Public Safety - General and Special Revenue Funds,32.2,Public Safety - Expenditures by Fund,1,0,GENERAL FUND,GENERAL FUND,yes,"$ 34,489,834","$ 34,747,540","$ 34,493,199","$ 36,860,241"
+32,Public Safety - General and Special Revenue Funds,32.2,Public Safety - Expenditures by Fund,2,1,GENERAL FUND > GENERAL FUND,GENERAL FUND,yes,"34,489,834","34,747,540","34,493,199","36,860,241"
+32,Public Safety - General and Special Revenue Funds,32.2,Public Safety - Expenditures by Fund,3,0,GRANTS AND DONATIONS,GRANTS AND DONATIONS,yes,"147,589","932,624",0,"2,352"
+32,Public Safety - General and Special Revenue Funds,32.2,Public Safety - Expenditures by Fund,4,1,GRANTS AND DONATIONS > GRANT FUND,GRANT FUND,no,"115,817","597,088",0,"2,352"
+32,Public Safety - General and Special Revenue Funds,32.2,Public Safety - Expenditures by Fund,5,1,GRANTS AND DONATIONS > DONATIONS FUND,DONATIONS FUND,no,"31,772","335,536",0,0
+32,Public Safety - General and Special Revenue Funds,32.2,Public Safety - Expenditures by Fund,6,0,OTHER SPECIAL REVENUE,OTHER SPECIAL REVENUE,yes,"233,109","279,759","279,759","164,664"
+32,Public Safety - General and Special Revenue Funds,32.2,Public Safety - Expenditures by Fund,7,1,OTHER SPECIAL REVENUE > DRUG LAW ENFORCEMENT FUND,DRUG LAW ENFORCEMENT FUND,no,"233,109","279,759","279,759","164,664"
+32,Public Safety - General and Special Revenue Funds,32.2,Public Safety - Expenditures by Fund,8,,Total,Total,yes (line at the foot of the table),"$ 34,870,533","$ 35,959,923","$ 34,772,958","$ 37,027,257"

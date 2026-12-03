@@ -1,0 +1,20 @@
+City of Kalamazoo Capital Improvement Program List 2024 (covers 2024 to 2028)
+
+Kind: Capital Improvement Program (CIP) list, a 12-page PDF with a text layer.
+Original: https://www.kalamazoocity.org/files/assets/public/v/1/financial-documents/cip/capital-improvement-program-2024.pdf
+Linked from: the City's Budgets and Financial Reports page.
+PDF dates: created November 22, 2023 and changed December 5, 2023 (from the file's own information).
+Saved: December 3, 2026. The PDF itself is not kept here (the City hosts the original).
+
+What is here:
+- cip.txt: the full text of all 12 pages, with the layout kept so the columns line up. On some pages the last column runs past the text width, so a few totals are cut off in cip.txt (for example 29,63 for 29,637); the full numbers are in the 2024 Adopted Budget's typed pictures.
+- checks.txt: how it compares with the 2024 Adopted Budget book.
+
+Checks (December 3, 2026): 390 of the 391 project lines appear in the book's capital program pictures (pages 42, 43, 45, 46 and 47) with the same code, name and amounts; the last one (wat0500410 NORTHSIDE #1 NON-COPPER SVC (DWRF 22), BOND) has no amounts in either document. Details are in checks.txt.
+
+Possible record issues (only possible; they may have a plain explanation). The book's pictures show the same lines, so each is also listed in ../adopted/info.txt.
+(Each one is also a row in audit.csv, category "CIP list mistake".)
+- Possible record issue: Major Streets: mst0100288 TWO WAY CONVERSION OVERSIGHT (RAISE), funding source FFE, shows 320,000 for Amended 2023 but a blank total project budget. The TOTAL CAPITAL IMPROVEMENT PROJECTS total project budget (85,445,972) leaves the 320,000 out (its own columns add to 85,765,973), and the funding source table has no FFE line, so its Amended 2023 total (18,981,608) is 320,000 less than the project total (19,301,608). Who made it: the PDF does not say who prepared it. Who approved it: the record here does not show a separate vote on the list; the capital budget is part of the 2024 budget the City Commission adopted on January 22, 2024 (H1, 7-0).
+- Possible record issue: Local Streets: the total project budget of TOTAL CAPITAL IMPROVEMENT PROJECTS and of TOTAL BY FUNDING SOURCE (5,281,468) leaves out the Amended 2023 column (2,925,375); the line's own columns and the project totals above it add to 8,206,844. Who made it: the PDF does not say who prepared it. Who approved it: the record here does not show a separate vote on the list; the capital budget is part of the 2024 budget the City Commission adopted on January 22, 2024 (H1, 7-0).
+
+Other differences are $1 and look like rounding (listed in checks.txt). Spelling is as printed (for example "ATENNA").

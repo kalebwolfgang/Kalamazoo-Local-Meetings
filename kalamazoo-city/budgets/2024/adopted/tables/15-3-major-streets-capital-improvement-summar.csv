@@ -1,0 +1,37 @@
+page,page_title,table,table_title,row,level,path,line,shown_when_page_opens,2022 Actuals,2023 Amended Budget,2023 Adopted Budget,2024 Proposed Budget
+15,Special Revenue Funds,15.3,Major Streets - Capital Improvement Summary,1,0,Revenues,Revenues,yes,"$ 7,447,316","$ 27,527,744","$ 17,094,810","$ 6,193,050"
+15,Special Revenue Funds,15.3,Major Streets - Capital Improvement Summary,2,1,Revenues > OTHER FINANCING SOURCES,OTHER FINANCING SOURCES,yes,"7,066,642","18,554,837","9,076,811","5,399,450"
+15,Special Revenue Funds,15.3,Major Streets - Capital Improvement Summary,3,2,Revenues > OTHER FINANCING SOURCES > DEBT FINANCING,DEBT FINANCING,yes,"5,181,345","6,726,817","6,726,817","5,399,450"
+15,Special Revenue Funds,15.3,Major Streets - Capital Improvement Summary,4,3,Revenues > OTHER FINANCING SOURCES > DEBT FINANCING > PROCEEDS FROM SALE OF BONDS/NOTES,PROCEEDS FROM SALE OF BONDS/NOTES,no,"4,595,000","6,726,817","6,726,817","5,399,450"
+15,Special Revenue Funds,15.3,Major Streets - Capital Improvement Summary,5,4,Revenues > OTHER FINANCING SOURCES > DEBT FINANCING > PROCEEDS FROM SALE OF BONDS/NOTES > BOND PROCEEDS,BOND PROCEEDS,no,"4,595,000","6,726,817","6,726,817","5,399,450"
+15,Special Revenue Funds,15.3,Major Streets - Capital Improvement Summary,6,3,Revenues > OTHER FINANCING SOURCES > DEBT FINANCING > PREMIUM ON BONDS OR NOTES,PREMIUM ON BONDS OR NOTES,no,"586,345",0,0,0
+15,Special Revenue Funds,15.3,Major Streets - Capital Improvement Summary,7,2,Revenues > OTHER FINANCING SOURCES > INTERFUND TRANSFERS IN,INTERFUND TRANSFERS IN,yes,"1,885,297","11,828,020","2,349,994",0
+15,Special Revenue Funds,15.3,Major Streets - Capital Improvement Summary,8,1,Revenues > FEDERAL GRANTS,FEDERAL GRANTS,yes,"7,459","3,351,299","8,017,999","473,600"
+15,Special Revenue Funds,15.3,Major Streets - Capital Improvement Summary,9,2,Revenues > FEDERAL GRANTS > FEDERAL GRANTS AND REVENUES,FEDERAL GRANTS AND REVENUES,yes,"7,459","3,351,299","8,017,999","473,600"
+15,Special Revenue Funds,15.3,Major Streets - Capital Improvement Summary,10,3,Revenues > FEDERAL GRANTS > FEDERAL GRANTS AND REVENUES > FEDERAL GRANTS - HIGHWAY AND STREETS,FEDERAL GRANTS - HIGHWAY AND STREETS,yes,"7,459","3,351,299","8,017,999","473,600"
+15,Special Revenue Funds,15.3,Major Streets - Capital Improvement Summary,11,1,Revenues > OTHER REVENUE,OTHER REVENUE,yes,0,"5,541,464",0,0
+15,Special Revenue Funds,15.3,Major Streets - Capital Improvement Summary,12,2,Revenues > OTHER REVENUE > USE OF RESERVES (BUDGET ONLY),USE OF RESERVES (BUDGET ONLY),no,0,"5,470,008",0,0
+15,Special Revenue Funds,15.3,Major Streets - Capital Improvement Summary,13,3,Revenues > OTHER REVENUE > USE OF RESERVES (BUDGET ONLY) > USE OF RESERVES (BUDGET ONLY),USE OF RESERVES (BUDGET ONLY),no,0,"5,470,008",0,0
+15,Special Revenue Funds,15.3,Major Streets - Capital Improvement Summary,14,2,Revenues > OTHER REVENUE > CONTRIBUTIONS AND DONATIONS,CONTRIBUTIONS AND DONATIONS,no,0,"71,456",0,0
+15,Special Revenue Funds,15.3,Major Streets - Capital Improvement Summary,15,1,Revenues > STATE GRANTS,STATE GRANTS,yes,"373,215",541,0,"320,000"
+15,Special Revenue Funds,15.3,Major Streets - Capital Improvement Summary,16,2,Revenues > STATE GRANTS > STATE GRANTS AND REVENUES,STATE GRANTS AND REVENUES,no,"373,215",541,0,"320,000"
+15,Special Revenue Funds,15.3,Major Streets - Capital Improvement Summary,17,1,Revenues > CONTRIBUTION FROM LOCAL UNITS,CONTRIBUTION FROM LOCAL UNITS,yes,0,"79,602",0,0
+15,Special Revenue Funds,15.3,Major Streets - Capital Improvement Summary,18,0,Expenses,Expenses,yes,"8,714,648","27,527,744","17,094,810","6,193,050"
+15,Special Revenue Funds,15.3,Major Streets - Capital Improvement Summary,19,1,Expenses > OTHER SERVICES AND CHARGES,OTHER SERVICES AND CHARGES,yes,"8,466,464","6,140,613","16,958,297","3,481,221"
+15,Special Revenue Funds,15.3,Major Streets - Capital Improvement Summary,20,2,Expenses > OTHER SERVICES AND CHARGES > SERVICES,SERVICES,no,"8,452,510","6,129,416","16,958,297","3,481,221"
+15,Special Revenue Funds,15.3,Major Streets - Capital Improvement Summary,21,3,Expenses > OTHER SERVICES AND CHARGES > SERVICES > PROFESSIONAL AND CONTRACTUAL SERVICES,PROFESSIONAL AND CONTRACTUAL SERVICES,no,"8,452,510","6,129,416","16,958,297","3,481,221"
+15,Special Revenue Funds,15.3,Major Streets - Capital Improvement Summary,22,2,Expenses > OTHER SERVICES AND CHARGES > RENTALS,RENTALS,no,"13,954","11,197",0,0
+15,Special Revenue Funds,15.3,Major Streets - Capital Improvement Summary,23,1,Expenses > CAPITAL OUTLAY,CAPITAL OUTLAY,yes,"16,286","21,315,388",0,"2,638,281"
+15,Special Revenue Funds,15.3,Major Streets - Capital Improvement Summary,24,2,Expenses > CAPITAL OUTLAY > CAPITAL OUTLAY,CAPITAL OUTLAY,no,"16,286","21,315,388",0,"2,638,281"
+15,Special Revenue Funds,15.3,Major Streets - Capital Improvement Summary,25,1,Expenses > SUPPLIES,SUPPLIES,yes,"197,708","34,101","100,000","43,481"
+15,Special Revenue Funds,15.3,Major Streets - Capital Improvement Summary,26,2,Expenses > SUPPLIES > OPERATING SUPPLIES,OPERATING SUPPLIES,no,"197,708","34,101","100,000","43,481"
+15,Special Revenue Funds,15.3,Major Streets - Capital Improvement Summary,27,1,Expenses > PERSONNEL SERVICES,PERSONNEL SERVICES,yes,"34,190","37,641","36,513","30,067"
+15,Special Revenue Funds,15.3,Major Streets - Capital Improvement Summary,28,2,Expenses > PERSONNEL SERVICES > SALARIES & WAGES,SALARIES & WAGES,yes,"25,153","27,051","26,838","22,044"
+15,Special Revenue Funds,15.3,Major Streets - Capital Improvement Summary,29,3,Expenses > PERSONNEL SERVICES > SALARIES & WAGES > BASE PAY,BASE PAY,no,"23,548","24,531","25,246","18,998"
+15,Special Revenue Funds,15.3,Major Streets - Capital Improvement Summary,30,4,Expenses > PERSONNEL SERVICES > SALARIES & WAGES > BASE PAY > BASE PAY - FULL TIME,BASE PAY - FULL TIME,no,"23,288","22,574","24,986","17,073"
+15,Special Revenue Funds,15.3,Major Streets - Capital Improvement Summary,31,4,Expenses > PERSONNEL SERVICES > SALARIES & WAGES > BASE PAY > TEMPORARY PAY - REGULAR,TEMPORARY PAY - REGULAR,no,260,"1,958",260,"1,925"
+15,Special Revenue Funds,15.3,Major Streets - Capital Improvement Summary,32,3,Expenses > PERSONNEL SERVICES > SALARIES & WAGES > OVERTIME,OVERTIME,no,"1,488","2,467","1,592","3,046"
+15,Special Revenue Funds,15.3,Major Streets - Capital Improvement Summary,33,4,Expenses > PERSONNEL SERVICES > SALARIES & WAGES > OVERTIME > OVERTIME- FULL TIME,OVERTIME- FULL TIME,no,"1,488","2,467","1,592","3,046"
+15,Special Revenue Funds,15.3,Major Streets - Capital Improvement Summary,34,3,Expenses > PERSONNEL SERVICES > SALARIES & WAGES > OTHER PAY,OTHER PAY,no,117,53,0,0
+15,Special Revenue Funds,15.3,Major Streets - Capital Improvement Summary,35,2,Expenses > PERSONNEL SERVICES > FRINGE BENEFITS,FRINGE BENEFITS,yes,"9,038","10,589","9,675","8,023"
+15,Special Revenue Funds,15.3,Major Streets - Capital Improvement Summary,36,,Revenues Less Expenses,Revenues Less Expenses,yes (line at the foot of the table),"$ -1,267,332",$ 0,$ 0,$ 0

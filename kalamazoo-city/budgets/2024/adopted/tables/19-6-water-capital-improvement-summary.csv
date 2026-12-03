@@ -1,0 +1,29 @@
+page,page_title,table,table_title,row,level,path,line,shown_when_page_opens,2022 Actuals,2023 Amended Budget,2023 Adopted Budget,2024 Proposed Budget
+19,Enterprise Funds,19.6,Water - Capital Improvement Summary,1,0,Revenues,Revenues,yes,"$ 33,007,310","$ 98,349,596","$ 58,034,000","$ 46,859,500"
+19,Enterprise Funds,19.6,Water - Capital Improvement Summary,2,1,Revenues > OTHER FINANCING SOURCES,OTHER FINANCING SOURCES,yes,"31,997,494","34,273,000","34,273,000","30,369,000"
+19,Enterprise Funds,19.6,Water - Capital Improvement Summary,3,2,Revenues > OTHER FINANCING SOURCES > DEBT FINANCING,DEBT FINANCING,no,"31,997,494","34,273,000","34,273,000","30,369,000"
+19,Enterprise Funds,19.6,Water - Capital Improvement Summary,4,1,Revenues > STATE GRANTS,STATE GRANTS,yes,"160,879","22,591,582","20,200,000","15,397,500"
+19,Enterprise Funds,19.6,Water - Capital Improvement Summary,5,2,Revenues > STATE GRANTS > STATE GRANTS AND REVENUES,STATE GRANTS AND REVENUES,no,"160,879","22,591,582","20,200,000","15,397,500"
+19,Enterprise Funds,19.6,Water - Capital Improvement Summary,6,1,Revenues > OTHER REVENUE,OTHER REVENUE,yes,"848,937","33,469,613","2,561,000","1,093,000"
+19,Enterprise Funds,19.6,Water - Capital Improvement Summary,7,2,Revenues > OTHER REVENUE > USE OF RESERVES (BUDGET ONLY),USE OF RESERVES (BUDGET ONLY),no,0,"29,269,934",0,0
+19,Enterprise Funds,19.6,Water - Capital Improvement Summary,8,3,Revenues > OTHER REVENUE > USE OF RESERVES (BUDGET ONLY) > USE OF RESERVES (BUDGET ONLY),USE OF RESERVES (BUDGET ONLY),no,0,"29,269,934",0,0
+19,Enterprise Funds,19.6,Water - Capital Improvement Summary,9,2,Revenues > OTHER REVENUE > CONTRIBUTIONS AND DONATIONS,CONTRIBUTIONS AND DONATIONS,no,"848,937","4,199,678","2,561,000","1,093,000"
+19,Enterprise Funds,19.6,Water - Capital Improvement Summary,10,1,Revenues > FEDERAL GRANTS,FEDERAL GRANTS,yes,0,"8,015,402","1,000,000",0
+19,Enterprise Funds,19.6,Water - Capital Improvement Summary,11,0,Expenses,Expenses,yes,"17,929,869","98,280,983","58,034,000","46,859,500"
+19,Enterprise Funds,19.6,Water - Capital Improvement Summary,12,1,Expenses > CAPITAL OUTLAY,CAPITAL OUTLAY,yes,"81,168","87,127,454","58,034,000","25,837,703"
+19,Enterprise Funds,19.6,Water - Capital Improvement Summary,13,2,Expenses > CAPITAL OUTLAY > CAPITAL OUTLAY,CAPITAL OUTLAY,no,"81,168","87,127,454","58,034,000","25,837,703"
+19,Enterprise Funds,19.6,Water - Capital Improvement Summary,14,1,Expenses > OTHER SERVICES AND CHARGES,OTHER SERVICES AND CHARGES,yes,"16,816,598","10,494,382",0,"21,021,797"
+19,Enterprise Funds,19.6,Water - Capital Improvement Summary,15,2,Expenses > OTHER SERVICES AND CHARGES > SERVICES,SERVICES,no,"16,713,618","10,407,899",0,"21,021,797"
+19,Enterprise Funds,19.6,Water - Capital Improvement Summary,16,3,Expenses > OTHER SERVICES AND CHARGES > SERVICES > PROFESSIONAL AND CONTRACTUAL SERVICES,PROFESSIONAL AND CONTRACTUAL SERVICES,no,"16,713,618","10,407,899",0,"21,021,797"
+19,Enterprise Funds,19.6,Water - Capital Improvement Summary,17,2,Expenses > OTHER SERVICES AND CHARGES > RENTALS,RENTALS,no,"102,981","86,483",0,0
+19,Enterprise Funds,19.6,Water - Capital Improvement Summary,18,1,Expenses > PERSONNEL SERVICES,PERSONNEL SERVICES,yes,"528,181","587,631",0,0
+19,Enterprise Funds,19.6,Water - Capital Improvement Summary,19,2,Expenses > PERSONNEL SERVICES > SALARIES & WAGES,SALARIES & WAGES,no,"386,767","423,210",0,0
+19,Enterprise Funds,19.6,Water - Capital Improvement Summary,20,3,Expenses > PERSONNEL SERVICES > SALARIES & WAGES > BASE PAY,BASE PAY,no,"330,610","372,096",0,0
+19,Enterprise Funds,19.6,Water - Capital Improvement Summary,21,4,Expenses > PERSONNEL SERVICES > SALARIES & WAGES > BASE PAY > BASE PAY - FULL TIME,BASE PAY - FULL TIME,no,"330,610","371,872",0,0
+19,Enterprise Funds,19.6,Water - Capital Improvement Summary,22,4,Expenses > PERSONNEL SERVICES > SALARIES & WAGES > BASE PAY > TEMPORARY PAY - REGULAR,TEMPORARY PAY - REGULAR,no,0,224,0,0
+19,Enterprise Funds,19.6,Water - Capital Improvement Summary,23,3,Expenses > PERSONNEL SERVICES > SALARIES & WAGES > OVERTIME,OVERTIME,no,"41,060","42,191",0,0
+19,Enterprise Funds,19.6,Water - Capital Improvement Summary,24,4,Expenses > PERSONNEL SERVICES > SALARIES & WAGES > OVERTIME > OVERTIME- FULL TIME,OVERTIME- FULL TIME,no,"41,060","42,191",0,0
+19,Enterprise Funds,19.6,Water - Capital Improvement Summary,25,3,Expenses > PERSONNEL SERVICES > SALARIES & WAGES > OTHER PAY,OTHER PAY,no,"15,097","8,923",0,0
+19,Enterprise Funds,19.6,Water - Capital Improvement Summary,26,2,Expenses > PERSONNEL SERVICES > FRINGE BENEFITS,FRINGE BENEFITS,no,"141,413","164,421",0,0
+19,Enterprise Funds,19.6,Water - Capital Improvement Summary,27,1,Expenses > SUPPLIES,SUPPLIES,yes,"503,922","71,516",0,0
+19,Enterprise Funds,19.6,Water - Capital Improvement Summary,28,,Revenues Less Expenses,Revenues Less Expenses,yes (line at the foot of the table),"$ 15,077,441","$ 68,613",$ 0,$ 0

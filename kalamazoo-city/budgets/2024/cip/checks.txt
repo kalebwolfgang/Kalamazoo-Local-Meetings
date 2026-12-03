@@ -1,0 +1,16 @@
+Checks of the 2024 CIP list PDF against the 2024 Adopted Budget book (December 3, 2026)
+
+The capital program tables in the 2024 Adopted Budget book are pictures (pages 42, 43, 45, 46 and 47). Each picture was read by software and every line was matched to this PDF by project code, name and every amount, with each amount kept in its own column (the PDF leaves some cells blank; the pictures leave the same cells blank). Lines that did not match were checked against the picture by eye.
+
+Result: 390 of this PDF's 391 project lines appear in the book's pictures with the same code, start year, funding source and amounts. The other line, wat0500410 NORTHSIDE #1 NON-COPPER SVC (DWRF 22) with funding source BOND, has no amounts in either document. The PDF's text layer runs some words together (for example "W.MICHIGAN", "N.WESTNEDGE"); the pictures show a space.
+
+Totals (checked rows across and lines down):
+- General Capital Improvement Fund: the lines add to each section and fund total, except for $1 differences (TOTAL PARKS AND RECREATION Prior budget(s); the sections against the fund total).
+- Major Streets Fund: mst0100288 TWO WAY CONVERSION OVERSIGHT (RAISE), FFE, has 320,000 in Amended 2023 and a blank total; the fund total project budget leaves it out, and the funding source table has no FFE line (Amended 2023: 18,981,608 by source, 19,301,608 by project). A few lines are $1 off between their columns and their total (CORK ST (WESTNEDGE - LOVERS) BOND, DRAKE RD - MAIN TO GRAND PRAIRIE BOND).
+- Local Streets: the total project budget of the total lines (5,281,468) leaves out the Amended 2023 column (2,925,375); the columns and the project totals add to 8,206,844.
+- Wastewater Fund: everything adds up, except that the grand total project budget is $1 less than its columns.
+- Water Fund: everything adds up, except for $1 differences (TOTAL WATER SOURCE AND PUMPING Amended 2023 and total; the grand total Prior and Amended columns).
+
+The 2024 column totals by fund (General CIP 8,479,884; Major Streets 6,193,050; Local Streets 2,082,190; Wastewater 13,896,250; Water 46,859,500) are the amounts in the book's "Capital Improvement by Fund" chart (page 7), which add to 77,510,874.
+
+The pictures on page 44 of the book are from the 2021 budget and were compared with the 2021 CIP list instead (their grand total by funding source matches it).
