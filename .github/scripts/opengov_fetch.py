@@ -128,7 +128,8 @@ with sync_playwright() as p:
                 # OpenGov data view (a flat list, for example positions by department)
                 e['shown_as'] = 'data table'
                 try:
-                    pg.goto('about:blank'); pg.goto(src, wait_until='networkidle', timeout=90000)
+                    e['shown_as'] = 'data chart' if 'embed=graph' in src else 'data table'
+                    pg.goto('about:blank'); pg.goto(table_url(src), wait_until='networkidle', timeout=90000)
                     pg.wait_for_selector('text=/Showing [0-9,]+ rows?/', timeout=60000); time.sleep(1.5)
                     e['data_view'] = {'title': pg.title(), 'text': pg.evaluate("() => document.body.innerText")}
                     grid = pg.evaluate(GRID_JS)
