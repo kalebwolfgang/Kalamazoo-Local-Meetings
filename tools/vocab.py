@@ -16,7 +16,8 @@ RESIDENCY = ["City resident", "Non-resident", "not stated"]  # other values only
 AUDIT_STATUS = ["confirmed", "possible"]
 AUDIT_CATEGORIES = ["Minutes not finalized", "Minutes not posted or approved", "Minutes posting date", "Minutes mistake",
                     "Minutes and video differ", "Agenda mistake", "Agenda and minutes mistake", "Packet mistake",
-                    "Packet posting date", "Not posted", "Video title mistake", "Video not posted"]
+                    "Packet posting date", "Not posted", "Video title mistake", "Video not posted",
+                    "Budget mistake", "CIP list mistake"]  # the last two are for kalamazoo-city/budgets/ (Kaleb, Dec 3, 2026)
 MINUTES_STATUS = ["official", "DRAFT", "unsigned", "action minutes", "packet copy only", "not posted"]
 CAPTIONS = ["yes", "no", "no video"]
 ATTENDANCE = ["present", "absent", "arrived late", "left early", "left and returned"]

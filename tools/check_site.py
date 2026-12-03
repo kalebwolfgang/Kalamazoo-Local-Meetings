@@ -24,7 +24,10 @@ for r in ml:
     if r["folder"] not in names and "Cancelled" not in r["notes"]:
         note(f"meeting-list.csv: {r['folder']} has no folder yet (not started)")
 for x in audit:
-    if x["folder"] not in names: bad(f"audit.csv: folder {x['folder']} does not exist")
+    if x["folder"].startswith("budgets/"):
+        if not os.path.isfile(f"kalamazoo-city/{x['folder']}/info.txt"): bad(f"audit.csv: budget folder {x['folder']} does not exist")
+        elif "audit.csv" not in open(f"kalamazoo-city/{x['folder']}/info.txt", encoding="utf-8").read(): bad(f"audit.csv: kalamazoo-city/{x['folder']}/info.txt should say its record issues are in audit.csv")
+    elif x["folder"] not in names: bad(f"audit.csv: folder {x['folder']} does not exist")
     if x["status"] not in vocab.AUDIT_STATUS: bad(f"audit.csv: status {x['status']!r} for {x['folder']}")
     if x["category"] not in vocab.AUDIT_CATEGORIES: bad(f"audit.csv: category {x['category']!r} for {x['folder']} is not in tools/vocab.py")
 for r in ml:

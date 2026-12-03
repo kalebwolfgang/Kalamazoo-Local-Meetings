@@ -13,5 +13,6 @@ What is here:
 Checks (December 2, 2026): 234 of the 235 project lines match a line in the budget book exactly (code, name and all six years). The one that differs is in the Possible record issues below.
 
 Possible record issues:
+(Each one is also a row in audit.csv, category "CIP list mistake".)
 - Possible record issue: project wat0500461 "35TH/MICH AVE: GALESBURG LOOP" is $3,824,545 for 2027 here (page 5) and $3,824,544 in the 2027 Proposed Budget book (page 53); "TOTAL WATER INFRASTRUCTURE" differs by the same $1. On page 5 the five Water section totals for 2027 add to $52,028,896, while "TOTAL WATER CAPITAL IMPROVEMENT PROJECTS" is printed as $52,028,895. This is only possible: it looks like rounding. Who made it: City of Kalamazoo staff (no preparer is named). Who approved it: not yet approved (part of the proposed budget).
 - The original spells "CAPTIAL OUTLAY" on page 5; it is kept as printed.

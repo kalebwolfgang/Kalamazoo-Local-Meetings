@@ -34,6 +34,7 @@ Checks (December 2, 2026):
 - The CIP list PDF for 2027 (kalamazoo-city/budgets/2027/cip/) was compared line by line with this book's capital program pages: 234 of 235 project lines match exactly (see below).
 
 Possible record issues (only possible; they may have a plain explanation):
+(Each one is also a row in audit.csv, category "Budget mistake".)
 - Possible record issue: project wat0500461 "35TH/MICH AVE: GALESBURG LOOP" is $3,824,544 for 2027 in this book (page 53) and $3,824,545 in the 2027 CIP list PDF (page 5), and the "TOTAL WATER INFRASTRUCTURE" line differs by the same $1 (22,324,544 here, 22,324,545 in the PDF). This is only possible: it looks like rounding. Who made it: City of Kalamazoo staff (the book and the CIP list are City documents; no preparer is named). Who approved it: not yet approved (proposed budget).
 - Possible record issue: the Community Planning & Economic Development headcount chart (page 36) shows full-time positions only (50, 49, 49), while the part-time table on page 12 lists 1, 2 and 2 part-time positions for that department. This is only possible: page 36 covers the department's General Fund part, and the part-time positions may be paid from other funds. Who made it: City of Kalamazoo staff (no preparer is named). Who approved it: not yet approved (proposed budget).
 

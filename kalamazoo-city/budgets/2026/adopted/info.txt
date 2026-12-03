@@ -31,6 +31,7 @@ Checks (December 2, 2026):
 - During reading, the software misread several numbers (for example 2,900,000 for 2,500,000, 506,832,591 for 596,832,591); each was caught by the checks and fixed from the picture.
 
 Possible record issues (only possible; they may have a plain explanation):
+(Each one is also a row in audit.csv, category "Budget mistake".)
 - Possible record issue: the transmittal letter is from "James K. Ritsema, ICMA-CM, City Manager" and dated November 18, 2025. This archive's records show Jim Ritsema as City Manager through the November 17, 2025 Business Meeting, where the Commission approved an employment agreement with Patsy Moore as Interim City Manager (2025-11-17 minutes). This is only possible: the letter may have been written before the change and dated later, or the change may have taken effect after November 18. Who made it: the City Manager's Office (signed James K. Ritsema). Who approved it: it introduces the budget the City Commission adopted on January 5, 2026 (Resolution 26-04, 7-0).
 
 Note: the book was updated after adoption. Its organization chart (page 4) shows staff hired in 2026 (Assistant City Manager Rebekah Kik, Community Planning and Economic Development Director Antonio Mitchell, Information Technology Director Tim Dubois), so some pages reflect 2026, not the date of adoption.

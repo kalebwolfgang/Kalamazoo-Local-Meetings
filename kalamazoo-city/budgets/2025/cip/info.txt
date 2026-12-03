@@ -13,6 +13,7 @@ What is here:
 Checks (December 3, 2026): all 399 project lines and 12 capital outlay lines appear in the book's capital program pictures (pages 43 to 47) with the same amounts. Differences are listed in checks.txt.
 
 Possible record issues (only possible; they may have a plain explanation):
+(Each one is also a row in audit.csv, category "CIP list mistake".)
 - Possible record issue: in the General Capital Improvement Fund, the PDF's TOTAL PARKS AND RECREATION (2025: 1,071,126) is $40,000 less than the parks lines printed above it add to (1,111,126), and the same $40,000 is missing from the fund total, the BOND funding line and the total by funding source. The book's picture of the same table has the totals that add up. This is only possible as a mistake in the PDF: the record does not say which version came last. Who made it: the PDF does not say who prepared it. Who approved it: the record here does not show a separate vote on the list; the capital budget is part of the 2025 budget the City Commission adopted on January 6, 2025 (H4, Resolution 25-03, 7-0).
 - Possible record issue: three amounts print as "########" in the PDF because the numbers are too wide for their cells (KWRP SUSTAINABLE RESIDUAL BIOSOLIDS total, and the Water REVENUE BONDS AND RESERVES and DWSRF BONDS totals), so a reader of the PDF cannot see them. The book's pictures show them. Who made it and who approved it: as above.
 

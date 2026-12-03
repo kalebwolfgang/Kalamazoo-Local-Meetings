@@ -104,10 +104,10 @@ meeting-list.csv,captions,Whether the video has YouTube captions.,YouTube,yes; n
 meeting-list.csv,called_to_order,"Start time, per the minutes.",minutes,
 meeting-list.csv,adjourned,"End time, per the minutes.",minutes,
 meeting-list.csv,notes,Anything unusual about the meeting.,AI-written,
-audit.csv,meeting_date,Date of the meeting the problem belongs to.,,
-audit.csv,meeting,Type of meeting.,,
-audit.csv,folder,Meeting folder name.,,
-audit.csv,item,"Agenda item, or blank when the problem is about the whole meeting.",,
+audit.csv,meeting_date,"Date of the meeting the problem belongs to. For budget rows, the meeting where the budget was adopted (or, for a proposed budget, first presented).",,
+audit.csv,meeting,"Type of meeting, or for budget rows the document (for example ""2025 Adopted Budget"").",,
+audit.csv,folder,"Meeting folder name, or for budget rows the budget folder under kalamazoo-city/ (for example budgets/2025/adopted).",,
+audit.csv,item,"Agenda item (or page, for budget rows), or blank when the problem is about the whole meeting or document.",,
 audit.csv,status,'confirmed' when the records prove the problem; 'possible' when it only looks wrong.,,confirmed; possible
 audit.csv,category,Kind of problem.,,the list in tools/vocab.py AUDIT_CATEGORIES
 audit.csv,issue,"What is wrong, and for 'possible' rows why it is only possible.",AI-written from the records,

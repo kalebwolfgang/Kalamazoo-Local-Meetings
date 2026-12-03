@@ -2,7 +2,7 @@
 
 Every City budget from 2020 on, kept in full: the proposed budget, the adopted budget and the Capital Improvement Program (CIP) list for each year. Started December 2, 2026.
 
-Folders: `YEAR/proposed/`, `YEAR/adopted/`, `YEAR/cip/`. Each has an `info.txt` with the link to the original, what is here, how it was read, the checks run, and any possible record issues.
+Folders: `YEAR/proposed/`, `YEAR/adopted/`, `YEAR/cip/`. Each has an `info.txt` with the link to the original, what is here, how it was read, the checks run, and any possible record issues. Those issues are also rows in the archive's `audit.csv` (categories "Budget mistake" and "CIP list mistake").
 
 - OpenGov budget books (2021 on): `pages/` has every page of the book in order, with every table typed out in full where it sits on the page (every line opened to the lowest level OpenGov offers) and every picture described or typed in. `tables/` has each table as its own CSV. `index.csv` lists the pages with links to the original. `pictures.csv` holds what was typed in from pictures.
 - CIP lists: `cip.txt` is the full text of the PDF with the layout kept, and `checks.txt` compares it with the budget book.

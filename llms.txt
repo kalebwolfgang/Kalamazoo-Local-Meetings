@@ -18,7 +18,7 @@ This file is a short map for AI tools and new readers. The full guide is [readme
 - What a column means: [columns.csv](columns.csv).
 - One meeting: `kalamazoo-city/city-commission/YEAR/YYYY-MM-DD-type/` (or `kalamazoo-city/civil-rights-board/YEAR/YYYY-MM-DD-regular` or `-special`). Start with `info.txt` (links, notes, anything unusual). The top of `transcript.txt` has a chapter list with the time and video link of each agenda item.
 - Agenda packet documents: the meeting's `packet/index.csv` lists every attachment with its text file and original page numbers.
-- Problems found in the city's own records (minutes never posted, packet mistakes): [audit.csv](audit.csv).
+- Problems found in the city's own records (minutes never posted, packet mistakes, budget book and CIP list mistakes): [audit.csv](audit.csv).
 - Topic list used for tagging: [topics.csv](topics.csv).
 - People: officials and staff are in [rosters/](rosters/). Public speakers are never merged into one person; [rosters/name-variants.csv](rosters/name-variants.csv) lists spellings that are probably the same person, as a search aid only.
 
