@@ -1,0 +1,655 @@
+{
+ "n": 30,
+ "page_id": "PWwqsMKye",
+ "title": "Parks & Recreation",
+ "url": "https://stories.opengov.com/kalamazoocity/published/PWwqsMKye",
+ "toc_section_guess": "Department Budgets",
+ "images": [
+  {
+   "file": "img-01.png",
+   "src": "https://stories.opengov.com/kalamazoocity/uploads/64ae4c636138-City_of_Kalamazoo_Logo,_white_Resize3.png",
+   "alt": ""
+  },
+  {
+   "file": "img-02.jpg",
+   "src": "https://stories.opengov.com/kalamazoocity/uploads/6788d8987603-Parks_6.jpg",
+   "alt": ""
+  },
+  {
+   "file": "img-03.jpg",
+   "src": "https://stories.opengov.com/kalamazoocity/uploads/be61e6cf4a5d-Screenshot_2021-07-30_164908.jpg",
+   "alt": ""
+  },
+  {
+   "file": "img-04.jpg",
+   "src": "https://stories.opengov.com/kalamazoocity/uploads/5df8d2e70f8f-Parks_-_Rec.emf.jpg",
+   "alt": ""
+  }
+ ],
+ "embeds": [
+  {
+   "k": 1,
+   "src": "https://kalamazoocity.opengov.com/transparency/#/58707/accountType=expenses&embed=graph&breakdown=types&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=desc&proration=true&saved_view=287210&selection=782F652BBEC233BEF946A41681ED8988&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2022&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "graph",
+   "title": "Kalamazoo / FY22 Proposed Budget - FOR BUDGET BOOK",
+   "as_shown": {
+    "cols": [
+     "Expand All",
+     "2020 Actual",
+     "2021 Adopted Budget",
+     "2021 Amended Budget",
+     "2022 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Personnel",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "$ 1,318,644",
+       "$ 1,780,333",
+       "$ 1,744,774",
+       "$ 1,877,656"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Operating",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "655,660",
+       "698,432",
+       "798,905",
+       "727,028"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Capital",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "84,497",
+       "25,000",
+       "28,425",
+       "28,861"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 2,058,800",
+       "$ 2,503,765",
+       "$ 2,572,104",
+       "$ 2,633,545"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nExpenses\nGovernmental \nParks & Recreation\nData\nExpand All\t2020 Actual\t2021 Adopted Budget\t2021 Amended Budget\t2022 Proposed Budget\nPersonnel\t$ 1,318,644\t$ 1,780,333\t$ 1,744,774\t$ 1,877,656\nOperating\t655,660\t698,432\t798,905\t727,028\nCapital\t84,497\t25,000\t28,425\t28,861\nTotal\t$ 2,058,800\t$ 2,503,765\t$ 2,572,104\t$ 2,633,545\n2022 Proposed Budget"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2020 Actual",
+     "2021 Adopted Budget",
+     "2021 Amended Budget",
+     "2022 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Personnel",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 1,318,644",
+       "$ 1,780,333",
+       "$ 1,744,774",
+       "$ 1,877,656"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Salaries/Wages",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "996,400",
+       "1,408,448",
+       "1,366,281",
+       "1,498,981"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Base Pay",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "751,944",
+       "891,826",
+       "881,826",
+       "937,972"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Temporary Pay",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "183,619",
+       "494,581",
+       "462,414",
+       "536,369"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Overtime",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "19,350",
+       "18,350",
+       "18,350",
+       "18,350"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Leave Pay",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "38,447",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Bonus Pay",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "2,960",
+       "3,691",
+       "3,691",
+       "3,691"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Premium Pay",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "80",
+       "0",
+       "0",
+       "2,599"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Fringe Benefits",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "316,844",
+       "366,485",
+       "373,093",
+       "373,275"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Health Care",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "154,675",
+       "193,792",
+       "193,792",
+       "193,792"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Employer Social Security",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "76,003",
+       "67,581",
+       "74,189",
+       "71,755"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Workers' Compensation",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "25,809",
+       "33,009",
+       "33,009",
+       "33,421"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Defined Retiree Health Contribution",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "22,191",
+       "26,000",
+       "26,000",
+       "26,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Fringe Benefits",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "11,876",
+       "18,282",
+       "18,282",
+       "19,228"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Dental Insurance",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "14,226",
+       "13,128",
+       "13,128",
+       "13,273"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Deferred Compensation",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "10,191",
+       "12,416",
+       "12,416",
+       "13,373"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Group Life Insurance",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1,872",
+       "2,276",
+       "2,276",
+       "2,433"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Allowances",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "5,400",
+       "5,400",
+       "5,400",
+       "5,400"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Operating",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "655,660",
+       "698,432",
+       "798,905",
+       "727,028"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Services",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "505,884",
+       "522,390",
+       "535,791",
+       "546,112"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Outside Contractual Services",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "328,116",
+       "340,846",
+       "358,347",
+       "344,308"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Utilities & Services",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "151,122",
+       "134,127",
+       "134,127",
+       "143,299"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Software",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "6,041",
+       "19,800",
+       "19,800",
+       "15,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Travel & Professional Development",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "9,208",
+       "6,300",
+       "6,300",
+       "15,725"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Other Services And Charges",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "4,577",
+       "5,708",
+       "5,708",
+       "10,800"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Interest & Rents",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "2,024",
+       "6,900",
+       "2,800",
+       "7,540"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Professional Services",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "2,955",
+       "3,250",
+       "3,250",
+       "4,315"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Memberships And Dues",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1,841",
+       "3,959",
+       "3,959",
+       "3,625"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Vehicle Maintenance",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "0",
+       "1,500",
+       "1,500",
+       "1,500"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Supplies",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "119,860",
+       "147,642",
+       "234,714",
+       "152,516"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Operating Supplies",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "117,075",
+       "145,472",
+       "232,544",
+       "150,641"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Office Supplies",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "2,786",
+       "2,170",
+       "2,170",
+       "1,875"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Internal Services and Fees",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "29,916",
+       "28,400",
+       "28,400",
+       "28,400"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Capital",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "84,497",
+       "25,000",
+       "28,425",
+       "28,861"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Capital",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "84,497",
+       "25,000",
+       "28,425",
+       "28,861"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 2,058,800",
+       "$ 2,503,765",
+       "$ 2,572,104",
+       "$ 2,633,545"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nExpenses\nGovernmental \nParks & Recreation\nData\nCollapse All\t2020 Actual\t2021 Adopted Budget\t2021 Amended Budget\t2022 Proposed Budget\nPersonnel\t$ 1,318,644\t$ 1,780,333\t$ 1,744,774\t$ 1,877,656\nSalaries/Wages\t996,400\t1,408,448\t1,366,281\t1,498,981\n\nBase Pay\n\t751,944\t891,826\t881,826\t937,972\n\nTemporary Pay\n\t183,619\t494,581\t462,414\t536,369\n\nOvertime\n\t19,350\t18,350\t18,350\t18,350\n\nLeave Pay\n\t38,447\t0\t0\t0\n\nBonus Pay\n\t2,960\t3,691\t3,691\t3,691\n\nPremium Pay\n\t80\t0\t0\t2,599\nFringe Benefits\t316,844\t366,485\t373,093\t373,275\n\nHealth Care\n\t154,675"
+   },
+   "clicks": 7,
+   "export_csv": "embed-01-export.csv"
+  },
+  {
+   "k": 2,
+   "src": "https://kalamazoocity.opengov.com/transparency/#/58707/accountType=expenses&embed=graph&breakdown=c709b322-0864-4fb1-af05-fa84849b4c30&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=desc&proration=true&saved_view=287212&selection=5F6CA491B59BF801439C1760E006DE90&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2022&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "graph",
+   "title": "Kalamazoo / FY22 Proposed Budget - FOR BUDGET BOOK",
+   "as_shown": {
+    "cols": [
+     "Expand All",
+     "2020 Actual",
+     "2021 Adopted Budget",
+     "2021 Amended Budget",
+     "2022 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "General",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "$ 2,058,800",
+       "$ 2,503,765",
+       "$ 2,572,104",
+       "$ 2,633,545"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Grants & Donations",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "867,314",
+       "1,146,532",
+       "1,313,374",
+       "1,144,000"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 2,926,114",
+       "$ 3,650,297",
+       "$ 3,885,478",
+       "$ 3,777,545"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nGovernmental\nParks & Recreation\nExpenses\nData\nExpand All\t2020 Actual\t2021 Adopted Budget\t2021 Amended Budget\t2022 Proposed Budget\n\nGeneral\n\t$ 2,058,800\t$ 2,503,765\t$ 2,572,104\t$ 2,633,545\nGrants & Donations\t867,314\t1,146,532\t1,313,374\t1,144,000\nTotal\t$ 2,926,114\t$ 3,650,297\t$ 3,885,478\t$ 3,777,545\n2022 Proposed Budget"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2020 Actual",
+     "2021 Adopted Budget",
+     "2021 Amended Budget",
+     "2022 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "General",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "$ 2,058,800",
+       "$ 2,503,765",
+       "$ 2,572,104",
+       "$ 2,633,545"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Grants & Donations",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "867,314",
+       "1,146,532",
+       "1,313,374",
+       "1,144,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "General Grants and Donations",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "867,314",
+       "1,146,532",
+       "1,313,374",
+       "1,144,000"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 2,926,114",
+       "$ 3,650,297",
+       "$ 3,885,478",
+       "$ 3,777,545"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nGovernmental\nParks & Recreation\nExpenses\nData\nCollapse All\t2020 Actual\t2021 Adopted Budget\t2021 Amended Budget\t2022 Proposed Budget\n\nGeneral\n\t$ 2,058,800\t$ 2,503,765\t$ 2,572,104\t$ 2,633,545\nGrants & Donations\t867,314\t1,146,532\t1,313,374\t1,144,000\nGeneral Grants and Donations\t867,314\t1,146,532\t1,313,374\t1,144,000\nTotal\t$ 2,926,114\t$ 3,650,297\t$ 3,885,478\t$ 3,777,545\n2022 Proposed Budget"
+   },
+   "clicks": 1,
+   "export_csv": "embed-02-export.csv"
+  }
+ ]
+}
