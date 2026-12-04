@@ -13,9 +13,12 @@ def clean_ocr(l):
     return l
 def amts(s): return re.findall(r'(?<![\w.#(/-])(-|\(?\d{1,3}(?:,\d{3})+\)?)(?![\w.)/-])', s)
 def name(s): return re.sub(r'[^A-Z]','',re.sub(r'\b\d[\d,]*\b|\s-\s',' ',s.upper().replace('0','O')))
-ref=[l.rstrip('\n') for l in open(sys.argv[1]) if ' | ' in l]
+ALL=open(sys.argv[1]).read().splitlines()
+ref=[l for l in ALL if ' | ' in l]
+# 9 cells when cip_cells.py found an ADOPTED column (9 column positions on a page line), else 8
+NC=9 if any(l.startswith('--- page') and 'columns at' in l and len(l.split('columns at')[1].split(','))==9 for l in ALL) else 8
 def cells(l):
-    p=l.split(' | '); return p[-8:], p[:-8]
+    p=l.split(' | '); return p[-NC:], p[:-NC]
 R=[]
 for l in ref:
     c,lab=cells(l); R.append((l,[x for x in c if x],name(l.replace(' | ',' '))))
