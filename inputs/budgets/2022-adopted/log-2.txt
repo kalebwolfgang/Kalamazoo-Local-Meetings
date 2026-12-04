@@ -19,3 +19,11 @@ PAGE 35 General Fund Budget Summary imgs 5 embeds 0
 PAGE 43 Wastewater Capital Program imgs 4 embeds 0
 PAGE 51 Glossary imgs 1 embeds 0
 DONE
+pages 52
+EMBED FAILED 11 1 Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator("table th.row-title") to be visible
+
+DATA EMBED 11 2 Kalamazoo / Workforce Summary rows 410 Showing 410 rows
+PAGE 11 Position Comparison imgs 4 embeds 2
+DONE
