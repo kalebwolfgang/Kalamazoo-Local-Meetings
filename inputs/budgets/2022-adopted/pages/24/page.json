@@ -1,0 +1,303 @@
+{
+ "n": 24,
+ "page_id": "xooV_qyBz",
+ "title": "Diversity, Equity, & Inclusion",
+ "url": "https://stories.opengov.com/kalamazoocity/published/xooV_qyBz",
+ "toc_section_guess": "Department Budgets",
+ "images": [
+  {
+   "file": "img-01.png",
+   "src": "https://stories.opengov.com/kalamazoocity/uploads/64ae4c636138-City_of_Kalamazoo_Logo,_white_Resize3.png",
+   "alt": ""
+  },
+  {
+   "file": "img-02.jpg",
+   "src": "https://stories.opengov.com/kalamazoocity/uploads/a19c6e0172ab-DEI.jpg",
+   "alt": ""
+  }
+ ],
+ "embeds": [
+  {
+   "k": 1,
+   "src": "https://kalamazoocity.opengov.com/transparency/#/58707/accountType=expenses&embed=graph&breakdown=types&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=desc&proration=true&saved_view=287197&selection=0BBDA0BDB971ED39B1043ACB9AC453A3&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2022&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "graph",
+   "title": "Kalamazoo / FY22 Proposed Budget - FOR BUDGET BOOK",
+   "as_shown": {
+    "cols": [
+     "Expand All",
+     "2020 Actual",
+     "2021 Adopted Budget",
+     "2021 Amended Budget",
+     "2022 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Personnel",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "$ 0",
+       "$ 219,520",
+       "$ 219,520",
+       "$ 243,454"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Operating",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "0",
+       "60,650",
+       "205,650",
+       "85,650"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Capital",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "0",
+       "3,250",
+       "3,250",
+       "3,250"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 0",
+       "$ 283,420",
+       "$ 428,420",
+       "$ 332,354"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nExpenses\nDiversity Equity and Inclusion\nData\nExpand All\t2020 Actual\t2021 Adopted Budget\t2021 Amended Budget\t2022 Proposed Budget\nPersonnel\t$ 0\t$ 219,520\t$ 219,520\t$ 243,454\nOperating\t0\t60,650\t205,650\t85,650\nCapital\t0\t3,250\t3,250\t3,250\nTotal\t$ 0\t$ 283,420\t$ 428,420\t$ 332,354\n2022 Proposed Budget"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2020 Actual",
+     "2021 Adopted Budget",
+     "2021 Amended Budget",
+     "2022 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Personnel",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 0",
+       "$ 219,520",
+       "$ 219,520",
+       "$ 243,454"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Salaries/Wages",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "168,000",
+       "168,000",
+       "189,405"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Base Pay",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "0",
+       "168,000",
+       "168,000",
+       "189,405"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Fringe Benefits",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "51,520",
+       "51,520",
+       "54,050"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Operating",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "60,650",
+       "205,650",
+       "85,650"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Services",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "60,200",
+       "205,200",
+       "85,200"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Outside Contractual Services",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "0",
+       "50,000",
+       "195,000",
+       "50,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Memberships And Dues",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "0",
+       "2,000",
+       "2,000",
+       "27,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Travel & Professional Development",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "0",
+       "5,000",
+       "5,000",
+       "5,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Software",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "0",
+       "1,000",
+       "1,000",
+       "1,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Interest & Rents",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "0",
+       "1,000",
+       "1,000",
+       "1,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Utilities & Services",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "0",
+       "1,000",
+       "1,000",
+       "1,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Other Services And Charges",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "0",
+       "200",
+       "200",
+       "200"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Supplies",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "450",
+       "450",
+       "450"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Capital",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "3,250",
+       "3,250",
+       "3,250"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Capital",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "3,250",
+       "3,250",
+       "3,250"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 0",
+       "$ 283,420",
+       "$ 428,420",
+       "$ 332,354"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nExpenses\nDiversity Equity and Inclusion\nData\nCollapse All\t2020 Actual\t2021 Adopted Budget\t2021 Amended Budget\t2022 Proposed Budget\nPersonnel\t$ 0\t$ 219,520\t$ 219,520\t$ 243,454\nSalaries/Wages\t0\t168,000\t168,000\t189,405\n\nBase Pay\n\t0\t168,000\t168,000\t189,405\nFringe Benefits\t0\t51,520\t51,520\t54,050\nOperating\t0\t60,650\t205,650\t85,650\nServices\t0\t60,200\t205,200\t85,200\n\nOutside Contractual Services\n\t0\t50,000\t195,000\t50,000\n\nMemberships And Dues\n\t0\t2,000\t2,000\t27,000\n\nTravel & Professional Development\n\t0\t5,000\t5,000\t5,000\n\nSoftware\n\t0\t1,00"
+   },
+   "clicks": 5,
+   "export_csv": "embed-01-export.csv"
+  }
+ ]
+}
