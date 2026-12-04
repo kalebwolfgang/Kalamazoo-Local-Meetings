@@ -1,0 +1,464 @@
+{
+ "n": 25,
+ "page_id": "hrQ39Zznd",
+ "title": "Human Resources",
+ "url": "https://stories.opengov.com/kalamazoocity/published/hrQ39Zznd",
+ "toc_section_guess": "Department Budgets",
+ "images": [
+  {
+   "file": "img-01.png",
+   "src": "https://stories.opengov.com/kalamazoocity/uploads/64ae4c636138-City_of_Kalamazoo_Logo,_white_Resize3.png",
+   "alt": ""
+  },
+  {
+   "file": "img-02.img",
+   "src": "https://stories.opengov.com/kalamazoocity/uploads/a5d8dc1ef2f0-Staff4.jfif",
+   "alt": ""
+  },
+  {
+   "file": "img-03.jpg",
+   "src": "https://stories.opengov.com/kalamazoocity/uploads/76737e0afa40-HR.jpg",
+   "alt": ""
+  }
+ ],
+ "embeds": [
+  {
+   "k": 1,
+   "src": "https://kalamazoocity.opengov.com/transparency/#/58707/accountType=expenses&embed=graph&breakdown=types&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=desc&proration=true&saved_view=287198&selection=57FFAAA7E2C46B5004C38BB2A07625AD&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2022&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "graph",
+   "title": "Kalamazoo / FY22 Proposed Budget - FOR BUDGET BOOK",
+   "as_shown": {
+    "cols": [
+     "Expand All",
+     "2020 Actual",
+     "2021 Adopted Budget",
+     "2021 Amended Budget",
+     "2022 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Personnel",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "$ 538,960",
+       "$ 552,685",
+       "$ 552,685",
+       "$ 736,258"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Operating",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "51,695",
+       "97,923",
+       "109,923",
+       "97,923"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Capital",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "0",
+       "2,000",
+       "2,000",
+       "2,000"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 590,655",
+       "$ 652,608",
+       "$ 664,608",
+       "$ 836,181"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nExpenses\nGeneral\nHuman Resources\nData\nExpand All\t2020 Actual\t2021 Adopted Budget\t2021 Amended Budget\t2022 Proposed Budget\nPersonnel\t$ 538,960\t$ 552,685\t$ 552,685\t$ 736,258\nOperating\t51,695\t97,923\t109,923\t97,923\nCapital\t0\t2,000\t2,000\t2,000\nTotal\t$ 590,655\t$ 652,608\t$ 664,608\t$ 836,181\n2022 Proposed Budget"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2020 Actual",
+     "2021 Adopted Budget",
+     "2021 Amended Budget",
+     "2022 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Personnel",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 538,960",
+       "$ 552,685",
+       "$ 552,685",
+       "$ 736,258"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Salaries/Wages",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "408,968",
+       "405,170",
+       "405,170",
+       "569,864"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Base Pay",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "408,835",
+       "405,170",
+       "405,170",
+       "569,864"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Temporary Pay",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "134",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Fringe Benefits",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "124,592",
+       "142,115",
+       "142,115",
+       "160,994"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Health Care",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "59,006",
+       "72,672",
+       "72,672",
+       "72,672"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Employer Social Security",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "31,051",
+       "30,915",
+       "30,915",
+       "42,019"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Defined Retiree Health Contribution",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "13,361",
+       "15,600",
+       "15,600",
+       "15,600"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Fringe Benefits",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "8,043",
+       "8,306",
+       "8,306",
+       "11,682"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Deferred Compensation",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "5,938",
+       "6,078",
+       "6,078",
+       "8,548"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Dental Insurance",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "3,630",
+       "4,465",
+       "4,465",
+       "5,358"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Workers' Compensation",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "2,490",
+       "2,950",
+       "2,950",
+       "3,533"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Group Life Insurance",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1,073",
+       "1,130",
+       "1,130",
+       "1,582"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Allowances",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "5,400",
+       "5,400",
+       "5,400",
+       "5,400"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Operating",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "51,695",
+       "97,923",
+       "109,923",
+       "97,923"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Services",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "38,051",
+       "82,723",
+       "94,723",
+       "83,723"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Travel & Professional Development",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "19,076",
+       "41,323",
+       "36,323",
+       "26,905"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Outside Contractual Services",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "10,709",
+       "26,500",
+       "26,500",
+       "32,500"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Employee Incentives",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1,565",
+       "5,000",
+       "17,000",
+       "7,418"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Interest & Rents",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "2,132",
+       "4,500",
+       "4,500",
+       "5,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Utilities & Services",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "2,469",
+       "3,400",
+       "3,400",
+       "3,400"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Other Services And Charges",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "0",
+       "0",
+       "5,000",
+       "5,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Memberships And Dues",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1,183",
+       "1,000",
+       "1,000",
+       "2,500"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Software",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "918",
+       "1,000",
+       "1,000",
+       "1,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Internal Services and Fees",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "10,164",
+       "9,700",
+       "9,700",
+       "9,700"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "General Insurance",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "10,164",
+       "9,700",
+       "9,700",
+       "9,700"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Supplies",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3,479",
+       "5,500",
+       "5,500",
+       "4,500"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Capital",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "2,000",
+       "2,000",
+       "2,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Capital",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "2,000",
+       "2,000",
+       "2,000"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 590,655",
+       "$ 652,608",
+       "$ 664,608",
+       "$ 836,181"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nExpenses\nGeneral\nHuman Resources\nData\nCollapse All\t2020 Actual\t2021 Adopted Budget\t2021 Amended Budget\t2022 Proposed Budget\nPersonnel\t$ 538,960\t$ 552,685\t$ 552,685\t$ 736,258\nSalaries/Wages\t408,968\t405,170\t405,170\t569,864\n\nBase Pay\n\t408,835\t405,170\t405,170\t569,864\n\nTemporary Pay\n\t134\t0\t0\t0\nFringe Benefits\t124,592\t142,115\t142,115\t160,994\n\nHealth Care\n\t59,006\t72,672\t72,672\t72,672\n\nEmployer Social Security\n\t31,051\t30,915\t30,915\t42,019\n\nDefined Retiree Health Contribution\n\t13,361\t15,600\t15,600\t15,600\n\nFringe Benefits\n\t8,043\t8,306\t"
+   },
+   "clicks": 7,
+   "export_csv": "embed-01-export.csv"
+  }
+ ]
+}
