@@ -1,0 +1,402 @@
+{
+ "n": 23,
+ "page_id": "URYBR7O4B",
+ "title": "City Clerk's Office",
+ "url": "https://stories.opengov.com/kalamazoocity/published/URYBR7O4B",
+ "toc_section_guess": "Department Budgets",
+ "images": [
+  {
+   "file": "img-01.png",
+   "src": "https://stories.opengov.com/kalamazoocity/uploads/64ae4c636138-City_of_Kalamazoo_Logo,_white_Resize3.png",
+   "alt": ""
+  },
+  {
+   "file": "img-02.jpg",
+   "src": "https://stories.opengov.com/kalamazoocity/uploads/16b1278d4224-Clerk_2.jpg",
+   "alt": ""
+  },
+  {
+   "file": "img-03.jpg",
+   "src": "https://stories.opengov.com/kalamazoocity/uploads/eda061c7ed45-Attorney.JPG",
+   "alt": ""
+  },
+  {
+   "file": "img-04.jpg",
+   "src": "https://stories.opengov.com/kalamazoocity/uploads/122d7d42bd10-Clerk.jpg",
+   "alt": ""
+  },
+  {
+   "file": "img-05.jpg",
+   "src": "https://stories.opengov.com/kalamazoocity/uploads/f580b44b97be-City_Clerk's_Office.jpg",
+   "alt": ""
+  }
+ ],
+ "embeds": [
+  {
+   "k": 1,
+   "src": "https://kalamazoocity.opengov.com/transparency/#/58707/accountType=expenses&embed=graph&breakdown=types&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=desc&proration=true&saved_view=287191&selection=C73A003D185F5C017FCE91170815BAD7&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2022&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "graph",
+   "title": "Kalamazoo / FY22 Proposed Budget - FOR BUDGET BOOK",
+   "as_shown": {
+    "cols": [
+     "Expand All",
+     "2020 Actual",
+     "2021 Adopted Budget",
+     "2021 Amended Budget",
+     "2022 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Personnel",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "$ 629,761",
+       "$ 600,711",
+       "$ 610,025",
+       "$ 786,621"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Operating",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "208,226",
+       "212,608",
+       "214,308",
+       "434,659"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Capital",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "2,941",
+       "0",
+       "14,943",
+       "0"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 840,928",
+       "$ 813,319",
+       "$ 839,276",
+       "$ 1,221,280"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nExpenses\nGeneral\nCity Clerk\nData\nExpand All\t2020 Actual\t2021 Adopted Budget\t2021 Amended Budget\t2022 Proposed Budget\nPersonnel\t$ 629,761\t$ 600,711\t$ 610,025\t$ 786,621\nOperating\t208,226\t212,608\t214,308\t434,659\nCapital\t2,941\t0\t14,943\t0\nTotal\t$ 840,928\t$ 813,319\t$ 839,276\t$ 1,221,280\n2022 Proposed Budget"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2020 Actual",
+     "2021 Adopted Budget",
+     "2021 Amended Budget",
+     "2022 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Personnel",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 629,761",
+       "$ 600,711",
+       "$ 610,025",
+       "$ 786,621"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Salaries/Wages",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "497,269",
+       "454,886",
+       "463,216",
+       "628,133"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Base Pay",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "343,924",
+       "379,186",
+       "387,516",
+       "482,528"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Temporary Pay",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "122,232",
+       "65,250",
+       "65,250",
+       "115,875"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Overtime",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "28,215",
+       "9,220",
+       "9,220",
+       "28,500"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Bonus Pay",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "990",
+       "1,230",
+       "1,230",
+       "1,230"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Leave Pay",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1,908",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Fringe Benefits",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "132,493",
+       "145,824",
+       "146,809",
+       "158,488"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Operating",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "208,226",
+       "212,608",
+       "214,308",
+       "434,659"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Services",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "123,779",
+       "159,458",
+       "161,158",
+       "307,759"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Outside Contractual Services",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "27,830",
+       "45,534",
+       "46,384",
+       "163,545"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Interest & Rents",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "58,208",
+       "56,948",
+       "56,948",
+       "67,948"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Software",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "17,997",
+       "20,395",
+       "21,245",
+       "29,505"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Travel & Professional Development",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "6,014",
+       "18,350",
+       "18,350",
+       "26,550"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Utilities & Services",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "7,870",
+       "12,133",
+       "12,133",
+       "8,681"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Other Services And Charges",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "3,953",
+       "4,488",
+       "4,488",
+       "7,820"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Repair and Maintenance",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "750",
+       "750",
+       "750",
+       "2,750"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Memberships And Dues",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1,158",
+       "860",
+       "860",
+       "960"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Supplies",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "78,699",
+       "47,750",
+       "47,750",
+       "121,500"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Office Supplies",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "78,699",
+       "47,750",
+       "47,750",
+       "121,500"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Internal Services and Fees",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "5,748",
+       "5,400",
+       "5,400",
+       "5,400"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Capital",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2,941",
+       "0",
+       "14,943",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Capital",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2,941",
+       "0",
+       "14,943",
+       "0"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 840,928",
+       "$ 813,319",
+       "$ 839,276",
+       "$ 1,221,280"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nExpenses\nGeneral\nCity Clerk\nData\nCollapse All\t2020 Actual\t2021 Adopted Budget\t2021 Amended Budget\t2022 Proposed Budget\nPersonnel\t$ 629,761\t$ 600,711\t$ 610,025\t$ 786,621\nSalaries/Wages\t497,269\t454,886\t463,216\t628,133\n\nBase Pay\n\t343,924\t379,186\t387,516\t482,528\n\nTemporary Pay\n\t122,232\t65,250\t65,250\t115,875\n\nOvertime\n\t28,215\t9,220\t9,220\t28,500\n\nBonus Pay\n\t990\t1,230\t1,230\t1,230\n\nLeave Pay\n\t1,908\t0\t0\t0\nFringe Benefits\t132,493\t145,824\t146,809\t158,488\nOperating\t208,226\t212,608\t214,308\t434,659\nServices\t123,779\t159,458\t161,158\t307,759\n"
+   },
+   "clicks": 6,
+   "export_csv": "embed-01-export.csv"
+  }
+ ]
+}
