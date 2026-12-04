@@ -1,0 +1,20 @@
+page,page_title,table,table_title,row,level,path,line,shown_when_page_opens,2020 Actual,2021 Adopted Budget,2021 Amended Budget,2022 Proposed Budget
+19,Enterprise Funds,19.5,Water - Capital Improvement Summary,1,0,Revenues,Revenues,yes,"$ 1,441,625","$ 35,972,710","$ 34,465,346","$ 36,553,000"
+19,Enterprise Funds,19.5,Water - Capital Improvement Summary,2,1,Revenues > Other Financing Sources,Other Financing Sources,yes,0,"16,773,000","16,773,000","35,523,000"
+19,Enterprise Funds,19.5,Water - Capital Improvement Summary,3,2,Revenues > Other Financing Sources > Bond Funding,Bond Funding,yes,0,"16,773,000","16,773,000","35,523,000"
+19,Enterprise Funds,19.5,Water - Capital Improvement Summary,4,1,Revenues > Intergovernmental,Intergovernmental,yes,"1,268,208","18,199,710","16,318,318",0
+19,Enterprise Funds,19.5,Water - Capital Improvement Summary,5,2,Revenues > Intergovernmental > State,State,no,"1,083,354","18,199,710","16,318,318",0
+19,Enterprise Funds,19.5,Water - Capital Improvement Summary,6,3,Revenues > Intergovernmental > State > State Grant,State Grant,no,"1,083,354","18,199,710","16,318,318",0
+19,Enterprise Funds,19.5,Water - Capital Improvement Summary,7,2,Revenues > Intergovernmental > Local Units,Local Units,no,"184,854",0,0,0
+19,Enterprise Funds,19.5,Water - Capital Improvement Summary,8,1,Revenues > Other,Other,yes,"173,417","1,000,000","1,374,028","1,030,000"
+19,Enterprise Funds,19.5,Water - Capital Improvement Summary,9,0,Expenses,Expenses,yes,"22,956,839","35,972,710","52,875,932","36,553,000"
+19,Enterprise Funds,19.5,Water - Capital Improvement Summary,10,1,Expenses > Operating,Operating,no,"22,221,484",0,"51,946,721",0
+19,Enterprise Funds,19.5,Water - Capital Improvement Summary,11,2,Expenses > Operating > Services,Services,no,"21,422,598",0,"51,425,111",0
+19,Enterprise Funds,19.5,Water - Capital Improvement Summary,12,3,Expenses > Operating > Services > Outside Contractual Services,Outside Contractual Services,no,"21,375,711",0,"51,421,750",0
+19,Enterprise Funds,19.5,Water - Capital Improvement Summary,13,3,Expenses > Operating > Services > Interest & Rents,Interest & Rents,no,"39,017",0,"3,361",0
+19,Enterprise Funds,19.5,Water - Capital Improvement Summary,14,3,Expenses > Operating > Services > Software,Software,no,"7,870",0,0,0
+19,Enterprise Funds,19.5,Water - Capital Improvement Summary,15,2,Expenses > Operating > Supplies,Supplies,no,"798,887",0,"521,611",0
+19,Enterprise Funds,19.5,Water - Capital Improvement Summary,16,1,Expenses > Capital,Capital,no,"39,525","35,972,710","848,093","36,553,000"
+19,Enterprise Funds,19.5,Water - Capital Improvement Summary,17,2,Expenses > Capital > Capital,Capital,no,"39,525","35,972,710","848,093","36,553,000"
+19,Enterprise Funds,19.5,Water - Capital Improvement Summary,18,1,Expenses > Personnel,Personnel,no,"695,829",0,"81,117",0
+19,Enterprise Funds,19.5,Water - Capital Improvement Summary,19,,Revenues Less Expenses,Revenues Less Expenses,yes (line at the foot of the table),"$ -21,515,213",$ 0,"$ -18,410,586",$ 0

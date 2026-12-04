@@ -1,0 +1,30 @@
+page,page_title,table,table_title,row,level,path,line,shown_when_page_opens,2020 Actual,2021 Adopted Budget,2021 Amended Budget,2022 Proposed Budget
+7,Budget Overview,7.1,Total Budget,1,0,Governmental,Governmental,yes,"$ 109,920,358","$ 116,119,168","$ 153,064,791","$ 138,555,305"
+7,Budget Overview,7.1,Total Budget,2,1,Governmental > General,General,yes,"66,823,889","68,301,378","68,732,686","73,041,305"
+7,Budget Overview,7.1,Total Budget,3,1,Governmental > Special Revenue,Special Revenue,yes,"20,416,362","24,154,315","32,776,934","33,571,494"
+7,Budget Overview,7.1,Total Budget,4,2,Governmental > Special Revenue > Major Streets,Major Streets,yes,"11,407,923","14,105,440","20,412,971","22,549,536"
+7,Budget Overview,7.1,Total Budget,5,2,Governmental > Special Revenue > Local Streets,Local Streets,yes,"4,029,663","4,708,973","5,536,579","5,293,318"
+7,Budget Overview,7.1,Total Budget,6,2,Governmental > Special Revenue > Solid Waste,Solid Waste,yes,"2,719,996","3,069,720","3,110,837","3,101,504"
+7,Budget Overview,7.1,Total Budget,7,2,Governmental > Special Revenue > Other Special Revenue,Other Special Revenue,yes,"2,258,779","2,270,183","3,716,548","2,627,137"
+7,Budget Overview,7.1,Total Budget,8,1,Governmental > Grants & Donations,Grants & Donations,yes,"14,390,540","12,585,129","32,100,991","14,634,652"
+7,Budget Overview,7.1,Total Budget,9,2,Governmental > Grants & Donations > FFE Aspirational Projects,FFE Aspirational Projects,yes,"8,436,758","8,539,090","18,822,340","8,607,500"
+7,Budget Overview,7.1,Total Budget,10,3,Governmental > Grants & Donations > FFE Aspirational Projects > FFE Aspirational Projects,FFE Aspirational Projects,no,"8,436,758","8,539,090","18,822,340","8,607,500"
+7,Budget Overview,7.1,Total Budget,11,2,Governmental > Grants & Donations > General Grants and Donations,General Grants and Donations,yes,"3,784,949","1,308,532","7,109,205","5,043,928"
+7,Budget Overview,7.1,Total Budget,12,3,Governmental > Grants & Donations > General Grants and Donations > Grant Fund,Grant Fund,no,"3,314,323","1,146,532","4,173,631","1,144,000"
+7,Budget Overview,7.1,Total Budget,13,3,Governmental > Grants & Donations > General Grants and Donations > Stimulus Grants Fund,Stimulus Grants Fund,no,0,0,"2,100,000","3,729,928"
+7,Budget Overview,7.1,Total Budget,14,3,Governmental > Grants & Donations > General Grants and Donations > Light Grant,Light Grant,no,"311,498","162,000","257,000","162,000"
+7,Budget Overview,7.1,Total Budget,15,3,Governmental > Grants & Donations > General Grants and Donations > Private Purpose Trust And Donations,Private Purpose Trust And Donations,no,"159,128",0,"578,574","8,000"
+7,Budget Overview,7.1,Total Budget,16,2,Governmental > Grants & Donations > Neighborhood and Community Development,Neighborhood and Community Development,yes,"1,450,775","442,507","3,692,643","483,225"
+7,Budget Overview,7.1,Total Budget,17,3,Governmental > Grants & Donations > Neighborhood and Community Development > CDBG Grant,CDBG Grant,no,"473,129",0,"2,415,471",0
+7,Budget Overview,7.1,Total Budget,18,3,Governmental > Grants & Donations > Neighborhood and Community Development > CDBG - Programs,CDBG - Programs,no,"641,352","442,507","442,507","480,031"
+7,Budget Overview,7.1,Total Budget,19,3,Governmental > Grants & Donations > Neighborhood and Community Development > Home Grant,Home Grant,no,"188,597",0,"619,722",0
+7,Budget Overview,7.1,Total Budget,20,3,Governmental > Grants & Donations > Neighborhood and Community Development > Blight Abatement Fund,Blight Abatement Fund,no,"141,808",0,"108,192","3,194"
+7,Budget Overview,7.1,Total Budget,21,3,Governmental > Grants & Donations > Neighborhood and Community Development > Programs (Housing) Revolving Loans,Programs (Housing) Revolving Loans,no,0,0,"106,750",0
+7,Budget Overview,7.1,Total Budget,22,3,Governmental > Grants & Donations > Neighborhood and Community Development > Façade Improvement Program,Façade Improvement Program,no,"5,890",0,0,0
+7,Budget Overview,7.1,Total Budget,23,2,Governmental > Grants & Donations > Economic Development Programs,Economic Development Programs,yes,"718,059","2,295,000","2,476,803","500,000"
+7,Budget Overview,7.1,Total Budget,24,1,Governmental > Capital Improvement,Capital Improvement,yes,"8,289,567","11,078,346","19,454,180","17,307,854"
+7,Budget Overview,7.1,Total Budget,25,0,Enterprise,Enterprise,yes,"78,209,022","97,772,883","130,358,776","106,866,704"
+7,Budget Overview,7.1,Total Budget,26,1,Enterprise > Enterprise,Enterprise,yes,"78,209,022","97,772,883","130,358,776","106,866,704"
+7,Budget Overview,7.1,Total Budget,27,2,Enterprise > Enterprise > Water,Water,yes,"42,868,869","59,628,536","78,751,970","62,016,921"
+7,Budget Overview,7.1,Total Budget,28,2,Enterprise > Enterprise > Wastewater,Wastewater,yes,"35,340,153","38,144,347","51,606,806","44,849,783"
+7,Budget Overview,7.1,Total Budget,29,,Total,Total,yes (line at the foot of the table),"$ 188,129,380","$ 213,892,050","$ 283,423,567","$ 245,422,009"

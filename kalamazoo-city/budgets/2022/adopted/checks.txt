@@ -1,0 +1,59 @@
+07 table 7.1: 28 lines; numbers in the table but not in OpenGov's export: 0; numbers in the export but not in the table: 0
+07 table 7.2: 57 lines; numbers in the table but not in OpenGov's export: 0; numbers in the export but not in the table: 0
+07 table 7.3: 57 lines; numbers in the table but not in OpenGov's export: 0; numbers in the export but not in the table: 0
+07 table 7.4: 43 lines; numbers in the table but not in OpenGov's export: 0; numbers in the export but not in the table: 0
+08 table 8.1: 28 lines; numbers in the table but not in OpenGov's export: 0; numbers in the export but not in the table: 0
+09 table 9.1: 168 lines; numbers in the table but not in OpenGov's export: 0; numbers in the export but not in the table: 0
+09 table 9.2: 152 lines; numbers in the table but not in OpenGov's export: 0; numbers in the export but not in the table: 0
+11 table 11.1: NOT READ Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator("table th.row-title") to be visible
+
+11 table 11.2: data list, 410 rows exported; the page says it shows 410
+14 table 14.1: 114 lines; numbers in the table but not in OpenGov's export: 0; numbers in the export but not in the table: 0
+14 table 14.2: 114 lines; numbers in the table but not in OpenGov's export: 0; numbers in the export but not in the table: 0
+14 table 14.3: 43 lines; numbers in the table but not in OpenGov's export: 0; numbers in the export but not in the table: 0
+15 table 15.1: 42 lines; numbers in the table but not in OpenGov's export: 0; numbers in the export but not in the table: 0
+15 table 15.2: 23 lines; numbers in the table but not in OpenGov's export: 0; numbers in the export but not in the table: 0
+15 table 15.3: 53 lines; numbers in the table but not in OpenGov's export: 0; numbers in the export but not in the table: 0
+15 table 15.4: 51 lines; numbers in the table but not in OpenGov's export: 0; numbers in the export but not in the table: 0
+15 table 15.5: 15 lines; numbers in the table but not in OpenGov's export: 0; numbers in the export but not in the table: 0
+15 table 15.6: 55 lines; numbers in the table but not in OpenGov's export: 0; numbers in the export but not in the table: 0
+15 table 15.7: 46 lines; numbers in the table but not in OpenGov's export: 0; numbers in the export but not in the table: 0
+15 table 15.8: 23 lines; numbers in the table but not in OpenGov's export: 0; numbers in the export but not in the table: 0
+15 table 15.9: 14 lines; numbers in the table but not in OpenGov's export: 0; numbers in the export but not in the table: 0
+15 table 15.10: 12 lines; numbers in the table but not in OpenGov's export: 0; numbers in the export but not in the table: 0
+15 table 15.11: 82 lines; numbers in the table but not in OpenGov's export: 0; numbers in the export but not in the table: 0
+16 table 16.1: 65 lines; numbers in the table but not in OpenGov's export: 0; numbers in the export but not in the table: 0
+17 table 17.1: 22 lines; numbers in the table but not in OpenGov's export: 0; numbers in the export but not in the table: 2 (in the table only: ; in the export only: 0.18, 0.22)
+17 table 17.2: 65 lines; numbers in the table but not in OpenGov's export: 0; numbers in the export but not in the table: 0
+18 table 18.1: 8 lines; numbers in the table but not in OpenGov's export: 0; numbers in the export but not in the table: 0
+18 table 18.2: 65 lines; numbers in the table but not in OpenGov's export: 0; numbers in the export but not in the table: 0
+19 table 19.1: 76 lines; numbers in the table but not in OpenGov's export: 0; numbers in the export but not in the table: 0
+19 table 19.2: 17 lines; numbers in the table but not in OpenGov's export: 0; numbers in the export but not in the table: 0
+19 table 19.3: 82 lines; numbers in the table but not in OpenGov's export: 0; numbers in the export but not in the table: 0
+19 table 19.4: 83 lines; numbers in the table but not in OpenGov's export: 0; numbers in the export but not in the table: 0
+19 table 19.5: 18 lines; numbers in the table but not in OpenGov's export: 0; numbers in the export but not in the table: 0
+19 table 19.6: 87 lines; numbers in the table but not in OpenGov's export: 0; numbers in the export but not in the table: 0
+19 table 19.7: 97 lines; numbers in the table but not in OpenGov's export: 0; numbers in the export but not in the table: 0
+20 table 20.1: 16 lines; numbers in the table but not in OpenGov's export: 0; numbers in the export but not in the table: 0
+21 table 21.1: 32 lines; numbers in the table but not in OpenGov's export: 0; numbers in the export but not in the table: 0
+22 table 22.1: 29 lines; numbers in the table but not in OpenGov's export: 0; numbers in the export but not in the table: 0
+23 table 23.1: 23 lines; numbers in the table but not in OpenGov's export: 0; numbers in the export but not in the table: 0
+24 table 24.1: 16 lines; numbers in the table but not in OpenGov's export: 0; numbers in the export but not in the table: 0
+25 table 25.1: 29 lines; numbers in the table but not in OpenGov's export: 0; numbers in the export but not in the table: 0
+26 table 26.1: 30 lines; numbers in the table but not in OpenGov's export: 0; numbers in the export but not in the table: 0
+28 table 28.1: 32 lines; numbers in the table but not in OpenGov's export: 0; numbers in the export but not in the table: 0
+29 table 29.1: 37 lines; numbers in the table but not in OpenGov's export: 0; numbers in the export but not in the table: 0
+29 table 29.2: 14 lines; numbers in the table but not in OpenGov's export: 0; numbers in the export but not in the table: 0
+30 table 30.1: 35 lines; numbers in the table but not in OpenGov's export: 0; numbers in the export but not in the table: 0
+30 table 30.2: 3 lines; numbers in the table but not in OpenGov's export: 0; numbers in the export but not in the table: 0
+31 table 31.1: 45 lines; numbers in the table but not in OpenGov's export: 0; numbers in the export but not in the table: 0
+31 table 31.2: 5 lines; numbers in the table but not in OpenGov's export: 0; numbers in the export but not in the table: 0
+32 table 32.1: 39 lines; numbers in the table but not in OpenGov's export: 0; numbers in the export but not in the table: 0
+32 table 32.2: 12 lines; numbers in the table but not in OpenGov's export: 0; numbers in the export but not in the table: 0
+33 table 33.1: 82 lines; numbers in the table but not in OpenGov's export: 0; numbers in the export but not in the table: 0
+33 table 33.2: 10 lines; numbers in the table but not in OpenGov's export: 0; numbers in the export but not in the table: 0
+33 table 33.3: 4 lines; numbers in the table but not in OpenGov's export: 0; numbers in the export but not in the table: 0
+34 table 34.1: 8 lines; numbers in the table but not in OpenGov's export: 0; numbers in the export but not in the table: 0
+34 table 34.2: 6 lines; numbers in the table but not in OpenGov's export: 0; numbers in the export but not in the table: 0

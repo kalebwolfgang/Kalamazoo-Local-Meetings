@@ -1,0 +1,89 @@
+page,page_title,table,table_title,row,level,path,line,shown_when_page_opens,2020 Actual,2021 Adopted Budget,2021 Amended Budget,2022 Proposed Budget
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,1,0,Revenues,Revenues,yes,"$ 29,403,220","$ 59,087,444","$ 58,045,680","$ 62,016,921"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,2,1,Revenues > Charges for Services,Charges for Services,yes,"21,938,811","22,722,724","22,722,724","25,071,911"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,3,2,Revenues > Charges for Services > Utilities Services,Utilities Services,no,"20,604,147","21,470,700","21,470,700","23,695,257"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,4,3,Revenues > Charges for Services > Utilities Services > Volume Charges,Volume Charges,no,"11,640,365","12,255,100","12,255,100","13,558,477"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,5,3,Revenues > Charges for Services > Utilities Services > Standard Meter,Standard Meter,no,"7,298,507","8,236,000","8,236,000","8,647,180"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,6,3,Revenues > Charges for Services > Utilities Services > Hydrants,Hydrants,no,"644,119","599,100","599,100","599,100"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,7,3,Revenues > Charges for Services > Utilities Services > Customer Service And Inspection Fees,Customer Service And Inspection Fees,no,"946,387","40,000","40,000","770,000"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,8,3,Revenues > Charges for Services > Utilities Services > Interest and Penalties,Interest and Penalties,no,"70,294","300,000","300,000","120,000"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,9,3,Revenues > Charges for Services > Utilities Services > Other Operational Revenues,Other Operational Revenues,no,"4,475","40,500","40,500",500
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,10,2,Revenues > Charges for Services > Internal Services,Internal Services,no,"1,334,664","1,251,624","1,251,624","1,376,254"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,11,3,Revenues > Charges for Services > Internal Services > Administrative Fee,Administrative Fee,no,"1,334,664","1,251,624","1,251,624","1,376,254"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,12,2,Revenues > Charges for Services > Charges for Services,Charges for Services,no,0,400,400,400
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,13,1,Revenues > Other Financing Sources,Other Financing Sources,yes,0,"16,773,000","16,773,000","35,523,000"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,14,2,Revenues > Other Financing Sources > Bond Funding,Bond Funding,no,0,"16,773,000","16,773,000","35,523,000"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,15,1,Revenues > Intergovernmental,Intergovernmental,yes,"1,497,963","18,199,710","16,783,918",0
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,16,2,Revenues > Intergovernmental > State,State,no,"1,273,686","18,199,710","16,713,918",0
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,17,3,Revenues > Intergovernmental > State > State Grant,State Grant,no,"1,273,686","18,199,710","16,713,918",0
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,18,2,Revenues > Intergovernmental > Local Units,Local Units,no,"184,854",0,0,0
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,19,3,Revenues > Intergovernmental > Local Units > Local Contributions,Local Contributions,no,"184,854",0,0,0
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,20,2,Revenues > Intergovernmental > Federal,Federal,no,"39,424",0,"70,000",0
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,21,1,Revenues > Other,Other,yes,"5,702,856","1,020,000","1,394,028","1,050,000"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,22,2,Revenues > Other > Other,Other,no,"5,465,033","20,000","58,915","20,000"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,23,3,Revenues > Other > Other > Settlements and Recoveries,Settlements and Recoveries,no,"5,400,000",0,0,0
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,24,3,Revenues > Other > Other > Miscellaneous Revenues,Miscellaneous Revenues,no,"41,512","20,000","20,000","20,000"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,25,3,Revenues > Other > Other > Reimbursements and Refunds,Reimbursements and Refunds,no,"23,521",0,"38,915",0
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,26,2,Revenues > Other > Capital Contributions,Capital Contributions,no,"177,417","1,000,000","1,335,113","1,030,000"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,27,3,Revenues > Other > Capital Contributions > Capital Contributions,Capital Contributions,no,"177,417","1,000,000","1,335,113","1,030,000"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,28,2,Revenues > Other > Sale of Assets,Sale of Assets,no,"60,406",0,0,0
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,29,1,Revenues > Interest & Rents,Interest & Rents,yes,"62,454","210,010","210,010","210,010"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,30,2,Revenues > Interest & Rents > Interest,Interest,no,"62,454","200,010","200,010","200,010"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,31,3,Revenues > Interest & Rents > Interest > Interest,Interest,no,"62,454","200,010","200,010","200,010"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,32,2,Revenues > Interest & Rents > Rents,Rents,no,0,"10,000","10,000","10,000"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,33,1,Revenues > Transfer In,Transfer In,yes,"162,000","162,000","162,000","162,000"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,34,2,Revenues > Transfer In > Transfer From Internal Service,Transfer From Internal Service,no,"162,000","162,000","162,000","162,000"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,35,1,Revenues > Taxes,Taxes,yes,"39,136",0,0,0
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,36,0,Expenses,Expenses,yes,"42,868,869","59,628,536","78,751,970","62,016,921"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,37,1,Expenses > Operating,Operating,yes,"31,236,686","11,425,577","63,740,416","11,040,486"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,38,2,Expenses > Operating > Services,Services,no,"26,010,113","5,461,744","57,254,973","5,651,944"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,39,3,Expenses > Operating > Services > Outside Contractual Services,Outside Contractual Services,no,"22,485,168","2,443,500","54,233,368","2,383,200"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,40,3,Expenses > Operating > Services > Utilities & Services,Utilities & Services,no,"2,141,032","2,261,631","2,261,631","2,269,131"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,41,3,Expenses > Operating > Services > Debt Service & Expenditures,Debt Service & Expenditures,no,"431,358","225,000","225,000","450,000"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,42,3,Expenses > Operating > Services > Interest & Rents,Interest & Rents,no,"284,416","258,100","261,461","256,100"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,43,3,Expenses > Operating > Services > Other Services And Charges,Other Services And Charges,no,"454,704","1,000","1,000","1,000"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,44,3,Expenses > Operating > Services > Bad Debts and Losses,Bad Debts and Losses,no,"135,045","104,260","104,260","104,260"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,45,3,Expenses > Operating > Services > Travel & Professional Development,Travel & Professional Development,no,"21,704","100,000","100,000","110,000"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,46,3,Expenses > Operating > Services > Software,Software,no,"29,256","26,000","26,000","26,000"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,47,3,Expenses > Operating > Services > Professional Services,Professional Services,no,"10,558","16,693","16,693","26,693"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,48,3,Expenses > Operating > Services > Memberships And Dues,Memberships And Dues,no,"10,461","20,000","20,000","20,000"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,49,3,Expenses > Operating > Services > Property Tax Expense,Property Tax Expense,no,"2,957","3,060","3,060","3,060"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,50,3,Expenses > Operating > Services > Paying Agent Fees,Paying Agent Fees,no,"3,454","2,500","2,500","2,500"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,51,2,Expenses > Operating > Internal Services and Fees,Internal Services and Fees,no,"3,204,824","3,607,783","3,607,783","3,062,492"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,52,3,Expenses > Operating > Internal Services and Fees > Administrative Fees,Administrative Fees,no,"2,126,892","2,409,001","2,409,001","2,206,892"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,53,3,Expenses > Operating > Internal Services and Fees > Payment In Lieu Of Taxes,Payment In Lieu Of Taxes,no,"623,088","623,082","623,082","300,000"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,54,3,Expenses > Operating > Internal Services and Fees > Internal Services,Internal Services,no,"343,544","470,000","470,000","449,900"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,55,3,Expenses > Operating > Internal Services and Fees > General Insurance,General Insurance,no,"111,300","105,700","105,700","105,700"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,56,2,Expenses > Operating > Supplies,Supplies,no,"2,021,748","2,356,050","2,877,661","2,326,050"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,57,1,Expenses > Capital,Capital,yes,"1,929,036","38,407,010","5,134,488","38,953,000"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,58,2,Expenses > Capital > Capital,Capital,no,"1,929,036","38,407,010","5,134,488","38,953,000"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,59,1,Expenses > Personnel,Personnel,yes,"5,724,204","5,520,292","5,601,409","6,161,166"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,60,2,Expenses > Personnel > Salaries/Wages,Salaries/Wages,no,"4,188,903","4,591,074","4,653,519","5,102,491"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,61,3,Expenses > Personnel > Salaries/Wages > Base Pay,Base Pay,no,"3,520,955","4,089,980","4,133,824","4,375,888"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,62,3,Expenses > Personnel > Salaries/Wages > Overtime,Overtime,no,"376,742","376,250","392,464","376,250"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,63,3,Expenses > Personnel > Salaries/Wages > Premium Pay,Premium Pay,no,"144,696","96,000","98,321","321,509"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,64,3,Expenses > Personnel > Salaries/Wages > Leave Pay,Leave Pay,no,"105,280",0,0,0
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,65,3,Expenses > Personnel > Salaries/Wages > Bonus Pay,Bonus Pay,no,"12,979","15,844","15,844","15,844"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,66,3,Expenses > Personnel > Salaries/Wages > Temporary Pay,Temporary Pay,no,192,"13,000","13,065","13,000"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,67,3,Expenses > Personnel > Salaries/Wages > Accrued Pay,Accrued Pay,no,"28,059",0,0,0
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,68,2,Expenses > Personnel > Fringe Benefits,Fringe Benefits,no,"1,529,901","1,629,218","1,647,890","1,755,075"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,69,3,Expenses > Personnel > Fringe Benefits > Health Care,Health Care,no,"821,958","887,810","898,301","949,581"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,70,3,Expenses > Personnel > Fringe Benefits > Employer Social Security,Employer Social Security,no,"310,912","311,579","316,242","334,755"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,71,3,Expenses > Personnel > Fringe Benefits > Workers' Compensation,Workers' Compensation,no,"157,994","164,422","165,688","182,262"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,72,3,Expenses > Personnel > Fringe Benefits > Defined Retiree Health Contribution,Defined Retiree Health Contribution,no,"96,232","125,580","126,275","135,980"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,73,3,Expenses > Personnel > Fringe Benefits > Dental Insurance,Dental Insurance,no,"72,184","61,102","61,588","65,352"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,74,3,Expenses > Personnel > Fringe Benefits > Deferred Compensation,Deferred Compensation,no,"46,362","58,176","59,029","62,326"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,75,3,Expenses > Personnel > Fringe Benefits > Fringe Benefits,Fringe Benefits,no,"14,778","9,086","9,112","12,556"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,76,3,Expenses > Personnel > Fringe Benefits > Group Life Insurance,Group Life Insurance,no,"9,480","11,463","11,655","12,261"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,77,3,Expenses > Personnel > Fringe Benefits > Leave Benefit,Leave Benefit,no,0,0,0,0
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,78,2,Expenses > Personnel > Allowances,Allowances,no,"5,400",0,0,"3,600"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,79,3,Expenses > Personnel > Allowances > Allowance,Allowance,no,"5,400",0,0,"3,600"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,80,2,Expenses > Personnel > Salary Reserves and Variances,Salary Reserves and Variances,no,0,"-700,000","-700,000","-700,000"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,81,1,Expenses > Debt Service,Debt Service,yes,"3,684,748","4,015,957","4,015,957","5,643,169"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,82,2,Expenses > Debt Service > Capital Improvement Bonds,Capital Improvement Bonds,no,"3,133,264","3,464,182","3,464,182","5,091,364"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,83,3,Expenses > Debt Service > Capital Improvement Bonds > Interest Expense,Interest Expense,no,"1,760,005","2,539,182","2,539,182","2,251,599"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,84,3,Expenses > Debt Service > Capital Improvement Bonds > Principal Payments,Principal Payments,no,"1,405,000","925,000","925,000","2,839,765"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,85,3,Expenses > Debt Service > Capital Improvement Bonds > Amortization,Amortization,no,"-31,741",0,0,0
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,86,2,Expenses > Debt Service > OPEB Bonds,OPEB Bonds,no,"551,484","551,775","551,775","551,805"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,87,1,Expenses > Other,Other,yes,"294,195","259,700","259,700","219,100"
+19,Enterprise Funds,19.6,Water - Total Revenues and Expenditures,88,,Revenues Less Expenses,Revenues Less Expenses,yes (line at the foot of the table),"$ -13,465,649","$ -541,092","$ -20,706,291",$ 0

@@ -1,0 +1,14 @@
+page,page_title,table,table_title,row,level,path,line,shown_when_page_opens,2020 Actual,2021 Adopted Budget,2021 Amended Budget,2022 Proposed Budget
+32,Public Services - General Fund,32.2,Public Services - Expenditures by Fund,1,0,Enterprise,Enterprise,yes,"$ 78,207,869","$ 97,772,883","$ 130,358,776","$ 106,866,704"
+32,Public Services - General Fund,32.2,Public Services - Expenditures by Fund,2,1,Enterprise > Enterprise,Enterprise,no,"78,207,869","97,772,883","130,358,776","106,866,704"
+32,Public Services - General Fund,32.2,Public Services - Expenditures by Fund,3,0,Governmental,Governmental,yes,"23,205,003","27,804,650","35,749,574","40,226,957"
+32,Public Services - General Fund,32.2,Public Services - Expenditures by Fund,4,1,Governmental > Special Revenue,Special Revenue,no,"18,605,455","22,294,812","30,199,736","31,399,687"
+32,Public Services - General Fund,32.2,Public Services - Expenditures by Fund,5,2,Governmental > Special Revenue > Major Streets,Major Streets,no,"11,407,923","14,105,440","20,412,971","22,549,536"
+32,Public Services - General Fund,32.2,Public Services - Expenditures by Fund,6,2,Governmental > Special Revenue > Local Streets,Local Streets,no,"4,029,663","4,708,973","5,536,579","5,293,318"
+32,Public Services - General Fund,32.2,Public Services - Expenditures by Fund,7,2,Governmental > Special Revenue > Solid Waste,Solid Waste,no,"2,719,996","3,069,720","3,110,837","3,101,504"
+32,Public Services - General Fund,32.2,Public Services - Expenditures by Fund,8,2,Governmental > Special Revenue > Other Special Revenue,Other Special Revenue,no,"447,872","410,680","1,139,350","455,330"
+32,Public Services - General Fund,32.2,Public Services - Expenditures by Fund,9,1,Governmental > General,General,no,"4,599,548","5,304,638","5,304,638","5,423,862"
+32,Public Services - General Fund,32.2,Public Services - Expenditures by Fund,10,1,Governmental > Capital Improvement,Capital Improvement,no,0,"205,200","225,200","3,403,409"
+32,Public Services - General Fund,32.2,Public Services - Expenditures by Fund,11,2,Governmental > Capital Improvement > Capital Projects,Capital Projects,no,0,"205,200","225,200","3,403,409"
+32,Public Services - General Fund,32.2,Public Services - Expenditures by Fund,12,1,Governmental > Grants & Donations,Grants & Donations,no,0,0,"20,000",0
+32,Public Services - General Fund,32.2,Public Services - Expenditures by Fund,13,,Total,Total,yes (line at the foot of the table),"$ 101,412,872","$ 125,577,532","$ 166,108,351","$ 147,093,661"

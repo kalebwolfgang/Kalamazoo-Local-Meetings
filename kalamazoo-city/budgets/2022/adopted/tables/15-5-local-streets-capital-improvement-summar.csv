@@ -1,0 +1,17 @@
+page,page_title,table,table_title,row,level,path,line,shown_when_page_opens,2020 Actual,2021 Adopted Budget,2021 Amended Budget,2022 Proposed Budget
+15,Special Revenue Funds,15.5,Local Streets - Capital Improvement Summary,1,0,Revenues,Revenues,yes,"$ 1,386,534","$ 499,000","$ 499,000","$ 1,610,859"
+15,Special Revenue Funds,15.5,Local Streets - Capital Improvement Summary,2,1,Revenues > Other Financing Sources,Other Financing Sources,yes,"1,192,691","499,000","499,000","1,458,155"
+15,Special Revenue Funds,15.5,Local Streets - Capital Improvement Summary,3,2,Revenues > Other Financing Sources > Bond Funding,Bond Funding,yes,"1,192,691","499,000","499,000","1,458,155"
+15,Special Revenue Funds,15.5,Local Streets - Capital Improvement Summary,4,1,Revenues > Intergovernmental,Intergovernmental,yes,"149,532",0,0,"152,704"
+15,Special Revenue Funds,15.5,Local Streets - Capital Improvement Summary,5,2,Revenues > Intergovernmental > State,State,no,"149,532",0,0,"152,704"
+15,Special Revenue Funds,15.5,Local Streets - Capital Improvement Summary,6,1,Revenues > Donations and Contributions,Donations and Contributions,yes,"44,311",0,0,0
+15,Special Revenue Funds,15.5,Local Streets - Capital Improvement Summary,7,0,Expenses,Expenses,yes,"1,111,612","999,000","1,826,606","1,610,859"
+15,Special Revenue Funds,15.5,Local Streets - Capital Improvement Summary,8,1,Expenses > Operating,Operating,no,"984,411",0,"1,736,583","1,610,859"
+15,Special Revenue Funds,15.5,Local Streets - Capital Improvement Summary,9,2,Expenses > Operating > Services,Services,no,"661,655",0,"1,297,160","1,010,859"
+15,Special Revenue Funds,15.5,Local Streets - Capital Improvement Summary,10,3,Expenses > Operating > Services > Outside Contractual Services,Outside Contractual Services,no,"657,261",0,"1,293,626","1,010,859"
+15,Special Revenue Funds,15.5,Local Streets - Capital Improvement Summary,11,3,Expenses > Operating > Services > Interest & Rents,Interest & Rents,no,"4,394",0,"3,534",0
+15,Special Revenue Funds,15.5,Local Streets - Capital Improvement Summary,12,2,Expenses > Operating > Supplies,Supplies,no,"322,756",0,"439,423","600,000"
+15,Special Revenue Funds,15.5,Local Streets - Capital Improvement Summary,13,1,Expenses > Capital,Capital,no,0,"999,000",0,0
+15,Special Revenue Funds,15.5,Local Streets - Capital Improvement Summary,14,2,Expenses > Capital > Capital,Capital,no,0,"999,000",0,0
+15,Special Revenue Funds,15.5,Local Streets - Capital Improvement Summary,15,1,Expenses > Personnel,Personnel,no,"127,201",0,"90,024",0
+15,Special Revenue Funds,15.5,Local Streets - Capital Improvement Summary,16,,Revenues Less Expenses,Revenues Less Expenses,yes (line at the foot of the table),"$ 274,921","$ -500,000","$ -1,327,606",$ 0

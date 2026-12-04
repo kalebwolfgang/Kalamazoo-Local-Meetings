@@ -1,0 +1,25 @@
+page,page_title,table,table_title,row,level,path,line,shown_when_page_opens,2020 Actual,2021 Adopted Budget,2021 Amended Budget,2022 Proposed Budget
+23,City Clerk's Office,23.1,Expenditures by Type - General Fund,1,0,Personnel,Personnel,yes,"$ 629,761","$ 600,711","$ 610,025","$ 786,621"
+23,City Clerk's Office,23.1,Expenditures by Type - General Fund,2,1,Personnel > Salaries/Wages,Salaries/Wages,no,"497,269","454,886","463,216","628,133"
+23,City Clerk's Office,23.1,Expenditures by Type - General Fund,3,2,Personnel > Salaries/Wages > Base Pay,Base Pay,no,"343,924","379,186","387,516","482,528"
+23,City Clerk's Office,23.1,Expenditures by Type - General Fund,4,2,Personnel > Salaries/Wages > Temporary Pay,Temporary Pay,no,"122,232","65,250","65,250","115,875"
+23,City Clerk's Office,23.1,Expenditures by Type - General Fund,5,2,Personnel > Salaries/Wages > Overtime,Overtime,no,"28,215","9,220","9,220","28,500"
+23,City Clerk's Office,23.1,Expenditures by Type - General Fund,6,2,Personnel > Salaries/Wages > Bonus Pay,Bonus Pay,no,990,"1,230","1,230","1,230"
+23,City Clerk's Office,23.1,Expenditures by Type - General Fund,7,2,Personnel > Salaries/Wages > Leave Pay,Leave Pay,no,"1,908",0,0,0
+23,City Clerk's Office,23.1,Expenditures by Type - General Fund,8,1,Personnel > Fringe Benefits,Fringe Benefits,no,"132,493","145,824","146,809","158,488"
+23,City Clerk's Office,23.1,Expenditures by Type - General Fund,9,0,Operating,Operating,yes,"208,226","212,608","214,308","434,659"
+23,City Clerk's Office,23.1,Expenditures by Type - General Fund,10,1,Operating > Services,Services,no,"123,779","159,458","161,158","307,759"
+23,City Clerk's Office,23.1,Expenditures by Type - General Fund,11,2,Operating > Services > Outside Contractual Services,Outside Contractual Services,no,"27,830","45,534","46,384","163,545"
+23,City Clerk's Office,23.1,Expenditures by Type - General Fund,12,2,Operating > Services > Interest & Rents,Interest & Rents,no,"58,208","56,948","56,948","67,948"
+23,City Clerk's Office,23.1,Expenditures by Type - General Fund,13,2,Operating > Services > Software,Software,no,"17,997","20,395","21,245","29,505"
+23,City Clerk's Office,23.1,Expenditures by Type - General Fund,14,2,Operating > Services > Travel & Professional Development,Travel & Professional Development,no,"6,014","18,350","18,350","26,550"
+23,City Clerk's Office,23.1,Expenditures by Type - General Fund,15,2,Operating > Services > Utilities & Services,Utilities & Services,no,"7,870","12,133","12,133","8,681"
+23,City Clerk's Office,23.1,Expenditures by Type - General Fund,16,2,Operating > Services > Other Services And Charges,Other Services And Charges,no,"3,953","4,488","4,488","7,820"
+23,City Clerk's Office,23.1,Expenditures by Type - General Fund,17,2,Operating > Services > Repair and Maintenance,Repair and Maintenance,no,750,750,750,"2,750"
+23,City Clerk's Office,23.1,Expenditures by Type - General Fund,18,2,Operating > Services > Memberships And Dues,Memberships And Dues,no,"1,158",860,860,960
+23,City Clerk's Office,23.1,Expenditures by Type - General Fund,19,1,Operating > Supplies,Supplies,no,"78,699","47,750","47,750","121,500"
+23,City Clerk's Office,23.1,Expenditures by Type - General Fund,20,2,Operating > Supplies > Office Supplies,Office Supplies,no,"78,699","47,750","47,750","121,500"
+23,City Clerk's Office,23.1,Expenditures by Type - General Fund,21,1,Operating > Internal Services and Fees,Internal Services and Fees,no,"5,748","5,400","5,400","5,400"
+23,City Clerk's Office,23.1,Expenditures by Type - General Fund,22,0,Capital,Capital,yes,"2,941",0,"14,943",0
+23,City Clerk's Office,23.1,Expenditures by Type - General Fund,23,1,Capital > Capital,Capital,no,"2,941",0,"14,943",0
+23,City Clerk's Office,23.1,Expenditures by Type - General Fund,24,,Total,Total,yes (line at the foot of the table),"$ 840,928","$ 813,319","$ 839,276","$ 1,221,280"

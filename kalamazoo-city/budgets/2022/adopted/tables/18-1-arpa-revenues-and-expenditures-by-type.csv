@@ -1,0 +1,10 @@
+page,page_title,table,table_title,row,level,path,line,shown_when_page_opens,2020 Actual,2021 Adopted Budget,2021 Amended Budget,2022 Proposed Budget
+18,Special Revenue Funds - ARPA,18.1,ARPA - Revenues and Expenditures by Type,1,0,Revenues,Revenues,yes,$ 0,$ 0,"$ 2,100,000","$ 19,436,439"
+18,Special Revenue Funds - ARPA,18.1,ARPA - Revenues and Expenditures by Type,2,1,Revenues > Intergovernmental,Intergovernmental,yes,0,0,"2,100,000","19,436,439"
+18,Special Revenue Funds - ARPA,18.1,ARPA - Revenues and Expenditures by Type,3,0,Expenses,Expenses,yes,0,0,"2,100,000","3,729,928"
+18,Special Revenue Funds - ARPA,18.1,ARPA - Revenues and Expenditures by Type,4,1,Expenses > Operating,Operating,yes,0,0,"2,100,000","2,055,000"
+18,Special Revenue Funds - ARPA,18.1,ARPA - Revenues and Expenditures by Type,5,2,Expenses > Operating > Services,Services,no,0,0,"2,100,000","2,055,000"
+18,Special Revenue Funds - ARPA,18.1,ARPA - Revenues and Expenditures by Type,6,1,Expenses > Other,Other,yes,0,0,0,"1,464,928"
+18,Special Revenue Funds - ARPA,18.1,ARPA - Revenues and Expenditures by Type,7,2,Expenses > Other > Operating Transfers,Operating Transfers,no,0,0,0,"1,464,928"
+18,Special Revenue Funds - ARPA,18.1,ARPA - Revenues and Expenditures by Type,8,1,Expenses > Capital,Capital,yes,0,0,0,"210,000"
+18,Special Revenue Funds - ARPA,18.1,ARPA - Revenues and Expenditures by Type,9,,Revenues Less Expenses,Revenues Less Expenses,yes (line at the foot of the table),$ 0,$ 0,$ 0,"$ 15,706,511"

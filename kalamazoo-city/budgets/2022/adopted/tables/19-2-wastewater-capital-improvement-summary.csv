@@ -1,0 +1,19 @@
+page,page_title,table,table_title,row,level,path,line,shown_when_page_opens,2020 Actual,2021 Adopted Budget,2021 Amended Budget,2022 Proposed Budget
+19,Enterprise Funds,19.2,Wastewater - Capital Improvement Summary,1,0,Revenues,Revenues,yes,"$ 681,872","$ 9,430,000","$ 9,947,475","$ 15,888,000"
+19,Enterprise Funds,19.2,Wastewater - Capital Improvement Summary,2,1,Revenues > Other Financing Sources,Other Financing Sources,yes,0,"9,400,000","9,400,000","15,358,000"
+19,Enterprise Funds,19.2,Wastewater - Capital Improvement Summary,3,2,Revenues > Other Financing Sources > Bond Funding,Bond Funding,yes,0,"9,400,000","9,400,000","15,358,000"
+19,Enterprise Funds,19.2,Wastewater - Capital Improvement Summary,4,1,Revenues > Other,Other,yes,"8,480","30,000","547,475","530,000"
+19,Enterprise Funds,19.2,Wastewater - Capital Improvement Summary,5,2,Revenues > Other > Capital Contributions,Capital Contributions,no,"8,480","30,000","547,475","530,000"
+19,Enterprise Funds,19.2,Wastewater - Capital Improvement Summary,6,1,Revenues > Intergovernmental,Intergovernmental,yes,"673,392",0,0,0
+19,Enterprise Funds,19.2,Wastewater - Capital Improvement Summary,7,2,Revenues > Intergovernmental > State,State,yes,"673,392",0,0,0
+19,Enterprise Funds,19.2,Wastewater - Capital Improvement Summary,8,0,Expenses,Expenses,yes,"10,349,478","9,430,000","22,873,359","15,888,000"
+19,Enterprise Funds,19.2,Wastewater - Capital Improvement Summary,9,1,Expenses > Operating,Operating,no,"10,330,354",0,"22,880,669",0
+19,Enterprise Funds,19.2,Wastewater - Capital Improvement Summary,10,2,Expenses > Operating > Services,Services,no,"10,275,657",0,"22,879,862",0
+19,Enterprise Funds,19.2,Wastewater - Capital Improvement Summary,11,3,Expenses > Operating > Services > Outside Contractual Services,Outside Contractual Services,no,"10,268,268",0,"22,868,706",0
+19,Enterprise Funds,19.2,Wastewater - Capital Improvement Summary,12,3,Expenses > Operating > Services > Software,Software,no,"6,000",0,"11,156",0
+19,Enterprise Funds,19.2,Wastewater - Capital Improvement Summary,13,3,Expenses > Operating > Services > Interest & Rents,Interest & Rents,no,"1,389",0,0,0
+19,Enterprise Funds,19.2,Wastewater - Capital Improvement Summary,14,2,Expenses > Operating > Supplies,Supplies,no,"54,697",0,807,0
+19,Enterprise Funds,19.2,Wastewater - Capital Improvement Summary,15,1,Expenses > Capital,Capital,no,0,"9,430,000","-7,310","15,888,000"
+19,Enterprise Funds,19.2,Wastewater - Capital Improvement Summary,16,2,Expenses > Capital > Capital,Capital,no,0,"9,430,000","-7,310","15,888,000"
+19,Enterprise Funds,19.2,Wastewater - Capital Improvement Summary,17,1,Expenses > Personnel,Personnel,no,"19,124",0,0,0
+19,Enterprise Funds,19.2,Wastewater - Capital Improvement Summary,18,,Revenues Less Expenses,Revenues Less Expenses,yes (line at the foot of the table),"$ -9,667,606",$ 0,"$ -12,925,884",$ 0

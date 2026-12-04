@@ -1,0 +1,5 @@
+page,page_title,table,table_title,row,level,path,line,shown_when_page_opens,2020 Actual,2021 Adopted Budget,2021 Amended Budget,2022 Proposed Budget
+30,Parks & Recreation,30.2,Parks & Recreation - Expenditures by Fund,1,0,General,General,yes,"$ 2,058,800","$ 2,503,765","$ 2,572,104","$ 2,633,545"
+30,Parks & Recreation,30.2,Parks & Recreation - Expenditures by Fund,2,0,Grants & Donations,Grants & Donations,yes,"867,314","1,146,532","1,313,374","1,144,000"
+30,Parks & Recreation,30.2,Parks & Recreation - Expenditures by Fund,3,1,Grants & Donations > General Grants and Donations,General Grants and Donations,no,"867,314","1,146,532","1,313,374","1,144,000"
+30,Parks & Recreation,30.2,Parks & Recreation - Expenditures by Fund,4,,Total,Total,yes (line at the foot of the table),"$ 2,926,114","$ 3,650,297","$ 3,885,478","$ 3,777,545"
