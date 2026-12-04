@@ -1,0 +1,682 @@
+{
+ "n": 8,
+ "page_id": "DIswySzb-s",
+ "title": "Expenditure Summary by Fund",
+ "url": "https://stories.opengov.com/kalamazoocity/published/DIswySzb-s",
+ "toc_section_guess": "Introduction",
+ "images": [
+  {
+   "file": "img-01.png",
+   "src": "https://stories.opengov.com/kalamazoocity/uploads/64ae4c636138-City_of_Kalamazoo_Logo,_white_Resize3.png",
+   "alt": ""
+  }
+ ],
+ "embeds": [
+  {
+   "k": 1,
+   "src": "https://kalamazoocity.opengov.com/transparency/#/66738/accountType=expenses&embed=graph&breakdown=b16edfdc-9ffc-48b6-839a-bac23b21f5e4&currentYearAmount=cumulative&currentYearPeriod=years&graph=pie&legendSort=desc&proration=true&saved_view=391267&selection=BC27A26DC7E6E2E8B532370ADFFD4CB8&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2023&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "graph",
+   "title": "Kalamazoo / FY23 Proposed Budget For Budget Book",
+   "as_shown": {
+    "cols": [
+     "Collapse All",
+     "2021 YTD Actuals",
+     "2022 Adopted Budget",
+     "2022 Amended Budget",
+     "2023 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "GOVERNMENTAL",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 138,015,554",
+       "$ 138,555,305",
+       "$ 181,776,817",
+       "$ 151,860,872"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "GENERAL FUNDS",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "67,913,971",
+       "73,041,305",
+       "74,322,832",
+       "76,520,694"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "SPECIAL REVENUE FUNDS",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "40,776,189",
+       "48,206,146",
+       "79,619,283",
+       "61,018,669"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "CAPITAL PROJECTS FUNDS",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "9,372,497",
+       "17,307,854",
+       "27,834,702",
+       "14,321,509"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "DEBT SERVICE FUNDS",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "19,463,152",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "PERMANENT FUNDS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "489,744",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "PROPRIETARY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "59,580,507",
+       "109,847,474",
+       "163,060,783",
+       "150,769,118"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "ENTERPRISE FUNDS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "59,580,507",
+       "109,847,474",
+       "163,060,783",
+       "150,769,118"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 197,596,061",
+       "$ 248,402,779",
+       "$ 344,837,599",
+       "$ 302,629,990"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 4 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nFunds*\nNo Project\nNone\nExpenses\nData\nCollapse All\t2021 YTD Actuals\t2022 Adopted Budget\t2022 Amended Budget\t2023 Proposed Budget\nGOVERNMENTAL\t$ 138,015,554\t$ 138,555,305\t$ 181,776,817\t$ 151,860,872\nGENERAL FUNDS\t67,913,971\t73,041,305\t74,322,832\t76,520,694\nSPECIAL REVENUE FUNDS\t40,776,189\t48,206,146\t79,619,283\t61,018,669\nCAPITAL PROJECTS FUNDS\t9,372,497\t17,307,854\t27,834,702\t14,321,509\nDEBT SERVICE FUNDS\t19,463,152\t0\t0\t0\nPERMANENT FUNDS\t489,744\t0\t0\t0\nPROPRIETARY\t59,580,507\t109,847,474\t163,060,783\t150,769,118\nENTERPRISE FUNDS\t59,"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2021 YTD Actuals",
+     "2022 Adopted Budget",
+     "2022 Amended Budget",
+     "2023 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "GOVERNMENTAL",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 138,015,554",
+       "$ 138,555,305",
+       "$ 181,776,817",
+       "$ 151,860,872"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "GENERAL FUNDS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "67,913,971",
+       "73,041,305",
+       "74,322,832",
+       "76,520,694"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "GENERAL FUND",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "67,913,971",
+       "73,041,305",
+       "74,322,832",
+       "76,520,694"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "SPECIAL REVENUE FUNDS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "40,776,189",
+       "48,206,146",
+       "79,619,283",
+       "61,018,669"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "MAJOR STREETS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "12,208,854",
+       "22,549,536",
+       "29,542,179",
+       "26,634,881"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "MAJOR STREET FUND",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "12,208,854",
+       "22,549,536",
+       "29,542,179",
+       "26,634,881"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "FOUNDATION FOR EXCELLENCE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "11,862,919",
+       "8,607,500",
+       "15,401,792",
+       "4,457,860"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "FFE ASPIRATIONAL PROJECTS",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "11,862,919",
+       "8,607,500",
+       "15,401,792",
+       "4,457,860"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "GRANTS AND DONATIONS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2,431,454",
+       "5,043,928",
+       "11,094,976",
+       "13,235,684"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "RECOVERY GRANTS AND PROGRAMS",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "30,000",
+       "3,729,928",
+       "8,414,684",
+       "13,233,684"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "GRANT FUND",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "2,119,286",
+       "1,144,000",
+       "2,373,127",
+       "0"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "LIGHT GRANT",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "257,000",
+       "162,000",
+       "285,000",
+       "0"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "DONATIONS FUND",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "25,168",
+       "8,000",
+       "22,165",
+       "2,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "LOCAL STREETS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "4,692,876",
+       "5,293,318",
+       "5,743,546",
+       "8,327,742"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "LOCAL STREET FUND",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "4,692,876",
+       "5,293,318",
+       "5,743,546",
+       "8,327,742"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER SPECIAL REVENUE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3,221,436",
+       "2,630,331",
+       "4,146,913",
+       "3,589,320"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "KALAMAZOO MUNICIPAL GOLF ASSOCIATION",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "2,402,183",
+       "1,970,000",
+       "2,500,000",
+       "2,700,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "CEMETERY FUND",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "519,655",
+       "455,330",
+       "1,403,912",
+       "599,714"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "DRUG LAW ENFORCEMENT FUND",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "174,419",
+       "201,807",
+       "233,807",
+       "279,759"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "BLIGHT ABATEMENT FUND",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "125,179",
+       "3,194",
+       "3,194",
+       "1,847"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "HISTORICAL COMMISSION FUND",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "0",
+       "0",
+       "6,000",
+       "8,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "SOLID WASTE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2,893,975",
+       "3,101,504",
+       "3,854,504",
+       "3,573,578"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "RUBBISH COLLECTION FUND",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "2,893,975",
+       "3,101,504",
+       "3,854,504",
+       "3,573,578"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "COMMUNITY DEVELOPMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,832,788",
+       "480,031",
+       "9,335,373",
+       "699,603"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "CDBG GRANT",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1,088,519",
+       "0",
+       "5,750,933",
+       "0"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "HOME GRANT",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "166,710",
+       "0",
+       "3,104,409",
+       "0"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "HUD GRANT ADMINISTRATION",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "556,769",
+       "480,031",
+       "480,031",
+       "699,603"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "FA\u00c7ADE IMPROVEMENT PROGRAM",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "14,041",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "HOUSING PROGRAMS",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "6,750",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "ECONOMIC DEVELOPMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,631,888",
+       "500,000",
+       "500,000",
+       "500,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "CAPITAL PROJECTS FUNDS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "9,372,497",
+       "17,307,854",
+       "27,834,702",
+       "14,321,509"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "CAPITAL IMPROVEMENT PROGRAM",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "9,148,516",
+       "13,904,445",
+       "24,431,293",
+       "11,971,515"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "CAPITAL PROJECTS FUND",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "9,148,516",
+       "13,904,445",
+       "24,431,293",
+       "11,971,515"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "STREETS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "223,981",
+       "3,403,409",
+       "3,403,409",
+       "2,349,994"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "DEBT SERVICE FUNDS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "19,463,152",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "CAPITAL DEBT SERVICE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "15,137,219",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "GENERAL DEBT SERVICE FUND",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "13,126,684",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "BUILDING AUTHORITY DEBT FUND",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1,678,505",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "ACT 51 BOND DEBT FUND (ROAD)",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "332,030",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER DEBT SERVICE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "4,325,933",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "PERMANENT FUNDS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "489,744",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "PROPRIETARY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "59,580,507",
+       "109,847,474",
+       "163,060,783",
+       "150,769,118"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "ENTERPRISE FUNDS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "59,580,507",
+       "109,847,474",
+       "163,060,783",
+       "150,769,118"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 197,596,061",
+       "$ 248,402,779",
+       "$ 344,837,599",
+       "$ 302,629,990"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 4 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nFunds*\nNo Project\nNone\nExpenses\nData\nCollapse All\t2021 YTD Actuals\t2022 Adopted Budget\t2022 Amended Budget\t2023 Proposed Budget\nGOVERNMENTAL\t$ 138,015,554\t$ 138,555,305\t$ 181,776,817\t$ 151,860,872\nGENERAL FUNDS\t67,913,971\t73,041,305\t74,322,832\t76,520,694\nGENERAL FUND\t67,913,971\t73,041,305\t74,322,832\t76,520,694\nSPECIAL REVENUE FUNDS\t40,776,189\t48,206,146\t79,619,283\t61,018,669\nMAJOR STREETS\t12,208,854\t22,549,536\t29,542,179\t26,634,881\n\nMAJOR STREET FUND\n\t12,208,854\t22,549,536\t29,542,179\t26,634,881\nFOUNDATION FOR EXCELLENCE\t11,862"
+   },
+   "clicks": 13,
+   "export_csv": "embed-01-export.csv"
+  }
+ ]
+}
