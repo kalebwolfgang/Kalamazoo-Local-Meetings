@@ -1,0 +1,933 @@
+{
+ "n": 29,
+ "page_id": "jUtkZUH_pv",
+ "title": "Community Planning & Economic Development",
+ "url": "https://stories.opengov.com/kalamazoocity/published/jUtkZUH_pv",
+ "toc_section_guess": "Department Budgets",
+ "images": [
+  {
+   "file": "img-01.png",
+   "src": "https://stories.opengov.com/kalamazoocity/uploads/64ae4c636138-City_of_Kalamazoo_Logo,_white_Resize3.png",
+   "alt": ""
+  },
+  {
+   "file": "img-02.jpg",
+   "src": "https://stories.opengov.com/kalamazoocity/uploads/04030cbf1179-lr-6788-2.jpg",
+   "alt": ""
+  }
+ ],
+ "embeds": [
+  {
+   "k": 1,
+   "src": "https://kalamazoocity.opengov.com/transparency/#/66738/accountType=expenses&embed=graph&breakdown=types&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=desc&proration=true&saved_view=391303&selection=C88BD62FF88F9B3A53EF0A461B2A552D&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2023&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "graph",
+   "title": "Kalamazoo / FY23 Proposed Budget For Budget Book",
+   "as_shown": {
+    "cols": [
+     "Expand All",
+     "2021 YTD Actuals",
+     "2022 Adopted Budget",
+     "2022 Amended Budget",
+     "2023 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "PERSONNEL SERVICES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "$ 2,257,275",
+       "$ 2,858,595",
+       "$ 2,858,595",
+       "$ 2,977,421"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "OTHER SERVICES AND CHARGES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "639,586",
+       "732,605",
+       "732,605",
+       "747,976"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "SUPPLIES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "28,021",
+       "37,200",
+       "37,200",
+       "35,340"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "CAPITAL OUTLAY",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "1,605",
+       "5,300",
+       "5,300",
+       "22,600"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 2,926,487",
+       "$ 3,633,700",
+       "$ 3,633,700",
+       "$ 3,783,337"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 4 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nExpenses\nGENERAL FUND\nCOMMUNITY PLANNING & ECONOMIC DEVELOPMENT\nNo Project\nNone\nData\nExpand All\t2021 YTD Actuals\t2022 Adopted Budget\t2022 Amended Budget\t2023 Proposed Budget\nPERSONNEL SERVICES\t$ 2,257,275\t$ 2,858,595\t$ 2,858,595\t$ 2,977,421\nOTHER SERVICES AND CHARGES\t639,586\t732,605\t732,605\t747,976\nSUPPLIES\t28,021\t37,200\t37,200\t35,340\nCAPITAL OUTLAY\t1,605\t5,300\t5,300\t22,600\nTotal\t$ 2,926,487\t$ 3,633,700\t$ 3,633,700\t$ 3,783,337\n2023 Proposed Budget"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2021 YTD Actuals",
+     "2022 Adopted Budget",
+     "2022 Amended Budget",
+     "2023 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "PERSONNEL SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 2,257,275",
+       "$ 2,858,595",
+       "$ 2,858,595",
+       "$ 2,977,421"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "SALARIES & WAGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,677,066",
+       "2,112,015",
+       "2,112,015",
+       "2,224,604"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "BASE PAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,660,273",
+       "2,097,149",
+       "2,097,149",
+       "2,206,885"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "BASE PAY - FULL TIME",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1,650,074",
+       "2,089,149",
+       "2,089,149",
+       "2,206,885"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "TEMPORARY PAY - REGULAR",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "10,199",
+       "8,000",
+       "8,000",
+       "0"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER PAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "12,152",
+       "11,345",
+       "11,345",
+       "12,209"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "ALLOWANCES",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "6,630",
+       "6,650",
+       "6,650",
+       "7,021"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "BONUS PAY",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "3,958",
+       "3,045",
+       "3,045",
+       "3,958"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "PREMIUM PAY",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1,565",
+       "1,650",
+       "1,650",
+       "1,230"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OVERTIME",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "4,641",
+       "3,521",
+       "3,521",
+       "5,510"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "FRINGE BENEFITS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "580,209",
+       "746,580",
+       "746,580",
+       "752,816"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "OTHER SERVICES AND CHARGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "639,586",
+       "732,605",
+       "732,605",
+       "747,976"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "RENTALS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "189,448",
+       "232,460",
+       "232,460",
+       "233,944"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "RENTAL/LEASE PROPERTY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "184,527",
+       "218,860",
+       "218,860",
+       "227,444"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "RENTAL/LEASE PROPERTY",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "184,527",
+       "218,860",
+       "218,860",
+       "227,444"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "RENTAL/LEASE EQUIPMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "4,921",
+       "13,600",
+       "13,600",
+       "6,500"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "MISCELLANEOUS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "212,742",
+       "215,000",
+       "215,000",
+       "205,250"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "GRANTS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "212,742",
+       "215,000",
+       "215,000",
+       "205,250"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "153,884",
+       "135,750",
+       "135,750",
+       "171,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "PROFESSIONAL AND CONTRACTUAL SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "151,602",
+       "130,000",
+       "130,000",
+       "166,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "PROFESSIONAL AND CONTRACTUAL SERVICES",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "151,602",
+       "130,000",
+       "130,000",
+       "166,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "LEGAL SERVICES AND FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2,282",
+       "5,750",
+       "5,750",
+       "5,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER OPERATIONAL CHARGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "45,743",
+       "108,453",
+       "108,453",
+       "98,013"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER OPERATIONAL",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "34,185",
+       "52,363",
+       "52,363",
+       "51,193"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "PARKING FEES",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "27,130",
+       "31,160",
+       "31,160",
+       "31,160"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "MEMBERSHIPS AND SUBSCRIPTIONS",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "7,055",
+       "20,203",
+       "20,203",
+       "19,033"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "BUSINESS AND EMERGENCY MEALS",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "0",
+       "1,000",
+       "1,000",
+       "1,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "PROFESSIONAL DEVELOPMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "11,558",
+       "56,090",
+       "56,090",
+       "46,820"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER SERVICES AND FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "21,888",
+       "21,900",
+       "21,900",
+       "21,900"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "INTERNAL SERVICES AND FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "21,888",
+       "21,900",
+       "21,900",
+       "21,900"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "COMMUNICATIONS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "15,430",
+       "16,992",
+       "16,992",
+       "16,369"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "COMMUNICATION AND NETWORK SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "15,430",
+       "16,992",
+       "16,992",
+       "16,369"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "REPAIRS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "452",
+       "1,500",
+       "1,500",
+       "1,500"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "CITY EQUIPMENT MAINTENANCE SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "452",
+       "1,500",
+       "1,500",
+       "1,500"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "COMMUNITY PROMOTION",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "550",
+       "550",
+       "0"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "SUPPLIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "28,021",
+       "37,200",
+       "37,200",
+       "35,340"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OPERATING SUPPLIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "28,021",
+       "37,200",
+       "37,200",
+       "33,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "GENERAL SUPPLIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "18,201",
+       "23,000",
+       "23,000",
+       "20,200"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "POSTAGE",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "13,705",
+       "14,700",
+       "14,700",
+       "13,450"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "OFFICE SUPPLIES AND FORMS",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "4,496",
+       "8,300",
+       "8,300",
+       "6,750"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OPERATING SUPPLIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "9,821",
+       "14,200",
+       "14,200",
+       "12,800"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "2,340"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "CAPITAL OUTLAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,605",
+       "5,300",
+       "5,300",
+       "22,600"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "CAPITAL OUTLAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,605",
+       "5,300",
+       "5,300",
+       "22,600"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 2,926,487",
+       "$ 3,633,700",
+       "$ 3,633,700",
+       "$ 3,783,337"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 4 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nExpenses\nGENERAL FUND\nCOMMUNITY PLANNING & ECONOMIC DEVELOPMENT\nNo Project\nNone\nData\nCollapse All\t2021 YTD Actuals\t2022 Adopted Budget\t2022 Amended Budget\t2023 Proposed Budget\nPERSONNEL SERVICES\t$ 2,257,275\t$ 2,858,595\t$ 2,858,595\t$ 2,977,421\nSALARIES & WAGES\t1,677,066\t2,112,015\t2,112,015\t2,224,604\nBASE PAY\t1,660,273\t2,097,149\t2,097,149\t2,206,885\n\nBASE PAY - FULL TIME\n\t1,650,074\t2,089,149\t2,089,149\t2,206,885\n\nTEMPORARY PAY - REGULAR\n\t10,199\t8,000\t8,000\t0\nOTHER PAY\t12,152\t11,345\t11,345\t12,209\n\nALLOWANCES\n\t6,630\t6,650\t6,650\t7,02"
+   },
+   "clicks": 19,
+   "export_csv": "embed-01-export.csv"
+  },
+  {
+   "k": 2,
+   "src": "https://kalamazoocity.opengov.com/transparency/#/66738/accountType=expenses&embed=graph&breakdown=b16edfdc-9ffc-48b6-839a-bac23b21f5e4&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=desc&proration=true&saved_view=391306&selection=C80CBDE8474D846907686AA36526077A&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2023&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "graph",
+   "title": "Kalamazoo / FY23 Proposed Budget For Budget Book",
+   "as_shown": {
+    "cols": [
+     "Expand All",
+     "2021 YTD Actuals",
+     "2022 Adopted Budget",
+     "2022 Amended Budget",
+     "2023 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "GENERAL FUND",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 2,926,487",
+       "$ 3,633,700",
+       "$ 3,633,700",
+       "$ 3,783,337"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "GENERAL FUND",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "2,926,487",
+       "3,633,700",
+       "3,633,700",
+       "3,783,337"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "COMMUNITY DEVELOPMENT",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "1,818,747",
+       "480,031",
+       "9,335,373",
+       "699,603"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "ECONOMIC DEVELOPMENT",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "1,627,716",
+       "500,000",
+       "500,000",
+       "500,000"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "GRANTS AND DONATIONS",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "540,143",
+       "8,000",
+       "1,940,622",
+       "2,000"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 6,913,093",
+       "$ 4,621,730",
+       "$ 15,409,695",
+       "$ 4,984,940"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 4 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nGOVERNMENTAL*\nCOMMUNITY PLANNING & ECONOMIC DEVELOPMENT\nNo Project\nNone\nExpenses\nData\nExpand All\t2021 YTD Actuals\t2022 Adopted Budget\t2022 Amended Budget\t2023 Proposed Budget\n\nGENERAL FUND\n\t$ 2,926,487\t$ 3,633,700\t$ 3,633,700\t$ 3,783,337\n\nGENERAL FUND\n\t2,926,487\t3,633,700\t3,633,700\t3,783,337\nCOMMUNITY DEVELOPMENT\t1,818,747\t480,031\t9,335,373\t699,603\nECONOMIC DEVELOPMENT\t1,627,716\t500,000\t500,000\t500,000\nGRANTS AND DONATIONS\t540,143\t8,000\t1,940,622\t2,000\nTotal\t$ 6,913,093\t$ 4,621,730\t$ 15,409,695\t$ 4,984,940\n2023 Proposed Budget"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2021 YTD Actuals",
+     "2022 Adopted Budget",
+     "2022 Amended Budget",
+     "2023 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "GENERAL FUND",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 2,926,487",
+       "$ 3,633,700",
+       "$ 3,633,700",
+       "$ 3,783,337"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "GENERAL FUND",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "2,926,487",
+       "3,633,700",
+       "3,633,700",
+       "3,783,337"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "COMMUNITY DEVELOPMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,818,747",
+       "480,031",
+       "9,335,373",
+       "699,603"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "CDBG GRANT",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1,088,519",
+       "0",
+       "5,750,933",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "HOME GRANT",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "166,710",
+       "0",
+       "3,104,409",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "HUD GRANT ADMINISTRATION",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "556,769",
+       "480,031",
+       "480,031",
+       "699,603"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "HOUSING PROGRAMS",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "6,750",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "ECONOMIC DEVELOPMENT",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,627,716",
+       "500,000",
+       "500,000",
+       "500,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "BUSINESS DEVELOPMENT FUND",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1,627,716",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "ECONOMIC INITIATIVE FUND",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "0",
+       "500,000",
+       "500,000",
+       "500,000"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "GRANTS AND DONATIONS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "540,143",
+       "8,000",
+       "1,940,622",
+       "2,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "GRANT FUND",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "440,839",
+       "0",
+       "1,653,622",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "LIGHT GRANT",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "95,000",
+       "0",
+       "285,000",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "DONATIONS FUND",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "4,304",
+       "8,000",
+       "2,000",
+       "2,000"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 6,913,093",
+       "$ 4,621,730",
+       "$ 15,409,695",
+       "$ 4,984,940"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 4 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nGOVERNMENTAL*\nCOMMUNITY PLANNING & ECONOMIC DEVELOPMENT\nNo Project\nNone\nExpenses\nData\nCollapse All\t2021 YTD Actuals\t2022 Adopted Budget\t2022 Amended Budget\t2023 Proposed Budget\n\nGENERAL FUND\n\t$ 2,926,487\t$ 3,633,700\t$ 3,633,700\t$ 3,783,337\n\nGENERAL FUND\n\t2,926,487\t3,633,700\t3,633,700\t3,783,337\nCOMMUNITY DEVELOPMENT\t1,818,747\t480,031\t9,335,373\t699,603\n\nCDBG GRANT\n\t1,088,519\t0\t5,750,933\t0\n\nHOME GRANT\n\t166,710\t0\t3,104,409\t0\n\nHUD GRANT ADMINISTRATION\n\t556,769\t480,031\t480,031\t699,603\n\nHOUSING PROGRAMS\n\t6,750\t0\t0\t0\nECONOMIC DEVELOPM"
+   },
+   "clicks": 3,
+   "export_csv": "embed-02-export.csv"
+  }
+ ]
+}
