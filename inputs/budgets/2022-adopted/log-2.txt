@@ -1,0 +1,21 @@
+pages 52
+PAGE 03 Introduction imgs 4 embeds 0
+EMBED FAILED 11 1 Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator("table th.row-title") to be visible
+
+DATA EMBED 11 2 Kalamazoo / Workforce Summary rows 410 Showing 410 rows
+PAGE 11 Position Comparison imgs 4 embeds 2
+EMBED 19 1 table rows shown 12 rows opened 76 clicks 15 csv embed-01-export.csv
+EMBED 19 2 table rows shown 7 rows opened 17 clicks 5 csv embed-02-export.csv
+EMBED 19 3 graph rows shown 7 rows opened 82 clicks 19 csv embed-03-export.csv
+EMBED 19 4 table rows shown 13 rows opened 83 clicks 21 csv embed-04-export.csv
+EMBED 19 5 table rows shown 6 rows opened 18 clicks 6 csv embed-05-export.csv
+EMBED 19 6 graph rows shown 14 rows opened 87 clicks 23 csv embed-06-export.csv
+EMBED 19 7 graph rows shown 14 rows opened 97 clicks 23 csv embed-07-export.csv
+PAGE 19 Enterprise Funds imgs 1 embeds 7
+PAGE 27 Internal Auditor imgs 2 embeds 0
+PAGE 35 General Fund Budget Summary imgs 5 embeds 0
+PAGE 43 Wastewater Capital Program imgs 4 embeds 0
+PAGE 51 Glossary imgs 1 embeds 0
+DONE

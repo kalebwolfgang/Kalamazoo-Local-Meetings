@@ -1,0 +1,210 @@
+
+    <!DOCTYPE html>
+    <html lang="en">
+      <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+        <title>03.07 - Internal Auditor</title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+        <meta property="og:title" content="03.07 - Internal Auditor">
+        <meta property="og:type" content="website">
+        <meta property="og:site_name" content="03.07 - Internal Auditor">
+        <meta property="og:image" content="https://stories.opengov.com/undefined">
+        <meta property="og:description" content="">
+        <meta name="twitter:title" content="03.07 - Internal Auditor">
+        <meta name="twitter:description" content="">
+        <meta name="twitter:card" content="summary">
+        <meta name="twitter:image" content="https://stories.opengov.com/undefined">
+        <meta name="author" content="OpenGov">
+        <meta name="robots" content="index, follow">
+        
+  <style>
+    @font-face {
+      font-family: 'Benton';
+      font-style: normal;
+      font-weight: 400;
+      src: url(https://stories.opengov.com/resources/fonts/Benton-Sans-Condensed-Regular.otf) format('OpenType'),
+           url(https://stories.opengov.com/resources/fonts/Benton-Sans-Condensed-Regular.woff) format('woff');
+    }
+
+    @font-face {
+      font-family: 'Benton';
+      font-style: bold;
+      font-weight: 700;
+      src: url(https://stories.opengov.com/resources/fonts/Benton-Sans-Condensed-Bold.otf) format('OpenType'),
+           url(https://stories.opengov.com/resources/fonts/Benton-Sans-Condensed-Bold.woff) format('woff');
+    }
+
+    @font-face {
+      font-family: "ProximaNova";
+      font-style: normal;
+      font-weight: 400;
+      src:  url('https://stories.opengov.com/resources/fonts/ProximaNova-Regular.woff2') format('woff2'),
+            url('https://stories.opengov.com/resources/fonts/ProximaNova-Regular.woff') format('woff');
+    }
+
+    @font-face {
+      font-family: "ProximaNova";
+      font-style: bold;
+      font-weight: 700;
+      src:  url('https://stories.opengov.com/resources/fonts/ProximaNova-Bold.woff2') format('woff2'),
+            url('https://stories.opengov.com/resources/fonts/ProximaNova-Bold.woff') format('woff');
+    }
+  </style>
+
+        <script>
+          (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+          (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+          m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+          })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+
+          ga('create', 'UA-33531311-2', 'auto');
+          ga('send', 'pageview');
+        </script>
+      
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/es5-shim/4.5.7/es5-shim.min.js"></script>
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/es5-shim/4.5.7/es5-sham.min.js"></script>
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/json3/3.3.2/json3.min.js"></script>
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/es6-shim/0.34.2/es6-shim.min.js"></script>
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/es6-shim/0.34.2/es6-sham.min.js"></script>
+    <link rel="stylesheet" type="text/css" href="https://controlpanel.opengov.com/stories/assets/story-modules.css" media="screen" />
+        <style>
+        @media print {
+          .powered-by {
+            text-align: left;
+            background: white;
+            padding: 0.5rem 3rem;
+          }
+
+          .powered-by a {
+            color: #000;
+          }
+
+          .has-media, .flex-with-media, footer, .media-wrapper, .grid, .graph, [class^="container"]{
+            page-break-inside: avoid;
+          }
+
+          section.contains-media-block .has-media, .table {
+            page-break-inside: auto;
+          }
+
+          .powered-by a::before {
+            content: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2097%2097%22%3E%3Ctitle%3Eog%3C%2Ftitle%3E%3Cpath%20d%3D%22M48.5%2C0A48.5%2C48.5%2C0%2C1%2C0%2C97%2C48.5%2C48.5%2C48.5%2C0%2C0%2C0%2C48.5%2C0h0Zm0%2C84.88A36.38%2C36.38%2C0%2C1%2C1%2C84.88%2C48.5%2C36.37%2C36.37%2C0%2C0%2C1%2C48.5%2C84.88ZM68%2C35.09H29a1.75%2C1.75%2C0%2C0%2C0-.91%2C3.24L46.74%2C49.78v20.9A1.76%2C1.76%2C0%2C0%2C0%2C48%2C72.37a2%2C2%2C0%2C0%2C0%2C.46.06A1.74%2C1.74%2C0%2C0%2C0%2C50%2C71.55L69.55%2C37.72A1.75%2C1.75%2C0%2C0%2C0%2C68%2C35.09Z%22%20style%3D%22fill%3A%23000%22%2F%3E%3C%2Fsvg%3E");
+          }
+
+        }
+        div.editable { white-space: pre-wrap; }
+
+        </style>
+      </head>
+      <body>
+      
+      <script src="https://controlpanel.opengov.com/embed-sdk/assets/main.embed.js"></script>
+    
+      <main role="main"><header class="header" id="storyContent-61267d97b7b03b5686af65a6" style="background-image: url(&quot;https://stories.opengov.com/kalamazoocity/uploads/1e7cfec78a37-New_Image12.png&quot;); padding-top: 25px; padding-bottom: 25px;" data-is-custom-padding-top="true" data-is-custom-padding-bottom="true"><div class="grid container"><div class="col-1"><nav class="header-nav clearfix"><div class="logo hidden"><div class="editable logotype" style="color:rgb(255, 255, 255);font-family:ProximaNova"><span>CITY OF KALAMAZOO</span></div></div><div class="logo-image"><img src="https://stories.opengov.com/kalamazoocity/uploads/64ae4c636138-City_of_Kalamazoo_Logo,_white_Resize3.png" alt=""></div></nav><div class="header-content"><div class="editable" style="color:rgb(255, 255, 255);font-family:ProximaNova"><h1>Internal Auditor</h1></div><div class="editable" style="color:rgb(255, 255, 255);font-family:ProximaNova"><p>General Fund</p></div></div><div class="header-overlay" style="opacity:0.4"></div></div></div></header><section data-is-custom-padding-top="true" data-is-custom-padding-bottom="true" class="full-width" id="storyContent-613a38b2eaba9d4ed559a965" style="background-color:rgb(255, 255, 255);padding-top:25px;padding-bottom:0px"><div class="full-width-content"><div class="editable editable-content" style="color:rgb(68, 68, 68);font-family:ProximaNova"><br></div></div></section><section data-is-custom-padding-top="true" data-is-custom-padding-bottom="true" class="full-width" id="storyContent-613a38911ab91f4ed595cbfe" style="background-color: rgb(1, 119, 187); padding-top: 0px; padding-bottom: 0px;"><div class="full-width-content"><div class="editable editable-content" style="color:rgb(68, 68, 68);font-family:ProximaNova"><h1 data-text-align="left" style="text-align:left"><span style="color:#ffffff">Department Description</span></h1></div></div></section><section data-is-custom-padding-top="true" data-is-custom-padding-bottom="true" class="full-width" id="storyContent-613a38e2c7fcde5d275fafc8" style="background-color:rgb(255, 255, 255);padding-top:25px;padding-bottom:25px"><div class="full-width-content"><div class="editable editable-content" style="color:rgb(68, 68, 68);font-family:ProximaNova"><p>The mission of the Internal Auditor is to provide independent audit oversight, promote accountability, and improve the efficiency and effectiveness of the City of Kalamazoo Government.</p><br/><p>The Internal Auditor performs audits and reviews as directed by the City Commission, or as discussed with the Internal Audit Committee, a subcommittee of the City Commission.</p></div></div></section><section data-is-custom-padding-top="true" data-is-custom-padding-bottom="true" class="two-columns" id="storyContent-613a5e6995e3906bc9e028af" style="background-color: rgb(255, 255, 255); padding-top: 0px; padding-bottom: 25px;"><div class="grid container flex"><div class="col-2"><div class="editable" style="color:rgb(68, 68, 68);font-family:ProximaNova"><h2>Core Services</h2></div></div><div class="col-2"><div class="editable" style="color:rgb(68, 68, 68);font-family:ProximaNova"><ul><li><div class="list-item-child">Perform comprehensive audits with recommendations to enable management to run more productive and efficient operations, which include internal controls.</div></li><li><div class="list-item-child">Ensure the reliability and integrity of financial and operating information and the means used to identify measure, classify, and report such information.</div></li></ul></div></div><div class="col-2"><div class="editable" style="color:rgb(68, 68, 68);font-family:ProximaNova"><h2></h2></div></div><div class="col-2"><div class="editable" style="color:rgb(68, 68, 68);font-family:ProximaNova"><ul><li><div class="list-item-child">Ensure the adequacy, effectiveness, and efficiency of the City’s systems of control and the quality of its ongoing operations.</div></li><li><div class="list-item-child">Provide quality control, accountability, and aim to deter and prevent fraud and abuse.</div></li></ul></div></div></div></section><section data-is-custom-padding-top="true" data-is-custom-padding-bottom="true" class="full-width" id="storyContent-613a398ece4aa358d4f273fb" style="background-color: rgb(1, 119, 187); padding-top: 0px; padding-bottom: 0px;"><div class="full-width-content"><div class="editable editable-content" style="color:rgb(68, 68, 68);font-family:ProximaNova"><h1 data-text-align="left" style="text-align:left"><span style="color:#ffffff">Department Goals</span></h1></div></div></section><section data-is-custom-padding-top="true" data-is-custom-padding-bottom="true" class="full-width" id="storyContent-618576b28275cc213b4d5e99" style="background-color:rgb(255, 255, 255);padding-top:25px;padding-bottom:25px"><div class="full-width-content"><div class="editable editable-header" style="color:rgb(68, 68, 68);font-family:ProximaNova"><h3 data-text-align="left" style="text-align:left">Goal: Productive and Efficient Operations</h3></div><div class="editable editable-content" style="color:rgb(68, 68, 68);font-family:ProximaNova"><p><span><strong>Action Plan</strong></span><span>: Perform comprehensive audits with recommendations to management</span></p><p><span><strong>Objectives</strong></span><span>: Identify areas or processes that would benefit from an internal audit</span></p><p><span><strong>Metrics</strong></span><span>: Generate two Internal Audit Reports with recommendations to management and management’s written responses</span></p><p><span><strong>Alignment with Strategic Vision</strong></span><span>: Good Governance</span></p></div></div></section><section data-is-custom-padding-top="true" data-is-custom-padding-bottom="true" class="full-width" id="storyContent-618576cbc96a921b161d4322" style="background-color:rgb(255, 255, 255);padding-top:25px;padding-bottom:25px"><div class="full-width-content"><div class="editable editable-header" style="color:rgb(68, 68, 68);font-family:ProximaNova"><h3 data-text-align="left" style="text-align:left">Goal: Provide Quality Control and Accountability</h3></div><div class="editable editable-content" style="color:rgb(68, 68, 68);font-family:ProximaNova"><p><span><strong>Action Plan</strong></span><span>: Deter and prevent fraud and abuse.</span></p><p><span><strong>Objectives</strong></span><span>: Respond to tips or requests from management regarding potential cases of fraud or abuse</span></p><p><span><strong>Metrics</strong></span><span>: Investigate three instances of potential fraud and abuse</span></p><p><span><strong>Alignment with Strategic Vision</strong></span><span>: Good Governance</span></p></div></div></section><section data-is-custom-padding-top="true" data-is-custom-padding-bottom="true" class="full-width" id="storyContent-617969b3859ad642e8e73187" style="background-color:rgb(1, 119, 187);padding-top:0px;padding-bottom:0px"><div class="full-width-content"><div class="editable editable-content" style="color:rgb(68, 68, 68);font-family:ProximaNova"><h1><span style="color:#ffffff">Department Positions</span></h1></div></div></section><section class="full-width" id="storyContent-61980b05cf4ffb3d744da80f" style="background-color: rgb(255, 255, 255); padding-top: 25px; padding-bottom: 0px;" data-is-custom-padding-top="true" data-is-custom-padding-bottom="true"><div class="full-width-content"><div class="editable editable-content" style="color:rgb(68, 68, 68);font-family:ProximaNova"><h2 data-text-align="left"><span>Department Positions by Year</span></h2></div></div></section><section data-is-custom-padding-top="true" data-is-custom-padding-bottom="true" class="full-width contains-media-block" id="storyContent-6198008282226d1dbb8e2282" style="background-color:rgb(255, 255, 255);padding-top:25px;padding-bottom:25px"><div class="media-block large has-media" data-media-type="tile" data-media-index="1"><div id="embed-54599860-4972-11ec-8a8a-97be29e05b62" data-warning="This tile references a non-public report. Visitors will not be able to view report." data-update-setting="live" data-embed-disable-click="false" data-embed-id="93e9efb7-21e5-4f3e-87f3-4088a1964c0a"><br></div><script data-embed-id="93e9efb7-21e5-4f3e-87f3-4088a1964c0a" data-selector="#embed-54599860-4972-11ec-8a8a-97be29e05b62" type="text/javascript">
+        OpenGovSDK.embed({
+          version: 'v2',
+          baseUrl: 'https://controlpanel.opengov.com',
+          embed: {
+            id: '93e9efb7-21e5-4f3e-87f3-4088a1964c0a',
+            type: 'dashboardTile',
+          },
+          targetSelector: '#embed-54599860-4972-11ec-8a8a-97be29e05b62',
+          disableClick: false
+        });
+      </script></div></section><section class="full-width contains-media-block" id="storyContent-619800edcd16022aaffd40f9" style="background-color: rgb(255, 255, 255); padding-top: 25px; padding-bottom: 25px;" data-is-custom-padding-top="true" data-is-custom-padding-bottom="true"><div class="media-block large has-media" data-media-type="image" data-media-index="1"><img src="https://stories.opengov.com/kalamazoocity/uploads/3a4d802fd5e5-Internal_Auditor.jpg" alt=""></div></section><section data-is-custom-padding-top="true" data-is-custom-padding-bottom="true" class="full-width" id="storyContent-613a5e1e2f18b24aa3dea138" style="background-color: rgb(1, 119, 187); padding-top: 0px; padding-bottom: 0px;"><div class="full-width-content"><div class="editable editable-content" style="color:rgb(68, 68, 68);font-family:ProximaNova"><h1><span style="color:#ffffff">Department Expenditures - General Fund</span></h1></div></div></section><section data-is-custom-padding-top="true" data-is-custom-padding-bottom="true" class="full-width contains-media-block" id="storyContent-6198010b87dd7920433e3bd0" style="background-color:rgb(255, 255, 255);padding-top:25px;padding-bottom:25px"><div class="media-block large has-media" data-media-index="1" data-media-type="tableTile"><div id="embed-36baa7c0-52c5-11ec-bd8c-f11aa8363b49" data-warning="This tile references a non-public report. Visitors will not be able to view report." data-update-setting="refresh-on-update" data-embed-id="6526c5e7-bd1b-440d-9890-be8c0a16df4b" data-embed-disable-click="true" data-embed-show-report-link="true" data-embed-title="Operating Expenditures by Type">
+    </div><script type="text/javascript" data-embed-id="6526c5e7-bd1b-440d-9890-be8c0a16df4b" data-selector="#embed-36baa7c0-52c5-11ec-bd8c-f11aa8363b49">
+        OpenGovSDK.embed({
+          version: 'v1',
+          baseUrl: 'https://controlpanel.opengov.com',
+          embed: {
+            id: '6526c5e7-bd1b-440d-9890-be8c0a16df4b',
+            type: 'dashboardTile',
+          },
+          targetSelector: '#embed-36baa7c0-52c5-11ec-bd8c-f11aa8363b49',
+          disableClick: true,
+          showReportLink: true,
+          title: 'Operating Expenditures by Type'
+        });
+      </script></div></section><section data-is-custom-padding-top="true" data-is-custom-padding-bottom="true" class="full-width contains-media-block" id="storyContent-613a3abaa7123773e3dbb8b5" style="background-color:rgb(255, 255, 255);padding-top:5px;padding-bottom:5px"><div class="media-block large has-media" data-media-index="1" data-media-type="embed"><script>
+var divs = document.getElementsByClassName("removeTop");
+var tables = document.getElementsByClassName("hideTableTop");
+var graphs = document.getElementsByClassName("hideGraphTop");
+var maps = document.getElementsByClassName("hideMapTop");
+
+for (i = 0; i < divs.length; i++) {
+divs[i].style.overflow="hidden";
+divs[i].style.marginLeft="-50px";
+divs[i].style.marginRight="-50px";
+}
+for (i = 0; i < tables.length; i++) {
+tables[i].style.marginTop = "-300px"; /* For tables, edit this number to tweak the formatting */
+tables[i].setAttribute("scrolling", "yes");
+}
+for (i = 0; i < maps.length; i++) {
+maps[i].style.marginTop = "-290px"; /* For maps, edit this number to tweak the formatting */
+maps[i].setAttribute("scrolling", "no");
+}
+for (i = 0; i < graphs.length; i++) {
+graphs[i].style.marginTop = "-125px"; /* For graphs, edit this number to tweak the formatting */
+graphs[i].setAttribute("scrolling", "no");
+}
+</script></div></section><footer data-is-custom-padding-top="true" data-is-custom-padding-bottom="true" class="footer" id="storyContent-61267d97a0bd375b3104f2d2" style="background-color:rgb(20, 58, 80);padding-top:25px;padding-bottom:25px"><div class="grid container center"><div class="col-12"><div class="logo"><p><a href="https://stories.opengov.com/kalamazoocity/published/4PdziceKM" target="_blank" rel="noopener noreferrer">Table of Contents</a></p></div><div class="logo-image hidden"></div></div><div class="col-12"><div class="editable" style="color:rgb(255, 255, 255);font-family:ProximaNova"><p><a href="http://www.kalamazoocity.org" target="_blank" rel="noopener noreferrer"><span style="color:#ffffff">City of Kalamazoo Website</span></a><span style="color:#ffffff"></span></p></div></div><div class="col-12"><div class="editable" style="color:rgb(255, 255, 255);font-family:ProximaNova"><p><span style="color:#ffffff">3-1-1 or (269) 337-8000 | hello@kalamazoocity.org</span></p></div></div></div></footer></main>
+      <div class="powered-by">
+        <a href="https://opengov.com" target="_blank" rel="noopener noreferrer">Powered by OpenGov</a>
+      </div>
+    
+        <div class="social-wrapper">
+          <a class="facebook-share" href="#" aria-label="Share this story on facebook">
+            <div class="icon-facebook-1"></div>
+          </a>
+          <a class="twitter-share" href="#" aria-label="Share this story on twitter">
+            <div class="icon-twitter-1"></div>
+          </a>
+        </div>
+      
+      <script>
+        var getWindowOptions = function() {
+          var width = 500;
+          var height = 350;
+          var left = (window.innerWidth / 2) - (width / 2);
+          var top = (window.innerHeight / 2) - (height / 2);
+
+          return [
+            'resizable,scrollbars,status',
+            'height=' + height,
+            'width=' + width,
+            'left=' + left,
+            'top=' + top,
+          ].join();
+        };
+
+        var facebookBtn = document.querySelector('.facebook-share');
+        if (facebookBtn) {
+          var facebookShareUrl = 'http://www.facebook.com/share.php?u=' + location.href;
+          facebookBtn.href = facebookShareUrl;
+          facebookBtn.addEventListener('click', function(e) {
+            e.preventDefault();
+            var win = window.open(facebookShareUrl, 'ShareOnFacebook', getWindowOptions());
+            win.opener = null;
+            ga('clientTracker.send', 'event', 'social-share', 'facebook');
+          });
+        }
+
+        var twitterBtn = document.querySelector('.twitter-share');
+        if (twitterBtn) {
+          var twitterShareUrl = 'https://twitter.com/intent/tweet?url=' + location.href;
+          twitterBtn.href = twitterShareUrl;
+          twitterBtn.addEventListener('click', function(e) {
+            e.preventDefault();
+            var win = window.open(twitterShareUrl, 'ShareOnTwitter', getWindowOptions());
+            win.opener = null;
+            ga('clientTracker.send', 'event', 'social-share', 'twitter');
+          });
+        }
+      </script>
+    
+      </body>
+    </html>
+  
