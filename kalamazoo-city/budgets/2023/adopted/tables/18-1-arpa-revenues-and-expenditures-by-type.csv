@@ -1,0 +1,22 @@
+page,page_title,table,table_title,row,level,path,line,shown_when_page_opens,2021 YTD Actuals,2022 Adopted Budget,2022 Amended Budget,2023 Proposed Budget
+18,Special Revenue Funds - ARPA,18.1,ARPA - Revenues and Expenditures by Type,1,0,Revenues,Revenues,yes,"$ 30,000","$ 19,436,439","$ 21,506,439","$ 13,233,684"
+18,Special Revenue Funds - ARPA,18.1,ARPA - Revenues and Expenditures by Type,2,1,Revenues > FEDERAL GRANTS,FEDERAL GRANTS,yes,"30,000","19,436,439","21,506,439","13,233,684"
+18,Special Revenue Funds - ARPA,18.1,ARPA - Revenues and Expenditures by Type,3,0,Expenses,Expenses,yes,"30,000","3,729,928","8,414,684","13,233,684"
+18,Special Revenue Funds - ARPA,18.1,ARPA - Revenues and Expenditures by Type,4,1,Expenses > OTHER SERVICES AND CHARGES,OTHER SERVICES AND CHARGES,yes,"30,000","2,055,000","7,398,626","9,765,212"
+18,Special Revenue Funds - ARPA,18.1,ARPA - Revenues and Expenditures by Type,5,2,Expenses > OTHER SERVICES AND CHARGES > SERVICES,SERVICES,no,"30,000","2,055,000","6,584,380","8,781,907"
+18,Special Revenue Funds - ARPA,18.1,ARPA - Revenues and Expenditures by Type,6,3,Expenses > OTHER SERVICES AND CHARGES > SERVICES > PROFESSIONAL AND CONTRACTUAL SERVICES,PROFESSIONAL AND CONTRACTUAL SERVICES,no,"30,000","2,055,000","6,584,380","8,781,907"
+18,Special Revenue Funds - ARPA,18.1,ARPA - Revenues and Expenditures by Type,7,2,Expenses > OTHER SERVICES AND CHARGES > CONTRIBUTIONS TO OTHER GOVERNMENTS,CONTRIBUTIONS TO OTHER GOVERNMENTS,no,0,0,"766,368","983,305"
+18,Special Revenue Funds - ARPA,18.1,ARPA - Revenues and Expenditures by Type,8,3,Expenses > OTHER SERVICES AND CHARGES > CONTRIBUTIONS TO OTHER GOVERNMENTS > CONTRIBUTIONS TO COMPONENT UNITS,CONTRIBUTIONS TO COMPONENT UNITS,no,0,0,"766,368","983,305"
+18,Special Revenue Funds - ARPA,18.1,ARPA - Revenues and Expenditures by Type,9,2,Expenses > OTHER SERVICES AND CHARGES > OTHER OPERATIONAL CHARGES,OTHER OPERATIONAL CHARGES,no,0,0,"47,879",0
+18,Special Revenue Funds - ARPA,18.1,ARPA - Revenues and Expenditures by Type,10,1,Expenses > OTHER FINANCING USES,OTHER FINANCING USES,yes,0,"1,464,928","698,560","2,233,179"
+18,Special Revenue Funds - ARPA,18.1,ARPA - Revenues and Expenditures by Type,11,2,Expenses > OTHER FINANCING USES > TRANSFERS OUT,TRANSFERS OUT,no,0,"1,464,928","698,560","2,233,179"
+18,Special Revenue Funds - ARPA,18.1,ARPA - Revenues and Expenditures by Type,12,1,Expenses > CAPITAL OUTLAY,CAPITAL OUTLAY,yes,0,"210,000","199,200","650,000"
+18,Special Revenue Funds - ARPA,18.1,ARPA - Revenues and Expenditures by Type,13,2,Expenses > CAPITAL OUTLAY > CAPITAL OUTLAY,CAPITAL OUTLAY,no,0,"210,000","199,200","650,000"
+18,Special Revenue Funds - ARPA,18.1,ARPA - Revenues and Expenditures by Type,14,1,Expenses > PERSONNEL SERVICES,PERSONNEL SERVICES,yes,0,0,"41,329","585,293"
+18,Special Revenue Funds - ARPA,18.1,ARPA - Revenues and Expenditures by Type,15,2,Expenses > PERSONNEL SERVICES > SALARIES & WAGES,SALARIES & WAGES,no,0,0,"29,831","560,905"
+18,Special Revenue Funds - ARPA,18.1,ARPA - Revenues and Expenditures by Type,16,3,Expenses > PERSONNEL SERVICES > SALARIES & WAGES > OTHER PAY,OTHER PAY,no,0,0,0,"500,000"
+18,Special Revenue Funds - ARPA,18.1,ARPA - Revenues and Expenditures by Type,17,4,Expenses > PERSONNEL SERVICES > SALARIES & WAGES > OTHER PAY > BONUS PAY,BONUS PAY,no,0,0,0,"500,000"
+18,Special Revenue Funds - ARPA,18.1,ARPA - Revenues and Expenditures by Type,18,3,Expenses > PERSONNEL SERVICES > SALARIES & WAGES > BASE PAY,BASE PAY,no,0,0,"29,831","60,905"
+18,Special Revenue Funds - ARPA,18.1,ARPA - Revenues and Expenditures by Type,19,2,Expenses > PERSONNEL SERVICES > FRINGE BENEFITS,FRINGE BENEFITS,no,0,0,"11,497","24,388"
+18,Special Revenue Funds - ARPA,18.1,ARPA - Revenues and Expenditures by Type,20,1,Expenses > SUPPLIES,SUPPLIES,yes,0,0,"76,969",0
+18,Special Revenue Funds - ARPA,18.1,ARPA - Revenues and Expenditures by Type,21,,Revenues Less Expenses,Revenues Less Expenses,yes (line at the foot of the table),$ 0,"$ 15,706,511","$ 13,091,755",$ 0

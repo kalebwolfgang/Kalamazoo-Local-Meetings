@@ -1,0 +1,21 @@
+Checks of the 2023 CIP list PDF against the 2023 Adopted Budget book (December 4, 2026)
+
+The capital program tables in the 2023 Adopted Budget book are pictures (pages 39, 40, 42, 43 and 44). Each picture was read by software and every line was matched to this PDF by project code, name and every amount, with each amount kept in its own column (the PDF leaves some cells blank; the pictures leave the same cells blank). Lines that did not match were checked against the picture by eye.
+
+Columns: the General Capital Improvement Fund page has PRIOR BUDGET, AMENDED 2022, 2023 to 2027 and TOTAL PROJECT BUDGET; the other funds also have an ADOPTED 2022 column, which is not part of the total (prior budget plus amended 2022 plus 2023 to 2027 is the total project budget).
+
+Result: 254 of this PDF's 256 project lines with a capital project code appear in the book's pictures with the same code, name, start year, funding source and amounts (the 12 operating capital outlay lines, 590-xxx and 591-xxx, match too). The other two are on PDF page 9 (Water Fund):
+- wat05xxxxx NORTHSIDE LEAD 2 & WM (DWRF23), 2024, DWRF, 10,000,000 in 2024 and 10,000,000 in 2025: the book's picture has the same code, start year, funding and amounts under the name EDISON LEAD SERVICE LINE REPL (DWRF 24).
+- wat05xxxxx 2026 MILWOOD LEAD: the PDF prints 5,000,000; the book's picture prints "5.000.000" (periods), the same amount.
+The book's picture also splits the PDF's WATER INFRASTRUCTURE section into WATER INFRASTRUCTURE and WATER INFRASTRUCTURE - LEAD SERVICES, with the lead lines in another order; the two section totals add to the PDF's WATER INFRASTRUCTURE total (39,154,604 prior budget; 220,336,139 total project budget). This is a possible record issue in ../adopted/info.txt.
+
+Totals (checked rows across and lines down):
+- General Capital Improvement Fund (PDF page 1): TOTAL PUBLIC SAFETY prints 6,150,000 for Amended 2022, but its four lines add to 6,156,430, so the line's columns add to 16,493,014, not its total of 16,499,444; the fund total carries the 6,150,000. In the funding source table (which has no Prior Budget amounts), BOND prints a total of 44,534,344 (columns 29,379,430; bond project lines with prior budgets 37,734,344), WORKING CAPITAL (RESERVES) prints 1,850,000 (columns and reserves project lines 1,400,000), and TOTAL BY FUNDING SOURCE prints 47,734,344 against a project total of 43,484,344 (its own funding source lines add to 50,734,344). Both are possible record issues (see info.txt).
+- Major Streets Fund: everything adds up, apart from $1 rounding (SCATTERED SITES and the MILLER RD bond line across; the 2023 column total; the BOND funding line in three columns).
+- Local Streets Fund: everything adds up, apart from $1 rounding (SCATTERED SITES across, carried into the totals).
+- Wastewater Fund: everything adds up, apart from $1 to $2 rounding (KWRP SUSTAINABLE RESIDUAL BIOSOLIDS across; the total project budget of the fund totals and the bond line).
+- Water Fund: everything adds up, apart from $1 rounding (TOTAL WATER INFRASTRUCTURE and DWRF BONDS across; the prior budget of the fund totals).
+
+The 2023 column totals by fund (General CIP 6,815,000; Major Streets 17,094,810; Local Streets 4,521,428; Wastewater 24,612,542; Water 58,034,000) add to 111,077,780, the total of the book's "2023 Capital Funding by Source" chart (page 7), and round to the amounts in its "Total Capital Improvement" chart.
+
+The pictures on page 41 of the book are from the 2021 budget (the same page the 2024 book links to) and were not compared with this PDF.

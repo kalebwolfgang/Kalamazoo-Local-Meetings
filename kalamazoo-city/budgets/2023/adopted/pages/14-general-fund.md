@@ -1,0 +1,303 @@
+# General Fund
+# Budget: City of Kalamazoo 2023 Adopted Budget
+# Section: Fund Budgets
+# Page 14 of 55 in the book's table of contents
+# Link: https://stories.opengov.com/kalamazoocity/published/88PJTHqpG
+# Source: OpenGov budget book page, saved by the raw-inputs download job; every table was opened to the lowest level OpenGov offers.
+
+CITY OF KALAMAZOO
+
+[picture 1: img-01.png; logo]
+City of Kalamazoo logo: a large "K" with "alamazoo" in script and the words "THE CITY OF" above, in white.
+
+## General Fund
+
+Revenues & Expenditures
+
+## General Fund
+
+The General Fund is used to account for all general operating revenues and expenditures of the City not accounted for in another fund. Revenues are derived primarily from property taxes, state distributions, the Foundation for Excellence, charges for inter-departmental services and transfers from other funds. These revenues are used to finance basic City services such as Public Safety, Parks & Recreation, Community Planning and Economic Development, Public Services, and General Government activities.
+
+### Table 14.1: General Fund - Revenue & Expenditures by Type
+
+[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 18 lines; with every line opened it has 174. All 174 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/14-1-general-fund-revenue-expenditures-by-typ.csv]
+
+| Level | Line | Shown when page opens | 2021 YTD Actuals | 2022 Adopted Budget | 2022 Amended Budget | 2023 Proposed Budget |
+|---|---|---|---|---|---|---|
+| 0 | Revenues | yes | $ 69,787,268 | $ 71,341,305 | $ 72,070,973 | $ 75,009,294 |
+| 1 | TAXES | yes | 22,074,196 | 22,929,722 | 22,929,722 | 24,930,141 |
+| 2 | PROPERTY TAXES | no | 20,143,704 | 20,923,989 | 20,923,989 | 22,126,836 |
+| 3 | CURRENT TAXES | no | 19,695,341 | 20,923,989 | 20,923,989 | 22,126,836 |
+| 4 | CURRENT REAL PROPERTY TAXES (AV) | no | 17,775,878 | 19,087,354 | 19,087,354 | 20,275,556 |
+| 4 | CURRENT PERSONAL PROPERTY TAXES (AV) | no | 1,919,463 | 1,836,635 | 1,836,635 | 1,851,280 |
+| 3 | DELINQUENT AND PRIOR YEAR | no | 448,363 | 0 | 0 | 0 |
+| 2 | OTHER TAXES AND FEES | no | 1,509,891 | 1,422,500 | 1,422,500 | 2,284,941 |
+| 3 | PENALTIES INTEREST AND FEES | no | 1,191,281 | 1,070,000 | 1,070,000 | 1,195,000 |
+| 4 | PROPERTY TAX ADMINISTRATION FEE | no | 1,128,882 | 1,000,000 | 1,000,000 | 1,125,000 |
+| 4 | PENALTIES AND INTEREST ON TAXES | no | 62,399 | 70,000 | 70,000 | 70,000 |
+| 3 | MARIJUANA TAX | no | 168,008 | 200,000 | 200,000 | 937,441 |
+| 4 | MI RECREATIONAL DISTRIBUTION (IL1 2018) | no | 168,008 | 200,000 | 200,000 | 937,441 |
+| 3 | PAYMENT IN LIEU OF TAXES (PILOT) | no | 148,731 | 150,000 | 150,000 | 150,000 |
+| 4 | PRIVATE PILOT | no | 148,731 | 150,000 | 150,000 | 150,000 |
+| 3 | OTHER | no | 1,872 | 2,500 | 2,500 | 2,500 |
+| 2 | PROPERTY TAX LIENS | no | 377,947 | 500,000 | 500,000 | 500,000 |
+| 3 | CURRENT | no | 378,322 | 500,000 | 500,000 | 500,000 |
+| 4 | PROPERTY TAX LIENS | no | 378,322 | 500,000 | 500,000 | 500,000 |
+| 3 | DELINQUENT AND PRIOR YEAR | no | -375 | 0 | 0 | 0 |
+| 2 | INDUSTRIAL FACILITIES TAX | no | 42,655 | 83,233 | 83,233 | 18,364 |
+| 1 | OTHER REVENUE | yes | 17,409,006 | 18,334,297 | 18,350,797 | 18,702,422 |
+| 2 | CONTRIBUTIONS AND DONATIONS | no | 17,212,984 | 18,284,247 | 18,300,747 | 18,507,372 |
+| 3 | PRIVATE CONTRIBUTIONS AND DONATIONS | no | 17,212,984 | 18,284,247 | 18,300,747 | 18,507,372 |
+| 2 | OTHER | no | 196,022 | 50,050 | 50,050 | 195,050 |
+| 1 | STATE GRANTS | yes | 14,981,398 | 14,591,145 | 14,591,145 | 15,698,085 |
+| 2 | STATE GRANTS AND REVENUES | no | 14,981,398 | 14,591,145 | 14,591,145 | 15,698,085 |
+| 1 | CHARGES FOR SERVICES | yes | 9,986,506 | 10,765,390 | 10,765,390 | 10,281,745 |
+| 2 | INTERNAL SERVICES | no | 9,015,767 | 9,597,898 | 9,597,898 | 9,101,959 |
+| 3 | INTERNAL CHARGES FOR SERVICES | no | 9,015,767 | 9,597,898 | 9,597,898 | 9,101,959 |
+| 2 | SERVICES AND FEES | no | 349,659 | 780,000 | 780,000 | 787,100 |
+| 3 | CHARGES FOR SERVICES | no | 297,517 | 730,000 | 730,000 | 730,000 |
+| 4 | CHARGES FOR SERVICES | no | 130,912 | 580,000 | 580,000 | 580,000 |
+| 4 | DISTRICT COURT MAINTENANCE AGREEMENT | no | 140,000 | 140,000 | 140,000 | 140,000 |
+| 4 | FREEDOM OF INFORMATION | no | 26,605 | 10,000 | 10,000 | 10,000 |
+| 3 | FEES | no | 40,451 | 40,000 | 40,000 | 40,000 |
+| 4 | PUBLIC SAFETY FEES | no | 40,451 | 40,000 | 40,000 | 40,000 |
+| 3 | INSPECTION FEES | no | 11,257 | 10,000 | 10,000 | 17,100 |
+| 4 | TECHNICAL CODE INSPECTION | no | 10,795 | 9,500 | 9,500 | 16,600 |
+| 4 | HOUSING CODE INSPECTION | no | 462 | 500 | 500 | 500 |
+| 3 | GARNISHMENTS & RESTITUTIONS | no | 435 | 0 | 0 | 0 |
+| 2 | USE AND ADMISSION FEES | no | 377,809 | 377,492 | 377,492 | 332,686 |
+| 3 | USE & ADMISSION FEES-PARKS & RECREATION | no | 377,809 | 377,492 | 377,492 | 332,686 |
+| 2 | SALES | no | 243,270 | 10,000 | 10,000 | 60,000 |
+| 1 | LICENSES AND PERMITS | yes | 2,770,065 | 2,794,725 | 2,794,725 | 2,799,893 |
+| 2 | BUSINESS LICENSES AND PERMITS | no | 1,509,101 | 1,458,525 | 1,458,525 | 1,534,093 |
+| 3 | CABLE TV FRANCHISE FEES | no | 709,363 | 780,000 | 780,000 | 700,568 |
+| 4 | CABLE TV FRANCHISE FEES | no | 709,363 | 780,000 | 780,000 | 700,568 |
+| 3 | RENTAL PROPERTY FEES | no | 526,637 | 477,800 | 477,800 | 632,800 |
+| 4 | RENTAL REGISTRATION FEE | no | 331,112 | 330,000 | 330,000 | 350,000 |
+| 4 | RENTAL CERTIF. REINSPECTION | no | 187,396 | 140,000 | 140,000 | 275,000 |
+| 4 | RENTAL CERTIF.INSP.-MULTIPLE | no | 8,129 | 7,800 | 7,800 | 7,800 |
+| 3 | BUSINESS LICENSES AND PERMITS | no | 273,100 | 200,725 | 200,725 | 200,725 |
+| 2 | NON-BUSINESS LICENSES AND PERMITS | no | 1,260,965 | 1,336,200 | 1,336,200 | 1,265,800 |
+| 1 | OTHER FINANCING SOURCES | yes | 1,163,297 | 1,322,871 | 2,036,039 | 2,068,908 |
+| 2 | INTERFUND TRANSFERS IN | no | 1,161,996 | 1,267,371 | 1,267,371 | 2,018,908 |
+| 3 | TRANSFER FROM INTERNAL SERVICE FUNDS | no | 999,996 | 1,000,000 | 1,000,000 | 1,000,000 |
+| 4 | TRANSFER FROM SELF-INSURANCE FUND | no | 999,996 | 1,000,000 | 1,000,000 | 1,000,000 |
+| 3 | TRANSFER FROM SPECIAL REVENUE FUNDS | no | 162,000 | 267,371 | 267,371 | 1,018,908 |
+| 2 | LEASE AND SBITA FINANCING | no | 0 | 0 | 713,168 | 0 |
+| 3 | OTHER FINANCING SOURCES- LEASE FINANCING | no | 0 | 0 | 713,168 | 0 |
+| 2 | SALE OF CAPITAL | no | 1,301 | 55,500 | 55,500 | 50,000 |
+| 1 | FINES AND FORFEITS | yes | 232,404 | 442,530 | 442,530 | 323,100 |
+| 2 | FINES AND FORFEITS | no | 232,404 | 442,530 | 442,530 | 323,100 |
+| 1 | INTEREST AND RENTALS | yes | 414,376 | 55,625 | 55,625 | 100,000 |
+| 2 | INTEREST AND INVESTMENT EARNINGS | no | 414,376 | 42,875 | 42,875 | 100,000 |
+| 3 | INVESTMENT GAINS AND LOSSES | no | 360,389 | 0 | 0 | 0 |
+| 4 | REALIZED GAIN/LOSS IN INVEST. | no | 360,389 | 0 | 0 | 0 |
+| 3 | INTEREST | no | 53,987 | 42,875 | 42,875 | 100,000 |
+| 2 | RENT AND LEASE | no | 0 | 12,750 | 12,750 | 0 |
+| 1 | FEDERAL GRANTS | yes | 621,917 | 0 | 0 | 0 |
+| 2 | FEDERAL GRANTS AND REVENUES | no | 621,917 | 0 | 0 | 0 |
+| 1 | CONTRIBUTION FROM LOCAL UNITS | yes | 93,976 | 63,000 | 63,000 | 63,000 |
+| 2 | CONTRIBUTION FROM LOCAL UNITS | no | 93,976 | 63,000 | 63,000 | 63,000 |
+| 1 | SPECIAL ASSESSMENTS | yes | 40,126 | 42,000 | 42,000 | 42,000 |
+| 0 | Expenses | yes | 67,913,971 | 73,041,305 | 74,322,832 | 76,520,694 |
+| 1 | PERSONNEL SERVICES | yes | 44,686,992 | 47,191,291 | 47,191,291 | 49,120,419 |
+| 2 | SALARIES & WAGES | no | 33,016,203 | 36,038,597 | 36,057,195 | 38,213,788 |
+| 3 | BASE PAY | no | 30,632,929 | 33,585,179 | 33,603,777 | 35,690,442 |
+| 4 | BASE PAY - FULL TIME | no | 29,953,960 | 32,701,512 | 32,720,110 | 34,709,642 |
+| 4 | TEMPORARY PAY - REGULAR | no | 603,006 | 828,476 | 828,476 | 914,238 |
+| 4 | BASE PAY - PART TIME | no | 75,963 | 55,191 | 55,191 | 66,562 |
+| 3 | OVERTIME | no | 1,524,242 | 1,648,796 | 1,648,796 | 1,648,538 |
+| 4 | OVERTIME- FULL TIME | no | 1,518,461 | 1,643,796 | 1,643,796 | 1,640,538 |
+| 4 | TEMPORARY PAY - OVERTIME | no | 5,023 | 5,000 | 5,000 | 8,000 |
+| 4 | OVERTIME - PART TIME | no | 758 | 0 | 0 | 0 |
+| 3 | OTHER PAY | no | 859,031 | 804,622 | 804,622 | 874,808 |
+| 2 | FRINGE BENEFITS | no | 9,450,413 | 10,204,294 | 10,206,223 | 10,903,997 |
+| 3 | EMPLOYEE BENEFITS | no | 8,228,424 | 8,919,656 | 8,920,431 | 9,459,322 |
+| 4 | HEALTH BENEFIT ALLOCATION | no | 4,899,909 | 5,524,889 | 5,524,889 | 5,528,886 |
+| 4 | WORKERS COMPENSATION ALLOCATION | no | 1,561,311 | 1,661,337 | 1,661,453 | 1,771,973 |
+| 4 | OTHER FRINGE BENEFIT ALLOCATION | no | 590,759 | 667,979 | 668,360 | 712,049 |
+| 4 | DEFINED RETIREE HEALTH CONTRIBUTION | no | 642,332 | 461,240 | 461,240 | 828,568 |
+| 4 | DENTAL INSURANCE ALLOCATION | no | 220,819 | 377,833 | 377,833 | 379,484 |
+| 4 | DEFERRED COMPENSATION | no | 145,800 | 171,983 | 172,262 | 183,698 |
+| 4 | GROUP LIFE INSURANCE ALLOCATION | no | 49,328 | 54,395 | 54,395 | 54,664 |
+| 4 | HSA CONTRIBUTION | no | 118,165 | 0 | 0 | 0 |
+| 3 | PAYROLL TAXES | no | 1,188,280 | 1,253,550 | 1,254,703 | 1,324,517 |
+| 4 | EMPLOYER SOCIAL SECURITY | no | 1,188,280 | 1,253,550 | 1,254,703 | 1,324,517 |
+| 3 | OTHER BENEFITS AND TESTING | no | 33,709 | 31,088 | 31,088 | 120,158 |
+| 2 | RETIREMENT BENEFITS | no | 2,484,677 | 2,698,400 | 2,698,400 | 2,747,500 |
+| 3 | OPEB | no | 2,484,677 | 2,698,400 | 2,698,400 | 2,747,500 |
+| 2 | SALARY RESERVES | no | -264,301 | -1,750,000 | -1,770,527 | -2,744,866 |
+| 1 | OTHER SERVICES AND CHARGES | yes | 11,551,759 | 12,837,911 | 13,172,570 | 14,393,508 |
+| 2 | SERVICES | no | 3,372,990 | 3,650,751 | 3,744,566 | 4,224,344 |
+| 3 | PROFESSIONAL AND CONTRACTUAL SERVICES | no | 3,201,651 | 3,375,526 | 3,469,341 | 3,931,019 |
+| 4 | PROFESSIONAL AND CONTRACTUAL SERVICES | no | 3,076,196 | 3,292,226 | 3,386,041 | 3,801,319 |
+| 4 | AUDIT FEES | no | 70,200 | 72,500 | 72,500 | 74,700 |
+| 4 | BANK FEES | no | 55,254 | 10,000 | 10,000 | 55,000 |
+| 4 | SUPPORT SERVICES | no | 0 | 800 | 800 | 0 |
+| 3 | ENVIRONMENTAL SERVICES | no | 117,088 | 162,000 | 162,000 | 182,775 |
+| 4 | ENVIRONMENTAL REMEDIATION | no | 117,088 | 162,000 | 162,000 | 182,775 |
+| 3 | LEGAL SERVICES AND FEES | no | 54,251 | 113,225 | 113,225 | 110,550 |
+| 2 | OTHER OPERATIONAL CHARGES | no | 2,761,538 | 3,609,256 | 3,609,256 | 3,997,398 |
+| 3 | SOFTWARE AND APPLICATIONS | no | 2,041,859 | 2,582,650 | 2,582,650 | 2,925,810 |
+| 4 | SOFTWARE AND APPLICATIONS | no | 1,213,133 | 1,548,200 | 1,548,200 | 1,582,890 |
+| 4 | ENTERPRISE SOFTWARE | no | 828,726 | 1,034,450 | 1,034,450 | 1,342,920 |
+| 3 | PROFESSIONAL DEVELOPMENT | no | 515,439 | 724,280 | 724,280 | 748,535 |
+| 4 | PROFESSIONAL DEVELOPMENT | no | 480,241 | 639,280 | 639,280 | 663,535 |
+| 4 | TRAINING PROGRAMS | no | 25 | 55,000 | 55,000 | 55,000 |
+| 4 | KDPS STATE PA302 TRAINING FUNDS | no | 35,173 | 30,000 | 30,000 | 30,000 |
+| 3 | OTHER OPERATIONAL | no | 204,241 | 302,326 | 302,326 | 323,053 |
+| 2 | UTILITIES | no | 2,429,377 | 2,121,452 | 2,199,919 | 2,212,744 |
+| 3 | UTILITIES | no | 2,429,377 | 2,121,452 | 2,199,919 | 2,212,744 |
+| 2 | OTHER SERVICES AND FEES | no | 1,274,807 | 1,229,352 | 1,229,352 | 1,224,587 |
+| 3 | INTERNAL SERVICES AND FEES | no | 952,245 | 897,352 | 897,352 | 916,337 |
+| 4 | GENERAL INSURANCE FUND | no | 571,762 | 571,600 | 571,600 | 571,600 |
+| 4 | PUBLIC SERVICES OVERHEAD | no | 373,824 | 325,752 | 325,752 | 344,737 |
+| 4 | CITY EQUIPMENT USES | no | 6,659 | 0 | 0 | 0 |
+| 3 | OTHER SERVICES AND FEES | no | 322,563 | 332,000 | 332,000 | 308,250 |
+| 2 | RENTALS | no | 862,893 | 1,049,600 | 1,049,600 | 1,060,904 |
+| 3 | RENTAL/LEASE EQUIPMENT | no | 627,027 | 681,770 | 681,770 | 680,790 |
+| 4 | RENTAL/LEASE VEHICULAR EQUIPMENT | no | 530,645 | 550,000 | 550,000 | 583,500 |
+| 4 | RENTAL/LEASE EQUIPMENT | no | 96,382 | 131,770 | 131,770 | 97,290 |
+| 3 | RENTAL/LEASE PROPERTY | no | 232,770 | 288,378 | 288,378 | 300,662 |
+| 4 | RENTAL/LEASE PROPERTY | no | 232,770 | 288,378 | 288,378 | 300,662 |
+| 3 | RENTAL/LEASE OTHER | no | 3,096 | 79,452 | 79,452 | 79,452 |
+| 2 | COMMUNICATIONS | no | 489,784 | 542,020 | 542,020 | 622,469 |
+| 3 | COMMUNICATION AND NETWORK SERVICES | no | 489,784 | 542,020 | 542,020 | 622,469 |
+| 2 | MISCELLANEOUS | no | 212,742 | 215,000 | 215,000 | 205,250 |
+| 3 | GRANTS | no | 212,742 | 215,000 | 215,000 | 205,250 |
+| 2 | REPAIRS | no | 72,438 | 146,750 | 146,750 | 408,950 |
+| 3 | CITY EQUIPMENT MAINTENANCE SERVICES | no | 72,049 | 144,000 | 144,000 | 159,200 |
+| 4 | CITY EQUIPMENT MAINTENANCE SERVICES | no | 66,930 | 138,000 | 138,000 | 149,200 |
+| 4 | CITY EQUIPMENT TOWING | no | 5,119 | 6,000 | 6,000 | 10,000 |
+| 3 | REPAIRS AND MAINTENANCE SERVICES | no | 389 | 2,750 | 2,750 | 249,750 |
+| 2 | CONTRIBUTIONS TO OTHER GOVERNMENTS | no | 50,000 | 150,000 | 212,377 | 284,361 |
+| 3 | CONTRIBUTIONS TO COMPONENT UNITS | no | 0 | 100,000 | 162,377 | 234,361 |
+| 4 | CONTRIBUTION TO ECONOMIC DEVELOPMENT COR | no | 0 | 100,000 | 162,377 | 234,361 |
+| 3 | CONTRIBUTIONS TO OTHER GOVERNMENTS | no | 50,000 | 50,000 | 50,000 | 50,000 |
+| 2 | OTHER PROJECTS (NOT CAPITAL) | no | 62 | 100,000 | 200,000 | 100,000 |
+| 3 | CITY COMMISSION INTIATIVES | no | 62 | 100,000 | 200,000 | 100,000 |
+| 2 | COMMUNITY PROMOTION | no | 9,464 | 13,550 | 13,550 | 40,500 |
+| 3 | PROMOTION AND ADVERTISTING | no | 9,464 | 13,550 | 13,550 | 40,500 |
+| 2 | LOSSES AND ADJUSTMENTS | no | 15,532 | 10,000 | 10,000 | 10,000 |
+| 3 | INVENTORY | no | 15,532 | 10,000 | 10,000 | 10,000 |
+| 2 | PRINTING AND PUBLISHING | no | 133 | 180 | 180 | 2,000 |
+| 1 | OTHER FINANCING USES | yes | 7,870,196 | 9,489,086 | 9,489,086 | 8,875,611 |
+| 2 | TRANSFERS OUT | no | 7,870,196 | 9,489,086 | 9,489,086 | 8,875,611 |
+| 1 | SUPPLIES | yes | 2,708,170 | 2,669,656 | 2,735,156 | 3,250,533 |
+| 2 | OPERATING SUPPLIES | no | 1,347,797 | 1,524,756 | 1,590,256 | 1,474,643 |
+| 3 | OPERATING SUPPLIES | no | 1,081,343 | 1,163,731 | 1,229,231 | 1,112,293 |
+| 4 | OPERATING SUPPLIES | no | 734,781 | 781,431 | 784,431 | 722,993 |
+| 4 | CLOTHING/UNIFORMS | no | 267,146 | 292,300 | 354,800 | 291,800 |
+| 4 | AMMUNITION | no | 79,415 | 90,000 | 90,000 | 97,500 |
+| 3 | GENERAL SUPPLIES | no | 266,454 | 361,025 | 361,025 | 362,350 |
+| 2 | CITY EQUIPMENT SUPPLIES | no | 1,360,372 | 1,144,900 | 1,144,900 | 1,519,100 |
+| 3 | CITY EQUIPMENT SUPPLIES - OTHER | no | 710,818 | 653,200 | 653,200 | 667,500 |
+| 4 | CITY EQUIPMENT SUPPLIES-REPAIR PARTS | no | 479,368 | 408,200 | 408,200 | 411,500 |
+| 4 | CITY EQUIPMENT SUPPLIES - OTHER | no | 186,284 | 205,000 | 205,000 | 216,000 |
+| 4 | CITY EQUIPMENT SUPPLIES-TIRES & TUBES | no | 45,165 | 40,000 | 40,000 | 40,000 |
+| 3 | CITY EQUIPMENT SUPPLIES - FUEL | no | 649,555 | 491,700 | 491,700 | 851,600 |
+| 2 | OTHER | no | 0 | 0 | 0 | 256,790 |
+| 1 | CAPITAL OUTLAY | yes | 1,096,855 | 853,361 | 1,734,729 | 880,624 |
+|  | Revenues Less Expenses | yes (line at the foot of the table) | $ 1,873,296 | $ -1,700,000 | $ -2,251,859 | $ -1,511,400 |
+
+### Table 14.2: General Fund - Expenditure by Department
+
+[OpenGov chart. Shown on the page as a chart (the numbers behind the chart are below). When the page opens it shows 16 lines; with every line opened it has 54. All 54 are below; Level 0 is the top level, then the line(s) at the foot of the table. Full table: tables/14-2-general-fund-expenditure-by-department.csv]
+
+| Level | Line | Shown when page opens | 2021 YTD Actuals | 2022 Adopted Budget | 2022 Amended Budget | 2023 Proposed Budget |
+|---|---|---|---|---|---|---|
+| 0 | PUBLIC SAFETY | yes | $ 32,557,882 | $ 32,907,058 | $ 33,046,558 | $ 34,493,199 |
+| 1 | PUBLIC SAFETY | no | 32,557,882 | 32,907,058 | 33,046,558 | 34,493,199 |
+| 0 | GENERAL GOVERNMENT | yes | 10,130,627 | 12,647,486 | 12,689,336 | 11,822,606 |
+| 1 | TRANSFERS OUT AND OTHER FINANCING USES | no | 7,465,928 | 9,589,086 | 9,651,463 | 9,109,972 |
+| 2 | 971 - TRANSFERS OUT - CAPITAL FUNDING | no | 3,629,304 | 5,652,000 | 5,652,000 | 5,041,677 |
+| 3 | TRANSFERS OUT - CAPITAL FUNDING | no | 3,629,304 | 5,652,000 | 5,652,000 | 5,041,677 |
+| 2 | 975 - TRANSFERS OUT- OPEB DEBT FUNDING | no | 3,836,624 | 3,837,086 | 3,837,086 | 3,833,934 |
+| 3 | TRANSFERS OUT- OPEB DEBT FUNDING | no | 3,836,624 | 3,837,086 | 3,837,086 | 3,833,934 |
+| 2 | 970 - TRANSFERS OUT - OPERATING | no | 0 | 100,000 | 162,377 | 234,361 |
+| 1 | GENERAL GOVERNMENT | no | 2,664,700 | 3,058,400 | 3,037,873 | 2,712,634 |
+| 0 | PUBLIC SERVICES | yes | 6,645,055 | 6,640,912 | 6,719,379 | 7,101,055 |
+| 1 | PUBLIC WORKS | no | 5,044,159 | 4,938,200 | 4,938,200 | 5,456,116 |
+| 2 | 580 - CITY EQUIPMENT | no | 2,862,526 | 2,956,402 | 2,956,402 | 3,262,592 |
+| 3 | CITY EQUIPMENT OPERATIONS | no | 1,305,706 | 1,845,387 | 1,845,387 | 1,843,194 |
+| 4 | CITY EQUIPMENT | no | 1,305,706 | 1,845,387 | 1,845,387 | 1,843,194 |
+| 3 | EQUIPMENT MAINTENANCE | no | 1,556,820 | 1,111,015 | 1,111,015 | 1,419,398 |
+| 2 | 448 - STREET LIGHTING | no | 1,410,826 | 1,217,050 | 1,217,050 | 1,261,938 |
+| 3 | STREET LIGHTING | no | 1,410,826 | 1,217,050 | 1,217,050 | 1,261,938 |
+| 2 | 443 - FORESTRY | no | 409,782 | 396,934 | 396,934 | 416,223 |
+| 3 | FORESTRY | no | 409,782 | 396,934 | 396,934 | 416,223 |
+| 2 | 441 - PUBLIC WORKS | no | 361,024 | 367,815 | 367,815 | 515,363 |
+| 1 | GENERAL GOVERNMENT | no | 1,413,374 | 1,540,711 | 1,619,178 | 1,462,164 |
+| 2 | 265 - BUILDING AND GROUNDS | no | 1,413,374 | 1,540,711 | 1,619,178 | 1,462,164 |
+| 1 | HEALTH AND WELFARE | no | 187,523 | 162,000 | 162,000 | 182,775 |
+| 0 | INFORMATION TECHNOLOGY | yes | 3,725,958 | 4,483,583 | 4,483,583 | 5,269,878 |
+| 1 | GENERAL GOVERNMENT | no | 3,725,958 | 4,483,583 | 4,483,583 | 5,269,878 |
+| 0 | MANAGEMENT SERVICES | yes | 3,652,314 | 3,863,297 | 3,863,297 | 4,567,558 |
+| 1 | MANAGEMENT SERVICES | no | 3,652,314 | 3,863,297 | 3,863,297 | 4,567,558 |
+| 0 | COMMUNITY PLANNING & ECONOMIC DEVELOPMENT | yes | 2,926,487 | 3,633,700 | 3,633,700 | 3,783,337 |
+| 1 | PUBLIC SAFETY | no | 1,749,460 | 2,186,470 | 2,186,470 | 2,031,884 |
+| 2 | 385 - CODE ENFORCEMENT | no | 853,985 | 1,199,078 | 1,199,078 | 1,053,159 |
+| 3 | CODE ENFORCEMENT | no | 853,985 | 1,199,078 | 1,199,078 | 1,053,159 |
+| 2 | 371 - BUILDING INSPECTION DEPARTMENT | no | 895,475 | 987,393 | 987,393 | 978,725 |
+| 1 | COMMUNITY DEVELOPMENT | no | 1,177,027 | 1,447,230 | 1,447,230 | 1,751,452 |
+| 0 | PARKS AND RECREATION | yes | 2,609,860 | 2,633,545 | 2,650,045 | 2,891,285 |
+| 1 | RECREATION AND CULTURE | no | 2,609,860 | 2,633,545 | 2,650,045 | 2,891,285 |
+| 0 | CITY MANAGERS OFFICE | yes | 2,054,620 | 1,810,922 | 1,818,558 | 2,147,754 |
+| 1 | GENERAL GOVERNMENT | no | 2,054,620 | 1,810,922 | 1,818,558 | 2,147,754 |
+| 0 | CITY CLERK | yes | 898,055 | 1,221,280 | 1,225,697 | 1,126,660 |
+| 1 | GENERAL GOVERNMENT | no | 898,055 | 1,221,280 | 1,225,697 | 1,126,660 |
+| 0 | HUMAN RESOURCES | yes | 919,272 | 952,144 | 952,144 | 1,091,908 |
+| 1 | GENERAL GOVERNMENT | no | 919,272 | 952,144 | 952,144 | 1,091,908 |
+| 0 | CITY ATTORNEY | yes | 753,010 | 870,858 | 876,806 | 871,446 |
+| 1 | GENERAL GOVERNMENT | no | 753,010 | 870,858 | 876,806 | 871,446 |
+| 0 | 311 CUSTOMER SERVICE | yes | 562,028 | 750,793 | 750,793 | 686,609 |
+| 1 | GENERAL GOVERNMENT | no | 562,028 | 750,793 | 750,793 | 686,609 |
+| 0 | DIVERSITY EQUITY AND INCLUSION | yes | 279,613 | 332,354 | 429,169 | 357,124 |
+| 1 | GENERAL GOVERNMENT | no | 279,613 | 332,354 | 429,169 | 357,124 |
+| 0 | CITY COMMISSION | yes | 101,315 | 194,048 | 294,048 | 203,080 |
+| 1 | GENERAL GOVERNMENT | no | 101,315 | 194,048 | 294,048 | 203,080 |
+| 0 | CAPITAL IMPROVEMENT PROGRAM | yes | 0 | 0 | 787,868 | 0 |
+| 1 | CAPITAL OUTLAY | no | 0 | 0 | 787,868 | 0 |
+| 0 | INTERNAL AUDIT | yes | 97,874 | 99,325 | 101,852 | 107,197 |
+| 1 | GENERAL GOVERNMENT | no | 97,874 | 99,325 | 101,852 | 107,197 |
+|  | Total | yes (line at the foot of the table) | $ 67,913,971 | $ 73,041,305 | $ 74,322,832 | $ 76,520,694 |
+
+### General Fund - Department Budgets
+
+More detail about each of the departments in the General Fund can be found under the Department Budgets section. Use the links below to view a department budget:
+
+311 Customer Service
+
+City Manager's Office
+
+City Attorney's Office
+
+City Clerk's Office
+
+Diversity, Equity, & Inclusion
+
+Human Resources
+
+Information Technology
+
+Internal Auditor
+
+Management Services
+
+Community Planning & Economic Development
+
+Parks & Recreation
+
+Public Safety
+
+Public Services - General Fund
+
+Public Services - Special Revenue Funds
+
+Public Services - Enterprise Funds
+
+Table of Contents  [links: Table of Contents (https://controlpanel.opengov.com/stories/kalamazoocity/story/637d022c715e0bb265e7f6b5)]
+
+City of Kalamazoo Website  [links: City of Kalamazoo Website (http://www.kalamazoocity.org)]
+
+3-1-1 or (269) 337-8000 | hello@kalamazoocity.org

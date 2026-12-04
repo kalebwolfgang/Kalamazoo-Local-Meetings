@@ -1,0 +1,18 @@
+page,page_title,table,table_title,row,level,path,line,shown_when_page_opens,2021 YTD Actuals,2022 Adopted Budget,2022 Amended Budget,2023 Proposed Budget
+32,Public Services - General Fund,32.2,Public Services - Expenditures by Fund,1,0,ENTERPRISE FUNDS,ENTERPRISE FUNDS,yes,"$ 56,259,908","$ 46,404,106","$ 51,116,851","$ 53,963,408"
+32,Public Services - General Fund,32.2,Public Services - Expenditures by Fund,2,1,ENTERPRISE FUNDS > WASTEWATER,WASTEWATER,yes,"32,318,038","25,795,246","28,645,742","32,759,702"
+32,Public Services - General Fund,32.2,Public Services - Expenditures by Fund,3,2,ENTERPRISE FUNDS > WASTEWATER > SEWER FUND,SEWER FUND,no,"32,318,038","25,795,246","28,645,742","32,759,702"
+32,Public Services - General Fund,32.2,Public Services - Expenditures by Fund,4,1,ENTERPRISE FUNDS > WATER,WATER,yes,"23,941,870","20,608,860","22,471,109","21,203,706"
+32,Public Services - General Fund,32.2,Public Services - Expenditures by Fund,5,0,SPECIAL REVENUE FUNDS,SPECIAL REVENUE FUNDS,yes,"8,931,057","10,242,926","11,216,782","11,316,876"
+32,Public Services - General Fund,32.2,Public Services - Expenditures by Fund,6,1,SPECIAL REVENUE FUNDS > MAJOR STREETS,MAJOR STREETS,yes,"3,348,633","4,238,544","4,313,544","4,650,187"
+32,Public Services - General Fund,32.2,Public Services - Expenditures by Fund,7,2,SPECIAL REVENUE FUNDS > MAJOR STREETS > MAJOR STREET FUND,MAJOR STREET FUND,no,"3,348,633","4,238,544","4,313,544","4,650,187"
+32,Public Services - General Fund,32.2,Public Services - Expenditures by Fund,8,1,SPECIAL REVENUE FUNDS > SOLID WASTE,SOLID WASTE,yes,"2,812,332","3,019,856","3,772,856","3,491,998"
+32,Public Services - General Fund,32.2,Public Services - Expenditures by Fund,9,2,SPECIAL REVENUE FUNDS > SOLID WASTE > RUBBISH COLLECTION FUND,RUBBISH COLLECTION FUND,no,"2,812,332","3,019,856","3,772,856","3,491,998"
+32,Public Services - General Fund,32.2,Public Services - Expenditures by Fund,10,1,SPECIAL REVENUE FUNDS > LOCAL STREETS,LOCAL STREETS,yes,"2,244,037","2,529,197","2,529,197","2,574,977"
+32,Public Services - General Fund,32.2,Public Services - Expenditures by Fund,11,2,SPECIAL REVENUE FUNDS > LOCAL STREETS > LOCAL STREET FUND,LOCAL STREET FUND,no,"2,244,037","2,529,197","2,529,197","2,574,977"
+32,Public Services - General Fund,32.2,Public Services - Expenditures by Fund,12,1,SPECIAL REVENUE FUNDS > OTHER SPECIAL REVENUE,OTHER SPECIAL REVENUE,yes,"506,055","455,330","498,842","599,714"
+32,Public Services - General Fund,32.2,Public Services - Expenditures by Fund,13,2,SPECIAL REVENUE FUNDS > OTHER SPECIAL REVENUE > CEMETERY FUND,CEMETERY FUND,no,"506,055","455,330","498,842","599,714"
+32,Public Services - General Fund,32.2,Public Services - Expenditures by Fund,14,1,SPECIAL REVENUE FUNDS > GRANTS AND DONATIONS,GRANTS AND DONATIONS,yes,"20,000",0,"102,344",0
+32,Public Services - General Fund,32.2,Public Services - Expenditures by Fund,15,0,GENERAL FUNDS,GENERAL FUNDS,yes,"6,645,055","6,640,912","6,719,379","7,101,055"
+32,Public Services - General Fund,32.2,Public Services - Expenditures by Fund,16,1,GENERAL FUNDS > GENERAL FUND,GENERAL FUND,yes,"6,645,055","6,640,912","6,719,379","7,101,055"
+32,Public Services - General Fund,32.2,Public Services - Expenditures by Fund,17,,Total,Total,yes (line at the foot of the table),"$ 71,836,020","$ 63,287,943","$ 69,053,012","$ 72,381,339"

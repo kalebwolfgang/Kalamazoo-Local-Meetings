@@ -1,0 +1,6 @@
+page,page_title,table,table_title,row,level,path,line,shown_when_page_opens,2021 YTD Actuals,2022 Adopted Budget,2022 Amended Budget,2023 Proposed Budget
+19,Enterprise Funds,19.1,Total Expenditures by Fund,1,0,WATER,WATER,yes,"$ 26,812,065","$ 62,016,921","$ 96,481,580","$ 86,014,552"
+19,Enterprise Funds,19.1,Total Expenditures by Fund,2,1,WATER > WATER FUND,WATER FUND,no,"26,812,065","62,016,921","96,481,580","86,014,552"
+19,Enterprise Funds,19.1,Total Expenditures by Fund,3,0,WASTEWATER,WASTEWATER,yes,"32,768,443","44,849,783","63,598,432","62,192,699"
+19,Enterprise Funds,19.1,Total Expenditures by Fund,4,1,WASTEWATER > SEWER FUND,SEWER FUND,no,"32,768,443","44,849,783","63,598,432","62,192,699"
+19,Enterprise Funds,19.1,Total Expenditures by Fund,5,,Total,Total,yes (line at the foot of the table),"$ 59,580,507","$ 106,866,704","$ 160,080,013","$ 148,207,251"

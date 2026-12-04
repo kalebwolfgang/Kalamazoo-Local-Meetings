@@ -1,0 +1,18 @@
+page,page_title,table,table_title,row,level,path,line,shown_when_page_opens,2021 YTD Actuals,2022 Adopted Budget,2022 Amended Budget,2023 Proposed Budget
+15,Special Revenue Funds,15.6,Local Streets - Capital Improvement Summary,1,0,Revenues,Revenues,yes,"$ 1,011,136","$ 1,610,859","$ 2,068,682","$ 4,521,428"
+15,Special Revenue Funds,15.6,Local Streets - Capital Improvement Summary,2,1,Revenues > OTHER FINANCING SOURCES,OTHER FINANCING SOURCES,yes,"1,011,136","1,458,155","1,458,155","4,521,428"
+15,Special Revenue Funds,15.6,Local Streets - Capital Improvement Summary,3,2,Revenues > OTHER FINANCING SOURCES > DEBT FINANCING,DEBT FINANCING,yes,"1,011,136","1,458,155","1,458,155","4,521,428"
+15,Special Revenue Funds,15.6,Local Streets - Capital Improvement Summary,4,1,Revenues > OTHER REVENUE,OTHER REVENUE,yes,0,0,"457,823",0
+15,Special Revenue Funds,15.6,Local Streets - Capital Improvement Summary,5,2,Revenues > OTHER REVENUE > USE OF RESERVES (BUDGET ONLY),USE OF RESERVES (BUDGET ONLY),no,0,0,"457,823",0
+15,Special Revenue Funds,15.6,Local Streets - Capital Improvement Summary,6,1,Revenues > STATE GRANTS,STATE GRANTS,yes,0,"152,704","152,704",0
+15,Special Revenue Funds,15.6,Local Streets - Capital Improvement Summary,7,0,Expenses,Expenses,yes,"1,374,072","1,610,859","2,061,087","4,521,428"
+15,Special Revenue Funds,15.6,Local Streets - Capital Improvement Summary,8,1,Expenses > OTHER SERVICES AND CHARGES,OTHER SERVICES AND CHARGES,no,"844,625","1,010,859","440,894","3,921,428"
+15,Special Revenue Funds,15.6,Local Streets - Capital Improvement Summary,9,2,Expenses > OTHER SERVICES AND CHARGES > SERVICES,SERVICES,no,"841,091","1,010,859","425,094","3,921,428"
+15,Special Revenue Funds,15.6,Local Streets - Capital Improvement Summary,10,3,Expenses > OTHER SERVICES AND CHARGES > SERVICES > PROFESSIONAL AND CONTRACTUAL SERVICES,PROFESSIONAL AND CONTRACTUAL SERVICES,no,"841,091","1,010,859","425,094","3,921,428"
+15,Special Revenue Funds,15.6,Local Streets - Capital Improvement Summary,11,2,Expenses > OTHER SERVICES AND CHARGES > RENTALS,RENTALS,no,"3,534",0,"15,800",0
+15,Special Revenue Funds,15.6,Local Streets - Capital Improvement Summary,12,1,Expenses > SUPPLIES,SUPPLIES,no,"439,423","600,000","998,790","600,000"
+15,Special Revenue Funds,15.6,Local Streets - Capital Improvement Summary,13,2,Expenses > SUPPLIES > OPERATING SUPPLIES,OPERATING SUPPLIES,no,"439,423","600,000","998,790","600,000"
+15,Special Revenue Funds,15.6,Local Streets - Capital Improvement Summary,14,1,Expenses > CAPITAL OUTLAY,CAPITAL OUTLAY,no,0,0,"473,271",0
+15,Special Revenue Funds,15.6,Local Streets - Capital Improvement Summary,15,2,Expenses > CAPITAL OUTLAY > CAPITAL OUTLAY,CAPITAL OUTLAY,no,0,0,"473,271",0
+15,Special Revenue Funds,15.6,Local Streets - Capital Improvement Summary,16,1,Expenses > PERSONNEL SERVICES,PERSONNEL SERVICES,no,"90,024",0,"148,131",0
+15,Special Revenue Funds,15.6,Local Streets - Capital Improvement Summary,17,,Revenues Less Expenses,Revenues Less Expenses,yes (line at the foot of the table),"$ -362,935",$ 0,"$ 7,595",$ 0

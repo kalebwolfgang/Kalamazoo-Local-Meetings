@@ -1,0 +1,20 @@
+City of Kalamazoo Capital Improvement Program List 2023 (covers 2023 to 2027)
+
+Kind: Capital Improvement Program (CIP) list, a 10-page PDF with a text layer.
+Original: https://www.kalamazoocity.org/files/assets/public/financial-documents/cip/capital-improvement-program-list-2023.pdf
+Linked from: the City's Budgets and Financial Reports page.
+PDF dates: created November 21, 2022 and changed November 29, 2022 (from the file's own information).
+Saved: December 4, 2026 (downloaded earlier by the raw-inputs job). The PDF itself is not kept here (the City hosts the original).
+
+What is here:
+- cip.txt: the full text of all 10 pages, with the layout kept so the columns line up.
+- checks.txt: how it compares with the 2023 Adopted Budget book.
+
+Checks (December 4, 2026): 254 of the 256 project lines appear in the book's capital program pictures (pages 39, 40, 42, 43 and 44) with the same code, name and amounts; the other two differ only in a name and in how an amount is printed (details in checks.txt). Every line and total was checked across and down; apart from the two points below, the differences are $1 to $2 rounding.
+
+Possible record issues (only possible; they may have a plain explanation). The book's pictures show the same lines, so each is also listed in ../adopted/info.txt.
+(Each one is also a row in audit.csv, category "CIP list mistake".)
+- Possible record issue: General Capital Improvement Fund (PDF page 1): TOTAL PUBLIC SAFETY shows 6,150,000 for Amended 2022, but its four lines (4,500,000; -; 1,306,430; 350,000) add to 6,156,430. The line's own columns then add to 16,493,014, not its total project budget of 16,499,444 (which is what the four lines' totals add to), and the TOTAL GENERAL CAPITAL IMPROVEMENT PROJECTS line carries the 6,150,000 (Amended 2022 total 7,258,000; the lines add to 7,264,430). Who made it: the PDF does not say who prepared it. Who approved it: the record here does not show a separate vote on the list; the capital budget is part of the 2023 budget the City Commission adopted on January 17, 2023 (Resolution 23-04, 7-0, per the CivicClerk minutes; see ../adopted/info.txt).
+- Possible record issue: General Capital Improvement Fund (PDF page 1), TOTAL GENERAL CAPITAL IMPROVEMENT PROJECTS BY FUNDING SOURCE: the BOND line's total is 44,534,344, but its columns add to 29,379,430 and the bond-funded project lines (with their prior budgets) add to 37,734,344; the WORKING CAPITAL (RESERVES) total is 1,850,000, but its columns and the reserves-funded project lines add to 1,400,000; and TOTAL BY FUNDING SOURCE is 47,734,344, against 43,484,344 for the projects (the funding source lines themselves add to 50,734,344). Who made it and who approved it: as above.
+
+Smaller points (not counted as record issues): the PDF's text layer has a stray "Y" before the line wat05xxxxx 2027 WEST MAIN HILL LEAD (page 9); spelling is as printed (for example "ATENNA", "CAPTIAL").

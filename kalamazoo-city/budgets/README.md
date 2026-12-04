@@ -15,7 +15,7 @@ To cite: name the year, the document, the page title (or CIP page) and the table
 | 2026 | Not online (see note) | Done (adopted Jan 5, 2026) | Done |
 | 2025 | Not online (see note) | Done (adopted Jan 6, 2025) | Done |
 | 2024 | Not online (see note) | Done (adopted Jan 22, 2024) | Done |
-| 2023 | Not online (see note) | To do | To do |
+| 2023 | Not online (see note) | Done (adopted Jan 17, 2023) | Done |
 | 2022 | Not online (see note) | To do | To do |
 | 2021 | Not online (see note) | To do | To do |
 | 2020 | OpenGov overview page found, to do | To do (PDF) | In the 2020 budget PDF |
