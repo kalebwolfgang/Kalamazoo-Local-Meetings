@@ -1,0 +1,18 @@
+pages 55
+PAGE 01 Budget Guide imgs 1 embeds 0
+EMBED 09 1 graph rows shown 16 rows opened 323 clicks 109 csv embed-01-export.csv
+EMBED 09 2 graph rows shown 19 rows opened 231 clicks 85 csv embed-02-export.csv
+PAGE 09 Revenues & Expenditures by Type imgs 1 embeds 2
+EMBED 17 1 graph rows shown 2 rows opened 45 clicks 20 csv embed-01-export.csv
+PAGE 17 Special Revenue Funds - Foundation for Excellence imgs 5 embeds 1
+EMBED 25 1 graph rows shown 4 rows opened 34 clicks 14 csv embed-01-export.csv
+PAGE 25 Human Resources imgs 2 embeds 1
+EMBED 33 1 graph rows shown 11 rows opened 55 clicks 17 csv embed-01-export.csv
+EMBED 33 2 graph rows shown 9 rows opened 23 clicks 8 csv embed-02-export.csv
+EMBED 33 3 graph rows shown 5 rows opened 6 clicks 1 csv embed-03-export.csv
+PAGE 33 Public Services - Special Revenue Funds imgs 1 embeds 3
+PAGE 41 (untitled link in the table of contents) imgs 3 embeds 0
+EMBED 49 1 graph rows shown 8 rows opened 28 clicks 11 csv embed-01-export.csv
+EMBED 49 2 table rows shown 8 rows opened 28 clicks 11 csv embed-02-export.csv
+PAGE 49 Parking System imgs 1 embeds 2
+DONE

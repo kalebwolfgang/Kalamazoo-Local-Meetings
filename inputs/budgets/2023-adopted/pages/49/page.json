@@ -1,0 +1,988 @@
+{
+ "n": 49,
+ "page_id": "xIctGMLTs",
+ "title": "Parking System",
+ "url": "https://stories.opengov.com/kalamazoocity/published/xIctGMLTs",
+ "toc_section_guess": "Informational",
+ "images": [
+  {
+   "file": "img-01.png",
+   "src": "https://stories.opengov.com/kalamazoocity/uploads/64ae4c636138-City_of_Kalamazoo_Logo,_white_Resize3.png",
+   "alt": ""
+  }
+ ],
+ "embeds": [
+  {
+   "k": 1,
+   "src": "https://kalamazoocity.opengov.com/transparency/#/66738/accountType=revenuesVersusExpenses&embed=graph&breakdown=types&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=desc&proration=true&saved_view=556871&selection=1F3DF2375D6601D79CC91C1573B7C7D6&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2023&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "graph",
+   "title": "Kalamazoo / FY23 Proposed Budget For Budget Book",
+   "as_shown": {
+    "cols": [
+     "Expand All",
+     "2021 YTD Actuals",
+     "2022 Adopted Budget",
+     "2022 Amended Budget",
+     "2023 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Revenues",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 0",
+       "$ 2,403,274",
+       "$ 2,403,274",
+       "$ 2,562,252"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "CHARGES FOR SERVICES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "0",
+       "1,636,406",
+       "1,636,406",
+       "1,577,947"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "CONTRIBUTION FROM LOCAL UNITS",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "0",
+       "766,368",
+       "766,368",
+       "983,305"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "INTEREST AND RENTALS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "500",
+       "500",
+       "1,000"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Expenses",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "2,980,770",
+       "2,980,770",
+       "2,561,867"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER SERVICES AND CHARGES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "0",
+       "1,743,523",
+       "1,743,523",
+       "1,752,067"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "DEBT SERVICE",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "0",
+       "870,500",
+       "870,500",
+       "809,800"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "CAPITAL OUTLAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "366,747",
+       "366,747",
+       "0"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Revenues Less Expenses",
+      "values": [
+       "$ 0",
+       "$ -577,496",
+       "$ -577,496",
+       "$ 385"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 4 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nTypes\nPARKING SYSTEM FUND\nNo Project\nNone\nData\nExpand All\t2021 YTD Actuals\t2022 Adopted Budget\t2022 Amended Budget\t2023 Proposed Budget\n\nRevenues\n\t$ 0\t$ 2,403,274\t$ 2,403,274\t$ 2,562,252\nCHARGES FOR SERVICES\t0\t1,636,406\t1,636,406\t1,577,947\nCONTRIBUTION FROM LOCAL UNITS\t0\t766,368\t766,368\t983,305\nINTEREST AND RENTALS\t0\t500\t500\t1,000\n\nExpenses\n\t0\t2,980,770\t2,980,770\t2,561,867\nOTHER SERVICES AND CHARGES\t0\t1,743,523\t1,743,523\t1,752,067\nDEBT SERVICE\t0\t870,500\t870,500\t809,800\nCAPITAL OUTLAY\t0\t366,747\t366,747\t0\nRevenues Less Expenses\t"
+   },
+   "opened_all": {
+    "cols": [
+     "Expand All",
+     "2021 YTD Actuals",
+     "2022 Adopted Budget",
+     "2022 Amended Budget",
+     "2023 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Revenues",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 0",
+       "$ 2,403,274",
+       "$ 2,403,274",
+       "$ 2,562,252"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "CHARGES FOR SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "1,636,406",
+       "1,636,406",
+       "1,577,947"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "USE AND ADMISSION FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "1,636,406",
+       "1,636,406",
+       "1,577,947"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "CONTRIBUTION FROM LOCAL UNITS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "766,368",
+       "766,368",
+       "983,305"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "CONTRIBUTION FROM LOCAL UNITS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "766,368",
+       "766,368",
+       "983,305"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "INTEREST AND RENTALS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "500",
+       "500",
+       "1,000"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Expenses",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "2,980,770",
+       "2,980,770",
+       "2,561,867"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER SERVICES AND CHARGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "1,743,523",
+       "1,743,523",
+       "1,752,067"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "1,743,523",
+       "1,743,523",
+       "1,474,458"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "OPERATING CONTRACTS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "1,643,523",
+       "1,643,523",
+       "0"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "OPERATING CONTRACT COST OF SERVICE",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "0",
+       "1,643,523",
+       "1,643,523",
+       "0"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "PROFESSIONAL AND CONTRACTUAL SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "100,000",
+       "100,000",
+       "1,464,458"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PROFESSIONAL AND CONTRACTUAL SERVICES",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "0",
+       "100,000",
+       "100,000",
+       "1,399,458"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "BANK FEES",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "50,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "AUDIT FEES",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "15,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "LEGAL SERVICES AND FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "10,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER SERVICES AND FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "179,847"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "INTERNAL SERVICES AND FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "179,847"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "UTILITIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "61,845"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "UTILITIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "61,845"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "RENTALS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "29,617"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "RENTAL/LEASE PROPERTY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "29,617"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "INSURANCE SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "6,300"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "DEBT SERVICE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "870,500",
+       "870,500",
+       "809,800"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "BOND PRINCIPAL",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "870,500",
+       "870,500",
+       "0"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "DEBT SERVICE - PRINCIPAL",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "870,500",
+       "870,500",
+       "0"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER DEBT PRINCIPAL",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "809,800"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "CAPITAL OUTLAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "366,747",
+       "366,747",
+       "0"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Revenues Less Expenses",
+      "values": [
+       "$ 0",
+       "$ -577,496",
+       "$ -577,496",
+       "$ 385"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 4 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nTypes\nPARKING SYSTEM FUND\nNo Project\nNone\nData\nExpand All\t2021 YTD Actuals\t2022 Adopted Budget\t2022 Amended Budget\t2023 Proposed Budget\n\nRevenues\n\t$ 0\t$ 2,403,274\t$ 2,403,274\t$ 2,562,252\nCHARGES FOR SERVICES\t0\t1,636,406\t1,636,406\t1,577,947\nUSE AND ADMISSION FEES\t0\t1,636,406\t1,636,406\t1,577,947\nCONTRIBUTION FROM LOCAL UNITS\t0\t766,368\t766,368\t983,305\nCONTRIBUTION FROM LOCAL UNITS\t0\t766,368\t766,368\t983,305\nINTEREST AND RENTALS\t0\t500\t500\t1,000\n\nExpenses\n\t0\t2,980,770\t2,980,770\t2,561,867\nOTHER SERVICES AND CHARGES\t0\t1,743,523\t1,743,"
+   },
+   "clicks": 11,
+   "export_csv": "embed-01-export.csv"
+  },
+  {
+   "k": 2,
+   "src": "https://kalamazoocity.opengov.com/transparency/#/66738/accountType=revenuesVersusExpenses&embed=table&breakdown=types&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=desc&proration=true&saved_view=556871&selection=1F3DF2375D6601D79CC91C1573B7C7D6&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2023&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "table",
+   "title": "Kalamazoo / FY23 Proposed Budget For Budget Book",
+   "as_shown": {
+    "cols": [
+     "Expand All",
+     "2021 YTD Actuals",
+     "2022 Adopted Budget",
+     "2022 Amended Budget",
+     "2023 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Revenues",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 0",
+       "$ 2,403,274",
+       "$ 2,403,274",
+       "$ 2,562,252"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "CHARGES FOR SERVICES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "0",
+       "1,636,406",
+       "1,636,406",
+       "1,577,947"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "CONTRIBUTION FROM LOCAL UNITS",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "0",
+       "766,368",
+       "766,368",
+       "983,305"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "INTEREST AND RENTALS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "500",
+       "500",
+       "1,000"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Expenses",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "2,980,770",
+       "2,980,770",
+       "2,561,867"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER SERVICES AND CHARGES",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "0",
+       "1,743,523",
+       "1,743,523",
+       "1,752,067"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "DEBT SERVICE",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "0",
+       "870,500",
+       "870,500",
+       "809,800"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "CAPITAL OUTLAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "366,747",
+       "366,747",
+       "0"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Revenues Less Expenses",
+      "values": [
+       "$ 0",
+       "$ -577,496",
+       "$ -577,496",
+       "$ 385"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 4 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nTypes\nPARKING SYSTEM FUND\nNo Project\nNone\nData\nExpand All\t2021 YTD Actuals\t2022 Adopted Budget\t2022 Amended Budget\t2023 Proposed Budget\n\nRevenues\n\t$ 0\t$ 2,403,274\t$ 2,403,274\t$ 2,562,252\nCHARGES FOR SERVICES\t0\t1,636,406\t1,636,406\t1,577,947\nCONTRIBUTION FROM LOCAL UNITS\t0\t766,368\t766,368\t983,305\nINTEREST AND RENTALS\t0\t500\t500\t1,000\n\nExpenses\n\t0\t2,980,770\t2,980,770\t2,561,867\nOTHER SERVICES AND CHARGES\t0\t1,743,523\t1,743,523\t1,752,067\nDEBT SERVICE\t0\t870,500\t870,500\t809,800\nCAPITAL OUTLAY\t0\t366,747\t366,747\t0\nRevenues Less Expenses\t"
+   },
+   "opened_all": {
+    "cols": [
+     "Expand All",
+     "2021 YTD Actuals",
+     "2022 Adopted Budget",
+     "2022 Amended Budget",
+     "2023 Proposed Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Revenues",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 0",
+       "$ 2,403,274",
+       "$ 2,403,274",
+       "$ 2,562,252"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "CHARGES FOR SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "1,636,406",
+       "1,636,406",
+       "1,577,947"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "USE AND ADMISSION FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "1,636,406",
+       "1,636,406",
+       "1,577,947"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "CONTRIBUTION FROM LOCAL UNITS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "766,368",
+       "766,368",
+       "983,305"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "CONTRIBUTION FROM LOCAL UNITS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "766,368",
+       "766,368",
+       "983,305"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "INTEREST AND RENTALS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "500",
+       "500",
+       "1,000"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Expenses",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "2,980,770",
+       "2,980,770",
+       "2,561,867"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "OTHER SERVICES AND CHARGES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "1,743,523",
+       "1,743,523",
+       "1,752,067"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "1,743,523",
+       "1,743,523",
+       "1,474,458"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "OPERATING CONTRACTS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "1,643,523",
+       "1,643,523",
+       "0"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "OPERATING CONTRACT COST OF SERVICE",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "0",
+       "1,643,523",
+       "1,643,523",
+       "0"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "PROFESSIONAL AND CONTRACTUAL SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "100,000",
+       "100,000",
+       "1,464,458"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PROFESSIONAL AND CONTRACTUAL SERVICES",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "0",
+       "100,000",
+       "100,000",
+       "1,399,458"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "BANK FEES",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "50,000"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "AUDIT FEES",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "15,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "LEGAL SERVICES AND FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "10,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER SERVICES AND FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "179,847"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "INTERNAL SERVICES AND FEES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "179,847"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "UTILITIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "61,845"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "UTILITIES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "61,845"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "RENTALS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "29,617"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "RENTAL/LEASE PROPERTY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "29,617"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "INSURANCE SERVICES",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "6,300"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "DEBT SERVICE",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "870,500",
+       "870,500",
+       "809,800"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "BOND PRINCIPAL",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "870,500",
+       "870,500",
+       "0"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "DEBT SERVICE - PRINCIPAL",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "870,500",
+       "870,500",
+       "0"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "OTHER DEBT PRINCIPAL",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "809,800"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "CAPITAL OUTLAY",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "366,747",
+       "366,747",
+       "0"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Revenues Less Expenses",
+      "values": [
+       "$ 0",
+       "$ -577,496",
+       "$ -577,496",
+       "$ 385"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 4 Dec, 2026\nBack\nHistory\nReset\nBroken down by\nTypes\nPARKING SYSTEM FUND\nNo Project\nNone\nData\nExpand All\t2021 YTD Actuals\t2022 Adopted Budget\t2022 Amended Budget\t2023 Proposed Budget\n\nRevenues\n\t$ 0\t$ 2,403,274\t$ 2,403,274\t$ 2,562,252\nCHARGES FOR SERVICES\t0\t1,636,406\t1,636,406\t1,577,947\nUSE AND ADMISSION FEES\t0\t1,636,406\t1,636,406\t1,577,947\nCONTRIBUTION FROM LOCAL UNITS\t0\t766,368\t766,368\t983,305\nCONTRIBUTION FROM LOCAL UNITS\t0\t766,368\t766,368\t983,305\nINTEREST AND RENTALS\t0\t500\t500\t1,000\n\nExpenses\n\t0\t2,980,770\t2,980,770\t2,561,867\nOTHER SERVICES AND CHARGES\t0\t1,743,523\t1,743,"
+   },
+   "clicks": 11,
+   "export_csv": "embed-02-export.csv"
+  }
+ ]
+}
