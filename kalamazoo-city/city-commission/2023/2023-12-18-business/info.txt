@@ -20,7 +20,7 @@ Files in this folder:
   transcript.txt  cleaned YouTube automatic captions; 995 blocks, each sentence timestamped (995 timestamps)
   agenda.txt      full agenda text
   minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
-  public-comment.csv  one row per public comment speaker (21 rows): 15 in general public comment, 1 in call-in public comment, 2 in h2 (water rate ordinance), 1 in h3 (wastewater rate resolution), 1 in g12 (Sit and Stay Winery social district permit), 1 in g14 (2024 meeting schedule)
+  public-comment.csv  one row per public comment speaker (21 rows): 16 in general public comment, 2 in agenda item H2 (water rate ordinance), 1 in agenda item H3 (wastewater rate resolution), 1 in agenda item G12 (Sit and Stay Winery social district permit), 1 in agenda item G14 (2024 meeting schedule)
   public-comment-topics.csv  one row per topic each speaker mentioned (29 rows), with time and exact quote
   agenda-items.csv    one row per agenda item (33 rows): outcome, vote, mover, video times, minutes page, packet pages
   attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
@@ -43,7 +43,7 @@ Notes:
   Mayor Anderson was absent and excused (per minutes); Vice Mayor Hess chaired. Commissioner Wilson abstained from voting on G16 (Cooley and Eleanor street vacation) due to a conflict of interest (per minutes).
   G12 (Sit and Stay Winery social district permit) and G14 (2024 meeting schedule) were moved to the regular agenda at the request of members of the public and were adopted 6-0.
   H2 raised water rates (Ordinance 2079, effective January 1, 2024) and H3 set wastewater rates (Resolution 23-72); both 6-0. H4 accepted a $1,500,001 Highway Safety Improvement Program grant.
-  21 public comment rows: 15 in person and 1 call-in in general public comment, 2 on H2, 1 on H3, 1 on G12 and 1 on G14. Gerry Howser and Jeff Messer each spoke twice and Nehemiah Scudder also spoke at the Committee of the Whole the same day. In general public comment, 13 of 16 speakers were tagged Foreign Policy (the Stand for Human Values proclamation and the war in Gaza). Topic tags are AI-assigned. Names and residency follow the minutes; caption spellings are in time_note. One speaker said their age on video; it is not recorded.
+  21 public comment rows: 15 in person and 1 call-in in general public comment, 2 on H2, 1 on H3, 1 on G12 and 1 on G14. Gerry Howser and Jeff Messer each spoke twice and Nehemiah Scudder also spoke at the Committee of the Whole the same day. In general public comment (15 in person and 1 call-in), 14 of 16 speakers were tagged Foreign Policy (the Stand for Human Values proclamation and the war in Gaza). Topic tags are AI-assigned. Names and residency follow the minutes; caption spellings are in time_note. One speaker said their age on video; it is not recorded.
   The minutes are full minutes with public comment names and residency. A copy is in the November 12, 2024 agenda packet (G21, packet pages 374-383); its words match the posted copy (compared word by word on 2026-12-05). The packet bookmark for it says "December 18, 2024"; that mistake is logged under the November 12, 2024 Business Meeting.
   The agenda packet (662 pages) includes the 2024 water and wastewater rate reports and their appendices. Scanned pages were read against their page images; see packet/corrections.txt.
   The captions have little punctuation in places, so some caption lines have their own timestamp.

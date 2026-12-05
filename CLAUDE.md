@@ -4,7 +4,7 @@ Read this before doing any work here. Add to it whenever you learn something new
 
 ## The goal
 
-A public archive of City of Kalamazoo City Commission meetings, going back to January 2020. Done so far: January 2024 to November 23, 2026 (current as of Nov 30, 2026), plus December 11 and 18, 2023 (the July to December 2023 backlog is in progress; see Next step). `checklist.md` shows what is done and what is left; `meeting-list.csv` lists every meeting expected from July 2023 on.
+A public archive of City of Kalamazoo City Commission meetings, going back to January 2020. Done so far: January 2024 to November 23, 2026 (current as of Nov 30, 2026), plus December 4 (Committee of the Whole), 11 and 18, 2023 (the July to December 2023 backlog is in progress; see Next step). `checklist.md` shows what is done and what is left; `meeting-list.csv` lists every meeting expected from July 2023 on.
 
 ## How Kaleb wants to work
 
@@ -143,7 +143,7 @@ Commit as "Claude" and end the message with the session attribution lines. To pu
 - Handwritten sign-in sheets with private home addresses (Apr 21, 2025 H2): type in the headings, not the names and addresses.
 - Check that lengths and totals in titles add up (Jun 3, 2024 G9 said 4,192 feet, the G7 total; its own streets add to 2,950).
 - Committee of the Whole packets sometimes include the slides; only log "Not posted" when the slides are really missing.
-- Helpers: `tools/sheet.py` and `tools/thumbs.py` make contact sheets of page images to look at many pages at once.
+- Helpers: `tools/sheet.py` and `tools/thumbs.py` make contact sheets of page images to look at many pages at once. Contact sheets are only for finding which pages need work: never type in or describe a page, a number, a legend or a chart from a contact sheet. Render the page at a size where every word you write is readable (Dec 5, 2026: descriptions written from thumbnails guessed the categories of a housing continuum, called a readable legend unreadable, miscounted drawings and misread a chart's numbers).
 - Scanned pages (Kaleb's rule, Nov 30, 2026: read every scanned text page against its image): the software often drops list numbers and letters ("1." becomes "." or "1,"), misreads names, and can silently fix a typo that is in the original. Read each scanned page against its image, put back what was lost, keep the original's own typos, and start the page note with "[scanned page, text read by software, then checked against the page image on DATE ...]". A meeting is not done while any packet page still says "may contain small errors".
 - Scans that come with their own text layer (Dec 5, 2026, Dec 18, 2023 G16 utility letters): split_packet.py keeps that text and does not mark the page scanned, but it can be full of misreadings and miss handwriting. Find them with `pdfimages -list PDF | awk 'NR>2 && $4>=1000 && $5>=1000 {print $1}' | sort -nu` (pages holding a large image) and read each against its image like any scanned page.
 - Copying checked text to a repeated page: only when both the page images and the original software text match (word diff of the text at an earlier commit). A low-resolution image check alone missed a changed dollar amount and contract number (Sep 8, 2026 H3 and H4 Exhibit 1).
@@ -157,6 +157,8 @@ Commit as "Claude" and end the message with the session attribution lines. To pu
 - Residency labels: only "City resident", "Non-resident" or "not stated". Never blank, never lowercase "non-resident". If the minutes give something else (for example "unhoused"), copy it as written.
 - An anonymous speaker who says a name on video: keep "Anonymous speaker" as the minutes give it, and put the name in `time_note` as `Name heard on video: "NAME" (captions, not confirmed)`. Do not add it to `name-variants.csv`. Log it as a possible "Minutes and video differ" issue.
 - Keep names exactly as the minutes spell them, even when another meeting spells the same person differently. Mention it in the notes.
+- Comment period labels (check before writing rows; mistake fixed Dec 5, 2026): call-in speakers stay under "General public comment", numbered on after the in-person speakers, with "Called in." at the start of `time_note`; comments on one item are "Agenda item H2 (short name)" and hearings "Public hearing F1 (short name)". Do not invent other labels such as "Call-in public comment".
+- Count tags with a script (count distinct speakers per topic from public-comment-topics.csv), never by hand, before writing "N of M" in notes (Dec 5, 2026: two hand counts were wrong).
 - A meeting with no public comment still gets `public-comment.csv` and `public-comment-topics.csv`, with headers only.
 - Very long public comment (Nov 23, 2026: 100 comments in five hours): split the captions into turns at "next please", read every turn in full, and watch for a new speaker who starts without one. Do not quote personal stories about a family member held by immigration authorities; tag the topic and say so in the note.
 - Write notes without he or she for anyone (speakers, commissioners, staff): use the name or role again. check_site.py checks this.
