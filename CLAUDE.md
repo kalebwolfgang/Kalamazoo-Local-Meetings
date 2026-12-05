@@ -4,7 +4,7 @@ Read this before doing any work here. Add to it whenever you learn something new
 
 ## The goal
 
-A public archive of City of Kalamazoo City Commission meetings, going back to January 2020. Done so far: January 2024 to November 23, 2026 (current as of Nov 30, 2026). `checklist.md` shows what is done and what is left; `meeting-list.csv` lists every meeting expected from January 2024 on.
+A public archive of City of Kalamazoo City Commission meetings, going back to January 2020. Done so far: January 2024 to November 23, 2026 (current as of Nov 30, 2026), plus December 11 and 18, 2023 (the July to December 2023 backlog is in progress; see Next step). `checklist.md` shows what is done and what is left; `meeting-list.csv` lists every meeting expected from July 2023 on.
 
 ## How Kaleb wants to work
 
@@ -114,6 +114,7 @@ Commit as "Claude" and end the message with the session attribution lines. To pu
   - 2024 Business: Jan 2 full minutes (unsigned DRAFT, approved Nov 12, 2024); Jan 22 to Jun 3 action minutes (Jan 22 and Apr 1 are scans, Apr 1 signed by Deputy Clerk Shelby Moss; the rest signed by Scott A. Borling); Jun 17 full minutes (CC-2024-24 and -25, signed DRAFT, approved Jul 15, 2024); Jul 1 full minutes (CC-2024-27, signed DRAFT, never approved); Jul 15 to Dec 2 action minutes (the Sep ones published 2024-12-16); Dec 16 full minutes (CC-2024-50, approved Mar 3, 2025).
   - 2024 Committee of the Whole: Jan 2 full minutes (unsigned DRAFT, approved Nov 12, 2024) and Aug 12 (DRAFT); no other 2024 CoW has minutes, and each is a confirmed "Minutes not posted or approved" row. The Feb 17, 2024 retreat has full DRAFT minutes (CC-2024-07), never approved.
   - 2025: the Jan 6, 2025 minutes are the only final (non-DRAFT) copies in early 2025; mid-2025 minutes are almost all posted only as DRAFTs even though approved.
+- 2023 minutes (checked Dec 5, 2026): full minutes with a text layer, numbered on through the year (Dec 18 Business is pages 287-296), with document numbers CC-2023-NN and item numbers 2023-NN-NN. The December 2023 sets are stamped DRAFT only in the page images (light gray), unsigned, published 2024-09-27 to 2024-10-04, approved Nov 12, 2024 (G21). The 2024-11-12 packet text files of those minutes are in the archive (2024-11-12-business/packet/G21-*), so the word comparison needs no download. The July to October 2023 minutes were approved Nov 20, 2023 (Oath of Office meeting, 2023-43-01, voice vote).
 - Minutes with first names only ("Angela", "Tina", "Jesse", "Ian"): keep them as the minutes give them; note what the captions say, marked not confirmed.
 
 ## Videos and transcripts
@@ -144,6 +145,7 @@ Commit as "Claude" and end the message with the session attribution lines. To pu
 - Committee of the Whole packets sometimes include the slides; only log "Not posted" when the slides are really missing.
 - Helpers: `tools/sheet.py` and `tools/thumbs.py` make contact sheets of page images to look at many pages at once.
 - Scanned pages (Kaleb's rule, Nov 30, 2026: read every scanned text page against its image): the software often drops list numbers and letters ("1." becomes "." or "1,"), misreads names, and can silently fix a typo that is in the original. Read each scanned page against its image, put back what was lost, keep the original's own typos, and start the page note with "[scanned page, text read by software, then checked against the page image on DATE ...]". A meeting is not done while any packet page still says "may contain small errors".
+- Scans that come with their own text layer (Dec 5, 2026, Dec 18, 2023 G16 utility letters): split_packet.py keeps that text and does not mark the page scanned, but it can be full of misreadings and miss handwriting. Find them with `pdfimages -list PDF | awk 'NR>2 && $4>=1000 && $5>=1000 {print $1}' | sort -nu` (pages holding a large image) and read each against its image like any scanned page.
 - Copying checked text to a repeated page: only when both the page images and the original software text match (word diff of the text at an earlier commit). A low-resolution image check alone missed a changed dollar amount and contract number (Sep 8, 2026 H3 and H4 Exhibit 1).
 
 ## Public comment, names and residency
@@ -208,7 +210,7 @@ Things to look for:
 
 ## File rules
 
-- CSV files use Windows line endings (CRLF), except `meeting-list.csv` (LF). The tools already write them that way.
+- CSV files use Windows line endings (CRLF), except `meeting-list.csv`, `civicclerk-files.csv`, `columns.csv`, `topics.csv` and `rosters/kalamazoo-city-commission.csv` (LF; checked Dec 5, 2026). Write each file back with the ending it already has. The tools already write them that way.
 - No em dashes anywhere. No he or she in notes. check_site.py checks both.
 - Fixed word lists (sections, outcome types, placeholders, residency, audit categories, minutes status) are in `tools/vocab.py`.
 - `tools/build_tables.py` joins every meeting's tables into `combined/YEAR/TABLE.csv` (committed since Nov 30, 2026, Kaleb's OK, so an AI can search the archive without opening every folder). Split by year, and into parts when a file would be over about 450 KB, so GitHub shows it as a table and AI tools read it whole (Kaleb, Nov 30, 2026). Rebuild it before every commit; check_site.py reports it when it is out of date.
@@ -229,7 +231,7 @@ Things to look for:
 - The scanned pages of the 2025-10-30, 2025-11-17 (both) and 2026-03-16 Business packets were rechecked against the page images on Nov 30, 2026 (Kaleb asked). The same check found lost list numbers, misread names ("Schiack" for Schlack) and silently corrected typos, so scanned pages are worth reading against the image, not only skimming. The Dec 1, 2025 packet (H2, pages 151-162) repeats the Nov 17 G8 purchase agreement; its scanned pages have not been rechecked.
 - January to August 2026 were audited on Nov 28, 2026; each new meeting is audited as it is processed.
 - Commissioner comments were backfilled for every meeting (Kaleb asked, Nov 30, 2026), except Feb 19, 2024 Business (no captions, action minutes). Rows with names taken from captions or not confirmed say so in the note.
-- Jan 2, 2024 H1 (§2-237 pension ordinance): the minutes say "first reading", but on video it was adopted (Kaleb confirmed on Nov 30, 2026). When December 2023 is processed, check whether the first reading was then; if so, update the Jan 2 H1 row (info.txt, agenda-items.csv, audit.csv) to say the minutes are wrong, not out of date. Kaleb wants it flagged as possible until then.
+- Jan 2, 2024 H1 (§2-237 pension ordinance): settled Dec 5, 2026. The first reading was on December 18, 2023 (H1, 2023-49-24), so the January 2, 2024 minutes ("first reading") are wrong; the audit row is now a confirmed "Minutes mistake". The outcome column still follows the minutes' wording (judgment call, as on Sep 16, 2024 H2).
 
 ## Next step (updated Dec 1, 2026)
 
@@ -242,7 +244,7 @@ Things to look for:
   3. Other municipalities (Kalamazoo County, Portage, Oshtemo and so on).
   Backlog (Kaleb, Dec 1, 2026: hold off for now): read the remaining scanned packet pages against their images in meetings before September 2026 (counted Nov 30, 2026: about 965 pages in 23 meetings from 2024, 679 in 27 from 2025, 562 in 17 from January to August 2026; find them by "may contain small errors").
   Backlog (Kaleb, Dec 1, 2026): add "Who made it" and "Who approved it" to the older issue notes in audit.csv (about 430 rows written before Dec 1, 2026), and to the matching info.txt and agenda-items.csv notes. Only Sep 8, 2026 G10 has it so far.
-  4. The older City Commission backlog toward January 2020, in between the other work: October to December 2023 first, in `kalamazoo-city/city-commission/2023/` (new year folder; check that build_checklist.py, build_tables.py and check_site.py pick it up). CivicClerk has the Dec 4, 11 (budget work session) and 18, 2023 meetings; their minutes were approved Nov 12, 2024 (G21; compare with the posted copies word by word).
+  4. The older City Commission backlog toward January 2020, in between the other work. Kaleb (Dec 5, 2026): July 1 to December 31, 2023, working backward from December, one commit per date, one check-in at the end. Inventory (checked Dec 5, 2026, CivicClerk API with a date filter through WebFetch): 22 meetings on 12 dates (Jul 5 Business only; Jul 17, Aug 7, Aug 21, Sep 5, Sep 18, Oct 2, Oct 16, Dec 4 and Dec 18 CoW and Business; Nov 20 Oath of Office and Business; Dec 11 budget work session; no meeting on Nov 6). All 22 are in meeting-list.csv, their PDFs were fetched to raw-inputs, and all 22 transcripts were pasted to raw-inputs on Dec 5, 2026 (all videos on the city channel, all with captions; the Dec 4 Business video is titled "December 5, 2023"). Done: Dec 18 (both) and Dec 11. Earlier note: in `kalamazoo-city/city-commission/2023/` (new year folder; check that build_checklist.py, build_tables.py and check_site.py pick it up). CivicClerk has the Dec 4, 11 (budget work session) and 18, 2023 meetings; their minutes were approved Nov 12, 2024 (G21; compare with the posted copies word by word).
 
 ## Plan for the research site (brainstorm, Nov 28, 2026; nothing built yet)
 - Order: collect the data first, design the site later. Scope order: City Commission back to 2020, then other governments, then city boards like the Planning Commission.
