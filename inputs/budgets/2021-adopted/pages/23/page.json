@@ -1,0 +1,734 @@
+{
+ "n": 23,
+ "page_id": "cBxan_8Yn",
+ "title": "15.06 -  Information Technology",
+ "url": "https://stories.opengov.com/kalamazoocity/published/cBxan_8Yn",
+ "toc_section_guess": "15.06 -  Information Technology",
+ "images": [],
+ "embeds": [
+  {
+   "k": 1,
+   "src": "https://kalamazoocity.opengov.com/transparency#/49623/accountType=expenses&embed=table&breakdown=types&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=desc&proration=true&saved_view=181764&selection=D72E88A39EC46BE0EEF2D35A8954A75D&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2021&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "table",
+   "title": "Kalamazoo / FY21 Proposed Budget - FOR BUDGET BOOK",
+   "as_shown": {
+    "cols": [
+     "Expand All",
+     "2019 Actual",
+     "2020 Adopted Budget",
+     "2020 Amended Budget",
+     "2021 Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Operating",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "$ 1,166,830",
+       "$ 2,236,702",
+       "$ 2,313,302",
+       "$ 2,519,088"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Personnel",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "1,303,023",
+       "1,456,796",
+       "1,485,006",
+       "1,464,701"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Capital",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "251,479",
+       "218,000",
+       "556,020",
+       "100,000"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 2,721,332",
+       "$ 3,911,498",
+       "$ 4,354,328",
+       "$ 4,083,789"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nExpenses\nGeneral\nInformation Technology\nData\nExpand All\t2019 Actual\t2020 Adopted Budget\t2020 Amended Budget\t2021 Budget\nOperating\t$ 1,166,830\t$ 2,236,702\t$ 2,313,302\t$ 2,519,088\nPersonnel\t1,303,023\t1,456,796\t1,485,006\t1,464,701\nCapital\t251,479\t218,000\t556,020\t100,000\nTotal\t$ 2,721,332\t$ 3,911,498\t$ 4,354,328\t$ 4,083,789\n2021\nBudget"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2019 Actual",
+     "2020 Adopted Budget",
+     "2020 Amended Budget",
+     "2021 Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Operating",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 1,166,830",
+       "$ 2,236,702",
+       "$ 2,313,302",
+       "$ 2,519,088"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Services",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,125,513",
+       "2,177,686",
+       "2,254,286",
+       "2,460,788"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Software",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "877,371",
+       "1,650,996",
+       "1,713,596",
+       "1,997,368"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Utilities & Services",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "91,291",
+       "302,332",
+       "302,332",
+       "244,532"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Outside Contractual Services",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "119,916",
+       "181,588",
+       "181,588",
+       "119,288"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Travel & Professional Development",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "34,628",
+       "38,670",
+       "38,670",
+       "42,850"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Interest & Rents",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "2,042",
+       "2,500",
+       "16,500",
+       "54,500"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Memberships And Dues",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "264",
+       "1,600",
+       "1,600",
+       "2,250"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Supplies",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "26,401",
+       "44,100",
+       "44,100",
+       "44,100"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Operating Supplies",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "24,917",
+       "42,000",
+       "42,000",
+       "42,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Office Supplies",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1,484",
+       "2,100",
+       "2,100",
+       "2,100"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Internal Services and Fees",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "14,916",
+       "14,916",
+       "14,916",
+       "14,200"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Personnel",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,303,023",
+       "1,456,796",
+       "1,485,006",
+       "1,464,701"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Salaries/Wages",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "969,398",
+       "1,097,541",
+       "1,125,751",
+       "1,109,876"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Base Pay",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "965,247",
+       "1,092,981",
+       "1,121,191",
+       "1,105,316"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Premium Pay",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "2,610",
+       "3,000",
+       "3,000",
+       "3,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Bonus Pay",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1,530",
+       "1,560",
+       "1,560",
+       "1,560"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Overtime",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "11",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Fringe Benefits",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "328,225",
+       "359,255",
+       "359,255",
+       "354,825"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Health Care",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "176,458",
+       "187,305",
+       "187,305",
+       "181,680"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Employer Social Security",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "72,171",
+       "83,718",
+       "83,718",
+       "84,268"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Defined Retiree Health Contribution",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "21,691",
+       "26,000",
+       "26,000",
+       "26,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Fringe Benefits",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "17,166",
+       "22,438",
+       "22,438",
+       "22,659"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Deferred Compensation",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "14,540",
+       "16,418",
+       "16,418",
+       "16,580"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Dental Insurance",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "15,804",
+       "13,395",
+       "13,395",
+       "13,395"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Workers' Compensation",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "7,643",
+       "6,786",
+       "6,786",
+       "6,853"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Group Life Insurance",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "2,752",
+       "3,195",
+       "3,195",
+       "3,390"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Allowances",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "5,400",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Capital",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "251,479",
+       "218,000",
+       "556,020",
+       "100,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Capital",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "251,479",
+       "218,000",
+       "556,020",
+       "100,000"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 2,721,332",
+       "$ 3,911,498",
+       "$ 4,354,328",
+       "$ 4,083,789"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nExpenses\nGeneral\nInformation Technology\nData\nCollapse All\t2019 Actual\t2020 Adopted Budget\t2020 Amended Budget\t2021 Budget\nOperating\t$ 1,166,830\t$ 2,236,702\t$ 2,313,302\t$ 2,519,088\nServices\t1,125,513\t2,177,686\t2,254,286\t2,460,788\n\nSoftware\n\t877,371\t1,650,996\t1,713,596\t1,997,368\n\nUtilities & Services\n\t91,291\t302,332\t302,332\t244,532\n\nOutside Contractual Services\n\t119,916\t181,588\t181,588\t119,288\n\nTravel & Professional Development\n\t34,628\t38,670\t38,670\t42,850\n\nInterest & Rents\n\t2,042\t2,500\t16,500\t54,500\n\nMemberships And Dues\n\t264\t"
+   },
+   "clicks": 7,
+   "export_csv": "embed-01-export.csv"
+  },
+  {
+   "k": 2,
+   "src": "https://kalamazoocity.opengov.com/transparency#/49623/accountType=expenses&embed=table&breakdown=1d50a056-b432-42a4-8a9b-d29f0c3b49c9&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=desc&proration=true&saved_view=186544&selection=6D78C5F126BDE7D687B25201FF1219C6&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2021&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "table",
+   "title": "Kalamazoo / FY21 Proposed Budget - FOR BUDGET BOOK",
+   "as_shown": {
+    "cols": [
+     "Collapse All",
+     "2019 Actual",
+     "2020 Adopted Budget",
+     "2020 Amended Budget",
+     "2021 Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Governance",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 2,721,332",
+       "$ 3,911,498",
+       "$ 4,354,328",
+       "$ 4,083,789"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "General Government",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2,721,332",
+       "3,911,498",
+       "4,354,328",
+       "4,083,789"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Information Technology",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2,721,332",
+       "3,911,498",
+       "4,354,328",
+       "4,083,789"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Information Technology",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "2,721,332",
+       "3,911,498",
+       "4,354,328",
+       "2,614,318"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Network and Security",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "798,128"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Data Management",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "671,342"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 2,721,332",
+       "$ 3,911,498",
+       "$ 4,354,328",
+       "$ 4,083,789"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nPrograms\nGovernmental\nInformation Technology\nExpenses\nData\nCollapse All\t2019 Actual\t2020 Adopted Budget\t2020 Amended Budget\t2021 Budget\nGovernance\t$ 2,721,332\t$ 3,911,498\t$ 4,354,328\t$ 4,083,789\nGeneral Government\t2,721,332\t3,911,498\t4,354,328\t4,083,789\nInformation Technology\t2,721,332\t3,911,498\t4,354,328\t4,083,789\n\nInformation Technology\n\t2,721,332\t3,911,498\t4,354,328\t2,614,318\n\nNetwork and Security\n\t0\t0\t0\t798,128\n\nData Management\n\t0\t0\t0\t671,342\nTotal\t$ 2,721,332\t$ 3,911,498\t$ 4,354,328\t$ 4,083,789\n2021\nBudget"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2019 Actual",
+     "2020 Adopted Budget",
+     "2020 Amended Budget",
+     "2021 Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Governance",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 2,721,332",
+       "$ 3,911,498",
+       "$ 4,354,328",
+       "$ 4,083,789"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "General Government",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2,721,332",
+       "3,911,498",
+       "4,354,328",
+       "4,083,789"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Information Technology",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2,721,332",
+       "3,911,498",
+       "4,354,328",
+       "4,083,789"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Information Technology",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "2,721,332",
+       "3,911,498",
+       "4,354,328",
+       "2,614,318"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Network and Security",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "798,128"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Data Management",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "671,342"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 2,721,332",
+       "$ 3,911,498",
+       "$ 4,354,328",
+       "$ 4,083,789"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nPrograms\nGovernmental\nInformation Technology\nExpenses\nData\nCollapse All\t2019 Actual\t2020 Adopted Budget\t2020 Amended Budget\t2021 Budget\nGovernance\t$ 2,721,332\t$ 3,911,498\t$ 4,354,328\t$ 4,083,789\nGeneral Government\t2,721,332\t3,911,498\t4,354,328\t4,083,789\nInformation Technology\t2,721,332\t3,911,498\t4,354,328\t4,083,789\n\nInformation Technology\n\t2,721,332\t3,911,498\t4,354,328\t2,614,318\n\nNetwork and Security\n\t0\t0\t0\t798,128\n\nData Management\n\t0\t0\t0\t671,342\nTotal\t$ 2,721,332\t$ 3,911,498\t$ 4,354,328\t$ 4,083,789\n2021\nBudget"
+   },
+   "clicks": 0,
+   "export_csv": "embed-02-export.csv"
+  },
+  {
+   "k": 3,
+   "src": "https://kalamazoocity.opengov.com/transparency#/49906/accountType=fteCount&embed=table&breakdown=types&currentYearAmount=cumulative&currentYearPeriod=years&graph=pie&legendSort=coa&proration=true&saved_view=183109&selection=A595D266E5B1604B001D8584089DED55&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2021&selectedDataSetIndex=0&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "table",
+   "title": "Kalamazoo / FY 2020 - 2021 FTE Report",
+   "as_shown": {
+    "cols": [
+     "Expand All",
+     "2020 Allocated FTE",
+     "2021 Allocated FTE"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Full Time",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "15",
+       "15"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "15",
+       "15"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nFTE Count\nInformation Technology\nData\nExpand All\t2020 Allocated FTE\t2021 Allocated FTE\nFull Time\t15\t15\nTotal\t15\t15\n2021\nAllocated FTE"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2020 Allocated FTE",
+     "2021 Allocated FTE"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Full Time",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "15",
+       "15"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Information Technology",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "15",
+       "15"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "15",
+       "15"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nFTE Count\nInformation Technology\nData\nCollapse All\t2020 Allocated FTE\t2021 Allocated FTE\nFull Time\t15\t15\nInformation Technology\t15\t15\nTotal\t15\t15\n2021\nAllocated FTE"
+   },
+   "clicks": 1,
+   "export_csv": "embed-03-export.csv"
+  }
+ ]
+}

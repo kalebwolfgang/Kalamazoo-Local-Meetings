@@ -1,0 +1,1220 @@
+{
+ "n": 31,
+ "page_id": "D8m6Mvwr4",
+ "title": "15.12C - Public Services - Enterprise Fund",
+ "url": "https://stories.opengov.com/kalamazoocity/published/D8m6Mvwr4",
+ "toc_section_guess": "15.12C - Public Services - Enterprise Fund",
+ "images": [],
+ "embeds": [
+  {
+   "k": 1,
+   "src": "https://kalamazoocity.opengov.com/transparency#/49623/accountType=expenses&embed=table&breakdown=c709b322-0864-4fb1-af05-fa84849b4c30&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=desc&proration=true&saved_view=214570&selection=1DFFBF7C37440CC03C5017C03A65922D&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2021&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "table",
+   "title": "Kalamazoo / FY21 Proposed Budget - FOR BUDGET BOOK",
+   "as_shown": {
+    "cols": [
+     "",
+     "2019 Actual",
+     "2020 Adopted Budget",
+     "2020 Amended Budget",
+     "2021 Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Wastewater",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "$ 24,117,626",
+       "$ 27,510,149",
+       "$ 27,697,708",
+       "$ 28,714,347"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Water",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "18,438,604",
+       "21,872,168",
+       "21,729,136",
+       "23,655,826"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 42,556,230",
+       "$ 49,382,317",
+       "$ 49,426,845",
+       "$ 52,370,173"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nEnterprise\nDepartments \nPrograms \nExpenses\nData\n\t2019 Actual\t2020 Adopted Budget\t2020 Amended Budget\t2021 Budget\n\nWastewater\n\t$ 24,117,626\t$ 27,510,149\t$ 27,697,708\t$ 28,714,347\n\nWater\n\t18,438,604\t21,872,168\t21,729,136\t23,655,826\nTotal\t$ 42,556,230\t$ 49,382,317\t$ 49,426,845\t$ 52,370,173\n2021\nBudget"
+   },
+   "opened_all": {
+    "cols": [
+     "",
+     "2019 Actual",
+     "2020 Adopted Budget",
+     "2020 Amended Budget",
+     "2021 Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Wastewater",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "$ 24,117,626",
+       "$ 27,510,149",
+       "$ 27,697,708",
+       "$ 28,714,347"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Water",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "18,438,604",
+       "21,872,168",
+       "21,729,136",
+       "23,655,826"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 42,556,230",
+       "$ 49,382,317",
+       "$ 49,426,845",
+       "$ 52,370,173"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nEnterprise\nDepartments \nPrograms \nExpenses\nData\n\t2019 Actual\t2020 Adopted Budget\t2020 Amended Budget\t2021 Budget\n\nWastewater\n\t$ 24,117,626\t$ 27,510,149\t$ 27,697,708\t$ 28,714,347\n\nWater\n\t18,438,604\t21,872,168\t21,729,136\t23,655,826\nTotal\t$ 42,556,230\t$ 49,382,317\t$ 49,426,845\t$ 52,370,173\n2021\nBudget"
+   },
+   "clicks": 0,
+   "export_csv": "embed-01-export.csv"
+  },
+  {
+   "k": 2,
+   "src": "https://kalamazoocity.opengov.com/transparency#/49623/accountType=expenses&embed=graph&breakdown=a3904dc3-cb74-40d3-bb30-3df36caf3c95&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=desc&proration=true&saved_view=214577&selection=1EDEE38D88181EA1BC20B0E39280D664&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2021&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "graph",
+   "title": "Kalamazoo / FY21 Proposed Budget - FOR BUDGET BOOK",
+   "as_shown": {
+    "cols": [
+     "",
+     "2019 Actual",
+     "2020 Adopted Budget",
+     "2020 Amended Budget",
+     "2021 Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Wastewater Treatment",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "$ 9,720,124",
+       "$ 10,377,939",
+       "$ 11,479,318",
+       "$ 11,780,774"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Wastewater Administration",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "6,656,747",
+       "7,864,519",
+       "7,938,294",
+       "7,994,215"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Wastewater Plant Maintenance",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "2,157,805",
+       "2,890,037",
+       "2,594,000",
+       "2,727,469"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Wastewater Collections",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "2,412,697",
+       "2,375,313",
+       "2,434,555",
+       "2,225,043"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Wastewater Environmental Services",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1,131,687",
+       "1,318,473",
+       "1,318,473",
+       "1,249,521"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Wastewater Process Controls",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1,070,173",
+       "1,243,515",
+       "1,242,714",
+       "1,151,316"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "City Fleet",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "927,142",
+       "1,366,100",
+       "616,100",
+       "1,542,700"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Wastewater Stores Operations",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "41,251",
+       "74,254",
+       "74,254",
+       "43,309"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 24,117,626",
+       "$ 27,510,149",
+       "$ 27,697,708",
+       "$ 28,714,347"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nPublic Services\nWastewater\nPrograms \nExpenses\nData\n\t2019 Actual\t2020 Adopted Budget\t2020 Amended Budget\t2021 Budget\n\nWastewater Treatment\n\t$ 9,720,124\t$ 10,377,939\t$ 11,479,318\t$ 11,780,774\n\nWastewater Administration\n\t6,656,747\t7,864,519\t7,938,294\t7,994,215\n\nWastewater Plant Maintenance\n\t2,157,805\t2,890,037\t2,594,000\t2,727,469\n\nWastewater Collections\n\t2,412,697\t2,375,313\t2,434,555\t2,225,043\n\nWastewater Environmental Services\n\t1,131,687\t1,318,473\t1,318,473\t1,249,521\n\nWastewater Process Controls\n\t1,070,173\t1,243,515\t1,242,714\t1"
+   },
+   "opened_all": {
+    "cols": [
+     "",
+     "2019 Actual",
+     "2020 Adopted Budget",
+     "2020 Amended Budget",
+     "2021 Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Wastewater Treatment",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "$ 9,720,124",
+       "$ 10,377,939",
+       "$ 11,479,318",
+       "$ 11,780,774"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Wastewater Administration",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "6,656,747",
+       "7,864,519",
+       "7,938,294",
+       "7,994,215"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Wastewater Plant Maintenance",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "2,157,805",
+       "2,890,037",
+       "2,594,000",
+       "2,727,469"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Wastewater Collections",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "2,412,697",
+       "2,375,313",
+       "2,434,555",
+       "2,225,043"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Wastewater Environmental Services",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1,131,687",
+       "1,318,473",
+       "1,318,473",
+       "1,249,521"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Wastewater Process Controls",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1,070,173",
+       "1,243,515",
+       "1,242,714",
+       "1,151,316"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "City Fleet",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "927,142",
+       "1,366,100",
+       "616,100",
+       "1,542,700"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Wastewater Stores Operations",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "41,251",
+       "74,254",
+       "74,254",
+       "43,309"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 24,117,626",
+       "$ 27,510,149",
+       "$ 27,697,708",
+       "$ 28,714,347"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nPublic Services\nWastewater\nPrograms \nExpenses\nData\n\t2019 Actual\t2020 Adopted Budget\t2020 Amended Budget\t2021 Budget\n\nWastewater Treatment\n\t$ 9,720,124\t$ 10,377,939\t$ 11,479,318\t$ 11,780,774\n\nWastewater Administration\n\t6,656,747\t7,864,519\t7,938,294\t7,994,215\n\nWastewater Plant Maintenance\n\t2,157,805\t2,890,037\t2,594,000\t2,727,469\n\nWastewater Collections\n\t2,412,697\t2,375,313\t2,434,555\t2,225,043\n\nWastewater Environmental Services\n\t1,131,687\t1,318,473\t1,318,473\t1,249,521\n\nWastewater Process Controls\n\t1,070,173\t1,243,515\t1,242,714\t1"
+   },
+   "clicks": 0,
+   "export_csv": "embed-02-export.csv"
+  },
+  {
+   "k": 3,
+   "src": "https://kalamazoocity.opengov.com/transparency#/49623/accountType=expenses&embed=table&breakdown=a3904dc3-cb74-40d3-bb30-3df36caf3c95&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=desc&proration=true&saved_view=214577&selection=1EDEE38D88181EA1BC20B0E39280D664&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2021&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "table",
+   "title": "Kalamazoo / FY21 Proposed Budget - FOR BUDGET BOOK",
+   "as_shown": {
+    "cols": [
+     "",
+     "2019 Actual",
+     "2020 Adopted Budget",
+     "2020 Amended Budget",
+     "2021 Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Wastewater Treatment",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "$ 9,720,124",
+       "$ 10,377,939",
+       "$ 11,479,318",
+       "$ 11,780,774"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Wastewater Administration",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "6,656,747",
+       "7,864,519",
+       "7,938,294",
+       "7,994,215"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Wastewater Plant Maintenance",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "2,157,805",
+       "2,890,037",
+       "2,594,000",
+       "2,727,469"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Wastewater Collections",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "2,412,697",
+       "2,375,313",
+       "2,434,555",
+       "2,225,043"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Wastewater Environmental Services",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1,131,687",
+       "1,318,473",
+       "1,318,473",
+       "1,249,521"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Wastewater Process Controls",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1,070,173",
+       "1,243,515",
+       "1,242,714",
+       "1,151,316"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "City Fleet",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "927,142",
+       "1,366,100",
+       "616,100",
+       "1,542,700"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Wastewater Stores Operations",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "41,251",
+       "74,254",
+       "74,254",
+       "43,309"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 24,117,626",
+       "$ 27,510,149",
+       "$ 27,697,708",
+       "$ 28,714,347"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nPublic Services\nWastewater\nPrograms \nExpenses\nData\n\t2019 Actual\t2020 Adopted Budget\t2020 Amended Budget\t2021 Budget\n\nWastewater Treatment\n\t$ 9,720,124\t$ 10,377,939\t$ 11,479,318\t$ 11,780,774\n\nWastewater Administration\n\t6,656,747\t7,864,519\t7,938,294\t7,994,215\n\nWastewater Plant Maintenance\n\t2,157,805\t2,890,037\t2,594,000\t2,727,469\n\nWastewater Collections\n\t2,412,697\t2,375,313\t2,434,555\t2,225,043\n\nWastewater Environmental Services\n\t1,131,687\t1,318,473\t1,318,473\t1,249,521\n\nWastewater Process Controls\n\t1,070,173\t1,243,515\t1,242,714\t1"
+   },
+   "opened_all": {
+    "cols": [
+     "",
+     "2019 Actual",
+     "2020 Adopted Budget",
+     "2020 Amended Budget",
+     "2021 Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Wastewater Treatment",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "$ 9,720,124",
+       "$ 10,377,939",
+       "$ 11,479,318",
+       "$ 11,780,774"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Wastewater Administration",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "6,656,747",
+       "7,864,519",
+       "7,938,294",
+       "7,994,215"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Wastewater Plant Maintenance",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "2,157,805",
+       "2,890,037",
+       "2,594,000",
+       "2,727,469"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Wastewater Collections",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "2,412,697",
+       "2,375,313",
+       "2,434,555",
+       "2,225,043"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Wastewater Environmental Services",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1,131,687",
+       "1,318,473",
+       "1,318,473",
+       "1,249,521"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Wastewater Process Controls",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1,070,173",
+       "1,243,515",
+       "1,242,714",
+       "1,151,316"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "City Fleet",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "927,142",
+       "1,366,100",
+       "616,100",
+       "1,542,700"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Wastewater Stores Operations",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "41,251",
+       "74,254",
+       "74,254",
+       "43,309"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 24,117,626",
+       "$ 27,510,149",
+       "$ 27,697,708",
+       "$ 28,714,347"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nPublic Services\nWastewater\nPrograms \nExpenses\nData\n\t2019 Actual\t2020 Adopted Budget\t2020 Amended Budget\t2021 Budget\n\nWastewater Treatment\n\t$ 9,720,124\t$ 10,377,939\t$ 11,479,318\t$ 11,780,774\n\nWastewater Administration\n\t6,656,747\t7,864,519\t7,938,294\t7,994,215\n\nWastewater Plant Maintenance\n\t2,157,805\t2,890,037\t2,594,000\t2,727,469\n\nWastewater Collections\n\t2,412,697\t2,375,313\t2,434,555\t2,225,043\n\nWastewater Environmental Services\n\t1,131,687\t1,318,473\t1,318,473\t1,249,521\n\nWastewater Process Controls\n\t1,070,173\t1,243,515\t1,242,714\t1"
+   },
+   "clicks": 0,
+   "export_csv": "embed-03-export.csv"
+  },
+  {
+   "k": 4,
+   "src": "https://kalamazoocity.opengov.com/transparency#/49906/accountType=fteCount&embed=table&breakdown=types&currentYearAmount=cumulative&currentYearPeriod=years&graph=pie&legendSort=coa&proration=true&saved_view=184835&selection=B61E884B53E857739589CA4B68F36024&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2021&selectedDataSetIndex=1&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "table",
+   "title": "Kalamazoo / FY 2020 - 2021 FTE Report",
+   "as_shown": {
+    "cols": [
+     "Expand All",
+     "2020 Allocated FTE",
+     "2021 Allocated FTE"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Full Time",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "85.900",
+       "84.850"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "85.900",
+       "84.850"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nFTE Count\nWastewater\nData\nExpand All\t2020 Allocated FTE\t2021 Allocated FTE\nFull Time\t85.900\t84.850\nTotal\t85.900\t84.850\n2021\nAllocated FTE"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2020 Allocated FTE",
+     "2021 Allocated FTE"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Full Time",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "85.900",
+       "84.850"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Public Services",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "85.900",
+       "84.850"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "85.900",
+       "84.850"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nFTE Count\nWastewater\nData\nCollapse All\t2020 Allocated FTE\t2021 Allocated FTE\nFull Time\t85.900\t84.850\nPublic Services\t85.900\t84.850\nTotal\t85.900\t84.850\n2021\nAllocated FTE"
+   },
+   "clicks": 1,
+   "export_csv": "embed-04-export.csv"
+  },
+  {
+   "k": 5,
+   "src": "https://kalamazoocity.opengov.com/transparency#/49623/accountType=expenses&embed=graph&breakdown=a3904dc3-cb74-40d3-bb30-3df36caf3c95&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=desc&proration=true&saved_view=214574&selection=E740393E66B9097058E2FB1A27CF411D&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2021&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "graph",
+   "title": "Kalamazoo / FY21 Proposed Budget - FOR BUDGET BOOK",
+   "as_shown": {
+    "cols": [
+     "",
+     "2019 Actual",
+     "2020 Adopted Budget",
+     "2020 Amended Budget",
+     "2021 Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Water Administration",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "$ 7,348,324",
+       "$ 9,082,887",
+       "$ 9,123,482",
+       "$ 10,000,423"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Water Pumping/Supply",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "4,616,851",
+       "5,430,968",
+       "5,540,968",
+       "6,598,605"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Water Distribution",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "4,641,326",
+       "4,520,065",
+       "4,226,439",
+       "4,883,486"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "City Fleet",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1,131,066",
+       "2,178,600",
+       "2,178,600",
+       "1,544,000"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Water Building Services",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "525,899",
+       "551,267",
+       "551,267",
+       "520,723"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Water Stores",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "102,326",
+       "108,381",
+       "108,381",
+       "108,588"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Water Accounting",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "72,812",
+       "0",
+       "0",
+       "0"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 18,438,604",
+       "$ 21,872,168",
+       "$ 21,729,136",
+       "$ 23,655,826"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nPublic Services\nWater\nPrograms \nExpenses\nData\n\t2019 Actual\t2020 Adopted Budget\t2020 Amended Budget\t2021 Budget\n\nWater Administration\n\t$ 7,348,324\t$ 9,082,887\t$ 9,123,482\t$ 10,000,423\n\nWater Pumping/Supply\n\t4,616,851\t5,430,968\t5,540,968\t6,598,605\n\nWater Distribution\n\t4,641,326\t4,520,065\t4,226,439\t4,883,486\n\nCity Fleet\n\t1,131,066\t2,178,600\t2,178,600\t1,544,000\n\nWater Building Services\n\t525,899\t551,267\t551,267\t520,723\n\nWater Stores\n\t102,326\t108,381\t108,381\t108,588\n\nWater Accounting\n\t72,812\t0\t0\t0\nTotal\t$ 18,438,604\t$ 21,872,168\t$ "
+   },
+   "opened_all": {
+    "cols": [
+     "",
+     "2019 Actual",
+     "2020 Adopted Budget",
+     "2020 Amended Budget",
+     "2021 Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Water Administration",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "$ 7,348,324",
+       "$ 9,082,887",
+       "$ 9,123,482",
+       "$ 10,000,423"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Water Pumping/Supply",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "4,616,851",
+       "5,430,968",
+       "5,540,968",
+       "6,598,605"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Water Distribution",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "4,641,326",
+       "4,520,065",
+       "4,226,439",
+       "4,883,486"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "City Fleet",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1,131,066",
+       "2,178,600",
+       "2,178,600",
+       "1,544,000"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Water Building Services",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "525,899",
+       "551,267",
+       "551,267",
+       "520,723"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Water Stores",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "102,326",
+       "108,381",
+       "108,381",
+       "108,588"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Water Accounting",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "72,812",
+       "0",
+       "0",
+       "0"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 18,438,604",
+       "$ 21,872,168",
+       "$ 21,729,136",
+       "$ 23,655,826"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nPublic Services\nWater\nPrograms \nExpenses\nData\n\t2019 Actual\t2020 Adopted Budget\t2020 Amended Budget\t2021 Budget\n\nWater Administration\n\t$ 7,348,324\t$ 9,082,887\t$ 9,123,482\t$ 10,000,423\n\nWater Pumping/Supply\n\t4,616,851\t5,430,968\t5,540,968\t6,598,605\n\nWater Distribution\n\t4,641,326\t4,520,065\t4,226,439\t4,883,486\n\nCity Fleet\n\t1,131,066\t2,178,600\t2,178,600\t1,544,000\n\nWater Building Services\n\t525,899\t551,267\t551,267\t520,723\n\nWater Stores\n\t102,326\t108,381\t108,381\t108,588\n\nWater Accounting\n\t72,812\t0\t0\t0\nTotal\t$ 18,438,604\t$ 21,872,168\t$ "
+   },
+   "clicks": 0,
+   "export_csv": "embed-05-export.csv"
+  },
+  {
+   "k": 6,
+   "src": "https://kalamazoocity.opengov.com/transparency#/49623/accountType=expenses&embed=table&breakdown=a3904dc3-cb74-40d3-bb30-3df36caf3c95&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=desc&proration=true&saved_view=214574&selection=E740393E66B9097058E2FB1A27CF411D&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2021&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "table",
+   "title": "Kalamazoo / FY21 Proposed Budget - FOR BUDGET BOOK",
+   "as_shown": {
+    "cols": [
+     "",
+     "2019 Actual",
+     "2020 Adopted Budget",
+     "2020 Amended Budget",
+     "2021 Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Water Administration",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "$ 7,348,324",
+       "$ 9,082,887",
+       "$ 9,123,482",
+       "$ 10,000,423"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Water Pumping/Supply",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "4,616,851",
+       "5,430,968",
+       "5,540,968",
+       "6,598,605"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Water Distribution",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "4,641,326",
+       "4,520,065",
+       "4,226,439",
+       "4,883,486"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "City Fleet",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1,131,066",
+       "2,178,600",
+       "2,178,600",
+       "1,544,000"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Water Building Services",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "525,899",
+       "551,267",
+       "551,267",
+       "520,723"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Water Stores",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "102,326",
+       "108,381",
+       "108,381",
+       "108,588"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Water Accounting",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "72,812",
+       "0",
+       "0",
+       "0"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 18,438,604",
+       "$ 21,872,168",
+       "$ 21,729,136",
+       "$ 23,655,826"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nPublic Services\nWater\nPrograms \nExpenses\nData\n\t2019 Actual\t2020 Adopted Budget\t2020 Amended Budget\t2021 Budget\n\nWater Administration\n\t$ 7,348,324\t$ 9,082,887\t$ 9,123,482\t$ 10,000,423\n\nWater Pumping/Supply\n\t4,616,851\t5,430,968\t5,540,968\t6,598,605\n\nWater Distribution\n\t4,641,326\t4,520,065\t4,226,439\t4,883,486\n\nCity Fleet\n\t1,131,066\t2,178,600\t2,178,600\t1,544,000\n\nWater Building Services\n\t525,899\t551,267\t551,267\t520,723\n\nWater Stores\n\t102,326\t108,381\t108,381\t108,588\n\nWater Accounting\n\t72,812\t0\t0\t0\nTotal\t$ 18,438,604\t$ 21,872,168\t$ "
+   },
+   "opened_all": {
+    "cols": [
+     "",
+     "2019 Actual",
+     "2020 Adopted Budget",
+     "2020 Amended Budget",
+     "2021 Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Water Administration",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "$ 7,348,324",
+       "$ 9,082,887",
+       "$ 9,123,482",
+       "$ 10,000,423"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Water Pumping/Supply",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "4,616,851",
+       "5,430,968",
+       "5,540,968",
+       "6,598,605"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Water Distribution",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "4,641,326",
+       "4,520,065",
+       "4,226,439",
+       "4,883,486"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "City Fleet",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1,131,066",
+       "2,178,600",
+       "2,178,600",
+       "1,544,000"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Water Building Services",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "525,899",
+       "551,267",
+       "551,267",
+       "520,723"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Water Stores",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "102,326",
+       "108,381",
+       "108,381",
+       "108,588"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Water Accounting",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "72,812",
+       "0",
+       "0",
+       "0"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 18,438,604",
+       "$ 21,872,168",
+       "$ 21,729,136",
+       "$ 23,655,826"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nPublic Services\nWater\nPrograms \nExpenses\nData\n\t2019 Actual\t2020 Adopted Budget\t2020 Amended Budget\t2021 Budget\n\nWater Administration\n\t$ 7,348,324\t$ 9,082,887\t$ 9,123,482\t$ 10,000,423\n\nWater Pumping/Supply\n\t4,616,851\t5,430,968\t5,540,968\t6,598,605\n\nWater Distribution\n\t4,641,326\t4,520,065\t4,226,439\t4,883,486\n\nCity Fleet\n\t1,131,066\t2,178,600\t2,178,600\t1,544,000\n\nWater Building Services\n\t525,899\t551,267\t551,267\t520,723\n\nWater Stores\n\t102,326\t108,381\t108,381\t108,588\n\nWater Accounting\n\t72,812\t0\t0\t0\nTotal\t$ 18,438,604\t$ 21,872,168\t$ "
+   },
+   "clicks": 0,
+   "export_csv": "embed-06-export.csv"
+  },
+  {
+   "k": 7,
+   "src": "https://kalamazoocity.opengov.com/transparency#/49906/accountType=fteCount&embed=table&breakdown=types&currentYearAmount=cumulative&currentYearPeriod=years&graph=pie&legendSort=coa&proration=true&saved_view=184836&selection=FBBAAB387DD80574F01EA92B6AEF0C65&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2021&selectedDataSetIndex=1&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "table",
+   "title": "Kalamazoo / FY 2020 - 2021 FTE Report",
+   "as_shown": {
+    "cols": [
+     "Expand All",
+     "2020 Allocated FTE",
+     "2021 Allocated FTE"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Full Time",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "73.900",
+       "73.300"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "73.900",
+       "73.300"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nFTE Count\nWater\nData\nExpand All\t2020 Allocated FTE\t2021 Allocated FTE\nFull Time\t73.900\t73.300\nTotal\t73.900\t73.300\n2021\nAllocated FTE"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2020 Allocated FTE",
+     "2021 Allocated FTE"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Full Time",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "73.900",
+       "73.300"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Public Safety",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Public Safety Administration",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Public Services",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "72.900",
+       "72.300"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "73.900",
+       "73.300"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nFTE Count\nWater\nData\nCollapse All\t2020 Allocated FTE\t2021 Allocated FTE\nFull Time\t73.900\t73.300\nPublic Safety\t1\t1\nPublic Safety Administration\t1\t1\nPublic Services\t72.900\t72.300\nTotal\t73.900\t73.300\n2021\nAllocated FTE"
+   },
+   "clicks": 2,
+   "export_csv": "embed-07-export.csv"
+  }
+ ]
+}
