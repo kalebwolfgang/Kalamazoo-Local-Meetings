@@ -1,0 +1,56 @@
+order,section_group,title,file,pdf_pages,printed_pages,pictures_and_charts
+01,Front matter,Cover,pages/01-cover.md,1,,1
+02,Front matter,City elected officials and administration,pages/02-city-elected-officials-and-administration.md,2,,1
+03,Front matter,City organizational chart,pages/03-city-organizational-chart.md,3,,1
+04,Front matter,Table of contents,pages/04-table-of-contents.md,4-5,,0
+05,City Manager's transmittal,City Manager's transmittal,pages/05-city-managers-transmittal.md,6-20,6-20,7
+06,City Manager's transmittal,Budget policies,pages/06-budget-policies.md,21-32,21-32,0
+07,City Manager's transmittal,Budget calendar,pages/07-budget-calendar.md,33-34,33-34,1
+08,Budget summary,Community profile (with the Priority Based Budgeting result maps),pages/08-community-profile.md,35-56,35-56,21
+09,Budget summary,"Summary of expenditures, all funds",pages/09-summary-of-expenditures-all-funds.md,57,57,0
+10,Budget summary,"Summary of revenues and expenditures by category, all funds",pages/10-revenues-and-expenditures-by-category.md,58-59,58-59,0
+11,Budget summary,Projected fund balance,pages/11-projected-fund-balance.md,60-62,60-62,0
+12,Budget summary,Position comparison,pages/12-position-comparison.md,63-72,63-72,0
+13,Budget summary,Budget overview,pages/13-budget-overview.md,73-80,73-80,11
+14,Budget summary,Taxable values and levy projections,pages/14-taxable-values-and-levy-projections.md,81,81,0
+15,Budget summary,Debt statements (debt service schedule),pages/15-debt-statements.md,82,82,0
+16,Budget summary,General Fund five year budget projections,pages/16-general-fund-five-year-plan.md,83,83,0
+17,Budget summary,Capital Improvement Fund five year budget projections,pages/17-capital-improvement-fund-five-year-plan.md,84,84,0
+18,Budget summary,Major Streets Fund five year budget projections,pages/18-major-streets-five-year-plan.md,85,85,0
+19,Budget summary,Local Streets Fund five year budget projections,pages/19-local-streets-five-year-plan.md,86,86,0
+20,Budget by fund,General Fund,pages/20-general-fund.md,87-92,87-92,0
+21,Budget by fund,Special revenue funds,pages/21-special-revenue-funds.md,93-98,93-98,0
+22,Budget by fund,Enterprise funds,pages/22-enterprise-funds.md,99-100,99-100,0
+23,Budget by fund,Pension administration,pages/23-pension-administration.md,101,101,0
+24,Budget by fund,OPEB trust fund,pages/24-opeb-trust-fund.md,102,102,0
+25,Budget by fund,Internal service funds,pages/25-internal-service-funds.md,103-104,103-104,1
+26,Budget by department,City Manager (City Administration),pages/26-city-manager.md,105,105,1
+27,Budget by department,City Attorney,pages/27-city-attorney.md,106,106,1
+28,Budget by department,City Clerk,pages/28-city-clerk.md,107,107,1
+29,Budget by department,Internal Auditor,pages/29-internal-auditor.md,108,108,1
+30,Budget by department,Human Resources,pages/30-human-resources.md,109-110,109-110,2
+31,Budget by department,Information Technology,pages/31-information-technology.md,111-112,111-112,2
+32,Budget by department,Management Services Department,pages/32-management-services.md,113-114,113-114,2
+33,Budget by department,Public Safety Department,pages/33-public-safety.md,115-116,115-116,1
+34,Budget by department,Public Services: Public Works,pages/34-public-works.md,117,117,1
+35,Budget by department,Public Services: City Wide Maintenance,pages/35-city-wide-maintenance.md,118,118,1
+36,Budget by department,Public Services: Fleet,pages/36-fleet.md,119,119,1
+37,Budget by department,Public Services: Engineering,pages/37-engineering.md,120,120,1
+38,Budget by department,Public Services: Major Streets,pages/38-major-streets.md,121,121,1
+39,Budget by department,Public Services: Local Streets,pages/39-local-streets.md,122,122,1
+40,Budget by department,Public Services: Cemeteries,pages/40-cemeteries.md,123,123,1
+41,Budget by department,Public Services: Solid Waste,pages/41-solid-waste.md,124,124,1
+42,Budget by department,Public Services: Wastewater Division,pages/42-wastewater-division.md,125,125,1
+43,Budget by department,Public Services: Water Division,pages/43-water-division.md,126,126,1
+44,Budget by department,Community Planning and Development,pages/44-community-planning-and-development.md,127-128,127-128,1
+45,Budget by department,Economic Development,pages/45-economic-development.md,129-130,129-130,1
+46,Budget by department,Parks and Recreation Department,pages/46-parks-and-recreation.md,131-132,131-132,1
+47,Five year capital summaries,CIP budget summary (General Capital Improvement Fund),pages/47-cip-budget-summary.md,133-134,133-134,0
+48,Five year capital summaries,Street capital budget summary,pages/48-street-capital-budget-summary.md,135-136,135-136,0
+49,Five year capital summaries,Wastewater capital budget summary,pages/49-wastewater-capital-budget-summary.md,137-139,137-139,0
+50,Five year capital summaries,Water capital budget summary,pages/50-water-capital-budget-summary.md,140-142,140-142,0
+51,Component budgets,Brownfield Redevelopment Authority,pages/51-brownfield-redevelopment-authority.md,143,143,0
+52,Component budgets,Economic Development Corporation,pages/52-economic-development-corporation.md,144,144,0
+53,Component budgets,"Downtown Development Authority (listed as ""Downtown Development Corporation"" in the table of contents)",pages/53-downtown-development-authority.md,145-146,145-146,0
+54,Appendix,Five-Year Fiscal Plan 2017-2022 (Blueprint for Action),pages/54-five-year-fiscal-plan.md,147-160,147-160,4
+55,Appendix,Glossary,pages/55-glossary.md,161-166,161-163,0

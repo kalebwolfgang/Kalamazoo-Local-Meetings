@@ -1,6 +1,6 @@
 # City of Kalamazoo budgets
 
-Every City budget from 2020 on, kept in full: the proposed budget, the adopted budget and the Capital Improvement Program (CIP) list for each year. Started December 2, 2026.
+Every City budget the City posts (2017 on), kept in full: the proposed budget, the adopted budget and the Capital Improvement Program (CIP) list for each year. Started December 2, 2026.
 
 Folders: `YEAR/proposed/`, `YEAR/adopted/`, `YEAR/cip/`. Each has an `info.txt` with the link to the original, what is here, how it was read, the checks run, and any possible record issues. Those issues are also rows in the archive's `audit.csv` (categories "Budget mistake" and "CIP list mistake").
 
@@ -22,5 +22,6 @@ To cite: name the year, the document, the page title (or CIP page) and the table
 | 2020 | OpenGov overview page found, to do | Done (PDF; adopted Jan 21, 2020) | In the adopted budget PDF (printed pages 98 to 113); no separate list |
 | 2019 | Not kept (see note) | Done (PDF; adopted Jan 29, 2019) | In the adopted budget PDF (printed pages 114 to 126); no separate list |
 | 2018 | Not kept (see note) | Done (PDF; adopted Jan 2, 2018) | In the adopted budget PDF (printed pages 159 to 170); no separate list |
+| 2017 | Not kept (see note) | Done (PDF; adopted Jan 17, 2017) | In the adopted budget PDF (printed pages 133 to 142); no separate list |
 
 Note: the agenda links for the FY2025 and FY2026 proposed budgets point to the same OpenGov books the City now lists as the 2025 and 2026 Adopted Budgets, so the City appears to update the proposed book in place once a budget is adopted. The proposed versions may no longer exist online. Kaleb decided (Dec 2, 2026) that earlier years can have only the adopted budget; the Internet Archive was not searched.
