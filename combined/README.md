@@ -61,7 +61,7 @@ Every topic each Commissioner raised in commissioner comments, with time and quo
 | [2023/commissioner-comments.csv](2023/commissioner-comments.csv) | 2023-12-04 | 2023-12-06 | 47 |
 | [2024/commissioner-comments.csv](2024/commissioner-comments.csv) | 2024-01-02 | 2024-12-04 | 336 |
 | [2025/commissioner-comments.csv](2025/commissioner-comments.csv) | 2025-01-06 | 2025-12-03 | 381 |
-| [2026/commissioner-comments.csv](2026/commissioner-comments.csv) | 2026-01-05 | 2026-10-07 | 386 |
+| [2026/commissioner-comments.csv](2026/commissioner-comments.csv) | 2026-01-05 | 2026-10-07 | 387 |
 
 ## votes
 
