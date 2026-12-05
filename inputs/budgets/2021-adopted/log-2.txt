@@ -1,0 +1,14 @@
+pages 48
+PAGE 03 4.00 Budget Policies imgs 0 embeds 0
+PAGE 11 12.00 - Taxable Values and Levy Projections imgs 1 embeds 0
+EMBED 19 1 table rows shown 3 rows opened 28 clicks 7 csv embed-01-export.csv
+EMBED 19 2 table rows shown 1 rows opened 2 clicks 1 csv embed-02-export.csv
+PAGE 19 15.02 - City Attorney imgs 0 embeds 2
+EMBED 27 1 table rows shown 3 rows opened 34 clicks 7 csv embed-01-export.csv
+EMBED 27 2 table rows shown 10 rows opened 10 clicks 0 csv embed-02-export.csv
+EMBED 27 3 graph rows shown 2 rows opened 3 clicks 1 csv embed-03-export.csv
+EMBED 27 4 table rows shown 1 rows opened 2 clicks 1 csv embed-04-export.csv
+PAGE 27 15.10 - Parks & Recreation imgs 0 embeds 4
+PAGE 35 16.30 Capital Improvement Plan F und Summary imgs 1 embeds 0
+PAGE 43 18.20 Brownfield and Local Brownfield Revolving Fund imgs 2 embeds 0
+DONE

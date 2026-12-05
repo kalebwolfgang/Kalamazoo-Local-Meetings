@@ -1,0 +1,512 @@
+{
+ "n": 19,
+ "page_id": "dcHF8XV3K",
+ "title": "15.02 - City Attorney",
+ "url": "https://stories.opengov.com/kalamazoocity/published/dcHF8XV3K",
+ "toc_section_guess": "15.02 - City Attorney",
+ "images": [],
+ "embeds": [
+  {
+   "k": 1,
+   "src": "https://kalamazoocity.opengov.com/transparency#/49623/accountType=expenses&embed=table&breakdown=types&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=desc&proration=true&saved_view=181808&selection=254CFACF5F57FA2157F5546C4B1D9DA3&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2021&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "table",
+   "title": "Kalamazoo / FY21 Proposed Budget - FOR BUDGET BOOK",
+   "as_shown": {
+    "cols": [
+     "Expand All",
+     "2019 Actual",
+     "2020 Adopted Budget",
+     "2020 Amended Budget",
+     "2021 Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Personnel",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "$ 623,453",
+       "$ 625,375",
+       "$ 644,311",
+       "$ 746,467"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Operating",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "93,722",
+       "130,950",
+       "130,950",
+       "127,950"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Capital",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "240",
+       "2,000",
+       "2,000",
+       "2,000"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 717,415",
+       "$ 758,325",
+       "$ 777,261",
+       "$ 876,417"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nExpenses\nGeneral\nCity Attorney\nData\nExpand All\t2019 Actual\t2020 Adopted Budget\t2020 Amended Budget\t2021 Budget\nPersonnel\t$ 623,453\t$ 625,375\t$ 644,311\t$ 746,467\nOperating\t93,722\t130,950\t130,950\t127,950\nCapital\t240\t2,000\t2,000\t2,000\nTotal\t$ 717,415\t$ 758,325\t$ 777,261\t$ 876,417\n2021\nBudget"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2019 Actual",
+     "2020 Adopted Budget",
+     "2020 Amended Budget",
+     "2021 Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Personnel",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 623,453",
+       "$ 625,375",
+       "$ 644,311",
+       "$ 746,467"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Salaries/Wages",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "461,271",
+       "474,150",
+       "493,086",
+       "570,586"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Base Pay",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "460,551",
+       "473,400",
+       "492,336",
+       "569,836"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Bonus Pay",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "720",
+       "750",
+       "750",
+       "750"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Fringe Benefits",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "157,983",
+       "147,025",
+       "147,025",
+       "171,682"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Health Care",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "82,229",
+       "74,922",
+       "74,922",
+       "84,784"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Employer Social Security",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "34,650",
+       "35,295",
+       "35,295",
+       "42,303"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Defined Retiree Health Contribution",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "10,428",
+       "10,400",
+       "10,400",
+       "13,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Fringe Benefits",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "9,586",
+       "9,720",
+       "9,720",
+       "11,682"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Deferred Compensation",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "8,790",
+       "7,112",
+       "7,112",
+       "8,548"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Dental Insurance",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "7,358",
+       "5,358",
+       "5,358",
+       "6,251"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Workers' Compensation",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "3,660",
+       "2,940",
+       "2,940",
+       "3,533"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Group Life Insurance",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1,281",
+       "1,278",
+       "1,278",
+       "1,582"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Allowances",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "4,200",
+       "4,200",
+       "4,200",
+       "4,200"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Operating",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "93,722",
+       "130,950",
+       "130,950",
+       "127,950"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Services",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "82,193",
+       "119,450",
+       "119,450",
+       "116,950"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Legal Services",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "73,524",
+       "100,500",
+       "100,500",
+       "97,500"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Other Services And Charges",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "4,665",
+       "4,600",
+       "4,600",
+       "4,600"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Travel & Professional Development",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "362",
+       "5,200",
+       "5,200",
+       "5,200"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Outside Contractual Services",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "0",
+       "5,000",
+       "5,000",
+       "5,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Interest & Rents",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1,768",
+       "2,000",
+       "2,000",
+       "2,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Memberships And Dues",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1,430",
+       "1,500",
+       "1,500",
+       "2,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Utilities & Services",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "444",
+       "650",
+       "650",
+       "650"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Internal Services and Fees",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "9,996",
+       "10,000",
+       "10,000",
+       "9,500"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "General Insurance",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "9,996",
+       "10,000",
+       "10,000",
+       "9,500"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Supplies",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,533",
+       "1,500",
+       "1,500",
+       "1,500"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Capital",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "240",
+       "2,000",
+       "2,000",
+       "2,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Capital",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "240",
+       "2,000",
+       "2,000",
+       "2,000"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 717,415",
+       "$ 758,325",
+       "$ 777,261",
+       "$ 876,417"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nExpenses\nGeneral\nCity Attorney\nData\nCollapse All\t2019 Actual\t2020 Adopted Budget\t2020 Amended Budget\t2021 Budget\nPersonnel\t$ 623,453\t$ 625,375\t$ 644,311\t$ 746,467\nSalaries/Wages\t461,271\t474,150\t493,086\t570,586\n\nBase Pay\n\t460,551\t473,400\t492,336\t569,836\n\nBonus Pay\n\t720\t750\t750\t750\nFringe Benefits\t157,983\t147,025\t147,025\t171,682\n\nHealth Care\n\t82,229\t74,922\t74,922\t84,784\n\nEmployer Social Security\n\t34,650\t35,295\t35,295\t42,303\n\nDefined Retiree Health Contribution\n\t10,428\t10,400\t10,400\t13,000\n\nFringe Benefits\n\t9,586\t9,720\t9,720\t11,"
+   },
+   "clicks": 7,
+   "export_csv": "embed-01-export.csv"
+  },
+  {
+   "k": 2,
+   "src": "https://kalamazoocity.opengov.com/transparency#/49906/accountType=fteCount&embed=table&breakdown=types&currentYearAmount=cumulative&currentYearPeriod=years&graph=pie&legendSort=coa&proration=true&saved_view=183283&selection=6E3445953D05E1443BBD91FE8553E653&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2021&selectedDataSetIndex=1&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "table",
+   "title": "Kalamazoo / FY 2020 - 2021 FTE Report",
+   "as_shown": {
+    "cols": [
+     "Expand All",
+     "2020 Allocated FTE",
+     "2021 Allocated FTE"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Full Time",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "7",
+       "7"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "7",
+       "7"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nFTE Count\nCity Attorney\nData\nExpand All\t2020 Allocated FTE\t2021 Allocated FTE\nFull Time\t7\t7\nTotal\t7\t7\n2021\nAllocated FTE"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2020 Allocated FTE",
+     "2021 Allocated FTE"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Full Time",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "7",
+       "7"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "City Attorney",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "7",
+       "7"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "7",
+       "7"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nFTE Count\nCity Attorney\nData\nCollapse All\t2020 Allocated FTE\t2021 Allocated FTE\nFull Time\t7\t7\nCity Attorney\t7\t7\nTotal\t7\t7\n2021\nAllocated FTE"
+   },
+   "clicks": 1,
+   "export_csv": "embed-02-export.csv"
+  }
+ ]
+}
