@@ -16,8 +16,8 @@ for r in csv.DictReader(open(req)):
     url = pk if pk.startswith("http") else f"https://kalamazoomi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId={pk},plainText=false)"
     with tempfile.TemporaryDirectory() as t:
         p = os.path.join(t, "packet.pdf")
-        try: urllib.request.urlretrieve(url, p)
-        except Exception as e: w.writerow([f, "ERROR", "", "", str(e)[:80]]); fh.flush(); continue
+        r2 = subprocess.run(["curl", "-sSfL", "--retry", "3", "-o", p, url], capture_output=True, text=True)  # CivicClerk refuses Python's default downloader
+        if r2.returncode: w.writerow([f, "ERROR", "", "", r2.stderr.strip()[:80]]); fh.flush(); continue
         lst = subprocess.run(["pdfimages", "-list", p], capture_output=True, text=True).stdout.splitlines()[2:]
         big = {}
         for l in lst:
