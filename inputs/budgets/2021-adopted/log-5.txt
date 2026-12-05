@@ -1,0 +1,34 @@
+pages 48
+EMBED 06 1 graph rows shown 17 rows opened 28 clicks 3 csv embed-01-export.csv
+EMBED 06 2 graph rows shown 9 rows opened 57 clicks 18 csv embed-02-export.csv
+EMBED 06 3 graph rows shown 16 rows opened 43 clicks 16 csv embed-03-export.csv
+EMBED 06 4 graph rows shown 4 rows opened 54 clicks 12 csv embed-04-export.csv
+EMBED 06 5 graph rows shown 15 rows opened 57 clicks 15 csv embed-05-export.csv
+PAGE 06 7.00 - Budget Overview imgs 6 embeds 5
+EMBED 14 1 table rows shown 4 rows opened 7 clicks 1 csv embed-01-export.csv
+EMBED 14 2 table rows shown 17 rows opened 41 clicks 9 csv embed-02-export.csv
+EMBED 14 3 table rows shown 11 rows opened 25 clicks 8 csv embed-03-export.csv
+EMBED 14 4 graph rows shown 2 rows opened 52 clicks 18 csv embed-04-export.csv
+EMBED 14 5 table rows shown 14 rows opened 44 clicks 10 csv embed-05-export.csv
+EMBED 14 6 table rows shown 6 rows opened 15 clicks 5 csv embed-06-export.csv
+EMBED 14 7 graph rows shown 2 rows opened 51 clicks 16 csv embed-07-export.csv
+EMBED 14 8 table rows shown 12 rows opened 44 clicks 10 csv embed-08-export.csv
+EMBED 14 9 table rows shown 8 rows opened 22 clicks 6 csv embed-09-export.csv
+EMBED 14 10 table rows shown 9 rows opened 16 clicks 6 csv embed-10-export.csv
+EMBED 14 11 table rows shown 8 rows opened 12 clicks 4 csv embed-11-export.csv
+EMBED 14 12 graph rows shown 16 rows opened 85 clicks 25 csv embed-12-export.csv
+PAGE 14 14.10 - Special Revenue Funds imgs 0 embeds 12
+EMBED 22 1 table rows shown 3 rows opened 29 clicks 7 csv embed-01-export.csv
+EMBED 22 2 table rows shown 2 rows opened 6 clicks 3 csv embed-02-export.csv
+PAGE 22 15.05 - Human Resources imgs 0 embeds 2
+EMBED 30 1 table rows shown 5 rows opened 5 clicks 0 csv embed-01-export.csv
+EMBED 30 2 graph rows shown 8 rows opened 90 clicks 8 csv embed-02-export.csv
+EMBED 30 3 table rows shown 1 rows opened 2 clicks 1 csv embed-03-export.csv
+EMBED 30 4 graph rows shown 10 rows opened 10 clicks 0 csv embed-04-export.csv
+EMBED 30 5 table rows shown 1 rows opened 4 clicks 2 csv embed-05-export.csv
+EMBED 30 6 graph rows shown 2 rows opened 17 clicks 5 csv embed-06-export.csv
+EMBED 30 7 table rows shown 1 rows opened 2 clicks 1 csv embed-07-export.csv
+PAGE 30 15.12B - Public Services - Special Revenue Fund imgs 0 embeds 7
+PAGE 38 17.20 - Local Streets imgs 3 embeds 0
+PAGE 46 19.10 - Acronyms imgs 2 embeds 0
+DONE
