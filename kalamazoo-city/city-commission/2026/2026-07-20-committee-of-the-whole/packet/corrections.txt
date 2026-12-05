@@ -3,3 +3,5 @@ No corrections log was written when this packet was first processed. This file w
 No page in this packet carries a typed-in note, so no page text was typed in or fixed by hand.
 
 Every page has a text layer; no scanned pages are listed in index.csv.
+
+Checked on 2026-12-05 against the packet PDF (fetched again for the audit): the text of pages 3-9 matches the PDF's text layer word for word, and every page image was looked at. Pages 5-9 (the draft Policy 30.9, dated June 5, 2026) show new wording in red and removed words struck through ("at least" twice on page 5; "at least" and "past" on page 6). The text files do not show the red color or the strike-throughs.

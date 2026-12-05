@@ -411,12 +411,12 @@ file_id,civicclerk_event,folder,file,published_on,checked_on
 5218,2559,2026-06-15-business,minutes,2026-07-04,2026-11-30
 5222,2536,2026-07-06-business,agenda,2026-07-06,2026-11-30
 5223,2536,2026-07-06-business,agenda packet,2026-07-06,2026-11-30
-5249,2560,2026-07-20-business,agenda,2026-07-17,2026-11-30
-5253,2560,2026-07-20-business,agenda packet,2026-07-17,2026-11-30
-5254,2573,2026-07-20-committee-of-the-whole,agenda,2026-07-17,2026-11-30
-5255,2573,2026-07-20-committee-of-the-whole,agenda packet,2026-07-17,2026-11-30
-5279,2560,2026-07-20-business,minutes,2026-08-06,2026-11-30
-5280,2573,2026-07-20-committee-of-the-whole,minutes,2026-08-06,2026-11-30
+5249,2560,2026-07-20-business,agenda,2026-07-17,2026-12-05
+5253,2560,2026-07-20-business,agenda packet,2026-07-17,2026-12-05
+5254,2573,2026-07-20-committee-of-the-whole,agenda,2026-07-17,2026-12-05
+5255,2573,2026-07-20-committee-of-the-whole,agenda packet,2026-07-17,2026-12-05
+5279,2560,2026-07-20-business,minutes,2026-08-06,2026-12-05
+5280,2573,2026-07-20-committee-of-the-whole,minutes,2026-08-06,2026-12-05
 5281,2537,2026-08-10-business,agenda,2026-08-06,2026-12-05
 5283,2549,2026-08-10-committee-of-the-whole,agenda,2026-08-06,2026-12-05
 5284,2549,2026-08-10-committee-of-the-whole,agenda packet,2026-08-06,2026-12-05

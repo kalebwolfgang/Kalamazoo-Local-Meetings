@@ -4,6 +4,11 @@
 
 G07-duke-street-easement--02-duke-street-housing-water-main-easement-exhibit.txt, packet page 25: water main easement survey drawing. Labels, bearings, legal description and title block typed in by hand.
 
-# Not typed in: the other scanned pages (the Duke Street easement agreement and the 1517 South Park Street buy/sell agreement) are text documents read by software. Signature blocks, stamps and handwriting may read as garbled text.
+# Scanned pages checked against the page images (2026-12-05 audit):
+G07-duke-street-easement--02-duke-street-housing-water-main-easement-exhibit.txt, packet pages 19-24: the Duke Street easement agreement and its exhibits, read against the page images. Fixed: stray marks read as text ("|" and "]"), "[/f" for "[If", "Ml" for "MI", "+" for "±" in the easement area, the blank date line on page 19, and the agreement's own page numbers 1 to 4 put back. Page 21 (the Grantor's signature and notary page) was typed in by hand, with the handwriting marked [handwritten]. Kept as printed: "instillation", "SECONDS" after the degree marks, and "Malcom Hankins".
+G09-parktowne-1517-s-park--02-00000-026-75-cc-packet-purchase-of-1517-south-park.txt, packet pages 32-36: the 1517 South Park Street buy/sell agreement is the same document as the August 10, 2026 packet, pages 138-142 (H1): the page images are the same files (checked by md5) and the software text was word for word the same. The checked text of those pages (with the signatures and dates typed in) was copied with tools/copy_typed_pages.py, and the "Page N of 48" footers fixed.
+
+Map summaries (added 2026-12-05): page 45 (the "2026 Access Routes" map in the City Manager's Report) now has a "Summary:" line written by hand from the page image at full size.
+Every page image of the packet was looked at on 2026-12-05; the other pages have a text layer that matches the PDF word for word.
 
 Map summaries (added 2026-11-30): page 25 (maps, aerial photos, site plans or survey drawings) have a "Summary:" line written by hand from the page image, saying what the map is and what it shows.
