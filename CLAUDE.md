@@ -198,6 +198,7 @@ Kaleb asked for a full audit of every date already in the archive, one date per 
 - Votes always show who was not there (Kaleb, Nov 28, 2026): yes-no, then abstaining, then absent, for example "6-0, 1 absent" or "5-0, 1 abstaining, 1 absent". The Commission has 7 members, so absent = 7 minus (yes + no + abstaining). Someone who left before the vote counts as absent for that vote.
 - Consent items share one vote. If someone abstained on some items, the vote is "5-0, 1 abstaining" with a note.
 - `vote_at` is the time of the first "yes" in the roll call. `introduced_at` is when the item is read or announced.
+- Proclamations: naming the receiving group (for example "Public Safety and Public Services") is enough when the captions do not give each person's name (Kaleb, Dec 5, 2026).
 - An item added during the meeting with no printed number is listed as "Added". Actions taken after a closed session (for example a labor contract) get their own row, named like `N1a`, with a note.
 - `section` must be one of the agenda headings in `tools/vocab.py` (a note in brackets may follow). `outcome_type` is filled by finish_tables.py; outcome wording should match the earlier meetings (for example "Approved", "Adopted", "Postponed to March 18, 2024", "Removed from the agenda").
 - `amounts` and `other_party` are pattern-matched from the title (`tools/item_fields.py`); fix them by hand when the title is unusual. `related_items` comes from `tools/link_items.py`; check new links.
