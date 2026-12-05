@@ -81,7 +81,7 @@ Commit as "Claude" and end the message with the session attribution lines. To pu
 
 ## Full audit of an existing date (Kaleb, Dec 5, 2026)
 
-Kaleb asked for a full audit of every date already in the archive, one date per request, working backward from November 23, 2026. Done: Nov 23, 2026. For each date:
+Kaleb asked for a full audit of every date already in the archive, one date per request, working backward from November 23, 2026. Done: Nov 23 and Nov 16, 2026. For each date:
 - Recheck CivicClerk (WebFetch of the API for publish dates and new minutes; WebFetch can read an agenda PDF from `GetMeetingFileStream(...,plainText=false)` without touching Kaleb's computer) and the next agenda for a minutes approval. Update `checked_on`.
 - Agenda text and every packet text file against the PDF on `raw-inputs` (word diff with `pdftotext -layout`), and every picture or low-word page at readable size.
 - Every agenda item, vote, mover, seconder and time against the captions or minutes.
