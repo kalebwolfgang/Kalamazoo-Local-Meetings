@@ -10,9 +10,9 @@ Goal: every City of Kalamazoo City Commission meeting back to January 2020. So f
 
 ### Summary
 
-- Done: 108
+- Done: 109
 - Done, waiting on minutes: 37
-- Not started: 19
+- Not started: 18
 - Cancelled: 5
 
 ### Still needed
@@ -34,7 +34,6 @@ Goal: every City of Kalamazoo City Commission meeting back to January 2020. So f
 - 2023-10-16 Business Meeting: not started
 - 2023-11-20 Business Meeting and Oath of Office Ceremony: not started
 - 2023-11-20 Business Meeting: not started
-- 2023-12-04 Committee of the Whole: not started
 - 2023-12-04 Business Meeting: not started
 - 2024-01-22 Committee of the Whole: add minutes once the city posts them
 - 2024-02-05 Committee of the Whole: add minutes once the city posts them
@@ -95,7 +94,7 @@ Goal: every City of Kalamazoo City Commission meeting back to January 2020. So f
 | 2023-10-16 | Business Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
 | 2023-11-20 | Business Meeting and Oath of Office Ceremony | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
 | 2023-11-20 | Business Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
-| 2023-12-04 | Committee of the Whole | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
+| 2023-12-04 | Committee of the Whole | Done | yes | yes | yes | yes | yes | yes | Housing development strategies presentation (Ryan Kilpatrick, Flywheel). No public comment. Packet (slides) published the day after the meeting (possible). Minutes approved 2024-11-12 but posted only as a DRAFT. See info.txt and audit.csv for staff record issues. |
 | 2023-12-04 | Business Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
 | 2023-12-11 | Budget Work Session | Done | yes | yes | same as agenda | yes | yes | yes | Review of the proposed FY2024 budget (adopted 2024 budget in kalamazoo-city/budgets/2024/). 1 call-in public comment (Gaza ceasefire). Minutes call it a Committee of the Whole; video calls it a special meeting. Minutes approved 2024-11-12 but posted only as a DRAFT. See info.txt and audit.csv for staff record issues. |
 | 2023-12-18 | Committee of the Whole | Done | yes | yes | same as agenda | yes | yes | yes | Work session: right of way safety projects update and Imagine Kalamazoo 2025 update. 7 public comment rows; 6 tagged Streets and Traffic Safety (AI-assigned). Mayor Anderson absent. Minutes approved 2024-11-12 but posted only as a DRAFT. See info.txt and audit.csv for staff record issues. |
