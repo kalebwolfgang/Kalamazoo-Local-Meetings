@@ -79,6 +79,16 @@ Before committing a date, run a self-audit (Kaleb asked, Dec 5, 2026, after a fi
 
 Commit as "Claude" and end the message with the session attribution lines. To push from this workspace, the repo must be added with push access first. The repo is `kalebwolfgang/Kalamazoo-Local-Meetings` (capital letters).
 
+## Full audit of an existing date (Kaleb, Dec 5, 2026)
+
+Kaleb asked for a full audit of every date already in the archive, one date per request, working backward from November 23, 2026. Done: Nov 23, 2026. For each date:
+- Recheck CivicClerk (WebFetch of the API for publish dates and new minutes; WebFetch can read an agenda PDF from `GetMeetingFileStream(...,plainText=false)` without touching Kaleb's computer) and the next agenda for a minutes approval. Update `checked_on`.
+- Agenda text and every packet text file against the PDF on `raw-inputs` (word diff with `pdftotext -layout`), and every picture or low-word page at readable size.
+- Every agenda item, vote, mover, seconder and time against the captions or minutes.
+- Every public comment turn read in full (`speaker_text.py`): name source, residency rule, labels, topics, privacy rules. With no minutes, check every speaker's name against other meetings' minutes: use the minutes' spelling and residency when the video does not state one (Nov 23 had three misses: Chris Glasser, Iris Potter, Chase Platte), and say which minutes in time_note.
+- Every count and claim in info.txt, agenda-items notes and meeting-list.csv recounted with a script; no vague words.
+- Every audit row gets "Who made it" and "Who approved it"; look for a plain reading before logging a new issue (Nov 23: the November 24 deadline looked wrong against "45 days", but the Nov 16 video says it was an extended deadline).
+
 ## Civil Rights Board (started Dec 1, 2026)
 
 - Kaleb (Dec 1, 2026): backlog the Civil Rights Board as far back as possible (the board started in late 2020), using CivicClerk, the city website's older minutes and agendas, and the city YouTube channel.
