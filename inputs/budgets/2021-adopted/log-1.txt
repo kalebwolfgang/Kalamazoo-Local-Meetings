@@ -1,0 +1,19 @@
+pages 48
+PAGE 02 3.00 City Manager's Transmittal Letter imgs 2 embeds 0
+EMBED 10 1 graph rows shown 19 rows opened 444 clicks 81 csv embed-01-export.csv
+EMBED 10 2 graph rows shown 15 rows opened 57 clicks 15 csv embed-02-export.csv
+EMBED 10 3 table rows shown 19 rows opened 444 clicks 81 csv embed-03-export.csv
+PAGE 10 11.00 - Position Comparison imgs 0 embeds 3
+EMBED 18 1 table rows shown 10 rows opened 31 clicks 4 csv embed-01-export.csv
+EMBED 18 2 table rows shown 1 rows opened 4 clicks 2 csv embed-02-export.csv
+PAGE 18 15.01 - City Manager's Office imgs 0 embeds 2
+EMBED 26 1 table rows shown 3 rows opened 33 clicks 8 csv embed-01-export.csv
+EMBED 26 2 table rows shown 6 rows opened 9 clicks 2 csv embed-02-export.csv
+EMBED 26 3 graph rows shown 5 rows opened 15 clicks 2 csv embed-03-export.csv
+EMBED 26 4 table rows shown 1 rows opened 2 clicks 1 csv embed-04-export.csv
+PAGE 26 15.09 - Community Planning & Economic Development imgs 0 embeds 4
+PAGE 34 16.20 Local Streets Budget Summary imgs 1 embeds 0
+EMBED 42 1 table rows shown 9 rows opened 41 clicks 10 csv embed-01-export.csv
+EMBED 42 2 table rows shown 10 rows opened 10 clicks 0 csv embed-02-export.csv
+PAGE 42 18.10 Internal Service Funds imgs 0 embeds 2
+DONE

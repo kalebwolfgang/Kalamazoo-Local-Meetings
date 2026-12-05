@@ -1,0 +1,10128 @@
+{
+ "n": 10,
+ "page_id": "olxOqkFOr",
+ "title": "11.00 - Position Comparison",
+ "url": "https://stories.opengov.com/kalamazoocity/published/olxOqkFOr",
+ "toc_section_guess": "11.00 - Position Comparison",
+ "images": [],
+ "embeds": [
+  {
+   "k": 1,
+   "src": "https://kalamazoocity.opengov.com/transparency#/49906/accountType=fteCount&embed=graph&breakdown=types&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=coa&proration=true&saved_view=194354&selection=122D606DE03478FF8C68DA67C250B71B&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2021&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "graph",
+   "title": "Kalamazoo / FY 2020 - 2021 FTE Report",
+   "as_shown": {
+    "cols": [
+     "Collapse All",
+     "2020 Allocated FTE",
+     "2021 Allocated FTE"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Full Time",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "662",
+       "665"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "311 Customer Service",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "9",
+       "9"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "City Administration",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "14",
+       "14"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "City Attorney",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "7",
+       "7"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "City Clerk",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "6",
+       "7"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Community Planning & Economic Development",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "41",
+       "41"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Diversity Equity & Inclusion",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "1",
+       "2"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Human Resources",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "6",
+       "6"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Information Technology",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "15",
+       "15"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Internal Auditor",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Management Services",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "31",
+       "31"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Parks & Recreation",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "17",
+       "17"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Public Safety",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "294",
+       "295"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Public Services",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "220",
+       "220"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Part Time",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "9",
+       "8"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "City Clerk",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "1",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "311 Customer Service",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "2",
+       "1"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Human Resources",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "0",
+       "1"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Public Safety",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "6",
+       "6"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "671",
+       "673"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nFTE Count\nData\nCollapse All\t2020 Allocated FTE\t2021 Allocated FTE\nFull Time\t662\t665\n311 Customer Service\t9\t9\nCity Administration\t14\t14\nCity Attorney\t7\t7\nCity Clerk\t6\t7\nCommunity Planning & Economic Development\t41\t41\nDiversity Equity & Inclusion\t1\t2\nHuman Resources\t6\t6\nInformation Technology\t15\t15\nInternal Auditor\t1\t1\nManagement Services\t31\t31\nParks & Recreation\t17\t17\nPublic Safety\t294\t295\nPublic Services\t220\t220\nPart Time\t9\t8\nCity Clerk\t1\t0\n311 Customer Service\t2\t1\nHuman Resources\t0\t1\nPublic Safety\t6\t6\nTotal\t671\t673\n2021\nAllo"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2020 Allocated FTE",
+     "2021 Allocated FTE"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Full Time",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "662",
+       "665"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "311 Customer Service",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "9",
+       "9"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "311 Customer Service",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "9",
+       "9"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "311 Customer Serv Supervisor",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "311 CUSTOMER SERV SUPERVISOR",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Experience Ambassador",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "7",
+       "7"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "EXPERIENCE AMBASSADOR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "EXPERIENCE AMBASSADOR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "EXPERIENCE AMBASSADOR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "EXPERIENCE AMBASSADOR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "EXPERIENCE AMBASSADOR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "EXPERIENCE AMBASSADOR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "EXPERIENCE AMBASSADOR",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "311 Support Specialist",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "City Administration",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "14",
+       "14"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "City Administration",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "14",
+       "14"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "City Manager",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "CITY MANAGER",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Deputy City Manager",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3",
+       "3"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "DEPUTY CITY MANAGER/STRATEGIC",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "DEPUTY CITY MANAGER/OPERATIONS",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "DCM/FOUNDATION FOR EXCELLENCE",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "CMO Staff",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "5",
+       "5"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "GRANTS SPECIALIST",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "0",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "FFE COORDINATOR/RESOURCE SPEC",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "0"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "COMMUNICATIONS COORDINATOR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PERFORMANCE AND INNOVATION MANAGER",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "FOUNDATION FOR EXCELLENCE MANAGER",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "0",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "MARKETING & COMMUNICATION SPEC",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "GRANTS SPECIALIST",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "0"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "CMO Administrative Support",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3",
+       "3"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "ADMIN SUPPORT COORDINATOR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "EXECUTIVE ASSISTANT TO THE CITY MANAGER",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "EXECUTIVE ASSISTANT TO THE CMO",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Security Associate",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2",
+       "2"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "City Attorney",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "7",
+       "7"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "City Attorney",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "7",
+       "7"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "City Clerk",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "6",
+       "7"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "City Clerk Administration",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2",
+       "3"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "City Clerk",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "CITY CLERK",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Deputy City Clerk",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "DEPUTY CITY CLERK/OFFICE MGR",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Coordinator",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "1"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Elections",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2",
+       "2"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Elections Specialist",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "ELECTIONS SPECIALIST",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Elections Coordinator",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Records",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2",
+       "2"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Community Planning & Economic Development",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "41",
+       "41"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Planning",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "5",
+       "5"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "City Planner",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "CITY PLANNER",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Assistant City Planner",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "ASSISTANT CITY PLANNER",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Neighborhood Activator",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "NEIGHBORHOOD ACTIVATOR",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Planner",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2",
+       "2"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Community Development",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "8",
+       "8"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "CPED Director",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "COMMUNITY PLANNING & ECONOMIC DEVELOPMENT DIRECTOR",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Community Investment Mgr",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "COMMUNITY INVESTMENT MANAGER",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Program Finance Superv",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PROGRAM FINANCE SUPV",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Coordinator",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3",
+       "3"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "SHARED PROSPERITY SPK COORD",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "HISTORIC PRESERVATION COORD",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "COMMUNITY DEVELOPMENT COORDINATOR",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "CPED Administrative Support",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2",
+       "2"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Code Enforcement",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "24",
+       "24"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Coordinator",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2",
+       "2"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "ACCOUNTS/RENTAL REGISTRATION COORD",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "HOUSING DEVELOPMENT COORDINATOR",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Code/Permit/Zoning",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "5",
+       "5"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "CODE ADMIN RECORDS CLK/CASHIER",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "ZONING INSPECTOR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "CODE PERMIT TECHNICIAN",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "CD COMPLIANCE SPECIALIST I",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "CODE ENFORCEMENT & HOUSING SUP",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Bldg Inspct/Plan Review",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "8",
+       "8"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "BUILDING INSP FIRE SUPPRESS/PLAN REVIEW",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PLUMBING INSPECTOR / PLAN REVIEWER",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "MECHANICAL INSPECTOR/PLAN REV",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "SR ELECTRICAL INSPECTOR/PLAN REV",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "ELECTRICAL INSPECTOR/PLAN REV",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "BLDG INSPCT/PLN RVW REHAB TECH",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "BLDG INSPCT/PLAN REVIEW",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "BUILDING OFFICIAL",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Code Compliance Inspector I, II",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "4",
+       "4"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "CODE COMPLIANCE INSPECTOR I",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "CODE COMPLIANCE INSPECTOR II",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "CODE COMPLIANCE INSPECTOR II",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "CODE COMPLIANCE INSPECTOR II",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Housing Inspector II",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "5",
+       "5"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Economic Development",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "4",
+       "4"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Diversity Equity & Inclusion",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "2"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Diversity Equity & Inclusion",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "2"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Human Resources",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "6",
+       "6"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Human Resources",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "6",
+       "6"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Information Technology",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "15",
+       "15"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Information Technology",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "15",
+       "15"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Internal Auditor",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Internal Auditor",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Management Services",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "31",
+       "31"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Budget and Accounting",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "6",
+       "6"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Budget/Accounting Manager",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "ACCOUNTING & BUDGET DIVISION MANAGER",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Budget/Accounting Specialist",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2",
+       "2"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "BUDGET & ACCOUNTING SPECIALIST",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "ACCOUNTING SPECIALIST",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Senior Accountant",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3",
+       "3"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Financial Services",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "6",
+       "6"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Accts Pay/Payroll Supr",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "ACCOUNTS PAYABLE/PAYROLL SUPER",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Financial Specialist",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "FINANCIAL SPECIALIST",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Accounts Coordinator",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "4",
+       "4"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Mmgt Services Administration",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3",
+       "3"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Mmgt Services Administration",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3",
+       "3"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Purchasing",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "4",
+       "4"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Purchasing",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PURCHASING DIVISION MANAGER",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Buyer",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3",
+       "3"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Treasury",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "12",
+       "12"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Parks & Recreation",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "17",
+       "17"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Parks",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "8",
+       "8"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Parks",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3",
+       "3"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "LANDSCAPE COORDINATOR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "P&R BLDG AND GROUNDS TECH",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PARKS SUPERVISOR",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Parks Coordinator",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "5",
+       "5"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Recreation",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "9",
+       "9"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Public Safety",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "294",
+       "295"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Public Safety Administration",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "10",
+       "10"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Public Safety Chief",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY CHIEF",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Public Safety Assistant Chief",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "4",
+       "4"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY ASSISTANT CHIEF",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY ASSISTANT CHIEF",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY ASSISTANT CHIEF INVESTIGATIONS",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY ASSISTANT CHIEF STRATEGIC PLANNING",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Executive Lieutenant",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "EXECUTIVE LIEUTENANT KDPS",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Public Safety Sergeant 42 HR",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY SERGEANT 42 HOUR",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Public Information Officer",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC INFORMATION OFFICER",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "0",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC INFORMATION OFFICER",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "0"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Executive Secretary",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "EXECUTIVE SECRETARY",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Community Collaborator",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "COPS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "25",
+       "26"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Executive Lieutenant KDPS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "EXECUTIVE LIEUTENANT KDPS",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Public Safety Sergeant 42 HR",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "4",
+       "4"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY SERGEANT 42 HOUR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY SERGEANT 42 HOUR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY SERGEANT 42 HOUR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY SERGEANT 42 HOUR",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Public Safety Officer II 42 HR",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "19",
+       "19"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "KVET Operations Coordinator",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "KVET OPERATIONS COORDINATOR",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Community Coordinator",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "1"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Operations",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "203",
+       "203"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Public Safety Captain",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY CAPTAIN 42 HOUR",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Executive Lieutenant 42 HR",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2",
+       "2"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "EXECUTIVE LIEUTENANT KDPS",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "EXECUTIVE LIEUTENANT KDPS",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Senior Public Safety Lieutenant 42 HR",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2",
+       "2"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "SR PUBLIC SAFETY LIEUTENANT 42",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "0"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "SR PUBLIC SAFETY LIEUTENANT 42",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "SR PUBLIC SAFETY LIEUTENANT 42",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "0",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Public Safety Lieutenant 42 HR",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "7",
+       "7"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY LIEUTENANT 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY LIEUTENANT 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY LIEUTENANT 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY LIEUTENANT 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY LIEUTENANT 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY LIEUTENANT 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY LIEUTENANT 42 HR",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Public Safety Sergeant 42 HR",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "25",
+       "25"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY SERGEANT 42 HOUR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY SERGEANT 42 HOUR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY SERGEANT 42 HOUR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY SERGEANT 42 HOUR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY SERGEANT 42 HOUR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY SERGEANT 42 HOUR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY SERGEANT 42 HOUR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY SERGEANT 42 HOUR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY SERGEANT 42 HOUR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY SERGEANT 42 HOUR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY SERGEANT 42 HOUR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY SERGEANT 42 HOUR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY SERGEANT 42 HOUR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY SERGEANT 42 HOUR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY SERGEANT 42 HOUR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY SERGEANT 42 HOUR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY SERGEANT 42 HOUR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY SERGEANT 42 HOUR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY SERGEANT 42 HOUR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY SERGEANT 42 HOUR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY SERGEANT 42 HOUR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY SERGEANT 42 HOUR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY SERGEANT 42 HOUR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY SERGEANT 42 HOUR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY SERGEANT 42 HOUR",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Public Safety Officer II 42 HR",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "121",
+       "120"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "0"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Fire Marshal",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2",
+       "2"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "FIRE MARSHAL",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "FIRE MARSHAL",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Fire Lieutenant 56 HR",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3",
+       "3"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "FIRE LIEUTENANT 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "FIRE LIEUTENANT 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "FIRE LIEUTENANT 56 HR",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Public Safety Officer II 56 HR",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "39",
+       "40"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "0",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Operations Division Secretary",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Criminal Intelligence",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "28",
+       "28"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Public Safety Captain",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY CAPTAIN 42 HOUR",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Public Safety Sergeant 42 HR",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2",
+       "2"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY SERGEANT 42 HOUR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY SERGEANT 42 HOUR",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Detective",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "16",
+       "16"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "DETECTIVE",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "DETECTIVE",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "DETECTIVE",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "DETECTIVE",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "DETECTIVE",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "DETECTIVE",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "DETECTIVE",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "DETECTIVE",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "DETECTIVE",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "DETECTIVE",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "DETECTIVE",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "DETECTIVE",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "DETECTIVE",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "DETECTIVE",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "DETECTIVE",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "DETECTIVE",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Polygraph Examiner",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "POLYGRAPH EXAMINER",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Crime Lab Specialist II",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2",
+       "2"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "CRIME LAB SPECIALIST II",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "CRIME LAB SPECIALIST II",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Lab Technician I",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3",
+       "3"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "LAB TECHNICIAN I",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "LAB TECHNICIAN I",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "LAB TECHNICIAN I",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "CID Division Secretary",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2",
+       "2"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "CID DIVISION SECRETARY",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "CID DIVISION SECRETARY",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "CSO Investigative Aide",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Support Services",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "28",
+       "28"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Public Services",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "220",
+       "220"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Part Time",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "9",
+       "8"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "City Clerk",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "0"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "City Clerk",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "311 Customer Service",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2",
+       "1"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "311 Part Time",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2",
+       "1"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Human Resources",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "1"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Human Resources",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "1"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Public Safety",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "6",
+       "6"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "671",
+       "673"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nFTE Count\nData\nCollapse All\t2020 Allocated FTE\t2021 Allocated FTE\nFull Time\t662\t665\n311 Customer Service\t9\t9\n311 Customer Service\t9\t9\n311 Customer Serv Supervisor\t1\t1\n\n311 CUSTOMER SERV SUPERVISOR\n\t1\t1\nExperience Ambassador\t7\t7\n\nEXPERIENCE AMBASSADOR\n\t1\t1\n\nEXPERIENCE AMBASSADOR\n\t1\t1\n\nEXPERIENCE AMBASSADOR\n\t1\t1\n\nEXPERIENCE AMBASSADOR\n\t1\t1\n\nEXPERIENCE AMBASSADOR\n\t1\t1\n\nEXPERIENCE AMBASSADOR\n\t1\t1\n\nEXPERIENCE AMBASSADOR\n\t1\t1\n311 Support Specialist\t1\t1\nCity Administration\t14\t14\nCity Administration\t14\t14\nCity Manager\t1\t1\n\nCITY MANAG"
+   },
+   "clicks": 81,
+   "export_csv": "embed-01-export.csv"
+  },
+  {
+   "k": 2,
+   "src": "https://kalamazoocity.opengov.com/transparency#/49906/accountType=fteCount&embed=graph&breakdown=a3904dc3-cb74-40d3-bb30-3df36caf3c95&currentYearAmount=cumulative&currentYearPeriod=years&graph=pie&legendSort=coa&proration=true&saved_view=184128&selection=6057B536E96338997F062E4775F07648&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2021&selectedDataSetIndex=1&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "graph",
+   "title": "Kalamazoo / FY 2020 - 2021 FTE Report",
+   "as_shown": {
+    "cols": [
+     "Expand All",
+     "2020 Allocated FTE",
+     "2021 Allocated FTE"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "City Manager's Office",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "10",
+       "9"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Diversity Equity and Inclusion",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "0",
+       "2"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Management Services",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "32",
+       "32"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "City Clerk",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "7",
+       "7"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Internal Auditor",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "311 Customer Service",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "11",
+       "11"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "City Attorney",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "7",
+       "7"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Human Resources",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "6",
+       "6"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Information Technology",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "15",
+       "15"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Public Safety",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "299",
+       "300"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Public Services",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "222",
+       "223"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Community Planning & Economic Development",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "38",
+       "37"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Parks & Recreation",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "16",
+       "16"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Non-Departmental",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "2",
+       "2"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Foundation for Excellence",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "5",
+       "5"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "671",
+       "673"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nDepartments\nFTE Count\nData\nExpand All\t2020 Allocated FTE\t2021 Allocated FTE\nCity Manager's Office\t10\t9\nDiversity Equity and Inclusion\t0\t2\nManagement Services\t32\t32\nCity Clerk\t7\t7\nInternal Auditor\t1\t1\n311 Customer Service\t11\t11\nCity Attorney\t7\t7\nHuman Resources\t6\t6\nInformation Technology\t15\t15\nPublic Safety\t299\t300\nPublic Services\t222\t223\nCommunity Planning & Economic Development\t38\t37\nParks & Recreation\t16\t16\nNon-Departmental\t2\t2\nFoundation for Excellence\t5\t5\nTotal\t671\t673\n2021\nAllocated FTE"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2020 Allocated FTE",
+     "2021 Allocated FTE"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "City Manager's Office",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "10",
+       "9"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "City Manager's Office",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "10",
+       "9"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Diversity Equity and Inclusion",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "2"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Diversity Equity and Inclusion",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "0",
+       "2"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Management Services",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "32",
+       "32"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Management Services",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "15.500",
+       "15.500"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Purchasing",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "4.500",
+       "4.500"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Treasury",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "11.500",
+       "11.500"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Assessing",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "0.500",
+       "0.500"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "City Clerk",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "7",
+       "7"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "City Clerk",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "7",
+       "7"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Internal Auditor",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Internal Auditor",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "311 Customer Service",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "11",
+       "11"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "311 Customer Service",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "11",
+       "11"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "City Attorney",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "7",
+       "7"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "City Attorney",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "7",
+       "7"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Human Resources",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "6",
+       "6"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Human Resources",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "6",
+       "6"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Information Technology",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "15",
+       "15"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Information Technology",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "15",
+       "15"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Public Safety",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "299",
+       "300"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Public Safety",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "299",
+       "300"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Public Services",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "222",
+       "223"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Cemeteries",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "0.500",
+       "0.500"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Public Works",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "4.790",
+       "5.150"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Major Streets Administration",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "4.900",
+       "5.050"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Major Streets Repairs",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "14.770",
+       "13.750"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Local Streets Administration",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "3.750",
+       "3.900"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Local Streets Repairs",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "13.740",
+       "13.600"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Solid Waste",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "4.850",
+       "5.350"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Wastewater Administration",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "4.500",
+       "5.500"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Wastewater Stores Operations",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "0.500"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Wastewater Collections",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "20.900",
+       "18.900"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Wastewater Treatment",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "28",
+       "30"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Wastewater Plant Maintenance",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "12.750",
+       "12.500"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Wastewater Process Controls",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "8.350",
+       "7.450"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Wastewater Environmental Services",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "10.400",
+       "10"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Water Administration",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "14.500",
+       "14.500"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Water Stores",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Water Pumping/Supply",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "17.550",
+       "17.950"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Water Distribution",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "38.600",
+       "38.600"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Water Building Services",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "2.250",
+       "1.250"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "City Maintenance",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "4.900",
+       "7.050"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "City Fleet",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "10",
+       "10.500"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Community Planning & Economic Development",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "38",
+       "37"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Code Administration",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "19.610",
+       "21.160"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Planning",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "5.590",
+       "5.840"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Community Development",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "8.550",
+       "4.350"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Economic Development",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "4.250",
+       "5.650"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Parks & Recreation",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "16",
+       "16"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Recreation",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "6.450",
+       "6.450"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Parks",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "9.550",
+       "9.550"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Non-Departmental",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2",
+       "2"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Non-Departmental",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "2",
+       "2"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Foundation for Excellence",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "5",
+       "5"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "FOUNDATION FOR EXCELLENCE",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "5",
+       "5"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "671",
+       "673"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nDepartments\nFTE Count\nData\nCollapse All\t2020 Allocated FTE\t2021 Allocated FTE\nCity Manager's Office\t10\t9\n\nCity Manager's Office\n\t10\t9\nDiversity Equity and Inclusion\t0\t2\n\nDiversity Equity and Inclusion\n\t0\t2\nManagement Services\t32\t32\n\nManagement Services\n\t15.500\t15.500\n\nPurchasing\n\t4.500\t4.500\n\nTreasury\n\t11.500\t11.500\n\nAssessing\n\t0.500\t0.500\nCity Clerk\t7\t7\n\nCity Clerk\n\t7\t7\nInternal Auditor\t1\t1\n\nInternal Auditor\n\t1\t1\n311 Customer Service\t11\t11\n\n311 Customer Service\n\t11\t11\nCity Attorney\t7\t7\n\nCity Attorney\n\t7\t7\nHuman Resources\t6\t6"
+   },
+   "clicks": 15,
+   "export_csv": "embed-02-export.csv"
+  },
+  {
+   "k": 3,
+   "src": "https://kalamazoocity.opengov.com/transparency#/49906/accountType=fteCount&embed=table&breakdown=types&currentYearAmount=cumulative&currentYearPeriod=years&table=pie&legendSort=coa&proration=true&saved_view=null&selection=122D606DE03478FF8C68DA67C250B71B&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2021&selectedDataSetIndex=1&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "table",
+   "title": "Kalamazoo / FY 2020 - 2021 FTE Report",
+   "as_shown": {
+    "cols": [
+     "Collapse All",
+     "2020 Allocated FTE",
+     "2021 Allocated FTE"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Full Time",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "662",
+       "665"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "311 Customer Service",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "9",
+       "9"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "City Administration",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "14",
+       "14"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "City Attorney",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "7",
+       "7"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "City Clerk",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "6",
+       "7"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Community Planning & Economic Development",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "41",
+       "41"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Diversity Equity & Inclusion",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "1",
+       "2"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Human Resources",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "6",
+       "6"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Information Technology",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "15",
+       "15"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Internal Auditor",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Management Services",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "31",
+       "31"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Parks & Recreation",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "17",
+       "17"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Public Safety",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "294",
+       "295"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Public Services",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "220",
+       "220"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Part Time",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "9",
+       "8"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "City Clerk",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "1",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "311 Customer Service",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "2",
+       "1"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Human Resources",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "0",
+       "1"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Public Safety",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "6",
+       "6"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "671",
+       "673"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nFTE Count\nData\nCollapse All\t2020 Allocated FTE\t2021 Allocated FTE\nFull Time\t662\t665\n311 Customer Service\t9\t9\nCity Administration\t14\t14\nCity Attorney\t7\t7\nCity Clerk\t6\t7\nCommunity Planning & Economic Development\t41\t41\nDiversity Equity & Inclusion\t1\t2\nHuman Resources\t6\t6\nInformation Technology\t15\t15\nInternal Auditor\t1\t1\nManagement Services\t31\t31\nParks & Recreation\t17\t17\nPublic Safety\t294\t295\nPublic Services\t220\t220\nPart Time\t9\t8\nCity Clerk\t1\t0\n311 Customer Service\t2\t1\nHuman Resources\t0\t1\nPublic Safety\t6\t6\nTotal\t671\t673\n2021\nAllo"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2020 Allocated FTE",
+     "2021 Allocated FTE"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Full Time",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "662",
+       "665"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "311 Customer Service",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "9",
+       "9"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "311 Customer Service",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "9",
+       "9"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "311 Customer Serv Supervisor",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "311 CUSTOMER SERV SUPERVISOR",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Experience Ambassador",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "7",
+       "7"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "EXPERIENCE AMBASSADOR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "EXPERIENCE AMBASSADOR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "EXPERIENCE AMBASSADOR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "EXPERIENCE AMBASSADOR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "EXPERIENCE AMBASSADOR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "EXPERIENCE AMBASSADOR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "EXPERIENCE AMBASSADOR",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "311 Support Specialist",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "City Administration",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "14",
+       "14"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "City Administration",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "14",
+       "14"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "City Manager",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "CITY MANAGER",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Deputy City Manager",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3",
+       "3"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "DEPUTY CITY MANAGER/STRATEGIC",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "DEPUTY CITY MANAGER/OPERATIONS",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "DCM/FOUNDATION FOR EXCELLENCE",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "CMO Staff",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "5",
+       "5"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "GRANTS SPECIALIST",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "0",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "FFE COORDINATOR/RESOURCE SPEC",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "0"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "COMMUNICATIONS COORDINATOR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PERFORMANCE AND INNOVATION MANAGER",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "FOUNDATION FOR EXCELLENCE MANAGER",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "0",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "MARKETING & COMMUNICATION SPEC",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "GRANTS SPECIALIST",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "0"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "CMO Administrative Support",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3",
+       "3"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "ADMIN SUPPORT COORDINATOR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "EXECUTIVE ASSISTANT TO THE CITY MANAGER",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "EXECUTIVE ASSISTANT TO THE CMO",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Security Associate",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2",
+       "2"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "City Attorney",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "7",
+       "7"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "City Attorney",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "7",
+       "7"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "City Clerk",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "6",
+       "7"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "City Clerk Administration",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2",
+       "3"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "City Clerk",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "CITY CLERK",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Deputy City Clerk",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "DEPUTY CITY CLERK/OFFICE MGR",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Coordinator",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "1"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Elections",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2",
+       "2"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Elections Specialist",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "ELECTIONS SPECIALIST",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Elections Coordinator",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Records",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2",
+       "2"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Community Planning & Economic Development",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "41",
+       "41"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Planning",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "5",
+       "5"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "City Planner",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "CITY PLANNER",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Assistant City Planner",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "ASSISTANT CITY PLANNER",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Neighborhood Activator",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "NEIGHBORHOOD ACTIVATOR",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Planner",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2",
+       "2"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Community Development",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "8",
+       "8"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "CPED Director",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "COMMUNITY PLANNING & ECONOMIC DEVELOPMENT DIRECTOR",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Community Investment Mgr",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "COMMUNITY INVESTMENT MANAGER",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Program Finance Superv",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PROGRAM FINANCE SUPV",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Coordinator",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3",
+       "3"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "SHARED PROSPERITY SPK COORD",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "HISTORIC PRESERVATION COORD",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "COMMUNITY DEVELOPMENT COORDINATOR",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "CPED Administrative Support",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2",
+       "2"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Code Enforcement",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "24",
+       "24"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Coordinator",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2",
+       "2"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "ACCOUNTS/RENTAL REGISTRATION COORD",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "HOUSING DEVELOPMENT COORDINATOR",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Code/Permit/Zoning",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "5",
+       "5"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "CODE ADMIN RECORDS CLK/CASHIER",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "ZONING INSPECTOR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "CODE PERMIT TECHNICIAN",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "CD COMPLIANCE SPECIALIST I",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "CODE ENFORCEMENT & HOUSING SUP",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Bldg Inspct/Plan Review",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "8",
+       "8"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "BUILDING INSP FIRE SUPPRESS/PLAN REVIEW",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PLUMBING INSPECTOR / PLAN REVIEWER",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "MECHANICAL INSPECTOR/PLAN REV",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "SR ELECTRICAL INSPECTOR/PLAN REV",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "ELECTRICAL INSPECTOR/PLAN REV",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "BLDG INSPCT/PLN RVW REHAB TECH",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "BLDG INSPCT/PLAN REVIEW",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "BUILDING OFFICIAL",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Code Compliance Inspector I, II",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "4",
+       "4"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "CODE COMPLIANCE INSPECTOR I",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "CODE COMPLIANCE INSPECTOR II",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "CODE COMPLIANCE INSPECTOR II",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "CODE COMPLIANCE INSPECTOR II",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Housing Inspector II",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "5",
+       "5"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Economic Development",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "4",
+       "4"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Diversity Equity & Inclusion",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "2"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Diversity Equity & Inclusion",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "2"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Human Resources",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "6",
+       "6"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Human Resources",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "6",
+       "6"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Information Technology",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "15",
+       "15"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Information Technology",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "15",
+       "15"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Internal Auditor",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Internal Auditor",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Management Services",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "31",
+       "31"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Budget and Accounting",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "6",
+       "6"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Budget/Accounting Manager",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "ACCOUNTING & BUDGET DIVISION MANAGER",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Budget/Accounting Specialist",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2",
+       "2"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "BUDGET & ACCOUNTING SPECIALIST",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "ACCOUNTING SPECIALIST",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Senior Accountant",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3",
+       "3"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Financial Services",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "6",
+       "6"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Accts Pay/Payroll Supr",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "ACCOUNTS PAYABLE/PAYROLL SUPER",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Financial Specialist",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "FINANCIAL SPECIALIST",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Accounts Coordinator",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "4",
+       "4"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Mmgt Services Administration",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3",
+       "3"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Mmgt Services Administration",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3",
+       "3"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Purchasing",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "4",
+       "4"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Purchasing",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PURCHASING DIVISION MANAGER",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Buyer",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3",
+       "3"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Treasury",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "12",
+       "12"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Parks & Recreation",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "17",
+       "17"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Parks",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "8",
+       "8"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Parks",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3",
+       "3"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "LANDSCAPE COORDINATOR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "P&R BLDG AND GROUNDS TECH",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PARKS SUPERVISOR",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Parks Coordinator",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "5",
+       "5"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Recreation",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "9",
+       "9"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Public Safety",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "294",
+       "295"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Public Safety Administration",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "10",
+       "10"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Public Safety Chief",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY CHIEF",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Public Safety Assistant Chief",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "4",
+       "4"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY ASSISTANT CHIEF",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY ASSISTANT CHIEF",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY ASSISTANT CHIEF INVESTIGATIONS",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY ASSISTANT CHIEF STRATEGIC PLANNING",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Executive Lieutenant",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "EXECUTIVE LIEUTENANT KDPS",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Public Safety Sergeant 42 HR",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY SERGEANT 42 HOUR",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Public Information Officer",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC INFORMATION OFFICER",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "0",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC INFORMATION OFFICER",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "0"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Executive Secretary",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "EXECUTIVE SECRETARY",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Community Collaborator",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "COPS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "25",
+       "26"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Executive Lieutenant KDPS",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "EXECUTIVE LIEUTENANT KDPS",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Public Safety Sergeant 42 HR",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "4",
+       "4"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY SERGEANT 42 HOUR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY SERGEANT 42 HOUR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY SERGEANT 42 HOUR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY SERGEANT 42 HOUR",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Public Safety Officer II 42 HR",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "19",
+       "19"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "KVET Operations Coordinator",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "KVET OPERATIONS COORDINATOR",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Community Coordinator",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "1"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Operations",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "203",
+       "203"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Public Safety Captain",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY CAPTAIN 42 HOUR",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Executive Lieutenant 42 HR",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2",
+       "2"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "EXECUTIVE LIEUTENANT KDPS",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "EXECUTIVE LIEUTENANT KDPS",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Senior Public Safety Lieutenant 42 HR",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2",
+       "2"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "SR PUBLIC SAFETY LIEUTENANT 42",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "0"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "SR PUBLIC SAFETY LIEUTENANT 42",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "SR PUBLIC SAFETY LIEUTENANT 42",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "0",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Public Safety Lieutenant 42 HR",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "7",
+       "7"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY LIEUTENANT 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY LIEUTENANT 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY LIEUTENANT 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY LIEUTENANT 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY LIEUTENANT 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY LIEUTENANT 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY LIEUTENANT 42 HR",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Public Safety Sergeant 42 HR",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "25",
+       "25"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY SERGEANT 42 HOUR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY SERGEANT 42 HOUR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY SERGEANT 42 HOUR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY SERGEANT 42 HOUR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY SERGEANT 42 HOUR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY SERGEANT 42 HOUR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY SERGEANT 42 HOUR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY SERGEANT 42 HOUR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY SERGEANT 42 HOUR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY SERGEANT 42 HOUR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY SERGEANT 42 HOUR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY SERGEANT 42 HOUR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY SERGEANT 42 HOUR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY SERGEANT 42 HOUR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY SERGEANT 42 HOUR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY SERGEANT 42 HOUR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY SERGEANT 42 HOUR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY SERGEANT 42 HOUR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY SERGEANT 42 HOUR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY SERGEANT 42 HOUR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY SERGEANT 42 HOUR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY SERGEANT 42 HOUR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY SERGEANT 42 HOUR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY SERGEANT 42 HOUR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY SERGEANT 42 HOUR",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Public Safety Officer II 42 HR",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "121",
+       "120"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "0"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 42 HR",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Fire Marshal",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2",
+       "2"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "FIRE MARSHAL",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "FIRE MARSHAL",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Fire Lieutenant 56 HR",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3",
+       "3"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "FIRE LIEUTENANT 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "FIRE LIEUTENANT 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "FIRE LIEUTENANT 56 HR",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Public Safety Officer II 56 HR",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "39",
+       "40"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY OFFICER II 56 HR",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "0",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Operations Division Secretary",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Criminal Intelligence",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "28",
+       "28"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Public Safety Captain",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY CAPTAIN 42 HOUR",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Public Safety Sergeant 42 HR",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2",
+       "2"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY SERGEANT 42 HOUR",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "PUBLIC SAFETY SERGEANT 42 HOUR",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Detective",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "16",
+       "16"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "DETECTIVE",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "DETECTIVE",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "DETECTIVE",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "DETECTIVE",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "DETECTIVE",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "DETECTIVE",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "DETECTIVE",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "DETECTIVE",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "DETECTIVE",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "DETECTIVE",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "DETECTIVE",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "DETECTIVE",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "DETECTIVE",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "DETECTIVE",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "DETECTIVE",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "DETECTIVE",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Polygraph Examiner",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "POLYGRAPH EXAMINER",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Crime Lab Specialist II",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2",
+       "2"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "CRIME LAB SPECIALIST II",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "CRIME LAB SPECIALIST II",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Lab Technician I",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3",
+       "3"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "LAB TECHNICIAN I",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "LAB TECHNICIAN I",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "LAB TECHNICIAN I",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "CID Division Secretary",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2",
+       "2"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "CID DIVISION SECRETARY",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 4,
+      "label": "CID DIVISION SECRETARY",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "CSO Investigative Aide",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "1"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Support Services",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "28",
+       "28"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Public Services",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "220",
+       "220"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Part Time",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "9",
+       "8"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "City Clerk",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "0"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "City Clerk",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "311 Customer Service",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2",
+       "1"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "311 Part Time",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2",
+       "1"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Human Resources",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "1"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Human Resources",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "1"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Public Safety",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "6",
+       "6"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "671",
+       "673"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nFTE Count\nData\nCollapse All\t2020 Allocated FTE\t2021 Allocated FTE\nFull Time\t662\t665\n311 Customer Service\t9\t9\n311 Customer Service\t9\t9\n311 Customer Serv Supervisor\t1\t1\n\n311 CUSTOMER SERV SUPERVISOR\n\t1\t1\nExperience Ambassador\t7\t7\n\nEXPERIENCE AMBASSADOR\n\t1\t1\n\nEXPERIENCE AMBASSADOR\n\t1\t1\n\nEXPERIENCE AMBASSADOR\n\t1\t1\n\nEXPERIENCE AMBASSADOR\n\t1\t1\n\nEXPERIENCE AMBASSADOR\n\t1\t1\n\nEXPERIENCE AMBASSADOR\n\t1\t1\n\nEXPERIENCE AMBASSADOR\n\t1\t1\n311 Support Specialist\t1\t1\nCity Administration\t14\t14\nCity Administration\t14\t14\nCity Manager\t1\t1\n\nCITY MANAG"
+   },
+   "clicks": 81,
+   "export_csv": "embed-03-export.csv"
+  }
+ ]
+}

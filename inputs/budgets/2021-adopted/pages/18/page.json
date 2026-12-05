@@ -1,0 +1,652 @@
+{
+ "n": 18,
+ "page_id": "fFo0sAmeh",
+ "title": "15.01 - City Manager's Office",
+ "url": "https://stories.opengov.com/kalamazoocity/published/fFo0sAmeh",
+ "toc_section_guess": "15.01 - City Manager's Office",
+ "images": [],
+ "embeds": [
+  {
+   "k": 1,
+   "src": "https://kalamazoocity.opengov.com/transparency#/49623/accountType=expenses&embed=table&breakdown=types&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=desc&proration=true&saved_view=183251&selection=43EC6B2332F9AA61C546F0DF3927E256&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2021&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "table",
+   "title": "Kalamazoo / FY21 Proposed Budget - FOR BUDGET BOOK",
+   "as_shown": {
+    "cols": [
+     "Collapse All",
+     "2019 Actual",
+     "2020 Adopted Budget",
+     "2020 Amended Budget",
+     "2021 Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Personnel",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 1,129,837",
+       "$ 1,205,738",
+       "$ 1,250,392",
+       "$ 1,108,823"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Salaries/Wages",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "856,192",
+       "929,674",
+       "974,328",
+       "862,942"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Fringe Benefits",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "253,845",
+       "254,164",
+       "254,164",
+       "223,981"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Allowances",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "19,800",
+       "21,900",
+       "21,900",
+       "21,900"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Operating",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "431,951",
+       "550,475",
+       "550,475",
+       "484,418"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Services",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "405,889",
+       "524,818",
+       "524,818",
+       "460,818"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Internal Services and Fees",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "20,712",
+       "20,707",
+       "20,707",
+       "19,700"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Supplies",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "5,350",
+       "4,950",
+       "4,950",
+       "3,900"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Capital",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,257",
+       "5,500",
+       "5,500",
+       "5,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Capital",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,257",
+       "5,500",
+       "5,500",
+       "5,000"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 1,563,045",
+       "$ 1,761,713",
+       "$ 1,806,367",
+       "$ 1,598,241"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nExpenses\nGeneral\nCity Manager's Office\nData\nCollapse All\t2019 Actual\t2020 Adopted Budget\t2020 Amended Budget\t2021 Budget\nPersonnel\t$ 1,129,837\t$ 1,205,738\t$ 1,250,392\t$ 1,108,823\nSalaries/Wages\t856,192\t929,674\t974,328\t862,942\nFringe Benefits\t253,845\t254,164\t254,164\t223,981\nAllowances\t19,800\t21,900\t21,900\t21,900\nOperating\t431,951\t550,475\t550,475\t484,418\nServices\t405,889\t524,818\t524,818\t460,818\nInternal Services and Fees\t20,712\t20,707\t20,707\t19,700\nSupplies\t5,350\t4,950\t4,950\t3,900\nCapital\t1,257\t5,500\t5,500\t5,000\nCapital\t1,257\t5"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2019 Actual",
+     "2020 Adopted Budget",
+     "2020 Amended Budget",
+     "2021 Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Personnel",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 1,129,837",
+       "$ 1,205,738",
+       "$ 1,250,392",
+       "$ 1,108,823"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Salaries/Wages",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "856,192",
+       "929,674",
+       "974,328",
+       "862,942"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Base Pay",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "843,208",
+       "908,174",
+       "952,828",
+       "841,442"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Temporary Pay",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "9,487",
+       "20,000",
+       "20,000",
+       "20,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Bonus Pay",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1,440",
+       "1,500",
+       "1,500",
+       "1,500"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Overtime",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "2,057",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Fringe Benefits",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "253,845",
+       "254,164",
+       "254,164",
+       "223,981"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Health Care",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "124,871",
+       "124,870",
+       "124,870",
+       "109,008"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Employer Social Security",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "62,753",
+       "62,101",
+       "62,101",
+       "55,514"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Fringe Benefits",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "17,765",
+       "18,648",
+       "18,648",
+       "17,250"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Defined Retiree Health Contribution",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "15,735",
+       "18,200",
+       "18,200",
+       "14,300"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Deferred Compensation",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "14,382",
+       "13,645",
+       "13,645",
+       "12,622"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Dental Insurance",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "9,858",
+       "8,930",
+       "8,930",
+       "8,037"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Workers' Compensation",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "6,764",
+       "5,640",
+       "5,640",
+       "5,217"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Group Life Insurance",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1,716",
+       "2,130",
+       "2,130",
+       "2,034"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Allowances",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "19,800",
+       "21,900",
+       "21,900",
+       "21,900"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Operating",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "431,951",
+       "550,475",
+       "550,475",
+       "484,418"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Services",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "405,889",
+       "524,818",
+       "524,818",
+       "460,818"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Outside Contractual Services",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "280,155",
+       "405,000",
+       "394,469",
+       "333,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Local Initiatives & Contributions",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "50,000",
+       "50,000",
+       "50,000",
+       "50,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Travel & Professional Development",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "40,490",
+       "31,700",
+       "31,700",
+       "28,700"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Memberships And Dues",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "23,255",
+       "28,818",
+       "39,349",
+       "28,318"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Utilities & Services",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "8,947",
+       "5,500",
+       "5,500",
+       "5,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Interest & Rents",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "2,931",
+       "3,300",
+       "3,300",
+       "3,300"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Software",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "12,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Other Services And Charges",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "111",
+       "500",
+       "500",
+       "500"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Internal Services and Fees",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "20,712",
+       "20,707",
+       "20,707",
+       "19,700"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "General Insurance",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "20,712",
+       "20,707",
+       "20,707",
+       "19,700"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Supplies",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "5,350",
+       "4,950",
+       "4,950",
+       "3,900"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Capital",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,257",
+       "5,500",
+       "5,500",
+       "5,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Capital",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,257",
+       "5,500",
+       "5,500",
+       "5,000"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 1,563,045",
+       "$ 1,761,713",
+       "$ 1,806,367",
+       "$ 1,598,241"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nExpenses\nGeneral\nCity Manager's Office\nData\nCollapse All\t2019 Actual\t2020 Adopted Budget\t2020 Amended Budget\t2021 Budget\nPersonnel\t$ 1,129,837\t$ 1,205,738\t$ 1,250,392\t$ 1,108,823\nSalaries/Wages\t856,192\t929,674\t974,328\t862,942\n\nBase Pay\n\t843,208\t908,174\t952,828\t841,442\n\nTemporary Pay\n\t9,487\t20,000\t20,000\t20,000\n\nBonus Pay\n\t1,440\t1,500\t1,500\t1,500\n\nOvertime\n\t2,057\t0\t0\t0\nFringe Benefits\t253,845\t254,164\t254,164\t223,981\n\nHealth Care\n\t124,871\t124,870\t124,870\t109,008\n\nEmployer Social Security\n\t62,753\t62,101\t62,101\t55,514\n\nFringe Ben"
+   },
+   "clicks": 4,
+   "export_csv": "embed-01-export.csv"
+  },
+  {
+   "k": 2,
+   "src": "https://kalamazoocity.opengov.com/transparency#/49906/accountType=fteCount&embed=table&breakdown=types&currentYearAmount=cumulative&currentYearPeriod=years&graph=pie&legendSort=coa&proration=true&saved_view=183282&selection=FE0B0C0EDDAF3BA71243C7084DB6C445&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2021&selectedDataSetIndex=1&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "table",
+   "title": "Kalamazoo / FY 2020 - 2021 FTE Report",
+   "as_shown": {
+    "cols": [
+     "Expand All",
+     "2020 Allocated FTE",
+     "2021 Allocated FTE"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Full Time",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "10",
+       "9"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "10",
+       "9"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nFTE Count\nCity Manager's Office\nData\nExpand All\t2020 Allocated FTE\t2021 Allocated FTE\nFull Time\t10\t9\nTotal\t10\t9\n2021\nAllocated FTE"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2020 Allocated FTE",
+     "2021 Allocated FTE"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Full Time",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "10",
+       "9"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "City Administration",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "9",
+       "9"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "City Administration",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "9",
+       "9"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Diversity Equity & Inclusion",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1",
+       "0"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "10",
+       "9"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nFTE Count\nCity Manager's Office\nData\nCollapse All\t2020 Allocated FTE\t2021 Allocated FTE\nFull Time\t10\t9\nCity Administration\t9\t9\nCity Administration\t9\t9\nDiversity Equity & Inclusion\t1\t0\nTotal\t10\t9\n2021\nAllocated FTE"
+   },
+   "clicks": 2,
+   "export_csv": "embed-02-export.csv"
+  }
+ ]
+}

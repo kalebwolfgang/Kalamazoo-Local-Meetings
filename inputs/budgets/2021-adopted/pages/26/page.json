@@ -1,0 +1,1100 @@
+{
+ "n": 26,
+ "page_id": "yf4iW8AI7",
+ "title": "15.09 - Community Planning & Economic Development",
+ "url": "https://stories.opengov.com/kalamazoocity/published/yf4iW8AI7",
+ "toc_section_guess": "15.09 - Community Planning & Economic Development",
+ "images": [],
+ "embeds": [
+  {
+   "k": 1,
+   "src": "https://kalamazoocity.opengov.com/transparency#/49623/accountType=expenses&embed=table&breakdown=types&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=desc&proration=true&saved_view=186536&selection=1BC6440FD84EF893119420A485B80412&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2021&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "table",
+   "title": "Kalamazoo / FY21 Proposed Budget - FOR BUDGET BOOK",
+   "as_shown": {
+    "cols": [
+     "Expand All",
+     "2019 Actual",
+     "2020 Adopted Budget",
+     "2020 Amended Budget",
+     "2021 Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Personnel",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "$ 1,879,851",
+       "$ 2,289,906",
+       "$ 2,322,309",
+       "$ 2,566,237"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Operating",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "822,027",
+       "821,079",
+       "821,079",
+       "842,397"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Capital",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "10,471",
+       "12,000",
+       "12,000",
+       "2,200"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 2,712,348",
+       "$ 3,122,985",
+       "$ 3,155,388",
+       "$ 3,410,834"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nExpenses\nGeneral\nCommunity Planning & Economic Development\nData\nExpand All\t2019 Actual\t2020 Adopted Budget\t2020 Amended Budget\t2021 Budget\nPersonnel\t$ 1,879,851\t$ 2,289,906\t$ 2,322,309\t$ 2,566,237\nOperating\t822,027\t821,079\t821,079\t842,397\nCapital\t10,471\t12,000\t12,000\t2,200\nTotal\t$ 2,712,348\t$ 3,122,985\t$ 3,155,388\t$ 3,410,834\n2021\nBudget"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2019 Actual",
+     "2020 Adopted Budget",
+     "2020 Amended Budget",
+     "2021 Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Personnel",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 1,879,851",
+       "$ 2,289,906",
+       "$ 2,322,309",
+       "$ 2,566,237"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Salaries/Wages",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,339,760",
+       "1,652,406",
+       "1,684,809",
+       "1,928,318"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Base Pay",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1,333,732",
+       "1,645,390",
+       "1,677,793",
+       "1,921,752"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Overtime",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1,898",
+       "3,971",
+       "3,971",
+       "3,521"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Bonus Pay",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "4,130",
+       "3,045",
+       "3,045",
+       "3,045"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Fringe Benefits",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "532,789",
+       "630,850",
+       "630,850",
+       "711,269"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Health Care",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "292,674",
+       "346,514",
+       "346,514",
+       "379,711"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Employer Social Security",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "102,877",
+       "125,749",
+       "125,749",
+       "146,370"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Defined Retiree Health Contribution",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "38,731",
+       "52,000",
+       "52,000",
+       "60,710"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Fringe Benefits",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "27,236",
+       "33,793",
+       "33,793",
+       "39,396"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Workers' Compensation",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "27,927",
+       "25,871",
+       "25,871",
+       "31,546"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Dental Insurance",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "24,654",
+       "22,525",
+       "22,525",
+       "25,368"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Deferred Compensation",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "15,607",
+       "20,774",
+       "20,774",
+       "23,910"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Group Life Insurance",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "3,083",
+       "3,624",
+       "3,624",
+       "4,259"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Allowances",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "7,302",
+       "6,650",
+       "6,650",
+       "6,650"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Allowance",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "7,302",
+       "6,650",
+       "6,650",
+       "6,650"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Salary Reserves and Variances",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "-80,000"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Operating",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "822,027",
+       "821,079",
+       "821,079",
+       "842,397"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Services",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "676,034",
+       "767,193",
+       "766,193",
+       "788,247"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Outside Contractual Services",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "315,826",
+       "219,000",
+       "217,200",
+       "223,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Local Initiatives & Contributions",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "203,364",
+       "215,000",
+       "215,000",
+       "215,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Interest & Rents",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "80,554",
+       "222,576",
+       "222,576",
+       "223,376"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Travel & Professional Development",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "46,693",
+       "58,656",
+       "58,656",
+       "52,115"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Other Services And Charges",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "9,877",
+       "18,515",
+       "19,315",
+       "47,664"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Utilities & Services",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "13,110",
+       "21,030",
+       "21,030",
+       "16,512"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Memberships And Dues",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "6,023",
+       "10,916",
+       "10,916",
+       "9,080"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Vehicle Maintenance",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "587",
+       "1,500",
+       "1,500",
+       "1,500"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Internal Services and Fees",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "114,105",
+       "22,986",
+       "22,986",
+       "21,900"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Overhead Allocations",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "91,125",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "General Insurance",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "22,980",
+       "22,986",
+       "22,986",
+       "21,900"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Supplies",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "31,887",
+       "30,900",
+       "31,900",
+       "32,250"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Capital",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "10,471",
+       "12,000",
+       "12,000",
+       "2,200"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Capital",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "10,471",
+       "12,000",
+       "12,000",
+       "2,200"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 2,712,348",
+       "$ 3,122,985",
+       "$ 3,155,388",
+       "$ 3,410,834"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nExpenses\nGeneral\nCommunity Planning & Economic Development\nData\nCollapse All\t2019 Actual\t2020 Adopted Budget\t2020 Amended Budget\t2021 Budget\nPersonnel\t$ 1,879,851\t$ 2,289,906\t$ 2,322,309\t$ 2,566,237\nSalaries/Wages\t1,339,760\t1,652,406\t1,684,809\t1,928,318\n\nBase Pay\n\t1,333,732\t1,645,390\t1,677,793\t1,921,752\n\nOvertime\n\t1,898\t3,971\t3,971\t3,521\n\nBonus Pay\n\t4,130\t3,045\t3,045\t3,045\nFringe Benefits\t532,789\t630,850\t630,850\t711,269\n\nHealth Care\n\t292,674\t346,514\t346,514\t379,711\n\nEmployer Social Security\n\t102,877\t125,749\t125,749\t146,370\n\nD"
+   },
+   "clicks": 8,
+   "export_csv": "embed-01-export.csv"
+  },
+  {
+   "k": 2,
+   "src": "https://kalamazoocity.opengov.com/transparency#/49623/accountType=expenses&embed=table&breakdown=1d50a056-b432-42a4-8a9b-d29f0c3b49c9&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=desc&proration=true&saved_view=186886&selection=254FFFCE7DD5EF9E40B2873F3E17E2A7&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2021&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "table",
+   "title": "Kalamazoo / FY21 Proposed Budget - FOR BUDGET BOOK",
+   "as_shown": {
+    "cols": [
+     "Collapse All",
+     "2019 Actual",
+     "2020 Adopted Budget",
+     "2020 Amended Budget",
+     "2021 Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Community",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 2,712,348",
+       "$ 3,122,985",
+       "$ 3,155,388",
+       "$ 3,410,834"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Community Planning and Development",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2,403,887",
+       "2,859,382",
+       "2,882,284",
+       "2,993,371"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Code Administration",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "1,674,426",
+       "1,910,883",
+       "1,943,286",
+       "2,015,550"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Planning",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "723,105",
+       "945,499",
+       "935,999",
+       "974,821"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Community Development",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "6,356",
+       "3,000",
+       "3,000",
+       "3,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Economic Development",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "308,461",
+       "263,603",
+       "273,103",
+       "417,464"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 2,712,348",
+       "$ 3,122,985",
+       "$ 3,155,388",
+       "$ 3,410,834"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nPrograms\nGeneral\nCommunity Planning & Economic Development\nExpenses\nData\nCollapse All\t2019 Actual\t2020 Adopted Budget\t2020 Amended Budget\t2021 Budget\nCommunity\t$ 2,712,348\t$ 3,122,985\t$ 3,155,388\t$ 3,410,834\nCommunity Planning and Development\t2,403,887\t2,859,382\t2,882,284\t2,993,371\nCode Administration\t1,674,426\t1,910,883\t1,943,286\t2,015,550\nPlanning\t723,105\t945,499\t935,999\t974,821\nCommunity Development\t6,356\t3,000\t3,000\t3,000\nEconomic Development\t308,461\t263,603\t273,103\t417,464\nTotal\t$ 2,712,348\t$ 3,122,985\t$ 3,155,388\t$ 3,41"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2019 Actual",
+     "2020 Adopted Budget",
+     "2020 Amended Budget",
+     "2021 Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Community",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 2,712,348",
+       "$ 3,122,985",
+       "$ 3,155,388",
+       "$ 3,410,834"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Community Planning and Development",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2,403,887",
+       "2,859,382",
+       "2,882,284",
+       "2,993,371"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Code Administration",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,674,426",
+       "1,910,883",
+       "1,943,286",
+       "2,015,550"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Code Administration - Trades",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "811,403",
+       "1,076,847",
+       "1,109,250",
+       "875,673"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Code Administration - Housing",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "863,022",
+       "834,036",
+       "834,036",
+       "1,139,877"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Planning",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "723,105",
+       "945,499",
+       "935,999",
+       "974,821"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Planning",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "723,105",
+       "945,499",
+       "935,999",
+       "974,821"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Community Development",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "6,356",
+       "3,000",
+       "3,000",
+       "3,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Economic Development",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "308,461",
+       "263,603",
+       "273,103",
+       "417,464"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 2,712,348",
+       "$ 3,122,985",
+       "$ 3,155,388",
+       "$ 3,410,834"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nPrograms\nGeneral\nCommunity Planning & Economic Development\nExpenses\nData\nCollapse All\t2019 Actual\t2020 Adopted Budget\t2020 Amended Budget\t2021 Budget\nCommunity\t$ 2,712,348\t$ 3,122,985\t$ 3,155,388\t$ 3,410,834\nCommunity Planning and Development\t2,403,887\t2,859,382\t2,882,284\t2,993,371\nCode Administration\t1,674,426\t1,910,883\t1,943,286\t2,015,550\n\nCode Administration - Trades\n\t811,403\t1,076,847\t1,109,250\t875,673\n\nCode Administration - Housing\n\t863,022\t834,036\t834,036\t1,139,877\nPlanning\t723,105\t945,499\t935,999\t974,821\n\nPlanning\n\t723"
+   },
+   "clicks": 2,
+   "export_csv": "embed-02-export.csv"
+  },
+  {
+   "k": 3,
+   "src": "https://kalamazoocity.opengov.com/transparency#/49623/accountType=expenses&embed=graph&breakdown=c709b322-0864-4fb1-af05-fa84849b4c30&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=desc&proration=true&saved_view=186888&selection=E0969AB4F7FDB7B4D6B9732A357E14F3&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2021&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "graph",
+   "title": "Kalamazoo / FY21 Proposed Budget - FOR BUDGET BOOK",
+   "as_shown": {
+    "cols": [
+     "Collapse All",
+     "2019 Actual",
+     "2020 Adopted Budget",
+     "2020 Amended Budget",
+     "2021 Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Grants & Donations",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 3,536,900",
+       "$ 1,050,110",
+       "$ 9,164,200",
+       "$ 2,899,507"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Neighborhood and Community Development",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "1,976,076",
+       "757,640",
+       "4,704,561",
+       "442,507"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Economic Development Programs",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "793,562",
+       "250,000",
+       "1,143,658",
+       "2,295,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "General Grants and Donations",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "767,261",
+       "42,469",
+       "3,315,980",
+       "162,000"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "General",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "2,712,348",
+       "3,122,985",
+       "3,155,388",
+       "3,410,834"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 6,249,248",
+       "$ 4,173,095",
+       "$ 12,319,587",
+       "$ 6,310,342"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nGovernmental\nCommunity Planning & Economic Development\nExpenses\nData\nCollapse All\t2019 Actual\t2020 Adopted Budget\t2020 Amended Budget\t2021 Budget\nGrants & Donations\t$ 3,536,900\t$ 1,050,110\t$ 9,164,200\t$ 2,899,507\nNeighborhood and Community Development\t1,976,076\t757,640\t4,704,561\t442,507\nEconomic Development Programs\t793,562\t250,000\t1,143,658\t2,295,000\nGeneral Grants and Donations\t767,261\t42,469\t3,315,980\t162,000\n\nGeneral\n\t2,712,348\t3,122,985\t3,155,388\t3,410,834\nTotal\t$ 6,249,248\t$ 4,173,095\t$ 12,319,587\t$ 6,310,342\n2021\nBudge"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2019 Actual",
+     "2020 Adopted Budget",
+     "2020 Amended Budget",
+     "2021 Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Grants & Donations",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 3,536,900",
+       "$ 1,050,110",
+       "$ 9,164,200",
+       "$ 2,899,507"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Neighborhood and Community Development",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,976,076",
+       "757,640",
+       "4,704,561",
+       "442,507"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "CDBG Grant",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "597,045",
+       "0",
+       "2,888,602",
+       "0"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "CDBG - Programs",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "798,218",
+       "757,640",
+       "757,640",
+       "442,507"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Home Grant",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "397,665",
+       "0",
+       "808,319",
+       "0"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Blight Abatement Fund",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "170,312",
+       "0",
+       "250,000",
+       "0"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Fa\u00e7ade Improvement Program",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "6,668",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "ESG Grant",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "5,005",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Programs (Housing) Revolving Loans",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1,162",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Economic Development Programs",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "793,562",
+       "250,000",
+       "1,143,658",
+       "2,295,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Business Development",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "787,641",
+       "0",
+       "893,658",
+       "1,795,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Economic Initiative Fund",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "0",
+       "250,000",
+       "250,000",
+       "500,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Small Business Revolving Loans",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "5,921",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "General Grants and Donations",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "767,261",
+       "42,469",
+       "3,315,980",
+       "162,000"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "General",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "2,712,348",
+       "3,122,985",
+       "3,155,388",
+       "3,410,834"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 6,249,248",
+       "$ 4,173,095",
+       "$ 12,319,587",
+       "$ 6,310,342"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nGovernmental\nCommunity Planning & Economic Development\nExpenses\nData\nCollapse All\t2019 Actual\t2020 Adopted Budget\t2020 Amended Budget\t2021 Budget\nGrants & Donations\t$ 3,536,900\t$ 1,050,110\t$ 9,164,200\t$ 2,899,507\nNeighborhood and Community Development\t1,976,076\t757,640\t4,704,561\t442,507\n\nCDBG Grant\n\t597,045\t0\t2,888,602\t0\n\nCDBG - Programs\n\t798,218\t757,640\t757,640\t442,507\n\nHome Grant\n\t397,665\t0\t808,319\t0\n\nBlight Abatement Fund\n\t170,312\t0\t250,000\t0\n\nFa\u00e7ade Improvement Program\n\t6,668\t0\t0\t0\n\nESG Grant\n\t5,005\t0\t0\t0\n\nPrograms (Housi"
+   },
+   "clicks": 2,
+   "export_csv": "embed-03-export.csv"
+  },
+  {
+   "k": 4,
+   "src": "https://kalamazoocity.opengov.com/transparency#/49906/accountType=fteCount&embed=table&breakdown=types&currentYearAmount=cumulative&currentYearPeriod=years&graph=pie&legendSort=coa&proration=true&saved_view=183478&selection=E5D69E17822F550D3FB585CA0F04E296&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2021&selectedDataSetIndex=1&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "table",
+   "title": "Kalamazoo / FY 2020 - 2021 FTE Report",
+   "as_shown": {
+    "cols": [
+     "Expand All",
+     "2020 Allocated FTE",
+     "2021 Allocated FTE"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Full Time",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "38",
+       "37"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "38",
+       "37"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nFTE Count\nCommunity Planning & Economic Development\nData\nExpand All\t2020 Allocated FTE\t2021 Allocated FTE\nFull Time\t38\t37\nTotal\t38\t37\n2021\nAllocated FTE"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2020 Allocated FTE",
+     "2021 Allocated FTE"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Full Time",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "38",
+       "37"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Community Planning & Economic Development",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "38",
+       "37"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "38",
+       "37"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nFTE Count\nCommunity Planning & Economic Development\nData\nCollapse All\t2020 Allocated FTE\t2021 Allocated FTE\nFull Time\t38\t37\nCommunity Planning & Economic Development\t38\t37\nTotal\t38\t37\n2021\nAllocated FTE"
+   },
+   "clicks": 1,
+   "export_csv": "embed-04-export.csv"
+  }
+ ]
+}
