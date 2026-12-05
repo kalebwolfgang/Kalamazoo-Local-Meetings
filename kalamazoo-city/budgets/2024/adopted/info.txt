@@ -19,7 +19,7 @@ What is here:
 How the tables and pictures were read:
 - 66 OpenGov breakdown tables were opened to the lowest level OpenGov offers, and the 4 data lists (full-time and part-time headcount, and the 460-line position count shown twice on page 11) were read row by row; the row counts match the count OpenGov shows. Four tables differ from the export by one number each, all rounding: 0.05 in the export of tables 16.4 and 18.1, and -516,777 against -516,778 in tables 19.2 and 19.4.
 - Table pictures: the text was read by software and then checked against each picture by eye on December 3, 2026. Every capital program picture (pages 42 to 47) was matched line by line to the 2024 CIP list PDF (see ../cip/checks.txt). Numeric tables were checked for arithmetic (rows to totals, revenue less expenditure, beginning plus change to ending balance).
-- Page 44 is a page from the FY 2021 Adopted Budget (see below). Judgment call (December 3, 2026): its three Local Streets capital tables (2020 to 2025) are described, not typed in line by line; they will be typed in when the 2021 budget is added.
+- Page 44 is a page from the FY 2021 Adopted Budget (see below). Judgment call (December 3, 2026): its three Local Streets capital tables (2020 to 2025) are described, not typed in line by line; they are now typed in line by line in the 2021 Adopted Budget, page 38 (kalamazoo-city/budgets/2021/adopted/pages/38-17-20-local-streets.md, added December 4, 2026).
 - Photos are described briefly; people are not named unless the page names them.
 
 Checks (December 3, 2026):
