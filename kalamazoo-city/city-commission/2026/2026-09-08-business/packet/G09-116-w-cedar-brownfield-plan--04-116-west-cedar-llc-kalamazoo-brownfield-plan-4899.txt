@@ -385,7 +385,7 @@ Attachment D        Housing Study
 
 [map page: the summary below was written by hand from the page image; the text after it is from the PDF.]
 
-Summary: Figure 1 of the brownfield plan, "Legal Description and Eligible Property Map" (no date shown): an aerial photo with the eligible property outlined and shaded in red on the north side of West Cedar Street, east of South Rose Street, labeled 116 W Cedar Street, Kalamazoo, MI 49007, Parcel ID 06-22-130-004, 0.766 acres. Nearby parcels carry small address labels. The legal description is printed below the photo.
+Summary: Figure 1 of the brownfield plan, "Legal Description and Eligible Property Map" (no date or maker shown): an aerial photo with parcel lines in thin red and a thick red outline, shaded red, around the property on the north side of W. Cedar St. east of S. Rose St. The shaded area takes in the 116 W Cedar St parcel and also the three small lots labeled 427, 431 and 433 S Rose St at its southwest corner. Other parcels are labeled by address: 400 S Rose St; 133 W Lovell St; 404, 416, 420, 426 and 440 S Burdick St; 209 W, 207 W, 131 W, 125 W, 121 W, 117 W and 105 W Cedar St; and 506 S Rose St. A scale bar reads 60 ft; there is no north arrow or legend. Below the photo: 116 W Cedar Street, Kalamazoo, MI 49007, Parcel ID 06-22-130-004, 0.766 acres, and the legal description. Rechecked at full size on 2026-12-05.
 
                                               Figure 1
        Legal Description and Eligible Property Map
@@ -1015,7 +1015,7 @@ Attachment C
 
 [map page: the summary below was written by hand from the page image; the text after it is from the PDF.]
 
-Summary: Attachment C, "Site Plan" for 431 S Rose, Kalamazoo, MI, by Pappageorge Haymes Partners (scale 1" = 30'; no date legible): the new four-story building in the southwest part of the block at S Rose Street and W Cedar Street, with the main entry on S Rose Street, a parking lot north of the building reached from W Cedar Street, existing buildings to the west and north, and S Burdick Street along the top. Green areas mark landscaping.
+Summary: Attachment C, "Site Plan" for 431 S Rose, Kalamazoo, MI, by Pappageorge Haymes Partners, dated 9/9/25 (scale 1" = 30', with a north arrow; the drawing is turned sideways on the page). It shows a new four-story residential building ("New Construction 4-Story Residential", gross building area 13,189 sq ft) at the corner of S Rose Street and W Cedar Street (both two-way, 66 foot public rights of way), with the main entry on S Rose Street, a back entry, mailboxes, a transformer pad and a pet relief area on the parking side. A new lot with 50 parking spaces (two marked accessible), bike storage and a trash enclosure lies between the building and an existing 5-story building, with its entry from W Cedar Street. Toward S Burdick Street are an existing 1-story and an existing 2-story building and an existing surface lot of 23 spaces (hatched). The site area is labeled 50,518 sq ft. Light green marks landscaped areas and trees; the colors are not otherwise explained. Rechecked at full size on 2026-12-05.
 
                                                                                                                 Existing Loading Dock
                                                          Wall on Neighboring |
@@ -1109,6 +1109,8 @@ MJ_ND
                                          Page 66 of 536
 
 --- packet page 67 ---
+
+[cover page, checked against the page image on 2026-12-05: a photo of a five-story apartment building with "530 ROSE" over the entrance and "NOW TOURING" and "NOW LEASING" signs, and the UPJOHN REGIONAL logo (a dotted map of Michigan). The text below is from the PDF.]
 
 Kalamazoo County
 Housing Plan Updates
@@ -1255,6 +1257,15 @@ Introduction
        any direction at any point in their lives. A healthy community has
 
        Image 1: Housing Continuum
+
+       [chart typed in by hand from the page image on 2026-12-05: eight colored circles with building icons sit over eight labels, left to right:
+       HOMELESS, EMERGENCY HOUSING, TRANSITIONAL HOUSING, COMMUNITY HOUSING, AFFORDABLE RENTAL, AFFORDABLE HOME OWNERSHIP, MARKET RENTAL, MARKET HOME.
+       Dashed arrows above and below the row show example moves between stages. Labels on the arrows above the row: "Got evicted"
+       with "(domestic abuse/financially struggling/addiction/illness/mental health)" under it; "Family connects with services"; "Needed shelter";
+       "Increased income"; "Improved employment"; "Stability"; "Established savings". Labels on the arrows below the row: "Help with addictions"
+       and "Release from incarceration"; "Individual connects to services"; "Completing education"; "Severe illness or job loss"; "Retired";
+       "Loss of partner". The start and end of each arrow are not typed in. Caption under the chart: "These are a few examples of how people might
+       move within the housing continuum."]
 
                                                                                                                      Source: Housing Continuum Image Courtesy
                                                                                                                      of United Way of Halifax (Canada)
