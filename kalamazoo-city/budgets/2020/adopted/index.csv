@@ -1,0 +1,46 @@
+order,section_group,title,file,pdf_pages,printed_pages,pictures_and_charts
+01,Front matter,Cover and title pages,pages/01-cover-and-title-pages.md,1-3,,1
+02,Front matter,Table of contents,pages/02-table-of-contents.md,4-5,,0
+03,Front matter,City elected officials and administration,pages/03-city-elected-officials-and-administration.md,6,,1
+04,Front matter,City organizational chart,pages/04-city-organizational-chart.md,7-8,,2
+05,City Manager's transmittal,City Manager's transmittal,pages/05-city-managers-transmittal.md,9-14,6-11,3
+06,City Manager's transmittal,Budget policies,pages/06-budget-policies.md,15-26,12-23,0
+07,City Manager's transmittal,Budget calendar,pages/07-budget-calendar.md,27-28,24-25,1
+08,City Manager's transmittal,Community profile,pages/08-community-profile.md,29-34,26-31,0
+09,Budget summary,Budget overview,pages/09-budget-overview.md,35-43,32-40,11
+10,Budget summary,"Summary of expenditures, all funds",pages/10-summary-of-expenditures-all-funds.md,44,41,0
+11,Budget summary,"Summary of revenues and expenditures by category, by all fund types",pages/11-revenues-and-expenditures-by-category.md,45-46,42-43,0
+12,Budget summary,"Projected fund balance, all funds",pages/12-projected-fund-balance-all-funds.md,47-49,44-46,0
+13,Budget summary,Position comparison,pages/13-position-comparison.md,50-58,47-55,0
+14,Budget summary,Taxable values and levy projections,pages/14-taxable-values-and-levy-projections.md,59,56,0
+15,Budget summary,Debt service schedule,pages/15-debt-service-schedule.md,60,57,0
+16,Budget summary,General Fund operating budget summary and five-year fiscal plan,pages/16-general-fund-five-year-plan.md,61,58,0
+17,Budget summary,Major Streets budget summary and five-year fiscal plan,pages/17-major-streets-five-year-plan.md,62,59,0
+18,Budget summary,Local Streets budget summary and five-year fiscal plan,pages/18-local-streets-five-year-plan.md,63,60,0
+19,Budget summary,Capital Improvement Program and five-year fiscal plan,pages/19-capital-improvement-program-five-year-plan.md,64,61,0
+20,Budget by fund,General Fund,pages/20-general-fund.md,65-69,62-66,0
+21,Budget by fund,Special revenue funds,pages/21-special-revenue-funds.md,70-72,67-69,0
+22,Budget by fund,Special revenue grants and donations funds,pages/22-special-revenue-grants-and-donations-funds.md,73-75,70-72,0
+23,Budget by fund,Enterprise funds,pages/23-enterprise-funds.md,76,73,0
+24,Budget by fund,Pension administration,pages/24-pension-administration.md,77,74,0
+25,Budget by fund,OPEB trust fund,pages/25-opeb-trust-fund.md,78,75,0
+26,Budget by fund,Internal service funds,pages/26-internal-service-funds.md,79-80,76-77,1
+27,Budget by department,City Administration,pages/27-city-administration.md,81,78,0
+28,Budget by department,City Attorney,pages/28-city-attorney.md,82,79,0
+29,Budget by department,City Clerk,pages/29-city-clerk.md,83,80,0
+30,Budget by department,Internal Auditor,pages/30-internal-auditor.md,84,81,0
+31,Budget by department,311 Customer Service,pages/31-311-customer-service.md,85,82,0
+32,Budget by department,Human Resources,pages/32-human-resources.md,86,83,0
+33,Budget by department,Information Technology,pages/33-information-technology.md,87,84,0
+34,Budget by department,Management Services Department,pages/34-management-services.md,88,85,0
+35,Budget by department,Public Safety Department,pages/35-public-safety.md,89,86,0
+36,Budget by department,Public Services Department,pages/36-public-services.md,90-97,87-94,0
+37,Budget by department,Community Planning and Economic Development,pages/37-community-planning-and-economic-development.md,98,95,0
+38,Budget by department,Parks and Recreation Department,pages/38-parks-and-recreation.md,99-100,96-97,1
+39,Five year capital summaries,Capital Improvement Program budget and funding summaries,pages/39-capital-improvement-program-capital-summaries.md,101-103,98-100,0
+40,Five year capital summaries,Major Streets capital budget and funding summaries,pages/40-major-streets-capital-summaries.md,104-106,101-103,0
+41,Five year capital summaries,Local Streets capital budget and funding summaries,pages/41-local-streets-capital-summaries.md,107-109,104-106,0
+42,Five year capital summaries,Wastewater capital budget and funding summaries,pages/42-wastewater-capital-summaries.md,110-112,107-109,0
+43,Five year capital summaries,Water capital budget and funding summaries,pages/43-water-capital-summaries.md,113-116,110-113,0
+44,Appendix,Acronyms,pages/44-acronyms.md,117-118,114-115,0
+45,Appendix,Glossary,pages/45-glossary.md,119-122,116-119,0
