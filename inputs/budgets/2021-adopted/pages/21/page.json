@@ -1,0 +1,308 @@
+{
+ "n": 21,
+ "page_id": "4q1Vkx7Kq",
+ "title": "15.04 - Diversity Equity & Inclusion",
+ "url": "https://stories.opengov.com/kalamazoocity/published/4q1Vkx7Kq",
+ "toc_section_guess": "15.04 - Diversity Equity & Inclusion",
+ "images": [],
+ "embeds": [
+  {
+   "k": 1,
+   "src": "https://kalamazoocity.opengov.com/transparency#/49623/accountType=expenses&embed=table&breakdown=types&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=coa&proration=true&saved_view=184011&selection=0BBDA0BDB971ED39B1043ACB9AC453A3&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2021&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "table",
+   "title": "Kalamazoo / FY21 Proposed Budget - FOR BUDGET BOOK",
+   "as_shown": {
+    "cols": [
+     "Expand All",
+     "2019 Actual",
+     "2020 Adopted Budget",
+     "2020 Amended Budget",
+     "2021 Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Personnel",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "$ 0",
+       "$ 0",
+       "$ 0",
+       "$ 219,520"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Operating",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "60,650"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Capital",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "3,250"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 0",
+       "$ 0",
+       "$ 0",
+       "$ 283,420"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nExpenses\nDiversity Equity and Inclusion\nData\nExpand All\t2019 Actual\t2020 Adopted Budget\t2020 Amended Budget\t2021 Budget\nPersonnel\t$ 0\t$ 0\t$ 0\t$ 219,520\nOperating\t0\t0\t0\t60,650\nCapital\t0\t0\t0\t3,250\nTotal\t$ 0\t$ 0\t$ 0\t$ 283,420\n2021\nBudget"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2019 Actual",
+     "2020 Adopted Budget",
+     "2020 Amended Budget",
+     "2021 Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Personnel",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 0",
+       "$ 0",
+       "$ 0",
+       "$ 219,520"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Salaries/Wages",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "168,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Base Pay",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "168,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Fringe Benefits",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "51,520"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Operating",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "60,650"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Supplies",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "450"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Office Supplies",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "250"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Other Supplies",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "200"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Services",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "60,200"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Capital",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "3,250"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Capital",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "3,250"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 0",
+       "$ 0",
+       "$ 0",
+       "$ 283,420"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nExpenses\nDiversity Equity and Inclusion\nData\nCollapse All\t2019 Actual\t2020 Adopted Budget\t2020 Amended Budget\t2021 Budget\nPersonnel\t$ 0\t$ 0\t$ 0\t$ 219,520\nSalaries/Wages\t0\t0\t0\t168,000\n\nBase Pay\n\t0\t0\t0\t168,000\nFringe Benefits\t0\t0\t0\t51,520\nOperating\t0\t0\t0\t60,650\nSupplies\t0\t0\t0\t450\n\nOffice Supplies\n\t0\t0\t0\t250\n\nOther Supplies\n\t0\t0\t0\t200\nServices\t0\t0\t0\t60,200\nCapital\t0\t0\t0\t3,250\nCapital\t0\t0\t0\t3,250\nTotal\t$ 0\t$ 0\t$ 0\t$ 283,420\n2021\nBudget"
+   },
+   "clicks": 5,
+   "export_csv": "embed-01-export.csv"
+  },
+  {
+   "k": 2,
+   "src": "https://kalamazoocity.opengov.com/transparency#/49906/accountType=fteCount&embed=table&breakdown=types&currentYearAmount=cumulative&currentYearPeriod=years&graph=pie&legendSort=coa&proration=true&saved_view=184010&selection=AF86D89F0C60F9944459A5462D58C1EA&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2021&selectedDataSetIndex=1&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "table",
+   "title": "Kalamazoo / FY 2020 - 2021 FTE Report",
+   "as_shown": {
+    "cols": [
+     "Expand All",
+     "2020 Allocated FTE",
+     "2021 Allocated FTE"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Full Time",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "0",
+       "2"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "0",
+       "2"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nFTE Count\nDiversity Equity and Inclusion\nData\nExpand All\t2020 Allocated FTE\t2021 Allocated FTE\nFull Time\t0\t2\nTotal\t0\t2\n2021\nAllocated FTE"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2020 Allocated FTE",
+     "2021 Allocated FTE"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Full Time",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "2"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Diversity Equity & Inclusion",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "2"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "0",
+       "2"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nFTE Count\nDiversity Equity and Inclusion\nData\nCollapse All\t2020 Allocated FTE\t2021 Allocated FTE\nFull Time\t0\t2\nDiversity Equity & Inclusion\t0\t2\nTotal\t0\t2\n2021\nAllocated FTE"
+   },
+   "clicks": 1,
+   "export_csv": "embed-02-export.csv"
+  }
+ ]
+}

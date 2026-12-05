@@ -1,0 +1,1720 @@
+{
+ "n": 29,
+ "page_id": "wlT4ZvDIC",
+ "title": "15.12A - Public Services - General Fund",
+ "url": "https://stories.opengov.com/kalamazoocity/published/wlT4ZvDIC",
+ "toc_section_guess": "15.12A - Public Services - General Fund",
+ "images": [],
+ "embeds": [
+  {
+   "k": 1,
+   "src": "https://kalamazoocity.opengov.com/transparency#/49623/accountType=expenses&embed=table&breakdown=a3904dc3-cb74-40d3-bb30-3df36caf3c95&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=coa&proration=true&saved_view=183170&selection=4AE0259CA38CB8BE407B6FDDE265B7C4&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2021&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "table",
+   "title": "Kalamazoo / FY21 Proposed Budget - FOR BUDGET BOOK",
+   "as_shown": {
+    "cols": [
+     "",
+     "2019 Actual",
+     "2020 Adopted Budget",
+     "2020 Amended Budget",
+     "2021 Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Public Works",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "$ 990,281",
+       "$ 1,138,395",
+       "$ 1,138,395",
+       "$ 953,940"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "City Maintenance",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1,193,686",
+       "1,318,651",
+       "1,358,651",
+       "1,555,609"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "City Fleet",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "2,737,532",
+       "2,728,469",
+       "2,732,293",
+       "2,795,088"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 4,921,499",
+       "$ 5,185,514",
+       "$ 5,229,338",
+       "$ 5,304,638"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nPublic Services*\nExpenses\nData\n\t2019 Actual\t2020 Adopted Budget\t2020 Amended Budget\t2021 Budget\n\nPublic Works\n\t$ 990,281\t$ 1,138,395\t$ 1,138,395\t$ 953,940\n\nCity Maintenance\n\t1,193,686\t1,318,651\t1,358,651\t1,555,609\n\nCity Fleet\n\t2,737,532\t2,728,469\t2,732,293\t2,795,088\nTotal\t$ 4,921,499\t$ 5,185,514\t$ 5,229,338\t$ 5,304,638\n2021\nBudget"
+   },
+   "opened_all": {
+    "cols": [
+     "",
+     "2019 Actual",
+     "2020 Adopted Budget",
+     "2020 Amended Budget",
+     "2021 Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Public Works",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "$ 990,281",
+       "$ 1,138,395",
+       "$ 1,138,395",
+       "$ 953,940"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "City Maintenance",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1,193,686",
+       "1,318,651",
+       "1,358,651",
+       "1,555,609"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "City Fleet",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "2,737,532",
+       "2,728,469",
+       "2,732,293",
+       "2,795,088"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 4,921,499",
+       "$ 5,185,514",
+       "$ 5,229,338",
+       "$ 5,304,638"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nPublic Services*\nExpenses\nData\n\t2019 Actual\t2020 Adopted Budget\t2020 Amended Budget\t2021 Budget\n\nPublic Works\n\t$ 990,281\t$ 1,138,395\t$ 1,138,395\t$ 953,940\n\nCity Maintenance\n\t1,193,686\t1,318,651\t1,358,651\t1,555,609\n\nCity Fleet\n\t2,737,532\t2,728,469\t2,732,293\t2,795,088\nTotal\t$ 4,921,499\t$ 5,185,514\t$ 5,229,338\t$ 5,304,638\n2021\nBudget"
+   },
+   "clicks": 0,
+   "export_csv": "embed-01-export.csv"
+  },
+  {
+   "k": 2,
+   "src": "https://kalamazoocity.opengov.com/transparency#/49623/accountType=expenses&embed=table&breakdown=types&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=desc&proration=true&saved_view=181873&selection=25A769E4DC6EB019E2DD12D460057972&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2021&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "table",
+   "title": "Kalamazoo / FY21 Proposed Budget - FOR BUDGET BOOK",
+   "as_shown": {
+    "cols": [
+     "Expand All",
+     "2019 Actual",
+     "2020 Adopted Budget",
+     "2020 Amended Budget",
+     "2021 Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Operating",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "$ 589,447",
+       "$ 710,483",
+       "$ 710,483",
+       "$ 484,588"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Personnel",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "400,834",
+       "427,912",
+       "427,912",
+       "469,352"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 990,281",
+       "$ 1,138,395",
+       "$ 1,138,395",
+       "$ 953,940"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nExpenses\nGeneral\nPublic Works\nData\nExpand All\t2019 Actual\t2020 Adopted Budget\t2020 Amended Budget\t2021 Budget\nOperating\t$ 589,447\t$ 710,483\t$ 710,483\t$ 484,588\nPersonnel\t400,834\t427,912\t427,912\t469,352\nTotal\t$ 990,281\t$ 1,138,395\t$ 1,138,395\t$ 953,940\n2021\nBudget"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2019 Actual",
+     "2020 Adopted Budget",
+     "2020 Amended Budget",
+     "2021 Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Operating",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 589,447",
+       "$ 710,483",
+       "$ 710,483",
+       "$ 484,588"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Services",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "492,517",
+       "582,025",
+       "582,025",
+       "390,473"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Outside Contractual Services",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "139,826",
+       "192,000",
+       "192,000",
+       "167,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Utilities & Services",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "196,536",
+       "192,495",
+       "192,495",
+       "57,943"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Environmental Services",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "122,525",
+       "170,000",
+       "170,000",
+       "135,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Interest & Rents",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "23,502",
+       "19,000",
+       "19,000",
+       "19,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Travel & Professional Development",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "7,864",
+       "5,000",
+       "5,000",
+       "5,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Professional Services",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1,836",
+       "2,000",
+       "2,000",
+       "2,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Memberships And Dues",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "428",
+       "1,530",
+       "1,530",
+       "1,530"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Software",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "3,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Internal Services and Fees",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "65,724",
+       "85,608",
+       "85,608",
+       "65,775"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Overhead Allocations",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "50,268",
+       "70,155",
+       "70,155",
+       "51,075"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "General Insurance",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "15,456",
+       "15,453",
+       "15,453",
+       "14,700"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Supplies",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "31,205",
+       "42,850",
+       "42,850",
+       "28,340"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Personnel",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "400,834",
+       "427,912",
+       "427,912",
+       "469,352"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Salaries/Wages",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "261,512",
+       "302,313",
+       "302,313",
+       "329,266"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Base Pay",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "197,845",
+       "222,076",
+       "222,076",
+       "258,882"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Overtime",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "40,797",
+       "36,437",
+       "36,437",
+       "38,425"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Temporary Pay",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "17,448",
+       "37,440",
+       "37,440",
+       "25,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Premium Pay",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "3,668",
+       "4,500",
+       "4,500",
+       "4,500"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Bonus Pay",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1,755",
+       "1,859",
+       "1,859",
+       "2,459"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Fringe Benefits",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "139,322",
+       "125,599",
+       "125,599",
+       "140,086"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 990,281",
+       "$ 1,138,395",
+       "$ 1,138,395",
+       "$ 953,940"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nExpenses\nGeneral\nPublic Works\nData\nCollapse All\t2019 Actual\t2020 Adopted Budget\t2020 Amended Budget\t2021 Budget\nOperating\t$ 589,447\t$ 710,483\t$ 710,483\t$ 484,588\nServices\t492,517\t582,025\t582,025\t390,473\n\nOutside Contractual Services\n\t139,826\t192,000\t192,000\t167,000\n\nUtilities & Services\n\t196,536\t192,495\t192,495\t57,943\n\nEnvironmental Services\n\t122,525\t170,000\t170,000\t135,000\n\nInterest & Rents\n\t23,502\t19,000\t19,000\t19,000\n\nTravel & Professional Development\n\t7,864\t5,000\t5,000\t5,000\n\nProfessional Services\n\t1,836\t2,000\t2,000\t2,000"
+   },
+   "clicks": 5,
+   "export_csv": "embed-02-export.csv"
+  },
+  {
+   "k": 3,
+   "src": "https://kalamazoocity.opengov.com/transparency#/49906/accountType=fteCount&embed=table&breakdown=types&currentYearAmount=cumulative&currentYearPeriod=years&graph=pie&legendSort=coa&proration=true&saved_view=184718&selection=B6D8D7B836221AEDA5C6EAE862EAD1EE&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2021&selectedDataSetIndex=1&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "table",
+   "title": "Kalamazoo / FY 2020 - 2021 FTE Report",
+   "as_shown": {
+    "cols": [
+     "Expand All",
+     "2020 Allocated FTE",
+     "2021 Allocated FTE"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Full Time",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "4.790",
+       "5.150"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "4.790",
+       "5.150"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nFTE Count\nGeneral Fund\nPublic Works\nData\nExpand All\t2020 Allocated FTE\t2021 Allocated FTE\nFull Time\t4.790\t5.150\nTotal\t4.790\t5.150\n2021\nAllocated FTE"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2020 Allocated FTE",
+     "2021 Allocated FTE"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Full Time",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "4.790",
+       "5.150"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Public Services",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "4.790",
+       "5.150"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "4.790",
+       "5.150"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nFTE Count\nGeneral Fund\nPublic Works\nData\nCollapse All\t2020 Allocated FTE\t2021 Allocated FTE\nFull Time\t4.790\t5.150\nPublic Services\t4.790\t5.150\nTotal\t4.790\t5.150\n2021\nAllocated FTE"
+   },
+   "clicks": 1,
+   "export_csv": "embed-03-export.csv"
+  },
+  {
+   "k": 4,
+   "src": "https://kalamazoocity.opengov.com/transparency#/49623/accountType=expenses&embed=table&breakdown=types&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=desc&proration=true&saved_view=181871&selection=A8C8674BB8C68F5B1A360E0B3FB59CEF&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2021&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "table",
+   "title": "Kalamazoo / FY21 Proposed Budget - FOR BUDGET BOOK",
+   "as_shown": {
+    "cols": [
+     "Expand All",
+     "2019 Actual",
+     "2020 Adopted Budget",
+     "2020 Amended Budget",
+     "2021 Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Operating",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "$ 703,665",
+       "$ 782,683",
+       "$ 782,683",
+       "$ 1,026,632"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Personnel",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "432,264",
+       "411,490",
+       "411,490",
+       "503,977"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Capital",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "57,757",
+       "124,478",
+       "164,478",
+       "25,000"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 1,193,686",
+       "$ 1,318,651",
+       "$ 1,358,651",
+       "$ 1,555,609"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nExpenses\nGeneral\nCity Maintenance\nData\nExpand All\t2019 Actual\t2020 Adopted Budget\t2020 Amended Budget\t2021 Budget\nOperating\t$ 703,665\t$ 782,683\t$ 782,683\t$ 1,026,632\nPersonnel\t432,264\t411,490\t411,490\t503,977\nCapital\t57,757\t124,478\t164,478\t25,000\nTotal\t$ 1,193,686\t$ 1,318,651\t$ 1,358,651\t$ 1,555,609\n2021\nBudget"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2019 Actual",
+     "2020 Adopted Budget",
+     "2020 Amended Budget",
+     "2021 Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Operating",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 703,665",
+       "$ 782,683",
+       "$ 782,683",
+       "$ 1,026,632"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Services",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "538,194",
+       "510,633",
+       "510,633",
+       "729,680"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Utilities & Services",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "257,707",
+       "259,599",
+       "259,599",
+       "454,680"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Outside Contractual Services",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "279,484",
+       "239,830",
+       "239,830",
+       "263,750"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Travel & Professional Development",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "0",
+       "10,000",
+       "10,000",
+       "10,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Professional Services",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1,002",
+       "1,204",
+       "1,204",
+       "1,250"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Supplies",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "130,000",
+       "228,815",
+       "228,815",
+       "233,550"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Operating Supplies",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "130,000",
+       "228,815",
+       "228,815",
+       "233,550"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Internal Services and Fees",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "35,472",
+       "43,235",
+       "43,235",
+       "63,402"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Personnel",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "432,264",
+       "411,490",
+       "411,490",
+       "503,977"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Salaries/Wages",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "295,637",
+       "296,100",
+       "296,100",
+       "365,878"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Base Pay",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "273,146",
+       "265,755",
+       "265,755",
+       "335,532"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Premium Pay",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "12,242",
+       "15,600",
+       "15,600",
+       "15,600"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Overtime",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "7,878",
+       "12,300",
+       "12,300",
+       "12,300"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Bonus Pay",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "2,370",
+       "2,445",
+       "2,445",
+       "2,446"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Fringe Benefits",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "136,627",
+       "115,390",
+       "115,390",
+       "138,099"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Capital",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "57,757",
+       "124,478",
+       "164,478",
+       "25,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Capital",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "57,757",
+       "124,478",
+       "164,478",
+       "25,000"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 1,193,686",
+       "$ 1,318,651",
+       "$ 1,358,651",
+       "$ 1,555,609"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nExpenses\nGeneral\nCity Maintenance\nData\nCollapse All\t2019 Actual\t2020 Adopted Budget\t2020 Amended Budget\t2021 Budget\nOperating\t$ 703,665\t$ 782,683\t$ 782,683\t$ 1,026,632\nServices\t538,194\t510,633\t510,633\t729,680\n\nUtilities & Services\n\t257,707\t259,599\t259,599\t454,680\n\nOutside Contractual Services\n\t279,484\t239,830\t239,830\t263,750\n\nTravel & Professional Development\n\t0\t10,000\t10,000\t10,000\n\nProfessional Services\n\t1,002\t1,204\t1,204\t1,250\nSupplies\t130,000\t228,815\t228,815\t233,550\n\nOperating Supplies\n\t130,000\t228,815\t228,815\t233,550\nInt"
+   },
+   "clicks": 6,
+   "export_csv": "embed-04-export.csv"
+  },
+  {
+   "k": 5,
+   "src": "https://kalamazoocity.opengov.com/transparency#/49906/accountType=fteCount&embed=table&breakdown=types&currentYearAmount=cumulative&currentYearPeriod=years&graph=pie&legendSort=coa&proration=true&saved_view=184720&selection=0A6A879F7B34AB5280586E33254D3A25&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2021&selectedDataSetIndex=1&fiscal_start=earliest&fiscal_end=latest\"",
+   "shown_as": "table",
+   "title": "Kalamazoo / FY 2020 - 2021 FTE Report",
+   "as_shown": {
+    "cols": [
+     "Expand All",
+     "2020 Allocated FTE",
+     "2021 Allocated FTE"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Full Time",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "4.900",
+       "7.050"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "4.900",
+       "7.050"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nFTE Count\nGeneral Fund\nCity Maintenance\nData\nExpand All\t2020 Allocated FTE\t2021 Allocated FTE\nFull Time\t4.900\t7.050\nTotal\t4.900\t7.050\n2021\nAllocated FTE"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2020 Allocated FTE",
+     "2021 Allocated FTE"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Full Time",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "4.900",
+       "7.050"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Public Services",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "4.900",
+       "7.050"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "4.900",
+       "7.050"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nFTE Count\nGeneral Fund\nCity Maintenance\nData\nCollapse All\t2020 Allocated FTE\t2021 Allocated FTE\nFull Time\t4.900\t7.050\nPublic Services\t4.900\t7.050\nTotal\t4.900\t7.050\n2021\nAllocated FTE"
+   },
+   "clicks": 1,
+   "export_csv": "embed-05-export.csv"
+  },
+  {
+   "k": 6,
+   "src": "https://kalamazoocity.opengov.com/transparency#/49623/accountType=expenses&embed=table&breakdown=types&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=desc&proration=true&saved_view=181872&selection=708FCA58B0969F7FCE61D7B47DB7EEF9&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2021&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "table",
+   "title": "Kalamazoo / FY21 Proposed Budget - FOR BUDGET BOOK",
+   "as_shown": {
+    "cols": [
+     "Expand All",
+     "2019 Actual",
+     "2020 Adopted Budget",
+     "2020 Amended Budget",
+     "2021 Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Operating",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "$ 2,109,929",
+       "$ 1,936,281",
+       "$ 1,936,281",
+       "$ 1,926,491"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Personnel",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "586,430",
+       "726,666",
+       "730,490",
+       "793,597"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Capital",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "41,173",
+       "65,522",
+       "65,522",
+       "75,000"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 2,737,532",
+       "$ 2,728,469",
+       "$ 2,732,293",
+       "$ 2,795,088"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nExpenses\nGeneral\nCity Fleet\nData\nExpand All\t2019 Actual\t2020 Adopted Budget\t2020 Amended Budget\t2021 Budget\nOperating\t$ 2,109,929\t$ 1,936,281\t$ 1,936,281\t$ 1,926,491\nPersonnel\t586,430\t726,666\t730,490\t793,597\nCapital\t41,173\t65,522\t65,522\t75,000\nTotal\t$ 2,737,532\t$ 2,728,469\t$ 2,732,293\t$ 2,795,088\n2021\nBudget"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2019 Actual",
+     "2020 Adopted Budget",
+     "2020 Amended Budget",
+     "2021 Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Operating",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 2,109,929",
+       "$ 1,936,281",
+       "$ 1,936,281",
+       "$ 1,926,491"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Supplies",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,094,685",
+       "997,642",
+       "997,642",
+       "927,900"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Vehicle Supplies",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "679,496",
+       "532,932",
+       "532,932",
+       "486,700"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Maintenance and Repairs Supplies",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "385,272",
+       "424,710",
+       "424,710",
+       "408,200"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Operating Supplies",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "29,917",
+       "40,000",
+       "40,000",
+       "33,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Services",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "771,284",
+       "641,440",
+       "641,440",
+       "716,950"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Interest & Rents",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "493,381",
+       "551,500",
+       "551,500",
+       "550,400"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Outside Contractual Services",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "248,105",
+       "71,059",
+       "71,059",
+       "138,450"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Travel & Professional Development",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "9,488",
+       "6,000",
+       "6,000",
+       "11,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Bad Debts and Losses",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "11,771",
+       "5,000",
+       "5,000",
+       "10,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Professional Services",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "2,264",
+       "3,570",
+       "3,570",
+       "3,500"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Other Services And Charges",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "2,208",
+       "2,500",
+       "2,500",
+       "2,500"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Utilities & Services",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1,076",
+       "1,811",
+       "1,811",
+       "1,100"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Vehicle Maintenance",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "2,990",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Internal Services and Fees",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "243,960",
+       "297,199",
+       "297,199",
+       "281,641"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Personnel",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "586,430",
+       "726,666",
+       "730,490",
+       "793,597"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Salaries/Wages",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "395,416",
+       "491,660",
+       "495,483",
+       "547,832"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Base Pay",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "368,908",
+       "460,750",
+       "464,573",
+       "521,922"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Overtime",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "14,492",
+       "17,400",
+       "17,400",
+       "12,400"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Premium Pay",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "10,126",
+       "11,500",
+       "11,500",
+       "11,500"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Bonus Pay",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1,890",
+       "2,010",
+       "2,010",
+       "2,010"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Fringe Benefits",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "188,015",
+       "231,156",
+       "231,156",
+       "241,915"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Health Care",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "102,457",
+       "124,870",
+       "124,870",
+       "127,176"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Employer Social Security",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "29,198",
+       "35,401",
+       "35,401",
+       "39,927"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Workers' Compensation",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "28,313",
+       "26,445",
+       "26,445",
+       "29,586"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Defined Retiree Health Contribution",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "9,224",
+       "18,200",
+       "18,200",
+       "16,900"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Fringe Benefits",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "5,057",
+       "9,487",
+       "9,487",
+       "10,288"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Dental Insurance",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "8,402",
+       "8,354",
+       "8,354",
+       "8,728"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Deferred Compensation",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "4,241",
+       "6,941",
+       "6,941",
+       "7,728"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Group Life Insurance",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "1,123",
+       "1,458",
+       "1,458",
+       "1,583"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Allowances",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3,000",
+       "3,850",
+       "3,850",
+       "3,850"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Capital",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "41,173",
+       "65,522",
+       "65,522",
+       "75,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Capital",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "41,173",
+       "65,522",
+       "65,522",
+       "75,000"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 2,737,532",
+       "$ 2,728,469",
+       "$ 2,732,293",
+       "$ 2,795,088"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nExpenses\nGeneral\nCity Fleet\nData\nCollapse All\t2019 Actual\t2020 Adopted Budget\t2020 Amended Budget\t2021 Budget\nOperating\t$ 2,109,929\t$ 1,936,281\t$ 1,936,281\t$ 1,926,491\nSupplies\t1,094,685\t997,642\t997,642\t927,900\n\nVehicle Supplies\n\t679,496\t532,932\t532,932\t486,700\n\nMaintenance and Repairs Supplies\n\t385,272\t424,710\t424,710\t408,200\n\nOperating Supplies\n\t29,917\t40,000\t40,000\t33,000\nServices\t771,284\t641,440\t641,440\t716,950\n\nInterest & Rents\n\t493,381\t551,500\t551,500\t550,400\n\nOutside Contractual Services\n\t248,105\t71,059\t71,059\t138,450\n"
+   },
+   "clicks": 7,
+   "export_csv": "embed-06-export.csv"
+  },
+  {
+   "k": 7,
+   "src": "https://kalamazoocity.opengov.com/transparency#/49906/accountType=fteCount&embed=table&breakdown=types&currentYearAmount=cumulative&currentYearPeriod=years&graph=pie&legendSort=coa&proration=true&saved_view=184719&selection=B8C7D4284F17458B9D2F53AB75173101&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2021&selectedDataSetIndex=1&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "table",
+   "title": "Kalamazoo / FY 2020 - 2021 FTE Report",
+   "as_shown": {
+    "cols": [
+     "Expand All",
+     "2020 Allocated FTE",
+     "2021 Allocated FTE"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Full Time",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "10",
+       "10.500"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "10",
+       "10.500"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nFTE Count\nGeneral Fund\nCity Fleet\nData\nExpand All\t2020 Allocated FTE\t2021 Allocated FTE\nFull Time\t10\t10.500\nTotal\t10\t10.500\n2021\nAllocated FTE"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2020 Allocated FTE",
+     "2021 Allocated FTE"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Full Time",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "10",
+       "10.500"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Public Services",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "10",
+       "10.500"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "10",
+       "10.500"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nFTE Count\nGeneral Fund\nCity Fleet\nData\nCollapse All\t2020 Allocated FTE\t2021 Allocated FTE\nFull Time\t10\t10.500\nPublic Services\t10\t10.500\nTotal\t10\t10.500\n2021\nAllocated FTE"
+   },
+   "clicks": 1,
+   "export_csv": "embed-07-export.csv"
+  },
+  {
+   "k": 8,
+   "src": "https://kalamazoocity.opengov.com/transparency#/49623/accountType=expenses&embed=graph&breakdown=c709b322-0864-4fb1-af05-fa84849b4c30&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=desc&proration=true&saved_view=215037&selection=DB77A5DB30AE66699C7792A123A5DAD6&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2021&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "graph",
+   "title": "Kalamazoo / FY21 Proposed Budget - FOR BUDGET BOOK",
+   "as_shown": {
+    "cols": [
+     "Expand All",
+     "2019 Actual",
+     "2020 Adopted Budget",
+     "2020 Amended Budget",
+     "2021 Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Enterprise",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "$ 60,857,218",
+       "$ 88,451,817",
+       "$ 121,889,917",
+       "$ 97,772,883"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Governmental",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "21,795,951",
+       "26,518,576",
+       "33,812,013",
+       "27,804,650"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 82,653,169",
+       "$ 114,970,393",
+       "$ 155,701,930",
+       "$ 125,577,532"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nFunds*\nPublic Services\nExpenses\nData\nExpand All\t2019 Actual\t2020 Adopted Budget\t2020 Amended Budget\t2021 Budget\nEnterprise\t$ 60,857,218\t$ 88,451,817\t$ 121,889,917\t$ 97,772,883\nGovernmental\t21,795,951\t26,518,576\t33,812,013\t27,804,650\nTotal\t$ 82,653,169\t$ 114,970,393\t$ 155,701,930\t$ 125,577,532\n2021\nBudget"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2019 Actual",
+     "2020 Adopted Budget",
+     "2020 Amended Budget",
+     "2021 Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Enterprise",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 60,857,218",
+       "$ 88,451,817",
+       "$ 121,889,917",
+       "$ 97,772,883"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Enterprise",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "60,857,218",
+       "88,451,817",
+       "121,889,917",
+       "97,772,883"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Governmental",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "21,795,951",
+       "26,518,576",
+       "33,812,013",
+       "27,804,650"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Special Revenue",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "16,874,452",
+       "21,333,062",
+       "28,573,812",
+       "22,294,812"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Major Streets",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "9,156,039",
+       "13,475,098",
+       "19,550,095",
+       "14,105,440"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Local Streets",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "4,481,244",
+       "4,475,004",
+       "5,261,316",
+       "4,708,973"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Solid Waste",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "2,565,854",
+       "2,766,372",
+       "3,145,814",
+       "3,069,720"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Other Special Revenue",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "671,315",
+       "616,587",
+       "616,587",
+       "410,680"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "General",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "4,921,499",
+       "5,185,514",
+       "5,229,338",
+       "5,304,638"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Capital Improvement",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "205,200"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Capital Projects",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "0",
+       "0",
+       "205,200"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Grants & Donations",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "0",
+       "0",
+       "8,863",
+       "0"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 82,653,169",
+       "$ 114,970,393",
+       "$ 155,701,930",
+       "$ 125,577,532"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nFunds*\nPublic Services\nExpenses\nData\nCollapse All\t2019 Actual\t2020 Adopted Budget\t2020 Amended Budget\t2021 Budget\nEnterprise\t$ 60,857,218\t$ 88,451,817\t$ 121,889,917\t$ 97,772,883\nEnterprise\t60,857,218\t88,451,817\t121,889,917\t97,772,883\nGovernmental\t21,795,951\t26,518,576\t33,812,013\t27,804,650\nSpecial Revenue\t16,874,452\t21,333,062\t28,573,812\t22,294,812\n\nMajor Streets\n\t9,156,039\t13,475,098\t19,550,095\t14,105,440\n\nLocal Streets\n\t4,481,244\t4,475,004\t5,261,316\t4,708,973\n\nSolid Waste\n\t2,565,854\t2,766,372\t3,145,814\t3,069,720\nOther Speci"
+   },
+   "clicks": 4,
+   "export_csv": "embed-08-export.csv"
+  }
+ ]
+}
