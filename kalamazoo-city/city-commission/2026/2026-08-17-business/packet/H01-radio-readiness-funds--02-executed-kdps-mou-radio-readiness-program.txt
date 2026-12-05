@@ -4,6 +4,7 @@
 
 --- packet page 21 ---
 
+[letterhead: a 911 logo on each side of the title]
                        Kalamazoo County
                  Consolidated Dispatch Authority
 
@@ -52,9 +53,11 @@ NOW THEREFORE, the parties agree to the following:
 
 --- packet page 22 ---
 
+[scan with its own text layer: the text layer was read against the page image on 2026-12-05 and its misreadings fixed ("XTLS000" for XTL5000); signatures and the stamp were described. "CONSOLDIATED" is as printed.]
+
         6             Portable                 800/700      1       Motorola          APX6000       Reimburse or New
-        7      Mobile w/Remote Head            800/700      4       Motorola          XTLS000        New Device Only
-        8      Mobile w/Remote Head            800/700     10       Motorola          XTLS000        New Device Only
+        7      Mobile w/Remote Head            800/700      4       Motorola          XTL5000        New Device Only
+        8      Mobile w/Remote Head            800/700     10       Motorola          XTL5000        New Device Only
         9      Mobile w/Remote Head            800/700     2        Motorola          XTL2500        New Device Only
        10      Mobile w/Remote Head            800/700      1       Motorola          APX6500       Reimburse or New
        11      Mobile w/Remote Head           Dual-band     1       Motorola          APX7500       Reimburse or New
@@ -87,12 +90,11 @@ NOW THEREFORE, the parties agree to the following:
        KALAMAZOO DEPARTMENT OF PUBLIC SAFETY                      KALAMAZOO COUNTY CONSOLDIATED
                                                                   DISPATCH AUTHORITY
 
+       [signature]                                                [signature]
        Melissa Fuller, Deputy Director of Mgmt. Services          Jeffery Troyer, Executive Director
 
-              June 2, 2026 _
-       Date: ______                                                      June 2, 2026
-                                                                  Date: ________      _
+       Date: June 2, 2026                                         Date: June 2, 2026
 
-FORM ppAQVW
+[stamp: FORM APPROVED, initialed, CITY ATTORNEY]
 
                                                                                                                    Page 22 of 125
