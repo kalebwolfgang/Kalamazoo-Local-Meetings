@@ -1,0 +1,41 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Committee of the Whole
+Date: 2023-12-18
+Scheduled start: 5:00 PM
+Called to order: 5:01 PM (per minutes)
+Adjourned: 6:37 PM (per minutes)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=qBQx3WqTZiU
+Note: the meeting starts about 2 minutes and 25 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/760/files/agenda/2483
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/760/files/agenda/2484 (same as the agenda, no attachments; not stored separately)
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/760/files/agenda/3217
+Minutes document number: CC-2023-48
+Minutes approved: 2024-11-12 (consent item G21 at the November 12, 2024 Business Meeting, per its action minutes); the posted copy is still the unsigned DRAFT
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 725 blocks, each sentence timestamped (727 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (7 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (10 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (3 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
+  votes.csv           one row per Commissioner per vote (7 rows), worked out from the counts and names in agenda-items.csv
+  commissioner-comments.csvone row per topic in commissioner comments (0 rows), with time and exact quote
+
+Notes:
+  Staff record issue: the Commission approved these minutes on November 12, 2024 (consent item G21, per the November 12, 2024 action minutes), but the copy posted on CivicClerk (published 2024-10-04) is still the DRAFT: stamped DRAFT across each page (only in the page images), not signed, with a blank approval date (checked 2026-12-05). Who made it: City Clerk Scott Borling (typed name only). Who approved it: the City Commission, 7-0 on the November 12, 2024 consent agenda.
+  Staff record issue: the minutes spell the traffic engineer's name "Randoph" once (page 285); the rest of the minutes say "Randolph". Kept as written. Who made it: City Clerk Scott Borling (typed name). Who approved it: the City Commission on November 12, 2024 (G21).
+  Possible staff record issue: F1 and F2: the minutes say a copy of the slides from each presentation was filed with the papers for the meeting, but the agenda packet is only the agenda and no slides are posted on CivicClerk (checked 2026-12-05). This is only possible: "filed with the papers" may mean the Clerk's paper file, so it is not clear they were meant to be posted online. Who made them: City staff (F1 Traffic Engineer Dennis Randolph; F2 Assistant City Manager Rebekah Kik and CPED Deputy Director Christina Anderson). Who approved them: no approval; the minutes say they were filed.
+  Mayor Anderson was absent and excused (per minutes); Vice Mayor Hess chaired. Six commissioners were present.
+  Two work session presentations: the right of way safety projects update (Traffic Engineer Dennis Randolph) and the Imagine Kalamazoo 2025 update (Assistant City Manager Rebekah Kik and CPED Deputy Director Christina Anderson). No action was taken.
+  7 public comment speakers (per minutes), all in person; there were no call-in speakers. 6 of 7 were tagged Streets and Traffic Safety (topic tags are AI-assigned). Names and residency follow the minutes; caption spellings are in time_note.
+  No commissioner comments were offered at the end (per minutes), so commissioner-comments.csv has headers only.
+  A copy of these minutes is in the November 12, 2024 agenda packet (G21, packet pages 370-373); its words match the posted copy (compared word by word on 2026-12-05). The packet bookmark for it says "December 18, 2024"; that mistake is logged under the November 12, 2024 Business Meeting.
+  The agenda packet is the agenda with a page footer only, so it is not stored separately.
+
+Related meeting: 2023-12-18-business (7:00 PM, same day)

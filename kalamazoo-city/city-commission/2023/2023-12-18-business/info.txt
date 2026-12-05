@@ -1,0 +1,51 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Business Meeting
+Date: 2023-12-18
+Scheduled start: 7:00 PM
+Called to order: 7:00 PM (per minutes)
+Adjourned: 9:15 PM (per minutes)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=TOfPlkHajSU
+Note: the meeting starts about 44 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/699/files/agenda/2479
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/699/files/agenda/2480
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/699/files/agenda/3215
+Minutes document number: CC-2023-49
+Minutes approved: 2024-11-12 (consent item G21 at the November 12, 2024 Business Meeting, per its action minutes); the posted copy is still the unsigned DRAFT
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 995 blocks, each sentence timestamped (995 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (21 rows): 15 in general public comment, 1 in call-in public comment, 2 in h2 (water rate ordinance), 1 in h3 (wastewater rate resolution), 1 in g12 (Sit and Stay Winery social district permit), 1 in g14 (2024 meeting schedule)
+  public-comment-topics.csv  one row per topic each speaker mentioned (29 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (33 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
+  votes.csv           one row per Commissioner per vote (203 rows), worked out from the counts and names in agenda-items.csv
+  commissioner-comments.csvone row per topic in commissioner comments (5 rows), with time and exact quote
+  packet/         full agenda packet split into 28 agenda items and 70 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Staff record issue: the Commission approved these minutes on November 12, 2024 (consent item G21, per the November 12, 2024 action minutes), but the copy posted on CivicClerk (published 2024-10-04) is still the DRAFT: stamped DRAFT across each page (only in the page images), not signed, with a blank approval date (checked 2026-12-05). Who made it: City Clerk Scott Borling (typed name only). Who approved it: the City Commission, 7-0 on the November 12, 2024 consent agenda.
+  Staff record issue: G23 and G24: the minutes give both appointment items the same document number, 2023-49-23; the next item (H1) is 2023-49-24. Who made it: City Clerk Scott Borling (typed name). Who approved it: the City Commission on November 12, 2024 (G21).
+  Staff record issue: the minutes misspell Commissioner Praedel as "Pradel" once and write "Commission Hoffman" for Commissioner Hoffman once (both page 293, H2). Kept as written. Who made it: City Clerk Scott Borling (typed name). Who approved it: the City Commission on November 12, 2024 (G21).
+  Possible staff record issue: H2: the minutes say a copy of Public Services Director James Baker's slides ("2024 Proposed Utility Rates, City Commission, December 18, 2023") was filed with the papers, but they are not in the packet (which holds the consultant's November 9, 2023 presentation to the Utility Policy Committee instead) or on CivicClerk (checked 2026-12-05). This is only possible: "filed with the papers" may mean the Clerk's paper file, so it is not clear it was meant to be posted online. Who made it: Director Baker (City staff). Who approved it: no approval; the minutes say it was filed.
+  Possible staff record issue: G3: the agenda and the minutes say "unfitting" of the HV 613 chassis; the agenda report asks for "upfitting" (fitting the chassis with a dump box, plows and controls), uses "unfitting" twice, and its subject line says "V 613". It looks like a typo, but the record does not say so. Who made it: the agenda report is from City Manager Jim Ritsema (Public Services); the agenda from the City Manager's Office; the minutes from City Clerk Scott Borling. Who approved it: the Commission approved the item 6-0 and the minutes on November 12, 2024.
+  Possible staff record issue: G20: the Consumers Energy easement gives the City's address as 2049 East Michigan Avenue (packet page 186), while its Exhibit A says the land is also known as 2035 East Michigan Avenue (packet page 188). Only possible: 2049 East Michigan Avenue may be a City facility. Who made it: Consumers Energy Company (prepared by Nicole Corts, revised 09/11/23). Who approved it: City staff put it in the packet; the Commission approved the easement 6-0.
+  Possible staff record issue: G11: page 3 of the agenda report (packet page 36) is blank apart from the report header and footer. Only possible: it may be a page left in on purpose. Who made it: the agenda report is from City Manager Jim Ritsema (CPED). Who approved it: City staff put it in the packet; the Commission approved the item 6-0.
+  Possible staff record issue: the minutes list general public comment speaker 3 as "David Smith"; on video the speaker says "Daniel Smith" (captions). Only possible, because captions can be wrong. Who made it: City Clerk Scott Borling (minutes). Who approved it: the Commission on November 12, 2024 (G21).
+  Possible staff record issue: the minutes list general public comment speaker 14 as an anonymous speaker; on video the Vice Mayor ends the turn with "thank you Neema your time is up" (captions). Only possible, because captions can be wrong and the speaker may have asked not to be named. Who made it: City Clerk Scott Borling (minutes). Who approved it: the Commission on November 12, 2024 (G21).
+  H1 is the first reading of the §2-237 pension ordinance (post-retirement adjustments), offered 6-0. The ordinance was adopted on January 2, 2024 (H1), where the minutes wrongly call it a first reading; see that meeting.
+  Mayor Anderson was absent and excused (per minutes); Vice Mayor Hess chaired. Commissioner Wilson abstained from voting on G16 (Cooley and Eleanor street vacation) due to a conflict of interest (per minutes).
+  G12 (Sit and Stay Winery social district permit) and G14 (2024 meeting schedule) were moved to the regular agenda at the request of members of the public and were adopted 6-0.
+  H2 raised water rates (Ordinance 2079, effective January 1, 2024) and H3 set wastewater rates (Resolution 23-72); both 6-0. H4 accepted a $1,500,001 Highway Safety Improvement Program grant.
+  21 public comment rows: 15 in person and 1 call-in in general public comment, 2 on H2, 1 on H3, 1 on G12 and 1 on G14. Gerry Howser and Jeff Messer each spoke twice and Nehemiah Scudder also spoke at the Committee of the Whole the same day. In general public comment, 13 of 16 speakers were tagged Foreign Policy (the Stand for Human Values proclamation and the war in Gaza). Topic tags are AI-assigned. Names and residency follow the minutes; caption spellings are in time_note. One speaker said their age on video; it is not recorded.
+  The minutes are full minutes with public comment names and residency. A copy is in the November 12, 2024 agenda packet (G21, packet pages 374-383); its words match the posted copy (compared word by word on 2026-12-05). The packet bookmark for it says "December 18, 2024"; that mistake is logged under the November 12, 2024 Business Meeting.
+  The agenda packet (662 pages) includes the 2024 water and wastewater rate reports and their appendices. Scanned pages were read against their page images; see packet/corrections.txt.
+  The captions have little punctuation in places, so some caption lines have their own timestamp.
+
+Related meeting: 2023-12-18-committee-of-the-whole (5:00 PM, same day)

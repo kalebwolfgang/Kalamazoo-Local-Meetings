@@ -1,0 +1,3035 @@
+# Kalamazoo City Commission, Business Meeting, December 18, 2023
+# Video: https://www.youtube.com/watch?v=TOfPlkHajSU
+# Source: YouTube automatic captions, cleaned for format only. Check the video before quoting.
+# Each block starts with a link to that moment in the video. Each sentence is marked with the time it starts.
+# Times are within a few seconds; YouTube captions only mark when each caption line begins.
+#
+# Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
+# so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:01:09  A  Motion to excuse the absence of Mayor Anderson  https://www.youtube.com/watch?v=TOfPlkHajSU&t=69s
+#   0:04:18  B3a  National Weather Service Storm Ready Recognition  https://www.youtube.com/watch?v=TOfPlkHajSU&t=258s
+#   0:07:38  B4a  Stand for Human Values  https://www.youtube.com/watch?v=TOfPlkHajSU&t=458s
+#   0:12:42  C  Adoption of formal agenda  https://www.youtube.com/watch?v=TOfPlkHajSU&t=762s
+#   0:14:27  Public comment: General public comment (15 speakers, first speaker)  https://www.youtube.com/watch?v=TOfPlkHajSU&t=867s
+#   0:52:32  Public comment: Call-in public comment (1 speaker, first speaker)  https://www.youtube.com/watch?v=TOfPlkHajSU&t=3152s
+#   0:53:20  G1  Approval of a one-year contract extension with Earthworks Lawn and Landscaping for mowing and trimming of C...  https://www.youtube.com/watch?v=TOfPlkHajSU&t=3200s
+#   0:53:20  G2  Approval of a three-year extension of the contract with The ASU Group for Workers Compensation claims manag...  https://www.youtube.com/watch?v=TOfPlkHajSU&t=3200s
+#   0:53:20  G3  Approval of a contract with Truck & Trailer Specialties through the MiDEAL cooperative purchasing program f...  https://www.youtube.com/watch?v=TOfPlkHajSU&t=3200s
+#   0:53:20  G4  Approval of a professional service agreement with Prein and Newhof for Knollwood Water Main Lining in the a...  https://www.youtube.com/watch?v=TOfPlkHajSU&t=3200s
+#   0:53:20  G5  Approval of a professional services agreement with Mannik & Smith Group, Inc for design services for 2025 M...  https://www.youtube.com/watch?v=TOfPlkHajSU&t=3200s
+#   0:53:20  G6  Approval of a supplemental/change order with Ferguson Enterprises, Inc. for Richland Township and Richland...  https://www.youtube.com/watch?v=TOfPlkHajSU&t=3200s
+#   0:53:20  G7  Approval of a one-year contract with Webb Chemical for Sodium Hypochlorite 12.5% solution for disinfection...  https://www.youtube.com/watch?v=TOfPlkHajSU&t=3200s
+#   0:53:20  G8  Approval of a professional service agreement with Tetra Tech, Inc. for the Phosphate Upgrades Project Phase...  https://www.youtube.com/watch?v=TOfPlkHajSU&t=3200s
+#   0:53:20  G9  Adoption of a RESOLUTION approving six new Neighborhood Enterprise Zone Homestead applications in the Vine...  https://www.youtube.com/watch?v=TOfPlkHajSU&t=3200s
+#   0:53:20  G10  Adoption of a RESOLUTION approving six applications for Neighborhood Enterprise Zone (NEZ) Certificates for...  https://www.youtube.com/watch?v=TOfPlkHajSU&t=3200s
+#   0:53:20  G11  Adoption of a RESOLUTION approving an application for a Neighborhood Enterprise Zone (NEZ) Certificate for...  https://www.youtube.com/watch?v=TOfPlkHajSU&t=3200s
+#   0:53:20  G13  Adoption of a RESOLUTION granting a Payment in Lieu of Taxes (PILOT) to Harrison Circle LDHA LP for Harriso...  https://www.youtube.com/watch?v=TOfPlkHajSU&t=3200s
+#   0:53:20  G15  Adoption of a RESOLUTION designating the polling facility to be used for Precincts 2 and 4 during the elect...  https://www.youtube.com/watch?v=TOfPlkHajSU&t=3200s
+#   0:53:20  G16  Adoption of a RESOLUTION vacating Cooley Street between Eleanor Street and West Kalamazoo Avenue, and vacat...  https://www.youtube.com/watch?v=TOfPlkHajSU&t=3200s
+#   0:53:20  G17  Acceptance of a grant in the amount of $50,000 from the Irving S. Gilmore Foundation to fund the 2024 Downt...  https://www.youtube.com/watch?v=TOfPlkHajSU&t=3200s
+#   0:53:20  G18  Acceptance of a grant in the amount of $300,000 from the Irving S. Gilmore Foundation to fund the Downtown...  https://www.youtube.com/watch?v=TOfPlkHajSU&t=3200s
+#   0:53:20  G19  Approval of an amendment to the 2021 Water Service Agreement between the City of Kalamazoo and local units...  https://www.youtube.com/watch?v=TOfPlkHajSU&t=3200s
+#   0:53:20  G20  Approval of an easement for Consumers Energy Company for new electric service that is planned for the Water...  https://www.youtube.com/watch?v=TOfPlkHajSU&t=3200s
+#   0:53:20  G21  Approval of a request from New Year's Fest of Kalamazoo to publicly display fireworks from the Epic Center...  https://www.youtube.com/watch?v=TOfPlkHajSU&t=3200s
+#   0:53:20  G22  Authorization for the City Attorney to settle the matter of Douglas Howard v. City of Kalamazoo, et al. in...  https://www.youtube.com/watch?v=TOfPlkHajSU&t=3200s
+#   0:53:20  G23  Approval of the Mayor's appointments to the Natural Features Protection Review Board: - the appointment of...  https://www.youtube.com/watch?v=TOfPlkHajSU&t=3200s
+#   0:53:20  G24  Approval of the following appointments to the Parks and Recreation Advisory Board: - the appointment of Chr...  https://www.youtube.com/watch?v=TOfPlkHajSU&t=3200s
+#   0:59:10  H1  First reading of an ordinance amending the Kalamazoo City Code, Chapter 2- Article X Employee Retirement Sy...  https://www.youtube.com/watch?v=TOfPlkHajSU&t=3550s
+#   1:02:14  H2  Adoption of an ORDINANCE to amend certain sections of Chapter 38 of the Kalamazoo City Code to change the r...  https://www.youtube.com/watch?v=TOfPlkHajSU&t=3734s
+#   1:39:36  Public comment: H2 (water rate ordinance) (2 speakers, first speaker)  https://www.youtube.com/watch?v=TOfPlkHajSU&t=5976s
+#   1:48:11  H3  Adoption of a RESOLUTION detailing the rates charged for wastewater as authorized by Chapter 28 of the Kala...  https://www.youtube.com/watch?v=TOfPlkHajSU&t=6491s
+#   1:48:54  Public comment: H3 (wastewater rate resolution) (1 speaker, first speaker)  https://www.youtube.com/watch?v=TOfPlkHajSU&t=6534s
+#   1:51:22  H4  Acceptance of a grant in the amount of $1,500,001 from the Department of Transportation's Highway Safety Im...  https://www.youtube.com/watch?v=TOfPlkHajSU&t=6682s
+#   2:00:51  G12  Adoption of a RESOLUTION recommending approval of a Social District Permit and Commons Area permit for Sit...  https://www.youtube.com/watch?v=TOfPlkHajSU&t=7251s
+#   2:02:45  Public comment: G12 (Sit and Stay Winery social district permit) (1 speaker, first speaker)  https://www.youtube.com/watch?v=TOfPlkHajSU&t=7365s
+#   2:06:11  G14  Adoption of a RESOLUTION approving the schedule of regular City Commission meetings for the 2024 calendar y...  https://www.youtube.com/watch?v=TOfPlkHajSU&t=7571s
+#   2:06:36  Public comment: G14 (2024 meeting schedule) (1 speaker, first speaker)  https://www.youtube.com/watch?v=TOfPlkHajSU&t=7596s
+#   2:10:11  I1  City Manager’s Report  https://www.youtube.com/watch?v=TOfPlkHajSU&t=7811s
+#   2:11:33  Commissioner comments (3 members, first topic)  https://www.youtube.com/watch?v=TOfPlkHajSU&t=7893s
+# End of chapters
+
+--- 0:00:28 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=28s
+[0:00:28] e
+
+--- 0:00:44 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=44s
+[0:00:44] good evening I'd like to call this to order this regular business meeting of the cazoo city commission for Monday December 18th
+
+--- 0:00:52 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=52s
+[0:00:52] 2023 cler borling please call the role commissioner Cooney present commissioner Decker present commissioner Hoffman
+
+--- 0:00:59 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=59s
+[0:00:59] commissioner Praedel present commissioner Wilson present vice mayor Hess present mayor
+
+--- 0:01:09 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=69s
+[0:01:09] Anderson is there a motion to excuse mayor Anderson so moved moved by commissioner Hoffman
+
+--- 0:01:16 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=76s
+[0:01:16] support support by commissioner prol all in favor of excusing Mayor
+
+--- 0:01:24 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=84s
+[0:01:24] Anderson please say I I I I motion passes mayor Anderson is
+
+--- 0:01:33 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=93s
+[0:01:33] excused thank you for being here tonight for our opening ceremony we have an invocation given by Deacon Joe Schmidt
+
+--- 0:01:41 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=101s
+[0:01:41] from St Thomas Moore Parish please rise for the invocation and remain standing for the Pledge of
+
+--- 0:01:56 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=116s
+[0:01:56] Allegiance Lord God you have created our world and Us in
+
+--- 0:02:04 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=124s
+[0:02:04] such a fantastic way as your vice mayor has once told me
+
+--- 0:02:12 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=132s
+[0:02:12] the longest journey any of us take is 18 in it's from our head to our
+
+--- 0:02:21 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=141s
+[0:02:21] heart and we ask you to guide us on that Journey especially
+
+--- 0:02:28 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=148s
+[0:02:28] tonight that we may work with all the things you've given
+
+--- 0:02:36 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=156s
+[0:02:36] us and challenge us to be open to new ideas to New
+
+--- 0:02:44 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=164s
+[0:02:44] Concepts and this time of year when we celebrate look at the park all the lights knowing that the light will come
+
+--- 0:02:53 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=173s
+[0:02:53] back into our lives help us to bring that light to announce ounce it to take on the
+
+--- 0:03:02 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=182s
+[0:03:02] responsibility even though we don't rule the world we do rule
+
+--- 0:03:09 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=189s
+[0:03:09] ourselves and to be open and love our neighbors as you've asked us to do in
+
+--- 0:03:18 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=198s
+[0:03:18] many ways the second greatest commandment and with that we say
+
+--- 0:03:28 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=208s
+[0:03:28] Amen
+
+--- 0:03:41 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=221s
+[0:03:41] indivisible andice thank you tonight as part of our
+
+--- 0:03:54 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=234s
+[0:03:54] opening ceremony we have a recognition and a proclamation at this time I would like to introduce Nathan jusl from the
+
+--- 0:04:02 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=242s
+[0:04:02] National Weather Service who has a presentation to make you can correct my presenation of
+
+--- 0:04:11 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=251s
+[0:04:11] your name good evening commission uh you get
+
+--- 0:04:18 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=258s
+[0:04:18] the name correct so very good thank you for inviting me to come here tonight to present this award um my name is Nathan
+
+--- 0:04:26 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=266s
+[0:04:26] jerus from the National Weather Service in Grand Rapids Michigan a forecast f um and not responsible for the winter
+
+--- 0:04:32 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=272s
+[0:04:32] weather out there today but I don't know if anybody here on the commission was here for the 1980 tornado back in May
+
+--- 0:04:42 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=282s
+[0:04:42] 13th um but that's that's something that we think about quite a bit in our office and it's kind of a benchmark you know as
+
+--- 0:04:49 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=289s
+[0:04:49] far as safety is concerned so there was five people killed on that day in the city of Kazo uh 79 people were seriously
+
+--- 0:04:58 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=298s
+[0:04:58] injured the there were 31 homes and businesses demolished and 173 homes and businesses with moderate to severe
+
+--- 0:05:06 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=306s
+[0:05:06] damage it's very serious and you know it was obviously deadly so in preparation for that what we try to do is we work
+
+--- 0:05:15 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=315s
+[0:05:15] with communities to try and prepare those communities and work with the staff of those communities to keep
+
+--- 0:05:22 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=322s
+[0:05:22] people and the city as prepared as possible for that bad weather um cazoo is not immune to to that so I've been
+
+--- 0:05:31 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=331s
+[0:05:31] working uh with the emergency manager uh Brandy jeans here and her staff and going through to look at uh being
+
+--- 0:05:39 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=339s
+[0:05:39] recognized for storm ready storm ready is a program that essentially what we try and do is we want to make sure that
+
+--- 0:05:48 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=348s
+[0:05:48] the communities get the information from the National Weather Service or from media that we want to see them to be
+
+--- 0:05:55 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=355s
+[0:05:55] able to send that information out to the constituents and all the people of the community the visitors and then also be
+
+--- 0:06:02 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=362s
+[0:06:02] able to monitor that information and in going through this this process uh with Brandy we have found that kelm zoo is
+
+--- 0:06:11 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=371s
+[0:06:11] well prepared for a significant event like this uh like the 1980 tornado unfortunately we can't keep you know
+
+--- 0:06:20 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=380s
+[0:06:20] everybody necessarily uh protected from that but we can keep people as prepared as possible um because Mother Nature is
+
+--- 0:06:28 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=388s
+[0:06:28] going to do what she's going to do so but in that uh the city of cazo is a well prepared Community for bad weather
+
+--- 0:06:37 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=397s
+[0:06:37] like that and tonight we'd like to recognize the city for that so I have a letter uh of the designation to the
+
+--- 0:06:45 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=405s
+[0:06:45] commission recognizing uh the city of Kazu is Storm ready and I also have a
+
+--- 0:06:52 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=412s
+[0:06:52] certificate here to recognize that also so and that's all I have would you like to say anything or
+
+--- 0:07:03 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=423s
+[0:07:03] um I guess so I would just like to say thank you to everyone for your support um and everything that we're doing to try to keep kalamazo prepared and our
+
+--- 0:07:11 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=431s
+[0:07:11] community safe and um again just thank you very much thank
+
+--- 0:07:17 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=437s
+[0:07:17] [Applause]
+
+--- 0:07:28 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=448s
+[0:07:28] you thank you Mr Jal and thank you Brandy for all the work that you put in to keep kalamazo safe thank you thank you very
+
+--- 0:07:38 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=458s
+[0:07:38] much and now we have a proclamation entitled stand for human values which will be read by commissioner
+
+--- 0:07:47 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=467s
+[0:07:47] Coy thank you mayor tonight in
+
+--- 0:07:53 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=473s
+[0:07:53] Israel there are families in great pain because of the law loss that they suffered from other family members when
+
+--- 0:08:03 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=483s
+[0:08:03] the vicious attacks of October 7th there were other families who are agonizing because their
+
+--- 0:08:12 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=492s
+[0:08:12] friends or their families are still held hostage our hearts go out to
+
+--- 0:08:19 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=499s
+[0:08:19] them the picture in Gaza is like something out of the Apocalypse half the buildings in the
+
+--- 0:08:26 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=506s
+[0:08:26] country destroyed hospitals operating without electricity or any kind of painkillers
+
+--- 0:08:36 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=516s
+[0:08:36] for operations UNICEF tells us that Gaza is the most dangerous place in the world
+
+--- 0:08:44 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=524s
+[0:08:44] for children 19,000 people dead almost 70% of them women and
+
+--- 0:08:54 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=534s
+[0:08:54] children the World Health Organization tells us that half the people people in Gaza are
+
+--- 0:09:02 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=542s
+[0:09:02] starving with the proclamation that we have tonight we call for an end to all
+
+--- 0:09:10 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=550s
+[0:09:10] this there are people who say it doesn't make any difference these proclamations are nothing I
+
+--- 0:09:18 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=558s
+[0:09:18] disagree I think proclamations throw a spotlight on the issue and raise Consciousness about what is
+
+--- 0:09:27 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=567s
+[0:09:27] happening they encourage other people to take a stand they let the people who are
+
+--- 0:09:34 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=574s
+[0:09:34] suffering know that they are not alone and this Proclamation that we read
+
+--- 0:09:41 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=581s
+[0:09:41] tonight will be sent to our Congress person to our Senators and to our president and demand action Robert
+
+--- 0:09:51 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=591s
+[0:09:51] Kennedy said one time that every time you take a stand for justice it's like throwing a rock in a pond
+
+--- 0:10:00 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=600s
+[0:10:00] and that sends out a ripple and that one Ripple won't do much but a million Stones being thrown
+
+--- 0:10:09 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=609s
+[0:10:09] in a pond from a million different directions can create a tital wave that
+
+--- 0:10:16 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=616s
+[0:10:16] will wipe away all the suffering and open the way for justice and human
+
+--- 0:10:23 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=623s
+[0:10:23] rights and with that I want to read this Proclamation this is a stand for human
+
+--- 0:10:32 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=632s
+[0:10:32] values whereas all human life is precious and the targeting of civilians
+
+--- 0:10:39 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=639s
+[0:10:39] no matter their faith or ethnicity is a violation of basic human values and whereas armed violence in
+
+--- 0:10:48 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=648s
+[0:10:48] Israel and Gaza has claimed the lives of over 18,000 Palestinians as of December
+
+--- 0:10:54 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=654s
+[0:10:54] 9th over 20,00 Israelis including Americans and wounded thousands
+
+--- 0:11:02 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=662s
+[0:11:02] more and whereas hundreds of thousands of lives are at imminent risk if a ceasefire is not achieved and
+
+--- 0:11:10 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=670s
+[0:11:10] humanitarian Aid is not delivered without delay and whereas the federal government
+
+--- 0:11:17 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=677s
+[0:11:17] holds immense diplomatic power to save Israeli and Palestinian
+
+--- 0:11:24 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=684s
+[0:11:24] lives now therefore the 55th City commission and the City of
+
+--- 0:11:30 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=690s
+[0:11:30] Kalamazoo urges the Biden Administration to immediately call for and facilitate
+
+--- 0:11:39 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=699s
+[0:11:39] deescalation and a ceasefire to urgently end the current violence and bring about the release of
+
+--- 0:11:47 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=707s
+[0:11:47] hostages as well as detainees unjustly held without charge and calls upon the Biden
+
+--- 0:11:55 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=715s
+[0:11:55] Administration to promptly send and facilitate itate the entry of humanitarian assistance to
+
+--- 0:12:04 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=724s
+[0:12:04] Gaza be it further resolved that upon presentation of this Proclamation a copy
+
+--- 0:12:11 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=731s
+[0:12:11] be sent to the office of US President Joe Biden the office of Representative Hill
+
+--- 0:12:18 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=738s
+[0:12:18] haena the office of US senator Gary Peters and the office of US senator de
+
+--- 0:12:25 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=745s
+[0:12:25] Debbie staban and that is this Proclamation is signed by David Anderson the mayor of our
+
+--- 0:12:35 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=755s
+[0:12:35] city thank you commissioner Cooney we now will move to the adoption
+
+--- 0:12:42 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=762s
+[0:12:42] of the formal agenda Commissioners you have before you the agenda for tonight's meeting are there any changes you would
+
+--- 0:12:49 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=769s
+[0:12:49] like to see thank you seeing none is anyone in
+
+--- 0:12:57 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=777s
+[0:12:57] the audience here to speak on an item on the consent agenda that is under anything under item G if so you will
+
+--- 0:13:06 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=786s
+[0:13:06] need to ask for that item to be moved to the regular agenda are there any such
+
+--- 0:13:15 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=795s
+[0:13:15] requests 14 G14
+
+--- 0:13:27 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=807s
+[0:13:27] g12 hearing no other we will adopt the
+
+--- 0:13:35 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=815s
+[0:13:35] agenda the next item is Communications city manager Ritsema nothing this evening your
+
+--- 0:13:45 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=825s
+[0:13:45] honor next is an opportunity for general public comments speakers will have three minutes for their comments we will start
+
+--- 0:13:54 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=834s
+[0:13:54] with in-person speakers and then go to the call-in speakers people who want to offer comments via phone should call
+
+--- 0:14:02 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=842s
+[0:14:02] 888 382 9556 starting now through the end of the public comment
+
+--- 0:14:11 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=851s
+[0:14:11] period if there is anyone in the audience want to wanting to address the city commission please come to the
+
+--- 0:14:18 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=858s
+[0:14:18] podium after signing in state your name and indicate whether you live in the city and you will have three minutes for
+
+--- 0:14:27 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=867s
+[0:14:27] your comments my name is S Abu Bakr I'm a professor of chemical and paper engineering at
+
+--- 0:14:35 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=875s
+[0:14:35] Western Michigan University and I am member of k w Kazu nonviolent opponent
+
+--- 0:14:43 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=883s
+[0:14:43] of War I'm here just to thank you for doing the proclamation as uh as commissioner K
+
+--- 0:14:52 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=892s
+[0:14:52] said this is in ter in in the name of a Humanity in the name of saving life and
+
+--- 0:14:59 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=899s
+[0:14:59] in the name of giving the Gaza people some medical and uh water electricity
+
+--- 0:15:06 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=906s
+[0:15:06] and support because without without ceasefire they are dying by the hundreds
+
+--- 0:15:13 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=913s
+[0:15:13] just the last 24 hours 200 children were killed so I want to thank you from the
+
+--- 0:15:19 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=919s
+[0:15:19] bottom of my heart and keep up the good work thank you next
+
+--- 0:15:27 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=927s
+[0:15:27] please hello good evening good evening everyone uh my name is Omar alwi I'm 15 years old
+
+--- 0:15:36 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=936s
+[0:15:36] and I'm in 10th grade at Portage Northern High School and I live in the city of Portage and I would like to say a few words on the stand for human
+
+--- 0:15:44 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=944s
+[0:15:44] values Proclamation uh I'd like to start off by thanking all who support this Proclamation we as citizens have been
+
+--- 0:15:52 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=952s
+[0:15:52] demanding a ceasefire so thank you for hearing our voices over the past 72 days we have seen a genocide happening before
+
+--- 0:16:00 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=960s
+[0:16:00] our eyes according to the Gaza Ministry of Health at least 19,43 people have been killed and
+
+--- 0:16:09 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=969s
+[0:16:09] 52,2 186 people wounded in the Gaza Strip this is just an estimate as there are many people stuck under the rubble
+
+--- 0:16:16 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=976s
+[0:16:16] and the number is continually growing in addition to that there have been 1,200 Israelis killed on October 7
+
+--- 0:16:25 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=985s
+[0:16:25] on the October 7th attacks the aggression we have seen must be stopped a ceasefire Proclamation is what we need to pressure the US federal government
+
+--- 0:16:34 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=994s
+[0:16:34] and the Biden Administration in passing a real ceasefire as Dr Martin Luther King Jr said in his letter from the Birmingham
+
+--- 0:16:42 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1002s
+[0:16:42] Jail nonviolent direct action seeks to create such a crisis and establish such creative tension that a community that
+
+--- 0:16:50 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1010s
+[0:16:50] has consistently refused to negotiate is forced to confront the issue last Saturday December 16th over 300 cazo and
+
+--- 0:16:58 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1018s
+[0:16:58] Michigan citizens joined a rally in protest and support of justice for the Palestinian people as well as call for a
+
+--- 0:17:06 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1026s
+[0:17:06] ceasefire the city of Kazo has heard our voices this nonviolent direct action that Dr King was talking about has now
+
+--- 0:17:13 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1033s
+[0:17:13] led to negotiations of course this was in the time of the Civil Rights Movement but we can apply it to
+
+--- 0:17:20 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1040s
+[0:17:20] today to conclude I on behalf of many of our citizens thank you for this Proclamation a ceasefire is ex exactly
+
+--- 0:17:28 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1048s
+[0:17:28] what we need to save Palestinian and Israeli civilians lives and this is a huge step towards Justice in Palestine once again we all appreciate your
+
+--- 0:17:37 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1057s
+[0:17:37] support very much thank you thank you Omar
+
+--- 0:17:45 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1065s
+[0:17:45] next hello I'm Daniel Smith I live in Portage and uh co-chairperson of cazon
+
+--- 0:17:52 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1072s
+[0:17:52] nonviolent opponents of war and I want to say that our kids get it uh almost and and a few other high school students
+
+--- 0:18:01 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1081s
+[0:18:01] from our community they organized and had this rally right out here in Bronson park with a candlelight March because
+
+--- 0:18:09 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1089s
+[0:18:09] they wanted to remember the children of Gaza and to call for a ceasefire they had 300 participants out there the media
+
+--- 0:18:16 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1096s
+[0:18:16] didn't cover it so he may not have heard about it but in one week we know Israel
+
+--- 0:18:25 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1105s
+[0:18:25] dropped more bombs on Gaza than than the US did in an entire year in
+
+--- 0:18:32 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1112s
+[0:18:32] Afghanistan 80% of the population of Gaza is displaced and homeless due to
+
+--- 0:18:39 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1119s
+[0:18:39] bombs that we are paying for our taxes so our taxes are being used to create
+
+--- 0:18:45 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1125s
+[0:18:45] homelessness instead of being used to create homes for people Jewish voice for peace said quote
+
+--- 0:18:54 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1134s
+[0:18:54] Israel's depriving around 1.1 million Palestinian children from water and food increasingly at risk of dying from
+
+--- 0:19:03 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1143s
+[0:19:03] treatable infectious diseases because the Israeli military has been blocking water food fuel
+
+--- 0:19:10 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1150s
+[0:19:10] electricity from entering Gaza for 9 weeks while it in indiscriminately bombs
+
+--- 0:19:18 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1158s
+[0:19:18] unquote so watching the news we know thousands of children have been
+
+--- 0:19:25 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1165s
+[0:19:25] killed thousands are injured living in unsafe shelters worrying about constant
+
+--- 0:19:33 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1173s
+[0:19:33] bombardment the entire area of Gaz is unsafe because of attacks and now with winter coming
+
+--- 0:19:41 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1181s
+[0:19:41] on it's it's very dire for the people living there the children of
+
+--- 0:19:48 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1188s
+[0:19:48] Palestine just like the all children deserve safety we need a permanent and Lasting
+
+--- 0:19:56 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1196s
+[0:19:56] ceasefire so I want to thank you so much for this Proclamation a writer a writer's uh
+
+--- 0:20:04 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1204s
+[0:20:04] ipsos poll said 68% of Americans support calls for ceasefire and I I thank you for speaking
+
+--- 0:20:13 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1213s
+[0:20:13] out because the times are calling for it we NE we definitely me need to be
+
+--- 0:20:21 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1221s
+[0:20:21] concerned about how our US government is supporting violence because we need to do more about violence here at
+
+--- 0:20:30 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1230s
+[0:20:30] home and abroad because we are setting the wrong example that violence will
+
+--- 0:20:36 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1236s
+[0:20:36] solve problems and thank you again for the proclamation for a ceasefire thank
+
+--- 0:20:44 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1244s
+[0:20:44] you thank you next hi my name is Ellie Shanker I'm a
+
+--- 0:20:51 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1251s
+[0:20:51] resident of the city of kazil and I apologize I'm reading off my phone because my printer's on the fritz uh just wanted to thank all of you
+
+--- 0:21:00 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1260s
+[0:21:00] for having the moral courage to speak out against the endless Bloodshed the endless Bloodshed in Israel and occupied
+
+--- 0:21:07 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1267s
+[0:21:07] Palestine you're standing on the right side of History um in addition to being a city
+
+--- 0:21:14 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1274s
+[0:21:14] resident I'm a dual Israeli and American citizen and I fully support that Proclamation calling for the immediate
+
+--- 0:21:21 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1281s
+[0:21:21] ceasefire in Israel and occupied Palestine it's the only way to end the mass death in Israel and in Palestine
+
+--- 0:21:29 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1289s
+[0:21:29] and to bring in home the hostages taken on October 7th my family is Israeli and most still live there I had a relative who
+
+--- 0:21:38 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1298s
+[0:21:38] sheltered in her safe room as people invaded her community kibutz Magen on October 7th but I recognize that the suffering
+
+--- 0:21:46 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1306s
+[0:21:46] of people who resemble me does not excuse the creation or allowance of the suffering of others the vastly
+
+--- 0:21:56 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1316s
+[0:21:56] disproportionate and cruel resp response of Israel especially upon people who have been systematically oppressed and
+
+--- 0:22:03 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1323s
+[0:22:03] occupied for Generations is unconscionable as the granddaughter of Holocaust Survivors it pains me to see
+
+--- 0:22:11 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1331s
+[0:22:11] how the misuse of the memory of that genocide is Twisted to support the genocide currently being
+
+--- 0:22:17 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1337s
+[0:22:17] perpetuated as a Jew I strongly reject the idea that the actions of the state of Israel represent me or of all Jews
+
+--- 0:22:26 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1346s
+[0:22:26] and the false and cynical argument me that any criticism of the state of Israel is anti-Semitism as a human being I hate
+
+--- 0:22:35 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1355s
+[0:22:35] the idea that my feelings on this matter should matter at all more than others especially those of Palestinians but I also understand the
+
+--- 0:22:43 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1363s
+[0:22:43] ways that American discourse and Norms on this subject privilege my voice it is the least I can do to try to amplify the
+
+--- 0:22:51 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1371s
+[0:22:51] voices of the millions of Palestinians and people around the world calling for immediate ceasefire thank you again for your
+
+--- 0:22:59 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1379s
+[0:22:59] support of the Proclamation thank you Ellie next
+
+--- 0:23:08 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1388s
+[0:23:08] please hello my name is Harold boy last name is spelled beu it's German EU and German is pronounced boy like in
+
+--- 0:23:17 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1397s
+[0:23:17] Freud I'm a retired unitary univers Minister a high school teacher of civics in
+
+--- 0:23:25 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1405s
+[0:23:25] history first I would argue that this Proclamation involves all of us as Citizens and taxpayers of Kazo and
+
+--- 0:23:35 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1415s
+[0:23:35] United States and it also involves our very Humanity for example there's a rise of
+
+--- 0:23:42 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1422s
+[0:23:42] anti-Semitism and islamophobia that needs attending to but I would suggest the greatest challenge here involves Palestinian
+
+--- 0:23:51 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1431s
+[0:23:51] Americans and those who speak out and support of Palestinians for example there was the the cases of a
+
+--- 0:23:59 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1439s
+[0:23:59] six-year-old boy who was murdered near Chicago and three young men who were shot in Vermont simply because they were
+
+--- 0:24:07 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1447s
+[0:24:07] Palestinians we can also note the scores of journalists writers academics and students who lost their jobs and their
+
+--- 0:24:15 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1455s
+[0:24:15] voices suppressed because of their support of Palestine the first principle of My Religion unitar universalism is that we
+
+--- 0:24:24 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1464s
+[0:24:24] affirm the dignity and worth of every person I'd like to say that if your religion makes you Kinder than me then your
+
+--- 0:24:32 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1472s
+[0:24:32] religion is better than mine to the extent that one would conflate their religion with Hamas and
+
+--- 0:24:40 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1480s
+[0:24:40] the government of Israel in its oppression of Palestinians is extent that that religion is not only unkind it is
+
+--- 0:24:48 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1488s
+[0:24:48] cruel I note that we can criticize Hamas which I do and any other international government or even our own government
+
+--- 0:24:57 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1497s
+[0:24:57] which I especially do now but once we criticize Israel we're caught
+
+--- 0:25:04 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1504s
+[0:25:04] anti-semitic I take offense at this idea that suggests support of Nazism it would be amusing if it were
+
+--- 0:25:11 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1511s
+[0:25:11] not so serious it is absolute nonsense to support this resolution this
+
+--- 0:25:19 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1519s
+[0:25:19] Proclamation is a Humane act but please note that the mere sens sensation of
+
+--- 0:25:26 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1526s
+[0:25:26] brahin of civilians will not solve the problem far from it the solution to the problem of this tragedy ironically
+
+--- 0:25:35 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1535s
+[0:25:35] called The Holy Land will take Generations but for now there's a crisis
+
+--- 0:25:42 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1542s
+[0:25:42] the house is on fire it needs to be put out after we put it out we can take then look as to how to prevent future fires
+
+--- 0:25:52 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1552s
+[0:25:52] and to build up the Palestinian Community I would like to close with this quote by Martin Luther King that applies to both Israelis and Hamas
+
+--- 0:26:01 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1561s
+[0:26:01] violence as a way of cheesing racial J Justice is both impractical and immoral can't finish the quote thank
+
+--- 0:26:10 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1570s
+[0:26:10] you thank you Harold next please my name is Jerry Hower and I live
+
+--- 0:26:19 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1579s
+[0:26:19] in the Milwood here in cazoo if this is an inappropriate time to bring up comments about uh other
+
+--- 0:26:27 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1587s
+[0:26:27] things in the agenda that I will okay uh I have a qu a couple of comments about
+
+--- 0:26:34 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1594s
+[0:26:34] part h of the regular agenda second let me take this off maybe you can hear me a little better um on
+
+--- 0:26:43 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1603s
+[0:26:43] part H3 it recently came to my attention by accident that many of the people in
+
+--- 0:26:50 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1610s
+[0:26:50] my neighborhood do not get charged for Waste Water and Sewage uh when I brought this up to the
+
+--- 0:26:57 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1617s
+[0:26:57] water people I was told oh well we don't audit that so you're asking for an increase in this
+
+--- 0:27:07 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1627s
+[0:27:07] when you're not charging everyone who should be charged nor making an effort to audit that which means I'm paying
+
+--- 0:27:15 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1635s
+[0:27:15] more than my share other people in my neighborhood aren't paying anything categorically
+
+--- 0:27:23 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1643s
+[0:27:23] unfair also along those same lines on part two of this asking for an increase
+
+--- 0:27:31 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1651s
+[0:27:31] in the rate for water uh drinking water my meter to the knowledge of the water
+
+--- 0:27:38 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1658s
+[0:27:38] people has been nonfunctioning since 2021 I get an estimated Bill and then
+
+--- 0:27:45 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1665s
+[0:27:45] they say they'll make it up the next month the next month they say it's not estimated so I assumed it was being made
+
+--- 0:27:53 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1673s
+[0:27:53] up but uh over that time period I spent six to nine months of each year with my
+
+--- 0:28:00 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1680s
+[0:28:00] water turned off and outside of the state yet my bill was estimated for a
+
+--- 0:28:07 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1687s
+[0:28:07] family of four and there are two of us also I was informed twice over that
+
+--- 0:28:15 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1695s
+[0:28:15] time period that there is no way to shut off my water from the city if there's a
+
+--- 0:28:23 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1703s
+[0:28:23] problem between the city and my personal shut off valve they can't shut my water off at the street because my shut off
+
+--- 0:28:31 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1711s
+[0:28:31] valve is broken and can't be replaced because the tree belonging to the city
+
+--- 0:28:37 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1717s
+[0:28:37] is over my water shut off during the last couple of months Neighbors on either side of me up and down the street
+
+--- 0:28:47 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1727s
+[0:28:47] have had their uh water shut offs replaced but I can't get mine replaced I
+
+--- 0:28:54 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1734s
+[0:28:54] cannot support incre increasing these rates if they're not being build properly
+
+--- 0:29:02 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1742s
+[0:29:02] and that was the sum of my comments thank you thank you next
+
+--- 0:29:13 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1753s
+[0:29:13] please hi my name is a m and I live in missu Michigan I want to thank you so much for this Proclamation for the
+
+--- 0:29:22 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1762s
+[0:29:22] ceasefire um it makes me so proud to be a part of the cizi community I wanted to touch base on why the US needs to urge a
+
+--- 0:29:30 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1770s
+[0:29:30] permanent ceasefire we are 72 days into this genocide and I've had and have had 21,000 plus Palestinians murdered by the
+
+--- 0:29:38 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1778s
+[0:29:38] Israeli air strikes and bombs some responses I have heard from um other politicians include Israel has the right
+
+--- 0:29:46 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1786s
+[0:29:46] to defend itself or a ceasefire is a gift to Hamas um no matter what your stance is on Palestine and Israel it is
+
+--- 0:29:54 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1794s
+[0:29:54] never Justified to murder thousands of children women men old people no matter what their races Israel's illegal occupation in
+
+--- 0:30:03 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1803s
+[0:30:03] aparte state has not only jeopardized the existence of the Palestinian people but it has put the people of Israel in unsafe conditions as well as well we
+
+--- 0:30:12 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1812s
+[0:30:12] have Jews around the world and in groups such as Jewish voice for peace screaming not in our name and anti-semitic
+
+--- 0:30:20 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1820s
+[0:30:20] politicians calling them self-hating Jews we have Israeli citizens protesting in Tel Aviv against in Yahoo right now
+
+--- 0:30:29 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1829s
+[0:30:29] the one and only solution is international pressure to call for a permanent ceasefire and to end the illegal 75y year Israeli occupation in
+
+--- 0:30:38 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1838s
+[0:30:38] both Gaza and the West Bank Israel's government's plan to kill more people is not the solution getting rid of Hamas is
+
+--- 0:30:46 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1846s
+[0:30:46] not the solution and the occupation and there will be no reason for resistance Palestinians seeing their families and
+
+--- 0:30:54 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1854s
+[0:30:54] neighbors and their relatives like constantly being murdered by Israel would just continue to start more lines of resistance Fighters what
+
+--- 0:31:02 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1862s
+[0:31:02] needs to change is the ideology of Palestine and Israel from The River To The Sea Palestine will be free is not a
+
+--- 0:31:10 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1870s
+[0:31:10] call to death of any Jews it is a call to the end of the occupation and to give both the Israelis and the Palestinians their freedoms and their equal
+
+--- 0:31:18 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1878s
+[0:31:18] rights as an American As Americans we should be concerned why we are sending $3.3 billion to Israel annually with
+
+--- 0:31:26 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1886s
+[0:31:26] Biden w to approve 14 million more while Israel provides their citizens free education free health care and has one
+
+--- 0:31:33 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1893s
+[0:31:33] of the lowest rates of homelessness we have we Americans are struggling to pay back our student loans our homeless stre
+
+--- 0:31:39 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1899s
+[0:31:39] in America is increasing every year 24% um increase in Kazo County as of 2019
+
+--- 0:31:47 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1907s
+[0:31:47] and me as a dietitian working at a dialysis clinic my patients are receiving inadequate Health Care due to the poor insurance coverage and lack of
+
+--- 0:31:55 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1915s
+[0:31:55] investment in healthcare As Americans our first amendment rights are getting taken away for the sake of Israel for example on December 5th the
+
+--- 0:32:04 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1924s
+[0:32:04] House of Representatives passed resolution 894 stating that anti-zionism is anti-Semitism Benjamin nanahu U prime
+
+--- 0:32:13 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1933s
+[0:32:13] minister of Israel just stated that investigating I'm sorry your time is up
+
+--- 0:32:23 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1943s
+[0:32:23] thank you for your comments thank you next
+
+--- 0:32:33 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1953s
+[0:32:33] hello lovely people I'm Michelle Johnson I am the CEO of playg grown a new development company here in Kalamazoo as
+
+--- 0:32:41 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1961s
+[0:32:41] well as the co-founder and co-director of The Institute of public scholarship I first want to thank you all for taking the leadership that you took today to
+
+--- 0:32:50 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1970s
+[0:32:50] take a stand for the ceasefire in Gaza thinking about these Internet connected issues I'm here especially to
+
+--- 0:32:58 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1978s
+[0:32:58] talk about the issues of Housing and the ways in which we are attempting to address that issue in our particular needs about two years ago and while
+
+--- 0:33:06 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1986s
+[0:33:06] folks were being removed from the hot toop encampment I met with 26 folks who identified what kinds of Visions they
+
+--- 0:33:13 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=1993s
+[0:33:13] had for housing if they had a voice they wanted homes that were safe they wanted homes to be off the grid they wanted to
+
+--- 0:33:20 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2000s
+[0:33:20] be able to create a community where their children could play outside they wanted to have a hand in creating those homes as a result we've brought together a
+
+--- 0:33:29 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2009s
+[0:33:29] team of fabulous people both through the Institute of public scholarship and playground to be able to create those homes for folks we have a plan to create
+
+--- 0:33:38 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2018s
+[0:33:38] 10 homes Five Bungalows and five Cottages that our Ada approved that are going to be on a solar system we we'll
+
+--- 0:33:46 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2026s
+[0:33:46] have a geothermal system raised beds for gardening and community space for engagement we're building wraparound
+
+--- 0:33:54 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2034s
+[0:33:54] services for folks so that we can address add their mental health needs their needs for public health their child care needs and a range of other
+
+--- 0:34:04 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2044s
+[0:34:04] combinations of of needs that they've expressed we have an advisory team that we meet with every two weeks of folks who were formerly living at the
+
+--- 0:34:12 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2052s
+[0:34:12] encampment and especially black women with children and black families with children that are facing houselessness we work with that team to
+
+--- 0:34:20 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2060s
+[0:34:20] build a collective vision of what folks see for their homes we're working with them to build Financial preparedness
+
+--- 0:34:28 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2068s
+[0:34:28] environmental safety and ways to be able to create generational wealth I'm very very proud of the work that we're doing
+
+--- 0:34:37 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2077s
+[0:34:37] and the ways in which we're building from the ground up with a community of people who are most impacted by houselessness and housing in Security in
+
+--- 0:34:45 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2085s
+[0:34:45] kalamazo but I'm Al that we also still have a lot of work to do in building these homes we have currently a gap of
+
+--- 0:34:51 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2091s
+[0:34:51] $1.1 million to be able to put those shovels in the ground that we are hoping that the city of kalamazo can come
+
+--- 0:34:59 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2099s
+[0:34:59] behind us and help us support us in the construction of these homes we have support from the county both through arpa funds and millage funds but we
+
+--- 0:35:07 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2107s
+[0:35:07] still need some more support here from the city so I hope that you will help look at these interconnected issues of
+
+--- 0:35:14 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2114s
+[0:35:14] families in Gaza families all over the world but specifically families here in our city of Kalamazoo that have no homes
+
+--- 0:35:23 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2123s
+[0:35:23] and very um precarious situations so again I want to thank you for your vision for the world and I also want to
+
+--- 0:35:30 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2130s
+[0:35:30] thank you because I know very many of you on this on this commission have a
+
+--- 0:35:38 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2138s
+[0:35:38] deep thank you Miss Johnson next
+
+--- 0:35:46 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2146s
+[0:35:46] please hi Matt Kel I just want to start by saying yes to the uh
+
+--- 0:35:53 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2153s
+[0:35:53] Proclamation I didn't come here to address that issue um but yes to that
+
+--- 0:36:01 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2161s
+[0:36:01] and um I live at 579 Nazareth Road I live in cazo Township right next to a city property known as shippers crossing
+
+--- 0:36:10 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2170s
+[0:36:10] a waste facility that the city has failed to properly care for over the years and consequently given rise to a
+
+--- 0:36:18 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2178s
+[0:36:18] culture of dumping along the southern stretch of Nazareth Road I'm here again because I've tried uh every Poss way
+
+--- 0:36:27 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2187s
+[0:36:27] over the past six years to hold the city accountable and finally get the city to implement some decent responsible care
+
+--- 0:36:35 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2195s
+[0:36:35] of its property I've had conversations with the mayor as well as repeated attempts to speak with the city manager but even
+
+--- 0:36:43 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2203s
+[0:36:43] those efforts to get some kind of top- down accountability have fallen short I'm here before the commission because
+
+--- 0:36:50 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2210s
+[0:36:50] it's an escalation of the matter hoping that you represent some kind of checks and balance your property is still the worst
+
+--- 0:36:58 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2218s
+[0:36:58] property on the Block nearly every neighbor in business is doing a better job caring for their property I've even
+
+--- 0:37:05 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2225s
+[0:37:05] researched other communities for comparison Portage an arbor msan all have comparable facilities that
+
+--- 0:37:14 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2234s
+[0:37:14] are more cared for than shippers Crossing and to date no one at the city has ever recognized or admitted that there's a
+
+--- 0:37:22 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2242s
+[0:37:22] correlation between the neglected property and the prevalence of trash so the question is why does the city keep
+
+--- 0:37:31 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2251s
+[0:37:31] refusing to take proper care of the front yard of shippers Crossing I'd say the main
+
+--- 0:37:37 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2257s
+[0:37:37] reason the city has written off shipper Crossing as a dump and basically thrown any standards
+
+--- 0:37:45 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2265s
+[0:37:45] of care right out the window it's what some call a sacrifice Zone and that goes hand inand with it
+
+--- 0:37:52 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2272s
+[0:37:52] being in a low-income Community this States back to shiver Crossing being the home of the sludge
+
+--- 0:37:59 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2279s
+[0:37:59] pits that's why I emailed all of you the muuk article today and to anybody listening just Google cazo sludge pits
+
+--- 0:38:08 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2288s
+[0:38:08] and you'll know what I'm talking about the sludge pits were a disaster for Eastwood and east side and only could have happened in a low-income
+
+--- 0:38:15 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2295s
+[0:38:15] disadvantaged community in fact they were a precursor to what's unfolding on the North side with the Wastewater
+
+--- 0:38:22 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2302s
+[0:38:22] Reclamation P plant and GPI the contaminated history of shippers just adds to this perception by the city
+
+--- 0:38:31 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2311s
+[0:38:31] that it's a throwaway Zone where you'll spend as little money as possible largely because the people impacted
+
+--- 0:38:38 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2318s
+[0:38:38] don't pay taxes and fundamentally just don't matter I'm here to ask you to
+
+--- 0:38:46 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2326s
+[0:38:46] finally take care of shippers Crossing thank you Mr kale next
+
+--- 0:38:55 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2335s
+[0:38:55] please good afternoon my name is Cole Hamilton and I'm from mwan Michigan and I speak
+
+--- 0:39:02 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2342s
+[0:39:02] in favor of the ceasefire resolution tonight the Palestinian people have suffered Decades of humiliation under the Israeli occupation forces and the
+
+--- 0:39:11 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2351s
+[0:39:11] Israeli government these last few months have seen Israel amp up the decades long practice of conducting indiscriminate
+
+--- 0:39:18 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2358s
+[0:39:18] bombings in Gaza that have destroyed homes schools and Healthcare facilities their logic is
+
+--- 0:39:25 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2365s
+[0:39:25] genocidal Israel is a torture State thousands of Palestinians languish in Israeli jails jails where prisoners
+
+--- 0:39:33 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2373s
+[0:39:33] face every sort of sick brutality Israel exists on Stolen land and borrowed
+
+--- 0:39:41 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2381s
+[0:39:41] time it has no legitimacy whatsoever this colonial project of Britain would not exist without us Financial backing
+
+--- 0:39:49 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2389s
+[0:39:49] more demonstrations need to be held in kalamazo they need to highlight the role of Us weapons in the hands of Israeli occupation forces and how they
+
+--- 0:39:58 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2398s
+[0:39:58] contribute to the genocide of the Palestinian people this is why it's important that an American city like cazo do its part by demanding a
+
+--- 0:40:07 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2407s
+[0:40:07] ceasefire today I am proud of the city of kalamazo and I'm grateful to the city commission for adopting this
+
+--- 0:40:13 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2413s
+[0:40:13] Proclamation today Kazu has done the right thing not another nickel not another dime no more money for Israel's
+
+--- 0:40:22 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2422s
+[0:40:22] crimes thank you thank you next
+
+--- 0:40:36 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2436s
+[0:40:36] please excuse me good evening vice mayor and Commissioners my name is eno o I'm a
+
+--- 0:40:45 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2445s
+[0:40:45] resident of the city of kalamazo thank you for the proclamation this evening in support of a Goin
+
+--- 0:40:54 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2454s
+[0:40:54] ceasefire this is a grassroot proclamation in favor of Human Rights
+
+--- 0:41:00 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2460s
+[0:41:00] peacemaking and an end to violence this fall we have seen the horror of Hamas attacks in Israel
+
+--- 0:41:09 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2469s
+[0:41:09] followed by the horror of Israeli attacks in Gaza as Mahatma Gandhi humbly stated an eye for an eye makes the whole
+
+--- 0:41:19 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2479s
+[0:41:19] world blind I am a social worker and my career has focused on understanding and
+
+--- 0:41:26 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2486s
+[0:41:26] intervening in trauma experienced by children the current violence is devastating and traumatic for children
+
+--- 0:41:34 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2494s
+[0:41:34] and families in Gaza and also this violence is not helping Israeli Children and Families be
+
+--- 0:41:42 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2502s
+[0:41:42] safer or more secure in addition to the tragedy of the
+
+--- 0:41:49 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2509s
+[0:41:49] escalating violence I am appalled that this war is being fought with weapons provided by the United States our tax
+
+--- 0:41:58 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2518s
+[0:41:58] dollars are being redirected from programs that could help build to weapons that kill and maim
+
+--- 0:42:06 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2526s
+[0:42:06] children in Gaza and make children in Israel and in the world less safe and more
+
+--- 0:42:15 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2535s
+[0:42:15] dangerous thank you again for this Proclamation and for recognizing that
+
+--- 0:42:23 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2543s
+[0:42:23] Humanity matters think you thank you Miss way next
+
+--- 0:42:33 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2553s
+[0:42:33] please hi there my name is Amy damashek I'm a professor of psychology at Western Michigan University and a member of the local Jewish Community um as a professor
+
+--- 0:42:42 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2562s
+[0:42:42] my research and service work focuses on the well-being of Children and Families particularly underserved families I'm also on the governance Committee of
+
+--- 0:42:50 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2570s
+[0:42:50] cradle cazoo um take this that's a collective impact project to reduce racial disparities and infant mortality
+
+--- 0:42:57 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2577s
+[0:42:57] in cazo our Collective Works um our Collective Works to make sure that every child in cazo reaches their first birthday well I want this for all babies
+
+--- 0:43:05 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2585s
+[0:43:05] in kazoo I want this for all babies in the world including those in Israel and Gaza all babies and children should be able to have the privilege to reach
+
+--- 0:43:13 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2593s
+[0:43:13] their first birthday and to grow up in a safe environment with enough access to food and water have you as you've heard there's uh currently more than 19,000
+
+--- 0:43:22 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2602s
+[0:43:22] civilians in Gaza have been killed the majority of them are women and children um estimates are that um a child in Gaza
+
+--- 0:43:29 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2609s
+[0:43:29] dies every 10 minutes for those who aren't killed by bombs others will die of starvation currently the US the UN
+
+--- 0:43:36 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2616s
+[0:43:36] reports that nine out of 10 people in Gaza do not have enough food still others will die from diseases from
+
+--- 0:43:43 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2623s
+[0:43:43] contaminated drinking water so I'm wanting to thank the commission for for this Proclamation and I'm grateful that
+
+--- 0:43:50 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2630s
+[0:43:50] Kazo is doing what it can to end this senseless suffering and this violence and put pressure on our US government uh
+
+--- 0:43:57 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2637s
+[0:43:57] for a ceasefire thank you thank you Professor next
+
+--- 0:44:08 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2648s
+[0:44:08] please hello everyone uh my name is Dr fanari I'm a resident physician practicing in a local community setting
+
+--- 0:44:16 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2656s
+[0:44:16] uh I am trained in uh internal medicine at adults and Pediatrics um I have been training since high school for over 12
+
+--- 0:44:23 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2663s
+[0:44:23] years in medicine and uh what I am seeing on a daily basis happening in
+
+--- 0:44:29 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2669s
+[0:44:29] Gaza um from the niku and not having enough ventilator support for uh prei
+
+--- 0:44:36 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2676s
+[0:44:36] premature babies to seeing the burns of victims and children and women uh due to White
+
+--- 0:44:44 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2684s
+[0:44:44] phospherous uh I can't stay silent anymore and um what kills me the most is that it's
+
+--- 0:44:52 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2692s
+[0:44:52] my money that's funding this right it's my my taxpayer the taxpayer money that is that we're sending to Israel on a
+
+--- 0:45:00 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2700s
+[0:45:00] yearly basis that I'm in a way funding these innocent this innocent genocide uh it's not a religious issue it's not uh a
+
+--- 0:45:09 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2709s
+[0:45:09] political issue it's a humanitarian crisis right and uh I'm I'm a Muslim leader here in the local community I
+
+--- 0:45:17 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2717s
+[0:45:17] give sermons every probably once a month uh I'm indian-american and I've been I was born here in the United States in
+
+--- 0:45:24 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2724s
+[0:45:24] California and this country is is mine I I identify this is this is America I love America but what I don't like right
+
+--- 0:45:31 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2731s
+[0:45:31] now is is the the the United States government and I'm ashamed that growing up in uh United States my dad my father
+
+--- 0:45:40 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2740s
+[0:45:40] has worked in the federal government as an engineer for over 20 years that I I say that this is my my country that's
+
+--- 0:45:47 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2747s
+[0:45:47] funding this genocide so I'm deeply ashamed and I'm I'm very uh uh very appreciative of all your support uh for
+
+--- 0:45:55 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2755s
+[0:45:55] this cause um but I I wanted to urge uh the continued support and the ceasefire
+
+--- 0:46:02 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2762s
+[0:46:02] uh on on this conflict in this genocide as just simply as a health care crisis it is uh it is insane it is uh
+
+--- 0:46:12 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2772s
+[0:46:12] unspeakable of what the damage is going to be is being done right now to uh to to children and women and adults and
+
+--- 0:46:20 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2780s
+[0:46:20] what's going to be lasting for decades to come thank you thank you next
+
+--- 0:46:33 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2793s
+[0:46:33] please I listen carefully to the people pleading for a she fire and various
+
+--- 0:46:42 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2802s
+[0:46:42] other Associated place I'd like to be like VI of American
+
+--- 0:46:50 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2810s
+[0:46:50] History the col surve here from Europe America was was
+
+--- 0:46:58 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2818s
+[0:46:58] totally inhabited by but are now called Native Americans and B they were called
+
+--- 0:47:07 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2827s
+[0:47:07] Indians B saw who was one of the leading critics of J side viam said he thought
+
+--- 0:47:17 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2837s
+[0:47:17] even though he was Shang with that America was better used by the W White anel
+
+--- 0:47:26 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2846s
+[0:47:26] T than it was by the Indians or Native Americans This is progress
+
+--- 0:47:34 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2854s
+[0:47:34] unfortunately there is a solution each yet other Islamic
+
+--- 0:47:40 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2860s
+[0:47:40] countries bordering on Israel and nearby have have steadfastly refused to take
+
+--- 0:47:49 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2869s
+[0:47:49] immigration from the G to their country they were be able to point out the
+
+--- 0:47:56 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2876s
+[0:47:56] Injustice which it is but the thing the people Li of G from Israel and
+
+--- 0:48:06 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2886s
+[0:48:06] their neighboring Jewish country has taken better care of their land than the previous people that were living there
+
+--- 0:48:16 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2896s
+[0:48:16] just say in America the wife have think better care of America than the Indians used to or
+
+--- 0:48:24 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2904s
+[0:48:24] the Native Americans it's a struggle that goes on in so
+
+--- 0:48:34 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2914s
+[0:48:34] we people who are unable to care for our right and we will
+
+--- 0:48:42 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2922s
+[0:48:42] lose try to resue the p is reasonable
+
+--- 0:48:51 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2931s
+[0:48:51] if persuade is and other Islamic country to F them refugees to help them out that
+
+--- 0:48:59 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2939s
+[0:48:59] we solve the problem however I believe that all of the Islamic compies bed on Israel and
+
+--- 0:49:09 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2949s
+[0:49:09] the god of refused to take afans from the go into their
+
+--- 0:49:16 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2956s
+[0:49:16] country they just don't see it that way and they ignore that point but they
+
+--- 0:49:23 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2963s
+[0:49:23] plead forceas fire and like that this is ridiculous of course the isic country
+
+--- 0:49:30 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2970s
+[0:49:30] should stick together and take care of
+
+--- 0:49:38 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2978s
+[0:49:38] there thank you Neema your time is up is there anyone else in the chambers
+
+--- 0:49:45 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=2985s
+[0:49:45] that wishes to make a comment good evening
+
+--- 0:50:00 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3000s
+[0:50:00] Jean if your baby was beheaded before your eyes and your daughter was
+
+--- 0:50:07 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3007s
+[0:50:07] raped and then she was taken you know by these PE by monsters and hid in a tunnel
+
+--- 0:50:13 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3013s
+[0:50:13] not given food taken hostage and the American Army did whatever they can whatever they can to
+
+--- 0:50:21 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3021s
+[0:50:21] try to find her were not able would you be saying yeah just leave
+
+--- 0:50:29 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3029s
+[0:50:29] it um let me ask you if Kazo was being bombed randomly just bombs coming the
+
+--- 0:50:38 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3038s
+[0:50:38] whole time from dangerous Isis groups who managed to launch these Rockets let's say from across the border from
+
+--- 0:50:45 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3045s
+[0:50:45] Canada they've already murdered many civilians would you think the us would have the right to launch an an attack
+
+--- 0:50:54 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3054s
+[0:50:54] against these Rockets launch es until they stop raining on your neighborhood and other civilian
+
+--- 0:51:01 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3061s
+[0:51:01] communities just to call for a ceasefire without solving the problems you know pat yourself on the back that we called
+
+--- 0:51:09 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3069s
+[0:51:09] some kind of Peace it doesn't really you know you can now sit around a barbecue with marshmallow a so we call for
+
+--- 0:51:15 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3075s
+[0:51:15] peace I don't think that's doing much you know we're not even asking for the hostages release what it's a complicated
+
+--- 0:51:22 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3082s
+[0:51:22] issue I I agree I admit that I think it's easy for us to talk here but I guess I'll suggest like I
+
+--- 0:51:32 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3092s
+[0:51:32] said many a time if it is something we can do anyone us can do an act of
+
+--- 0:51:40 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3100s
+[0:51:40] light do something more good in your own life in your own families stop talking so bad about other people especially
+
+--- 0:51:48 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3108s
+[0:51:48] when we don't know what's going on and and just speak better do better and I'm happy to hear there people here trying to help others to help those who need
+
+--- 0:51:56 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3116s
+[0:51:56] homes help those and definitely our our world needs a lot more
+
+--- 0:52:03 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3123s
+[0:52:03] lights and let's work together on creating a lot more light in this world I
+
+--- 0:52:10 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3130s
+[0:52:10] miss thank you Rabbi are there any other
+
+--- 0:52:18 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3138s
+[0:52:18] commenters seeing none uh Deputy city manager Chamberlain are there any call-in comments ahead and check right
+
+--- 0:52:32 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3152s
+[0:52:32] now hi go ahead you're live with the Kalo City commission hello there uh this is John
+
+--- 0:52:39 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3159s
+[0:52:39] mcneel C hello hello kello hello yes John go
+
+--- 0:52:46 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3166s
+[0:52:46] ahead you're live right now all John mcneel of Kell is who's great North Side speaker here uh long time listener
+
+--- 0:52:54 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3174s
+[0:52:54] first time caller correct me if I'm wrong but I don't believe you took a formal vote to adopt the stand for human values Proclamation you read it but no
+
+--- 0:53:02 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3182s
+[0:53:02] vote M taken it could be wrong could be right might want to check
+
+--- 0:53:20 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3200s
+[0:53:20] bye that was the last call thank thank
+
+--- 0:53:26 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3206s
+[0:53:26] you next is the consent agenda city manager the following items have been presented for approval first approval of
+
+--- 0:53:36 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3216s
+[0:53:36] a one-year contract extension with Earth Works lawn and landscaping for mowing and trimming of city parks in the amount of
+
+--- 0:53:54 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3234s
+[0:53:54] $16,679.24 for City operations in the amount of $164,300 next to the approval of a
+
+--- 0:54:01 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3241s
+[0:54:01] contract with truck and Truck and Trailer Specialties through the my deal Cooperative purchasing program for the unfitting of one of two recently
+
+--- 0:54:10 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3250s
+[0:54:10] approved hv613 chassis in the amount of
+
+--- 0:54:24 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3264s
+[0:54:24] 17787185 82,000 next is the approval of a Professional Services agreement with
+
+--- 0:54:31 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3271s
+[0:54:31] manik and Smith Group Incorporated for Design Services for 2025 mot safety projects in the amount of $
+
+--- 0:54:39 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3279s
+[0:54:39] 299,792,458
+
+--- 0:54:54 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3294s
+[0:54:54] something7 7 cents next is the approval of a one-year contract with web chemical for sodium hypochloride 12.5% solution
+
+--- 0:55:03 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3303s
+[0:55:03] for disinfection in the amount of $982,500 next is the approval of a professional service agreement with a
+
+--- 0:55:10 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3310s
+[0:55:10] tetratech Incorporated for the phosphate upgrades project phase two in the amount of $998,000 next the adoption of a
+
+--- 0:55:19 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3319s
+[0:55:19] resolution approving six new neighborhood Enterprise Zone Homestead applications in the vine neighbor Hood next is the adoption of a resolution
+
+--- 0:55:27 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3327s
+[0:55:27] approving six applications for neighborhood Enterprise Zone certificates for a rehabilitation project in the elener rose water park
+
+--- 0:55:36 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3336s
+[0:55:36] Nez next is the adoption of a resolution approving an application for a neighborhood Enterprise Zone certificate for a new construction project in the
+
+--- 0:55:44 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3344s
+[0:55:44] Elanor rose water park Nez next is the adoption of a resolution granting a payment in Li of taxes to
+
+--- 0:55:52 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3352s
+[0:55:52] Harrison Circle LDH LP for Harrison Circle located at 525 East Ransom Street
+
+--- 0:56:00 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3360s
+[0:56:00] next is the adoption of a resolution designating the polling facility to be used for precincts 2 and four during the election on February 27 2024 and for
+
+--- 0:56:09 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3369s
+[0:56:09] each election thereafter next is the adoption of a resolution vacating kulie street from illino Street to West cazoo
+
+--- 0:56:17 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3377s
+[0:56:17] Avenue and vacating Elanor street from North westnage Avenue to park North Park Street next is the acceptance of a grand
+
+--- 0:56:25 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3385s
+[0:56:25] in the amount of $50,000 from the Irving S Gilmore Foundation to fund the 2024 downtown ambassadors program next the
+
+--- 0:56:33 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3393s
+[0:56:33] acceptance of a grant in the amount of $300,000 from the Irving S Gilmore Foundation to fund the downtown placemaking projects at South berdick
+
+--- 0:56:41 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3401s
+[0:56:41] Street Farmers alley Plaza and Rose Street Plaza next is the approval of an amendment to the 2021 water service
+
+--- 0:56:50 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3410s
+[0:56:50] agreement between the city of kamazo and local units of government receiving retail drink drinking water services next is the approval of an easement for
+
+--- 0:56:58 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3418s
+[0:56:58] Consumers Energy company for new electric service that is planned for the water station number five reconstruction project next is the approval of a
+
+--- 0:57:07 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3427s
+[0:57:07] request for the New Year's Eve Fest of cazo to publicly display fireworks from the Epic Center parking structure on
+
+--- 0:57:15 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3435s
+[0:57:15] Sunday December 31 2023 at midnight as part of the annual New Year's Fest event next is the authorization for the City
+
+--- 0:57:24 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3444s
+[0:57:24] attorney to settle the matter of Douglas Howard V city of cazo at l in the amount of $445,000 next to the approval of the
+
+--- 0:57:32 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3452s
+[0:57:32] mayor's appointments to the natural feature natural features protection review board the appointment of Tyler Basset for a term expiring on March 31
+
+--- 0:57:41 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3461s
+[0:57:41] 2027 and the appointment of Matthew Hollander for a term expiring on March 31 2027 this appointment includes a
+
+--- 0:57:49 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3469s
+[0:57:49] request to wave City commission rule 12K regarding memberships on multiple boards next is the approval of the following
+
+--- 0:57:56 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3476s
+[0:57:56] appointments to the Parks and Recreation Advisory Board the appointment of Chris bow for a term expiring on January 1
+
+--- 0:58:03 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3483s
+[0:58:03] 2027 and the reappointment of Joe Buckman for a term expiring on January 1
+
+--- 0:58:13 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3493s
+[0:58:13] 2027 and that concludes all of our items this evening Commissioners the requested action is a motion to approve items 1
+
+--- 0:58:22 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3502s
+[0:58:22] through 11 13 and 15- 24 and authorize the city manager to sign all related
+
+--- 0:58:29 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3509s
+[0:58:29] documents on behalf of the city is there a motion so moved so moved by commissioner Praedel is there a support
+
+--- 0:58:37 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3517s
+[0:58:37] support support by commissioner Cooney clerk borling please call the role commissioner
+
+--- 0:58:44 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3524s
+[0:58:44] Decker yes commissioner Hoffman yes commissioner Praedel yes commissioner Wilson yes abstaining from
+
+--- 0:58:53 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3533s
+[0:58:53] 16 VI mayor Hess yes commissioner Cooney yes thank you Commissioners items on the
+
+--- 0:59:02 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3542s
+[0:59:02] consent agenda are approved we are now at the regular agenda city manager ritsa item H1 is
+
+--- 0:59:10 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3550s
+[0:59:10] first reading of an ordinance amending the cazo city code chapter 2 article 10 Employee Retirement System section 2-
+
+--- 0:59:18 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3558s
+[0:59:18] 237 regarding postretirement adjustments thank you uh is there a staff report on this item
+
+--- 0:59:27 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3567s
+[0:59:27] uh no but we do have uh staff available here if there are any questions our CFO Steve veny is
+
+--- 0:59:35 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3575s
+[0:59:35] available Commissioners are there any questions for staff commissioner
+
+--- 0:59:48 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3588s
+[0:59:48] prle evening Steve I just had one couple quick questions for you just uh first one was just uh if there was opportunity
+
+--- 0:59:55 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3595s
+[0:59:55] to consult with any of our retiree groups um about these changes sure I've um been in discussions with the
+
+--- 1:00:02 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3602s
+[1:00:02] president of our urge Group which is the United retire retired governmental employees um of kalamazo so I've been
+
+--- 1:00:10 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3610s
+[1:00:10] discussing with them I've also informed our retirement investment committee as well of the proposed changes um and I do
+
+--- 1:00:18 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3618s
+[1:00:18] have a follow-up meeting with the president of urge along with a couple other members on Wednesday morning this of this week sure and then I was just
+
+--- 1:00:26 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3626s
+[1:00:26] wondering if you could just kind of share uh any findings of a fiscal impact study in terms of like what uh impacts this would have on on uh particularly
+
+--- 1:00:35 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3635s
+[1:00:35] our um projected costs on our uh our funds pension fund sure um so this will
+
+--- 1:00:42 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3642s
+[1:00:42] have a 1% reduction to our current funding levels of the pension plan um as
+
+--- 1:00:49 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3649s
+[1:00:49] of the end of 2021 that was 136% funded so it would be 35% based on that study
+
+--- 1:00:57 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3657s
+[1:00:57] and then ongoing um longterm in the future would be about $200,000 more um that we'd be paying out per year as part
+
+--- 1:01:04 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3664s
+[1:01:04] of our normal cost great cool thank you that's all I had any other
+
+--- 1:01:15 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3675s
+[1:01:15] questions seeing none if there is anyone in the audience who would like to comment on this item that's item H1 please come to the podium give us
+
+--- 1:01:24 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3684s
+[1:01:24] your name and whether you live in the city each speaker will have three minutes for their
+
+--- 1:01:34 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3694s
+[1:01:34] comments seeing no one coming forward the recommended action is a motion to offer the ordinance for a first reading
+
+--- 1:01:41 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3701s
+[1:01:41] is there a motion so moved moved by Comm commissioner Hoffman support support by
+
+--- 1:01:49 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3709s
+[1:01:49] commissioner Wilson any more disc
+
+--- 1:01:57 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3717s
+[1:01:57] discussion okay thank you very much clerk borling please call the rule commissioner Hoffman yes commissioner Praedel yes commissioner Wilson yes vice
+
+--- 1:02:06 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3726s
+[1:02:06] mayor hes yes commissioner Cooney commissioner Decker yes thank you Commissioners the motion
+
+--- 1:02:14 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3734s
+[1:02:14] passes our next item is H2 city manager Ritsema H2 is adoption of an ordinance to
+
+--- 1:02:21 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3741s
+[1:02:21] amend certain sections of chapter 38 of the alazo city code to change the rates charged for drinking water to increase water system revenues effective January
+
+--- 1:02:30 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3750s
+[1:02:30] 1 2024 thank you is there a staff report on this item yes our Public Services
+
+--- 1:02:38 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3758s
+[1:02:38] director James Baker will have a brief
+
+--- 1:02:53 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3773s
+[1:02:53] presentation good evening vice mayor uh City Commissioner city manager thank you uh for this action and consideration
+
+--- 1:03:00 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3780s
+[1:03:00] tonight uh just real brief while the presentation is getting pulled up uh we have items uh H2 and H3 um so I'll be
+
+--- 1:03:09 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3789s
+[1:03:09] speaking on both of those items um as I stand in front of you um here today um you know in summary this is uh going to
+
+--- 1:03:17 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3797s
+[1:03:17] be our third time uh meeting together uh publicly in presentation of this recommendation uh this
+
+--- 1:03:25 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3805s
+[1:03:25] recommendation um includes a 6% uh Revenue increase in drinking water and a 12% Revenue increase um in
+
+--- 1:03:34 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3814s
+[1:03:34] Wastewater um our plan for tonight is uh we do have the presentation available um I did not plan to go through the entire
+
+--- 1:03:42 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3822s
+[1:03:42] presentation Slide by Slide by slide as we have over three hours of engagement on these topics um I would offer uh this
+
+--- 1:03:50 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3830s
+[1:03:50] is a period to um engage with the city commission engage with with the public on any outstanding questions or
+
+--- 1:03:58 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3838s
+[1:03:58] justification um issues that the city commission uh may have I am also joined tonight by a member of our utility
+
+--- 1:04:07 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3847s
+[1:04:07] policy committee Mr Tom wheat um if I could ask Mr weat to please come forward um I just wanted to highlight that uh
+
+--- 1:04:14 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3854s
+[1:04:14] part of our process for uh recommendations of the drinking water rate involves a considerable amount of
+
+--- 1:04:22 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3862s
+[1:04:22] work about 12 months of work two days uh where we've engaged with the UPC this is a board level policy uh body that uh
+
+--- 1:04:31 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3871s
+[1:04:31] meets and uh presents that recommendation uh to the city commission so with that I'll turn that over to Mr
+
+--- 1:04:38 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3878s
+[1:04:38] weat for some comments thank you good evening uh Tom wheat from uh
+
+--- 1:04:45 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3885s
+[1:04:45] primer newoff and I am a member of the utility policy committee we have been working with uh James's group and and
+
+--- 1:04:54 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3894s
+[1:04:54] our uh rate uh consultant stantech um for the past I was going to say six
+
+--- 1:05:01 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3901s
+[1:05:01] months but it's it's been a while um to look at these rates to look at the the revenue requirements of the
+
+--- 1:05:09 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3909s
+[1:05:09] system um and uh we as a board have uh
+
+--- 1:05:17 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3917s
+[1:05:17] have unanimously voted to support the rates that are before you tonight so
+
+--- 1:05:23 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3923s
+[1:05:23] that that's all I have thank you thank you and uh your honor I'll turn it back over to you uh for
+
+--- 1:05:32 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3932s
+[1:05:32] commission questions and comments Commissioners do you have questions for director
+
+--- 1:05:39 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3939s
+[1:05:39] Baker commissioner Hoffman thank you so much thank you director Baker for being here this evening as we heard earlier today there there has we've all we
+
+--- 1:05:47 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3947s
+[1:05:47] always receive phone calls texts emails grocery stores what is going on with the
+
+--- 1:05:54 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3954s
+[1:05:54] water why are we continuously increasing the rates 12% is a huge jump for many families and individuals here in the
+
+--- 1:06:02 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3962s
+[1:06:02] community how how do we how do we demonstrate to community and to the
+
+--- 1:06:10 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3970s
+[1:06:10] residents who are paying for water how do how do we demonstrate as a municipality when it comes to the the
+
+--- 1:06:17 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3977s
+[1:06:17] older the smell the the sludge that we heard about all those different things it it's hard as a commissioner to
+
+--- 1:06:24 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3984s
+[1:06:24] justify an increase when our water quality is not at a place where people feel very comfortable including myself
+
+--- 1:06:31 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=3991s
+[1:06:31] and so um I I'm torn you know when we think about the increase in in in rates and yet we have still PE people are are
+
+--- 1:06:40 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4000s
+[1:06:40] running water for 20 30 minutes to make sure that is clear um can you address that on some level yes certainly and thank you for
+
+--- 1:06:49 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4009s
+[1:06:49] that question commissioner hoffet I think uh you bringing up something that um is is certainly uh a voice in the
+
+--- 1:06:55 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4015s
+[1:06:55] community it's something that uh we hear uh as staff as as well and it it touches on uh you know first and foremost it
+
+--- 1:07:04 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4024s
+[1:07:04] touches on accountability um I think our our rate payers um like anybody else are paying for a product and they want to
+
+--- 1:07:11 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4031s
+[1:07:11] ensure that that product is uh the best it can be and that their investment or you know their payment for that product
+
+--- 1:07:18 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4038s
+[1:07:18] is is valued and you know I would certainly agree with that um it uh is somewhat of a a challenge in
+
+--- 1:07:28 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4048s
+[1:07:28] that it's not a linear simplified approach to um we're just going to do this one thing and it's going to fix
+
+--- 1:07:34 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4054s
+[1:07:34] everything so there's a there's a lot of um work and there's a lot of investment that has to happen on on two fronts one
+
+--- 1:07:43 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4063s
+[1:07:43] of those fronts most certainly is operational um the city commission heard today uh during just uh the uh Community
+
+--- 1:07:51 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4071s
+[1:07:51] the whole section uh there was some uh concern about uh flushing in in our response and that's a uh that's an
+
+--- 1:07:58 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4078s
+[1:07:58] operational item that we perform so operationally there are things we can do to improve water quality and we're we're
+
+--- 1:08:06 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4086s
+[1:08:06] uh taking that work seriously and there's a lot of work um that we're doing we're we are working uh with 311
+
+--- 1:08:12 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4092s
+[1:08:12] there's going to be a new um uh kpi metrics software program coming out that's a Salesforce it's going to help
+
+--- 1:08:20 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4100s
+[1:08:20] us identify uh data a little bit better um there's also something that we're doing within um the director's office
+
+--- 1:08:27 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4107s
+[1:08:27] where we have a monthly report that comes out um that tracks and reports the number of water quality complaints and then specific action what we're doing
+
+--- 1:08:36 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4116s
+[1:08:36] about it um that information or data also helps to um provide information on where we should set up additional
+
+--- 1:08:44 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4124s
+[1:08:44] flushers Auto flushers and things of that nature in our system um and then speaking to some of the projects that we have um in place and one of the you know
+
+--- 1:08:53 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4133s
+[1:08:53] priority goal areas is um you know station treatment and process improvements so this is something where
+
+--- 1:09:00 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4140s
+[1:09:00] we know we have to uh invest in the system we know that there is work to be done there and we're committed um to do
+
+--- 1:09:08 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4148s
+[1:09:08] that work I'll pause there for a second just to um you know highlight that that
+
+--- 1:09:17 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4157s
+[1:09:17] there's Capital responses to work that has to happen and again operational um responses to that as
+
+--- 1:09:25 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4165s
+[1:09:25] well okay thank you for that and and I know there are some unique situations but there was a resident who came up and
+
+--- 1:09:32 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4172s
+[1:09:32] spoke about um an increase in in water costs and yet some of his neighbors are not paying anything in water so I know
+
+--- 1:09:40 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4180s
+[1:09:40] that could be nuanced as well but in what rationale would that happen yeah so just to just to talk
+
+--- 1:09:47 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4187s
+[1:09:47] through that briefly and I apologize I didn't catch the neighborhood I want to say Milwood but was was it Milwood okay
+
+--- 1:09:55 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4195s
+[1:09:55] um so to my knowledge we don't have any broad areas where we're just ignoring
+
+--- 1:10:03 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4203s
+[1:10:03] metered customers um I will tell you that with about 50,000 customers that we meter uh we're doing that through um a
+
+--- 1:10:13 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4213s
+[1:10:13] little bit of smart meters we've got about 7500 smart meters in the system and then the balance of that is done through a meter reading where we pay a
+
+--- 1:10:20 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4220s
+[1:10:20] company to go out um and read read meters um we are not reading the number of meters that we'd like to in the year
+
+--- 1:10:28 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4228s
+[1:10:28] so you heard the the comments about estimates and that's U certainly areas where we want to improve one of the action items that uh you just had
+
+--- 1:10:36 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4236s
+[1:10:36] tonight in um consent agenda was some specific um deliberate action to increase the amount of smart meters that
+
+--- 1:10:44 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4244s
+[1:10:44] we have in the system um so we're looking to install Smart Meters not necessarily where we're doing the lead service line work but in outside are
+
+--- 1:10:53 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4253s
+[1:10:53] areas uh we want to increase that number of smart meters that we have in the system and what Smart Meters will allow us to do is you know kind of have a
+
+--- 1:11:01 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4261s
+[1:11:01] connected real-time link uh with that meter so that we're not paying uh company or staff to go out and have to read meters so um that's something where
+
+--- 1:11:10 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4270s
+[1:11:10] we need to make improvements and we're taking action specific action uh to come back and and be responsive to
+
+--- 1:11:17 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4277s
+[1:11:17] that thank you thank you commissioner hman commissioner Decker thank you vice mayor
+
+--- 1:11:26 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4286s
+[1:11:26] H thank you director Baker um so we know that we have a community action that is
+
+--- 1:11:34 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4294s
+[1:11:34] working with us uh in the community when it comes to needing assistance in paying their bills um I get an email from a
+
+--- 1:11:43 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4303s
+[1:11:43] resident um regarding some water water issues uh as it regards to
+
+--- 1:11:52 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4312s
+[1:11:52] payment what do we have in place if anything to get feedback from Community
+
+--- 1:12:02 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4322s
+[1:12:02] Action on how this program is working the reason I asked that is I I believe this this uh resident has been
+
+--- 1:12:11 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4331s
+[1:12:11] trying to get a whole or has been working with Community Action and and I'm hearing that there's difficulties so I'm wondering um do we have any type of
+
+--- 1:12:20 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4340s
+[1:12:20] followup where we're following up with Community Action is it once a month once every few months to see how their process is
+
+--- 1:12:29 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4349s
+[1:12:29] going yeah certainly so you know if there's uh any customer concerns with you know their ability to connect to an
+
+--- 1:12:37 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4357s
+[1:12:37] agent um and get get served uh you know certainly we want to hear about that uh we are from an administrative level in
+
+--- 1:12:45 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4365s
+[1:12:45] communication with Community Action Agency um we'd also encourage you know folks are um you know not able to
+
+--- 1:12:52 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4372s
+[1:12:52] connect for whatever reason and also give us a call at 311 um you know and ask for um you know a response back you
+
+--- 1:13:00 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4380s
+[1:13:00] know talk to somebody in Billing um and ask for some additional assistance um not knowing the details of that it' be
+
+--- 1:13:08 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4388s
+[1:13:08] hard for me to kind of um try to negotiate with the challenges there but um it's it's our intent that um the
+
+--- 1:13:15 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4395s
+[1:13:15] Community Action Agency is going to uh be able to handle uh the incoming volume if you will of program applicants uh is
+
+--- 1:13:24 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4404s
+[1:13:24] going to be able to work with folks to to get them uh into the system that being said um I think you know this may
+
+--- 1:13:32 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4412s
+[1:13:32] be this may present um some challenges to some folks that just call in and dedicate the time to kind of negotiate
+
+--- 1:13:39 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4419s
+[1:13:39] through this program uh we are planning inperson um sessions so we don't have those up and running yet uh but stay
+
+--- 1:13:47 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4427s
+[1:13:47] tuned we do plan to have in-person sessions uh where you can come in come as you are where you are and we're going
+
+--- 1:13:54 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4434s
+[1:13:54] to meet you and help to get you qualified for this program so um that individual you contacted um if we can't
+
+--- 1:14:02 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4442s
+[1:14:02] solve those problems that way let's um bring that family member in uh and and and work in person to try to make sure
+
+--- 1:14:10 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4450s
+[1:14:10] um we're we're meeting all our expectations thank you appreciate that thank
+
+--- 1:14:17 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4457s
+[1:14:17] you commissioner Praedel sure uh director Baker I don't know if you have quick access to this but there should be I believe a slide on that deck that has
+
+--- 1:14:25 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4465s
+[1:14:25] this view of red yellow and uh red uh uh networks in our
+
+--- 1:14:35 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4475s
+[1:14:35] city and for those uh before it gets up there for those at home the green identify uh basically infrastructure
+
+--- 1:14:43 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4483s
+[1:14:43] that has had zero breaks uh yellow is one uh orange is one to or two to three and red identify anything that's had
+
+--- 1:14:51 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4491s
+[1:14:51] more than three correct correct and just kind of could kind of just give us the lay of the land with this and and you know what you and your team are seeing
+
+--- 1:15:00 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4500s
+[1:15:00] and what impacts you for see coming you know without aggressive action certainly just just to summarize again this is this is a map of water main break
+
+--- 1:15:08 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4508s
+[1:15:08] frequencies you know per section so if you see a section that is um you know colored blue green yellow uh orange or
+
+--- 1:15:17 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4517s
+[1:15:17] red uh that's the specific section we're talking about and then that color as the commissioner stated corresponds to to uh
+
+--- 1:15:23 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4523s
+[1:15:23] break history and so uh staff are are looking at this uh from an asset management plan approach um as we
+
+--- 1:15:32 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4532s
+[1:15:32] coordinate and plan Street reconstruction projects uh we're also looking at this through the lens of um
+
+--- 1:15:39 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4539s
+[1:15:39] aesthetic water quality um complaints and so I talked earlier about how we're um using um data and tracking you know
+
+--- 1:15:48 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4548s
+[1:15:48] where water main complaints are at we're also looking at um you know as is there a lot of water aesthetic water quality complaints on a section of pipe that's
+
+--- 1:15:57 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4557s
+[1:15:57] read where there's a lot of break there's frequent and often break history uh we often see that um through analysis
+
+--- 1:16:05 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4565s
+[1:16:05] when we dig up these sections of of red Maine that those main um are uh in a
+
+--- 1:16:12 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4572s
+[1:16:12] condition that uh would demonstrate some significant uh corrosion that that has occurred um and so there was a a during
+
+--- 1:16:21 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4581s
+[1:16:21] your meeting on December 4th I brought in a sample that pipe and you saw the amount of corrosion that was on the inside of the pipe and certainly uh you
+
+--- 1:16:28 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4588s
+[1:16:28] could imagine that that would probably contribute to some aesthetic water quality concerns and so uh we've got a
+
+--- 1:16:36 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4596s
+[1:16:36] few Tools in a toolbox to try to uh com combat re re remedy um all the red that you see in front of you um and that is
+
+--- 1:16:44 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4604s
+[1:16:44] through coordinated water main replacement with Street projects uh where we're you know taking a kind of dig once approach uh to
+
+--- 1:16:52 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4612s
+[1:16:52] correcting um those occurrences uh we also have water main uh lining so we had a very successful project in Milwood uh
+
+--- 1:17:00 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4620s
+[1:17:00] actually it was an award-winning project we received an American Public Works Association project of the Year award for that pipelining project um in
+
+--- 1:17:07 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4627s
+[1:17:07] Milwood and what that does is it kind of builds a structural pipe within the pipe uh that protects you know from an aesthetic standpoint uh the end user
+
+--- 1:17:17 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4637s
+[1:17:17] from all that rust inside the pipe um but it also protects the system in that it creates a new structural pipe inside that pipe um and in addition to that the
+
+--- 1:17:26 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4646s
+[1:17:26] commission tonight in your um uh consent agenda packet you had another project
+
+--- 1:17:33 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4653s
+[1:17:33] for water main lining in uh the nolwood area if you see on the map there that's a hot spot of red just south of Arcadia
+
+--- 1:17:43 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4663s
+[1:17:43] um kind of South of West Michigan there so we're using this as kind of a a compass to guide us where uh that work
+
+--- 1:17:49 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4669s
+[1:17:49] needs to occur based on the most need um and then you know kind of um compiling or coupling those project needs with
+
+--- 1:17:59 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4679s
+[1:17:59] other projects that we're doing in the area to try to get um an optimized or the best uh beging for the buck for the
+
+--- 1:18:07 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4687s
+[1:18:07] investment in your expert opinion can you describe kind of what a future looks like in this map if we were to take in
+
+--- 1:18:15 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4695s
+[1:18:15] if we were to if there were to be inaction or no investment at this point yeah you know certainly so for that I'm
+
+--- 1:18:21 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4701s
+[1:18:21] GNA have to reference this map too so this um chart this is a bar chart and this shows uh water main breaks per year
+
+--- 1:18:30 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4710s
+[1:18:30] you can see that it it kind of oscillates up and down but on on average it's around 100 water main brakes uh per
+
+--- 1:18:38 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4718s
+[1:18:38] year and um you know it's been that way for about 20 years if you look at the
+
+--- 1:18:45 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4725s
+[1:18:45] stat from 2002 through 2005 it's rather static uh that was because we had one
+
+--- 1:18:52 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4732s
+[1:18:52] data point over several years and then we divided that out so it kind of gives a um illustration that it was exactly
+
+--- 1:19:00 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4740s
+[1:19:00] the same every year that was not the case um when you when you apply some analytics to this data set it does tell
+
+--- 1:19:08 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4748s
+[1:19:08] us that our water main break frequency is is increasing year-over-year so it looks like we are getting more water
+
+--- 1:19:16 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4756s
+[1:19:16] main breaks every year and um if you take that in comparison to this map in front of you kind of uh backing up the
+
+--- 1:19:24 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4764s
+[1:19:24] bar chart is the number of main breaks we experience in those Associated Trends the graph or the image of the map is
+
+--- 1:19:32 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4772s
+[1:19:32] kind of the uh geospatial image of where those main braks are occurring and so that we see if we were uh to take a do
+
+--- 1:19:40 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4780s
+[1:19:40] nothing approach um there's you know certainly some some consequences that uh we'd want to talk about um and and we've
+
+--- 1:19:48 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4788s
+[1:19:48] got that um I thought detailed in the slide here
+
+--- 1:19:55 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4795s
+[1:19:55] um but perhaps not anyway just to summarize it so when when a main break H does occur uh
+
+--- 1:20:04 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4804s
+[1:20:04] there's there's an immediate um disruption to family members uh citizens businesses folks
+
+--- 1:20:11 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4811s
+[1:20:11] that are associated with that main um anybody that is on that main break section will experience a precautionary
+
+--- 1:20:18 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4818s
+[1:20:18] boil water advisory for three days and so as a household uh that means that before you cook before you drink water
+
+--- 1:20:26 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4826s
+[1:20:26] uh before you use that water for any kind of in ingestion we're recommending that you first bring that water to a boil um that is a very cumbersome burden
+
+--- 1:20:36 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4836s
+[1:20:36] for a family especially a family that has an infant or small kids you're trying to um get folks you know uh to
+
+--- 1:20:45 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4845s
+[1:20:45] dinner um and then get folks to bed we're talking about taking water boiling it cooling it and then giving it back to
+
+--- 1:20:52 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4852s
+[1:20:52] the kids so they can brush their teeth that is extremely impactful not to mention the traffic impacts that occur
+
+--- 1:20:59 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4859s
+[1:20:59] when uh we pave a brand new road such as Page Road and then we have a main break and then we open cut excavation uh the
+
+--- 1:21:07 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4867s
+[1:21:07] whole thing and so there's you know certainly the impacts for um us or families there's
+
+--- 1:21:15 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4875s
+[1:21:15] also those those traffic impacts as well um in terms of uh operations the business model model you know within
+
+--- 1:21:23 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4883s
+[1:21:23] Public Services we can handle about three to four main brakes per day right now with our current staff and that's the frequency they will come in during the
+
+--- 1:21:32 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4892s
+[1:21:32] winter time uh we can only ever handle one catastrophic main break at a time that's where the pipe has absolute
+
+--- 1:21:39 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4899s
+[1:21:39] catastrophic failure blows apart Hees the whole roadway up shifts the roadway um those are catastrophic and those
+
+--- 1:21:47 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4907s
+[1:21:47] require um all hands on deck for usually a week or or more to get the pipe back together to get the roadway back
+
+--- 1:21:55 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4915s
+[1:21:55] together uh and respond to that if that water main frequency occurrence were to really increase you know uh to go up to
+
+--- 1:22:03 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4923s
+[1:22:03] where we are experiencing more than three to four main braks per day six or seven or eight main braks per day it would get to the point where our staff
+
+--- 1:22:12 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4932s
+[1:22:12] couldn't handle it uh we would have to start to tell people that I'm sorry uh we understand that there was a main brake we're currently working on these
+
+--- 1:22:19 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4939s
+[1:22:19] main brakes we'll get uh we'll respond and based on the number of main breaks we receive um that is not a position
+
+--- 1:22:26 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4946s
+[1:22:26] that we would like to go to um and that could be very very frustrating uh for our our system and system reliability um
+
+--- 1:22:36 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4956s
+[1:22:36] as well there's a slide as well it's the capital investment slide that you shared with us before and you go back to 2015
+
+--- 1:22:44 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4964s
+[1:22:44] remember at one point when we were meeting for coffee you described to me that in 2015 it was basically our Network that serves basically like a
+
+--- 1:22:51 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4971s
+[1:22:51] quarter of a million people people uh the spending was equivalent to what a community the size of 7 to 10,000 people was spending in that given year uh can
+
+--- 1:23:00 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4980s
+[1:23:00] you describe you know what kind of impact that level of investment has long term and then uh you know what people
+
+--- 1:23:07 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4987s
+[1:23:07] are seeing on that graph uh in preceding or uh in the post years after that low level yeah certainly so you know this
+
+--- 1:23:15 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=4995s
+[1:23:15] this graphical illustration of utility investment um it it kind of tells a story uh if will and so it's speaking to
+
+--- 1:23:24 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5004s
+[1:23:24] a number of events um that have happened around and after 2015 in Michigan that
+
+--- 1:23:31 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5011s
+[1:23:31] are um extremely impactful and important for us in cazoo um and really there are changes in the regulatory landscape um
+
+--- 1:23:40 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5020s
+[1:23:40] specifically the lead and copper rule uh of 2018 um as well as Michigan posos rule
+
+--- 1:23:47 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5027s
+[1:23:47] 2021 um and then EPA rules that are on top of that um are our Wastewater permit at the treatment plant has Al also U
+
+--- 1:23:56 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5036s
+[1:23:56] Been U increased or heightened in terms of the discharge limitations that we
+
+--- 1:24:03 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5043s
+[1:24:03] have have been uh ratcheted back so we have a uh tougher effluent limitation now at the Wastewater Plant so it's it's
+
+--- 1:24:11 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5051s
+[1:24:11] tougher for us to meet those limits and those standards that we've got to um invest more in the process uh to to meet
+
+--- 1:24:18 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5058s
+[1:24:18] permit and you know essentially the same thing is is happening in in water now when we talk about the lead and copper rule you know certainly the most obvious
+
+--- 1:24:27 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5067s
+[1:24:27] thing for us is lead service line replacement but there's also a number of other projects that are related to that including the optimized um corrosion
+
+--- 1:24:36 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5076s
+[1:24:36] control program um and there's a number of uh just daily operation uh procedures and things that have to happen from in
+
+--- 1:24:45 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5085s
+[1:24:45] terms of our laboratory analysis we're now analyzing over 15,000 samples a year uh to make sure that this system is
+
+--- 1:24:54 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5094s
+[1:24:54] constantly operated within uh optimized water quality parameters looking back at you know um
+
+--- 1:25:01 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5101s
+[1:25:01] some of these Investments we're talking about like water main uh replacement we really started that work um after
+
+--- 1:25:09 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5109s
+[1:25:09] focusing on some Asset Management strategies and principles again a new program required by eagle our first year
+
+--- 1:25:16 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5116s
+[1:25:16] to submit an asset management plan for water uh was 2016 January 2016 and we
+
+--- 1:25:22 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5122s
+[1:25:22] were required at that time um to look at um you know optimizing Asset Management strategies across all platforms and so
+
+--- 1:25:31 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5131s
+[1:25:31] that really um kind of pulled us to the table to look at how many miles of water M do we have how many miles of water
+
+--- 1:25:40 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5140s
+[1:25:40] main do we have that's older than 100 years old how many miles of water main do we have that was constructed kind of during the World War II to postwar
+
+--- 1:25:49 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5149s
+[1:25:49] period where uh we saw uh walli thickness decrease and um corrosion rates increase in pipe just because the
+
+--- 1:25:57 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5157s
+[1:25:57] changes in metal energy uh within pipe sections so we started um that following
+
+--- 1:26:04 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5164s
+[1:26:04] year in 2016 and 17 um introducing pipe replacement projects with our street projects if you look at um our annual
+
+--- 1:26:13 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5173s
+[1:26:13] pipeline replacement we're below 10 miles a year uh we're probably uh in the neighborhood of of of three to 10 it it
+
+--- 1:26:23 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5183s
+[1:26:23] changes based on what projects we're doing um so we'll we'll cut it in the middle and say we're about five miles per year of replacement um we have right
+
+--- 1:26:32 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5192s
+[1:26:32] now outstanding over 300 miles of water M that are over 100 years old in our
+
+--- 1:26:38 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5198s
+[1:26:38] system and so it to replace that um is is a pace we're not at yet but we're
+
+--- 1:26:46 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5206s
+[1:26:46] starting we're starting to do that work and so if you you look at uh some of the strategies and and uh work plans that
+
+--- 1:26:54 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5214s
+[1:26:54] we've developed in response to the asset management plan requirements in response to L and coer rule in response to uh
+
+--- 1:27:02 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5222s
+[1:27:02] posos changes in rules and regulations and response to level service demands from our community um you can see that
+
+--- 1:27:09 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5229s
+[1:27:09] there is a major shift and change in that capital investment strategy um from where we were back in
+
+--- 1:27:17 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5237s
+[1:27:17] 2015 we talked about this in a previous meeting but not everybody Tunes in every meeting I just share this again so there was this article that was talking about
+
+--- 1:27:24 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5244s
+[1:27:24] how bad is the cost of living squeeze uh for most Americans and it was talking about how the most most American
+
+--- 1:27:31 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5251s
+[1:27:31] households uh it's costing about $119 for what would have cost $100 pre pandemic and so they list off a couple
+
+--- 1:27:39 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5259s
+[1:27:39] things that have had increased costs so things that we encounter in our households natural gas up 29% car insurance up
+
+--- 1:27:47 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5267s
+[1:27:47] 33% electricity up 25% groceries up 25% rent up 20% there's hardly a person globally
+
+--- 1:27:56 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5276s
+[1:27:56] that isn't feeling that uh that squeeze and certainly people in our own backyard who are facing that squeeze and that makes this decision even harder to make
+
+--- 1:28:03 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5283s
+[1:28:03] these right increases because we hear from the people this is adversely impacting but you turn over and you recognize the fact that this is a
+
+--- 1:28:10 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5290s
+[1:28:10] largely Enterprise fund uh where you know we pay what we pay for is what we get you know there's not someone profiting on our water bill uh the money
+
+--- 1:28:19 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5299s
+[1:28:19] we in we pay on these rates is the money that we we see in this asset that belongs to all of us it is a Community
+
+--- 1:28:27 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5307s
+[1:28:27] Asset but just to list off some of the inflationary pressures that our uh Public Services team has faced in that
+
+--- 1:28:34 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5314s
+[1:28:34] same period cast iron water M up 250% increased costs sludge removal so
+
+--- 1:28:42 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5322s
+[1:28:42] when the waste gets loaded up on trucks and carted away it was costing us $4.5 million in 2020 it's costing us $13
+
+--- 1:28:50 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5330s
+[1:28:50] million in the next fiscal year year that's a 325 increase in how much we're paying to remove the sludge in chemicals we were
+
+--- 1:28:58 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5338s
+[1:28:58] paying $2 million now we're roughly paying about $5 million in terms of treating chemicals those are some of the costs that we're facing and that cost
+
+--- 1:29:07 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5347s
+[1:29:07] has to be paid for some way and that doesn't even take into account the compliance the regulatory demands The increased staff to make sure that that's that our water remains safe and is
+
+--- 1:29:15 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5355s
+[1:29:15] tested at all those thousands of levels um I just would wonder if you want to to speak a little bit to that as well uh no
+
+--- 1:29:22 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5362s
+[1:29:22] those are all great points I mean the um the inputs that um we put in um have to
+
+--- 1:29:30 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5370s
+[1:29:30] have to be covered and so um we've got kind of a trend in front of you here in the slide deck um this is the uh condu
+
+--- 1:29:38 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5378s
+[1:29:38] producers price index um and this is for chemical producers and Allied uh manufacturing which is something that uh
+
+--- 1:29:45 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5385s
+[1:29:45] the waste waterer treatment plant would would fall under you know we take and buy large quantities of um goods and
+
+--- 1:29:53 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5393s
+[1:29:53] services on the market and then we produce a final treated effluent in into the river and so you know we're not
+
+--- 1:30:00 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5400s
+[1:30:00] necessarily at the grocery store buying products uh to make the water and wastewater plants run you know we're out
+
+--- 1:30:07 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5407s
+[1:30:07] buying um you know gas and and Fuel and electricity and um feric chloride and
+
+--- 1:30:14 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5414s
+[1:30:14] and and um sodium hexa phosphate and all these other chemicals liquid Blended phosphate you know the list goes on and
+
+--- 1:30:21 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5421s
+[1:30:21] those cost increases are you know something that are very significant and
+
+--- 1:30:28 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5428s
+[1:30:28] they're again as a utility there's no other funding source there is the rate
+
+--- 1:30:36 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5436s
+[1:30:36] base and that's it the general fund is not a back stop for the utilities this
+
+--- 1:30:43 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5443s
+[1:30:43] is a regional system and water we serve over 192,000 customers the city cazo population is about 75,000 people
+
+--- 1:30:52 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5452s
+[1:30:52] um this is a regional system and is operated as a regional utility no different than a gas utility no
+
+--- 1:31:00 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5460s
+[1:31:00] different than electric utility and then just lastly you know look at that graph of how much investment is happening there's significant amounts that are
+
+--- 1:31:08 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5468s
+[1:31:08] coming in from state and federal grants that are these onetime opportunities to invest in our infrastructure that otherwise in future years uh we're going to have to pay for out of our own pocket
+
+--- 1:31:17 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5477s
+[1:31:17] basically which means greater rate increases down the road right so could you speak about kind of this like this window of opportunity and why that's so
+
+--- 1:31:25 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5485s
+[1:31:25] critically important right now that we we try to find all these opportunities for Grants then find Opportunities to match those grants to to make that work
+
+--- 1:31:32 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5492s
+[1:31:32] possible certainly it's a it's the last slide on the deck but I'm going to cheat and go to this one so you know from a
+
+--- 1:31:39 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5499s
+[1:31:39] very positive perspective um we've we've brought in over $28 million of
+
+--- 1:31:46 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5506s
+[1:31:46] competitive uh funding in in 23 and 24 uh and that's on that's on the last slide deck is the last slide of the deck
+
+--- 1:31:54 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5514s
+[1:31:54] that's that was done in part by a lot of you know tremendous work um by engineering staff um you know I'm going
+
+--- 1:32:00 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5520s
+[1:32:00] to lift up Anna Crandle as our assistant city engineer uh she's done a tremendous job to you know keep the ball rolling
+
+--- 1:32:09 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5529s
+[1:32:09] with our drinking water revolving Loan Fund and really um you know really better bread winner for the city in terms of bringing dollars back home uh
+
+--- 1:32:18 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5538s
+[1:32:18] for us those dollars are are not free so to speak uh they do have strings attached and that's the match and so
+
+--- 1:32:25 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5545s
+[1:32:25] every one of those projects has match amounts that are you know roughly equal to to half the project um in in terms of
+
+--- 1:32:34 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5554s
+[1:32:34] of of broad a broad sense um now in in terms of being able to execute a specific City goal this is just a
+
+--- 1:32:43 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5563s
+[1:32:43] wonderful opportunity never in my I've I've done this 21 years understand that's a a sliver in time compared to
+
+--- 1:32:51 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5571s
+[1:32:51] our traffic engine engineer who's been um at the helm for 53 years so um that's my goal someday to be able to stand in front of you and tell you tell you that
+
+--- 1:32:59 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5579s
+[1:32:59] but um for now I'll just have to settle with for 21 years but I've I've never seen this amount of dollars uh being up
+
+--- 1:33:08 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5588s
+[1:33:08] for grabs and um there commun there are communities there are communities right now in Michigan who are standing on the
+
+--- 1:33:15 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5595s
+[1:33:15] sidelines and that are not participating um they're standing on the sidelines for a number of reasons some of those include
+
+--- 1:33:22 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5602s
+[1:33:22] um they're still in denial that they have to fund let service line Replacements they're still in denial that they have to fund their utility
+
+--- 1:33:30 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5610s
+[1:33:30] they're still in denial that posos exists in Michigan and they're still in denial that the leton copper rule is
+
+--- 1:33:36 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5616s
+[1:33:36] here to stay and oh by the way EPA just announced that they're going to create a new L Caper rule that's more strict than
+
+--- 1:33:44 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5624s
+[1:33:44] than Michigan so you take this all into account you understand that we're at a wonderful opportunity now to invest in our system uh this type of investment
+
+--- 1:33:53 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5633s
+[1:33:53] hasn't occurred in cou since the 30s when the city participated largely in works progress act um funding and a
+
+--- 1:34:00 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5640s
+[1:34:00] major portion of this water system um in fact the edore tower station 6 and um
+
+--- 1:34:07 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5647s
+[1:34:07] nearly 150 miles of water main were built specifically were were funded and built by works progress act uh directly
+
+--- 1:34:15 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5655s
+[1:34:15] and so you know we're kind of on that that next next cusp in investment and this is is a again a wonderful
+
+--- 1:34:23 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5663s
+[1:34:23] opportunity uh to take those commission goals and you know to knock it out of the park 800 Lead service line Replacements that is a city commission
+
+--- 1:34:31 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5671s
+[1:34:31] goal that has a face value of $8 million so we're able to bring projects home to you and if you look at our
+
+--- 1:34:41 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5681s
+[1:34:41] program for state grants and and principal forgiveness we're essentially doubling that so it's our plan to do $16 million of work to not only meet your
+
+--- 1:34:50 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5690s
+[1:34:50] goal but to double your goal goal and the go we need to do that so that we can get this work done so that we can get this lead out of here get it out of our
+
+--- 1:34:58 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5698s
+[1:34:58] neighborhoods remember there's no you know safe level of lead there's no number reaching for other than zero zero
+
+--- 1:35:05 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5705s
+[1:35:05] is a safe level for lead thank you thank you thank you commissioner
+
+--- 1:35:12 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5712s
+[1:35:12] prle anyone else commissioner Cooney thank you vice mayor um so one thing is I hope you will speak to this gentleman
+
+--- 1:35:20 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5720s
+[1:35:20] back here before you leave tonight yeah okay um we are even with these increases we are still in the lower rung of what
+
+--- 1:35:30 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5730s
+[1:35:30] it costs in the state aren't we I could see we're much lower than Battle Creek lower than Grand Rapid it's lower than
+
+--- 1:35:38 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5738s
+[1:35:38] uh an arbor and I think Statewide we're still in the bottom low real aren't we correct yeah and I just Advance the
+
+--- 1:35:46 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5746s
+[1:35:46] slide deck this isn't um you know this is just a snapshot um it shows some other uh Michigan utilities that are uh
+
+--- 1:35:54 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5754s
+[1:35:54] very well-run very well-managed utilities uh these are among the best in the state um and you can see where uh
+
+--- 1:36:01 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5761s
+[1:36:01] where we where we stack up this is uh 20 24 um cost for 150 gallons of water per
+
+--- 1:36:10 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5770s
+[1:36:10] day over uh a one quarter period on a 1 inch meter and so you know there's all
+
+--- 1:36:17 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5777s
+[1:36:17] different meter sizes all different um you know consumption but that's why we just we set you know this is what we're
+
+--- 1:36:24 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5784s
+[1:36:24] talking about so you can compare apples to apples um and and get a comparison out of it um so you know these systems
+
+--- 1:36:31 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5791s
+[1:36:31] they're investing they're investing in infrastructure as are we we're doing that work now um and that's something that um as as you do that work there
+
+--- 1:36:41 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5801s
+[1:36:41] there are costs to it that being said our costs aren't out of lined across comparable Michigan uh
+
+--- 1:36:49 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5809s
+[1:36:49] utilities okay so I got three three kind of things that I'm holding on to here one this is necessary this has to happen
+
+--- 1:36:57 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5817s
+[1:36:57] we have to have an excellent Water and Wastewater system and we need the money to do that that's number one number two
+
+--- 1:37:05 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5825s
+[1:37:05] there are people in our community who can't pay for this they won't be able to pay for it and so three the the
+
+--- 1:37:12 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5832s
+[1:37:12] assistance is so important and I commend you for sending out those cards telling people here's how you can get help I I
+
+--- 1:37:21 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5841s
+[1:37:21] think we have to keep on doing that um and getting it to people so that they know that there is ways that we can get
+
+--- 1:37:29 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5849s
+[1:37:29] that assistance thank you commissioner
+
+--- 1:37:36 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5856s
+[1:37:36] Cooney anyone um director Baker I'm thinking of The Seven Habits of Highly Effective
+
+--- 1:37:45 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5865s
+[1:37:45] People number one be proactive what we're doing here with a lot of this is being proactive about building a better
+
+--- 1:37:54 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5874s
+[1:37:54] water infrastructure system I think that's meeting with being reactive by having to fix the Aging water system that we currently have so we have a
+
+--- 1:38:02 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5882s
+[1:38:02] perfect storm in needing to uh increase these these uh prices and the second one is begin with the end in mind the end in
+
+--- 1:38:10 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5890s
+[1:38:10] mind is safe drinking water for everyone in our system and safe Wastewater removal for everyone in our system and
+
+--- 1:38:19 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5899s
+[1:38:19] the third one is first things first I'm looking at the slide for basic needs
+
+--- 1:38:26 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5906s
+[1:38:26] um uh it's just 30,000 foot view right there it's nutritional food safe and energy efficient housing safe and
+
+--- 1:38:35 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5915s
+[1:38:35] reliable utilities these are basic needs for humans um we were elected by the people to help keep them
+
+--- 1:38:44 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5924s
+[1:38:44] safe I can't uh not hear what you're saying and understand that we we need to keep our
+
+--- 1:38:53 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5933s
+[1:38:53] people safe by investing in our water system and here's the card that commissioner Cooney referred to this has
+
+--- 1:39:00 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5940s
+[1:39:00] all of the the ways that people can um can reach out for help for paying their
+
+--- 1:39:08 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5948s
+[1:39:08] bills um and uh I appreciate you for taking so much time with us and uh and
+
+--- 1:39:16 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5956s
+[1:39:16] putting this out there and educating us about why this is so necessary thank you
+
+--- 1:39:22 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5962s
+[1:39:22] um are there any more questions seeing none if there is anyone in the audience who would like to
+
+--- 1:39:29 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5969s
+[1:39:29] comment on this item thank you Dr Baker that's item H2 please come to the podium give us
+
+--- 1:39:36 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5976s
+[1:39:36] your name and whether you live in the city each speaker will have three minutes for their comments my name is
+
+--- 1:39:43 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5983s
+[1:39:43] Patricia and I I I feel that the fellow made a lot of assertions
+
+--- 1:39:50 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5990s
+[1:39:50] but if the basic information that is in his system is wrong he could very easily
+
+--- 1:39:58 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=5998s
+[1:39:58] get thousands of dollars recovered from people that are not paying our next door
+
+--- 1:40:07 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6007s
+[1:40:07] neighbor has lived there for 20 year over 20 years presumably has never
+
+--- 1:40:15 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6015s
+[1:40:15] paid for sewer so that's like many thousands of dollars that that has never been built to them and there has never
+
+--- 1:40:23 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6023s
+[1:40:23] been an audit during that time that's all I'm asking is the
+
+--- 1:40:30 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6030s
+[1:40:30] basics thank you next
+
+--- 1:40:40 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6040s
+[1:40:40] please my name is DM SC which I changed my name to about 5
+
+--- 1:40:48 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6048s
+[1:40:48] years ago they if you reflects my belief that religion can still play a major role
+
+--- 1:40:57 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6057s
+[1:40:57] you're for going to be helpful to people that need water they need it without
+
+--- 1:41:04 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6064s
+[1:41:04] lead and without un
+
+--- 1:41:10 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6070s
+[1:41:10] unpayable cost have the issue here and I think that what pass be
+
+--- 1:41:19 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6079s
+[1:41:19] like what water providing companies that bring into the home five
+
+--- 1:41:26 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6086s
+[1:41:26] gallon DRS of water and a machine that dispenses it I want know if they would still have
+
+--- 1:41:35 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6095s
+[1:41:35] to pay taxes for other people's water or not I suspect they would be get a tent but they shouldn't have
+
+--- 1:41:44 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6104s
+[1:41:44] to and there are solutions but we're not feing them and the solutions put forth
+
+--- 1:41:53 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6113s
+[1:41:53] by the utilties company are not fair Solutions thank
+
+--- 1:42:01 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6121s
+[1:42:01] you thank you any more comments seeing that there are no more
+
+--- 1:42:09 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6129s
+[1:42:09] comments the recommended action is a motion to adopt the ordinance is there a motion so moved moved by commissioner
+
+--- 1:42:17 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6137s
+[1:42:17] prle support support by commissioner Cooney is there any
+
+--- 1:42:26 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6146s
+[1:42:26] discussion than commissioner Cooney I just hope that um Mr Baker will check into and try to straighten out these
+
+--- 1:42:35 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6155s
+[1:42:35] problems that we're having in the system because that is important thank you commissioner
+
+--- 1:42:45 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6165s
+[1:42:45] Cooney um vice mayor May commission what's that is it okay if I make a comment please do
+
+--- 1:42:54 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6174s
+[1:42:54] appreciate letting me ask you all these questions director Baker I appreciate you letting me ask these after all three meetings you know I've done this now for
+
+--- 1:43:01 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6181s
+[1:43:01] slightly over four years no nowhere near some of my colleagues who who've served for a long time
+
+--- 1:43:07 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6187s
+[1:43:07] but there are not a lot of issues that I genuinely believe more than this work that he's talking about uh I think it
+
+--- 1:43:17 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6197s
+[1:43:17] has reverberations for generations to come in our community when you see the issues that have happened in places like Flint Benton
+
+--- 1:43:25 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6205s
+[1:43:25] Harbor Jack to Mississippi you realize really quickly that decisions that people make 10 years ago 15 years ago
+
+--- 1:43:33 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6213s
+[1:43:33] even when people are long and gone have impacts on us today and tomorrow I don't believe that in decades to come that they're going to be the
+
+--- 1:43:41 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6221s
+[1:43:41] entities that are going to be able to bail out our community if we become one of those communities I genuinely believe with
+
+--- 1:43:48 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6228s
+[1:43:48] every fiber of my being that this is uh something that's impacting so many of the people in our community but around the country with Rising utility rates
+
+--- 1:43:56 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6236s
+[1:43:56] you know I I go for a walk almost every day with my kiddos and there's a young family down the block who is talked to me and said they were a couple months
+
+--- 1:44:03 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6243s
+[1:44:03] behind uh paying their bills and are really struggling with that you know I definitely want to make sure that this Comm people know that this commission
+
+--- 1:44:10 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6250s
+[1:44:10] hears those uh concerns and frustrations and know that we would not let continuous rate increases happen without
+
+--- 1:44:17 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6257s
+[1:44:17] knowing that there was a plan in place to try to support people who are struggling to pay and make it work uh and I applaud the administration I
+
+--- 1:44:25 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6265s
+[1:44:25] applaud director Baker uh for the work both um even before the affordability plan that went out and the postcards went out they were already had a
+
+--- 1:44:32 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6272s
+[1:44:32] partnership with Consumers Energy to go in and do home energy audits which are still available so they can test if there's like a leaky toilet or U check
+
+--- 1:44:40 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6280s
+[1:44:40] to see if there's any any ways to create water efficiency and it definitely would encourage people to call 311 to report issues so they can Hots spot and
+
+--- 1:44:48 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6288s
+[1:44:48] pinpoint maybe issues where where um we need to to make improvements uh like people have mentioned concerns
+
+--- 1:44:55 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6295s
+[1:44:55] about I think too often in politics uh whether it be at the local level or you look at the national level in Congress
+
+--- 1:45:03 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6303s
+[1:45:03] you see people and decision makers who make short-sighted decisions to appease people in the moment and I believe that's the easy thing to do I think the
+
+--- 1:45:12 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6312s
+[1:45:12] true test of leadership is the ability to look at the endgame and look at what impacts we're having on future generations of people who are going to
+
+--- 1:45:21 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6321s
+[1:45:21] be impacted by our decisions I feel like if we were to not do what we're being told if we don't get
+
+--- 1:45:29 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6329s
+[1:45:29] aggressive about turning the tide as a community that there will come a point down the road that a future city of Kazo City commission will be sitting up here
+
+--- 1:45:38 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6338s
+[1:45:38] listening to lines of people shouting in their faces and there will be investigators that will look back and try to trace the moments and the
+
+--- 1:45:45 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6345s
+[1:45:45] decisions in the past where people had an opportunity to do something but chose not to act I refuse to be one of those people you
+
+--- 1:45:53 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6353s
+[1:45:53] heard people tonight talking about wanting to be on the right side of History every time one of these decisions come up as hard as it is hard as it is looking in parents eyes that
+
+--- 1:46:01 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6361s
+[1:46:01] have to make difficult decisions about how to pay their bills I still think about the people in the future they're going to even have far greater hardships
+
+--- 1:46:09 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6369s
+[1:46:09] if we don't act today I'll leave it at that thank you commissioner
+
+--- 1:46:16 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6376s
+[1:46:16] prle commissioner Hoffman thank you vice mayor and and commissioner Praedel thank you for that it just reminds me of you
+
+--- 1:46:24 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6384s
+[1:46:24] know when we're talking about I remember when we first I first became a commissioner I was told like when it comes to infrastructure there's no
+
+--- 1:46:31 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6391s
+[1:46:31] question like City infrastructure that is not up for debate however uh I don't fully agree with that and and I know
+
+--- 1:46:39 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6399s
+[1:46:39] these things have to happen and I understand that I know we don't want to be another Flint or B Harbor or Jackson Mississippi but I also have to continue
+
+--- 1:46:47 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6407s
+[1:46:47] to acknowledge the needs of the families uh that are considered Alice and those that are at or below the poverty line uh
+
+--- 1:46:55 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6415s
+[1:46:55] and some of those are homeowners and so I hope as a 55th commission that we will continue to find funding that will be able to support our households within
+
+--- 1:47:04 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6424s
+[1:47:04] the community although these rates have to happen I I never want to lose sight um of the people um yes 30 years from
+
+--- 1:47:13 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6433s
+[1:47:13] now we may we it may be tremendous um but for those people who are suffering right now financially I think we need to
+
+--- 1:47:20 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6440s
+[1:47:20] keep it on our radar and we need to continue to come up with solutions to assist financially uh as we do this work that needs to be done that had been
+
+--- 1:47:29 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6449s
+[1:47:29] disinvested in for decades so I appreciate everything and I also want to State let's continue to put the people
+
+--- 1:47:36 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6456s
+[1:47:36] first not only in infrastructure but also how can we financially support our our most marginalized households in
+
+--- 1:47:45 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6465s
+[1:47:45] kalamazo thank you commissioner Hoffman any more discussion seeing none clerk borling
+
+--- 1:47:55 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6475s
+[1:47:55] please call the role commissioner Praedel yes commissioner Wilson yes vice mayor Hess yes commissioner Cooney yes
+
+--- 1:48:03 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6483s
+[1:48:03] commissioner Decker yes commissioner Hoffman yes thank you Commissioners the motion
+
+--- 1:48:11 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6491s
+[1:48:11] passes next is item H3 city manager Ritsema adoption of a resolution detailing the rates charged for Wastewater as
+
+--- 1:48:20 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6500s
+[1:48:20] authorized by chapter 28 of the kazoo city code thank you uh I'm assuming the staff
+
+--- 1:48:28 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6508s
+[1:48:28] report was director Baker's report are there any other questions on
+
+--- 1:48:34 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6514s
+[1:48:34] Wastewater at this time for director Baker seeing no more questions if
+
+--- 1:48:46 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6526s
+[1:48:46] there's anyone in the audience who would like to comment on this item that's item h three please come to the podium give us your name and whether you live in the
+
+--- 1:48:54 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6534s
+[1:48:54] city each speaker will have 3 minutes for their comments again my name is Jerry Hower I
+
+--- 1:49:02 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6542s
+[1:49:02] live in the Milwood here in the city and all I want to say is that I understand
+
+--- 1:49:10 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6550s
+[1:49:10] rate increases I used for a while I worked on the computer system for billing on an electoral
+
+--- 1:49:18 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6558s
+[1:49:18] utility but you have to go back and build the people
+
+--- 1:49:26 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6566s
+[1:49:26] who are getting the service and not being build along with building us that have been paying all along a higher rate
+
+--- 1:49:35 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6575s
+[1:49:35] there is a fairness issue here if you're not collecting all the revenue due to you then you must collect extra revenue
+
+--- 1:49:43 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6583s
+[1:49:43] from the people who are paying for the service and this has nothing to do with
+
+--- 1:49:50 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6590s
+[1:49:50] with the ability to to pay because I do understand some people can't but to have someone at the water company tell me
+
+--- 1:49:58 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6598s
+[1:49:58] they don't audit who is being built and who isn't just floored
+
+--- 1:50:06 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6606s
+[1:50:06] me because it's a third of my bill for water and sewer and I know for a fact
+
+--- 1:50:13 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6613s
+[1:50:13] that I have neighbors in my neighborhood that are not paying because they're not being
+
+--- 1:50:20 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6620s
+[1:50:20] build you're asking for more money you should collect the money that is owed you first thank
+
+--- 1:50:29 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6629s
+[1:50:29] you thank you Mr aler anything to say do you have anything to say
+
+--- 1:50:39 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6639s
+[1:50:39] about we will look into that thank you seeing no more comments the recommended action is a motion to adopt
+
+--- 1:50:47 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6647s
+[1:50:47] the ordinance is there such a motion move by commissioner Cooney support
+
+--- 1:50:56 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6656s
+[1:50:56] support by commissioner Decker is there any more discussion seeing none clerk Borling
+
+--- 1:51:06 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6666s
+[1:51:06] please call the RO commissioner Wilson yes vice mayor Hess yes commissioner Cooney yes commissioner Decker yes
+
+--- 1:51:14 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6674s
+[1:51:14] commissioner Hoffman yes commissioner Praedel yes thank you Commissioners this motion
+
+--- 1:51:22 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6682s
+[1:51:22] passes our next item is H4 city manager Ritsema acceptance of a grant in the amount of
+
+--- 1:51:30 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6690s
+[1:51:30] $1,500,000 And1 from the Department of Transportation highway safety Improvement program to fund four safety
+
+--- 1:51:38 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6698s
+[1:51:38] Improvement projects and we've got Mr Baker coming forward again just to give a brief presentation on what this is all
+
+--- 1:51:48 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6708s
+[1:51:48] about uh thank you thank you uh vice mayor city manager City commissioners um just just a point of clarification I
+
+--- 1:51:56 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6716s
+[1:51:56] believe uh the grant is 1.5 million um I'm I don't know how that extra dollar slipped in there I believe that was
+
+--- 1:52:04 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6724s
+[1:52:04] double checked and there's an extra dollar there's okay you get a cup of coffee with that or something all right good deal um okay so um again this
+
+--- 1:52:13 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6733s
+[1:52:13] is a $1.5 million Grant and really the focus of this work is pedestrian safety
+
+--- 1:52:20 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6740s
+[1:52:20] so it's a a highway safety Grant but this is the focus is pedestrians and so this 1.5 million uh was matched with
+
+--- 1:52:30 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6750s
+[1:52:30] $300,000 from FF so this is just a a wonderful opportunity to take uh
+
+--- 1:52:37 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6757s
+[1:52:37] philanthropic dollars and then use those to match to bring in 1.5 million um in Grant
+
+--- 1:52:44 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6764s
+[1:52:44] opportunity um so we've got an image here uh probably hard to see if you don't zoom in 600% um but there's um
+
+--- 1:52:54 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6774s
+[1:52:54] work types denoted on on one side of the screen and so um there's like purple uh
+
+--- 1:53:01 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6781s
+[1:53:01] circles or like uh squares that are kind of up Park Street um you know from
+
+--- 1:53:07 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6787s
+[1:53:07] westnage uh all the way up to park at uh around level or South Street those are
+
+--- 1:53:14 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6794s
+[1:53:14] individual locations of where pedestrian uh Crossing improvements are going to be implement mented uh The Pedestrian
+
+--- 1:53:21 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6801s
+[1:53:21] Crossing improvements uh may include kind of all the strategies that Dennis talked about earlier they include the uh
+
+--- 1:53:28 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6808s
+[1:53:28] pedestrian uh Refuge Islands they include the uh rectangular rapid flashing beacons where The Pedestrian
+
+--- 1:53:36 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6816s
+[1:53:36] can push a button and activate um some signals there's also um this work is
+
+--- 1:53:42 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6822s
+[1:53:42] going to be U bid and awarded with some other uh sidewalk projects that we have
+
+--- 1:53:49 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6829s
+[1:53:49] um in plan so you'll see that on Howard um near Merill Street where there's a Crossing I believe commissioner Praedel uh
+
+--- 1:53:58 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6838s
+[1:53:58] brought up the safety of this Crossing that is uh within the scope of work plan um here as well so uh just a lot of work
+
+--- 1:54:07 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6847s
+[1:54:07] uh happening just focus on uh pedestrian safety within within this grant uh this map does also touch on a few other
+
+--- 1:54:16 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6856s
+[1:54:16] things the city commission asked about at your work session you see up in Burke acres and East Side
+
+--- 1:54:23 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6863s
+[1:54:23] a whole bunch of green dots uh those are that's tree work that's where we plan to do the tree plantings um and then there's some other project types that
+
+--- 1:54:31 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6871s
+[1:54:31] are kind of shown throughout this uh map so we'll make this map available um and I think it's our plan within public
+
+--- 1:54:38 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6878s
+[1:54:38] services to add some more features to it like where the water projects are occurring and then make this uh be usable in the public space so it's not
+
+--- 1:54:47 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6887s
+[1:54:47] publicly out there yet right now um um but it will be here in the near future and our goal is to kind of show you all
+
+--- 1:54:54 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6894s
+[1:54:54] those projects on one map so you can kind of uh see and visualize that stuff together so with that um I'll turn it
+
+--- 1:55:02 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6902s
+[1:55:02] back over to you uh mayor vice mayor thank you well thank you this is good news
+
+--- 1:55:10 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6910s
+[1:55:10] great um see any questions for staff at this time regarding these
+
+--- 1:55:18 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6918s
+[1:55:18] projects commissioner Decker thank you vice mayor H um so I'm looking at the spreadsheet
+
+--- 1:55:27 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6927s
+[1:55:27] here that talks about so we awarded grants for I believe was four projects and when you take a look at
+
+--- 1:55:34 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6934s
+[1:55:34] what they're planning or what the funds are for it's everything that you said safety pavement markings um Ada side
+
+--- 1:55:43 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6943s
+[1:55:43] Sidewalk improvements bump out build outs pedestrian Refugee islands and this is something that's going to help as
+
+--- 1:55:51 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6951s
+[1:55:51] um as we work to make our streets safer you take a look at the funds to what the federal government has
+
+--- 1:56:00 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6960s
+[1:56:00] given us and to what we're actually putting in it is those Grant dollars that your team is going after to be able
+
+--- 1:56:06 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6966s
+[1:56:06] to allow us to do some of these things without breaking our bank or having to bond out so much more um so again I was
+
+--- 1:56:15 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6975s
+[1:56:15] just kind of looking at some of these things here um that you guys have on this list and if you take a look at some of the other cities that also receive some of these funds you there's tons of
+
+--- 1:56:23 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6983s
+[1:56:23] cities within the city or within the state of Michigan there's probably maybe about 15 or 20 they're on
+
+--- 1:56:32 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=6992s
+[1:56:32] this list so we're doing something right because we're getting recognized and we're getting funds to do certain things so I just want to say thank you for that
+
+--- 1:56:41 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7001s
+[1:56:41] and thank you for your team for always as commissioner Hoffman said finding that money I appreciate
+
+--- 1:56:47 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7007s
+[1:56:47] it certainly commissioner Cooney I think this is
+
+--- 1:56:56 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7016s
+[1:56:56] great and uh I noticed that um Washington school will be in one of the areas that you're talking about but the
+
+--- 1:57:04 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7024s
+[1:57:04] one that you were talking about commissioner Praedel is not included in this it's it's a yellow so commissioner PR if you look on Howard there's a
+
+--- 1:57:13 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7033s
+[1:57:13] yellow uh rectangle in Howard yeah but that's not the score it's it's on the
+
+--- 1:57:20 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7040s
+[1:57:20] corner of cork and oh okay yeah no we were talking about um the school on on on Maple yeah I know I know that there's
+
+--- 1:57:29 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7049s
+[1:57:29] a school there yeah but not this okay yeah good point yes there's other schools yeah commissioner pero was pointing out that there's an elementary
+
+--- 1:57:36 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7056s
+[1:57:36] school on the corner of cork and and page and that is a very dangerous
+
+--- 1:57:42 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7062s
+[1:57:42] Crossing there and um I know you can't do everything at once it's great we're doing all this but I I would hope that
+
+--- 1:57:50 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7070s
+[1:57:50] we keep that on the agenda because that is a very dangerous Crossing and their elementary school kids crossing there
+
+--- 1:57:57 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7077s
+[1:57:57] yeah most certainly most certainly so my my apologies commissioner Praedel I was uh referring to a uh a section that you had
+
+--- 1:58:06 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7086s
+[1:58:06] brought up uh earlier uh for a school that's located between Howard and maple um and that's right by Merill but that
+
+--- 1:58:15 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7095s
+[1:58:15] other one is is certainly on a Raider there's there's more items certainly that are on our radar um and we continue
+
+--- 1:58:22 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7102s
+[1:58:22] to add items which you know brings up another great Point um you know please continue if you You See You observe you
+
+--- 1:58:29 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7109s
+[1:58:29] hear from members in the community if there's an intersection there's a challenge certainly for uh pedestrian users uh please bring that to our
+
+--- 1:58:38 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7118s
+[1:58:38] attention uh we'll get that to our traffic engineering team um and you know it might appear on the next Grant you
+
+--- 1:58:44 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7124s
+[1:58:44] know so certainly um we're not saying no to any projects we're going to continue to design and look after and and try to make some
+
+--- 1:58:55 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7135s
+[1:58:55] improvements M Decker thank you vice mayor H just I just wanted to add one more thing
+
+--- 1:59:02 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7142s
+[1:59:02] as as we move forward with do in our streets when we have when neighborhoods
+
+--- 1:59:09 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7149s
+[1:59:09] have their plans they have more of a say of not say more of a say but they plan
+
+--- 1:59:16 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7156s
+[1:59:16] on what they want to have in certain sections do you want a roundabout do you want this do you want traffic calming at
+
+--- 1:59:22 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7162s
+[1:59:22] the schools um so this is just my plug for cpad and the community that if you do not have a neighborhood master plan
+
+--- 1:59:31 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7171s
+[1:59:31] please reach out to Jay slabby because she is the one that's going to get all that done for you and she is at the community planning and economic
+
+--- 1:59:39 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7179s
+[1:59:39] development CED good point Thank You commissioner Decker anything
+
+--- 1:59:48 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7188s
+[1:59:48] else um seeing there are no more comments would anyone in the audience like to comment on this item item H4 please come to the podium give us
+
+--- 1:59:57 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7197s
+[1:59:57] your name and whether you live in the city each speaker will have three minut three minutes for
+
+--- 2:00:06 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7206s
+[2:00:06] comments seeing no comments the recommended action is a motion to accept the grant is there a motion so moved
+
+--- 2:00:14 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7214s
+[2:00:14] move by commissioner Hoffman support support by commissioner Praedel is there any
+
+--- 2:00:25 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7225s
+[2:00:25] discussion I think the only discussion is to say um great work or team great work
+
+--- 2:00:33 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7233s
+[2:00:33] team seeing no more discussion clerk Borling please call the rooll commissioner Cooney yes commissioner
+
+--- 2:00:41 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7241s
+[2:00:41] Decker yes commissioner Hoffman yes commissioner Praedel yes commissioner Wilson yes vice mayor H yes
+
+--- 2:00:51 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7251s
+[2:00:51] thank you Commissioners the motion passes we're now to item g12 g12 is adoption of a resolution
+
+--- 2:01:00 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7260s
+[2:01:00] recommending approval of a social District permit in Commons area permit for sit anday Winery LLC located at 260
+
+--- 2:01:09 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7269s
+[2:01:09] East Michigan Avenue is there anyone here that can speak to this I see Paul finger coming
+
+--- 2:01:17 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7277s
+[2:01:17] forward welcome Paul thank you vice mayor H uh Commissioners city manager Ritsema um this is a uh
+
+--- 2:01:26 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7286s
+[2:01:26] request for sit State Winery to they are purchasing the wine Loft and they need to switch all of their uh liquor
+
+--- 2:01:33 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7293s
+[2:01:33] licensing over and so the wine loft is currently already a part of the social District um I will tell you that our
+
+--- 2:01:40 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7300s
+[2:01:40] Economic Development Department is thrilled with what has happened with the social District obviously it came about during um covid-19 to jump start all it
+
+--- 2:01:50 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7310s
+[2:01:50] but the activity that has occurred downtown um we couldn't be happier with it um I believe actually the uh person
+
+--- 2:01:58 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7318s
+[2:01:58] who pulled it was um Bob and Deb Gilman they are the new owners of uh sit and stay Winery and they did not realize
+
+--- 2:02:06 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7326s
+[2:02:06] your process so that is why they requested that this get um discussed but I'd be happy to answer any
+
+--- 2:02:15 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7335s
+[2:02:15] questions Commissioners any questions have they vacated the pr the premises I I let him off the hook I said since you
+
+--- 2:02:23 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7343s
+[2:02:23] guys pulled it I don't really foresee any issues okay seeing would anybody else
+
+--- 2:02:29 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7349s
+[2:02:29] here in com on anybody Chambers okay um if there's anyone in
+
+--- 2:02:37 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7357s
+[2:02:37] the audience that would like to comment on this item please come forward give your name and whether you live in the city Mr M Mr Messer I know you do you
+
+--- 2:02:45 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7365s
+[2:02:45] have three minutes for your comments uh good evening uh Jeff Messer City resident uh so I have no problem uh with this
+
+--- 2:02:53 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7373s
+[2:02:53] um permit for the uh downtown drinking District or refreshment area however my problem is that the city is an unintentionally created a situation
+
+--- 2:03:02 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7382s
+[2:03:02] where uh people are being discriminated against uh and their alcohol choices based on the type of container they
+
+--- 2:03:09 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7389s
+[2:03:09] drink where they bought it from uh so in Bronson Park you can go uh to one of these participating establishments and
+
+--- 2:03:16 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7396s
+[2:03:16] you get uh a a carry out alcoholic beverage and you can go sit on a bench in Bronson Park and drink it and be happy uh but if someone else went to say
+
+--- 2:03:25 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7405s
+[2:03:25] a downtown gas station they got a150 tall boy and sat next to that person on a bench they would be doing something illegal and uh depending on how they're
+
+--- 2:03:33 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7413s
+[2:03:33] dressed the uh police may decide to give them a misdemeanor criminal Citation for that uh so uh I I understand that you're
+
+--- 2:03:42 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7422s
+[2:03:42] trying to give the downtown businesses special privileges that businesses outside of downtown uh don't have but
+
+--- 2:03:49 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7429s
+[2:03:49] you've you've created a situation uh where uh certain classes of people uh based on where they decide to purchase their liquor from uh have the potential
+
+--- 2:03:58 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7438s
+[2:03:58] of um being discriminated against officially official policy of of the city uh so the uh solution to this would
+
+--- 2:04:06 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7446s
+[2:04:06] be to say that we don't enforce the open intoxicant uh rule against anyone in the
+
+--- 2:04:14 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7454s
+[2:04:14] central in the um Central Commons refreshment area or you could just outright repeat the city ordinance uh that prohibits the consumption of liquor
+
+--- 2:04:22 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7462s
+[2:04:22] outdoors in the city thank you thank you are there any other
+
+--- 2:04:34 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7474s
+[2:04:34] comments is there any discussion any Commissioners commissioner Praedel sure uh Mr M I appreciate you bringing that
+
+--- 2:04:43 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7483s
+[2:04:43] forward or that thought um and you always bring some very thoughtful things forward to us to consider one thing I would definitely make sure to mention is
+
+--- 2:04:50 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7490s
+[2:04:50] that when when this is uh what makes this possible is that they have to have a liquor license where people are tips
+
+--- 2:04:58 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7498s
+[2:04:58] trained on how to serve safely serve alcohol to patrons and when somebody's going to a gas station that might not be
+
+--- 2:05:05 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7505s
+[2:05:05] the case so they are required to make sure that they're making being prudent about people safely purchasing alcohol from their
+
+--- 2:05:13 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7513s
+[2:05:13] establishment so to me that's one thing that makes a difference in that scenario I was just going to share thank you commissioner
+
+--- 2:05:22 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7522s
+[2:05:22] prle any other comments seeing there no more comments
+
+--- 2:05:30 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7530s
+[2:05:30] the recommended action is a motion to adopt the resolution so moved moved by
+
+--- 2:05:40 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7540s
+[2:05:40] commissioner Wilson report supported by commissioner Decker is there any further
+
+--- 2:05:47 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7547s
+[2:05:47] discussion clerk borling please call the role commissioner Decker yes commissioner Hoffman yes commissioner
+
+--- 2:05:55 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7555s
+[2:05:55] prle yes commissioner Wilson yes vice mayor Hess yes commissioner
+
+--- 2:06:03 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7563s
+[2:06:03] Cooney thank you Commissioners that resolution passes we are now to g
+
+--- 2:06:11 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7571s
+[2:06:11] 14 adoption of a resolution approving the schedule of regular City commission meetings for the 2024 calendar
+
+--- 2:06:20 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7580s
+[2:06:20] year thank you is do we have that available and is there
+
+--- 2:06:27 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7587s
+[2:06:27] anyone I know that someone asked to have that pulled from the agenda Mr M would you like to speak to
+
+--- 2:06:36 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7596s
+[2:06:36] that please good evening uh Jeff Messer City resident uh I have no problem uh with
+
+--- 2:06:43 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7603s
+[2:06:43] the schedule that the uh city clerk has proposed however uh tonight's agenda packet is is over 600 pages and I know many people don't read it uh so I'd like
+
+--- 2:06:52 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7612s
+[2:06:52] to uh bring to the Public's attention uh three significant new deviations and the regular meeting schedule uh for next
+
+--- 2:06:59 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7619s
+[2:06:59] year uh these are the first meetings in May August and November uh normally those meetings would be held on the
+
+--- 2:07:06 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7626s
+[2:07:06] first Monday of those months uh they they are being proposed to be moved to the second Monday of those months uh
+
+--- 2:07:14 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7634s
+[2:07:14] this change is uh to assist the city clerk's office with election Administration the first Tuesday in May November and
+
+--- 2:07:22 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7642s
+[2:07:22] August uh there are elections uh scheduled and the city clerk's office uses this room the city commission
+
+--- 2:07:30 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7650s
+[2:07:30] chamber and the room next door the community room uh for the absentee vote count board counting board and so by
+
+--- 2:07:39 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7659s
+[2:07:39] having this room and the room next door uh uh not in use on the day before the election it assist the city clerk's
+
+--- 2:07:46 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7666s
+[2:07:46] office and setting up uh these rooms and it helps them and Scott's office is great so anything we can do to assist
+
+--- 2:07:53 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7673s
+[2:07:53] him and the workload uh that that's great so again uh in uh May August and November the meetings that would
+
+--- 2:08:02 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7682s
+[2:08:02] normally be held on the first Monday are being moved to the second Monday and in the case of November the second Monday
+
+--- 2:08:09 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7689s
+[2:08:09] apparently is uh Veterans Day so the um first meeting in November 2024 will be on the first Tuesday uh two other things
+
+--- 2:08:18 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7698s
+[2:08:18] on on the meeting schedule I want to call to the Public's attention is the budget retreat in the middle of February if you want to influence the 2025 uh
+
+--- 2:08:27 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7707s
+[2:08:27] City commission uh City budget uh please uh attend the uh budget meeting uh that's in the middle of February I don't
+
+--- 2:08:35 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7715s
+[2:08:35] know the exact date it's normally on a Saturday morning maybe the city 17th fe uh Saturday February 17th at uh some
+
+--- 2:08:43 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7723s
+[2:08:43] public location I'm not sure where that is it'll be announced soon but uh if you want to influence the 2025 budget uh come to that also there is on there uh
+
+--- 2:08:52 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7732s
+[2:08:52] oh um and at the last City commission meeting there is one other deviation that was previously announced the second
+
+--- 2:08:59 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7739s
+[2:08:59] meeting in uh January will not be held on the 3D Monday it will be held on the fourth Monday thank
+
+--- 2:09:10 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7750s
+[2:09:10] you thank you Mr M do we all have that on our
+
+--- 2:09:16 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7756s
+[2:09:16] calendars any other comments on our calendar seeing none um any discussion
+
+--- 2:09:25 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7765s
+[2:09:25] Commissioners okay um if any is there a a motion to adopt
+
+--- 2:09:36 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7776s
+[2:09:36] G14 so moved moveed by commissioner Decker SEC support by commissioner
+
+--- 2:09:43 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7783s
+[2:09:43] Cooney any further discussion seeing none cler boring please call the rooll commissioner
+
+--- 2:09:50 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7790s
+[2:09:50] Hoffman yes commissioner Praedel yes commissioner Wilson yes vice mayor Hess yes commissioner Cooney commissioner
+
+--- 2:09:58 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7798s
+[2:09:58] Decker yes next are reports and legislation
+
+--- 2:10:11 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7811s
+[2:10:11] city manager Ritsema do you have a report yes thank you vice mayor uh just quickly I want to give a shout out to our
+
+--- 2:10:18 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7818s
+[2:10:18] Communications team at the city um Mike Smith is our Communications manager and then our our uh folks that also work in
+
+--- 2:10:28 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7828s
+[2:10:28] that on that team are Neil Conway and Amanda cockro um something to look forward to in the New Year coming up is
+
+--- 2:10:35 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7835s
+[2:10:35] a new uh City newsletter that will be coming out called City View and it's going to uh give folks information about
+
+--- 2:10:45 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7845s
+[2:10:45] events going on in the city and news and project updates and other important not notices so the first edition will be
+
+--- 2:10:52 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7852s
+[2:10:52] coming out in the early part of January and this will be a bonly publication so
+
+--- 2:10:59 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7859s
+[2:10:59] uh we look forward to that uh being um started and as we look to communicate with the community in different forms
+
+--- 2:11:08 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7868s
+[2:11:08] and keep everyone informed so uh with that that's all I have this evening thank you city
+
+--- 2:11:17 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7877s
+[2:11:17] manager next is our time on the agenda for Commissioners who wish to make
+
+--- 2:11:25 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7885s
+[2:11:25] comments commissioner Decker thank you vice mayor Hess mine's just going to be quick and sweet um I just want to say to
+
+--- 2:11:33 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7893s
+[2:11:33] the community I hope you have good holidays and a Happy New Year and we bring in the year of 2024 with great things to come um I want
+
+--- 2:11:41 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7901s
+[2:11:41] to say again Happy Holidays to the staff here at CD kazoo and to my team that sits up here with me uh I was just
+
+--- 2:11:48 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7908s
+[2:11:48] telling our clerk that that I enjoy being with you guys and that I would miss you so yeah I just
+
+--- 2:11:56 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7916s
+[2:11:56] want to say that happy New Year and and I'm excited to bring in the new year of 2024 with you guys thank you commissioner
+
+--- 2:12:07 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7927s
+[2:12:07] Decker commissioner Praedel cool uh Echo your sents just want to wish everyone up here uh Merry Merry Christmas Happy New
+
+--- 2:12:15 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7935s
+[2:12:15] Year uh whatever holiday everyone else out there celebrates as well uh thank you for tuning in with us and uh being a part of this process in the last year
+
+--- 2:12:23 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7943s
+[2:12:23] want to take a minute just to also recognize uh you know we have 660 plus City staff members uh a number of those people whether it be the people who are
+
+--- 2:12:31 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7951s
+[2:12:31] going to be out there fixing the water mains when one bus uh unexpectedly when the rest of us are warm and cozy inside celebrating the holidays or our Public
+
+--- 2:12:39 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7959s
+[2:12:39] Safety team uh who are responding to a fire or an accident on an intersection uh you know we just want to make sure to recognize you and thank you for the
+
+--- 2:12:47 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7967s
+[2:12:47] sacrifice you and your family are making to take care of our community uh this holiday season as well not only this time of year but all year round so thank
+
+--- 2:12:55 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7975s
+[2:12:55] you thank you commissioner Praedel okay
+
+--- 2:13:05 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7985s
+[2:13:05] well I'm gonna make take the last bit out of my voice that I can hear um I always announce a styrofoam Collections
+
+--- 2:13:12 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7992s
+[2:13:12] and that's going to be on December 30th from 10:00 to 1 at mayor's Riverfront Park
+
+--- 2:13:19 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=7999s
+[2:13:19] um please collect keep your holiday EPS foam and bring that to that fill up that
+
+--- 2:13:26 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=8006s
+[2:13:26] semi there in mayor's mayor's Riverfront Park to the caller who ask about the proclamation being voted on
+
+--- 2:13:34 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=8014s
+[2:13:34] proclamations do not have to be voted on it is from the entire commission last Friday there was a
+
+--- 2:13:42 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=8022s
+[2:13:42] celebration for the retirement of Miss mdy Jordan woods from the North Side neighborhood Association she spent 36
+
+--- 2:13:51 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=8031s
+[2:13:51] years making a making life better for the people of the north side and therefore all of
+
+--- 2:13:58 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=8038s
+[2:13:58] kazoo I will say this about Maddie it is said that to be successful you need to begin with the end in
+
+--- 2:14:07 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=8047s
+[2:14:07] mind if the end is measured by the amount of love in the room at your retirement party then yours
+
+--- 2:14:17 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=8057s
+[2:14:17] was a truly transformational tenure from housing to food Equity to
+
+--- 2:14:25 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=8065s
+[2:14:25] education and racial Equity Maddie has been a champion for it
+
+--- 2:14:32 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=8072s
+[2:14:32] all she's not going far but we certainly thank her from the city for putting her
+
+--- 2:14:39 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=8079s
+[2:14:39] heart and soul into that work this holiday season and this year end and next year's
+
+--- 2:14:48 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=8088s
+[2:14:48] beginning may you all know the peace the hope the joy and the love that Maddy put
+
+--- 2:14:55 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=8095s
+[2:14:55] in to her career and be sure to leave every event between now and your new
+
+--- 2:15:05 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=8105s
+[2:15:05] year with love in the room that said because and mayor this one is for
+
+--- 2:15:13 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=8113s
+[2:15:13] you I too love you Kazo we're
+
+--- 2:15:27 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=8127s
+[2:15:27] [Laughter]
+
+--- 2:15:46 | https://www.youtube.com/watch?v=TOfPlkHajSU&t=8146s
+[2:15:46] adjourned
+
