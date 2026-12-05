@@ -1,0 +1,15 @@
+pages 48
+PAGE 01 2.00 Elected Officials & Administration Organization Chart imgs 2 embeds 0
+PAGE 09 10.00 - Projected Fund Balance All Funds imgs 1 embeds 0
+EMBED 17 1 table rows shown 3 rows opened 15 clicks 5 csv embed-01-export.csv
+EMBED 17 2 table rows shown 2 rows opened 6 clicks 3 csv embed-02-export.csv
+PAGE 17 15.00 - 311 Customer Service imgs 0 embeds 2
+EMBED 25 1 table rows shown 3 rows opened 31 clicks 7 csv embed-01-export.csv
+EMBED 25 2 table rows shown 9 rows opened 9 clicks 0 csv embed-02-export.csv
+EMBED 25 3 table rows shown 1 rows opened 4 clicks 2 csv embed-03-export.csv
+PAGE 25 15.08 - Management Services imgs 0 embeds 3
+PAGE 33 16.10 Major Streets Budget Summary imgs 1 embeds 0
+EMBED 41 1 table rows shown 6 rows opened 10 clicks 3 csv embed-01-export.csv
+EMBED 41 2 table rows shown 6 rows opened 8 clicks 2 csv embed-02-export.csv
+PAGE 41 18.00 Pension Administration and OPEB Trust Fund imgs 0 embeds 2
+DONE

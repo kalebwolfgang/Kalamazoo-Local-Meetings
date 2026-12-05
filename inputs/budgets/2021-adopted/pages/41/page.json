@@ -1,0 +1,478 @@
+{
+ "n": 41,
+ "page_id": "DsYikGhjO",
+ "title": "18.00 Pension Administration and OPEB Trust Fund",
+ "url": "https://stories.opengov.com/kalamazoocity/published/DsYikGhjO",
+ "toc_section_guess": "18.00 Pension Administration and OPEB Trust Fund",
+ "images": [],
+ "embeds": [
+  {
+   "k": 1,
+   "src": "https://kalamazoocity.opengov.com/transparency#/49623/accountType=revenuesVersusExpenses&embed=table&breakdown=types&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=desc&proration=true&saved_view=214565&selection=3775D5518DD3D21FCE9BA9B35BF11471&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2021&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "table",
+   "title": "Kalamazoo / FY21 Proposed Budget - FOR BUDGET BOOK",
+   "as_shown": {
+    "cols": [
+     "Collapse All",
+     "2019 Actual",
+     "2020 Adopted Budget",
+     "2020 Amended Budget",
+     "2021 Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Revenues",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 115,648,398",
+       "$ 54,406,000",
+       "$ 54,406,000",
+       "$ 47,406,810"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Other",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "100,008,938",
+       "36,200,500",
+       "36,200,500",
+       "30,305,810"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Interest & Rents",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "15,639,461",
+       "18,205,500",
+       "18,205,500",
+       "17,101,000"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Expenses",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "32,880,543",
+       "33,539,903",
+       "33,539,903",
+       "35,305,148"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Personnel",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "30,034,033",
+       "30,600,000",
+       "30,600,000",
+       "32,330,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Operating",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2,846,510",
+       "2,939,903",
+       "2,939,903",
+       "2,975,148"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Revenues Less Expenses",
+      "values": [
+       "$ 82,767,856",
+       "$ 20,866,097",
+       "$ 20,866,097",
+       "$ 12,101,662"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nTypes\nPension Fund (Informational Only)\nData\nCollapse All\t2019 Actual\t2020 Adopted Budget\t2020 Amended Budget\t2021 Budget\nRevenues\t$ 115,648,398\t$ 54,406,000\t$ 54,406,000\t$ 47,406,810\nOther\t100,008,938\t36,200,500\t36,200,500\t30,305,810\nInterest & Rents\t15,639,461\t18,205,500\t18,205,500\t17,101,000\nExpenses\t32,880,543\t33,539,903\t33,539,903\t35,305,148\nPersonnel\t30,034,033\t30,600,000\t30,600,000\t32,330,000\nOperating\t2,846,510\t2,939,903\t2,939,903\t2,975,148\nRevenues Less Expenses\t$ 82,767,856\t$ 20,866,097\t$ 20,866,097\t$ 12,101,662\n202"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2019 Actual",
+     "2020 Adopted Budget",
+     "2020 Amended Budget",
+     "2021 Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Revenues",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 115,648,398",
+       "$ 54,406,000",
+       "$ 54,406,000",
+       "$ 47,406,810"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Other",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "100,008,938",
+       "36,200,500",
+       "36,200,500",
+       "30,305,810"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Other",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "100,008,938",
+       "36,200,500",
+       "36,200,500",
+       "30,305,810"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Interest & Rents",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "15,639,461",
+       "18,205,500",
+       "18,205,500",
+       "17,101,000"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Expenses",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "32,880,543",
+       "33,539,903",
+       "33,539,903",
+       "35,305,148"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Personnel",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "30,034,033",
+       "30,600,000",
+       "30,600,000",
+       "32,330,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Retirement Benefits",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "30,028,033",
+       "30,600,000",
+       "30,600,000",
+       "32,300,000"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Retirement Salary",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "30,028,033",
+       "30,600,000",
+       "30,600,000",
+       "32,300,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Fringe Benefits",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "6,000",
+       "0",
+       "0",
+       "30,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Operating",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2,846,510",
+       "2,939,903",
+       "2,939,903",
+       "2,975,148"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Revenues Less Expenses",
+      "values": [
+       "$ 82,767,856",
+       "$ 20,866,097",
+       "$ 20,866,097",
+       "$ 12,101,662"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nTypes\nPension Fund (Informational Only)\nData\nCollapse All\t2019 Actual\t2020 Adopted Budget\t2020 Amended Budget\t2021 Budget\nRevenues\t$ 115,648,398\t$ 54,406,000\t$ 54,406,000\t$ 47,406,810\nOther\t100,008,938\t36,200,500\t36,200,500\t30,305,810\nOther\t100,008,938\t36,200,500\t36,200,500\t30,305,810\nInterest & Rents\t15,639,461\t18,205,500\t18,205,500\t17,101,000\nExpenses\t32,880,543\t33,539,903\t33,539,903\t35,305,148\nPersonnel\t30,034,033\t30,600,000\t30,600,000\t32,330,000\nRetirement Benefits\t30,028,033\t30,600,000\t30,600,000\t32,300,000\n\nRetirement S"
+   },
+   "clicks": 3,
+   "export_csv": "embed-01-export.csv"
+  },
+  {
+   "k": 2,
+   "src": "https://kalamazoocity.opengov.com/transparency#/49623/accountType=revenuesVersusExpenses&embed=table&breakdown=types&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=desc&proration=true&saved_view=214566&selection=7756962DE527D570B5A01E2467DC4BD8&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2021&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "table",
+   "title": "Kalamazoo / FY21 Proposed Budget - FOR BUDGET BOOK",
+   "as_shown": {
+    "cols": [
+     "Collapse All",
+     "2019 Actual",
+     "2020 Adopted Budget",
+     "2020 Amended Budget",
+     "2021 Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Revenues",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 21,982,107",
+       "$ 13,071,100",
+       "$ 13,071,100",
+       "$ 11,375,200"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Other",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "19,598,865",
+       "10,200,100",
+       "10,200,100",
+       "9,375,100"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Interest & Rents",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2,383,243",
+       "2,871,000",
+       "2,871,000",
+       "2,000,100"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Expenses",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "10,812,967",
+       "12,310,680",
+       "12,310,680",
+       "11,464,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Personnel",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "10,343,706",
+       "11,800,000",
+       "11,800,000",
+       "10,950,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Operating",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "469,262",
+       "510,680",
+       "510,680",
+       "514,000"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Revenues Less Expenses",
+      "values": [
+       "$ 11,169,140",
+       "$ 760,420",
+       "$ 760,420",
+       "$ -88,800"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nTypes\nOPEB Fund (Informational Only)\nData\nCollapse All\t2019 Actual\t2020 Adopted Budget\t2020 Amended Budget\t2021 Budget\nRevenues\t$ 21,982,107\t$ 13,071,100\t$ 13,071,100\t$ 11,375,200\nOther\t19,598,865\t10,200,100\t10,200,100\t9,375,100\nInterest & Rents\t2,383,243\t2,871,000\t2,871,000\t2,000,100\nExpenses\t10,812,967\t12,310,680\t12,310,680\t11,464,000\nPersonnel\t10,343,706\t11,800,000\t11,800,000\t10,950,000\nOperating\t469,262\t510,680\t510,680\t514,000\nRevenues Less Expenses\t$ 11,169,140\t$ 760,420\t$ 760,420\t$ -88,800\n2021\nBudget"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2019 Actual",
+     "2020 Adopted Budget",
+     "2020 Amended Budget",
+     "2021 Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Revenues",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 21,982,107",
+       "$ 13,071,100",
+       "$ 13,071,100",
+       "$ 11,375,200"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Other",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "19,598,865",
+       "10,200,100",
+       "10,200,100",
+       "9,375,100"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Other",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "19,598,865",
+       "10,200,100",
+       "10,200,100",
+       "9,375,100"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Interest & Rents",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "2,383,243",
+       "2,871,000",
+       "2,871,000",
+       "2,000,100"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Expenses",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "10,812,967",
+       "12,310,680",
+       "12,310,680",
+       "11,464,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Personnel",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "10,343,706",
+       "11,800,000",
+       "11,800,000",
+       "10,950,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Retirement Benefits",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "10,343,706",
+       "11,800,000",
+       "11,800,000",
+       "10,950,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Operating",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "469,262",
+       "510,680",
+       "510,680",
+       "514,000"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Revenues Less Expenses",
+      "values": [
+       "$ 11,169,140",
+       "$ 760,420",
+       "$ 760,420",
+       "$ -88,800"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nTypes\nOPEB Fund (Informational Only)\nData\nCollapse All\t2019 Actual\t2020 Adopted Budget\t2020 Amended Budget\t2021 Budget\nRevenues\t$ 21,982,107\t$ 13,071,100\t$ 13,071,100\t$ 11,375,200\nOther\t19,598,865\t10,200,100\t10,200,100\t9,375,100\nOther\t19,598,865\t10,200,100\t10,200,100\t9,375,100\nInterest & Rents\t2,383,243\t2,871,000\t2,871,000\t2,000,100\nExpenses\t10,812,967\t12,310,680\t12,310,680\t11,464,000\nPersonnel\t10,343,706\t11,800,000\t11,800,000\t10,950,000\nRetirement Benefits\t10,343,706\t11,800,000\t11,800,000\t10,950,000\nOperating\t469,262\t510,680"
+   },
+   "clicks": 2,
+   "export_csv": "embed-02-export.csv"
+  }
+ ]
+}
