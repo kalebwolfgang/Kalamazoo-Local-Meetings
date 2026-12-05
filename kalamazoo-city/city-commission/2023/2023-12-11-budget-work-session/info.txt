@@ -1,0 +1,37 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Budget Work Session
+Date: 2023-12-11
+Scheduled start: 5:00 PM
+Called to order: 5:03 PM (per minutes)
+Adjourned: 7:00 PM (per minutes)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=vSZp8XDjiag
+Note: the meeting starts about 4 minutes and 14 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/887/files/agenda/2427
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/887/files/agenda/2428 (same as the agenda, no attachments; not stored separately)
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/887/files/agenda/3216
+Minutes document number: CC-2023-47
+Minutes approved: 2024-11-12 (consent item G21 at the November 12, 2024 Business Meeting, per its action minutes); the posted copy is still the unsigned DRAFT
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 877 blocks, each sentence timestamped (879 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (1 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (1 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (1 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
+  votes.csv           one row per Commissioner per vote (0 rows), worked out from the counts and names in agenda-items.csv
+  commissioner-comments.csvone row per topic in commissioner comments (0 rows), with time and exact quote
+
+Notes:
+  Staff record issue: the Commission approved these minutes on November 12, 2024 (consent item G21, per the November 12, 2024 action minutes), but the copy posted on CivicClerk (published 2024-10-04) is still the DRAFT: stamped DRAFT across each page (only in the page images), not signed, with a blank approval date (checked 2026-12-05). Who made it: City Clerk Scott Borling (typed name only). Who approved it: the City Commission, 7-0 on the November 12, 2024 consent agenda.
+  Possible staff record issue: F1: the minutes say a copy of the budget presentation slides was filed with the papers, but the agenda packet is only the agenda and no slides are posted on CivicClerk (checked 2026-12-05). This is only possible: "filed with the papers" may mean the Clerk's paper file, so it is not clear they were meant to be posted online. Who made it: City staff (City Manager Ritsema, COO Lam, Assistant City Manager Kik, CFO Vicenzi). Who approved it: no approval; the minutes say it was filed.
+  The meeting has three names in the record: CivicClerk lists it as "Committee of the Whole - Budget Work Session", the minutes call it a Committee of the Whole meeting, and the video is titled "City Commission Special Meeting - Proposed Budget Review" (on video the Mayor calls it a special meeting). It is stored as a budget work session.
+  The only item was a review of the proposed FY2024 budget. The agenda links to the proposed budget book on OpenGov (the City updates OpenGov books in place, so that version is not kept here); the adopted 2024 budget is in kalamazoo-city/budgets/2024/. On video City Manager Ritsema said the public hearing on the budget would be on January 2 (it is in the January 2, 2024 Business Meeting); the budget was adopted January 22, 2024.
+  All seven commissioners were present (per minutes). One call-in public comment (Santiago, tagged Foreign Policy; AI-assigned). No commissioner comments were offered at the end (per minutes), so commissioner-comments.csv has headers only; the minutes record remarks by Commissioner Cooney and Mayor Anderson during the budget discussion.
+  A copy of these minutes is in the November 12, 2024 agenda packet (G21, packet pages 366-369); its words match the posted copy (compared word by word on 2026-12-05).
+  The agenda packet is the agenda with a page footer only, so it is not stored separately.

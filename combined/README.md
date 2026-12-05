@@ -15,7 +15,7 @@ Every agenda item: outcome, vote, movers, amounts, video times, pages.
 | [2020/agenda-items.csv](2020/agenda-items.csv) | 2020-11-23 | 2020-12-23 | 20 |
 | [2021/agenda-items.csv](2021/agenda-items.csv) | 2021-01-06 | 2021-10-06 | 109 |
 | [2022/agenda-items.csv](2022/agenda-items.csv) | 2022-01-05 | 2022-12-07 | 103 |
-| [2023/agenda-items.csv](2023/agenda-items.csv) | 2023-12-18 | 2023-12-06 | 136 |
+| [2023/agenda-items.csv](2023/agenda-items.csv) | 2023-12-11 | 2023-12-06 | 137 |
 | [2024/agenda-items.csv](2024/agenda-items.csv) | 2024-01-02 | 2024-12-04 | 603 |
 | [2025/agenda-items.csv](2025/agenda-items.csv) | 2025-01-06 | 2025-12-03 | 614 |
 | [2026/agenda-items.csv](2026/agenda-items.csv) | 2026-01-05 | 2026-10-07 | 562 |
@@ -29,7 +29,7 @@ Every public comment speaker.
 | [2020/public-comment.csv](2020/public-comment.csv) | 2020-11-23 | 2020-12-23 | 1 |
 | [2021/public-comment.csv](2021/public-comment.csv) | 2021-01-06 | 2021-10-06 | 10 |
 | [2022/public-comment.csv](2022/public-comment.csv) | 2022-01-05 | 2022-12-07 | 21 |
-| [2023/public-comment.csv](2023/public-comment.csv) | 2023-12-18 | 2023-12-06 | 42 |
+| [2023/public-comment.csv](2023/public-comment.csv) | 2023-12-11 | 2023-12-06 | 43 |
 | [2024/public-comment.csv](2024/public-comment.csv) | 2024-01-02 | 2024-12-04 | 372 |
 | [2025/public-comment.csv](2025/public-comment.csv) | 2025-01-06 | 2025-12-03 | 385 |
 | [2026/public-comment.csv](2026/public-comment.csv) | 2026-01-05 | 2026-10-07 | 710 |
@@ -43,7 +43,7 @@ Every topic each public comment speaker mentioned, with time and quote.
 | [2020/public-comment-topics.csv](2020/public-comment-topics.csv) | 2020-11-23 | 2020-12-23 | 1 |
 | [2021/public-comment-topics.csv](2021/public-comment-topics.csv) | 2021-01-06 | 2021-10-06 | 11 |
 | [2022/public-comment-topics.csv](2022/public-comment-topics.csv) | 2022-01-05 | 2022-12-07 | 25 |
-| [2023/public-comment-topics.csv](2023/public-comment-topics.csv) | 2023-12-18 | 2023-12-06 | 66 |
+| [2023/public-comment-topics.csv](2023/public-comment-topics.csv) | 2023-12-11 | 2023-12-06 | 67 |
 | [2024/public-comment-topics.csv](2024/public-comment-topics.csv) | 2024-01-02 | 2024-12-04 | 928 |
 | [2025/public-comment-topics.csv](2025/public-comment-topics.csv) | 2025-01-06 | 2025-12-03 | 1020 |
 | [2026/public-comment-topics-part1.csv](2026/public-comment-topics-part1.csv) | 2026-01-05 | 2026-07-20 | 1506 |
@@ -58,7 +58,7 @@ Every topic each Commissioner raised in commissioner comments, with time and quo
 | [2020/commissioner-comments.csv](2020/commissioner-comments.csv) | 2020-11-23 | 2020-12-23 | 5 |
 | [2021/commissioner-comments.csv](2021/commissioner-comments.csv) | 2021-01-06 | 2021-10-06 | 24 |
 | [2022/commissioner-comments.csv](2022/commissioner-comments.csv) | 2022-01-05 | 2022-12-07 | 22 |
-| [2023/commissioner-comments.csv](2023/commissioner-comments.csv) | 2023-12-18 | 2023-12-06 | 47 |
+| [2023/commissioner-comments.csv](2023/commissioner-comments.csv) | 2023-12-11 | 2023-12-06 | 47 |
 | [2024/commissioner-comments.csv](2024/commissioner-comments.csv) | 2024-01-02 | 2024-12-04 | 336 |
 | [2025/commissioner-comments.csv](2025/commissioner-comments.csv) | 2025-01-06 | 2025-12-03 | 381 |
 | [2026/commissioner-comments.csv](2026/commissioner-comments.csv) | 2026-01-05 | 2026-10-07 | 378 |
@@ -72,7 +72,7 @@ Every Commissioner's vote on every item.
 | [2020/votes.csv](2020/votes.csv) | 2020-11-23 | 2020-12-23 | 56 |
 | [2021/votes.csv](2021/votes.csv) | 2021-01-06 | 2021-10-06 | 163 |
 | [2022/votes.csv](2022/votes.csv) | 2022-01-05 | 2022-12-07 | 127 |
-| [2023/votes.csv](2023/votes.csv) | 2023-12-18 | 2023-12-06 | 340 |
+| [2023/votes.csv](2023/votes.csv) | 2023-12-11 | 2023-12-06 | 340 |
 | [2024/votes.csv](2024/votes.csv) | 2024-01-02 | 2024-12-04 | 3100 |
 | [2025/votes.csv](2025/votes.csv) | 2025-01-06 | 2025-12-03 | 2905 |
 | [2026/votes.csv](2026/votes.csv) | 2026-01-05 | 2026-10-07 | 2588 |
@@ -86,7 +86,7 @@ Every Commissioner at every meeting: present, absent, late or left early.
 | [2020/attendance.csv](2020/attendance.csv) | 2020-11-23 | 2020-12-23 | 14 |
 | [2021/attendance.csv](2021/attendance.csv) | 2021-01-06 | 2021-10-06 | 58 |
 | [2022/attendance.csv](2022/attendance.csv) | 2022-01-05 | 2022-12-07 | 42 |
-| [2023/attendance.csv](2023/attendance.csv) | 2023-12-18 | 2023-12-06 | 53 |
+| [2023/attendance.csv](2023/attendance.csv) | 2023-12-11 | 2023-12-06 | 60 |
 | [2024/attendance.csv](2024/attendance.csv) | 2024-01-02 | 2024-12-04 | 361 |
 | [2025/attendance.csv](2025/attendance.csv) | 2025-01-06 | 2025-12-03 | 391 |
 | [2026/attendance.csv](2026/attendance.csv) | 2026-01-05 | 2026-10-07 | 336 |
@@ -100,7 +100,7 @@ Every board appointment or reappointment.
 | [2020/appointments.csv](2020/appointments.csv) | 2020-11-23 | 2020-12-23 | 0 |
 | [2021/appointments.csv](2021/appointments.csv) | 2021-01-06 | 2021-10-06 | 0 |
 | [2022/appointments.csv](2022/appointments.csv) | 2022-01-05 | 2022-12-07 | 0 |
-| [2023/appointments.csv](2023/appointments.csv) | 2023-12-18 | 2023-12-06 | 4 |
+| [2023/appointments.csv](2023/appointments.csv) | 2023-12-11 | 2023-12-06 | 4 |
 | [2024/appointments.csv](2024/appointments.csv) | 2024-01-02 | 2024-12-04 | 44 |
 | [2025/appointments.csv](2025/appointments.csv) | 2025-01-06 | 2025-12-03 | 65 |
 | [2026/appointments.csv](2026/appointments.csv) | 2026-01-05 | 2026-10-07 | 41 |
