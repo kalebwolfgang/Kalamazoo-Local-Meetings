@@ -1,0 +1,1166 @@
+{
+ "n": 28,
+ "page_id": "LMRiBFzti",
+ "title": "15.11 - Public Safety",
+ "url": "https://stories.opengov.com/kalamazoocity/published/LMRiBFzti",
+ "toc_section_guess": "15.11 - Public Safety",
+ "images": [],
+ "embeds": [
+  {
+   "k": 1,
+   "src": "https://kalamazoocity.opengov.com/transparency#/49623/accountType=expenses&embed=table&breakdown=types&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=desc&proration=true&saved_view=182795&selection=F6A0D39775883C90B6C308910EB2BEC1&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2021&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "table",
+   "title": "Kalamazoo / FY21 Proposed Budget - FOR BUDGET BOOK",
+   "as_shown": {
+    "cols": [
+     "Expand All",
+     "2019 Actual",
+     "2020 Adopted Budget",
+     "2020 Amended Budget",
+     "2021 Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Personnel",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "$ 26,673,190",
+       "$ 26,905,748",
+       "$ 26,948,630",
+       "$ 28,334,784"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Operating",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "4,522,581",
+       "4,775,876",
+       "4,775,876",
+       "3,343,901"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Capital",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "255,184",
+       "800,000",
+       "800,000",
+       "741,000"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Other",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "495,793",
+       "0",
+       "0",
+       "0"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 31,946,749",
+       "$ 32,481,624",
+       "$ 32,524,506",
+       "$ 32,419,685"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nExpenses\nGeneral\nPublic Safety\nData\nExpand All\t2019 Actual\t2020 Adopted Budget\t2020 Amended Budget\t2021 Budget\nPersonnel\t$ 26,673,190\t$ 26,905,748\t$ 26,948,630\t$ 28,334,784\nOperating\t4,522,581\t4,775,876\t4,775,876\t3,343,901\nCapital\t255,184\t800,000\t800,000\t741,000\nOther\t495,793\t0\t0\t0\nTotal\t$ 31,946,749\t$ 32,481,624\t$ 32,524,506\t$ 32,419,685\n2021\nBudget"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2019 Actual",
+     "2020 Adopted Budget",
+     "2020 Amended Budget",
+     "2021 Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Personnel",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 26,673,190",
+       "$ 26,905,748",
+       "$ 26,948,630",
+       "$ 28,334,784"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Salaries/Wages",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "20,519,426",
+       "22,285,082",
+       "22,327,963",
+       "23,291,537"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Base Pay",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "18,160,048",
+       "20,149,532",
+       "20,192,413",
+       "21,219,387"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Overtime",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1,779,237",
+       "1,532,400",
+       "1,532,400",
+       "1,492,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Bonus Pay",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "350,694",
+       "370,150",
+       "370,150",
+       "370,150"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Premium Pay",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "157,447",
+       "160,000",
+       "160,000",
+       "160,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Temporary Pay",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "71,999",
+       "73,000",
+       "73,000",
+       "50,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Fringe Benefits",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "6,136,881",
+       "6,311,242",
+       "6,311,242",
+       "6,299,900"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Health Care",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "3,133,303",
+       "3,471,386",
+       "3,471,386",
+       "3,379,248"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Workers' Compensation",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1,627,114",
+       "1,365,848",
+       "1,365,848",
+       "1,413,717"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Fringe Benefits",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "422,607",
+       "419,473",
+       "419,473",
+       "433,562"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Employer Social Security",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "368,705",
+       "415,378",
+       "415,378",
+       "406,096"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Defined Retiree Health Contribution",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "279,691",
+       "364,000",
+       "364,000",
+       "387,400"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Dental Insurance",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "271,849",
+       "230,012",
+       "230,012",
+       "230,905"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Group Life Insurance",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "21,175",
+       "24,543",
+       "24,543",
+       "26,490"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Deferred Compensation",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "12,436",
+       "20,602",
+       "20,602",
+       "22,482"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Allowances",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "63,444",
+       "54,296",
+       "54,296",
+       "54,296"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Allowance",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "63,444",
+       "54,296",
+       "54,296",
+       "54,296"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Salary Reserves and Variances",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "-46,561",
+       "-1,744,871",
+       "-1,744,871",
+       "-1,310,949"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Operating",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "4,522,581",
+       "4,775,876",
+       "4,775,876",
+       "3,343,901"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Services",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "3,342,048",
+       "3,440,401",
+       "3,440,401",
+       "2,019,001"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Outside Contractual Services",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1,932,933",
+       "1,918,426",
+       "1,918,426",
+       "601,926"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Utilities & Services",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "646,488",
+       "400,970",
+       "400,970",
+       "420,970"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Travel & Professional Development",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "407,044",
+       "439,240",
+       "439,240",
+       "374,240"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Software",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "109,725",
+       "365,695",
+       "365,695",
+       "362,095"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Vehicle Maintenance",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "118,742",
+       "101,000",
+       "101,000",
+       "141,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Interest & Rents",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "54,456",
+       "131,000",
+       "131,000",
+       "34,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Professional Services",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "42,411",
+       "50,200",
+       "50,200",
+       "50,200"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Memberships And Dues",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "10,498",
+       "14,000",
+       "14,000",
+       "14,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Repair and Maintenance",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "13,184",
+       "5,200",
+       "5,200",
+       "5,200"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Employee Incentives",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1,221",
+       "8,670",
+       "8,670",
+       "8,670"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Other Services And Charges",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "4,695",
+       "4,000",
+       "4,000",
+       "4,700"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Legal Services",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "650",
+       "2,000",
+       "2,000",
+       "2,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Supplies",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "769,054",
+       "924,000",
+       "924,000",
+       "934,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Operating Supplies",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "307,388",
+       "365,000",
+       "365,000",
+       "365,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Clothing/Uniforms",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "246,495",
+       "270,000",
+       "270,000",
+       "285,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Vehicle Supplies",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "172,442",
+       "255,000",
+       "255,000",
+       "250,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Office Supplies",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "25,006",
+       "34,000",
+       "34,000",
+       "34,000"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Maintenance and Repairs Supplies",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "17,722",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Internal Services and Fees",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "411,480",
+       "411,475",
+       "411,475",
+       "390,900"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Capital",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "255,184",
+       "800,000",
+       "800,000",
+       "741,000"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Capital",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "255,184",
+       "800,000",
+       "800,000",
+       "741,000"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Other",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "495,793",
+       "0",
+       "0",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Grant Match Transfers",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "495,793",
+       "0",
+       "0",
+       "0"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 31,946,749",
+       "$ 32,481,624",
+       "$ 32,524,506",
+       "$ 32,419,685"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nExpenses\nGeneral\nPublic Safety\nData\nCollapse All\t2019 Actual\t2020 Adopted Budget\t2020 Amended Budget\t2021 Budget\nPersonnel\t$ 26,673,190\t$ 26,905,748\t$ 26,948,630\t$ 28,334,784\nSalaries/Wages\t20,519,426\t22,285,082\t22,327,963\t23,291,537\n\nBase Pay\n\t18,160,048\t20,149,532\t20,192,413\t21,219,387\n\nOvertime\n\t1,779,237\t1,532,400\t1,532,400\t1,492,000\n\nBonus Pay\n\t350,694\t370,150\t370,150\t370,150\n\nPremium Pay\n\t157,447\t160,000\t160,000\t160,000\n\nTemporary Pay\n\t71,999\t73,000\t73,000\t50,000\nFringe Benefits\t6,136,881\t6,311,242\t6,311,242\t6,299,900\n\n"
+   },
+   "clicks": 9,
+   "export_csv": "embed-01-export.csv"
+  },
+  {
+   "k": 2,
+   "src": "https://kalamazoocity.opengov.com/transparency#/49623/accountType=expenses&embed=table&breakdown=1d50a056-b432-42a4-8a9b-d29f0c3b49c9&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=desc&proration=true&saved_view=182822&selection=12CCF248C4A218104F4516ABAAA0AD6E&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2021&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "table",
+   "title": "Kalamazoo / FY21 Proposed Budget - FOR BUDGET BOOK",
+   "as_shown": {
+    "cols": [
+     "Collapse All",
+     "2019 Actual",
+     "2020 Adopted Budget",
+     "2020 Amended Budget",
+     "2021 Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Community",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 31,946,749",
+       "$ 32,481,624",
+       "$ 32,524,506",
+       "$ 32,419,685"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Public Safety",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "31,946,749",
+       "32,481,624",
+       "32,524,506",
+       "32,419,685"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Public Safety",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "31,946,749",
+       "32,481,624",
+       "32,524,506",
+       "32,419,685"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Operations",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "17,657,160",
+       "17,686,025",
+       "17,686,025",
+       "18,717,874"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Support Services",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "6,508,289",
+       "7,473,458",
+       "7,473,458",
+       "6,344,814"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Criminal Investigation Division",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "3,230,578",
+       "3,083,652",
+       "3,083,652",
+       "3,105,585"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Cops",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "2,279,855",
+       "2,404,108",
+       "2,404,108",
+       "2,657,164"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Administration",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1,308,006",
+       "1,532,903",
+       "1,575,785",
+       "1,382,548"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Public Safety Contracts",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "962,860",
+       "301,478",
+       "301,478",
+       "211,700"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 31,946,749",
+       "$ 32,481,624",
+       "$ 32,524,506",
+       "$ 32,419,685"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nPrograms\nGeneral\nPublic Safety\nExpenses\nData\nCollapse All\t2019 Actual\t2020 Adopted Budget\t2020 Amended Budget\t2021 Budget\nCommunity\t$ 31,946,749\t$ 32,481,624\t$ 32,524,506\t$ 32,419,685\nPublic Safety\t31,946,749\t32,481,624\t32,524,506\t32,419,685\nPublic Safety\t31,946,749\t32,481,624\t32,524,506\t32,419,685\n\nOperations\n\t17,657,160\t17,686,025\t17,686,025\t18,717,874\n\nSupport Services\n\t6,508,289\t7,473,458\t7,473,458\t6,344,814\n\nCriminal Investigation Division\n\t3,230,578\t3,083,652\t3,083,652\t3,105,585\n\nCops\n\t2,279,855\t2,404,108\t2,404,108\t2,65"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2019 Actual",
+     "2020 Adopted Budget",
+     "2020 Amended Budget",
+     "2021 Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Community",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "$ 31,946,749",
+       "$ 32,481,624",
+       "$ 32,524,506",
+       "$ 32,419,685"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Public Safety",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "31,946,749",
+       "32,481,624",
+       "32,524,506",
+       "32,419,685"
+      ]
+     },
+     {
+      "level": 2,
+      "label": "Public Safety",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "31,946,749",
+       "32,481,624",
+       "32,524,506",
+       "32,419,685"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Operations",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "17,657,160",
+       "17,686,025",
+       "17,686,025",
+       "18,717,874"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Support Services",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "6,508,289",
+       "7,473,458",
+       "7,473,458",
+       "6,344,814"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Criminal Investigation Division",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "3,230,578",
+       "3,083,652",
+       "3,083,652",
+       "3,105,585"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Cops",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "2,279,855",
+       "2,404,108",
+       "2,404,108",
+       "2,657,164"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Administration",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "1,308,006",
+       "1,532,903",
+       "1,575,785",
+       "1,382,548"
+      ]
+     },
+     {
+      "level": 3,
+      "label": "Public Safety Contracts",
+      "can_open": false,
+      "open": true,
+      "values": [
+       "962,860",
+       "301,478",
+       "301,478",
+       "211,700"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 31,946,749",
+       "$ 32,481,624",
+       "$ 32,524,506",
+       "$ 32,419,685"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nPrograms\nGeneral\nPublic Safety\nExpenses\nData\nCollapse All\t2019 Actual\t2020 Adopted Budget\t2020 Amended Budget\t2021 Budget\nCommunity\t$ 31,946,749\t$ 32,481,624\t$ 32,524,506\t$ 32,419,685\nPublic Safety\t31,946,749\t32,481,624\t32,524,506\t32,419,685\nPublic Safety\t31,946,749\t32,481,624\t32,524,506\t32,419,685\n\nOperations\n\t17,657,160\t17,686,025\t17,686,025\t18,717,874\n\nSupport Services\n\t6,508,289\t7,473,458\t7,473,458\t6,344,814\n\nCriminal Investigation Division\n\t3,230,578\t3,083,652\t3,083,652\t3,105,585\n\nCops\n\t2,279,855\t2,404,108\t2,404,108\t2,65"
+   },
+   "clicks": 0,
+   "export_csv": "embed-02-export.csv"
+  },
+  {
+   "k": 3,
+   "src": "https://kalamazoocity.opengov.com/transparency#/49623/accountType=expenses&embed=graph&breakdown=c709b322-0864-4fb1-af05-fa84849b4c30&currentYearAmount=cumulative&currentYearPeriod=years&graph=bar&legendSort=desc&proration=true&saved_view=214976&selection=2DE8F855FB9E67BBC17FF30CFCD766F3&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2021&selectedDataSetIndex=null&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "graph",
+   "title": "Kalamazoo / FY21 Proposed Budget - FOR BUDGET BOOK",
+   "as_shown": {
+    "cols": [
+     "Expand All",
+     "2019 Actual",
+     "2020 Adopted Budget",
+     "2020 Amended Budget",
+     "2021 Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "General",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "$ 31,946,749",
+       "$ 32,481,624",
+       "$ 32,524,506",
+       "$ 32,419,685"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Grants & Donations",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "1,774,832",
+       "934,097",
+       "1,414,971",
+       "0"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Special Revenue",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "262,738",
+       "0",
+       "0",
+       "124,503"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 33,984,319",
+       "$ 33,415,721",
+       "$ 33,939,478",
+       "$ 32,544,188"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nGovernmental\nPublic Safety\nExpenses\nData\nExpand All\t2019 Actual\t2020 Adopted Budget\t2020 Amended Budget\t2021 Budget\n\nGeneral\n\t$ 31,946,749\t$ 32,481,624\t$ 32,524,506\t$ 32,419,685\nGrants & Donations\t1,774,832\t934,097\t1,414,971\t0\nSpecial Revenue\t262,738\t0\t0\t124,503\nTotal\t$ 33,984,319\t$ 33,415,721\t$ 33,939,478\t$ 32,544,188\n2021\nBudget"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2019 Actual",
+     "2020 Adopted Budget",
+     "2020 Amended Budget",
+     "2021 Budget"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "General",
+      "can_open": false,
+      "open": false,
+      "values": [
+       "$ 31,946,749",
+       "$ 32,481,624",
+       "$ 32,524,506",
+       "$ 32,419,685"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Grants & Donations",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,774,832",
+       "934,097",
+       "1,414,971",
+       "0"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "General Grants and Donations",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "1,774,832",
+       "934,097",
+       "1,414,971",
+       "0"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Special Revenue",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "262,738",
+       "0",
+       "0",
+       "124,503"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Other Special Revenue",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "262,738",
+       "0",
+       "0",
+       "124,503"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "$ 33,984,319",
+       "$ 33,415,721",
+       "$ 33,939,478",
+       "$ 32,544,188"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nGovernmental\nPublic Safety\nExpenses\nData\nCollapse All\t2019 Actual\t2020 Adopted Budget\t2020 Amended Budget\t2021 Budget\n\nGeneral\n\t$ 31,946,749\t$ 32,481,624\t$ 32,524,506\t$ 32,419,685\nGrants & Donations\t1,774,832\t934,097\t1,414,971\t0\nGeneral Grants and Donations\t1,774,832\t934,097\t1,414,971\t0\nSpecial Revenue\t262,738\t0\t0\t124,503\nOther Special Revenue\t262,738\t0\t0\t124,503\nTotal\t$ 33,984,319\t$ 33,415,721\t$ 33,939,478\t$ 32,544,188\n2021\nBudget"
+   },
+   "clicks": 2,
+   "export_csv": "embed-03-export.csv"
+  },
+  {
+   "k": 4,
+   "src": "https://kalamazoocity.opengov.com/transparency#/49906/accountType=fteCount&embed=table&breakdown=types&currentYearAmount=cumulative&currentYearPeriod=years&graph=pie&legendSort=coa&proration=true&saved_view=183171&selection=95BFBFE94E6FB3900C4F5951D84C47B7&projections=null&projectionType=null&highlighting=null&highlightingVariance=null&year=2021&selectedDataSetIndex=1&fiscal_start=earliest&fiscal_end=latest",
+   "shown_as": "table",
+   "title": "Kalamazoo / FY 2020 - 2021 FTE Report",
+   "as_shown": {
+    "cols": [
+     "Expand All",
+     "2020 Allocated FTE",
+     "2021 Allocated FTE"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Full Time",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "293",
+       "294"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Part Time",
+      "can_open": true,
+      "open": false,
+      "values": [
+       "6",
+       "6"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "299",
+       "300"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nFTE Count\nPublic Safety\nData\nExpand All\t2020 Allocated FTE\t2021 Allocated FTE\nFull Time\t293\t294\nPart Time\t6\t6\nTotal\t299\t300\n2021\nAllocated FTE"
+   },
+   "opened_all": {
+    "cols": [
+     "Collapse All",
+     "2020 Allocated FTE",
+     "2021 Allocated FTE"
+    ],
+    "rows": [
+     {
+      "level": 0,
+      "label": "Full Time",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "293",
+       "294"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Public Safety",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "293",
+       "294"
+      ]
+     },
+     {
+      "level": 0,
+      "label": "Part Time",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "6",
+       "6"
+      ]
+     },
+     {
+      "level": 1,
+      "label": "Public Safety",
+      "can_open": true,
+      "open": true,
+      "values": [
+       "6",
+       "6"
+      ]
+     }
+    ],
+    "foot": [
+     {
+      "label": "Total",
+      "values": [
+       "299",
+       "300"
+      ]
+     }
+    ],
+    "info": "Help\nShare\nUpdated On 15 Jan, 2025\nBack\nHistory\nReset\nBroken down by\nFTE Count\nPublic Safety\nData\nCollapse All\t2020 Allocated FTE\t2021 Allocated FTE\nFull Time\t293\t294\nPublic Safety\t293\t294\nPart Time\t6\t6\nPublic Safety\t6\t6\nTotal\t299\t300\n2021\nAllocated FTE"
+   },
+   "clicks": 2,
+   "export_csv": "embed-04-export.csv"
+  }
+ ]
+}
