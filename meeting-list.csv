@@ -1,4 +1,26 @@
 date,government,board,meeting,folder,agenda_file_id,packet_file_id,minutes_file_id,video_id,civicclerk_event,agenda_published,packet_published,minutes_published,minutes_status,minutes_approved_on,captions,called_to_order,adjourned,notes
+2023-07-05,City of Kalamazoo,City Commission,Business Meeting,2023-07-05-business,2065,2067,2328,,682,2023-06-29,2023-06-29,2023-10-23,,,,,,
+2023-07-17,City of Kalamazoo,City Commission,Committee of the Whole,2023-07-17-committee-of-the-whole,2084,2085,2329,,755,2023-07-13,2023-07-13,2023-10-23,,,,,,
+2023-07-17,City of Kalamazoo,City Commission,Business Meeting,2023-07-17-business,2087,2088,2349,,694,2023-07-13,2023-07-13,2023-10-30,,,,,,
+2023-08-07,City of Kalamazoo,City Commission,Committee of the Whole,2023-08-07-committee-of-the-whole,2131,2132,2330,,744,2023-08-03,2023-08-03,2023-10-23,,,,,,
+2023-08-07,City of Kalamazoo,City Commission,Business Meeting,2023-08-07-business,2133,2137,2360,,683,2023-08-04,2023-08-04,2023-11-14,,,,,,
+2023-08-21,City of Kalamazoo,City Commission,Committee of the Whole,2023-08-21-committee-of-the-whole,2159,2160,2333,,756,2023-08-17,2023-08-17,2023-10-23,,,,,,
+2023-08-21,City of Kalamazoo,City Commission,Business Meeting,2023-08-21-business,2174,2176,2359,,695,2023-08-21,2023-08-22,2023-11-06,,,,,,
+2023-09-05,City of Kalamazoo,City Commission,Committee of the Whole,2023-09-05-committee-of-the-whole,2202,2203,2347,,745,2023-08-31,2023-08-31,2023-10-27,,,,,,
+2023-09-05,City of Kalamazoo,City Commission,Business Meeting,2023-09-05-business,2196,2201,2351,,684,2023-08-31,2023-08-31,2023-11-01,,,,,,
+2023-09-18,City of Kalamazoo,City Commission,Committee of the Whole,2023-09-18-committee-of-the-whole,2242,2243,2348,,757,2023-09-14,2023-09-14,2023-10-30,,,,,,
+2023-09-18,City of Kalamazoo,City Commission,Business Meeting,2023-09-18-business,2240,2241,2352,,696,2023-09-14,2023-09-14,2023-11-01,,,,,,
+2023-10-02,City of Kalamazoo,City Commission,Committee of the Whole,2023-10-02-committee-of-the-whole,2267,2268,2346,,746,2023-09-29,2023-09-29,2023-10-27,,,,,,
+2023-10-02,City of Kalamazoo,City Commission,Business Meeting,2023-10-02-business,2269,2270,2365,,685,2023-09-29,2023-09-29,2023-11-14,,,,,,
+2023-10-16,City of Kalamazoo,City Commission,Committee of the Whole,2023-10-16-committee-of-the-whole,2307,2308,2344,,758,2023-10-12,2023-10-12,2023-10-27,,,,,,
+2023-10-16,City of Kalamazoo,City Commission,Business Meeting,2023-10-16-business,2309,2318,2389,,697,2023-10-12,2023-10-14,2023-11-16,,,,,,
+2023-11-20,City of Kalamazoo,City Commission,Business Meeting and Oath of Office Ceremony,2023-11-20-oath-of-office,2387,2392,2399,,686,2023-11-16,2023-11-17,2023-11-30,,,,,,
+2023-11-20,City of Kalamazoo,City Commission,Business Meeting,2023-11-20-business,2390,2393,2400,,698,2023-11-16,2023-11-17,2023-11-30,,,,,,
+2023-12-04,City of Kalamazoo,City Commission,Committee of the Whole,2023-12-04-committee-of-the-whole,2403,2415,3174,,748,2023-11-30,2023-12-05,2024-09-27,,,,,,
+2023-12-04,City of Kalamazoo,City Commission,Business Meeting,2023-12-04-business,2401,2414,3214,,687,2023-11-30,2023-12-05,2024-10-04,,,,,,
+2023-12-11,City of Kalamazoo,City Commission,Budget Work Session,2023-12-11-budget-work-session,2427,2428,3216,,887,2023-12-08,2023-12-08,2024-10-04,,,,,,
+2023-12-18,City of Kalamazoo,City Commission,Committee of the Whole,2023-12-18-committee-of-the-whole,2483,2484,3217,,760,2023-12-18,2023-12-18,2024-10-04,,,,,,
+2023-12-18,City of Kalamazoo,City Commission,Business Meeting,2023-12-18-business,2479,2480,3215,,699,2023-12-15,2023-12-15,2024-10-04,,,,,,
 2024-01-02,City of Kalamazoo,City Commission,Committee of the Whole,2024-01-02-committee-of-the-whole,2496,2497,3326,4oZcmLS2VMY,1039,2023-12-28,2023-12-28,2024-11-11,DRAFT,2024-11-12,yes,5:03 PM,5:59 PM,Draft 5-year Parks and Recreation Master Plan presentation (OHM Advisors). No public comment (call-in not working). Minutes approved 2024-11-12 but posted only as a DRAFT. See info.txt and audit.csv for staff record issues.
 2024-01-02,City of Kalamazoo,City Commission,Business Meeting,2024-01-02-business,2500,2501,3746,EZMc5Kg1vw8,888,2023-12-29,2023-12-29,2025-03-27,DRAFT,2024-11-12,yes,7:02 PM,8:03 PM,"2 public comment rows; both tagged Homelessness (AI-assigned). FY2024 budget hearing (no action); pension ordinance §2-237 (minutes say first reading, video says adopted); call-in public comment to end February 5, 2024. Minutes approved 2024-11-12 but posted only as a DRAFT. See info.txt and audit.csv for staff record issues."
 2024-01-22,City of Kalamazoo,City Commission,Committee of the Whole,2024-01-22-committee-of-the-whole,2550,2551,,BtNOGxd9nvY,1040,2024-01-18,2024-01-18,,not posted,not approved,yes,not recorded,not recorded,City Commission Initiatives Fund work session. 1 public comment row (Winchell roundabout petition). No minutes posted. See info.txt and audit.csv for staff record issues.

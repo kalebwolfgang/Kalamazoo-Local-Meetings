@@ -1,21 +1,44 @@
 # Checklist
 
-What has been collected and uploaded for each meeting, and what is still needed. Rebuilt by `tools/build_checklist.py` from `meeting-list.csv` and the meeting folders. Last rebuilt 2026-12-01.
+What has been collected and uploaded for each meeting, and what is still needed. Rebuilt by `tools/build_checklist.py` from `meeting-list.csv` and the meeting folders. Last rebuilt 2026-12-05.
 
 Boards: [City Commission](#city-commission), [Civil Rights Board](#civil-rights-board). Earlier meetings are added to `meeting-list.csv` as we get to them.
 
 ## City Commission
 
-Goal: every City of Kalamazoo City Commission meeting back to January 2020. So far the meeting list covers January 2024 to November 2026.
+Goal: every City of Kalamazoo City Commission meeting back to January 2020. So far the meeting list covers July 2023 to November 2026.
 
 ### Summary
 
 - Done: 105
 - Done, waiting on minutes: 37
+- Not started: 22
 - Cancelled: 5
 
 ### Still needed
 
+- 2023-07-05 Business Meeting: not started
+- 2023-07-17 Committee of the Whole: not started
+- 2023-07-17 Business Meeting: not started
+- 2023-08-07 Committee of the Whole: not started
+- 2023-08-07 Business Meeting: not started
+- 2023-08-21 Committee of the Whole: not started
+- 2023-08-21 Business Meeting: not started
+- 2023-09-05 Committee of the Whole: not started
+- 2023-09-05 Business Meeting: not started
+- 2023-09-18 Committee of the Whole: not started
+- 2023-09-18 Business Meeting: not started
+- 2023-10-02 Committee of the Whole: not started
+- 2023-10-02 Business Meeting: not started
+- 2023-10-16 Committee of the Whole: not started
+- 2023-10-16 Business Meeting: not started
+- 2023-11-20 Business Meeting and Oath of Office Ceremony: not started
+- 2023-11-20 Business Meeting: not started
+- 2023-12-04 Committee of the Whole: not started
+- 2023-12-04 Business Meeting: not started
+- 2023-12-11 Budget Work Session: not started
+- 2023-12-18 Committee of the Whole: not started
+- 2023-12-18 Business Meeting: not started
 - 2024-01-22 Committee of the Whole: add minutes once the city posts them
 - 2024-02-05 Committee of the Whole: add minutes once the city posts them
 - 2024-02-19 Committee of the Whole: add minutes once the city posts them
@@ -58,6 +81,28 @@ Goal: every City of Kalamazoo City Commission meeting back to January 2020. So f
 
 | Date | Meeting | Status | Transcript | Agenda | Packet | Minutes | Public comment | Agenda items | Notes |
 |---|---|---|---|---|---|---|---|---|---|
+| 2023-07-05 | Business Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
+| 2023-07-17 | Committee of the Whole | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
+| 2023-07-17 | Business Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
+| 2023-08-07 | Committee of the Whole | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
+| 2023-08-07 | Business Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
+| 2023-08-21 | Committee of the Whole | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
+| 2023-08-21 | Business Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
+| 2023-09-05 | Committee of the Whole | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
+| 2023-09-05 | Business Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
+| 2023-09-18 | Committee of the Whole | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
+| 2023-09-18 | Business Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
+| 2023-10-02 | Committee of the Whole | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
+| 2023-10-02 | Business Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
+| 2023-10-16 | Committee of the Whole | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
+| 2023-10-16 | Business Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
+| 2023-11-20 | Business Meeting and Oath of Office Ceremony | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
+| 2023-11-20 | Business Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
+| 2023-12-04 | Committee of the Whole | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
+| 2023-12-04 | Business Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
+| 2023-12-11 | Budget Work Session | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
+| 2023-12-18 | Committee of the Whole | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
+| 2023-12-18 | Business Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
 | 2024-01-02 | Committee of the Whole | Done | yes | yes | yes | yes | yes | yes | Draft 5-year Parks and Recreation Master Plan presentation (OHM Advisors). No public comment (call-in not working). Minutes approved 2024-11-12 but posted only as a DRAFT. See info.txt and audit.csv for staff record issues. |
 | 2024-01-02 | Business Meeting | Done | yes | yes | yes | yes | yes | yes | 2 public comment rows; both tagged Homelessness (AI-assigned). FY2024 budget hearing (no action); pension ordinance §2-237 (minutes say first reading, video says adopted); call-in public comment to end February 5, 2024. Minutes approved 2024-11-12 but posted only as a DRAFT. See info.txt and audit.csv for staff record issues. |
 | 2024-01-22 | Committee of the Whole | Done, waiting on minutes | yes | yes | same as agenda | not posted yet | yes | yes | City Commission Initiatives Fund work session. 1 public comment row (Winchell roundabout petition). No minutes posted. See info.txt and audit.csv for staff record issues. |
