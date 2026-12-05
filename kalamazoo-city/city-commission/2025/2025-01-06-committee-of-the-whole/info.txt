@@ -26,11 +26,7 @@ Files in this folder:
   attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
   votes.csv           one row per Commissioner per vote (0 rows), worked out from the counts and names in agenda-items.csv
   appointments.csv    one row per board appointment or reappointment (0 rows), from the agenda item titles
-  commissioner-comments.csvone row per topic in commissioner comments (0 rows), with time and exact quote
-  commissioner-comments.csvone row per topic in commissioner comments (0 rows), with time and exact quote
-  commissioner-comments.csvone row per topic in commissioner comments (0 rows), with time and exact quote
-  commissioner-comments.csvone row per topic in commissioner comments (0 rows), with time and exact quote
-  commissioner-comments.csvone row per topic in commissioner comments (0 rows), with time and exact quote
+  commissioner-comments.csv one row per topic in commissioner comments (0 rows), with time and exact quote
 
 Notes:
   Possible staff record issue: the minutes say a copy of the 2023-24 Year in Review slides was filed with the papers for this meeting. The agenda packet is only the agenda, and the slides are not posted on CivicClerk (checked 2026-11-28). This is only possible: "filed with the papers" may mean the Clerk's paper file, so it is not clear it was meant to be posted online.

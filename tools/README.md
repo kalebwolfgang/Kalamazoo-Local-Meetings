@@ -71,6 +71,9 @@ Packet:
 - `low_pages.py PDF`: lists pages with little text (maps, drawings and scans hide there)
 - `sheet.py` and `thumbs.py`: contact sheets and small thumbnails of page images, for checking many pages at once
 - `typein.py PACKET_DIR PAGE TEXTFILE`: replaces one packet page's text with text typed in by hand
+- `pagefix.py PACKET_DIR PAGE NOTE 'old=>new' ...`: fixes software misreadings on one scanned page and marks it checked against its image
+- `cmp_packet_pages.py NEW.pdf OLD.pdf FIRST LAST OFFSET`: lists pages of a repeated attachment whose text differs from an earlier packet (run before copy_typed_pages.py)
+- `resummarize.py PACKET_DIR SUMMARIES.json`: replaces existing map summary lines
 - `add_map_summary.py`: adds the "Summary:" line to map pages
 - `copy_typed_pages.py`: copies typed-in pages and map summaries to a later packet that repeats the same attachment
 
@@ -82,6 +85,8 @@ Spreadsheets:
 
 Whole archive:
 - `write_info.py` and `extra_files.py`: write info.txt and its list of files
+- `mincmp.py POSTED.pdf PACKET_COPY.txt`: word-by-word comparison of posted minutes with the copy in an approval packet
+- `finish_cc_meeting.sh` and `cc_wrap.sh`: the City Commission versions of finish_board_meeting.sh and board_wrap.sh (install, info.txt, votes, comments, appointments; then audit rows, list notes, links, checklist and chapters)
 - `add_audit.py ROWS.py`: adds rows to audit.csv
 - `meeting_fields.py`: fills the meeting-level columns of meeting-list.csv
 - `build_checklist.py`: rebuilds checklist.md from meeting-list.csv

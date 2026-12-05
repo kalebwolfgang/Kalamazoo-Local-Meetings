@@ -25,6 +25,7 @@ Files in this folder:
   agenda-items.csv    one row per agenda item (14 rows): outcome, vote, mover, video times, minutes page, packet pages
   attendance.csv      one row per board member (4 rows): present, absent, arrived late or left early
   votes.csv           one row per board member per vote (20 rows), worked out from the counts and names in agenda-items.csv
+  appointments.csv    one row per board appointment or reappointment (0 rows), from the agenda item titles
   commissioner-comments.csv one row per topic in board member comments (6 rows), with time and exact quote
 
 Notes:

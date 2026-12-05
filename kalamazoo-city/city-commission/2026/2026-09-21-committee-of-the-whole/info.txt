@@ -26,7 +26,7 @@ Files in this folder:
   attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
   votes.csv           one row per Commissioner per vote (0 rows), worked out from the counts and names in agenda-items.csv
   appointments.csv    one row per board appointment or reappointment (0 rows), from the agenda item titles
-  commissioner-comments.csvone row per topic in commissioner comments (2 rows), with time and exact quote
+  commissioner-comments.csv one row per topic in commissioner comments (2 rows), with time and exact quote
 
 Notes:
   Staff record issue: the minutes are posted on CivicClerk (2026-09-23) only as an unsigned DRAFT with a blank approval date, and no Business Meeting agenda from September 21 through November 23, 2026 has an item to approve them (checked 2026-11-30).
