@@ -12,25 +12,27 @@ Note: the meeting starts about 5 minutes and 25 seconds into the video.
 
 Agenda: https://kalamazoomi.portal.civicclerk.com/event/2539/files/agenda/5477
 Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/2539/files/agenda/5478
-Minutes: not posted on CivicClerk yet (checked 2026-11-30). Add them when they are posted.
+Minutes: not posted on CivicClerk yet (checked 2026-12-05). Add them when they are posted.
 
 Files in this folder:
   transcript.txt  cleaned YouTube automatic captions; 654 blocks, each sentence timestamped (1343 timestamps)
   agenda.txt      full agenda text
   public-comment.csv  one row per public comment speaker (4 rows)
-  public-comment-topics.csv  one row per topic each speaker mentioned (16 rows), with time and exact quote
+  public-comment-topics.csv  one row per topic each speaker mentioned (17 rows), with time and exact quote
   agenda-items.csv    one row per agenda item (16 rows): outcome, vote, mover, video times, minutes page, packet pages
   attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
   votes.csv           one row per Commissioner per vote (63 rows), worked out from the counts and names in agenda-items.csv
   appointments.csv    one row per board appointment or reappointment (2 rows), from the agenda item titles
-  commissioner-comments.csv one row per topic in commissioner comments (23 rows), with time and exact quote
+  commissioner-comments.csv one row per topic in commissioner comments (28 rows), with time and exact quote
   packet/         full agenda packet split into 11 agenda items and 19 attachments; see packet/index.csv
                   packet/corrections.txt lists pages whose text was typed in or fixed by hand
 
 Notes:
-  Staff record issue: no minutes are posted on CivicClerk (checked 2026-11-30), and no Business Meeting agenda from October 5 through November 23, 2026 has an item to approve them.
-  Staff record issue: I2: Assistant City Planner Durkee said the 2025 Planning Commission annual report lists the Westwood Neighborhood Plan, a 2024 item, by mistake (1:33:49); the page also introduces its list as activities "completed by the Planning Division staff in 2024".
-  Possible staff record issue: CivicClerk lists both the agenda and the agenda packet as published on the day of the meeting (2026-10-05). This may be a re-upload date; the first posting date is not shown.
+  Staff record issue: no minutes are posted on CivicClerk (checked 2026-12-05), and no later Business Meeting agenda (October 19, November 9, November 16, the November 23 special meeting and December 7, 2026) has an item to approve them. Who made it: no minutes exist on CivicClerk yet; City Commission minutes are prepared and signed by the City Clerk's office (City Clerk Scott Borling called the roll at this meeting). Who approved it: not yet approved.
+  Staff record issue: I2: Assistant City Planner Durkee said on video that the 2025 Planning Commission annual report lists the Westwood Neighborhood Plan, a 2024 item, by mistake and would remove it; the page also introduces its list as activities "completed by the Planning Division staff in 2024". Who made it: the 2025 Planning Commission Annual Report names no preparer; Assistant City Planner Durkee said on video that the Planning Commission reviewed it in March or April and that Durkee put it on this agenda. Who approved it: the Planning Commission reviewed it (per Durkee on video); the City Commission received it as a report, with no vote.
+  Staff record issue: I2: the 2025 Planning Commission annual report says the site plan review committee reviewed "thirty-four (32) site plans in 2025" (packet page 80), so the words and the number disagree; it also spells the Secretary "Curtisss" (packet page 79), while the member list on the same page says Mitchell Curtiss. Who made it: the 2025 Planning Commission Annual Report names no preparer; Assistant City Planner Durkee said on video that the Planning Commission reviewed it in March or April and that Durkee put it on this agenda. Who approved it: the Planning Commission reviewed it (per Durkee on video); the City Commission received it as a report, with no vote.
+  Possible staff record issue: CivicClerk lists both the agenda and the agenda packet as published on the day of the meeting (2026-10-05, 16:49 UTC, checked 2026-12-05). This may be a re-upload date; the first posting date is not shown. Who made it: the agenda and packet are posted on CivicClerk by City staff (the record does not name who posted them). Who approved it: no approval is recorded for posting.
+  Possible staff record issue: I2: the 2025 Planning Commission annual report says "A total of eight (8) requests" were processed in 2025 (packet page 79), but it lists seven: 2 rezonings, 3 special use permits and 2 other items (packet pages 79 and 80). Only possible: one request may have been counted differently or left off the list. Who made it: the 2025 Planning Commission Annual Report names no preparer; Assistant City Planner Durkee said on video that the Planning Commission reviewed it in March or April and that Durkee put it on this agenda. Who approved it: the Planning Commission reviewed it (per Durkee on video); the City Commission received it as a report, with no vote.
   No minutes have been posted, so attendance, votes, movers, public comment names and residency come from the video. Times, outcomes and votes should be checked against the minutes once they are posted.
   Commissioner Wilson was absent; the Commission excused Commissioner Wilson by voice vote (motion by Commissioner Slaby, supported by Vice Mayor Duncan). All recorded votes were 6-0, 1 absent.
   This was the first meeting with call-in public comment again. One call came in, but it played back audio of Shona Espinoza's comment in the chambers; staff said someone appeared to be replaying the meeting. No call-in comments are listed.
