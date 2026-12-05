@@ -9,6 +9,7 @@ CONFIG.py defines (see pdfbudget_example_2020.py):
   P     pictures and drawn charts: (pdf_page, name, kind, description); name "1", "2" ... for pictures, "chart N", "cover", "org chart" as they are
   printed(i) -> printed page number of PDF page i, or None
   fix(i, lines) -> lines (optional: drop hidden text and add a [Note: ...] line)
+Em dashes in the PDF text are written as " - " (archive rule); say so in checks.txt when there are any.
 Then write checks.txt and info.txt by hand."""
 import sys, os, csv, importlib.util
 spec = importlib.util.spec_from_file_location('cfg', sys.argv[1]); C = importlib.util.module_from_spec(spec); spec.loader.exec_module(C)
@@ -17,6 +18,7 @@ fix = getattr(C, 'fix', lambda i, t: t)
 def page_text(i):
     t = [l.rstrip() for l in open(f'{C.TXT}/{i:03d}.txt', encoding='utf-8').read().split('\n')]
     t = fix(i, t)
+    t = [l.replace('\u2014', ' - ') for l in t]  # archive rule: no em dashes; originals' em dashes are written as ' - '
     while t and not t[0].strip(): t.pop(0)
     while t and not t[-1].strip(): t.pop()
     out, blank = [], 0

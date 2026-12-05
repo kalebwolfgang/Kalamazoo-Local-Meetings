@@ -20,5 +20,6 @@ To cite: name the year, the document, the page title (or CIP page) and the table
 | 2022 | Not online (see note) | Done (adopted Jan 18, 2022) | Done |
 | 2021 | Not online (see note) | Done (adopted Jan 19, 2021) | Done |
 | 2020 | OpenGov overview page found, to do | Done (PDF; adopted Jan 21, 2020) | In the adopted budget PDF (printed pages 98 to 113); no separate list |
+| 2019 | Not kept (see note) | Done (PDF; adopted Jan 29, 2019) | In the adopted budget PDF (printed pages 114 to 126); no separate list |
 
 Note: the agenda links for the FY2025 and FY2026 proposed budgets point to the same OpenGov books the City now lists as the 2025 and 2026 Adopted Budgets, so the City appears to update the proposed book in place once a budget is adopted. The proposed versions may no longer exist online. Kaleb decided (Dec 2, 2026) that earlier years can have only the adopted budget; the Internet Archive was not searched.
