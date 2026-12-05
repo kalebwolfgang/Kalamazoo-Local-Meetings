@@ -1,0 +1,18 @@
+page,page_title,table,table_title,row,level,path,line,shown_when_page_opens,2019 Actual,2020 Adopted Budget,2020 Amended Budget,2021 Budget
+16,14.30 - Enterprise Funds,16.3,Wastewater Capital Improvement Summary,1,0,Revenues,Revenues,yes,"$ 415,523","$ 10,430,000","$ 11,133,393","$ 9,430,000"
+16,14.30 - Enterprise Funds,16.3,Wastewater Capital Improvement Summary,2,1,Revenues > Other Financing Sources,Other Financing Sources,yes,0,"10,430,000","10,430,000","9,400,000"
+16,14.30 - Enterprise Funds,16.3,Wastewater Capital Improvement Summary,3,2,Revenues > Other Financing Sources > Bond Funding,Bond Funding,yes,0,"10,430,000","10,430,000","9,400,000"
+16,14.30 - Enterprise Funds,16.3,Wastewater Capital Improvement Summary,4,1,Revenues > Intergovernmental,Intergovernmental,yes,"394,098",0,"673,393",0
+16,14.30 - Enterprise Funds,16.3,Wastewater Capital Improvement Summary,5,2,Revenues > Intergovernmental > State,State,yes,"394,098",0,"673,393",0
+16,14.30 - Enterprise Funds,16.3,Wastewater Capital Improvement Summary,6,1,Revenues > Other,Other,yes,"21,425",0,"30,000","30,000"
+16,14.30 - Enterprise Funds,16.3,Wastewater Capital Improvement Summary,7,0,Expenses,Expenses,yes,"6,641,227","10,460,000","19,415,256","9,430,000"
+16,14.30 - Enterprise Funds,16.3,Wastewater Capital Improvement Summary,8,1,Expenses > Operating,Operating,no,"6,452,410",0,"19,161,359",0
+16,14.30 - Enterprise Funds,16.3,Wastewater Capital Improvement Summary,9,2,Expenses > Operating > Services,Services,no,"6,337,232",0,"19,106,653",0
+16,14.30 - Enterprise Funds,16.3,Wastewater Capital Improvement Summary,10,3,Expenses > Operating > Services > Outside Contractual Services,Outside Contractual Services,no,"6,294,932",0,"19,081,587",0
+16,14.30 - Enterprise Funds,16.3,Wastewater Capital Improvement Summary,11,3,Expenses > Operating > Services > Software,Software,no,"42,300",0,"23,677",0
+16,14.30 - Enterprise Funds,16.3,Wastewater Capital Improvement Summary,12,3,Expenses > Operating > Services > Interest & Rents,Interest & Rents,no,0,0,"1,389",0
+16,14.30 - Enterprise Funds,16.3,Wastewater Capital Improvement Summary,13,2,Expenses > Operating > Supplies,Supplies,no,"115,178",0,"54,706",0
+16,14.30 - Enterprise Funds,16.3,Wastewater Capital Improvement Summary,14,1,Expenses > Capital,Capital,no,"187,275","10,460,000","234,773","9,430,000"
+16,14.30 - Enterprise Funds,16.3,Wastewater Capital Improvement Summary,15,2,Expenses > Capital > Capital,Capital,no,"187,275","10,460,000","234,773","9,430,000"
+16,14.30 - Enterprise Funds,16.3,Wastewater Capital Improvement Summary,16,1,Expenses > Personnel,Personnel,no,"1,541",0,"19,124",0
+16,14.30 - Enterprise Funds,16.3,Wastewater Capital Improvement Summary,17,,Revenues Less Expenses,Revenues Less Expenses,yes (line at the foot of the table),"$ -6,225,703","$ -30,000","$ -8,281,864",$ 0

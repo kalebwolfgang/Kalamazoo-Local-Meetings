@@ -1,0 +1,24 @@
+page,page_title,table,table_title,row,level,path,line,shown_when_page_opens,2019 Actual,2020 Adopted Budget,2020 Amended Budget,2021 Budget
+20,15.03 - City Clerk,20.1,Expenditures by Expense Type,1,0,Personnel,Personnel,yes,"$ 485,710","$ 738,729","$ 709,970","$ 600,711"
+20,15.03 - City Clerk,20.1,Expenditures by Expense Type,2,1,Personnel > Salaries/Wages,Salaries/Wages,no,"354,892","589,413","560,654","454,886"
+20,15.03 - City Clerk,20.1,Expenditures by Expense Type,3,2,Personnel > Salaries/Wages > Base Pay,Base Pay,no,"322,575","363,448","371,189","379,186"
+20,15.03 - City Clerk,20.1,Expenditures by Expense Type,4,2,Personnel > Salaries/Wages > Temporary Pay,Temporary Pay,no,"29,793","215,515","179,015","65,250"
+20,15.03 - City Clerk,20.1,Expenditures by Expense Type,5,2,Personnel > Salaries/Wages > Overtime,Overtime,no,"1,594","9,220","9,220","9,220"
+20,15.03 - City Clerk,20.1,Expenditures by Expense Type,6,2,Personnel > Salaries/Wages > Bonus Pay,Bonus Pay,no,930,"1,230","1,230","1,230"
+20,15.03 - City Clerk,20.1,Expenditures by Expense Type,7,1,Personnel > Fringe Benefits,Fringe Benefits,no,"130,818","149,316","149,316","145,824"
+20,15.03 - City Clerk,20.1,Expenditures by Expense Type,8,0,Operating,Operating,yes,"189,744","243,046","243,046","212,608"
+20,15.03 - City Clerk,20.1,Expenditures by Expense Type,9,1,Operating > Services,Services,no,"161,796","178,944","178,944","159,458"
+20,15.03 - City Clerk,20.1,Expenditures by Expense Type,10,2,Operating > Services > Interest & Rents,Interest & Rents,no,"53,137","58,548","58,548","56,948"
+20,15.03 - City Clerk,20.1,Expenditures by Expense Type,11,2,Operating > Services > Outside Contractual Services,Outside Contractual Services,no,"59,078","56,894","56,894","45,534"
+20,15.03 - City Clerk,20.1,Expenditures by Expense Type,12,2,Operating > Services > Travel & Professional Development,Travel & Professional Development,no,"11,957","24,650","24,650","18,350"
+20,15.03 - City Clerk,20.1,Expenditures by Expense Type,13,2,Operating > Services > Software,Software,no,"18,938","20,121","20,121","20,395"
+20,15.03 - City Clerk,20.1,Expenditures by Expense Type,14,2,Operating > Services > Utilities & Services,Utilities & Services,no,"11,031","12,133","12,133","12,133"
+20,15.03 - City Clerk,20.1,Expenditures by Expense Type,15,2,Operating > Services > Other Services And Charges,Other Services And Charges,no,"6,175","4,988","4,988","4,488"
+20,15.03 - City Clerk,20.1,Expenditures by Expense Type,16,2,Operating > Services > Memberships And Dues,Memberships And Dues,no,730,860,860,860
+20,15.03 - City Clerk,20.1,Expenditures by Expense Type,17,2,Operating > Services > Repair and Maintenance,Repair and Maintenance,no,750,750,750,750
+20,15.03 - City Clerk,20.1,Expenditures by Expense Type,18,1,Operating > Supplies,Supplies,no,"22,199","58,350","58,350","47,750"
+20,15.03 - City Clerk,20.1,Expenditures by Expense Type,19,2,Operating > Supplies > Office Supplies,Office Supplies,no,"22,199","58,350","58,350","47,750"
+20,15.03 - City Clerk,20.1,Expenditures by Expense Type,20,1,Operating > Internal Services and Fees,Internal Services and Fees,no,"5,748","5,752","5,752","5,400"
+20,15.03 - City Clerk,20.1,Expenditures by Expense Type,21,0,Capital,Capital,yes,"24,731","10,000","46,500",0
+20,15.03 - City Clerk,20.1,Expenditures by Expense Type,22,1,Capital > Capital,Capital,no,"24,731","10,000","46,500",0
+20,15.03 - City Clerk,20.1,Expenditures by Expense Type,23,,Total,Total,yes (line at the foot of the table),"$ 700,184","$ 991,775","$ 999,516","$ 813,319"

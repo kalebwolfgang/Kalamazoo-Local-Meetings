@@ -61,6 +61,10 @@ def split_ref(l):
     if m0: lb = [m0.group(1), m0.group(2)] + lb[1:]
     if CODE.match(lb[0]) or re.search(r'\d{5}|x{5}', lb[0]) or re.fullmatch(r'\d{3}-\d{3}', lb[0]):
         code, nm, sf = lb[0], lb[1], (lb[2] if len(lb) > 2 else '')
+        if len(lb) >= 4 and re.fullmatch(r'\d{3,4}|ANNUAL|Annual', lb[2]): return [code, nm, lb[2], ' '.join(lb[3:])] + c
+        m1 = re.match(r'^(.*\S)\s+(\d{3,4}|ANNUAL|Annual)$', nm)
+        if m1 and not re.match(r'^(\d{3,4}|ANNUAL|Annual)\b', sf):  # 2021 list: name and start year share a cell
+            return [code, m1.group(1), m1.group(2), sf] + c
         b = sf.split(' ', 1)
         st, fu = (b if len(b) == 2 and re.match(r'^(\d{3,4}|ANNUAL|Annual)$', b[0]) else ('', sf))
         return [code, nm, st, fu] + c
@@ -128,7 +132,7 @@ def auto3(img):
 
 def nm(s):
     s = str(s).strip()
-    if s in ('', '-'): return 0
+    if not re.search(r'\d', s): return 0  # '', '-', '--'
     v = int(re.sub(r'[^\d]', '', s)); return -v if s.startswith('(') else v
 def across(rows):
     p = []

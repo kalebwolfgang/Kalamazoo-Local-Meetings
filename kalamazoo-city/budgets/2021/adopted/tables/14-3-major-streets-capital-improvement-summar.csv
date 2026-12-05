@@ -1,0 +1,27 @@
+page,page_title,table,table_title,row,level,path,line,shown_when_page_opens,2019 Actual,2020 Adopted Budget,2020 Amended Budget,2021 Budget
+14,14.10 - Special Revenue Funds,14.3,Major Streets - Capital Improvement Summary,1,0,Revenues,Revenues,yes,"$ 4,834,477","$ 5,330,000","$ 6,376,463","$ 6,076,335"
+14,14.10 - Special Revenue Funds,14.3,Major Streets - Capital Improvement Summary,2,1,Revenues > Other Financing Sources,Other Financing Sources,yes,"4,023,500","4,360,000","4,360,000","5,151,135"
+14,14.10 - Special Revenue Funds,14.3,Major Streets - Capital Improvement Summary,3,2,Revenues > Other Financing Sources > Bond Funding,Bond Funding,yes,"4,023,500","4,360,000","4,360,000","5,151,135"
+14,14.10 - Special Revenue Funds,14.3,Major Streets - Capital Improvement Summary,4,1,Revenues > Intergovernmental,Intergovernmental,yes,"27,503","970,000","1,899,837","720,000"
+14,14.10 - Special Revenue Funds,14.3,Major Streets - Capital Improvement Summary,5,2,Revenues > Intergovernmental > Federal,Federal,yes,0,"970,000","970,000","720,000"
+14,14.10 - Special Revenue Funds,14.3,Major Streets - Capital Improvement Summary,6,3,Revenues > Intergovernmental > Federal > Federal Grants,Federal Grants,no,0,"970,000","970,000","720,000"
+14,14.10 - Special Revenue Funds,14.3,Major Streets - Capital Improvement Summary,7,2,Revenues > Intergovernmental > State,State,yes,"27,503",0,"850,235",0
+14,14.10 - Special Revenue Funds,14.3,Major Streets - Capital Improvement Summary,8,3,Revenues > Intergovernmental > State > State Grant,State Grant,no,0,0,"850,000",0
+14,14.10 - Special Revenue Funds,14.3,Major Streets - Capital Improvement Summary,9,3,Revenues > Intergovernmental > State > State Other Revenue,State Other Revenue,no,"27,503",0,235,0
+14,14.10 - Special Revenue Funds,14.3,Major Streets - Capital Improvement Summary,10,2,Revenues > Intergovernmental > Local Units,Local Units,yes,0,0,"79,602",0
+14,14.10 - Special Revenue Funds,14.3,Major Streets - Capital Improvement Summary,11,1,Revenues > Donations and Contributions,Donations and Contributions,yes,"733,374",0,"116,626",0
+14,14.10 - Special Revenue Funds,14.3,Major Streets - Capital Improvement Summary,12,2,Revenues > Donations and Contributions > Foundation for Excellence,Foundation for Excellence,no,"733,374",0,"116,626",0
+14,14.10 - Special Revenue Funds,14.3,Major Streets - Capital Improvement Summary,13,1,Revenues > Transfer In,Transfer In,yes,0,0,0,"205,200"
+14,14.10 - Special Revenue Funds,14.3,Major Streets - Capital Improvement Summary,14,2,Revenues > Transfer In > Transfer From Governmental Funds,Transfer From Governmental Funds,no,0,0,0,"205,200"
+14,14.10 - Special Revenue Funds,14.3,Major Streets - Capital Improvement Summary,15,3,Revenues > Transfer In > Transfer From Governmental Funds > Transfer From Capital Improvements,Transfer From Capital Improvements,no,0,0,0,"205,200"
+14,14.10 - Special Revenue Funds,14.3,Major Streets - Capital Improvement Summary,16,1,Revenues > Other,Other,yes,"50,100",0,0,0
+14,14.10 - Special Revenue Funds,14.3,Major Streets - Capital Improvement Summary,17,0,Expenses,Expenses,yes,"2,307,560","5,330,000","11,404,996","6,076,335"
+14,14.10 - Special Revenue Funds,14.3,Major Streets - Capital Improvement Summary,18,1,Expenses > Operating,Operating,no,"2,282,358",0,"10,418,904",0
+14,14.10 - Special Revenue Funds,14.3,Major Streets - Capital Improvement Summary,19,2,Expenses > Operating > Services,Services,no,"2,184,105",0,"10,404,422",0
+14,14.10 - Special Revenue Funds,14.3,Major Streets - Capital Improvement Summary,20,3,Expenses > Operating > Services > Outside Contractual Services,Outside Contractual Services,no,"2,183,154",0,"10,386,263",0
+14,14.10 - Special Revenue Funds,14.3,Major Streets - Capital Improvement Summary,21,3,Expenses > Operating > Services > Interest & Rents,Interest & Rents,no,951,0,"18,158",0
+14,14.10 - Special Revenue Funds,14.3,Major Streets - Capital Improvement Summary,22,2,Expenses > Operating > Supplies,Supplies,no,"98,253",0,"14,483",0
+14,14.10 - Special Revenue Funds,14.3,Major Streets - Capital Improvement Summary,23,1,Expenses > Capital,Capital,no,0,"5,330,000","970,000","6,076,335"
+14,14.10 - Special Revenue Funds,14.3,Major Streets - Capital Improvement Summary,24,2,Expenses > Capital > Capital,Capital,no,0,"5,330,000","970,000","6,076,335"
+14,14.10 - Special Revenue Funds,14.3,Major Streets - Capital Improvement Summary,25,1,Expenses > Personnel,Personnel,no,"25,202",0,"16,092",0
+14,14.10 - Special Revenue Funds,14.3,Major Streets - Capital Improvement Summary,26,,Revenues Less Expenses,Revenues Less Expenses,yes (line at the foot of the table),"$ 2,526,916",$ 0,"$ -5,028,533",$ 0

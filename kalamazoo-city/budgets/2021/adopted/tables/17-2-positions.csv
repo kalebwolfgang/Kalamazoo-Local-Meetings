@@ -1,0 +1,8 @@
+page,page_title,table,table_title,row,level,path,line,shown_when_page_opens,2020 Allocated FTE,2021 Allocated FTE
+17,15.00 - 311 Customer Service,17.2,Positions,1,0,Full Time,Full Time,yes,9,10
+17,15.00 - 311 Customer Service,17.2,Positions,2,1,Full Time > 311 Customer Service,311 Customer Service,no,8,9
+17,15.00 - 311 Customer Service,17.2,Positions,3,2,Full Time > 311 Customer Service > 311 Customer Service,311 Customer Service,no,8,9
+17,15.00 - 311 Customer Service,17.2,Positions,4,1,Full Time > City Administration,City Administration,no,1,1
+17,15.00 - 311 Customer Service,17.2,Positions,5,0,Part Time,Part Time,yes,2,1
+17,15.00 - 311 Customer Service,17.2,Positions,6,1,Part Time > 311 Customer Service,311 Customer Service,no,2,1
+17,15.00 - 311 Customer Service,17.2,Positions,7,,Total,Total,yes (line at the foot of the table),11,11

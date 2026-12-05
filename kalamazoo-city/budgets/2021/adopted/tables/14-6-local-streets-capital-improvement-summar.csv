@@ -1,0 +1,17 @@
+page,page_title,table,table_title,row,level,path,line,shown_when_page_opens,2019 Actual,2020 Adopted Budget,2020 Amended Budget,2021 Budget
+14,14.10 - Special Revenue Funds,14.6,Local Streets - Capital Improvement Summary,1,0,Revenues,Revenues,yes,"$ 2,216,846","$ 1,170,000","$ 1,363,843","$ 499,000"
+14,14.10 - Special Revenue Funds,14.6,Local Streets - Capital Improvement Summary,2,1,Revenues > Other Financing Sources,Other Financing Sources,yes,"1,468,495","1,170,000","1,170,000","499,000"
+14,14.10 - Special Revenue Funds,14.6,Local Streets - Capital Improvement Summary,3,2,Revenues > Other Financing Sources > Bond Funding,Bond Funding,yes,"1,468,495","1,170,000","1,170,000","499,000"
+14,14.10 - Special Revenue Funds,14.6,Local Streets - Capital Improvement Summary,4,1,Revenues > Intergovernmental,Intergovernmental,yes,"440,825",0,"149,532",0
+14,14.10 - Special Revenue Funds,14.6,Local Streets - Capital Improvement Summary,5,2,Revenues > Intergovernmental > State,State,no,"440,825",0,"149,532",0
+14,14.10 - Special Revenue Funds,14.6,Local Streets - Capital Improvement Summary,6,1,Revenues > Donations and Contributions,Donations and Contributions,yes,"307,526",0,"44,311",0
+14,14.10 - Special Revenue Funds,14.6,Local Streets - Capital Improvement Summary,7,0,Expenses,Expenses,yes,"1,553,093","1,170,000","1,956,312","999,000"
+14,14.10 - Special Revenue Funds,14.6,Local Streets - Capital Improvement Summary,8,1,Expenses > Operating,Operating,no,"1,299,007",0,"1,829,110",0
+14,14.10 - Special Revenue Funds,14.6,Local Streets - Capital Improvement Summary,9,2,Expenses > Operating > Services,Services,no,"654,349",0,"1,506,354",0
+14,14.10 - Special Revenue Funds,14.6,Local Streets - Capital Improvement Summary,10,3,Expenses > Operating > Services > Outside Contractual Services,Outside Contractual Services,no,"638,937",0,"1,501,960",0
+14,14.10 - Special Revenue Funds,14.6,Local Streets - Capital Improvement Summary,11,3,Expenses > Operating > Services > Interest & Rents,Interest & Rents,no,"15,412",0,"4,394",0
+14,14.10 - Special Revenue Funds,14.6,Local Streets - Capital Improvement Summary,12,2,Expenses > Operating > Supplies,Supplies,no,"644,658",0,"322,756",0
+14,14.10 - Special Revenue Funds,14.6,Local Streets - Capital Improvement Summary,13,1,Expenses > Capital,Capital,no,"21,962","1,170,000",0,"999,000"
+14,14.10 - Special Revenue Funds,14.6,Local Streets - Capital Improvement Summary,14,2,Expenses > Capital > Capital,Capital,no,"21,962","1,170,000",0,"999,000"
+14,14.10 - Special Revenue Funds,14.6,Local Streets - Capital Improvement Summary,15,1,Expenses > Personnel,Personnel,no,"232,124",0,"127,201",0
+14,14.10 - Special Revenue Funds,14.6,Local Streets - Capital Improvement Summary,16,,Revenues Less Expenses,Revenues Less Expenses,yes (line at the foot of the table),"$ 663,753",$ 0,"$ -592,468","$ -500,000"

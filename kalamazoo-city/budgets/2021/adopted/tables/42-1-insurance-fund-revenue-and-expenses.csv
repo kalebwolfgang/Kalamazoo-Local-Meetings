@@ -1,0 +1,43 @@
+page,page_title,table,table_title,row,level,path,line,shown_when_page_opens,2019 Actual,2020 Adopted Budget,2020 Amended Budget,2021 Budget
+42,18.10 Internal Service Funds,42.1,Insurance Fund Revenue and Expenses,1,0,Revenues,Revenues,yes,"$ 17,461,993","$ 16,913,329","$ 16,913,329","$ 17,354,662"
+42,18.10 Internal Service Funds,42.1,Insurance Fund Revenue and Expenses,2,1,Revenues > Charges for Services,Charges for Services,yes,"16,278,199","15,908,834","15,908,834","16,039,939"
+42,18.10 Internal Service Funds,42.1,Insurance Fund Revenue and Expenses,3,2,Revenues > Charges for Services > Health Benefits,Health Benefits,no,"16,278,199","15,908,834","15,908,834","16,039,939"
+42,18.10 Internal Service Funds,42.1,Insurance Fund Revenue and Expenses,4,1,Revenues > Other,Other,yes,"947,793","904,495","904,495","1,214,723"
+42,18.10 Internal Service Funds,42.1,Insurance Fund Revenue and Expenses,5,2,Revenues > Other > Other,Other,no,"864,630","821,332","821,332","1,131,560"
+42,18.10 Internal Service Funds,42.1,Insurance Fund Revenue and Expenses,6,3,Revenues > Other > Other > Reimbursements and Refunds,Reimbursements and Refunds,no,"864,630","821,060","821,060","1,131,060"
+42,18.10 Internal Service Funds,42.1,Insurance Fund Revenue and Expenses,7,3,Revenues > Other > Other > Miscellaneous Revenues,Miscellaneous Revenues,no,0,272,272,500
+42,18.10 Internal Service Funds,42.1,Insurance Fund Revenue and Expenses,8,2,Revenues > Other > Sale of Assets,Sale of Assets,no,"83,163","83,163","83,163","83,163"
+42,18.10 Internal Service Funds,42.1,Insurance Fund Revenue and Expenses,9,1,Revenues > Interest & Rents,Interest & Rents,yes,"236,002","100,000","100,000","100,000"
+42,18.10 Internal Service Funds,42.1,Insurance Fund Revenue and Expenses,10,0,Expenses,Expenses,yes,"12,848,656","16,354,122","16,904,106","14,106,563"
+42,18.10 Internal Service Funds,42.1,Insurance Fund Revenue and Expenses,11,1,Expenses > Personnel,Personnel,yes,"8,819,279","11,936,985","11,936,985","11,188,501"
+42,18.10 Internal Service Funds,42.1,Insurance Fund Revenue and Expenses,12,2,Expenses > Personnel > Fringe Benefits,Fringe Benefits,no,"8,170,808","11,186,207","11,186,207","10,736,705"
+42,18.10 Internal Service Funds,42.1,Insurance Fund Revenue and Expenses,13,3,Expenses > Personnel > Fringe Benefits > Health Care,Health Care,no,"6,768,050","8,463,106","8,463,106","8,565,680"
+42,18.10 Internal Service Funds,42.1,Insurance Fund Revenue and Expenses,14,3,Expenses > Personnel > Fringe Benefits > Workers' Compensation,Workers' Compensation,no,"827,234","2,117,700","2,117,700","2,078,425"
+42,18.10 Internal Service Funds,42.1,Insurance Fund Revenue and Expenses,15,3,Expenses > Personnel > Fringe Benefits > Dental Insurance,Dental Insurance,no,"496,701","524,428","524,428","6,000"
+42,18.10 Internal Service Funds,42.1,Insurance Fund Revenue and Expenses,16,3,Expenses > Personnel > Fringe Benefits > Group Life Insurance,Group Life Insurance,no,"49,091","48,794","48,794","54,700"
+42,18.10 Internal Service Funds,42.1,Insurance Fund Revenue and Expenses,17,3,Expenses > Personnel > Fringe Benefits > Death Benefits,Death Benefits,no,"26,000","20,000","20,000","20,000"
+42,18.10 Internal Service Funds,42.1,Insurance Fund Revenue and Expenses,18,3,Expenses > Personnel > Fringe Benefits > Employer Social Security,Employer Social Security,no,"1,185","6,879","6,879","4,000"
+42,18.10 Internal Service Funds,42.1,Insurance Fund Revenue and Expenses,19,3,Expenses > Personnel > Fringe Benefits > Fringe Benefits,Fringe Benefits,no,"1,027","4,396","4,396","4,000"
+42,18.10 Internal Service Funds,42.1,Insurance Fund Revenue and Expenses,20,3,Expenses > Personnel > Fringe Benefits > Defined Retiree Health Contribution,Defined Retiree Health Contribution,no,"1,338",0,0,"3,000"
+42,18.10 Internal Service Funds,42.1,Insurance Fund Revenue and Expenses,21,3,Expenses > Personnel > Fringe Benefits > Deferred Compensation,Deferred Compensation,no,182,904,904,900
+42,18.10 Internal Service Funds,42.1,Insurance Fund Revenue and Expenses,22,2,Expenses > Personnel > Insurance Benefits,Insurance Benefits,no,"334,840","396,296","396,296","445,296"
+42,18.10 Internal Service Funds,42.1,Insurance Fund Revenue and Expenses,23,3,Expenses > Personnel > Insurance Benefits > Voluntary Insurance,Voluntary Insurance,no,"236,536","316,000","316,000","365,000"
+42,18.10 Internal Service Funds,42.1,Insurance Fund Revenue and Expenses,24,3,Expenses > Personnel > Insurance Benefits > Employee Assistance Program,Employee Assistance Program,no,"60,393","43,226","43,226","43,226"
+42,18.10 Internal Service Funds,42.1,Insurance Fund Revenue and Expenses,25,3,Expenses > Personnel > Insurance Benefits > Unemployment,Unemployment,no,"30,400","29,930","29,930","29,930"
+42,18.10 Internal Service Funds,42.1,Insurance Fund Revenue and Expenses,26,3,Expenses > Personnel > Insurance Benefits > Physicals,Physicals,no,"7,512","7,140","7,140","7,140"
+42,18.10 Internal Service Funds,42.1,Insurance Fund Revenue and Expenses,27,2,Expenses > Personnel > Salaries/Wages,Salaries/Wages,no,"306,806","345,054","345,054",0
+42,18.10 Internal Service Funds,42.1,Insurance Fund Revenue and Expenses,28,3,Expenses > Personnel > Salaries/Wages > Accrued Pay,Accrued Pay,no,"306,806","345,054","345,054",0
+42,18.10 Internal Service Funds,42.1,Insurance Fund Revenue and Expenses,29,2,Expenses > Personnel > Retirement Benefits,Retirement Benefits,no,"6,825","9,428","9,428","6,500"
+42,18.10 Internal Service Funds,42.1,Insurance Fund Revenue and Expenses,30,1,Expenses > Operating,Operating,yes,"1,531,924","2,967,137","2,967,137","2,486,062"
+42,18.10 Internal Service Funds,42.1,Insurance Fund Revenue and Expenses,31,2,Expenses > Operating > Services,Services,no,"1,419,928","2,874,496","2,874,496","2,410,296"
+42,18.10 Internal Service Funds,42.1,Insurance Fund Revenue and Expenses,32,3,Expenses > Operating > Services > Risk Management & Insurance,Risk Management & Insurance,no,"1,108,051","1,392,626","1,398,726","2,062,096"
+42,18.10 Internal Service Funds,42.1,Insurance Fund Revenue and Expenses,33,3,Expenses > Operating > Services > Outside Contractual Services,Outside Contractual Services,no,"23,720","923,786","973,786","75,200"
+42,18.10 Internal Service Funds,42.1,Insurance Fund Revenue and Expenses,34,3,Expenses > Operating > Services > Workers' Compensation,Workers' Compensation,no,"201,414","198,492","198,492","233,000"
+42,18.10 Internal Service Funds,42.1,Insurance Fund Revenue and Expenses,35,3,Expenses > Operating > Services > Interest & Rents,Interest & Rents,no,0,"258,000","258,000",0
+42,18.10 Internal Service Funds,42.1,Insurance Fund Revenue and Expenses,36,3,Expenses > Operating > Services > Memberships And Dues,Memberships And Dues,no,"36,881","45,492","45,492","40,000"
+42,18.10 Internal Service Funds,42.1,Insurance Fund Revenue and Expenses,37,3,Expenses > Operating > Services > Vehicle Maintenance,Vehicle Maintenance,no,"49,861","56,100",0,0
+42,18.10 Internal Service Funds,42.1,Insurance Fund Revenue and Expenses,38,2,Expenses > Operating > Internal Services and Fees,Internal Services and Fees,no,"111,996","92,641","92,641","75,766"
+42,18.10 Internal Service Funds,42.1,Insurance Fund Revenue and Expenses,39,1,Expenses > Other,Other,yes,"2,478,000","1,450,000","1,450,000","432,000"
+42,18.10 Internal Service Funds,42.1,Insurance Fund Revenue and Expenses,40,2,Expenses > Other > Operating Transfers,Operating Transfers,no,"2,478,000","1,450,000","1,450,000","432,000"
+42,18.10 Internal Service Funds,42.1,Insurance Fund Revenue and Expenses,41,1,Expenses > Capital,Capital,yes,"19,453",0,"549,984",0
+42,18.10 Internal Service Funds,42.1,Insurance Fund Revenue and Expenses,42,,Revenues Less Expenses,Revenues Less Expenses,yes (line at the foot of the table),"$ 4,613,337","$ 559,207","$ 9,223","$ 3,248,099"

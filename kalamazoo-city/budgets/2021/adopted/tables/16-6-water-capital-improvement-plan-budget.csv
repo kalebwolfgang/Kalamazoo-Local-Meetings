@@ -1,0 +1,23 @@
+page,page_title,table,table_title,row,level,path,line,shown_when_page_opens,2019 Actual,2020 Adopted Budget,2020 Amended Budget,2021 Budget
+16,14.30 - Enterprise Funds,16.6,Water - Capital Improvement Plan Budget,1,0,Revenues,Revenues,yes,"$ 602,984","$ 29,379,000","$ 42,149,328","$ 35,972,710"
+16,14.30 - Enterprise Funds,16.6,Water - Capital Improvement Plan Budget,2,1,Revenues > Other Financing Sources,Other Financing Sources,yes,0,"23,864,000","22,294,500","16,773,000"
+16,14.30 - Enterprise Funds,16.6,Water - Capital Improvement Plan Budget,3,2,Revenues > Other Financing Sources > Bond Funding,Bond Funding,yes,0,"23,864,000","22,294,500","16,773,000"
+16,14.30 - Enterprise Funds,16.6,Water - Capital Improvement Plan Budget,4,1,Revenues > Intergovernmental,Intergovernmental,yes,"392,778","4,500,000","18,331,354","18,199,710"
+16,14.30 - Enterprise Funds,16.6,Water - Capital Improvement Plan Budget,5,2,Revenues > Intergovernmental > State,State,no,"382,011","4,500,000","18,146,500","18,199,710"
+16,14.30 - Enterprise Funds,16.6,Water - Capital Improvement Plan Budget,6,3,Revenues > Intergovernmental > State > State Grant,State Grant,no,"382,011",0,"18,146,500","18,199,710"
+16,14.30 - Enterprise Funds,16.6,Water - Capital Improvement Plan Budget,7,3,Revenues > Intergovernmental > State > State Other Revenue,State Other Revenue,no,0,"4,500,000",0,0
+16,14.30 - Enterprise Funds,16.6,Water - Capital Improvement Plan Budget,8,2,Revenues > Intergovernmental > Local Units,Local Units,no,"10,768",0,"184,854",0
+16,14.30 - Enterprise Funds,16.6,Water - Capital Improvement Plan Budget,9,1,Revenues > Other,Other,yes,"210,206","515,000","1,523,474","1,000,000"
+16,14.30 - Enterprise Funds,16.6,Water - Capital Improvement Plan Budget,10,2,Revenues > Other > Capital Contributions,Capital Contributions,no,"210,206","515,000","1,523,474","1,000,000"
+16,14.30 - Enterprise Funds,16.6,Water - Capital Improvement Plan Budget,11,1,Revenues > Donations and Contributions,Donations and Contributions,yes,0,"500,000",0,0
+16,14.30 - Enterprise Funds,16.6,Water - Capital Improvement Plan Budget,12,0,Expenses,Expenses,yes,"11,659,761","28,609,500","53,047,816","35,972,710"
+16,14.30 - Enterprise Funds,16.6,Water - Capital Improvement Plan Budget,13,1,Expenses > Capital,Capital,no,"1,464,371","28,609,500","904,464","35,972,710"
+16,14.30 - Enterprise Funds,16.6,Water - Capital Improvement Plan Budget,14,2,Expenses > Capital > Capital,Capital,no,"1,464,371","28,609,500","904,464","35,972,710"
+16,14.30 - Enterprise Funds,16.6,Water - Capital Improvement Plan Budget,15,1,Expenses > Operating,Operating,no,"9,546,651",0,"51,453,701",0
+16,14.30 - Enterprise Funds,16.6,Water - Capital Improvement Plan Budget,16,2,Expenses > Operating > Services,Services,no,"8,997,648",0,"50,522,106",0
+16,14.30 - Enterprise Funds,16.6,Water - Capital Improvement Plan Budget,17,3,Expenses > Operating > Services > Outside Contractual Services,Outside Contractual Services,no,"8,930,371",0,"50,475,219",0
+16,14.30 - Enterprise Funds,16.6,Water - Capital Improvement Plan Budget,18,3,Expenses > Operating > Services > Interest & Rents,Interest & Rents,no,"59,276",0,"39,017",0
+16,14.30 - Enterprise Funds,16.6,Water - Capital Improvement Plan Budget,19,3,Expenses > Operating > Services > Software,Software,no,"8,000",0,"7,870",0
+16,14.30 - Enterprise Funds,16.6,Water - Capital Improvement Plan Budget,20,2,Expenses > Operating > Supplies,Supplies,no,"549,003",0,"931,595",0
+16,14.30 - Enterprise Funds,16.6,Water - Capital Improvement Plan Budget,21,1,Expenses > Personnel,Personnel,no,"648,740",0,"689,651",0
+16,14.30 - Enterprise Funds,16.6,Water - Capital Improvement Plan Budget,22,,Revenues Less Expenses,Revenues Less Expenses,yes (line at the foot of the table),"$ -11,056,777","$ 769,500","$ -10,898,488",$ 0

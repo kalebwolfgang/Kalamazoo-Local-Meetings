@@ -1,0 +1,12 @@
+page,page_title,table,table_title,row,level,path,line,shown_when_page_opens,2019 Actual,2020 Adopted Budget,2020 Amended Budget,2021 Budget
+41,18.00 Pension Administration and OPEB Trust Fund,41.1,Pension Fund Revenues and Expenses,1,0,Revenues,Revenues,yes,"$ 115,648,398","$ 54,406,000","$ 54,406,000","$ 47,406,810"
+41,18.00 Pension Administration and OPEB Trust Fund,41.1,Pension Fund Revenues and Expenses,2,1,Revenues > Other,Other,yes,"100,008,938","36,200,500","36,200,500","30,305,810"
+41,18.00 Pension Administration and OPEB Trust Fund,41.1,Pension Fund Revenues and Expenses,3,2,Revenues > Other > Other,Other,no,"100,008,938","36,200,500","36,200,500","30,305,810"
+41,18.00 Pension Administration and OPEB Trust Fund,41.1,Pension Fund Revenues and Expenses,4,1,Revenues > Interest & Rents,Interest & Rents,yes,"15,639,461","18,205,500","18,205,500","17,101,000"
+41,18.00 Pension Administration and OPEB Trust Fund,41.1,Pension Fund Revenues and Expenses,5,0,Expenses,Expenses,yes,"32,880,543","33,539,903","33,539,903","35,305,148"
+41,18.00 Pension Administration and OPEB Trust Fund,41.1,Pension Fund Revenues and Expenses,6,1,Expenses > Personnel,Personnel,yes,"30,034,033","30,600,000","30,600,000","32,330,000"
+41,18.00 Pension Administration and OPEB Trust Fund,41.1,Pension Fund Revenues and Expenses,7,2,Expenses > Personnel > Retirement Benefits,Retirement Benefits,no,"30,028,033","30,600,000","30,600,000","32,300,000"
+41,18.00 Pension Administration and OPEB Trust Fund,41.1,Pension Fund Revenues and Expenses,8,3,Expenses > Personnel > Retirement Benefits > Retirement Salary,Retirement Salary,no,"30,028,033","30,600,000","30,600,000","32,300,000"
+41,18.00 Pension Administration and OPEB Trust Fund,41.1,Pension Fund Revenues and Expenses,9,2,Expenses > Personnel > Fringe Benefits,Fringe Benefits,no,"6,000",0,0,"30,000"
+41,18.00 Pension Administration and OPEB Trust Fund,41.1,Pension Fund Revenues and Expenses,10,1,Expenses > Operating,Operating,yes,"2,846,510","2,939,903","2,939,903","2,975,148"
+41,18.00 Pension Administration and OPEB Trust Fund,41.1,Pension Fund Revenues and Expenses,11,,Revenues Less Expenses,Revenues Less Expenses,yes (line at the foot of the table),"$ 82,767,856","$ 20,866,097","$ 20,866,097","$ 12,101,662"

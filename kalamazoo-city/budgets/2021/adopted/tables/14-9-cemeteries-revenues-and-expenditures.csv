@@ -1,0 +1,24 @@
+page,page_title,table,table_title,row,level,path,line,shown_when_page_opens,2019 Actual,2020 Adopted Budget,2020 Amended Budget,2021 Budget
+14,14.10 - Special Revenue Funds,14.9,Cemeteries Revenues and Expenditures,1,0,Revenues,Revenues,yes,"$ 502,687","$ 659,394","$ 659,394","$ 680,784"
+14,14.10 - Special Revenue Funds,14.9,Cemeteries Revenues and Expenditures,2,1,Revenues > Transfer In,Transfer In,yes,"331,292","512,292","512,292","502,684"
+14,14.10 - Special Revenue Funds,14.9,Cemeteries Revenues and Expenditures,3,2,Revenues > Transfer In > Transfer In Other,Transfer In Other,no,"331,292","512,292","512,292","502,684"
+14,14.10 - Special Revenue Funds,14.9,Cemeteries Revenues and Expenditures,4,3,Revenues > Transfer In > Transfer In Other > Transfer From Other Funds,Transfer From Other Funds,no,"331,292","512,292","512,292","502,684"
+14,14.10 - Special Revenue Funds,14.9,Cemeteries Revenues and Expenditures,5,1,Revenues > Charges for Services,Charges for Services,yes,"165,928","146,102","146,102","175,100"
+14,14.10 - Special Revenue Funds,14.9,Cemeteries Revenues and Expenditures,6,2,Revenues > Charges for Services > Charges for Services,Charges for Services,no,"165,928","146,102","146,102","175,100"
+14,14.10 - Special Revenue Funds,14.9,Cemeteries Revenues and Expenditures,7,1,Revenues > Interest & Rents,Interest & Rents,yes,"3,763","1,000","1,000","3,000"
+14,14.10 - Special Revenue Funds,14.9,Cemeteries Revenues and Expenditures,8,2,Revenues > Interest & Rents > Interest,Interest,no,"3,763","1,000","1,000","3,000"
+14,14.10 - Special Revenue Funds,14.9,Cemeteries Revenues and Expenditures,9,1,Revenues > Other,Other,yes,"1,704",0,0,0
+14,14.10 - Special Revenue Funds,14.9,Cemeteries Revenues and Expenditures,10,0,Expenses,Expenses,yes,"671,315","616,587","616,587","410,680"
+14,14.10 - Special Revenue Funds,14.9,Cemeteries Revenues and Expenditures,11,1,Expenses > Operating,Operating,yes,"629,277","584,036","584,036","377,742"
+14,14.10 - Special Revenue Funds,14.9,Cemeteries Revenues and Expenditures,12,2,Expenses > Operating > Services,Services,no,"568,418","518,438","518,438","325,058"
+14,14.10 - Special Revenue Funds,14.9,Cemeteries Revenues and Expenditures,13,3,Expenses > Operating > Services > Outside Contractual Services,Outside Contractual Services,no,"562,549","511,500","511,500","318,000"
+14,14.10 - Special Revenue Funds,14.9,Cemeteries Revenues and Expenditures,14,3,Expenses > Operating > Services > Utilities & Services,Utilities & Services,no,"5,072","3,938","3,938","6,058"
+14,14.10 - Special Revenue Funds,14.9,Cemeteries Revenues and Expenditures,15,3,Expenses > Operating > Services > Travel & Professional Development,Travel & Professional Development,no,796,"2,000","2,000","1,000"
+14,14.10 - Special Revenue Funds,14.9,Cemeteries Revenues and Expenditures,16,3,Expenses > Operating > Services > Interest & Rents,Interest & Rents,no,0,"1,000","1,000",0
+14,14.10 - Special Revenue Funds,14.9,Cemeteries Revenues and Expenditures,17,2,Expenses > Operating > Internal Services and Fees,Internal Services and Fees,no,"38,820","49,394","49,394","38,534"
+14,14.10 - Special Revenue Funds,14.9,Cemeteries Revenues and Expenditures,18,3,Expenses > Operating > Internal Services and Fees > Administrative Fees,Administrative Fees,no,"26,760","33,124","33,124","32,276"
+14,14.10 - Special Revenue Funds,14.9,Cemeteries Revenues and Expenditures,19,3,Expenses > Operating > Internal Services and Fees > Overhead Allocations,Overhead Allocations,no,"11,364","15,569","15,569","5,558"
+14,14.10 - Special Revenue Funds,14.9,Cemeteries Revenues and Expenditures,20,3,Expenses > Operating > Internal Services and Fees > General Insurance,General Insurance,no,696,701,701,700
+14,14.10 - Special Revenue Funds,14.9,Cemeteries Revenues and Expenditures,21,2,Expenses > Operating > Supplies,Supplies,no,"22,040","16,204","16,204","14,150"
+14,14.10 - Special Revenue Funds,14.9,Cemeteries Revenues and Expenditures,22,1,Expenses > Personnel,Personnel,yes,"42,038","32,551","32,551","32,938"
+14,14.10 - Special Revenue Funds,14.9,Cemeteries Revenues and Expenditures,23,,Revenues Less Expenses,Revenues Less Expenses,yes (line at the foot of the table),"$ -168,628","$ 42,807","$ 42,807","$ 270,104"

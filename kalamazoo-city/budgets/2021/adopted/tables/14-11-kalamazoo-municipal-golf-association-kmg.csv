@@ -1,0 +1,14 @@
+page,page_title,table,table_title,row,level,path,line,shown_when_page_opens,2019 Actual,2020 Adopted Budget,2020 Amended Budget,2021 Budget
+14,14.10 - Special Revenue Funds,14.11,Kalamazoo Municipal Golf Association (KMGA) Revenues and Expenditures,1,0,Revenues,Revenues,yes,"$ 2,335,005","$ 1,735,000","$ 1,776,750","$ 1,735,000"
+14,14.10 - Special Revenue Funds,14.11,Kalamazoo Municipal Golf Association (KMGA) Revenues and Expenditures,2,1,Revenues > Charges for Services,Charges for Services,yes,"1,716,340","1,735,000","1,776,750","1,735,000"
+14,14.10 - Special Revenue Funds,14.11,Kalamazoo Municipal Golf Association (KMGA) Revenues and Expenditures,3,2,Revenues > Charges for Services > Charges for Services,Charges for Services,no,"1,716,340","1,735,000","1,776,750","1,735,000"
+14,14.10 - Special Revenue Funds,14.11,Kalamazoo Municipal Golf Association (KMGA) Revenues and Expenditures,4,1,Revenues > Other Financing Sources,Other Financing Sources,yes,"618,665",0,0,0
+14,14.10 - Special Revenue Funds,14.11,Kalamazoo Municipal Golf Association (KMGA) Revenues and Expenditures,5,0,Expenses,Expenses,yes,"2,335,005","1,673,530","1,776,753","1,735,000"
+14,14.10 - Special Revenue Funds,14.11,Kalamazoo Municipal Golf Association (KMGA) Revenues and Expenditures,6,1,Expenses > Operating,Operating,yes,"1,586,896","1,557,000","1,604,092","1,574,408"
+14,14.10 - Special Revenue Funds,14.11,Kalamazoo Municipal Golf Association (KMGA) Revenues and Expenditures,7,2,Expenses > Operating > Services,Services,no,"1,586,896","1,557,000","1,604,092","1,574,408"
+14,14.10 - Special Revenue Funds,14.11,Kalamazoo Municipal Golf Association (KMGA) Revenues and Expenditures,8,1,Expenses > Capital,Capital,yes,"628,889",0,"11,068",0
+14,14.10 - Special Revenue Funds,14.11,Kalamazoo Municipal Golf Association (KMGA) Revenues and Expenditures,9,2,Expenses > Capital > Capital,Capital,no,"628,889",0,"11,068",0
+14,14.10 - Special Revenue Funds,14.11,Kalamazoo Municipal Golf Association (KMGA) Revenues and Expenditures,10,1,Expenses > Other,Other,yes,"84,470",0,"140,683","139,683"
+14,14.10 - Special Revenue Funds,14.11,Kalamazoo Municipal Golf Association (KMGA) Revenues and Expenditures,11,2,Expenses > Other > Debt Service Transfers,Debt Service Transfers,no,"84,470",0,"140,683","139,683"
+14,14.10 - Special Revenue Funds,14.11,Kalamazoo Municipal Golf Association (KMGA) Revenues and Expenditures,12,1,Expenses > Debt Service,Debt Service,yes,"34,750","116,530","20,910","20,909"
+14,14.10 - Special Revenue Funds,14.11,Kalamazoo Municipal Golf Association (KMGA) Revenues and Expenditures,13,,Revenues Less Expenses,Revenues Less Expenses,yes (line at the foot of the table),$ 0,"$ 61,470",$ -3,$ 0

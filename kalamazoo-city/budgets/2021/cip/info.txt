@@ -1,0 +1,19 @@
+City of Kalamazoo Capital Improvement Program List 2021 (covers 2020 to 2025)
+
+Kind: Capital Improvement Program (CIP) list, a 14-page PDF with a text layer (fund lists only; this year's PDF has no cover or text pages).
+Original: https://www.kalamazoocity.org/files/assets/public/financial-documents/cip/capital-improvement-program-list-2021.pdf
+Linked from: the City's Budgets and Financial Reports page.
+PDF dates: created and changed November 23, 2020 (from the file's own information, which names "Clark, Jennifer" as author and Acrobat PDFMaker for Excel as the program).
+Saved: December 4, 2026 (downloaded by the raw-inputs job). The PDF itself is not kept here (the City hosts the original).
+
+What is here:
+- cip.txt: the full text of all 14 pages, with the layout kept so the columns line up. Order: General Capital Improvement Fund (pages 1 to 3), Major Streets (4 to 6), Local Streets (7 to 9), Water (10 to 12), Wastewater (13 and 14).
+- checks.txt: how it compares with the 2021 Adopted Budget book.
+
+Checks (December 4, 2026): of the 409 project lines, 389 appear in the book's capital program pictures (pages 36 to 40) with the same code, name and amounts. The other 20: 14 lines with only dashes are left out of the book (its Update #1 of 12/09/2020 removed projects with zero activity), 5 names are shortened in the book, and the MLK PARK IMPROVEMENT project total (below). The book's pictures also fill in or change start years (72 filled in, 9 changed), so they are a later version of these lists. Every line and total was checked across and down; apart from the point below, the differences are $1 to $3 rounding.
+
+Possible record issue (only possible; it may have a plain explanation). Who made it: the PDF does not say who prepared it; its file information names "Clark, Jennifer" as author (the January 19, 2021 minutes name Jennifer Clark as Accounting and Budget Division Manager). Who approved it: the record here does not show a separate vote on the list; the capital budget is part of the 2021 budget the City Commission adopted on January 19, 2021 (Resolution 21-08, 7-0, per the posted minutes; see ../adopted/info.txt).
+(It is also a row in audit.csv, category "CIP list mistake".)
+- Possible record issue: General Capital Improvement Fund (PDF pages 1 to 3): MLK PARK IMPROVEMENT (cip0300076) has 241,812 in the AMENDED 2020 column and a blank PROJECT TOTAL. So TOTAL PARKS AND RECREATION (page 1) prints a project total of 15,632,092 and TOTAL CAPITAL IMPROVEMENT PROGRAM (page 2) 49,226,869, each 241,812 less than its own columns add to (15,873,904 and 49,468,681), while GRAND TOTAL BY FUNDING SOURCE (page 3) prints 49,468,681. The book's picture (page 36) shows 241,812 as the project total and the corrected totals.
+
+Smaller points (not counted as record issues): spelling is as printed (for example "WATER INFRASTUCTURE").

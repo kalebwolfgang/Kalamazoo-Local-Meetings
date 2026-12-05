@@ -1,0 +1,59 @@
+page,page_title,table,table_title,row,level,path,line,shown_when_page_opens,2020 Allocated FTE,2021 Allocated FTE
+10,11.00 - Position Comparison,10.2,Position Count by Department Cost Allocation,1,0,City Manager's Office,City Manager's Office,yes,10,9
+10,11.00 - Position Comparison,10.2,Position Count by Department Cost Allocation,2,1,City Manager's Office > City Manager's Office,City Manager's Office,no,10,9
+10,11.00 - Position Comparison,10.2,Position Count by Department Cost Allocation,3,0,Diversity Equity and Inclusion,Diversity Equity and Inclusion,yes,0,2
+10,11.00 - Position Comparison,10.2,Position Count by Department Cost Allocation,4,1,Diversity Equity and Inclusion > Diversity Equity and Inclusion,Diversity Equity and Inclusion,no,0,2
+10,11.00 - Position Comparison,10.2,Position Count by Department Cost Allocation,5,0,Management Services,Management Services,yes,32,32
+10,11.00 - Position Comparison,10.2,Position Count by Department Cost Allocation,6,1,Management Services > Management Services,Management Services,no,15.500,15.500
+10,11.00 - Position Comparison,10.2,Position Count by Department Cost Allocation,7,1,Management Services > Purchasing,Purchasing,no,4.500,4.500
+10,11.00 - Position Comparison,10.2,Position Count by Department Cost Allocation,8,1,Management Services > Treasury,Treasury,no,11.500,11.500
+10,11.00 - Position Comparison,10.2,Position Count by Department Cost Allocation,9,1,Management Services > Assessing,Assessing,no,0.500,0.500
+10,11.00 - Position Comparison,10.2,Position Count by Department Cost Allocation,10,0,City Clerk,City Clerk,yes,7,7
+10,11.00 - Position Comparison,10.2,Position Count by Department Cost Allocation,11,1,City Clerk > City Clerk,City Clerk,no,7,7
+10,11.00 - Position Comparison,10.2,Position Count by Department Cost Allocation,12,0,Internal Auditor,Internal Auditor,yes,1,1
+10,11.00 - Position Comparison,10.2,Position Count by Department Cost Allocation,13,1,Internal Auditor > Internal Auditor,Internal Auditor,no,1,1
+10,11.00 - Position Comparison,10.2,Position Count by Department Cost Allocation,14,0,311 Customer Service,311 Customer Service,yes,11,11
+10,11.00 - Position Comparison,10.2,Position Count by Department Cost Allocation,15,1,311 Customer Service > 311 Customer Service,311 Customer Service,no,11,11
+10,11.00 - Position Comparison,10.2,Position Count by Department Cost Allocation,16,0,City Attorney,City Attorney,yes,7,7
+10,11.00 - Position Comparison,10.2,Position Count by Department Cost Allocation,17,1,City Attorney > City Attorney,City Attorney,no,7,7
+10,11.00 - Position Comparison,10.2,Position Count by Department Cost Allocation,18,0,Human Resources,Human Resources,yes,6,6
+10,11.00 - Position Comparison,10.2,Position Count by Department Cost Allocation,19,1,Human Resources > Human Resources,Human Resources,no,6,6
+10,11.00 - Position Comparison,10.2,Position Count by Department Cost Allocation,20,0,Information Technology,Information Technology,yes,15,15
+10,11.00 - Position Comparison,10.2,Position Count by Department Cost Allocation,21,1,Information Technology > Information Technology,Information Technology,no,15,15
+10,11.00 - Position Comparison,10.2,Position Count by Department Cost Allocation,22,0,Public Safety,Public Safety,yes,299,300
+10,11.00 - Position Comparison,10.2,Position Count by Department Cost Allocation,23,1,Public Safety > Public Safety,Public Safety,no,299,300
+10,11.00 - Position Comparison,10.2,Position Count by Department Cost Allocation,24,0,Public Services,Public Services,yes,222,223
+10,11.00 - Position Comparison,10.2,Position Count by Department Cost Allocation,25,1,Public Services > Cemeteries,Cemeteries,no,0.500,0.500
+10,11.00 - Position Comparison,10.2,Position Count by Department Cost Allocation,26,1,Public Services > Public Works,Public Works,no,4.790,5.150
+10,11.00 - Position Comparison,10.2,Position Count by Department Cost Allocation,27,1,Public Services > Major Streets Administration,Major Streets Administration,no,4.900,5.050
+10,11.00 - Position Comparison,10.2,Position Count by Department Cost Allocation,28,1,Public Services > Major Streets Repairs,Major Streets Repairs,no,14.770,13.750
+10,11.00 - Position Comparison,10.2,Position Count by Department Cost Allocation,29,1,Public Services > Local Streets Administration,Local Streets Administration,no,3.750,3.900
+10,11.00 - Position Comparison,10.2,Position Count by Department Cost Allocation,30,1,Public Services > Local Streets Repairs,Local Streets Repairs,no,13.740,13.600
+10,11.00 - Position Comparison,10.2,Position Count by Department Cost Allocation,31,1,Public Services > Solid Waste,Solid Waste,no,4.850,5.350
+10,11.00 - Position Comparison,10.2,Position Count by Department Cost Allocation,32,1,Public Services > Wastewater Administration,Wastewater Administration,no,4.500,5.500
+10,11.00 - Position Comparison,10.2,Position Count by Department Cost Allocation,33,1,Public Services > Wastewater Stores Operations,Wastewater Stores Operations,no,1,0.500
+10,11.00 - Position Comparison,10.2,Position Count by Department Cost Allocation,34,1,Public Services > Wastewater Collections,Wastewater Collections,no,20.900,18.900
+10,11.00 - Position Comparison,10.2,Position Count by Department Cost Allocation,35,1,Public Services > Wastewater Treatment,Wastewater Treatment,no,28,30
+10,11.00 - Position Comparison,10.2,Position Count by Department Cost Allocation,36,1,Public Services > Wastewater Plant Maintenance,Wastewater Plant Maintenance,no,12.750,12.500
+10,11.00 - Position Comparison,10.2,Position Count by Department Cost Allocation,37,1,Public Services > Wastewater Process Controls,Wastewater Process Controls,no,8.350,7.450
+10,11.00 - Position Comparison,10.2,Position Count by Department Cost Allocation,38,1,Public Services > Wastewater Environmental Services,Wastewater Environmental Services,no,10.400,10
+10,11.00 - Position Comparison,10.2,Position Count by Department Cost Allocation,39,1,Public Services > Water Administration,Water Administration,no,14.500,14.500
+10,11.00 - Position Comparison,10.2,Position Count by Department Cost Allocation,40,1,Public Services > Water Stores,Water Stores,no,1,1
+10,11.00 - Position Comparison,10.2,Position Count by Department Cost Allocation,41,1,Public Services > Water Pumping/Supply,Water Pumping/Supply,no,17.550,17.950
+10,11.00 - Position Comparison,10.2,Position Count by Department Cost Allocation,42,1,Public Services > Water Distribution,Water Distribution,no,38.600,38.600
+10,11.00 - Position Comparison,10.2,Position Count by Department Cost Allocation,43,1,Public Services > Water Building Services,Water Building Services,no,2.250,1.250
+10,11.00 - Position Comparison,10.2,Position Count by Department Cost Allocation,44,1,Public Services > City Maintenance,City Maintenance,no,4.900,7.050
+10,11.00 - Position Comparison,10.2,Position Count by Department Cost Allocation,45,1,Public Services > City Fleet,City Fleet,no,10,10.500
+10,11.00 - Position Comparison,10.2,Position Count by Department Cost Allocation,46,0,Community Planning & Economic Development,Community Planning & Economic Development,yes,38,37
+10,11.00 - Position Comparison,10.2,Position Count by Department Cost Allocation,47,1,Community Planning & Economic Development > Code Administration,Code Administration,no,19.610,21.160
+10,11.00 - Position Comparison,10.2,Position Count by Department Cost Allocation,48,1,Community Planning & Economic Development > Planning,Planning,no,5.590,5.840
+10,11.00 - Position Comparison,10.2,Position Count by Department Cost Allocation,49,1,Community Planning & Economic Development > Community Development,Community Development,no,8.550,4.350
+10,11.00 - Position Comparison,10.2,Position Count by Department Cost Allocation,50,1,Community Planning & Economic Development > Economic Development,Economic Development,no,4.250,5.650
+10,11.00 - Position Comparison,10.2,Position Count by Department Cost Allocation,51,0,Parks & Recreation,Parks & Recreation,yes,16,16
+10,11.00 - Position Comparison,10.2,Position Count by Department Cost Allocation,52,1,Parks & Recreation > Recreation,Recreation,no,6.450,6.450
+10,11.00 - Position Comparison,10.2,Position Count by Department Cost Allocation,53,1,Parks & Recreation > Parks,Parks,no,9.550,9.550
+10,11.00 - Position Comparison,10.2,Position Count by Department Cost Allocation,54,0,Non-Departmental,Non-Departmental,yes,2,2
+10,11.00 - Position Comparison,10.2,Position Count by Department Cost Allocation,55,1,Non-Departmental > Non-Departmental,Non-Departmental,no,2,2
+10,11.00 - Position Comparison,10.2,Position Count by Department Cost Allocation,56,0,Foundation for Excellence,Foundation for Excellence,yes,5,5
+10,11.00 - Position Comparison,10.2,Position Count by Department Cost Allocation,57,1,Foundation for Excellence > FOUNDATION FOR EXCELLENCE,FOUNDATION FOR EXCELLENCE,no,5,5
+10,11.00 - Position Comparison,10.2,Position Count by Department Cost Allocation,58,,Total,Total,yes (line at the foot of the table),671,673

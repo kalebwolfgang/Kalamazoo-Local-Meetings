@@ -1,0 +1,8 @@
+page,page_title,table,table_title,row,level,path,line,shown_when_page_opens,2020 Allocated FTE,2021 Allocated FTE
+22,15.05 - Human Resources,22.2,Positions,1,0,Full Time,Full Time,yes,6,5
+22,15.05 - Human Resources,22.2,Positions,2,1,Full Time > 311 Customer Service,311 Customer Service,no,1,0
+22,15.05 - Human Resources,22.2,Positions,3,2,Full Time > 311 Customer Service > 311 Customer Service,311 Customer Service,no,1,0
+22,15.05 - Human Resources,22.2,Positions,4,1,Full Time > Human Resources,Human Resources,no,5,5
+22,15.05 - Human Resources,22.2,Positions,5,0,Part Time,Part Time,yes,0,1
+22,15.05 - Human Resources,22.2,Positions,6,1,Part Time > Human Resources,Human Resources,no,0,1
+22,15.05 - Human Resources,22.2,Positions,7,,Total,Total,yes (line at the foot of the table),6,6
