@@ -1,0 +1,19 @@
+pages 48
+EMBED 08 1 table rows shown 17 rows opened 168 clicks 36 csv embed-01-export.csv
+EMBED 08 2 table rows shown 17 rows opened 150 clicks 34 csv embed-02-export.csv
+PAGE 08 9.00 - Revenue & Expenditures by Type,  All Funds imgs 0 embeds 2
+EMBED 16 1 table rows shown 2 rows opened 2 clicks 0 csv embed-01-export.csv
+EMBED 16 2 table rows shown 11 rows opened 69 clicks 13 csv embed-02-export.csv
+EMBED 16 3 table rows shown 7 rows opened 16 clicks 4 csv embed-03-export.csv
+EMBED 16 4 graph rows shown 13 rows opened 73 clicks 15 csv embed-04-export.csv
+EMBED 16 5 table rows shown 13 rows opened 78 clicks 20 csv embed-05-export.csv
+EMBED 16 6 table rows shown 7 rows opened 21 clicks 7 csv embed-06-export.csv
+EMBED 16 7 graph rows shown 14 rows opened 85 clicks 23 csv embed-07-export.csv
+PAGE 16 14.30 - Enterprise Funds imgs 0 embeds 7
+EMBED 24 1 table rows shown 2 rows opened 10 clicks 4 csv embed-01-export.csv
+EMBED 24 2 table rows shown 1 rows opened 2 clicks 1 csv embed-02-export.csv
+PAGE 24 15.07 - Internal Auditor imgs 0 embeds 2
+PAGE 32 16.00 General Fund Operating Budget Summary imgs 3 embeds 0
+PAGE 40 17.40 - Water imgs 3 embeds 0
+PAGE 48 19.30 - Summary of Document Changes imgs 0 embeds 0
+DONE
