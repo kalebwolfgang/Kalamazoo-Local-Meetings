@@ -42,6 +42,7 @@ Notes:
   The meeting recessed from 8:54 PM to 9:06 PM, then held the public hearing on the PY 2026 HUD Action Plan (per minutes).
   The minutes group the general public comment speakers by topic, so their order differs from the video. public-comment.csv follows the video order.
   Jonathan Yarbrough is listed twice in the general public comment minutes (Flock support, and flooding and Northside Days) but spoke once. Jonathan Yarbrough has one row in public-comment.csv.
+  The minutes list "Hannah Clark and Drew Duncan from Community Homeworks" at the F1 hearing. Kaleb Beiter checked the video on 2026-12-06: this Drew Duncan is a different person from Vice Mayor Drew Duncan, who was on the dais. They are one row in public-comment.csv, as in the minutes.
   Pastor Addis Moore's and Euan Simpson's names are not clear in the captions, and Morgan Zapata does not give a name on video. They are matched to the minutes by speaking order.
   Consent items G9 and G10: Commissioner Wilson abstained due to a conflict of interest (per minutes).
   The KMEA collective bargaining agreement was approved after the closed session. It is listed in agenda-items.csv as N1a.
