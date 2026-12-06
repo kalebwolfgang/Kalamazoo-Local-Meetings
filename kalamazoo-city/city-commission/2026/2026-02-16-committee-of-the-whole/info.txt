@@ -21,7 +21,7 @@ Files in this folder:
   agenda.txt      full agenda text
   minutes.txt     full minutes text (scanned original, checked by hand)
   public-comment.csv  one row per public comment speaker (4 rows)
-  public-comment-topics.csv  one row per topic each speaker mentioned (11 rows), with time and exact quote
+  public-comment-topics.csv  one row per topic each speaker mentioned (12 rows), with time and exact quote
   agenda-items.csv    one row per agenda item (3 rows): outcome, vote, mover, video times, minutes page, packet pages
   attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
   votes.csv           one row per Commissioner per vote (7 rows), worked out from the counts and names in agenda-items.csv
@@ -29,8 +29,8 @@ Files in this folder:
   commissioner-comments.csv one row per topic in commissioner comments (2 rows), with time and exact quote
 
 Notes:
-  Possible staff record issue: the development briefing and sustainability presentation slides were filed with the meeting papers (per minutes) but are not in the packet or posted on CivicClerk. This is only possible: "filed with the papers" may mean the Clerk's paper file, so it is not clear it was meant to be posted online.
-  Possible staff record issue: the minutes were approved on 2026-03-02, but CivicClerk lists them as published on 2026-04-28, along with every set of minutes from January 5 to April 6. This may be a re-upload date; the first posting date is not shown.
+  Possible staff record issue: the minutes were approved on 2026-03-02, but CivicClerk lists them as published on 2026-04-28, along with every set of minutes from January 5 to April 6. This may be a re-upload date; the first posting date is not shown. Who made it: the minutes are signed by City Clerk Scott A. Borling; the City Clerk's Office posts them on CivicClerk. Who approved it: the City Commission approved the minutes 7-0 on March 2, 2026 (consent item G15).
+  Possible staff record issue: the minutes say copies of the slides from both presentations (Development Manager Jamie McCarthy's "Committee of the Whole: Development & Housing Investments, February 16, 2026" and the Sustainability Plan presentation by Sustainability Planner Justin Gish and Solid Waste Coordinator Chris Broadbent) were filed with the papers for the meeting, but the posted agenda packet is the two-page agenda only and no slides are posted on CivicClerk. This is only possible: "filed with the papers" may mean the Clerk's paper file, so it is not clear it was meant to be posted online. Who made it: the record does not say who made the slides; Development Manager Jamie McCarthy presented the first, and Sustainability Planner Justin Gish and Solid Waste Coordinator Chris Broadbent presented the second. Who approved it: the record does not say; the minutes, signed by City Clerk Scott A. Borling and approved 7-0 on March 2, 2026, say the slides were filed.
   Commissioner Hoffman was absent and excused (per minutes).
 
 Related meeting: 2026-02-16-business (7:00 PM, same day)

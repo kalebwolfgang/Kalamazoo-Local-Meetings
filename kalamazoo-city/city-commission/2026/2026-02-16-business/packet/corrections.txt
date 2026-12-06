@@ -5,3 +5,14 @@
 G12-peregrine-peninsula-brownfield-plan--04-peregrine-peninsula-llc-brownfield-plan-4938-9723.txt, packet page 95: section title page. Typed in by hand from the page image.
 
 Map summaries (added 2026-11-30): pages 73, 123, 141-147, 160 (maps, aerial photos, site plans or survey drawings) have a "Summary:" line written by hand from the page image, saying what the map is and what it shows.
+
+Audit (2026-12-06):
+- Agenda and every packet page compared with the PDF text (word diff); every text page matches.
+- Pages 29-57 (G11 MDOT contract 25-5691, scanned): the same contract pages as the March 16, 2026 packet pages 86-114, which were already checked against their page images. Each page was compared word by word with a fresh text reading of this packet's page image, every difference was looked at on the image, and the checked March 16 text was copied here with tools/copy_typed_pages.py (footers changed to "Page N of 206"). Page 36: the signature block (not signed) and the REVIEWED stamp ("By Larry Doyle at 11:37 am, 1/22/26") match.
+- Pages 74, 76 and 85 (scanned section title pages) checked against the page images.
+- Page 65: note added that the electronic signature stamp sits over a City of Kalamazoo logo.
+- Page 92: cover photo of the housing plan described. Page 97: Image 1 (Housing Continuum) typed in by hand: its eight categories, the reasons on the arrows and the caption.
+- Pages 105-110 (MMRMA letters): the letterhead and footer, which are pictures, and the script signature typed in by hand.
+- Map summaries rewritten from full-size page images: pages 123, 141 and 160 (job number, dates, sheet numbers, sections, what is hatched, areas); pages 146 and 147 corrected to Section 15 and dated. Page 161 (G17 Exhibit C, an architectural section through the overhang) had no summary; one was added.
+- Legal descriptions checked by computing each closure: G15 utility easement (page 122) closes and gives 4,785 square feet; G16 snow melt easement (pages 137-139) closes (0.02 foot) and its area, less the exception, comes out close to the 34,960 square feet given; G17 air rights easement (page 159) closes and gives 405 square feet. The descriptions printed on the drawings (pages 123 and 160) match pages 122 and 159.
+- Amounts checked: G12 Table 1 adds up ($725,925 MSHDA subtotal, $27,139 contingency is 15% of $180,925, total $756,284) and Table 3's totals match the agenda report; the agenda report's own list leaves out $18,600 (see audit.csv). G14 grant letters add to $193,775. H1 table adds to $1,130,954. G8, G9 and the other G items match their titles.
