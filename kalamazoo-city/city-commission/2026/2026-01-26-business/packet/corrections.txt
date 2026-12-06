@@ -12,3 +12,20 @@ G06-polling-locations-resolution--05-map-precinct-15-relocation.txt, packet page
 G06-polling-locations-resolution--06-map-precinct-23-14-relocation.txt, packet page 230: map. Readable labels typed in by hand.
 
 Map summaries (added 2026-11-30): pages 19-21, 24, 171, 175-177, 180, 182-184, 186-187, 228-230, 241-242 (maps, aerial photos, site plans or survey drawings) have a "Summary:" line written by hand from the page image, saying what the map is and what it shows.
+
+Full audit (2026-12-06): every page was looked at as an image; the pages below were changed.
+Scanned pages read against the page image (lost list numbers and letters put back, letterheads, stamps and signatures typed in): pages 13, 14, 121, 122, 129, 147, 193, 206-211, 253 and 254 (pages 253-254 carry a light gray DRAFT watermark that the software text missed).
+Scans with their own text layer, retyped or corrected from the page image: page 17 (Planning Commission application guidelines, red "Received 8-28-2025" stamp) and page 18 (the second copy of the application form, which names DNS Stadium Drive LLC as owner; the copy on page 14 says "Not Applicable").
+Pages 15-16 (rezoning review sheet): stray "07" and "000" marks taken out; letterhead and form title typed in.
+Page 12 (Miller Johnson letter): logos and signature typed in; a second "Received 8-26-2026" stamp in the PDF text layer that does not show on the page was taken out.
+Page 25 (Exhibit B legal description) and pages 130-131 (Habeck and Hunt letter): the PDF text had lost the letters "ti", "tf" and "tt" ("Sec on", "essen*al", "submi=ed"); they were put back.
+Page 40 (meeting venue options table): typed in by hand as rows with | between columns.
+Page 171 (Appendix A map and property list): read again at full size; summary rewritten and map labels typed in.
+Page 188 (Environmental Assessment Indicators table): typed in by hand, group by group.
+Pages 181 and 185 (slides): the news clippings typed in by hand; photos described.
+Pages 172, 174, 178, 179, 189, 243, 244: logos, signatures and photos described in brackets.
+Pages 83, 87, 138-142, 148, 149: a line of an email that the page image does not show is marked (page 83); an e-mail signature card typed in (page 87); logos, a seal and signatures typed in.
+Page 226: the words printed in red are marked.
+Pages 247 and 249: marked "image only" before; they hold only the headings "APPENDIX A" and "APPENDIX B". Page 250 holds only "INSERT CITY Resolution" in red.
+Map summaries reread at full size and corrected where needed: pages 19-21, 24, 175-177, 180, 182-184, 186-187, 228-230 and 241-242 (page 230 had the address as 325 W Cork St; the map says 326).
+Ligature characters (the single characters for "fi", "ff", "fl", "ffi") were changed to plain letters on pages 47, 69, 70, 77, 78, 95, 101, 114, 184, 195, 196 and 197, so the words can be searched.
