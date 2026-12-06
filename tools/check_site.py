@@ -95,6 +95,10 @@ for f in folders:
         for r in rd(f + "agenda-items.csv"):
             if r["section"].split(" (")[0] not in vocab.SECTIONS: bad(f"{n} {r['item']}: section {r['section']!r} is not in tools/vocab.py")
             if r["outcome_type"] not in vocab.OUTCOME_TYPES: bad(f"{n} {r['item']}: outcome_type {r['outcome_type']!r}")
+            # amounts: each one a clean dollar figure, no stray comma from the title ("$588,062,"), separated by "; " (rule since Dec 6, 2026)
+            for a in filter(None, r.get("amounts (from the title)", "").split("; ")):
+                # a misprinted amount copied from the record is fine when the notes say so (2026-03-16 G8 "$171,00.00")
+                if not re.fullmatch(r"\$\d+(?:,\d{3})*(?:\.\d+)?(?: (?:million|billion))?", a) and a not in r.get("notes", ""): bad(f"{n} {r['item']}: amount {a!r} is not a clean dollar figure")
             v = r["vote"]
             if v and v != "voice vote":
                 mm = VOTE.fullmatch(v)

@@ -8,7 +8,9 @@ Used by finish_tables.py (for new meetings) and check_site.py.
 - outcome_type(outcome): one word or phrase from OUTCOME_TYPES for counting.
 """
 import re
-AMT = re.compile(r"\$\s?\d[\d,]*(?:\.\d+)?(?:\s(?:million|billion))?")
+# The number must end in a digit, so a comma after it ("$588,062, extend") is not taken in;
+# a misprint such as "$171,00.00" is still copied whole, as printed.
+AMT = re.compile(r"\$\s?\d(?:[\d,]*\d)?(?:\.\d+)?(?:\s(?:million|billion))?")
 def amounts(title):
     return "; ".join(dict.fromkeys(a.replace("$ ", "$") for a in AMT.findall(title)))
 
