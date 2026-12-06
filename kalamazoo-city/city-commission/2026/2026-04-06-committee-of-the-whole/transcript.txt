@@ -6,6 +6,7 @@
 #
 # Chapters (where each part starts in this video; times come from agenda-items.csv, public-comment.csv and commissioner-comments.csv,
 # so check the video for the exact moment. Each line: time, item or part, link to that moment.)
+#   0:00:57  A  Motion to excuse the absence of Commissioner Hoffman  https://www.youtube.com/watch?v=vJjjoeZAH2s&t=57s
 #   0:02:07  Public comment: General public comment (2 speakers, first speaker)  https://www.youtube.com/watch?v=vJjjoeZAH2s&t=127s
 #   0:06:19  F1  Presentation on Flooding Causes and Solutions  https://www.youtube.com/watch?v=vJjjoeZAH2s&t=379s
 #   1:08:47  Commissioner comments (1 member, first topic)  https://www.youtube.com/watch?v=vJjjoeZAH2s&t=4127s

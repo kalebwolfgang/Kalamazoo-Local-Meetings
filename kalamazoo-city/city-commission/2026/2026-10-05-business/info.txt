@@ -19,9 +19,9 @@ Files in this folder:
   agenda.txt      full agenda text
   public-comment.csv  one row per public comment speaker (4 rows)
   public-comment-topics.csv  one row per topic each speaker mentioned (17 rows), with time and exact quote
-  agenda-items.csv    one row per agenda item (16 rows): outcome, vote, mover, video times, minutes page, packet pages
+  agenda-items.csv    one row per agenda item (17 rows): outcome, vote, mover, video times, minutes page, packet pages
   attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
-  votes.csv           one row per Commissioner per vote (63 rows), worked out from the counts and names in agenda-items.csv
+  votes.csv           one row per Commissioner per vote (70 rows), worked out from the counts and names in agenda-items.csv
   appointments.csv    one row per board appointment or reappointment (2 rows), from the agenda item titles
   commissioner-comments.csv one row per topic in commissioner comments (28 rows), with time and exact quote
   packet/         full agenda packet split into 11 agenda items and 19 attachments; see packet/index.csv

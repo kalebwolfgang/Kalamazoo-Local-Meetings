@@ -230,6 +230,13 @@ folder,meeting_date,government,board,meeting,item,member,title,vote,source,note
 2026-01-26-business,2026-01-26,City of Kalamazoo,City Commission,Business Meeting,F1,Alonzo Wilson,Commissioner,yes,minutes,
 2026-01-26-business,2026-01-26,City of Kalamazoo,City Commission,Business Meeting,F1,Drew Duncan,Vice Mayor,yes,minutes,
 2026-01-26-business,2026-01-26,City of Kalamazoo,City Commission,Business Meeting,F1,Jacqueline Slaby,Commissioner,yes,minutes,
+2026-02-02-business,2026-02-02,City of Kalamazoo,City Commission,Business Meeting,A,David Anderson,Mayor,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
+2026-02-02-business,2026-02-02,City of Kalamazoo,City Commission,Business Meeting,A,Jeanne Hess,Commissioner,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
+2026-02-02-business,2026-02-02,City of Kalamazoo,City Commission,Business Meeting,A,Stephanie Hoffman,Commissioner,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
+2026-02-02-business,2026-02-02,City of Kalamazoo,City Commission,Business Meeting,A,Chris Praedel,Commissioner,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
+2026-02-02-business,2026-02-02,City of Kalamazoo,City Commission,Business Meeting,A,Alonzo Wilson,Commissioner,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
+2026-02-02-business,2026-02-02,City of Kalamazoo,City Commission,Business Meeting,A,Drew Duncan,Vice Mayor,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
+2026-02-02-business,2026-02-02,City of Kalamazoo,City Commission,Business Meeting,A,Jacqueline Slaby,Commissioner,absent,minutes,Not yet present: arrived after this vote (see the agenda-items note).
 2026-02-02-business,2026-02-02,City of Kalamazoo,City Commission,Business Meeting,G1,David Anderson,Mayor,yes,minutes,
 2026-02-02-business,2026-02-02,City of Kalamazoo,City Commission,Business Meeting,G1,Jeanne Hess,Commissioner,yes,minutes,
 2026-02-02-business,2026-02-02,City of Kalamazoo,City Commission,Business Meeting,G1,Stephanie Hoffman,Commissioner,yes,minutes,
@@ -265,6 +272,20 @@ folder,meeting_date,government,board,meeting,item,member,title,vote,source,note
 2026-02-02-business,2026-02-02,City of Kalamazoo,City Commission,Business Meeting,G5,Alonzo Wilson,Commissioner,yes,minutes,
 2026-02-02-business,2026-02-02,City of Kalamazoo,City Commission,Business Meeting,G5,Drew Duncan,Vice Mayor,yes,minutes,
 2026-02-02-business,2026-02-02,City of Kalamazoo,City Commission,Business Meeting,G5,Jacqueline Slaby,Commissioner,yes,minutes,
+2026-02-02-committee-of-the-whole,2026-02-02,City of Kalamazoo,City Commission,Committee of the Whole,A,David Anderson,Mayor,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
+2026-02-02-committee-of-the-whole,2026-02-02,City of Kalamazoo,City Commission,Committee of the Whole,A,Jeanne Hess,Commissioner,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
+2026-02-02-committee-of-the-whole,2026-02-02,City of Kalamazoo,City Commission,Committee of the Whole,A,Stephanie Hoffman,Commissioner,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
+2026-02-02-committee-of-the-whole,2026-02-02,City of Kalamazoo,City Commission,Committee of the Whole,A,Chris Praedel,Commissioner,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
+2026-02-02-committee-of-the-whole,2026-02-02,City of Kalamazoo,City Commission,Committee of the Whole,A,Alonzo Wilson,Commissioner,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
+2026-02-02-committee-of-the-whole,2026-02-02,City of Kalamazoo,City Commission,Committee of the Whole,A,Drew Duncan,Vice Mayor,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
+2026-02-02-committee-of-the-whole,2026-02-02,City of Kalamazoo,City Commission,Committee of the Whole,A,Jacqueline Slaby,Commissioner,absent,minutes,Not yet present: arrived after this vote (see the agenda-items note).
+2026-02-16-business,2026-02-16,City of Kalamazoo,City Commission,Business Meeting,A,David Anderson,Mayor,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
+2026-02-16-business,2026-02-16,City of Kalamazoo,City Commission,Business Meeting,A,Jeanne Hess,Commissioner,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
+2026-02-16-business,2026-02-16,City of Kalamazoo,City Commission,Business Meeting,A,Stephanie Hoffman,Commissioner,absent,minutes,
+2026-02-16-business,2026-02-16,City of Kalamazoo,City Commission,Business Meeting,A,Chris Praedel,Commissioner,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
+2026-02-16-business,2026-02-16,City of Kalamazoo,City Commission,Business Meeting,A,Alonzo Wilson,Commissioner,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
+2026-02-16-business,2026-02-16,City of Kalamazoo,City Commission,Business Meeting,A,Drew Duncan,Vice Mayor,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
+2026-02-16-business,2026-02-16,City of Kalamazoo,City Commission,Business Meeting,A,Jacqueline Slaby,Commissioner,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
 2026-02-16-business,2026-02-16,City of Kalamazoo,City Commission,Business Meeting,G1,David Anderson,Mayor,yes,minutes,
 2026-02-16-business,2026-02-16,City of Kalamazoo,City Commission,Business Meeting,G1,Jeanne Hess,Commissioner,yes,minutes,
 2026-02-16-business,2026-02-16,City of Kalamazoo,City Commission,Business Meeting,G1,Stephanie Hoffman,Commissioner,absent,minutes,
@@ -398,6 +419,13 @@ folder,meeting_date,government,board,meeting,item,member,title,vote,source,note
 2026-02-16-business,2026-02-16,City of Kalamazoo,City Commission,Business Meeting,H2,Alonzo Wilson,Commissioner,yes,minutes,
 2026-02-16-business,2026-02-16,City of Kalamazoo,City Commission,Business Meeting,H2,Drew Duncan,Vice Mayor,yes,minutes,
 2026-02-16-business,2026-02-16,City of Kalamazoo,City Commission,Business Meeting,H2,Jacqueline Slaby,Commissioner,yes,minutes,
+2026-02-16-committee-of-the-whole,2026-02-16,City of Kalamazoo,City Commission,Committee of the Whole,A,David Anderson,Mayor,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
+2026-02-16-committee-of-the-whole,2026-02-16,City of Kalamazoo,City Commission,Committee of the Whole,A,Jeanne Hess,Commissioner,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
+2026-02-16-committee-of-the-whole,2026-02-16,City of Kalamazoo,City Commission,Committee of the Whole,A,Stephanie Hoffman,Commissioner,absent,minutes,
+2026-02-16-committee-of-the-whole,2026-02-16,City of Kalamazoo,City Commission,Committee of the Whole,A,Chris Praedel,Commissioner,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
+2026-02-16-committee-of-the-whole,2026-02-16,City of Kalamazoo,City Commission,Committee of the Whole,A,Alonzo Wilson,Commissioner,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
+2026-02-16-committee-of-the-whole,2026-02-16,City of Kalamazoo,City Commission,Committee of the Whole,A,Drew Duncan,Vice Mayor,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
+2026-02-16-committee-of-the-whole,2026-02-16,City of Kalamazoo,City Commission,Committee of the Whole,A,Jacqueline Slaby,Commissioner,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
 2026-03-02-business,2026-03-02,City of Kalamazoo,City Commission,Business Meeting,G1,David Anderson,Mayor,yes,minutes,
 2026-03-02-business,2026-03-02,City of Kalamazoo,City Commission,Business Meeting,G1,Jeanne Hess,Commissioner,yes,minutes,
 2026-03-02-business,2026-03-02,City of Kalamazoo,City Commission,Business Meeting,G1,Stephanie Hoffman,Commissioner,yes,minutes,
@@ -517,6 +545,13 @@ folder,meeting_date,government,board,meeting,item,member,title,vote,source,note
 2026-03-02-business,2026-03-02,City of Kalamazoo,City Commission,Business Meeting,H2,Alonzo Wilson,Commissioner,yes,minutes,
 2026-03-02-business,2026-03-02,City of Kalamazoo,City Commission,Business Meeting,H2,Drew Duncan,Vice Mayor,abstain,minutes,
 2026-03-02-business,2026-03-02,City of Kalamazoo,City Commission,Business Meeting,H2,Jacqueline Slaby,Commissioner,yes,minutes,
+2026-03-02-committee-of-the-whole,2026-03-02,City of Kalamazoo,City Commission,Committee of the Whole,A,David Anderson,Mayor,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
+2026-03-02-committee-of-the-whole,2026-03-02,City of Kalamazoo,City Commission,Committee of the Whole,A,Jeanne Hess,Commissioner,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
+2026-03-02-committee-of-the-whole,2026-03-02,City of Kalamazoo,City Commission,Committee of the Whole,A,Stephanie Hoffman,Commissioner,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
+2026-03-02-committee-of-the-whole,2026-03-02,City of Kalamazoo,City Commission,Committee of the Whole,A,Chris Praedel,Commissioner,absent,minutes,Not yet present: arrived after this vote (see the agenda-items note).
+2026-03-02-committee-of-the-whole,2026-03-02,City of Kalamazoo,City Commission,Committee of the Whole,A,Alonzo Wilson,Commissioner,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
+2026-03-02-committee-of-the-whole,2026-03-02,City of Kalamazoo,City Commission,Committee of the Whole,A,Drew Duncan,Vice Mayor,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
+2026-03-02-committee-of-the-whole,2026-03-02,City of Kalamazoo,City Commission,Committee of the Whole,A,Jacqueline Slaby,Commissioner,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
 2026-03-02-committee-of-the-whole,2026-03-02,City of Kalamazoo,City Commission,Committee of the Whole,CS,David Anderson,Mayor,yes,minutes,
 2026-03-02-committee-of-the-whole,2026-03-02,City of Kalamazoo,City Commission,Committee of the Whole,CS,Jeanne Hess,Commissioner,yes,minutes,
 2026-03-02-committee-of-the-whole,2026-03-02,City of Kalamazoo,City Commission,Committee of the Whole,CS,Stephanie Hoffman,Commissioner,yes,minutes,
@@ -524,6 +559,27 @@ folder,meeting_date,government,board,meeting,item,member,title,vote,source,note
 2026-03-02-committee-of-the-whole,2026-03-02,City of Kalamazoo,City Commission,Committee of the Whole,CS,Alonzo Wilson,Commissioner,yes,minutes,
 2026-03-02-committee-of-the-whole,2026-03-02,City of Kalamazoo,City Commission,Committee of the Whole,CS,Drew Duncan,Vice Mayor,yes,minutes,
 2026-03-02-committee-of-the-whole,2026-03-02,City of Kalamazoo,City Commission,Committee of the Whole,CS,Jacqueline Slaby,Commissioner,yes,minutes,
+2026-03-14-retreat,2026-03-14,City of Kalamazoo,City Commission,Planning Retreat,A,David Anderson,Mayor,yes,video,Voice vote with no dissent recorded; individual votes were not called.
+2026-03-14-retreat,2026-03-14,City of Kalamazoo,City Commission,Planning Retreat,A,Jeanne Hess,Commissioner,yes,video,Voice vote with no dissent recorded; individual votes were not called.
+2026-03-14-retreat,2026-03-14,City of Kalamazoo,City Commission,Planning Retreat,A,Stephanie Hoffman,Commissioner,yes,video,Voice vote with no dissent recorded; individual votes were not called.
+2026-03-14-retreat,2026-03-14,City of Kalamazoo,City Commission,Planning Retreat,A,Chris Praedel,Commissioner,yes,video,Voice vote with no dissent recorded; individual votes were not called.
+2026-03-14-retreat,2026-03-14,City of Kalamazoo,City Commission,Planning Retreat,A,Alonzo Wilson,Commissioner,yes,video,Voice vote with no dissent recorded; individual votes were not called.
+2026-03-14-retreat,2026-03-14,City of Kalamazoo,City Commission,Planning Retreat,A,Drew Duncan,Vice Mayor,yes,video,Voice vote with no dissent recorded; individual votes were not called.
+2026-03-14-retreat,2026-03-14,City of Kalamazoo,City Commission,Planning Retreat,A,Jacqueline Slaby,Commissioner,absent,video,Not yet present: arrived after this vote (see the agenda-items note).
+2026-03-16-business,2026-03-16,City of Kalamazoo,City Commission,Business Meeting,A1,David Anderson,Mayor,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
+2026-03-16-business,2026-03-16,City of Kalamazoo,City Commission,Business Meeting,A1,Jeanne Hess,Commissioner,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
+2026-03-16-business,2026-03-16,City of Kalamazoo,City Commission,Business Meeting,A1,Stephanie Hoffman,Commissioner,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
+2026-03-16-business,2026-03-16,City of Kalamazoo,City Commission,Business Meeting,A1,Chris Praedel,Commissioner,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
+2026-03-16-business,2026-03-16,City of Kalamazoo,City Commission,Business Meeting,A1,Alonzo Wilson,Commissioner,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
+2026-03-16-business,2026-03-16,City of Kalamazoo,City Commission,Business Meeting,A1,Drew Duncan,Vice Mayor,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
+2026-03-16-business,2026-03-16,City of Kalamazoo,City Commission,Business Meeting,A1,Jacqueline Slaby,Commissioner,absent,minutes,
+2026-03-16-business,2026-03-16,City of Kalamazoo,City Commission,Business Meeting,A2,David Anderson,Mayor,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
+2026-03-16-business,2026-03-16,City of Kalamazoo,City Commission,Business Meeting,A2,Jeanne Hess,Commissioner,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
+2026-03-16-business,2026-03-16,City of Kalamazoo,City Commission,Business Meeting,A2,Stephanie Hoffman,Commissioner,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
+2026-03-16-business,2026-03-16,City of Kalamazoo,City Commission,Business Meeting,A2,Chris Praedel,Commissioner,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
+2026-03-16-business,2026-03-16,City of Kalamazoo,City Commission,Business Meeting,A2,Alonzo Wilson,Commissioner,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
+2026-03-16-business,2026-03-16,City of Kalamazoo,City Commission,Business Meeting,A2,Drew Duncan,Vice Mayor,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
+2026-03-16-business,2026-03-16,City of Kalamazoo,City Commission,Business Meeting,A2,Jacqueline Slaby,Commissioner,absent,minutes,
 2026-03-16-business,2026-03-16,City of Kalamazoo,City Commission,Business Meeting,G1,David Anderson,Mayor,yes,minutes,
 2026-03-16-business,2026-03-16,City of Kalamazoo,City Commission,Business Meeting,G1,Jeanne Hess,Commissioner,yes,minutes,
 2026-03-16-business,2026-03-16,City of Kalamazoo,City Commission,Business Meeting,G1,Stephanie Hoffman,Commissioner,yes,minutes,
@@ -636,6 +692,13 @@ folder,meeting_date,government,board,meeting,item,member,title,vote,source,note
 2026-03-16-business,2026-03-16,City of Kalamazoo,City Commission,Business Meeting,N1,Alonzo Wilson,Commissioner,yes,minutes,
 2026-03-16-business,2026-03-16,City of Kalamazoo,City Commission,Business Meeting,N1,Drew Duncan,Vice Mayor,yes,minutes,
 2026-03-16-business,2026-03-16,City of Kalamazoo,City Commission,Business Meeting,N1,Jacqueline Slaby,Commissioner,absent,minutes,
+2026-04-06-business,2026-04-06,City of Kalamazoo,City Commission,Business Meeting,A,David Anderson,Mayor,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
+2026-04-06-business,2026-04-06,City of Kalamazoo,City Commission,Business Meeting,A,Jeanne Hess,Commissioner,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
+2026-04-06-business,2026-04-06,City of Kalamazoo,City Commission,Business Meeting,A,Stephanie Hoffman,Commissioner,absent,minutes,
+2026-04-06-business,2026-04-06,City of Kalamazoo,City Commission,Business Meeting,A,Chris Praedel,Commissioner,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
+2026-04-06-business,2026-04-06,City of Kalamazoo,City Commission,Business Meeting,A,Alonzo Wilson,Commissioner,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
+2026-04-06-business,2026-04-06,City of Kalamazoo,City Commission,Business Meeting,A,Drew Duncan,Vice Mayor,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
+2026-04-06-business,2026-04-06,City of Kalamazoo,City Commission,Business Meeting,A,Jacqueline Slaby,Commissioner,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
 2026-04-06-business,2026-04-06,City of Kalamazoo,City Commission,Business Meeting,G1,David Anderson,Mayor,yes,minutes,
 2026-04-06-business,2026-04-06,City of Kalamazoo,City Commission,Business Meeting,G1,Jeanne Hess,Commissioner,yes,minutes,
 2026-04-06-business,2026-04-06,City of Kalamazoo,City Commission,Business Meeting,G1,Stephanie Hoffman,Commissioner,absent,minutes,
@@ -762,6 +825,13 @@ folder,meeting_date,government,board,meeting,item,member,title,vote,source,note
 2026-04-06-business,2026-04-06,City of Kalamazoo,City Commission,Business Meeting,H2,Alonzo Wilson,Commissioner,yes,minutes,
 2026-04-06-business,2026-04-06,City of Kalamazoo,City Commission,Business Meeting,H2,Drew Duncan,Vice Mayor,yes,minutes,
 2026-04-06-business,2026-04-06,City of Kalamazoo,City Commission,Business Meeting,H2,Jacqueline Slaby,Commissioner,yes,minutes,
+2026-04-06-committee-of-the-whole,2026-04-06,City of Kalamazoo,City Commission,Committee of the Whole,A,David Anderson,Mayor,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
+2026-04-06-committee-of-the-whole,2026-04-06,City of Kalamazoo,City Commission,Committee of the Whole,A,Jeanne Hess,Commissioner,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
+2026-04-06-committee-of-the-whole,2026-04-06,City of Kalamazoo,City Commission,Committee of the Whole,A,Stephanie Hoffman,Commissioner,absent,minutes,
+2026-04-06-committee-of-the-whole,2026-04-06,City of Kalamazoo,City Commission,Committee of the Whole,A,Chris Praedel,Commissioner,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
+2026-04-06-committee-of-the-whole,2026-04-06,City of Kalamazoo,City Commission,Committee of the Whole,A,Alonzo Wilson,Commissioner,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
+2026-04-06-committee-of-the-whole,2026-04-06,City of Kalamazoo,City Commission,Committee of the Whole,A,Drew Duncan,Vice Mayor,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
+2026-04-06-committee-of-the-whole,2026-04-06,City of Kalamazoo,City Commission,Committee of the Whole,A,Jacqueline Slaby,Commissioner,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
 2026-04-20-business,2026-04-20,City of Kalamazoo,City Commission,Business Meeting,F1,David Anderson,Mayor,abstain,minutes,
 2026-04-20-business,2026-04-20,City of Kalamazoo,City Commission,Business Meeting,F1,Jeanne Hess,Commissioner,yes,minutes,
 2026-04-20-business,2026-04-20,City of Kalamazoo,City Commission,Business Meeting,F1,Stephanie Hoffman,Commissioner,yes,minutes,
@@ -1238,6 +1308,13 @@ folder,meeting_date,government,board,meeting,item,member,title,vote,source,note
 2026-06-01-business,2026-06-01,City of Kalamazoo,City Commission,Business Meeting,H4,Alonzo Wilson,Commissioner,yes,minutes,
 2026-06-01-business,2026-06-01,City of Kalamazoo,City Commission,Business Meeting,H4,Drew Duncan,Vice Mayor,yes,minutes,
 2026-06-01-business,2026-06-01,City of Kalamazoo,City Commission,Business Meeting,H4,Jacqueline Slaby,Commissioner,yes,minutes,
+2026-06-15-business,2026-06-15,City of Kalamazoo,City Commission,Business Meeting,A,David Anderson,Mayor,absent,minutes,
+2026-06-15-business,2026-06-15,City of Kalamazoo,City Commission,Business Meeting,A,Jeanne Hess,Commissioner,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
+2026-06-15-business,2026-06-15,City of Kalamazoo,City Commission,Business Meeting,A,Stephanie Hoffman,Commissioner,absent,minutes,
+2026-06-15-business,2026-06-15,City of Kalamazoo,City Commission,Business Meeting,A,Chris Praedel,Commissioner,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
+2026-06-15-business,2026-06-15,City of Kalamazoo,City Commission,Business Meeting,A,Alonzo Wilson,Commissioner,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
+2026-06-15-business,2026-06-15,City of Kalamazoo,City Commission,Business Meeting,A,Drew Duncan,Vice Mayor,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
+2026-06-15-business,2026-06-15,City of Kalamazoo,City Commission,Business Meeting,A,Jacqueline Slaby,Commissioner,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
 2026-06-15-business,2026-06-15,City of Kalamazoo,City Commission,Business Meeting,G1,David Anderson,Mayor,absent,minutes,
 2026-06-15-business,2026-06-15,City of Kalamazoo,City Commission,Business Meeting,G1,Jeanne Hess,Commissioner,yes,minutes,
 2026-06-15-business,2026-06-15,City of Kalamazoo,City Commission,Business Meeting,G1,Stephanie Hoffman,Commissioner,absent,minutes,
@@ -1378,6 +1455,20 @@ folder,meeting_date,government,board,meeting,item,member,title,vote,source,note
 2026-06-15-business,2026-06-15,City of Kalamazoo,City Commission,Business Meeting,H4,Alonzo Wilson,Commissioner,yes,minutes,
 2026-06-15-business,2026-06-15,City of Kalamazoo,City Commission,Business Meeting,H4,Drew Duncan,Vice Mayor,yes,minutes,
 2026-06-15-business,2026-06-15,City of Kalamazoo,City Commission,Business Meeting,H4,Jacqueline Slaby,Commissioner,yes,minutes,
+2026-06-15-committee-of-the-whole,2026-06-15,City of Kalamazoo,City Commission,Committee of the Whole,A,David Anderson,Mayor,absent,minutes,
+2026-06-15-committee-of-the-whole,2026-06-15,City of Kalamazoo,City Commission,Committee of the Whole,A,Jeanne Hess,Commissioner,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
+2026-06-15-committee-of-the-whole,2026-06-15,City of Kalamazoo,City Commission,Committee of the Whole,A,Stephanie Hoffman,Commissioner,absent,minutes,
+2026-06-15-committee-of-the-whole,2026-06-15,City of Kalamazoo,City Commission,Committee of the Whole,A,Chris Praedel,Commissioner,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
+2026-06-15-committee-of-the-whole,2026-06-15,City of Kalamazoo,City Commission,Committee of the Whole,A,Alonzo Wilson,Commissioner,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
+2026-06-15-committee-of-the-whole,2026-06-15,City of Kalamazoo,City Commission,Committee of the Whole,A,Drew Duncan,Vice Mayor,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
+2026-06-15-committee-of-the-whole,2026-06-15,City of Kalamazoo,City Commission,Committee of the Whole,A,Jacqueline Slaby,Commissioner,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
+2026-07-06-business,2026-07-06,City of Kalamazoo,City Commission,Business Meeting,A,David Anderson,Mayor,yes,video,Voice vote with no dissent recorded; individual votes were not called.
+2026-07-06-business,2026-07-06,City of Kalamazoo,City Commission,Business Meeting,A,Jeanne Hess,Commissioner,yes,video,Voice vote with no dissent recorded; individual votes were not called.
+2026-07-06-business,2026-07-06,City of Kalamazoo,City Commission,Business Meeting,A,Stephanie Hoffman,Commissioner,absent,video,
+2026-07-06-business,2026-07-06,City of Kalamazoo,City Commission,Business Meeting,A,Chris Praedel,Commissioner,yes,video,Voice vote with no dissent recorded; individual votes were not called.
+2026-07-06-business,2026-07-06,City of Kalamazoo,City Commission,Business Meeting,A,Alonzo Wilson,Commissioner,yes,video,Voice vote with no dissent recorded; individual votes were not called.
+2026-07-06-business,2026-07-06,City of Kalamazoo,City Commission,Business Meeting,A,Drew Duncan,Vice Mayor,yes,video,Voice vote with no dissent recorded; individual votes were not called.
+2026-07-06-business,2026-07-06,City of Kalamazoo,City Commission,Business Meeting,A,Jacqueline Slaby,Commissioner,yes,video,Voice vote with no dissent recorded; individual votes were not called.
 2026-07-06-business,2026-07-06,City of Kalamazoo,City Commission,Business Meeting,G1,David Anderson,Mayor,yes,video,
 2026-07-06-business,2026-07-06,City of Kalamazoo,City Commission,Business Meeting,G1,Jeanne Hess,Commissioner,yes,video,
 2026-07-06-business,2026-07-06,City of Kalamazoo,City Commission,Business Meeting,G1,Stephanie Hoffman,Commissioner,absent,video,
@@ -1637,6 +1728,13 @@ folder,meeting_date,government,board,meeting,item,member,title,vote,source,note
 2026-07-20-committee-of-the-whole,2026-07-20,City of Kalamazoo,City Commission,Committee of the Whole,D2,Alonzo Wilson,Commissioner,yes,minutes,
 2026-07-20-committee-of-the-whole,2026-07-20,City of Kalamazoo,City Commission,Committee of the Whole,D2,Drew Duncan,Vice Mayor,yes,minutes,
 2026-07-20-committee-of-the-whole,2026-07-20,City of Kalamazoo,City Commission,Committee of the Whole,D2,Jacqueline Slaby,Commissioner,yes,minutes,
+2026-08-10-business,2026-08-10,City of Kalamazoo,City Commission,Business Meeting,A,David Anderson,Mayor,yes,video,Voice vote with no dissent recorded; individual votes were not called.
+2026-08-10-business,2026-08-10,City of Kalamazoo,City Commission,Business Meeting,A,Jeanne Hess,Commissioner,yes,video,Voice vote with no dissent recorded; individual votes were not called.
+2026-08-10-business,2026-08-10,City of Kalamazoo,City Commission,Business Meeting,A,Stephanie Hoffman,Commissioner,absent,video,
+2026-08-10-business,2026-08-10,City of Kalamazoo,City Commission,Business Meeting,A,Chris Praedel,Commissioner,yes,video,Voice vote with no dissent recorded; individual votes were not called.
+2026-08-10-business,2026-08-10,City of Kalamazoo,City Commission,Business Meeting,A,Alonzo Wilson,Commissioner,yes,video,Voice vote with no dissent recorded; individual votes were not called.
+2026-08-10-business,2026-08-10,City of Kalamazoo,City Commission,Business Meeting,A,Drew Duncan,Vice Mayor,yes,video,Voice vote with no dissent recorded; individual votes were not called.
+2026-08-10-business,2026-08-10,City of Kalamazoo,City Commission,Business Meeting,A,Jacqueline Slaby,Commissioner,absent,video,
 2026-08-10-business,2026-08-10,City of Kalamazoo,City Commission,Business Meeting,G1,David Anderson,Mayor,yes,video,
 2026-08-10-business,2026-08-10,City of Kalamazoo,City Commission,Business Meeting,G1,Jeanne Hess,Commissioner,yes,video,
 2026-08-10-business,2026-08-10,City of Kalamazoo,City Commission,Business Meeting,G1,Stephanie Hoffman,Commissioner,absent,video,
@@ -1763,6 +1861,13 @@ folder,meeting_date,government,board,meeting,item,member,title,vote,source,note
 2026-08-10-business,2026-08-10,City of Kalamazoo,City Commission,Business Meeting,H2,Alonzo Wilson,Commissioner,yes,video,
 2026-08-10-business,2026-08-10,City of Kalamazoo,City Commission,Business Meeting,H2,Drew Duncan,Vice Mayor,yes,video,
 2026-08-10-business,2026-08-10,City of Kalamazoo,City Commission,Business Meeting,H2,Jacqueline Slaby,Commissioner,absent,video,
+2026-08-10-committee-of-the-whole,2026-08-10,City of Kalamazoo,City Commission,Committee of the Whole,A,David Anderson,Mayor,yes,video,Voice vote with no dissent recorded; individual votes were not called.
+2026-08-10-committee-of-the-whole,2026-08-10,City of Kalamazoo,City Commission,Committee of the Whole,A,Jeanne Hess,Commissioner,yes,video,Voice vote with no dissent recorded; individual votes were not called.
+2026-08-10-committee-of-the-whole,2026-08-10,City of Kalamazoo,City Commission,Committee of the Whole,A,Stephanie Hoffman,Commissioner,absent,video,
+2026-08-10-committee-of-the-whole,2026-08-10,City of Kalamazoo,City Commission,Committee of the Whole,A,Chris Praedel,Commissioner,absent,video,
+2026-08-10-committee-of-the-whole,2026-08-10,City of Kalamazoo,City Commission,Committee of the Whole,A,Alonzo Wilson,Commissioner,yes,video,Voice vote with no dissent recorded; individual votes were not called.
+2026-08-10-committee-of-the-whole,2026-08-10,City of Kalamazoo,City Commission,Committee of the Whole,A,Drew Duncan,Vice Mayor,yes,video,Voice vote with no dissent recorded; individual votes were not called.
+2026-08-10-committee-of-the-whole,2026-08-10,City of Kalamazoo,City Commission,Committee of the Whole,A,Jacqueline Slaby,Commissioner,absent,video,
 2026-08-17-business,2026-08-17,City of Kalamazoo,City Commission,Business Meeting,G1,David Anderson,Mayor,yes,video,
 2026-08-17-business,2026-08-17,City of Kalamazoo,City Commission,Business Meeting,G1,Jeanne Hess,Commissioner,yes,video,
 2026-08-17-business,2026-08-17,City of Kalamazoo,City Commission,Business Meeting,G1,Stephanie Hoffman,Commissioner,yes,video,
@@ -2008,6 +2113,13 @@ folder,meeting_date,government,board,meeting,item,member,title,vote,source,note
 2026-09-08-business,2026-09-08,City of Kalamazoo,City Commission,Business Meeting,K2,Alonzo Wilson,Commissioner,yes,video,
 2026-09-08-business,2026-09-08,City of Kalamazoo,City Commission,Business Meeting,K2,Drew Duncan,Vice Mayor,yes,video,
 2026-09-08-business,2026-09-08,City of Kalamazoo,City Commission,Business Meeting,K2,Jacqueline Slaby,Commissioner,yes,video,
+2026-09-21-business,2026-09-21,City of Kalamazoo,City Commission,Business Meeting,A,David Anderson,Mayor,yes,video,Voice vote with no dissent recorded; individual votes were not called.
+2026-09-21-business,2026-09-21,City of Kalamazoo,City Commission,Business Meeting,A,Jeanne Hess,Commissioner,yes,video,Voice vote with no dissent recorded; individual votes were not called.
+2026-09-21-business,2026-09-21,City of Kalamazoo,City Commission,Business Meeting,A,Stephanie Hoffman,Commissioner,yes,video,Voice vote with no dissent recorded; individual votes were not called.
+2026-09-21-business,2026-09-21,City of Kalamazoo,City Commission,Business Meeting,A,Chris Praedel,Commissioner,yes,video,Voice vote with no dissent recorded; individual votes were not called.
+2026-09-21-business,2026-09-21,City of Kalamazoo,City Commission,Business Meeting,A,Alonzo Wilson,Commissioner,yes,video,Voice vote with no dissent recorded; individual votes were not called.
+2026-09-21-business,2026-09-21,City of Kalamazoo,City Commission,Business Meeting,A,Drew Duncan,Vice Mayor,yes,video,Voice vote with no dissent recorded; individual votes were not called.
+2026-09-21-business,2026-09-21,City of Kalamazoo,City Commission,Business Meeting,A,Jacqueline Slaby,Commissioner,absent,video,Not yet present: arrived after this vote (see the agenda-items note).
 2026-09-21-business,2026-09-21,City of Kalamazoo,City Commission,Business Meeting,G1,David Anderson,Mayor,yes,video,
 2026-09-21-business,2026-09-21,City of Kalamazoo,City Commission,Business Meeting,G1,Jeanne Hess,Commissioner,yes,video,
 2026-09-21-business,2026-09-21,City of Kalamazoo,City Commission,Business Meeting,G1,Stephanie Hoffman,Commissioner,yes,video,
@@ -2085,6 +2197,20 @@ folder,meeting_date,government,board,meeting,item,member,title,vote,source,note
 2026-09-21-business,2026-09-21,City of Kalamazoo,City Commission,Business Meeting,K1,Alonzo Wilson,Commissioner,yes,video,
 2026-09-21-business,2026-09-21,City of Kalamazoo,City Commission,Business Meeting,K1,Drew Duncan,Vice Mayor,yes,video,
 2026-09-21-business,2026-09-21,City of Kalamazoo,City Commission,Business Meeting,K1,Jacqueline Slaby,Commissioner,yes,video,
+2026-09-21-committee-of-the-whole,2026-09-21,City of Kalamazoo,City Commission,Committee of the Whole,A,David Anderson,Mayor,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
+2026-09-21-committee-of-the-whole,2026-09-21,City of Kalamazoo,City Commission,Committee of the Whole,A,Jeanne Hess,Commissioner,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
+2026-09-21-committee-of-the-whole,2026-09-21,City of Kalamazoo,City Commission,Committee of the Whole,A,Stephanie Hoffman,Commissioner,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
+2026-09-21-committee-of-the-whole,2026-09-21,City of Kalamazoo,City Commission,Committee of the Whole,A,Chris Praedel,Commissioner,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
+2026-09-21-committee-of-the-whole,2026-09-21,City of Kalamazoo,City Commission,Committee of the Whole,A,Alonzo Wilson,Commissioner,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
+2026-09-21-committee-of-the-whole,2026-09-21,City of Kalamazoo,City Commission,Committee of the Whole,A,Drew Duncan,Vice Mayor,yes,minutes,Voice vote with no dissent recorded; individual votes were not called.
+2026-09-21-committee-of-the-whole,2026-09-21,City of Kalamazoo,City Commission,Committee of the Whole,A,Jacqueline Slaby,Commissioner,absent,minutes,
+2026-10-05-business,2026-10-05,City of Kalamazoo,City Commission,Business Meeting,A,David Anderson,Mayor,yes,video,Voice vote with no dissent recorded; individual votes were not called.
+2026-10-05-business,2026-10-05,City of Kalamazoo,City Commission,Business Meeting,A,Jeanne Hess,Commissioner,yes,video,Voice vote with no dissent recorded; individual votes were not called.
+2026-10-05-business,2026-10-05,City of Kalamazoo,City Commission,Business Meeting,A,Stephanie Hoffman,Commissioner,yes,video,Voice vote with no dissent recorded; individual votes were not called.
+2026-10-05-business,2026-10-05,City of Kalamazoo,City Commission,Business Meeting,A,Chris Praedel,Commissioner,yes,video,Voice vote with no dissent recorded; individual votes were not called.
+2026-10-05-business,2026-10-05,City of Kalamazoo,City Commission,Business Meeting,A,Alonzo Wilson,Commissioner,absent,video,
+2026-10-05-business,2026-10-05,City of Kalamazoo,City Commission,Business Meeting,A,Drew Duncan,Vice Mayor,yes,video,Voice vote with no dissent recorded; individual votes were not called.
+2026-10-05-business,2026-10-05,City of Kalamazoo,City Commission,Business Meeting,A,Jacqueline Slaby,Commissioner,yes,video,Voice vote with no dissent recorded; individual votes were not called.
 2026-10-05-business,2026-10-05,City of Kalamazoo,City Commission,Business Meeting,F1,David Anderson,Mayor,yes,video,
 2026-10-05-business,2026-10-05,City of Kalamazoo,City Commission,Business Meeting,F1,Jeanne Hess,Commissioner,yes,video,
 2026-10-05-business,2026-10-05,City of Kalamazoo,City Commission,Business Meeting,F1,Stephanie Hoffman,Commissioner,yes,video,
@@ -2365,6 +2491,13 @@ folder,meeting_date,government,board,meeting,item,member,title,vote,source,note
 2026-11-09-business,2026-11-09,City of Kalamazoo,City Commission,Business Meeting,N1,Alonzo Wilson,Commissioner,yes,video,
 2026-11-09-business,2026-11-09,City of Kalamazoo,City Commission,Business Meeting,N1,Drew Duncan,Vice Mayor,yes,video,
 2026-11-09-business,2026-11-09,City of Kalamazoo,City Commission,Business Meeting,N1,Jacqueline Slaby,Commissioner,yes,video,
+2026-11-09-committee-of-the-whole,2026-11-09,City of Kalamazoo,City Commission,Committee of the Whole,A,David Anderson,Mayor,yes,video,Voice vote with no dissent recorded; individual votes were not called.
+2026-11-09-committee-of-the-whole,2026-11-09,City of Kalamazoo,City Commission,Committee of the Whole,A,Jeanne Hess,Commissioner,yes,video,Voice vote with no dissent recorded; individual votes were not called.
+2026-11-09-committee-of-the-whole,2026-11-09,City of Kalamazoo,City Commission,Committee of the Whole,A,Stephanie Hoffman,Commissioner,yes,video,Voice vote with no dissent recorded; individual votes were not called.
+2026-11-09-committee-of-the-whole,2026-11-09,City of Kalamazoo,City Commission,Committee of the Whole,A,Chris Praedel,Commissioner,yes,video,Voice vote with no dissent recorded; individual votes were not called.
+2026-11-09-committee-of-the-whole,2026-11-09,City of Kalamazoo,City Commission,Committee of the Whole,A,Alonzo Wilson,Commissioner,yes,video,Voice vote with no dissent recorded; individual votes were not called.
+2026-11-09-committee-of-the-whole,2026-11-09,City of Kalamazoo,City Commission,Committee of the Whole,A,Drew Duncan,Vice Mayor,yes,video,Voice vote with no dissent recorded; individual votes were not called.
+2026-11-09-committee-of-the-whole,2026-11-09,City of Kalamazoo,City Commission,Committee of the Whole,A,Jacqueline Slaby,Commissioner,absent,video,Not yet present: arrived after this vote (see the agenda-items note).
 2026-11-16-business,2026-11-16,City of Kalamazoo,City Commission,Business Meeting,G1,David Anderson,Mayor,yes,video,
 2026-11-16-business,2026-11-16,City of Kalamazoo,City Commission,Business Meeting,G1,Jeanne Hess,Commissioner,yes,video,
 2026-11-16-business,2026-11-16,City of Kalamazoo,City Commission,Business Meeting,G1,Stephanie Hoffman,Commissioner,yes,video,
@@ -2442,6 +2575,13 @@ folder,meeting_date,government,board,meeting,item,member,title,vote,source,note
 2026-11-16-business,2026-11-16,City of Kalamazoo,City Commission,Business Meeting,H1,Alonzo Wilson,Commissioner,yes,video,
 2026-11-16-business,2026-11-16,City of Kalamazoo,City Commission,Business Meeting,H1,Drew Duncan,Vice Mayor,yes,video,
 2026-11-16-business,2026-11-16,City of Kalamazoo,City Commission,Business Meeting,H1,Jacqueline Slaby,Commissioner,yes,video,
+2026-11-16-committee-of-the-whole,2026-11-16,City of Kalamazoo,City Commission,Committee of the Whole,A,David Anderson,Mayor,yes,video,Voice vote with no dissent recorded; individual votes were not called.
+2026-11-16-committee-of-the-whole,2026-11-16,City of Kalamazoo,City Commission,Committee of the Whole,A,Jeanne Hess,Commissioner,yes,video,Voice vote with no dissent recorded; individual votes were not called.
+2026-11-16-committee-of-the-whole,2026-11-16,City of Kalamazoo,City Commission,Committee of the Whole,A,Stephanie Hoffman,Commissioner,yes,video,Voice vote with no dissent recorded; individual votes were not called.
+2026-11-16-committee-of-the-whole,2026-11-16,City of Kalamazoo,City Commission,Committee of the Whole,A,Chris Praedel,Commissioner,yes,video,Voice vote with no dissent recorded; individual votes were not called.
+2026-11-16-committee-of-the-whole,2026-11-16,City of Kalamazoo,City Commission,Committee of the Whole,A,Alonzo Wilson,Commissioner,yes,video,Voice vote with no dissent recorded; individual votes were not called.
+2026-11-16-committee-of-the-whole,2026-11-16,City of Kalamazoo,City Commission,Committee of the Whole,A,Drew Duncan,Vice Mayor,yes,video,Voice vote with no dissent recorded; individual votes were not called.
+2026-11-16-committee-of-the-whole,2026-11-16,City of Kalamazoo,City Commission,Committee of the Whole,A,Jacqueline Slaby,Commissioner,absent,video,Not yet present: arrived after this vote (see the agenda-items note).
 2026-11-23-special-business,2026-11-23,City of Kalamazoo,City Commission,Special Business Meeting,D1,David Anderson,Mayor,yes,video,
 2026-11-23-special-business,2026-11-23,City of Kalamazoo,City Commission,Special Business Meeting,D1,Jeanne Hess,Commissioner,yes,video,
 2026-11-23-special-business,2026-11-23,City of Kalamazoo,City Commission,Special Business Meeting,D1,Stephanie Hoffman,Commissioner,yes,video,

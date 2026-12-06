@@ -19,9 +19,9 @@ Files in this folder:
   agenda.txt      full agenda text
   public-comment.csv  one row per public comment speaker (18 rows): 11 in general public comment, 1 in public hearing F1 (PY 2025 HUD CAPER), 1 in agenda item H1 (116 W Cedar right-of-way), 1 in agenda item H2 (Arcadia Creek Festival Place grant), 1 in agenda item H3 (data center moratorium), 3 in agenda item K1 (surveillance technology contracts)
   public-comment-topics.csv  one row per topic each speaker mentioned (52 rows), with time and exact quote
-  agenda-items.csv    one row per agenda item (16 rows): outcome, vote, mover, video times, minutes page, packet pages
+  agenda-items.csv    one row per agenda item (17 rows): outcome, vote, mover, video times, minutes page, packet pages
   attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
-  votes.csv           one row per Commissioner per vote (77 rows), worked out from the counts and names in agenda-items.csv
+  votes.csv           one row per Commissioner per vote (84 rows), worked out from the counts and names in agenda-items.csv
   appointments.csv    one row per board appointment or reappointment (2 rows), from the agenda item titles
   commissioner-comments.csv one row per topic in commissioner comments (11 rows), with time and exact quote
   packet/         full agenda packet split into 14 agenda items and 30 attachments; see packet/index.csv

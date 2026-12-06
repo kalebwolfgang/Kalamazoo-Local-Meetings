@@ -22,17 +22,18 @@ Files in this folder:
   minutes.txt     full minutes text (scanned original, checked by hand)
   public-comment.csv  one row per public comment speaker (10 rows): 4 in general public comment, 6 in agenda item H1 (MDOT Safe Routes to School contract)
   public-comment-topics.csv  one row per topic each speaker mentioned (36 rows), with time and exact quote
-  agenda-items.csv    one row per agenda item (21 rows): outcome, vote, mover, video times, minutes page, packet pages
+  agenda-items.csv    one row per agenda item (23 rows): outcome, vote, mover, video times, minutes page, packet pages
   attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
-  votes.csv           one row per Commissioner per vote (112 rows), worked out from the counts and names in agenda-items.csv
+  votes.csv           one row per Commissioner per vote (126 rows), worked out from the counts and names in agenda-items.csv
   appointments.csv    one row per board appointment or reappointment (5 rows), from the agenda item titles
   commissioner-comments.csv one row per topic in commissioner comments (12 rows), with time and exact quote
   packet/         full agenda packet split into 16 agenda items and 27 attachments; see packet/index.csv
 
 Notes:
-  Staff record issue: consent item G8 is printed as "$171,00.00" in both the agenda and the minutes, which is not a valid dollar amount.
-  Possible staff record issue: the Safe Routes to School presentation slides were filed with the meeting papers (per minutes) but are not in the packet or posted on CivicClerk. This is only possible: "filed with the papers" may mean the Clerk's paper file, so it is not clear it was meant to be posted online.
+  Staff record issue: the minutes record the second motion under "Commissioners Excused" (Commissioner Praedel, seconded by Commissioner Wilson, to excuse the absence of Vice Mayor Duncan from the 5:00 p.m. Committee of the Whole) but give no result, while the motion before it ends "With a voice vote the motion passed." On video the motion passed by voice vote (0:01:28 to 0:01:39). Who made it: the City Clerk's Office (minutes CC-2026-12, signed by City Clerk Scott A. Borling). Who approved it: the City Commission approved the minutes on April 6, 2026.
+  Staff record issue: Consent item G8 is printed as "$171,00.00" in both the agenda and the minutes, which is not a valid dollar amount.
   Possible staff record issue: the minutes were approved on 2026-04-06, but CivicClerk lists them as published on 2026-04-28, along with every set of minutes from January 5 to April 6. This may be a re-upload date; the first posting date is not shown.
+  Possible staff record issue: The Safe Routes to School presentation slides were filed with the meeting papers (per minutes) but are not in the packet or posted on CivicClerk. Only possible: "filed with the papers" may mean the Clerk's paper file, so it is not clear it was meant to be posted online.
   Possible staff record issue: CivicClerk lists the agenda packet as published on the day of the meeting. This may be a re-upload date; the first posting date is not shown.
   Commissioner Slaby was absent and excused (per minutes).
   The two anonymous speakers did not give names on video. They are matched to the minutes by speaking order.

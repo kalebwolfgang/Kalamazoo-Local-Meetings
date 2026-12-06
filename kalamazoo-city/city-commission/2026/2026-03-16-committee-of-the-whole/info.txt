@@ -22,7 +22,7 @@ Files in this folder:
   minutes.txt     full minutes text (scanned original, checked by hand)
   public-comment.csv  one row per public comment speaker (3 rows)
   public-comment-topics.csv  one row per topic each speaker mentioned (7 rows), with time and exact quote
-  agenda-items.csv    one row per agenda item (1 rows): outcome, vote, mover, video times, minutes page, packet pages
+  agenda-items.csv    one row per agenda item (2 rows): outcome, vote, mover, video times, minutes page, packet pages
   attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
   votes.csv           one row per Commissioner per vote (0 rows), worked out from the counts and names in agenda-items.csv
   appointments.csv    one row per board appointment or reappointment (0 rows), from the agenda item titles
