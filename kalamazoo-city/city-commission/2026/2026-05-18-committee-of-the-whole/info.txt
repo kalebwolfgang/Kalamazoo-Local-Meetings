@@ -11,7 +11,7 @@ Video: https://www.youtube.com/watch?v=-B3xkj9lY8k
 Note: the meeting starts about 2 minutes and 14 seconds into the video.
 
 Agenda: https://kalamazoomi.portal.civicclerk.com/event/2571/files/agenda/5059
-Agenda packet: none posted (the whole meeting was a closed session)
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/2571/files/agenda/5060 (same as the agenda, no attachments; not stored separately)
 Minutes: https://kalamazoomi.portal.civicclerk.com/event/2571/files/agenda/5074
 Minutes document number: CC-2026-19
 Minutes approved: 2026-06-01 (consent item G11 at the June 1, 2026 Business Meeting, per the June 1 minutes); the posted copy is still the unsigned DRAFT
@@ -19,7 +19,7 @@ Minutes approved: 2026-06-01 (consent item G11 at the June 1, 2026 Business Meet
 Files in this folder:
   transcript.txt  cleaned YouTube automatic captions; 14 blocks, each sentence timestamped (29 timestamps)
   agenda.txt      full agenda text
-  minutes.txt     full minutes text (scanned original, checked by hand)
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
   public-comment.csv  one row per public comment speaker (0 rows)
   public-comment-topics.csv  one row per topic each speaker mentioned (0 rows), with time and exact quote
   agenda-items.csv    one row per agenda item (1 rows): outcome, vote, mover, video times, minutes page, packet pages
@@ -29,9 +29,9 @@ Files in this folder:
   commissioner-comments.csv one row per topic in commissioner comments (0 rows), with time and exact quote
 
 Notes:
-  Staff record issue: the Commission approved these minutes on 2026-06-01 (consent item G11 at the June 1, 2026 Business Meeting, per the June 1 minutes), but the copy posted on CivicClerk is still the unsigned DRAFT with a blank approval date (checked 2026-11-28).
+  Staff record issue: The Commission approved these minutes on 2026-06-01 (consent item G11 at the June 1, 2026 Business Meeting, per the June 1 minutes), but the copy posted on CivicClerk is still the unsigned DRAFT with a blank approval date (checked 2026-12-06; CivicClerk shows it published 2026-05-19). Who made it: the City Clerk's Office (the minutes carry City Clerk Scott A. Borling's typed signature line, unsigned). Who approved it: the City Commission approved the May 18 minutes on June 1, 2026 (consent item G11, 7-0, moved by Commissioner Slaby and seconded by Vice Mayor Duncan, per the June 1 minutes); the posted copy was not replaced.
   All seven commissioners were present (per minutes).
-  The whole meeting was a closed session to discuss pending litigation and an attorney-client privileged communication, so there was no agenda packet. The Commission did not return to open session; the meeting adjourned at 5:02 PM.
+  The whole meeting was a closed session to discuss pending litigation and an attorney-client privileged communication. The posted agenda packet is the 2-page agenda with page footers, with no attachments. The Commission did not return to open session; the meeting adjourned at 5:02 PM.
   No one spoke during public comment (per minutes), so public-comment.csv and public-comment-topics.csv have headers only.
 
 Related meeting: 2026-05-18-business (7:00 PM, same day)
