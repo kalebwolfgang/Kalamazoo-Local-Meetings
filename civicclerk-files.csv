@@ -361,10 +361,10 @@ file_id,civicclerk_event,folder,file,published_on,checked_on
 4821,2532,2026-03-02-business,agenda packet,2026-03-02,2026-11-30
 4835,2580,2026-03-14-retreat,agenda,2026-03-12,2026-11-30
 4836,2580,2026-03-14-retreat,agenda packet,2026-03-12,2026-11-30
-4839,2569,2026-03-16-committee-of-the-whole,agenda,2026-03-12,2026-11-30
-4840,2569,2026-03-16-committee-of-the-whole,agenda packet,2026-03-12,2026-11-30
-4856,2556,2026-03-16-business,agenda,2026-03-13,2026-11-30
-4863,2556,2026-03-16-business,agenda packet,2026-03-16,2026-11-30
+4839,2569,2026-03-16-committee-of-the-whole,agenda,2026-03-12,2026-12-06
+4840,2569,2026-03-16-committee-of-the-whole,agenda packet,2026-03-12,2026-12-06
+4856,2556,2026-03-16-business,agenda,2026-03-13,2026-12-06
+4863,2556,2026-03-16-business,agenda packet,2026-03-16,2026-12-06
 4922,2533,2026-04-06-business,agenda,2026-04-02,2026-12-06
 4928,2545,2026-04-06-committee-of-the-whole,agenda,2026-04-02,2026-12-06
 4929,2545,2026-04-06-committee-of-the-whole,agenda packet,2026-04-02,2026-12-06
@@ -379,13 +379,13 @@ file_id,civicclerk_event,folder,file,published_on,checked_on
 4982,2531,2026-02-02-business,minutes,2026-04-28,2026-11-30
 4983,2555,2026-02-16-business,minutes,2026-04-28,2026-11-30
 4984,2532,2026-03-02-business,minutes,2026-04-28,2026-11-30
-4985,2556,2026-03-16-business,minutes,2026-04-28,2026-11-30
+4985,2556,2026-03-16-business,minutes,2026-04-28,2026-12-06
 4986,2533,2026-04-06-business,minutes,2026-04-28,2026-12-06
 4987,2542,2026-01-05-committee-of-the-whole,minutes,2026-04-28,2026-11-30
 4988,2543,2026-02-02-committee-of-the-whole,minutes,2026-04-28,2026-11-30
 4989,2568,2026-02-16-committee-of-the-whole,minutes,2026-04-28,2026-11-30
 4990,2544,2026-03-02-committee-of-the-whole,minutes,2026-04-28,2026-11-30
-4991,2569,2026-03-16-committee-of-the-whole,minutes,2026-04-28,2026-11-30
+4991,2569,2026-03-16-committee-of-the-whole,minutes,2026-04-28,2026-12-06
 4992,2545,2026-04-06-committee-of-the-whole,minutes,2026-04-28,2026-12-06
 5009,2546,2026-05-11-committee-of-the-whole,agenda,2026-05-07,2026-12-06
 5010,2546,2026-05-11-committee-of-the-whole,agenda packet,2026-05-07,2026-12-06

@@ -10,3 +10,9 @@ Pages 86-114 (H1 MDOT contract 25-5691, scanned): every page was read against it
 Pages 12, 59, 67 and 77 have little text; they are the short second pages of agenda reports, a budget table page and the short last page of minutes.
 
 Rechecked 2026-12-01: five small misreadings in H1 that the first check missed were fixed against the page images (page 96 list letter "e.", page 98 "SECTION II" and "shall", page 103 list letter "e.", page 111 a semicolon, page 112 two periods and a stray dash).
+
+Audit of 2026-12-06 (every packet page compared with the PDF text, and every page image looked at):
+- Pages 86-114 (H1 MDOT contract, scanned) compared word by word with a fresh text reading of the page images at 300 dpi; every difference was checked on the image and the archive text was right. Page 93: the small print in the REVIEWED stamp ("By Larry Doyle at 11:37 am, 1/22/26") typed in.
+- Map summaries (added 2026-12-06): page 83 (DLZ construction plan sheet C-113, Howard Street crossing) has a "Summary:" line written by hand from the page image; its own text layer reads the drawing labels out of order.
+- G11 budget tables (pages 29-63) added up: every form's rows give its net change (a few differ by under $1 from whole-dollar rounding), the fund totals in both resolutions match the forms, the capital carryforward schedule adds to $243,197,898.57 and the Foundation for Excellence schedule to $4,912,263. Page 55 has one row with no "Budget After Amendment" figure (see audit.csv).
+- Amounts in the G1 to G10 and H1 agenda reports checked against the titles (G5 has "$165,9000" and G8 "$171,00.00"; see audit.csv).
