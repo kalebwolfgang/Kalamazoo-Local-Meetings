@@ -1,5 +1,9 @@
 # Hand corrections to software-read pages in this packet
-# Slide pages with charts were read by software. Chart numbers may contain errors; check the original before quoting them.
+# Slide pages were read against the page images on 2026-12-06; chart values were typed in by hand as labeled (or marked approximate where the chart has no labels).
 # The page below had no text the software could read, so the words on it were typed in by hand.
 
 D01-economic-development-2025-report--01-presentation-slides-economic-development-2026-repo.txt, packet page 33: closing slide. Typed in by hand from the page image.
+
+Audit of 2026-12-06 (every slide read against the page image at full size):
+D01-economic-development-2025-report--01-presentation-slides-economic-development-2026-repo.txt, packet pages 7, 9, 15, 16, 17, 19, 20, 21, 22, 23, 24, 27, 31: retyped or put in order from the page images (pages 9, 19, 20, 21, 22 and 23 are charts; page 24 a diagram). Photo descriptions added in brackets on pages 3, 5, 6, 7, 10, 11, 12, 13, 14, 15, 16, 17, 26, 27 and 30, and logos noted on pages 25 and 32.
+Checks: the page 9 pie adds to 100%; the page 19 race chart labels add to 99% (rounding); the page 21 and 23 pies add to 100%; page 28 events 14 + 40 + 6 = 60; page 29 sessions 3 + 6 + 1 = 10. Page 22 repeats page 21, and page 28 calls 157 to 255 repeat attendees a "20% increase" (see audit.csv).

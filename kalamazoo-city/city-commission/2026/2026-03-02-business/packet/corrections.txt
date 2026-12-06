@@ -1,8 +1,14 @@
 # Hand corrections to software-read pages in this packet
-# No budget tables in this packet needed checking against totals.
+# Amounts in the agenda reports were checked against the titles on 2026-12-06 (G1, G2, G5, G9, G11, G13 and H3 add up; see the end of this file).
 # The pages below were a map or blank pages. Software turned them into unreadable or no text, so that text was replaced.
 
 H02-b-nez-resolution--02-b-nez-resolution.txt, packet page 53: map. Readable labels typed in by hand from the page image.
-H03-cops-hiring-grant--03-award-details-faw-189271.txt, packet pages 79, 83, 86: blank pages. Marked as blank.
+H03-cops-hiring-grant--03-award-details-faw-189271.txt, packet pages 79 and 83: blank pages. Marked as blank. Page 86 has only "$0" at the top (corrected on 2026-12-06; it had been marked blank).
 
 Map summaries (added 2026-11-30): page 53 (maps, aerial photos, site plans or survey drawings) have a "Summary:" line written by hand from the page image, saying what the map is and what it shows.
+
+Audit of 2026-12-06 (every packet page compared with the PDF text, and every page image looked at):
+G14-milbocker-sound-wall-entry--02-temporary-property-right-of-entry-agreement-for-pa.txt, packet page 36: scanned page. Checked against the page image; "12th" restored, and the signature block and the handwritten date (1/29/26) typed in by hand. The City side is not signed.
+H02-b-nez-resolution--02-b-nez-resolution.txt, packet page 53: map summary rewritten from the full-size image (the earlier one placed Heilman Ct south of the district; it meets S Burdick St from the east), street labels, map sources and the printed page number 1 added. The February 2, 2026 packet (page 10) carries the same earlier summary.
+H03-cops-hiring-grant--03-award-details-faw-189271.txt, packet page 86: "$0" typed in (it had been marked blank).
+Agenda report amounts: G1 $36,750 + $12,250 = $49,000; G2 $52,000 + $50,500 = $102,500; G5 $122,516 + $235,363 = $357,879; G9 $78,000 + 36 months x $6,500 = $312,000; G11 $174,745 + $38,255 + $124,439 + $88,561 = $426,000; G13 the three new salaries less 4.5%, 4.5% and 4.0% give increases that add to $18,152.91, a cent from the $18,152.92 in the report (rounding); H3 $1,250,000 + $270,000 = $1,520,000.
