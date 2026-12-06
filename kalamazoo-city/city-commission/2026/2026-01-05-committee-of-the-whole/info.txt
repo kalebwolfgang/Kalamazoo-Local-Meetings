@@ -21,7 +21,7 @@ Files in this folder:
   agenda.txt      full agenda text
   minutes.txt     full minutes text (scanned original, checked by hand)
   public-comment.csv  one row per public comment speaker (3 rows): name and topic from the minutes, video time, minutes page
-  public-comment-topics.csv  one row per topic each speaker mentioned (11 rows), with time and exact quote
+  public-comment-topics.csv  one row per topic each speaker mentioned (12 rows), with time and exact quote
   agenda-items.csv    one row per agenda item (1 row): outcome, video time, minutes page
   attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
   votes.csv           one row per Commissioner per vote (0 rows), worked out from the counts and names in agenda-items.csv
@@ -29,7 +29,7 @@ Files in this folder:
   commissioner-comments.csv one row per topic in commissioner comments (0 rows), with time and exact quote
 
 Notes:
-  Possible staff record issue: the training slides were filed with the meeting papers (per minutes) but are not in the packet or posted on CivicClerk. This is only possible: "filed with the papers" may mean the Clerk's paper file, so it is not clear it was meant to be posted online.
-  Possible staff record issue: the minutes were approved on 2026-02-16, but CivicClerk lists them as published on 2026-04-28, along with every set of minutes from January 5 to April 6. This may be a re-upload date; the first posting date is not shown.
+  Possible staff record issue: the minutes were approved on 2026-02-16, but CivicClerk lists them as published on 2026-04-28 at 10:50 AM Eastern time, along with every set of minutes from January 5 to April 6, 2026. This is only possible: the date may be a re-upload, and the first posting date is not shown. Who made it: the minutes were prepared and signed by City Clerk Scott A. Borling; CivicClerk postings are made by the City Clerk's Office (the record does not name the person). Who approved it: the City Commission approved the minutes 6-0, 1 absent, on 2026-02-16 (consent item G18).
+  Possible staff record issue: the minutes say a copy of the slides from the presentation "Planning Commission & Zoning Board of Appeals Training" by Deputy Director Christina Anderson and Assistant City Attorney Charlie Bear was filed with the papers for the meeting, but the slides are not in the agenda packet (which is the agenda only) or posted on CivicClerk. This is only possible: "filed with the papers" may mean the Clerk's paper file, so it is not clear it was meant to be posted online. Who made it: the slides were presented by Christina Anderson and Charlie Bear; the minutes were prepared and signed by City Clerk Scott A. Borling. Who approved it: the City Commission approved the minutes 6-0, 1 absent, on 2026-02-16.
 
 Related meeting: 2026-01-05-business (7:00 PM, same day)

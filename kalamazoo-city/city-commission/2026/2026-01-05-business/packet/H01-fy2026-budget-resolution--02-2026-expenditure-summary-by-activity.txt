@@ -3,7 +3,8 @@
 # Packet pages 81-86 of the January 5, 2026 Business Meeting agenda packet. Full text, not summarized.
 
 --- packet page 81 ---
-[scanned page, text read by software: may contain small errors]
+
+[scanned page, text read by software, then checked against the page image on 2026-12-06; every amount was compared with the City budget book table 9.3 (the 2024 Actuals, 2025 Adopted and 2026 Proposed columns all match) and each group total was added up from its lines (all within $1 rounding); the 2025 Amended column, which differs from the book because this report was exported on a later date, adds up the same way.]
 
 12/12/25, 11:12 AM Kalamazoo / FY26 Proposed Budget for Budget Book
 FY26 Proposed Budget for Budget Book
@@ -14,7 +15,7 @@ v CAPITAL OUTLAY 62,735,765 331,327,079 180,839,248 128,184,371
 
 > 904 - CAPITAL IMPROVEMENT - WATER 32,491,205 219,886,323 143,268,250 42,803,000
 
->» 902 - CAPITAL IMPROVEMENT - STREETS 11,612,453 36,535,337 16,420,200 56,309,831
+> 902 - CAPITAL IMPROVEMENT - STREETS 11,612,453 36,535,337 16,420,200 56,309,831
 
 > 903 - CAPITAL IMPROVEMENT - WASTEWATER 13,250,369 40,616,280 12,269,688 26,286,250
 
@@ -27,7 +28,7 @@ v PUBLIC WORKS - UTILITIES 56,323,144 63,949,666 63,198,269 65,732,722
 
 > 536 - WATER AND SEWER SYSTEMS 11,437,106 13,951,016 14,002,467 14,251,830
 
-> 561 - WATER OPERATIONS (PUMPING/SUPPLY) 5,948,692 7,533,541 [corrected by hand from page image] 7,318,971 7,692,007
+> 561 - WATER OPERATIONS (PUMPING/SUPPLY) 5,948,692 7,533,541 7,318,971 7,692,007
 
 > 562 - WATER DISTRIBUTION 6,997,400 6,199,591 6,087,463 6,456,111
 
@@ -59,14 +60,17 @@ v PUBLIC WORKS 9,517,374 21,185,394 9,396,180 10,087,049
 
 > 443 - FORESTRY 345,515 447,146 447,146 578,738
 
->» 441 - PUBLIC WORKS 362,096 441,688 441,688 490,420
+> 441 - PUBLIC WORKS 362,096 441,688 441,688 490,420
 
->» 592 - WEATHER & EMERGENCY EVENTS 0 0 0 218,300
+> 592 - WEATHER & EMERGENCY EVENTS 0 0 0 218,300
 
-https://controlpanel.opengov.com/reports#/kalamazoocity/1 62203/accountType=expenses&embed=n&breakdown=2a313b4/-fec-4b05-9811-2fa68 /c6626c&currentYearAmount=cumulative&currsAty gag 4. of 5(S0
+https://controlpanel.opengov.com/reports#/kalamazoocity/162203/accountType=expenses&embed=n&breakdown=2a3f3b47-ffec-4b05-9811-2fa687c6626c&currentYearAmount=cumulative&currentYear...   1/6
+
+                                                                                          Page 81 of 500
 
 --- packet page 82 ---
-[scanned page, text read by software: may contain small errors]
+
+[scanned page, text read by software, then checked against the page image on 2026-12-06; every amount was compared with the City budget book table 9.3 (the 2024 Actuals, 2025 Adopted and 2026 Proposed columns all match) and each group total was added up from its lines (all within $1 rounding); the 2025 Amended column, which differs from the book because this report was exported on a later date, adds up the same way.]
 
 12/12/25, 11:12 AM Kalamazoo / FY26 Proposed Budget for Budget Book
 
@@ -76,7 +80,7 @@ https://controlpanel.opengov.com/reports#/kalamazoocity/1 62203/accountType=expe
 
 v PUBLIC WORKS - STREETS 7,312,406 7,734,982 7,629,002 8,312,940
 
->» 449 - STREET DEPARTMENT (ACT 51) 3,092,942 3,075,936 3,025,936 2,865,073
+> 449 - STREET DEPARTMENT (ACT 51) 3,092,942 3,075,936 3,025,936 2,865,073
 
 > 450 - ROUTINE AND PREVENTIVE MAINTENANCE 1,946,048 2,458,447 2,458,447 1,949,182
 
@@ -135,10 +139,14 @@ v GENERAL GOVERNMENT 10,934,174 11,882,855 3,023,610 946,335
 > 238 - GENERAL GOVERNMENT GRANTS 79,505 66,477 0 0
 
 > 272 - EMERGENCY RECOVERY 0 1,000 1,000 650
-https://controlpanel.opengov.com/reports#/kalamazoocity/1 62203/accountType=expenses&embed=n&breakdown=2a3'3b4/-fec-4b05-9811-2fa68 /c6626c&currentYearAmount=cumulative&currsAty gag > of BCS
+
+https://controlpanel.opengov.com/reports#/kalamazoocity/162203/accountType=expenses&embed=n&breakdown=2a3f3b47-ffec-4b05-9811-2fa687c6626c&currentYearAmount=cumulative&currentYear...   2/6
+
+                                                                                          Page 82 of 500
 
 --- packet page 83 ---
-[scanned page, text read by software: may contain small errors]
+
+[scanned page, text read by software, then checked against the page image on 2026-12-06; every amount was compared with the City budget book table 9.3 (the 2024 Actuals, 2025 Adopted and 2026 Proposed columns all match) and each group total was added up from its lines (all within $1 rounding); the 2025 Amended column, which differs from the book because this report was exported on a later date, adds up the same way.]
 
 12/12/25, 11:12 AM Kalamazoo / FY26 Proposed Budget for Budget Book
 
@@ -156,9 +164,9 @@ v PUBLIC SAFETY 38,285,440 44,867,202 40,440,379 41,332,056
 
 > 348 - CRIMINAL INVESTIGATION DIVISION 3,624,979 3,542,936 3,542,936 4,037,256
 
-> 346 - PUBLIC SAFETY COPS 2,599,894 [corrected by hand from page image] 2,677,461 2,677,461 3,156,439
+> 346 - PUBLIC SAFETY COPS 2,599,894 2,677,461 2,677,461 3,156,439
 
->» 345 - PUBLIC SAFETY DEPARTMENT 2,146,159 2,644,328 2,286,861 2,286,769
+> 345 - PUBLIC SAFETY DEPARTMENT 2,146,159 2,644,328 2,286,861 2,286,769
 
 > 404 - PUBLIC SAFETY MICHIGAN GRANTS 0 1,896,132 1,033,000 0
 
@@ -176,7 +184,7 @@ v PUBLIC SAFETY 38,285,440 44,867,202 40,440,379 41,332,056
 
 > 402 - PUBLIC SAFETY FEDERAL COPS GRANTS 0 130,000 0 0
 
-vy COMMUNITY PLANNING & ECONOMIC DEVELOPMENT 9,208,998 19,583,313 6,487,634 7,466,066
+v COMMUNITY PLANNING & ECONOMIC DEVELOPMENT 9,208,998 19,583,313 6,487,634 7,466,066
 
 v HEALTH AND WELFARE 3,338,190 11,431,224 199,502 154,205
 
@@ -207,10 +215,14 @@ v COMMUNITY DEVELOPMENT 2,308,754 4,392,530 2,624,867 2,931,194
 v PUBLIC WORKS 1,718,257 1,970,903 1,970,903 2,026,707
 
 > 571 - PARKING 1,718,257 1,970,903 1,970,903 2,026,707
-https://controlpanel.opengov.com/reports#/kalamazoocity/1 62203/accountType=expenses&embed=n&breakdown=2a313b4/-fec-4b05-9811-2fa68 /c6626c&currentYearAmount=cumulative&currsAty gags of BO
+
+https://controlpanel.opengov.com/reports#/kalamazoocity/162203/accountType=expenses&embed=n&breakdown=2a3f3b47-ffec-4b05-9811-2fa687c6626c&currentYearAmount=cumulative&currentYear...   3/6
+
+                                                                                          Page 83 of 500
 
 --- packet page 84 ---
-[scanned page, text read by software: may contain small errors]
+
+[scanned page, text read by software, then checked against the page image on 2026-12-06; every amount was compared with the City budget book table 9.3 (the 2024 Actuals, 2025 Adopted and 2026 Proposed columns all match) and each group total was added up from its lines (all within $1 rounding); the 2025 Amended column, which differs from the book because this report was exported on a later date, adds up the same way.]
 
 12/12/25, 11:12 AM Kalamazoo / FY26 Proposed Budget for Budget Book
 
@@ -238,7 +250,7 @@ v GENERAL GOVERNMENT 6,033,879 6,577,726 6,577,726 6,699,477
 
 v FOUNDATION FOR EXCELLENCE 3,285,752 6,812,952 5,000,000 5,016,000
 
-vy COMMUNITY DEVELOPMENT 3,285,752 6,812,952 5,000,000 5,016,000
+v COMMUNITY DEVELOPMENT 3,285,752 6,812,952 5,000,000 5,016,000
 
 > 740 - FOUNDATION FOR EXCELLENCE 3,285,752 6,812,952 5,000,000 5,016,000
 
@@ -266,9 +278,9 @@ v RECREATION AND CULTURE 3,812,898 7,651,343 3,644,640 3,617,428
 
 > 775 - PARKS & RECREATION ANNUAL GRANT PROGRAMS 0 0 0 0
 
-vy MANAGEMENT SERVICES 3,914,221 4,434,173 4,390,361 4,609,804
+v MANAGEMENT SERVICES 3,914,221 4,434,173 4,390,361 4,609,804
 
-vy MANAGEMENT SERVICES 3,914,221 4,434,173 4,390,361 4,609,804
+v MANAGEMENT SERVICES 3,914,221 4,434,173 4,390,361 4,609,804
 
 > 253 - TREASURER 813,563 860,327 860,327 957,180
 
@@ -279,25 +291,28 @@ vy MANAGEMENT SERVICES 3,914,221 4,434,173 4,390,361 4,609,804
 > 257 - ASSESSOR 551,731 618,579 618,579 618,967
 
 > 233 - PURCHASING 528,154 607,713 582,901 606,370
-https://controlpanel.opengov.com/reports#/kalamazoocity/1 62203/accountType=expenses&embed=n&breakdown=2a3'3b47-fec-4b05-9811-2fa68 /c6626c&currentYearAmount=cumulative&curreAly gag 4 of KOS
+
+https://controlpanel.opengov.com/reports#/kalamazoocity/162203/accountType=expenses&embed=n&breakdown=2a3f3b47-ffec-4b05-9811-2fa687c6626c&currentYearAmount=cumulative&currentYear...   4/6
+
+                                                                                          Page 84 of 500
 
 --- packet page 85 ---
-[scanned page, text read by software: may contain small errors]
-[corrected by hand from page image: the row '210 - MANAGEMENT SERVICES 355,861 395,731 376,731 391,664' was unreadable to software]
+
+[scanned page, text read by software, then checked against the page image on 2026-12-06; every amount was compared with the City budget book table 9.3 (the 2024 Actuals, 2025 Adopted and 2026 Proposed columns all match) and each group total was added up from its lines (all within $1 rounding); the 2025 Amended column, which differs from the book because this report was exported on a later date, adds up the same way.]
 
 12/12/25, 11:12 AM Kalamazoo / FY26 Proposed Budget for Budget Book
 
 2024 Actuals 2025 Amended Budget 2025 Adopted Budget 2026 Proposed Budget
 
-> 210 - MANAGEMENT SERVICES 355,861 SIS) 1/0) 376,731 391,664
+> 210 - MANAGEMENT SERVICES 355,861 395,731 376,731 391,664
 
 > 237 - GRANTS MANAGEMENT DIVISION 215,700 315,794 315,794 328,124
 
 > 212 - BUDGET DEPARTMENT/DIRECTOR 150,831 245,372 245,372 259,193
 
->» 247 - BOARD OF REVIEW 0 3,700 3,700 4,200
+> 247 - BOARD OF REVIEW 0 3,700 3,700 4,200
 
-vy KALAMAZOO MUNICIPAL GOLF 3,080,235 2,429,254 2,429,254 2,889,889
+v KALAMAZOO MUNICIPAL GOLF 3,080,235 2,429,254 2,429,254 2,889,889
 
 v RECREATION AND CULTURE 3,080,235 2,429,254 2,429,254 2,889,889
 
@@ -317,7 +332,7 @@ v GENERAL GOVERNMENT 1,586,161 1,493,698 1,493,698 1,882,777
 
 > 262 - ELECTIONS 1,046,575 910,898 910,898 1,295,100
 
->» 215 - CLERK 357,603 366,937 366,937 384,227
+> 215 - CLERK 357,603 366,937 366,937 384,227
 
 > 216 - RECORDS 181,983 215,863 215,863 203,450
 
@@ -335,7 +350,7 @@ v GENERAL GOVERNMENT 1,044,727 1,234,279 1,084,279 1,218,623
 
 > 266 - CITY ATTORNEY 1,044,727 1,234,279 1,084,279 1,218,623
 
-vy 311 CUSTOMER SERVICE 750,851 821,538 821,538 872,738
+v 311 CUSTOMER SERVICE 750,851 821,538 821,538 872,738
 
 v GENERAL GOVERNMENT 750,851 821,538 821,538 872,738
 
@@ -352,16 +367,20 @@ v CITY COMMISSION 227,251 324,141 199,880 199,880
 v GENERAL GOVERNMENT 227,251 324,141 199,880 199,880
 
 > 101 - CITY COMMISSION 227,251 324,141 199,880 199,880
-https://controlpanel.opengov.com/reports#/kalamazoocity/1 62203/accountType=expenses&embed=n&breakdown=2a3'3b4/-fec-4b05-9811-2fa68 /c6626c&currentYearAmount=cumulative&currsAty gags of BGO
+
+https://controlpanel.opengov.com/reports#/kalamazoocity/162203/accountType=expenses&embed=n&breakdown=2a3f3b47-ffec-4b05-9811-2fa687c6626c&currentYearAmount=cumulative&currentYear...   5/6
+
+                                                                                          Page 85 of 500
 
 --- packet page 86 ---
-[scanned page, text read by software: may contain small errors]
+
+[scanned page, text read by software, then checked against the page image on 2026-12-06; every amount was compared with the City budget book table 9.3 (the row "Description pending" is not in the book; the 2024 Actuals, 2025 Adopted and 2026 Proposed columns all match) and each group total was added up from its lines (all within $1 rounding); the 2025 Amended column, which differs from the book because this report was exported on a later date, adds up the same way.]
 
 12/12/25, 11:12 AM Kalamazoo / FY26 Proposed Budget for Budget Book
 
 2024 Actuals 2025 Amended Budget 2025 Adopted Budget 2026 Proposed Budget
 
->» Description pending 0 836,717 0 0
+> Description pending 0 836,717 0 0
 
 v INTERNAL AUDIT 108,921 114,819 114,819 120,359
 
@@ -373,4 +392,6 @@ Total $ 278,806,388 $ 589,572,934 $ 388,717,046 $ 344,425,510
 
 Data filtered by Departments, Funds, Expenses and exported on December 12, 2025. Created with OpenGov
 
-https://controlpanel.opengov.com/reports#/kalamazoocity/1 62203/accountType=expenses&embed=n&breakdown=2a3'3b4/-fec-4b05-9811-2fa68 /c6626c&currentYearAmount=cumulative&currsAty gag gE of B50
+https://controlpanel.opengov.com/reports#/kalamazoocity/162203/accountType=expenses&embed=n&breakdown=2a3f3b47-ffec-4b05-9811-2fa687c6626c&currentYearAmount=cumulative&currentYear...   6/6
+
+                                                                                          Page 86 of 500
