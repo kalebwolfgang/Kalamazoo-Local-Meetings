@@ -1,8 +1,13 @@
 # Hand corrections to software-read pages in this packet
-# No budget tables in this packet needed checking against totals.
+# Budget tables (the F1 funding and project tables, the G1 to G6 fiscal impact tables, the H1 budget lines and the H2 project budget) were checked against their totals on 2026-12-06. The G3 table does not add up to its stated amount; see audit.csv.
 # The pages below are drawings whose labels the software could not read, so the labels were typed in by hand.
 
 G09-ksrr-sewer-easement--02-public-utility-easement-ksrr-llc-city-of-kalamazoo.txt, packet page 41: easement drawing. Labels, bearings and the sanitary easement description typed in by hand from the page image.
 G10-cd-arena-path-easement--02-cd-arena-llc-city-and-county-of-kalamazoo-non-moto.txt, packet page 55: easement drawing. Labels and bearings typed in by hand from the page image.
 
 Map summaries (added 2026-11-30): pages 41, 55 (maps, aerial photos, site plans or survey drawings) have a "Summary:" line written by hand from the page image, saying what the map is and what it shows.
+
+Audit (2026-12-06):
+H01-808-simpson-sale--02-00000-026-42-cc-packet-kalamazoo-neighborhood-hous.txt, packet pages 67-68: scanned purchase agreement read against the page images. Page 67 was out of order in the software text and had lost item numbers 2, 3 and 4; it was retyped in page order. Page 68 had no misreadings. "promise of inducement" (item 9) is kept as printed.
+G09-ksrr-sewer-easement--02-public-utility-easement-ksrr-llc-city-of-kalamazoo.txt, packet page 41: reread at full size; the drawing's file name line (23-056D Easment.dwg, last saved 10/23/2025) typed in. The legal description matches Exhibit B (page 40) word for word apart from "APPROXIMATELY", and its courses close (0.004 foot) on about 879 square feet, as printed.
+G10-cd-arena-path-easement--02-cd-arena-llc-city-and-county-of-kalamazoo-non-moto.txt, packet page 55: reread at full size; labels and bearings match the page and Exhibit B (page 54). The Exhibit B courses close (0.007 foot) on about 902 square feet, matching the printed 901 square feet.
