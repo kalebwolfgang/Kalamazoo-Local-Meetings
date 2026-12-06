@@ -20,13 +20,22 @@ PATS = [
     r"\b(?:purchases?|acquisition|buy|lease replacement)\b[^;:]{0,160}?(?<!and )\bfrom (?:the )?(.+?)" + STOP,
     r"\b(?:grants?|award|funding|donation|gift)\b[^;:]{0,160}?(?<!and )\bfrom (?:the )?(.+?)" + STOP,
     r"\b(?:award(?:ing)?|awarded)\b[^;:]{0,80}?\bto (?:the )?(.+?)" + STOP,
+    # Added Dec 6, 2026 (Kaleb's OK): "sole source purchase with X", "Grant/Award from X" with a capital letter,
+    # "sale of ... to X" and "loan ... to X".
+    r"(?i:\b(?:purchases?|procurement)\b)[^;:]{0,80}?(?<!accordance )\bwith (?:the )?(.+?)" + STOP,
+    r"(?i:\b(?:grants?|awards?|funding|donation|gift)\b)[^;:]{0,160}?(?<!and )\bfrom (?:the )?(.+?)" + STOP,
+    r"(?i:\bsale of\b)[^;:]{0,120}?\bto (?:the )?(.+?)" + STOP,
+    r"(?i:\bloans?\b)[^;:]{0,120}?\bto (?:the )?(.+?)" + STOP,
 ]
+EGLE = "Michigan Department of Environment, Great Lakes, and Energy"
 def other_party(title):
     t = " ".join(title.split())
     for p in PATS:
         m = re.search(p, t)
         if m:
             s = m.group(1).strip(" .")
+            if re.search(r" to [A-Z]", s): continue  # a place range ("from Lover's Lane to Portage Street"), not a party
+            if s == "Michigan Department of Environment" and EGLE in t: s = EGLE  # the comma in the name stops the match
             if 3 <= len(s) <= 90 and not re.match(r"(?i)(the City\b|City of Kalamazoo\b|an amount|a term\b|funds\b|a |an |bidding)", s):
                 return s
     return ""
