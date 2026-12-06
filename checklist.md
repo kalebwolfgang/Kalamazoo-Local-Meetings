@@ -222,7 +222,7 @@ Goal: every City of Kalamazoo City Commission meeting back to January 2020. So f
 | 2026-05-18 | Committee of the Whole | Done | yes | yes | none posted | yes | yes | yes | Closed session only; no agenda packet. Minutes approved 2026-06-01 but posted only as an unsigned DRAFT (checked 2026-11-28). See info.txt and audit.csv for staff record issues. |
 | 2026-05-18 | Business Meeting | Done | yes | yes | yes | yes | yes | yes | Minutes approved 2026-06-01 but posted only as an unsigned DRAFT (checked 2026-11-28). See info.txt and audit.csv for staff record issues. |
 | 2026-06-01 | Committee of the Whole | Cancelled | n/a | n/a | n/a | n/a | n/a | n/a | Cancelled (per CivicClerk) |
-| 2026-06-01 | Business Meeting | Done | yes | yes | yes | yes | yes | yes | Minutes approved 2026-07-06 but posted only as an unsigned DRAFT (checked 2026-11-28). See info.txt and audit.csv for staff record issues. |
+| 2026-06-01 | Business Meeting | Done | yes | yes | yes | yes | yes | yes | Minutes approved 2026-07-06 but posted only as an unsigned DRAFT (checked 2026-12-05). See info.txt and audit.csv for staff record issues. |
 | 2026-06-15 | Committee of the Whole | Done | yes | yes | yes | yes | yes | yes | Minutes approved 2026-07-06 but never posted on CivicClerk; minutes text taken from the July 6, 2026 agenda packet (checked 2026-12-05). See info.txt and audit.csv for staff record issues. |
 | 2026-06-15 | Business Meeting | Done | yes | yes | yes | yes | yes | yes | Minutes approved 2026-07-06 but posted only as an unsigned DRAFT (checked 2026-12-05). See info.txt and audit.csv for staff record issues. |
 | 2026-07-06 | Committee of the Whole | Cancelled | n/a | n/a | n/a | n/a | n/a | n/a | Cancelled (per CivicClerk) |
