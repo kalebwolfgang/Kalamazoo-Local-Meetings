@@ -26,7 +26,7 @@ Files in this folder:
   attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
   votes.csv           one row per Commissioner per vote (154 rows), worked out from the counts and names in agenda-items.csv
   appointments.csv    one row per board appointment or reappointment (1 rows), from the agenda item titles
-  commissioner-comments.csv one row per topic in commissioner comments (11 rows), with time and exact quote
+  commissioner-comments.csv one row per topic in commissioner comments (12 rows), with time and exact quote
   packet/         full agenda packet split into 26 agenda items and 45 attachments; see packet/index.csv
                   packet/corrections.txt lists pages whose text was typed in or fixed by hand
 
@@ -45,7 +45,7 @@ Notes:
   Agenda changes: G13, G14 and G16 moved to the regular agenda; G8 moved and then removed; H3 and K1 removed; a settlement agreement in Rashard Armstrong v. City of Kalamazoo added. In agenda-items.csv the moved items keep their printed numbers (G13, G14, G16) and the added settlement is listed as "Added". On video the Commission renumbered the regular items as it went (for example, H4 was called H3).
   Item F1 public hearing: no action was taken. On video, staff say the resolution will come back on June 15, 2026.
   Mattie Jordan-Woods does not say a name on video when speaking on the social district item (G16). Mattie Jordan-Woods is matched to the minutes by speaking order.
-  During Commissioner Comments, Vice Mayor Duncan asked on video (1:42:02) why K1 was removed, and the answer (the captions do not name who gave it) was that staff were still reviewing the policy; the minutes' Commissioner Comments section does not mention it, so commissioner-comments.csv has no row for it (it follows the minutes' list).
+  During Commissioner Comments, Vice Mayor Duncan asked on video (1:42:02) why K1 was removed, and the answer (the captions do not name who gave it) was that staff were still reviewing the policy. The minutes' Commissioner Comments section does not mention it; commissioner-comments.csv includes it from the captions (Kaleb asked, Dec 6, 2026).
   The H1 purchase agreement attachment is the same appraisal as in the May 11, 2026 packet; the pages typed in by hand there were reused here (see packet/corrections.txt).
 
 Related meeting: 2026-05-18-committee-of-the-whole (5:00 PM, same day)
