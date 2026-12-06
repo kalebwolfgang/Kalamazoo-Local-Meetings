@@ -69,10 +69,13 @@ for r in items:
     if not v: continue
     base = {k: r[k] for k in H}
     if v == "voice vote":
+        vo = ov.get("items", {}).get(r["item"])  # an item override can name members not yet present (or gone)
+        vab = set(vo.get("absent", [])) if vo is not None else absent - late
         for x in mem:
-            st = "absent" if LAST(x) in absent - late else "yes"
+            st = "absent" if LAST(x) in vab else "yes"
+            note = (vo or {}).get("notes", {}).get(LAST(x)) if st == "absent" else None
             vrows.append({**base, "item": r["item"], "member": x, "title": title[x], "vote": st, "source": source,
-                          "note": "Voice vote with no dissent recorded; individual votes were not called." if st == "yes" else ""})
+                          "note": note or ("Voice vote with no dissent recorded; individual votes were not called." if st == "yes" else "")})
         continue
     y, no, abn, absn = [int(g or 0) for g in VOTE.fullmatch(v).groups()]
     o = ov.get("items", {}).get(r["item"])

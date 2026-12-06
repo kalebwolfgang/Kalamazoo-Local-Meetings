@@ -18,7 +18,7 @@ Every agenda item: outcome, vote, movers, amounts, video times, pages.
 | [2023/agenda-items.csv](2023/agenda-items.csv) | 2023-12-04 | 2023-12-06 | 138 |
 | [2024/agenda-items.csv](2024/agenda-items.csv) | 2024-01-02 | 2024-12-04 | 603 |
 | [2025/agenda-items.csv](2025/agenda-items.csv) | 2025-01-06 | 2025-12-03 | 614 |
-| [2026/agenda-items.csv](2026/agenda-items.csv) | 2026-01-05 | 2026-10-07 | 562 |
+| [2026/agenda-items.csv](2026/agenda-items.csv) | 2026-01-05 | 2026-10-07 | 563 |
 
 ## public-comment
 
@@ -75,7 +75,7 @@ Every Commissioner's vote on every item.
 | [2023/votes.csv](2023/votes.csv) | 2023-12-04 | 2023-12-06 | 340 |
 | [2024/votes.csv](2024/votes.csv) | 2024-01-02 | 2024-12-04 | 3100 |
 | [2025/votes.csv](2025/votes.csv) | 2025-01-06 | 2025-12-03 | 2905 |
-| [2026/votes.csv](2026/votes.csv) | 2026-01-05 | 2026-10-07 | 2588 |
+| [2026/votes.csv](2026/votes.csv) | 2026-01-05 | 2026-10-07 | 2595 |
 
 ## attendance
 
