@@ -29,7 +29,7 @@ Files in this folder:
   commissioner-comments.csv one row per topic in commissioner comments (0 rows), with time and exact quote
 
 Notes:
-  Possible staff record issue: the Childcare Coalition slides were filed with the meeting papers (per minutes) but are not in the packet or posted on CivicClerk. This is only possible: "filed with the papers" may mean the Clerk's paper file, so it is not clear it was meant to be posted online.
+  Possible staff record issue: The Childcare Coalition slides were filed with the meeting papers (per minutes) but are not in the packet or posted on CivicClerk. Only possible: "filed with the papers" may mean the Clerk's paper file, so it is not clear it was meant to be posted online. Who made it: Michigan Transformation Collective (Dr. Kenlana Ferguson and Beth Berglin presented). Who approved it: the record does not say; the minutes say the slides were filed with the papers (minutes signed by City Clerk Scott A. Borling, approved May 18, 2026).
   Commissioner Praedel was absent at the start and excused; Praedel arrived at 5:30 PM (per minutes).
   No one spoke during public comment (per minutes), so public-comment.csv and public-comment-topics.csv have headers only.
 
