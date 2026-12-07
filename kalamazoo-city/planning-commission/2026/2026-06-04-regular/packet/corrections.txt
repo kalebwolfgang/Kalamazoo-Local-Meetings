@@ -15,3 +15,9 @@ Packet page 46 (G2, site plan list for 2026), retyped 2026-12-06: the 13 rows we
 Packet pages 2-6 (C1, May 7, 2026 draft minutes): text layer used as is. It was compared word by word with the posted final minutes of May 7, 2026 during the May 7 audit: the draft has the header "April 8, 2026" on pages 2-5 where the final copy says "May 7, 2026" (logged for May 7); otherwise the only differences are "DRAFT" and "FINAL" and the signature lines.
 
 No page in the packet has white (hidden) text (checked with pdfplumber); the agenda on packet page 1 matches the posted agenda word for word.
+
+Second-pass audit (2026-12-06):
+- Pages 7-12 and 30-38: a fresh text reading at 400 dpi (tesseract --psm 4) was compared word by word with the stored text; every difference was looked at on the page image. No change was needed.
+- Pages 13-29: every typed word and number with a digit was checked against a fresh text reading of the upright sheet images, and the title blocks, the site data table (page 16), the code summary (page 14), the stormwater worksheets and forebay sizing (page 22), the elevation percentages and zoning information (page 27) and the plant list and landscape requirements (page 25) were reread close up. Added: the registration seal box of the 11 civil sheets (pages 15-25), which holds no seal but a note that the drawing was issued for reference only. Fixed: the seal on page 29, written earlier as too small to read, reads Jonathan Rumohr, Engineer No. 6201060604, at full size.
+- Pages 39-42: the maps were reread at 220 dpi. The summaries were rewritten to say only what the maps show (they no longer name WMU, which the maps do not label), the scale bars were added, and more of the readable place names were typed in (for example N US 131, S US 131, Tech Ctr, Campus Ct, Engineering Dr E, Portage Creek, Howard Lake).
+- Pages 1-6 and 46: word diff against the PDF text, no differences. Pages 43-45: descriptions checked against the photos, no change.
