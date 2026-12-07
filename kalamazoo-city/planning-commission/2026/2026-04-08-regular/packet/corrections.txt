@@ -1,0 +1,18 @@
+# Hand corrections to software-read pages in this packet
+
+Scanned pages read against the page images (2026-12-06):
+- Pages 12 and 30 (E1 and E2 Planning Commission applications, handwritten): the printed form and the handwritten entries were typed in by hand from the page images. The applicant's personal phone numbers and email addresses are not typed in. On page 12 the second-to-last digit of the handwritten parcel number and the first mark of the handwritten date are unclear; this is said on the page.
+- Pages 13-15 and 31-33 (special use permit review sheets): software text corrected against the images (lost words such as "loading", stray marks, bullet marks). The applicant's own spelling ("permanaent", "addition beds") is kept.
+- Pages 16-19 and 34 (rental certificates of compliance): software text corrected against the images; the line "Conditions due by: 08/28/2025" on page 17, which the software missed, was typed in; yellow highlighting is marked [highlighted: ...]; handwritten check marks are not typed in. The original's own spellings ("ABONDONED", "SINNGLE FAMILY", "valid for the until the expiration dated") are kept.
+
+Photo pages described by hand (2026-12-06): pages 24, 39, 40, 114, 115 and 116.
+
+Map summaries (added 2026-12-06): pages 20-23, 35-38 and 60-63 (City maps: aerial, zoning, land use, future land use), 53-56 (Jacobs site drawings for QuikTrip No. 7424) and 75, 76, 78, 80, 82, 86-89, 91, 93 and 95 (CESO traffic study figures). Legends were read at 180 dpi.
+
+Page notes added (2026-12-06): page 49 (the affidavit's text layer holds a "Notary" line that the page does not show), pages 57-59 (QuikTrip prototype renderings and elevations with a generic title block), page 107 (sustainability report cover).
+
+Packet page 117 (G2, site plan list for 2026), retyped 2026-12-06: the 7 rows were rebuilt from the PDF's own cell text (pdfplumber table reading), one line per row with | between columns and - for blank cells, and checked against the page image at 150 dpi. Column headings were typed from the page image. Cell text is kept as printed, including "10/1/2026", "10/3/2026" (PSP26-004) and "2/2/2026" (PSP26-006). One cell wraps "(7-" and "11/Speedway)"; it is written "(7-11/Speedway)".
+
+Packet pages 3-6 (C1, March 25, 2026 draft minutes): text layer used as is. Compared word by word with the posted final minutes of March 25, 2026: the only differences are "DRAFT" (here) and "FINAL", the page footers, bullet marks and the signature lines, which the draft does not have.
+
+Text-layer pages 7-11, 25-29, 41-45, 47-48 and 50-52 were compared with a fresh text recognition of the page images at 200 dpi: no hidden or missing text was found. The traffic study (pages 64-106) and sustainability report (pages 107-113) are designed pages with their own text layers; their text is used as is, and their figures carry the summaries listed above.

@@ -1,0 +1,45 @@
+Government: City of Kalamazoo
+Board: Planning Commission
+Meeting: Regular Meeting
+Date: 2026-04-08
+Scheduled start: 7:00 PM
+Called to order: 7:00 PM (per minutes)
+Adjourned: 8:25 PM (per minutes)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=nYZIdSr5HiE
+Note: the meeting starts about 2 minutes and 9 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/2586/files/agenda/4912
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/2586/files/agenda/4914
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/2586/files/agenda/5146
+Minutes document number: none (these minutes have no document number)
+Minutes approved: 2026-05-07 (item C at the May 7, 2026 Regular Meeting, per those minutes)
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 391 blocks, each sentence timestamped (844 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (scanned original, checked by hand)
+  public-comment.csv  one row per public comment speaker (2 rows): 1 in public hearing E2 (921 Washington Avenue), 1 in public hearing E3 (3810 E Cork Street, QuikTrip)
+  public-comment-topics.csv  one row per topic each speaker mentioned (4 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (16 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per board member (9 rows): present, absent, arrived late or left early
+  votes.csv           one row per board member per vote (63 rows), worked out from the counts and names in agenda-items.csv
+  commissioner-comments.csv one row per topic in board member comments (5 rows), with time and exact quote
+  packet/         full agenda packet split into 5 agenda items and 35 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Staff record issue (E1, E2, E3): all three agenda reports print the template text "Planning Commission Agenda Report - [Short Name]" as the header of pages 2 to 5 (packet pages 8-11, 26-29 and 42-45). Who made it: the agenda reports say "Prepared by: Bobby Durkee, AICP, Assistant City Planner" and "Reviewed by: Christina Anderson, AICP, City Planner". Who approved it: no one voted on the reports; the Planning Commission approved all three special use permits 8-0.
+  Staff record issue (E2): the reports call 921 Washington Avenue a duplex in two places (E1 background: "a duplex next door at 921 Washington Avenue"; E2 criterion 6: "access for pedestrians to the duplex"), but the E2 report also says the home keeps "the scale and intensity of a single-family home", its rental certificate in the packet says 1 unit, "SINNGLE FAMILY - TRANSITION" (page 34), and the minutes call it a single-family dwelling. The E2 report also gives the lot as "122 feet by 66 feet, which is 8,038 square feet"; 122 times 66 is 8,052 (the E1 report's 176 by 66 feet, 11,616 square feet, is right). Who made it: the agenda reports say "Prepared by: Bobby Durkee, AICP, Assistant City Planner" and "Reviewed by: Christina Anderson, AICP, City Planner". Who approved it: no one voted on the reports; the Planning Commission approved all three special use permits 8-0.
+  Staff record issue (E3): the agenda report defines impervious coverage as "the land surface that can absorb water, such as roofs and paved surfaces" (impervious surfaces are the ones that do not absorb water, as its own examples show); criterion 5 puts the private access road "to the east of the site", while criterion 6, the minutes and the maps put it on the west side; the "Strategic Goal Impact:" heading is followed by the community engagement text instead of a strategic goal; and the response to criterion 8 repeats the response to criterion 7 word for word. Who made it: the agenda reports say "Prepared by: Bobby Durkee, AICP, Assistant City Planner" and "Reviewed by: Christina Anderson, AICP, City Planner". Who approved it: no one voted on the reports; the Planning Commission approved all three special use permits 8-0.
+  Staff record issue (E3, traffic study): in the QuikTrip traffic impact analysis (packet pages 64-106), Figures 6.B, 7.A and 7.B all carry the title "Directional Distribution for QuikTrip Development Generated Traffic Volumes (Primary Trips)", the same as Figure 6.A, while the study's own list of figures names them the pass-by trip distribution and the peak hour generated volumes for primary and pass-by trips, and Figure 7.B's own box says pass-by trips. The figure title blocks also say "MIGHIGAN". Who made it: CESO, Inc. for QuikTrip (prepared by David Borja; signed by Robert E. Matko, P.E., Engineering Manager; dated November 4, 2025). Who approved it: no one approved the study; City staff put it in the packet, and the Planning Commission approved the special use permit 8-0.
+  Possible staff record issue (E3, applicant documents): the Jacobs site plan's site data table says "PROPOSED USE: XX" and labels Old Cork St. "(XXX' R.O.W.)" (page 54); the building renderings and elevations (pages 57-59) are a generic prototype whose title block reads store "0000", "Address" and "City, State", issued 04.23.25; and the "Affidavit of Authorization" (page 49) is signed in a script typeface, not dated and not notarized, while its text layer holds a "Notary" line the page does not show. This is only possible: placeholder values and prototype drawings may be normal at the special use permit stage, and the City may not require a notarized affidavit. Who made it: QuikTrip Corporation and Jacobs Engineering Group (site plan sheets dated 01/21/2026); the affidavit is signed by the owner, Shaohua Shen. Who approved it: City staff put the documents in the packet; the Planning Commission approved the special use permit 8-0.
+  Staff record issue (G2): in the 2026 site plan table (packet page 117), row PSP26-004 (3718 Stadium Drive) still gives a checklist meeting on 10/1/2026 and checklist approval on 10/3/2026, after the packet was posted (2026-04-02), and row PSP26-006 (918 Riverview Drive) gives checklist approval on 2/2/2026, before its application was received (2/5/2026) and before its checklist meeting (2/18/2026). The red asterisk after "4/1/2026" in row PSP26-005 is not explained. Who made it: the table does not say who prepared it. Who approved it: no one; City staff put it in the packet as a report, and the Planning Commission had no questions (per the minutes).
+  Commissioner Tolber was excused. Nine members sat on the Planning Commission; vote counts are the 8 members present. Commissioners Duncan, Vyas and Sandoval attended their first meeting. The minutes say each vote passed unanimously, by voice vote (C1 and D1) or roll call (E1 to E3), without counts.
+  D1: officers elected one office at a time: Commissioner Curtiss as Chair, Commissioner Bissonnette as Vice Chair, Commissioner Audette-Bauman as Secretary (per minutes).
+  B: the minutes say "A motion was not taken" on the agenda; on video the meeting goes from the roll call to the minutes (0:02:47).
+  Public hearings: 2 speakers, one at E2 (the applicant, Gwendolyn Hooker) and one at E3 (Logan Herber); no one spoke at E1. Topics are AI-assigned. Residency for both is from the video; the minutes give none.
+  E2: per the minutes, Ms. Hooker gave the Planning Commissioners copies of residents' email statements; they are not in the packet or on CivicClerk (checked 2026-12-06).
+  City Commissioner Praedel, the City Commission liaison, attended and gave comments (item I); the liaison is not a voting member and is not counted in attendance or votes.
+  The minutes were approved on May 7, 2026 and posted on CivicClerk on 2026-06-04 at 4:27 AM Eastern time. The agenda and packet were posted on 2026-04-02 at 7:48 AM Eastern time, 6 days before the meeting.
