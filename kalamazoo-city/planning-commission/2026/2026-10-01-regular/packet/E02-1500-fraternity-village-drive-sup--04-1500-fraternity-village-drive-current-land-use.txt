@@ -4,9 +4,9 @@
 
 --- packet page 34 ---
 
-[map or picture page: the map labels are part of the picture; the title, legend and readable place names were typed in by hand from the page image on 2026-12-06 (the PDF text layer holds only the title, legend and map sources). Small labels and the map sources are not typed in.]
+[map or picture page: the map labels are part of the picture; the readable place names were typed in by hand from the page image on 2026-12-06 and reread at full size on 2026-12-06 (audit). The title, legend, map sources and scale come from the PDF text layer. Small labels are not typed in.]
 
-Summary: Current Land Use map for P.C. # 2026.08, 1500 Fraternity Village Drive (City of Kalamazoo map, no date). Parcels are colored by property class: the subject lot (teal outline) and most parcels along Fraternity Village Drive, Michigamme Woods and south of W Michigan Avenue are Commercial (red); the neighborhoods north of W Michigan Avenue and a few parcels to the south are Residential (yellow); several parcels are Vacant (light tan), including large areas east of Fraternity Village Drive and south of the railroad; one small parcel is Industrial (gray) and a strip at the east edge is Not Classified (blue). The legend lists Commercial, Vacant and Residential twice each, with the same colors. Scale bar (0 to 0.18 miles) and north arrow.
+Summary: Current Land Use map for P.C. # 2026.08, 1500 Fraternity Village Drive (City of Kalamazoo map, no date). Parcels are colored by property class: the subject lot (teal outline) and most parcels along Fraternity Village Drive, Michigamme Woods and south of W Michigan Avenue are Commercial (red); the neighborhoods north of W Michigan Avenue and some parcels to the south, among them a strip along Kenbrooke Court, are Residential (yellow); several parcels are Vacant (light tan), including large areas east of Fraternity Village Drive and south of the railroad; one small parcel is Industrial (gray) and a strip at the east edge is Not Classified (blue). The legend lists Commercial, Vacant and Residential twice each, with the same colors. Scale bar (0 to 0.18 miles) and north arrow.
 
 P.C. # 2026.08 - 1500 Fraternity Village Drive
 Special Use Permit - Transitional Residence
@@ -24,4 +24,6 @@ Residential
 Not Classified
 
 W Michigan Ave; Middlebury Dr; Boswell Ln; Lancaster Dr; Eldridge Dr; Berkshire Dr; Dobbin Dr; Weaver Ave; Jack Pine Dr; Pine Terrace Blvd; Kenbrooke Ct; Michigamme Woods; Ojibwa Tr; Kickapoo Ct; Fraternity Village Dr; California Ave; Kimbark Ave; Greenwood Ave; Euclid Ave; Redwood Ave; Westbrook St; Lafayette Ave; Jay Dr; Cardinal Dr; Swift Dr; Lark Dr; Hawk Dr; Meadow View Dr; Debbie Ln
+Sources: Esri, Vantor, Airbus DS, USGS, NGA, NASA, CGIAR, N Robinson, NCEAS, NLS, OS, NMA, Geodatastyrelsen, Rijkswaterstaat, GSA, Geoland, FEMA, Intermap, and the GIS user community, Sources: Esri, TomTom, Garmin, FAO, NOAA, USGS, © OpenStreetMap contributors, and the GIS User Community
+Scale: 0 to 0.18 mi
 Page 34 of 40

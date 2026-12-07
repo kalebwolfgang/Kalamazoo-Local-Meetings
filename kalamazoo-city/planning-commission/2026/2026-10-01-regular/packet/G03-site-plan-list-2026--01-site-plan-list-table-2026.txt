@@ -4,7 +4,7 @@
 
 --- packet page 39 ---
 
-[table page printed sideways: the PDF text layer puts the cells of each row on several lines, so the table is typed as rows from the PDF's own cell text, one line per row with | between columns and - for blank cells, and checked against the page images on 2026-12-06. The page is printed in landscape. Words the printed cells break across lines ("Committ" / "ee Meet.", "foundatio" / "n ONLY", "6/12.202" / "6") are joined. Cells printed as "#######" are dates too wide for their column; the PDF holds no date for them.]
+[table page printed sideways: the PDF text layer puts the cells of each row on several lines, so the table is typed as rows from the PDF's own cell text, one line per row with | between columns and - for blank cells, and checked against the page images on 2026-12-06. The page is printed in landscape. Words the printed cells break across lines ("Committ" / "ee Meet.", "foundatio" / "n ONLY", "6/12.202" / "6", "Four-" / "Story") are joined. Cells printed as "#######" are dates too wide for their column; the PDF holds no date for them.]
 
 Year 2026 | Project Address | Project Description | Applicant | Property Owner | Checklist App. Received | Checklist App. Meeting | Checklist Approval Date | Date Site Plan Rec. | Fee | Committee Meet. Date | Design Review | Site Plan Review Status | Final Site Plan Approval Date | Final Inspect. | Process Issues
 Site Plan Review | - | - | - | - | - | - | - | - | - | - | - | - | - | - | -
@@ -23,7 +23,7 @@ PSP26-012 | 4755 Campus Drive | Development of a New Office Building and Site Wo
 PSP26-013 | 1008 E Crosstown Parkway (includes 1008 Rear/1016 E Crosstown Parkway, 1007/1011 Fourth Street) | Automotive Recycling Facility (Flowers Automotive Recyclers) | Ronald Flowers Jr. | Calvin Curtis | 10/16/2025 | 10/29/2025 | 10/31/2025 | 5/7/2026 | $312.00 | 6/3/2026 | - | Approved | ####### | - | -
 PSP26-014 | 401 E Michigan Avenue | Change of Use to a Private Collection Gallery, Demolition of Parking Lot, and Development of a New Perfromance Hall (The Larry J. Bell Library Foundation) | Abonmarche | The Larry J. Bell Library Foundation | 11/17/2025 | 12/3/2025 | 12/5/2025 | 6/4/2026 | $520.00 | ####### | - | Under Review | - | - | -
 PSP26-015 | 607 E Kilgore Road (includes 4200 Portage Street) | Milham Park Improvement Project Phase I (City of Kalamazoo) | OCBA, Inc. | City of Kalamazoo | 4/14/2026 | 4/29/2026 | 5/1/2026 | 6/8/2026 | $520.00 | 7/1/2026 | NFP | Approved | ####### | - | -
-PSP26-016 | 116 W Cedar Street (includes 427, 431, and 433 S Rose Street) | Site Redevelopment for a Four- Story Residential Development (Rose III) | Hurley & Stewart | 116 West Cedar LLC | 4/3/2026 | 4/22/2026 | 4/24/2026 | 6/5/2026 | $520.00 | ####### | NFP | Under Review | - | - | -
+PSP26-016 | 116 W Cedar Street (includes 427, 431, and 433 S Rose Street) | Site Redevelopment for a Four-Story Residential Development (Rose III) | Hurley & Stewart | 116 West Cedar LLC | 4/3/2026 | 4/22/2026 | 4/24/2026 | 6/5/2026 | $520.00 | ####### | NFP | Under Review | - | - | -
 
 Page 39 of 40
 

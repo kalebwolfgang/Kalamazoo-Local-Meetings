@@ -19,3 +19,11 @@ Packet pages 30-32 (E2, online application): text layer used as is, checked agai
 Packet pages 39-40 (G3, site plan list for 2026, printed in landscape): the text layer puts each row's cells on several lines, so the 26 rows were rebuilt from the PDF's own cell text (pdfplumber), one line per row with | between columns and - for blank cells, and checked against the page images. Words the printed cells break across lines ("Committ" / "ee Meet.", "foundatio" / "n ONLY", "6/12.202" / "6") are joined. The 26 fees add up to the printed TOTAL of $12,346.00. Cell text is kept as printed, including 38 "#######" cells (dates too wide for their column; the PDF holds no date for them), the "TEST" row PSP26-024, "6/12.2026" (PSP26-018), "Owen Amens Kimball Co" (PSP26-012), "Perfromance" (PSP26-014) and "Clark Logisitics" (PSP26-002).
 
 The agenda on packet pages 1-2 matches the posted agenda.
+
+Second-pass audit (2026-12-06): every text-layer page (3-13, 25-29, 31) was compared word by word with pdftotext and matches. Pages 14-24 and 30-38 were reread against the page images at full size, and the site plan table (pages 39-40) was compared word by word with the PDF cell text. Changes made:
+- Pages 18-21 and 35: the page notes said the pages have no text layer; they have one holding the title, the map name and the page footer. Notes corrected.
+- Pages 33, 34 and 36: the map sources line and scale held in the PDF text layer were added.
+- Map summaries corrected after rereading at full size: page 20 (the legend's two "Vacant" swatches are not described as two shades), page 21 (which blocks are R2-Residential and Neighborhood Edge; one Urban Edge block, not two), page 33 (three Open Space/Parks areas, not two), page 34 (Residential parcels south of W Michigan Avenue include a strip along Kenbrooke Court), page 35 (where RM15 runs; CC2, RM15C and RM36 at the edges).
+- Photo descriptions: page 37 (building levels, dumpster and car) and page 38 (the "1500" sign) reworded.
+- Page 30: the red "X" and "$390" on the fee line are typed red marks in the text layer, not handwriting; the note was corrected.
+- Page 39 (G3, PSP26-016): "Four- Story" joined as "Four-Story".

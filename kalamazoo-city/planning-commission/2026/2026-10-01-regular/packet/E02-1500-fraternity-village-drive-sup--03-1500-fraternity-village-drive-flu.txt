@@ -4,9 +4,9 @@
 
 --- packet page 33 ---
 
-[map or picture page: the map labels are part of the picture; the title, legend and readable place names were typed in by hand from the page image on 2026-12-06 (the PDF text layer holds only the title, legend and map sources). Small labels and the map sources are not typed in.]
+[map or picture page: the map labels are part of the picture; the readable place names were typed in by hand from the page image on 2026-12-06 and reread at full size on 2026-12-06 (audit). The title, legend, map sources and scale come from the PDF text layer. Small labels are not typed in.]
 
-Summary: Future Land Use map for P.C. # 2026.08, 1500 Fraternity Village Drive, Special Use Permit - Transitional Residence (City of Kalamazoo map, no date). The subject lot (teal outline) on the west side of Fraternity Village Drive, south of W Michigan Avenue, and most of the land between W Michigan Avenue and the railroad line are R3-Residential (orange); the neighborhoods north of W Michigan Avenue are R1-Residential (yellow) with an R2-Residential (light orange) strip along the avenue; land west of Kenbrooke Court, south of the railroad and in the northeast corner is Commercial (red); two areas are Open Space/Parks (green). A dotted circle in the northeast corner marks an FLU Node. Scale bar (0 to 0.18 miles) and north arrow.
+Summary: Future Land Use map for P.C. # 2026.08, 1500 Fraternity Village Drive, Special Use Permit - Transitional Residence (City of Kalamazoo map, no date). The subject lot (teal outline) on the west side of Fraternity Village Drive, south of W Michigan Avenue, and most of the land between W Michigan Avenue and the railroad line are R3-Residential (orange); the neighborhoods north of W Michigan Avenue are R1-Residential (yellow) with an R2-Residential (light orange) strip along the avenue; land west of Kenbrooke Court, south of the railroad and in the northeast corner is Commercial (red); three areas are Open Space/Parks (green): near Boswell Lane, at the southwest corner south of the railroad, and south of Westbrook Street. A dotted circle in the northeast corner marks an FLU Node. Scale bar (0 to 0.18 miles) and north arrow.
 
 P.C. # 2026.08 - 1500 Fraternity Village Drive
 Special Use Permit - Transitional Residence
@@ -24,4 +24,6 @@ R2-Residential
 R3-Residential
 
 W Michigan Ave; Middlebury Dr; Boswell Ln; Lancaster Dr; Eldridge Dr; Berkshire Dr; Dobbin Dr; Weaver Ave; Jack Pine Dr; Pine Terrace Blvd; Kenbrooke Ct; Michigamme Woods; Ojibwa Tr; Kickapoo Ct; Fraternity Village Dr; California Ave; Kimbark Ave; Greenwood Ave; Euclid Ave; Redwood Ave; Westbrook St; Lafayette Ave; Jay Dr; Cardinal Dr; Swift Dr; Lark Dr; Hawk Dr; Meadow View Dr; Debbie Ln
+Sources: Esri, Vantor, Airbus DS, USGS, NGA, NASA, CGIAR, N Robinson, NCEAS, NLS, OS, NMA, Geodatastyrelsen, Rijkswaterstaat, GSA, Geoland, FEMA, Intermap, and the GIS user community, Sources: Esri, TomTom, Garmin, FAO, NOAA, USGS, © OpenStreetMap contributors, and the GIS User Community
+Scale: 0 to 0.18 mi
 Page 33 of 40
