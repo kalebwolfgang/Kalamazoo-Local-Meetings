@@ -331,7 +331,7 @@ Goal: every City of Kalamazoo Planning Commission meeting in 2026 (started Decem
 ### Summary
 
 - Done: 6
-- Cancelled: 2
+- Cancelled: 4
 
 ### Still needed
 
@@ -348,4 +348,6 @@ Goal: every City of Kalamazoo Planning Commission meeting in 2026 (started Decem
 | 2026-04-08 | Regular Meeting | Done | yes | yes | yes | yes | yes | yes | Minutes approved 2026-05-07 (item C). Three special use permits approved 8-0 (915 and 921 Washington Avenue transitional residences; QuikTrip gas station at 3810 E Cork Street); officers elected. See info.txt and audit.csv for staff record issues. |
 | 2026-05-07 | Regular Meeting | Done | yes | yes | yes | yes | yes | yes | Minutes approved 2026-06-04 (item C1, on video; the June 4 minutes are not posted). Special use permit approved 5-0 to rebuild the gas station and convenience store at 4710 Stadium Drive (car wash removed). See info.txt and audit.csv for staff record issues. |
 | 2026-06-04 | Regular Meeting | Done | yes | yes | yes | yes | yes | yes | Minutes approved 2026-09-03 but not posted on CivicClerk; minutes text taken from the DRAFT in the September 3, 2026 packet. Site plan for a new Owen-Ames-Kimball office building at 4755 Campus Drive (WMU BTR Park) approved 8-0, with final approval by the Site Plan Review Committee. See info.txt and audit.csv for staff record issues. |
+| 2026-07-02 | Regular Meeting | Cancelled | n/a | n/a | n/a | n/a | n/a | n/a | Cancelled due to the lack of agenda items (CivicClerk notice 5169, signed by Jaime Marsman, City Clerk's Administrative Assistant, with a posted time of June 12, 2026 at 12:35 p.m.; CivicClerk publish time 2026-06-12 at 8:34 AM Eastern time). No agenda or packet posted, and no video on the city YouTube channel; checked 2026-12-06. |
+| 2026-08-06 | Regular Meeting | Cancelled | n/a | n/a | n/a | n/a | n/a | n/a | Cancelled because there were no agenda items (CivicClerk notice 5239, signed by Jaime Marsman, City Clerk's Administrative Assistant, with a posted time of July 13, 2026 at 1:15 p.m.; CivicClerk publish time 2026-07-13 at 9:16 AM Eastern time). No agenda or packet posted, and no video on the city YouTube channel; checked 2026-12-06. |
 | 2026-09-03 | Regular Meeting | Done | yes | yes | yes | yes | yes | yes | Minutes approved 2026-10-01 but not posted on CivicClerk; minutes text taken from the DRAFT in the October 1, 2026 packet. Public hearing on a Zoning Ordinance amendment adding the data center, battery storage, cryptocurrency mining and AI data center moratorium: recommended to the City Commission 8-0 (roll call), with a cross-functional multi-interest task force; 2 speakers. The YouTube video is titled as a Zoning Board of Appeals meeting. See info.txt and audit.csv for staff record issues. |
