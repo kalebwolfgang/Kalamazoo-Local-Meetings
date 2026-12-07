@@ -1,0 +1,47 @@
+Government: City of Kalamazoo
+Board: Planning Commission
+Meeting: Regular Meeting
+Date: 2026-05-07
+Scheduled start: 7:00 PM
+Called to order: 7:00 PM (per minutes)
+Adjourned: 7:58 PM (per minutes)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=RGquK8ZfqZ8
+Note: the meeting starts about 2 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/2587/files/agenda/4995
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/2587/files/agenda/4996
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/2587/files/agenda/5291
+Minutes document number: none (these minutes have no document number)
+Minutes approved: 2026-06-04 (item C1 at the June 4, 2026 Regular Meeting, on video; those minutes are not posted as of 2026-12-06)
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 282 blocks, each sentence timestamped (556 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (scanned original, checked by hand)
+  public-comment.csv  one row per public comment speaker (0 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (0 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (13 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per board member (9 rows): present, absent, arrived late or left early
+  votes.csv           one row per board member per vote (27 rows), worked out from the counts and names in agenda-items.csv
+  commissioner-comments.csv one row per topic in board member comments (7 rows), with time and exact quote
+  packet/         full agenda packet split into 3 agenda items and 10 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Staff record issue (E1): the agenda report prints the template text "Planning Commission Agenda Report - [Short Name]" as the header of pages 2 to 5 (packet pages 12-15), gives the site as "4710 Drake" in its background section (the property is 4710 Stadium Drive, as the report title, the application and the plans say), and says the approaches will remain in the current "locaiton". Who made it: the agenda report says "Prepared by: Bobby Durkee, AICP, Assistant City Planner" and "Reviewed by: Christina Anderson, AICP, City Planner". Who approved it: no one voted on the report; the Planning Commission approved the special use permit 5-0.
+  Staff record issue (E1): the applicant's plan sheets name other cities: the Site Layout Plan (sheet C-205, packet page 22) says in general note 11 that storm water "WILL BE MANAGED AS REQUIRED BY THE CITY OF WYOMING", and the Utility Plan (sheet C-400, page 24) says to send the detention basin certification to "THE CITY OF WYOMING ENGINEERING DEPARTMENT", to obtain a plumbing permit "FROM THE CITY OF WYOMING" and to "COORDINATE ALL WORK WITH CITY OF PORTAGE". The site is in the City of Kalamazoo. Who made it: Nederveld (civil plan set for American Gas & Oil, Inc., project no. 26200097, revised 04/02/26, sealed and signed by Steven L. Witte, Professional Engineer). Who approved it: no one approved the plans at this meeting; City staff put them in the packet, and the Planning Commission approved the special use permit 5-0. Final plans go to site plan review.
+  Staff record issue (E1): the Landscape Plan (sheet L-100, packet page 26) gives the site as "37,000 SQ.FT. (+- 0.78 AC)", while the Existing Site Conditions Plan and the Site Layout Plan (pages 20 and 22) give 33,997 square feet (0.78 acres), which is also what the title description works out to (its courses close within 0.01 foot); and for South Drake Road it lists "PROPOSED: SIX (7) SHRUBS". Who made it: Nederveld (civil plan set for American Gas & Oil, Inc., project no. 26200097, revised 04/02/26, sealed and signed by Steven L. Witte, Professional Engineer). Who approved it: no one approved the plans at this meeting; City staff put them in the packet, and the Planning Commission approved the special use permit 5-0. Final plans go to site plan review.
+  Possible staff record issue (E1): the Site Layout Plan (packet page 22) lists the CC zone's minimum lot area as "1 ACRE / 43,560 SF" while the site is 33,997 square feet (0.78 acres), and the Landscape Plan (page 26) proposes no tree along South Drake Road, where its own table says one tree and four shrubs are required; the agenda report says the request complies with all standards and that landscaping counts are confirmed in site plan review. This is only possible: the lot is an existing platted lot (Lot 1, West Towne Mall No. 1) that the minimum may not apply to, and shrubs or the existing tree may be accepted in site plan review. Who made it: Nederveld (civil plan set for American Gas & Oil, Inc., project no. 26200097, revised 04/02/26, sealed and signed by Steven L. Witte, Professional Engineer). Who approved it: no one approved the plans at this meeting; City staff put them in the packet, and the Planning Commission approved the special use permit 5-0. Final plans go to site plan review.
+  Possible staff record issue (E1): per the minutes, Assistant City Planner Durkee "showed photos" of the existing gas station and the area during the staff presentation; the packet has the zoning, land use and aerial maps but no photos, and none are on CivicClerk (checked 2026-12-06). This is only possible: nothing in the record says the photos were meant to be posted. Who made it: Assistant City Planner Durkee presented them. Who approved it: no approval; the Planning Commission approved the special use permit 5-0.
+  Possible staff record issue (G2): Assistant City Planner Durkee and intern Charlie Kovacs showed slides on the Planning Commission database (on video from 0:29:16, including a map of how the City has grown since 1954, per the minutes), but the slides are not in the agenda packet or on CivicClerk (checked 2026-12-06). This is only possible: nothing in the record says the slides were meant to be posted. Who made it: Assistant City Planner Durkee and Mr. Kovacs presented them. Who approved it: no approval; the item was a report with no vote.
+  Staff record issue (G3): in the 2026 site plan table (packet page 32), 16 date cells print as "#######" because the dates are too wide for their columns: "Date Site Plan Rec." in 8 of the 10 rows and "Committee Meet. Date" in 8 of the 10 rows, so those dates cannot be read from the packet (the PDF holds only the "#" marks). Who made it: the table does not say who prepared it. Who approved it: no one; City staff put it in the packet as a report, and the Planning Commission had no questions (per the minutes).
+  Commissioners Audette-Bauman, Wilson, Duncan and Vyas were excused (per minutes). Nine members sat on the Planning Commission; vote counts are the 5 members present. The minutes say each vote passed unanimously by voice vote, without counts.
+  B: the agenda was approved as amended; per the minutes and on video (0:00:38), the site plan list (G3) was added after the agenda was first published. The agenda and packet on CivicClerk both show a publish time of 2026-05-05 at 7:18 AM Eastern time and already include G3, so the first published version is not on CivicClerk.
+  E1: no one spoke at the public hearing (no one in person and no call-in comments, per the minutes and on video). The applicant (Jason Berris, owner) and the design engineer (Steve Witte, Nederveld) answered questions before the hearing was opened; their remarks are not public comment.
+  G3: compared with the April 8, 2026 list, the checklist dates of PSP26-004 now read 10/1/2025 and 10/3/2025 (2026 on April 8), PSP26-006 now reads received 2/6/2026 and approved 2/20/2026 (2/5/2026 and 2/2/2026 on April 8), and PSP26-005 has 4/8/2026 as its committee meeting date (4/1/2026 with a red asterisk on April 8).
+  No public comment: no one spoke at the public hearing (E1) or in general public comment (H).
+  City Commissioner Praedel, the City Commission liaison, attended and gave comments (item I); the liaison is not a voting member and is not counted in attendance or votes. Per the minutes, City Commissioner Slaby also attended.
+  Board member comments: the captions do not name the Planning Commissioners who spoke in item J; their names are from the minutes and marked not confirmed in commissioner-comments.csv.
+  The minutes were approved on June 4, 2026 (item C1, on video; the June 4 minutes are not posted as of 2026-12-06) and posted on CivicClerk on 2026-08-11 at 7:32 AM Eastern time, 68 days after approval. Both signatures are dated 6/4/26. The agenda and packet were posted on 2026-05-05 at 7:18 AM Eastern time, 2 days before the meeting.

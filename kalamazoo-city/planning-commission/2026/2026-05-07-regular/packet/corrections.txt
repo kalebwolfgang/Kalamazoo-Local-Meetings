@@ -1,0 +1,17 @@
+# Hand corrections to software-read pages in this packet
+
+Map summaries (added 2026-12-06): pages 19-24 and 26 (Nederveld civil plan sheets for the AGO - CITGO redevelopment, 4710 Stadium Drive) and 28-31 (City maps: current zoning, current land use, future land use, aerial). Plan sheet details were read at 200 dpi and map legends at 150 dpi.
+
+Packet page 25 (C-500, Details & Specifications): a page note lists the standard details drawn on the sheet; no summary, since the sheet shows construction details rather than the site.
+
+Packet page 30 (future land use map), typed in 2026-12-06: the page's text layer held unreadable text from an earlier text recognition of the map image ("FLU Ca1teg ory - Co ercial" and the like), so the title, legend and main place names were typed in by hand from the page image.
+
+Hidden text taken out (2026-12-06): the PDF text layer of page 19 holds the words "OTHER LOGOS" and that of page 26 holds a 7-line "ALTERNATE NOTE WHEN IRRIGATION IS NOT REQUIRED", both printed in white, so the pages do not show them. They were taken out of the text and each page has a note saying so. No other page in the packet has white text (checked with pdfplumber).
+
+Packet page 32 (G3, site plan list for 2026), retyped 2026-12-06: the 10 rows were rebuilt from the PDF's own cell text (pdfplumber table reading), one line per row with | between columns and - for blank cells, and checked against the page image at 130 dpi. The column heading printed "Committ ee Meet. Date" (wrapped in its cell) is written "Committee Meet. Date". Cell text is kept as printed, including "Logisitics". 16 date cells print as "#######" (the date is too wide for the column); the PDF holds no date for them.
+
+Packet pages 3-10 (C1, April 8, 2026 draft minutes): text layer used as is. Compared word by word with the posted final minutes of April 8, 2026: the only differences are "DRAFT" (here) and "FINAL", the page footers, bullet marks, "Audette- Bauman" broken across a line, and the signature lines, which the draft does not have.
+
+Text-layer pages 11-18 and 27 were compared with a fresh text recognition of the page images at 200 dpi: no hidden or missing text was found apart from the City logos at the top of pages 11 and 16. The plan sheets (pages 19-26) were checked with a text recognition at 200 dpi for text the pages do not show; only the white text listed above was found.
+
+Em dashes in the original (the subject line of the agenda report, page 11) are written as " - ".
