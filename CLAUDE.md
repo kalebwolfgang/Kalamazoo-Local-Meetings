@@ -90,6 +90,10 @@ Kaleb asked for a full audit of every date already in the archive, one date per 
 - Every count and claim in info.txt, agenda-items notes and meeting-list.csv recounted with a script; no vague words.
 - Every audit row gets "Who made it" and "Who approved it"; look for a plain reading before logging a new issue (Nov 23: the November 24 deadline looked wrong against "45 days", but the Nov 16 video says it was an extended deadline).
 
+## Folder names for every board (Kaleb's rule, Dec 6, 2026)
+
+- Every City board goes in `kalamazoo-city/BOARD-NAME/YEAR/DATE-TYPE`, with the board name written out in lowercase words joined by dashes and the meeting type as the suffix (`regular`, `special`, and so on). Examples: `kalamazoo-city/planning-commission/2026/2026-01-08-regular`, `kalamazoo-city/civil-rights-board/2024/2024-06-05-regular`. The City Commission keeps its own suffixes (`business`, `committee-of-the-whole`, ...).
+
 ## Civil Rights Board (started Dec 1, 2026)
 
 - Kaleb (Dec 1, 2026): backlog the Civil Rights Board as far back as possible (the board started in late 2020), using CivicClerk, the city website's older minutes and agendas, and the city YouTube channel.
