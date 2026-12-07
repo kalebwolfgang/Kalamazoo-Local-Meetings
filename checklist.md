@@ -1,6 +1,6 @@
 # Checklist
 
-What has been collected and uploaded for each meeting, and what is still needed. Rebuilt by `tools/build_checklist.py` from `meeting-list.csv` and the meeting folders. Last rebuilt 2026-12-06.
+What has been collected and uploaded for each meeting, and what is still needed. Rebuilt by `tools/build_checklist.py` from `meeting-list.csv` and the meeting folders. Last rebuilt 2026-12-07.
 
 Boards: [City Commission](#city-commission), [Civil Rights Board](#civil-rights-board), [Planning Commission](#planning-commission). Earlier meetings are added to `meeting-list.csv` as we get to them.
 
@@ -326,11 +326,11 @@ Goal: every City of Kalamazoo Civil Rights Board meeting since the board started
 
 ## Planning Commission
 
-Goal: every City of Kalamazoo Planning Commission meeting in 2026 (started December 6, 2026). So far the meeting list covers January 2026 to October 2026.
+Goal: every City of Kalamazoo Planning Commission meeting in 2026 (started December 6, 2026). So far the meeting list covers January 2026 to November 2026.
 
 ### Summary
 
-- Done: 7
+- Done: 8
 - Cancelled: 4
 
 ### Still needed
@@ -352,3 +352,4 @@ Goal: every City of Kalamazoo Planning Commission meeting in 2026 (started Decem
 | 2026-08-06 | Regular Meeting | Cancelled | n/a | n/a | n/a | n/a | n/a | n/a | Cancelled because there were no agenda items (CivicClerk notice 5239, signed by Jaime Marsman, City Clerk's Administrative Assistant, with a posted time of July 13, 2026 at 1:15 p.m.; CivicClerk publish time 2026-07-13 at 9:16 AM Eastern time). No agenda or packet posted, and no video on the city YouTube channel; checked 2026-12-06. |
 | 2026-09-03 | Regular Meeting | Done | yes | yes | yes | yes | yes | yes | Minutes approved 2026-10-01 but not posted on CivicClerk; minutes text taken from the DRAFT in the October 1, 2026 packet. Public hearing on a Zoning Ordinance amendment adding the data center, battery storage, cryptocurrency mining and AI data center moratorium: recommended to the City Commission 8-0 (roll call), with a cross-functional multi-interest task force; 2 speakers. The YouTube video is titled as a Zoning Board of Appeals meeting. See info.txt and audit.csv for staff record issues. |
 | 2026-10-01 | Regular Meeting | Done | yes | yes | yes | yes | yes | yes | Minutes approved 2026-11-05 but not posted on CivicClerk; minutes text taken from the DRAFT in the November 5, 2026 packet. E1 special use permit for a rooming house at 613 Pearl Street postponed to November at the applicant's request. E2 special use permit for student recovery housing (WMU Unified Clinics) at 1500 Fraternity Village Drive approved 8-0 (roll call); 3 hearing speakers. COO Laura Lam presented the Strategic Vision (Imagine Kalamazoo 2035). See info.txt and audit.csv for staff record issues. |
+| 2026-11-05 | Regular Meeting | Done | yes | yes | yes | yes | yes | yes | Minutes approved 2026-12-03 (on video) but not posted on CivicClerk; minutes text taken from the DRAFT in the December 3, 2026 packet. E1 special use permit for a rooming/boarding house at 613 Pearl Street approved 9-0 (roll call); 4 hearing speakers (2 against, 2 for); phone lines down. F1 2027 Capital Improvement Plan recommended to the City Commission 8-0. G1 Imagine Kalamazoo 2035 update by City Planner Christina Anderson. See info.txt and audit.csv for staff record issues. |
