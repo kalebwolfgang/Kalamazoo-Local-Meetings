@@ -1,0 +1,18 @@
+Kalamazoo Planning Commission, Regular Meeting, September 3, 2026: packet corrections and typed-in pages
+
+All 23 packet pages have a text layer (no scanned pages). The packet's own bookmarks were used for the split. Every page was looked at as an image on 2026-12-06.
+
+Packet pages 7-9 (D1, Asylum Lake Preservation Association letter): text layer used as is, checked against the page images. The ALPA logo at the top of page 7 is a picture; it was typed in as "[logo: ALPA]". The City logo on page 10 was typed in the same way. The text layer held invisible zero-width space characters, which were taken out. The letter's web links are underlined in the original; only their words are in the text.
+
+Packet pages 10-13 (E1, staff report): text layer used as is, checked against the page images. The original's own typos are kept ("Commisison" twice, "Commisioners", "communtiy") and the template header "Planning Commission Agenda Report - [Short Name]" on pages 11-13 (logged in audit.csv).
+
+Packet pages 14-21 (E1, draft of Zoning Ordinance Section 50-4.1): pages from ecode360 ("Downloaded from https://ecode360.com/KA2666 on 2026-08-19") with a new section "D. Moratoriums" printed in blue.
+- Pages 14-16: the use table (Table 4.1-1) is typed as rows from the PDF's own cell text (pdfplumber), with | between columns and - for blank cells, and checked against the page images at 110 dpi. Words split at the end of a cell line are joined (for example "Bed-and-break- fast" as "Bed-and-breakfast", "home/ assisted living/" as "home/assisted living/"). The column headings and category rows are printed in white on blue; they are real text. The row after the key on page 14 is blank in the original.
+- Pages 16-21: the new wording printed in blue (PDF text colour 0, 0.44, 0.75) is marked [added: ...], worked out from the text colours with a copy of tools/redline_text.py set to blue, and checked against the page images. Nothing on these pages is struck through. The original's own wording is kept ("date center", "City Council", "this Resolution", "constructed as limiting", "Section 2., Paragraph 3", "environment,public"; logged in audit.csv where it applies).
+- A word comparison with pdftotext found no other difference than the joined words.
+
+Packet pages 22-23 (G2, site plan list for 2026, printed in landscape): the text layer puts each row's cells on several lines, so the 23 rows were rebuilt from the PDF's own cell text (pdfplumber), one line per row with | between columns and - for blank cells, and checked against the page images at 130 dpi. Words the printed cells break across lines ("Committe" / "e Meet.", "foundatio" / "n ONLY", "Incomplet" / "e") are joined. The table has no total row; its 23 fees add up to $11,514.00. Cell text is kept as printed, including "6/12.2026" (PSP26-018), "Owen Amens Kimball Co" (PSP26-012), "Perfromance" (PSP26-014) and "Clark Logisitics" (PSP26-002).
+
+Packet pages 3-6 (C1, June 4, 2026 draft minutes): text layer used as is. This is the copy used for the June 4, 2026 minutes.txt (see that folder). Its packet bookmark says "FINAL PC Meeting Minutes 6-04-26", but the page says DRAFT.
+
+No page in the packet has white (hidden) text other than the white table headings on pages 14-16 (checked with pdfplumber). The agenda on packet pages 1-2 matches the posted agenda.

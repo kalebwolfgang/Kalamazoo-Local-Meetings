@@ -4,7 +4,7 @@ had a hearing set or held with no action, or were removed from the agenda, and f
 meeting (within 150 days): first at the date the outcome names ("Postponed to March 18, 2024"), with a title at
 least 50% alike, otherwise the next meeting whose title is at least 85% alike. Both items get a link:
 "later: FOLDER ITEM" on the first and "earlier: FOLDER ITEM" on the second. Links are worked out by title,
-so check new ones. Rewrites the column for the whole archive each time."""
+so check new ones. Links stay within one board (fixed Dec 6, 2026: a Civil Rights Board item was linked to a Planning Commission item). Rewrites the column for the whole archive each time."""
 import csv, glob, os, re, sys, difflib, datetime
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import item_fields as I
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
@@ -27,12 +27,12 @@ for f, r in items:
     if md:
         tgt = datetime.datetime.strptime(md.group(1), "%B %d, %Y").date()
         for g, s in items:
-            if D(g) != tgt or s["item"] in ("A", "C"): continue
+            if D(g) != tgt or s["item"] in ("A", "C") or s.get("board") != r.get("board"): continue
             rt = ratio(r["title"], s["title"])
             if rt >= 0.5 and (best is None or rt > best[2]): best = (g, s, rt)
     if not best:
         for g, s in items:
-            if g == f or not (0 < (D(g) - D(f)).days <= 150) or s["item"] in ("A", "C", "B1", "B2", "B3", "B4"): continue
+            if g == f or not (0 < (D(g) - D(f)).days <= 150) or s["item"] in ("A", "C", "B1", "B2", "B3", "B4") or s.get("board") != r.get("board"): continue
             rt = ratio(r["title"], s["title"])
             if rt >= 0.85 and (best is None or (D(g), -rt) < (D(best[0]), -best[2])): best = (g, s, rt)
     if best: add((f, r["item"]), (best[0], best[1]["item"]))
