@@ -6,7 +6,7 @@ Packet pages 3-11 (C1, November 5, 2026 draft minutes): text layer used as is. I
 
 Packet page 12 (G2, working group list): the PDF text layer loses the letters "ti" and "tt" ("Commi(ee", "Representa#ves", "Ma4e", "Communi:es", "Ins:tute", "Prac:ce", "Jus:n", "A(orney") and stores "fi" and "ff" as single ligature characters; the page was typed from the text with those letters put back and checked against the page image. Dashes are written as " - ". The bookmark title "Date Center Working Group" is kept as printed (logged in audit.csv).
 
-Packet page 13 (G2, working group meeting agenda for November 23): text layer used as is, checked against the page image.
+Packet page 13 (G2, working group meeting agenda for November 23): text layer used as is, checked against the page image; the City logo at the top left is a picture, typed in as "[City of Kalamazoo logo]".
 
 Packet page 14 (G2, community meeting flyer): a picture with no text layer; its words were typed in by hand from the page image and the picture is described.
 
@@ -15,3 +15,5 @@ Packet page 15 (G3, 2027 meeting schedule): text layer used as is, checked again
 Packet pages 16-18 (G4, site plan list, printed in landscape): the text layer puts each row's cells on several lines, so the 31 rows were rebuilt from the PDF's own cell text (pdfplumber), one line per row with | between columns and - for blank cells, and checked against the page images at 120 dpi. Cell text that wraps is joined ("Four-" / "Story", "Velasquez-" / "Perez"); fee cells print "$" and the amount apart and are written "$520.00"; cells printed "--" (PSP26-003, PSP26-004) and "-" (PSP26-029) are kept as printed. The 31 fees add up to the printed TOTAL of $13,646.00. Cell text is kept as printed, including "6/12.2026" (PSP26-018), "Owen Amens Kimball Co" (PSP26-012), "Perfromance" (PSP26-014), "Clark Logisitics" (PSP26-002), "core/ shell" (PSP26-008) and the two "TEST" rows (PSP26-024 and PSP26-030).
 
 The agenda on packet pages 1-2 matches the posted agenda.
+
+Second-pass audit (2026-12-07): the agenda and every text-layer page were compared word by word with pdftotext and match; pages 12-18 were reread against the page images; the site plan table was compared word by word with the PDF cell text. One change: the City logo on page 13 was noted.
