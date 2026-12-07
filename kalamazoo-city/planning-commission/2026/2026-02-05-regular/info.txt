@@ -1,0 +1,43 @@
+Government: City of Kalamazoo
+Board: Planning Commission
+Meeting: Regular Meeting
+Date: 2026-02-05
+Scheduled start: 7:00 PM
+Called to order: 7:00 PM (per minutes)
+Adjourned: 7:29 PM (per minutes)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=Ll2NxzysY0c
+Note: the meeting starts about 2 minutes into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/2584/files/agenda/4676
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/2584/files/agenda/4677
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/2584/files/agenda/5001
+Minutes document number: none (these minutes have no document number)
+Minutes approved: 2026-03-25 (item C1 at the March 25, 2026 Special Meeting, per those minutes)
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 138 blocks, each sentence timestamped (273 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (scanned original, checked by hand)
+  public-comment.csv  one row per public comment speaker (0 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (0 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (12 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per board member (9 rows): present, absent, arrived late or left early
+  votes.csv           one row per board member per vote (18 rows), worked out from the counts and names in agenda-items.csv
+  commissioner-comments.csv one row per topic in board member comments (1 rows), with time and exact quote
+  packet/         full agenda packet split into 2 agenda items and 2 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Staff record issue (G2): the Site Plan Review List Table 2025 (packet pages 12-13) has dates that cannot all be right as printed. PSP25-001: checklist application received 12/17/2025, but its checklist meeting is 1/15/2025. PSP25-006: received 12/20/2025, checklist meeting 1/15/2025. PSP25-008: Site Plan Committee meeting 4/30/2035, between dates in March and May 2025. PSP25-032: committee meeting 1/7/2025, before the site plan was received on 11/24/2025. The table also prints "Ecumencial Senior Center" in a row that says "Ecumenical Senior Center", and the address "245 N Rose Street12/". Who made it: the table does not say who prepared it (no name, letterhead or "prepared by"). Who approved it: no one approved it; City staff put it in the packet as a report, and the Planning Commission had no questions (per the minutes).
+  Staff record issue (C1): the minutes spell the seconder of item C "Commissioner Bissonette"; the same minutes spell the name "Bissonnette" in the members list and in item G1. Who made it: Elizabeth (Beth) Cheeseman, Recording Secretary (signed 4/8/26). Who approved it: the Planning Commission approved the minutes on March 25, 2026 (moved by Commissioner Wilson, seconded by Commissioner Swan, per those minutes); the Board Secretary signed them on 4/8/26.
+  Possible staff record issue (F1): Assistant City Planner Durkee showed slides (the minutes refer to the presentation in item F1; on video Planner Durkee refers to "the last slide", 0:12:50), but the slides are not in the agenda packet or on CivicClerk (checked 2026-12-06). This is only possible: nothing in the record says the slides were meant to be posted. Who made it: Assistant City Planner Durkee presented them. Who approved it: no approval; the item was an introduction with no vote.
+  Commissioner Tolber was excused. Nine members sat on the Planning Commission; vote counts are the 8 members present. The minutes say motions carried unanimously by voice vote, without counts.
+  City Commissioner Praedel, the City Commission liaison, did not attend (taking part in the Point-in-Time Count, per the minutes); the liaison is not a voting member and is not counted in attendance or votes.
+  The minutes call the presiding member "Commissioner Pittelko"; on video staff address Commissioner Pittelko as "Chair". The minutes call item J "Miscellaneous Comments by Planning Commissioners".
+  F1 was the first of three steps before a proposed zoning ordinance amendment (moving Chapters 8 and 10 of Appendix A into Article 2 of Chapter 50). The minutes give Spring 2026 for a future agenda.
+  G1: Commissioners Curtiss, Audette-Bauman and Bissonnette volunteered for the interview panel for three open Planning Commission seats (terms end March 31, per the minutes; "three open planning commission seats" on video, 0:26:19).
+  G2: the site plan table lists 32 site plans from 2025 (21 approved, 10 under review, 1 withdrawn); the fees add up to the printed total of $16,413.00 (counted with a script).
+  Public comment: none (no one in person and no call-in comments, per the minutes).
+  The minutes were approved on March 25, 2026 and posted on CivicClerk on 2026-05-07 at 6:59 AM Eastern time. The agenda and packet were posted on 2026-01-29 at 5:28 AM Eastern time, 7 days before the meeting.

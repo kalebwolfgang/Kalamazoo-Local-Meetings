@@ -1,0 +1,6 @@
+# Hand corrections to software-read pages in this packet
+# Every page in this packet has a text layer (no scanned pages).
+
+Packet pages 12-13 (G2, Site Plan Review List Table 2025), retyped 2026-12-06: the text layer of this landscape table splits each row's cells over several lines out of order. Each row was rebuilt from the PDF's own cell text (pdfplumber table reading) as one line with | between columns and - for blank cells, then checked against the page images at 250 dpi. Cell text is kept as printed, including its misspellings and dates (for example "Suagatuck", "Ecumencial", "4/30/2035", "245 N Rose Street12/"). One cell wraps "(7-" and "Eleven/Speedway)" over two lines; it is written "(7-Eleven/Speedway)". The 32 fees add up to the printed total, $16,413.00.
+
+Packet pages 3-11 (C1, December 4, 2025 draft minutes): the text layer was compared word by word with a fresh text recognition of the page images at 300 dpi on 2026-12-06; the only differences are bullet marks and spacing, so the text layer is used as is.
