@@ -326,12 +326,12 @@ Goal: every City of Kalamazoo Civil Rights Board meeting since the board started
 
 ## Planning Commission
 
-Goal: every City of Kalamazoo Planning Commission meeting in 2026 (started December 6, 2026). So far the meeting list covers January 2026 to February 2026.
+Goal: every City of Kalamazoo Planning Commission meeting in 2026 (started December 6, 2026). So far the meeting list covers January 2026 to March 2026.
 
 ### Summary
 
-- Done: 1
-- Cancelled: 1
+- Done: 2
+- Cancelled: 2
 
 ### Still needed
 
@@ -343,3 +343,5 @@ Goal: every City of Kalamazoo Planning Commission meeting in 2026 (started Decem
 |---|---|---|---|---|---|---|---|---|---|
 | 2026-01-07 | Regular Meeting | Cancelled | n/a | n/a | n/a | n/a | n/a | n/a | Cancelled (CivicClerk event name says CANCELLED; no files posted, and no video on the city YouTube channel; checked 2026-12-06). |
 | 2026-02-05 | Regular Meeting | Done | yes | yes | yes | yes | yes | yes | Minutes approved 2026-03-25 (special meeting, item C1). See info.txt and audit.csv for staff record issues. |
+| 2026-03-05 | Regular Meeting | Cancelled | n/a | n/a | n/a | n/a | n/a | n/a | Cancelled for lack of a quorum (CivicClerk notice 4824, posted March 4, 2026). An agenda (4817) and packet (4818) were posted on 2026-02-27; its three public hearings moved to April 8, 2026. No video on the city YouTube channel; checked 2026-12-06. |
+| 2026-03-25 | Special Meeting | Done | yes | yes | yes | yes | yes | yes | Minutes approved 2026-04-08 (item C). Captions start at 0:10:20, partway through G2. See info.txt and audit.csv for staff record issues. |

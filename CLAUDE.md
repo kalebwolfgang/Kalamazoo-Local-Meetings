@@ -131,6 +131,9 @@ Kaleb asked for a full audit of every date already in the archive, one date per 
 - Sections: "Reports" was added to tools/vocab.py for G items; liaison comments use "Board member comments (City Commission liaison)".
 - The site plan list (G2) is a landscape Excel table whose text layer scrambles each row: rebuild the rows from the PDF cell text with pdfplumber `extract_tables()`, one line per row with |, then check against the page image and add up the fees against the TOTAL row.
 - Roster and seat files for this board use LF line endings, like the Civil Rights Board ones.
+- Done: Mar 2026 (Dec 6, 2026): Mar 5 is a "Cancelled" row (lack of a quorum; notice 4824), Mar 25 special processed. Its captions start at 0:10:20, partway through G2, so items A to G1 have no video times (post_info.py replaces the "meeting starts" line). Seats: Pittelko (Chair), Swan (Vice Chair) and Dascenzo end at 2026-03-25-special; Curtiss was Secretary (elected 2025-06-09, per the 2025 Annual Report) and became Chair on Apr 8. The Apr 8 PDFs are on raw-inputs (`inputs/2026-04-08-planning-commission`); its minutes approve the Mar 25 minutes and record "B. A motion was not taken" for the agenda.
+- The liaison's roster title must contain "ex officio" ("City Commission liaison (ex officio)"), or finish_cc.py refuses the liaison's comment rows.
+- `rosters/vote-overrides/FOLDER.json` is keyed by folder name only, shared by every board (2026-03-25-special.json is the Planning Commission's): check that no other board has a meeting folder with the same name before adding one.
 
 ## Minutes
 

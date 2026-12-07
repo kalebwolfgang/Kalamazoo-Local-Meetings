@@ -1,0 +1,8 @@
+# Hand corrections to software-read pages in this packet
+# Every page in this packet has a text layer (no scanned pages).
+
+Packet page 9 (G4, site plan list for 2026, bookmarked "SITE PLAN LIST TABLE 2026"), retyped 2026-12-06: the text layer of this landscape table splits each row's cells over several lines out of order. The 4 rows were rebuilt from the PDF's own cell text (pdfplumber table reading), one line per row with | between columns and - for blank cells, and checked against the page image at 200 dpi. The column headings are not part of the table's cell text, so they were typed from the page image. Cell text is kept as printed, including the dates "10/1/2026" and "10/3/2026" in row PSP26-004.
+
+Packet pages 10-11 (G4, Site Plan Review List Table 2025): the text of these two pages is the same as packet pages 12-13 of the February 5, 2026 packet (word check of the text layers, page footers aside). They were retyped the same way as in that packet (rows from the PDF cell text, checked against the page images); the rows match the February 5 typed pages exactly. The 32 fees add up to the printed total, $16,413.00.
+
+Packet pages 3-6 (C1, February 5, 2026 draft minutes): text layer used as is. Compared word by word with the posted final minutes of February 5, 2026: the only differences are "DRAFT" (here) and "FINAL", the page footers, bullet marks and the signature lines, which the draft does not have.

@@ -1,0 +1,45 @@
+Government: City of Kalamazoo
+Board: Planning Commission
+Meeting: Special Meeting
+Date: 2026-03-25
+Scheduled start: 6:00 PM
+Called to order: 6:00 PM (per minutes)
+Adjourned: 6:26 PM (per minutes)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=P7Z4m_5j_fg
+Note: the captions start at 0:10:20, partway through item G2; items A to G1 have no captions, so they have no video times (see Notes).
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/2762/files/agenda/4891
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/2762/files/agenda/4892
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/2762/files/agenda/5002
+Minutes document number: none (these minutes have no document number)
+Minutes approved: 2026-04-08 (item C at the April 8, 2026 Regular Meeting, per those minutes)
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 86 blocks, each sentence timestamped (172 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (scanned original, checked by hand)
+  public-comment.csv  one row per public comment speaker (0 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (0 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (14 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per board member (9 rows): present, absent, arrived late or left early
+  votes.csv           one row per board member per vote (27 rows), worked out from the counts and names in agenda-items.csv
+  commissioner-comments.csv one row per topic in board member comments (7 rows), with time and exact quote
+  packet/         full agenda packet split into 3 agenda items and 4 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Staff record issue (G3): the 2025 Annual Report (packet pages 7-8) says the site plan review committee "reviewed thirty-four (32) site plans in 2025"; the words and the number disagree. On video staff say 34 (0:15:49); the 2025 site plan list in the same packet (pages 10-11) lists 32. The report also introduces its list of 2025 staff work as activities "completed by the Planning Division staff in 2024", spells the Secretary's name "Curtisss" and the street "S Bursick St" (the same addresses are on S Burdick Street in the site plan list, PSP25-032), and lists the Westwood Neighborhood Plan among 2025 actions, which staff said on video is incorrect because that plan was in 2024 (0:15:34). Who made it: Bobby Durkee, AICP, Assistant City Planner ("Prepared by" on page 8). Who approved it: no one voted on it; staff presented it to the Planning Commission ("no action needed", 0:19:40) before sending it on, as the Michigan Planning Enabling Act requires (staff on video, 0:14:21).
+  Possible staff record issue (G3): the 2025 Annual Report says "A total of eight (8) requests" went to the Planning Commission in 2025, but it lists seven (2 rezonings, 3 special use permits and 2 other items, counted from the report). This is only possible: the report may have left one request out of the list rather than miscounted. Who made it: Bobby Durkee, AICP, Assistant City Planner. Who approved it: no vote; presented to the Planning Commission as a report.
+  Staff record issue (G4): in the 2026 site plan table (packet page 9), row PSP26-004 (3718 Stadium Drive) gives a checklist meeting on 10/1/2026 and checklist approval on 10/3/2026, after its site plan was received (2/23/2026) and after the packet was posted (2026-03-18). Who made it: the table does not say who prepared it. Who approved it: no one; City staff put it in the packet as a report.
+  Staff record issue (minutes, G3): the minutes say "Planner Kostrzewa also praised a training webinar"; the same minutes list Thomas Kostrzewa among the members present and say "Commissioner Kostrzewa" in item B. Who made it: Elizabeth (Beth) Cheeseman, Recording Secretary (signed 4/8/26). Who approved it: the Planning Commission approved the minutes on April 8, 2026 (moved by Commissioner Kostrzewa, seconded by Commissioner Bissonnette, per those minutes).
+  Possible staff record issue (video): the video's on-screen banner says "Regular Meeting", but the agenda and minutes call this a special meeting. This is only possible: the Public Media Network banner may be a standard graphic. Who made it: Public Media Network (the banner shows its name). Who approved it: no approval; the City posted the video on its YouTube channel.
+  Video: the YouTube captions start at 0:10:20, partway through item G2. Items A to G1 and the start of G2 have no captions, so they have no video times and their movers, seconders and votes come from the minutes only. The minutes put the meeting at 6:00 to 6:26 p.m.; on video the Chair adjourns at 0:28:06.
+  Commissioner Dascenzo was excused. Commissioner Bissonnette arrived during item C (per minutes), so the agenda vote (B) counts 7 members present and the later votes 8. Nine members sat on the Planning Commission. The minutes say motions carried unanimously by voice vote, without counts.
+  This was the last meeting for Commissioners Pittelko (Chair), Swan (Vice Chair) and Dascenzo, whose terms ended March 31, 2026 (video, 0:11:51; the minutes and the 2025 Annual Report name the officers). G2 recommended three new members: Drew Duncan (not City Commissioner Drew Duncan), Sakhi Vyas and Diego Sandoval.
+  The regular meeting set for March 5, 2026 was cancelled for lack of a quorum (CivicClerk notice posted March 4, 2026); its three public hearings moved to April 8, 2026 (minutes, item D). CivicClerk lists this special meeting (event 2762) under the category "City Commission", not "Planning Commission" (checked 2026-12-06).
+  City Commissioner Praedel, the City Commission liaison, attended and gave comments (item I); the liaison is not a voting member and is not counted in attendance or votes.
+  The Board Secretary's signature on the minutes is not dated; the Recording Secretary's is dated 4/8/26.
+  Public comment: none (no one in person and no call-in comments, per the minutes).
+  The minutes were approved on April 8, 2026 and posted on CivicClerk on 2026-05-07 at 7:00 AM Eastern time. The agenda and packet were posted on 2026-03-18 at 4:39 AM Eastern time, 7 days before the meeting.
