@@ -2,7 +2,7 @@
 
 What has been collected and uploaded for each meeting, and what is still needed. Rebuilt by `tools/build_checklist.py` from `meeting-list.csv` and the meeting folders. Last rebuilt 2026-12-06.
 
-Boards: [City Commission](#city-commission), [Civil Rights Board](#civil-rights-board). Earlier meetings are added to `meeting-list.csv` as we get to them.
+Boards: [City Commission](#city-commission), [Civil Rights Board](#civil-rights-board), [Planning Commission](#planning-commission). Earlier meetings are added to `meeting-list.csv` as we get to them.
 
 ## City Commission
 
@@ -323,3 +323,21 @@ Goal: every City of Kalamazoo Civil Rights Board meeting since the board started
 | 2026-08-05 | Regular Meeting | Done | yes | yes | none posted | yes | yes | yes | 2 public comment speakers. Board appointment tabled until the Nomination Committee gives a recommendation; Chapter 18 ordinance edits sent to the City Attorney and then the City Commission (5-0, 1 absent); bylaw change on meeting location (5-0, 1 absent). Director Dickason arrived after the first two votes (video). See info.txt and audit.csv for staff record issues. |
 | 2026-09-02 | Special Meeting | Done | no video | yes | yes | yes | yes | yes | No quorum (2 of 5 members present); adjourned at 5:01 p.m. with no business. No video found. Held in the City Hall Community Room. See info.txt and audit.csv for staff record issues. |
 | 2026-10-07 | Regular Meeting | Done | yes | yes | yes | yes | yes | yes | Nomination of RaElla Burrell (minutes spelling) sent to the City Commission, 4-1 roll call (Dickason no). Open seat after Director Moore-Doyle resigned. No public comment. DRAFT minutes are attached to the December 2, 2026 event for approval. See info.txt and audit.csv for staff record issues. |
+
+## Planning Commission
+
+Goal: every City of Kalamazoo Planning Commission meeting in 2026 (started December 6, 2026). So far the meeting list covers January 2026 to January 2026.
+
+### Summary
+
+- Cancelled: 1
+
+### Still needed
+
+- Nothing
+
+### Every meeting
+
+| Date | Meeting | Status | Transcript | Agenda | Packet | Minutes | Public comment | Agenda items | Notes |
+|---|---|---|---|---|---|---|---|---|---|
+| 2026-01-07 | Regular Meeting | Cancelled | n/a | n/a | n/a | n/a | n/a | n/a | Cancelled (CivicClerk event name says CANCELLED; no files posted, and no video on the Public Media Network channel; checked 2026-12-06). |

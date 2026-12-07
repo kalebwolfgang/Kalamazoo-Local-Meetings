@@ -15,7 +15,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import boards
 
 GOALS = {"City Commission": "every City of Kalamazoo City Commission meeting back to January 2020",
-         "Civil Rights Board": "every City of Kalamazoo Civil Rights Board meeting since the board started in late 2020"}
+         "Civil Rights Board": "every City of Kalamazoo Civil Rights Board meeting since the board started in late 2020",
+         "Planning Commission": "every City of Kalamazoo Planning Commission meeting in 2026 (started December 6, 2026)"}
 COLS = [
     ("Transcript", "transcript.txt"),
     ("Agenda", "agenda.txt"),

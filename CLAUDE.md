@@ -118,6 +118,14 @@ Kaleb asked for a full audit of every date already in the archive, one date per 
 - Meetings with little or no record (Kaleb, Dec 1, 2026: "add what we can and label it how it is ... even if its just to show, this is all thats there"): add every meeting, say exactly what exists, and mark each item "Not recorded: ...". With no captions, look at the video picture: the Public Media Network banner can say "pending quorum" or "adjourned for lack of quorum" (Oct 2, 2024), and nameplates show who sat where (say it is from the picture only, not confirmed). With no minutes and no video (Dec 4, 2024), attendance.csv and votes.csv are headers only and info.txt says "headers only: the record does not show who attended" (check_site.py accepts that).
 - Kaleb Beiter spoke at public comment on Feb 5, 2025, Apr 1 and Jun 3, 2026; record it like any speaker, with a note.
 
+## Planning Commission (started Dec 6, 2026)
+
+- Kaleb (Dec 6, 2026): add the 2026 Planning Commission, one meeting date per request, first pass then a second-pass audit, as for the City Commission. Purpose: early warning for the screener (rezonings, site plans, ordinance amendments reach the Planning Commission weeks before the City Commission).
+- Set up: `BOARD=planning-commission` (tools/boards.py), rosters `rosters/kalamazoo-planning-commission.csv` and `rosters/planning-commission-seats.csv`, folders `kalamazoo-city/planning-commission/YEAR/DATE-regular` or `DATE-special`.
+- Sources: agendas, packets and minutes on CivicClerk (category "Planning Commission"). Videos are not on the city YouTube channel: they are on the Public Media Network TelVue player (videoplayer.telvue.com, "City of Kalamazoo - Planning Commission - DATE"); check there for captions before the first meeting. Regular meetings are on Thursdays at 7:00 PM in the City Commission Chambers.
+- Agenda letters (Feb 5, 2026): A Call to Order/Roll Call, B Adoption of Formal Agenda, C Approval of Minutes, D Communications and Announcements, E Public Hearings, F Discussion/Action Items, G Reports (City Planner's Report, site plan list), H Public Comments, I City Commission Liaison Comments, J Planning Commissioner Comments, K Adjournment. The site plan list in the reports is a development pipeline source.
+- January 2026: the only meeting (Jan 7, event 1445) was cancelled, with no files and no video; it is a "Cancelled" row in meeting-list.csv with no folder.
+
 ## Minutes
 
 - Minutes are the official record. When the video and the minutes disagree, follow the minutes and add a note. Do not guess who said something when the captions are unclear.

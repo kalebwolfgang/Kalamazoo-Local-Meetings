@@ -133,6 +133,11 @@ rosters/civil-rights-board-seats.csv,title,Title held.,minutes,Chair; Vice Chair
 rosters/civil-rights-board-seats.csv,from_meeting,First meeting folder in this archive where the person sat on the board with this title.,,
 rosters/civil-rights-board-seats.csv,to_meeting,Last meeting folder in this archive where the person sat on the board with this title; blank if still serving.,,
 rosters/civil-rights-board-seats.csv,note,"Details, including where the dates come from.",,
+rosters/planning-commission-seats.csv,member,Planning Commission member.,"minutes (roll call), or the video when no minutes were posted",
+rosters/planning-commission-seats.csv,title,Title held.,minutes,
+rosters/planning-commission-seats.csv,from_meeting,First meeting folder in this archive where the person sat on the board with this title.,,
+rosters/planning-commission-seats.csv,to_meeting,Last meeting folder in this archive where the person sat on the board with this title; blank if still serving.,,
+rosters/planning-commission-seats.csv,note,"Details, including where the dates come from.",,
 rosters/kalamazoo-city-commission.csv,type,Kind of person.,,member; staff; guest; place
 rosters/kalamazoo-city-commission.csv,official_name,Name as the minutes spell it.,minutes,
 rosters/kalamazoo-city-commission.csv,title,Title or role.,minutes,
@@ -151,6 +156,15 @@ rosters/kalamazoo-civil-rights-board.csv,fix_only_after,"Titles that must come r
 rosters/kalamazoo-civil-rights-board.csv,wrong_spellings,"Caption misspellings that get fixed, separated by |.",,
 rosters/kalamazoo-civil-rights-board.csv,verified_from,Record used to check the spelling.,,
 rosters/kalamazoo-civil-rights-board.csv,notes,Details.,,
+rosters/kalamazoo-planning-commission.csv,type,Kind of person.,,member; staff; guest; place
+rosters/kalamazoo-planning-commission.csv,official_name,Name as the minutes spell it.,minutes,
+rosters/kalamazoo-planning-commission.csv,title,Title or role.,minutes,
+rosters/kalamazoo-planning-commission.csv,first_seen,First meeting date in this archive where the person appears in this role.,,
+rosters/kalamazoo-planning-commission.csv,last_seen,Last meeting date in this archive where the person appears in this role.,,
+rosters/kalamazoo-planning-commission.csv,fix_only_after,"Titles that must come right before a misspelling for the transcript cleaner to fix it, separated by |.",,
+rosters/kalamazoo-planning-commission.csv,wrong_spellings,"Caption misspellings that get fixed, separated by |.",,
+rosters/kalamazoo-planning-commission.csv,verified_from,Record used to check the spelling.,,
+rosters/kalamazoo-planning-commission.csv,notes,Details.,,
 rosters/name-variants.csv,name_group,"Group of spellings that are probably the same person. A search aid, not a merge.",,
 rosters/name-variants.csv,spelling,"One spelling, exactly as a record gives it.",minutes; captions,
 rosters/name-variants.csv,kind,Where the spelling comes from.,,public speaker; captions only; staff; minutes (invocation)

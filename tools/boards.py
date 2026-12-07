@@ -36,6 +36,15 @@ BOARDS = {
         types={"regular": ("Regular Meeting", ""), "special": ("Special Meeting", "")},
         order=["special", "regular"],
     ),
+    "planning-commission": dict(
+        government="City of Kalamazoo", board="Planning Commission", path="kalamazoo-city/planning-commission",
+        roster="rosters/kalamazoo-planning-commission.csv", seats="rosters/planning-commission-seats.csv",
+        member_word="Planning Commissioner",
+        location="City Commission Chambers, City Hall, 241 West South Street",
+        # Regular meetings are at 7:00 PM (Feb 5, 2026 agenda); write_info.py takes the printed time through SCHED.
+        types={"regular": ("Regular Meeting", "7:00 PM"), "special": ("Special Meeting", "")},
+        order=["special", "regular"],
+    ),
 }
 
 
