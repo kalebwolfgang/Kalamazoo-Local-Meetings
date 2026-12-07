@@ -1,0 +1,17 @@
+# Hand corrections to software-read pages in this packet
+
+Packet layout (2026-12-06): the packet's own bookmarks are flat (agenda, draft minutes, one bookmark "Item Fields - F.1_" for pages 7-45, and the site plan list), so the split was made from a working copy with bookmarks rebuilt by content: F1 pages 7-45 were split into the staff report (7-10), the Planning Commission application guidelines (11), the Planning Commission application (12), the site plan set (13-29), the site plan review application and checklist (30-38), the four City maps (39-42) and the site photos (43-45). The original PDF was not changed. The packet pages carry no "Page N of M" footers.
+
+Pages 7-45 are pictures with no text layer. Every page was typed in by hand or read by software and then checked against the page image on 2026-12-06:
+- Pages 7-12 and 30-38 (staff report, application guidelines, applications, site plan review checklist): text read by software at 300 dpi, then corrected against the page images (logos, the report footer line, bullet marks, list numbers, words run together such as "certainzone" and "clusteredin", and "the 1st Thursday"). The original's own wording is kept ("a certain zone districts", "Assistance City Planner", "Fire Marshall's office", "a Arabic or Helvetica style font"). Checklist pages are typed as rows (requirement | applicant's sheet number); red markups are marked [added in red: ...] and [struck through in red: ...]. Handwritten signatures are marked [signature: ...].
+- Pages 13-29 (Ghafari site plan set, 17 sheets, turned sideways in the packet): the title blocks and main labels were typed in by hand from the page images (sheet images turned upright and read at about 175 dpi, title blocks and tables close up). Small labels, notes and dimensions are not typed in. The site data table (page 16) and the landscape requirements and plant list (page 25) are typed in full.
+- Pages 39-42 (City maps): titles, legends and main place names typed in by hand at 130 dpi.
+- Pages 43-45 (site photos): captions typed in and each photo described briefly.
+
+Map summaries (added 2026-12-06): pages 13, 15-20, 25 and 29 (site plan set sheets with drawings of the site) and 39-42 (City maps: aerial, zoning, land use, future land use). Pages 14, 21-24 and 26-28 (code summary and life safety plan, sewer profile, stormwater calculations, construction details, floor plan, elevations, sign and dumpster details) have a page note instead.
+
+Packet page 46 (G2, site plan list for 2026), retyped 2026-12-06: the 13 rows were rebuilt from the PDF's own cell text (pdfplumber table reading), one line per row with | between columns and - for blank cells, and checked against the page image at 130 dpi. Cell text is kept as printed, including "10/1/2026" and "10/3/2026" (PSP26-004), "2/2/2026" (PSP26-006) and "10/16/2026", "10/29/2026" and "10/31/2026" (PSP26-013). One cell wraps "(7-" and "11/Speedway)"; it is written "(7-11/Speedway)".
+
+Packet pages 2-6 (C1, May 7, 2026 draft minutes): text layer used as is. It was compared word by word with the posted final minutes of May 7, 2026 during the May 7 audit: the draft has the header "April 8, 2026" on pages 2-5 where the final copy says "May 7, 2026" (logged for May 7); otherwise the only differences are "DRAFT" and "FINAL" and the signature lines.
+
+No page in the packet has white (hidden) text (checked with pdfplumber); the agenda on packet page 1 matches the posted agenda word for word.

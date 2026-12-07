@@ -326,11 +326,11 @@ Goal: every City of Kalamazoo Civil Rights Board meeting since the board started
 
 ## Planning Commission
 
-Goal: every City of Kalamazoo Planning Commission meeting in 2026 (started December 6, 2026). So far the meeting list covers January 2026 to May 2026.
+Goal: every City of Kalamazoo Planning Commission meeting in 2026 (started December 6, 2026). So far the meeting list covers January 2026 to June 2026.
 
 ### Summary
 
-- Done: 4
+- Done: 5
 - Cancelled: 2
 
 ### Still needed
@@ -347,3 +347,4 @@ Goal: every City of Kalamazoo Planning Commission meeting in 2026 (started Decem
 | 2026-03-25 | Special Meeting | Done | yes | yes | yes | yes | yes | yes | Minutes approved 2026-04-08 (item C). The video has no sound until 0:10:20, partway through G2. See info.txt and audit.csv for staff record issues. |
 | 2026-04-08 | Regular Meeting | Done | yes | yes | yes | yes | yes | yes | Minutes approved 2026-05-07 (item C). Three special use permits approved 8-0 (915 and 921 Washington Avenue transitional residences; QuikTrip gas station at 3810 E Cork Street); officers elected. See info.txt and audit.csv for staff record issues. |
 | 2026-05-07 | Regular Meeting | Done | yes | yes | yes | yes | yes | yes | Minutes approved 2026-06-04 (item C1, on video; the June 4 minutes are not posted). Special use permit approved 5-0 to rebuild the gas station and convenience store at 4710 Stadium Drive (car wash removed). See info.txt and audit.csv for staff record issues. |
+| 2026-06-04 | Regular Meeting | Done | yes | yes | yes | yes | yes | yes | Minutes approved 2026-09-03 but not posted on CivicClerk; minutes text taken from the DRAFT in the September 3, 2026 packet. Site plan for a new Owen-Ames-Kimball office building at 4755 Campus Drive (WMU BTR Park) approved 8-0, with final approval by the Site Plan Review Committee. See info.txt and audit.csv for staff record issues. |
