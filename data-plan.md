@@ -96,6 +96,14 @@ The question list will never be complete. It is a test set, not the blueprint: t
 - What the law requires (Michigan Open Meetings Act, MCL 15.269): minutes must be kept for every meeting, with proposed minutes available for public inspection within 8 business days and approved minutes within 5 business days of approval. The act does not require minutes to be posted online, and it does not require agendas, packets or video. So the "consistent" set differs by government; many small townships post only minutes.
 - Public Media Network records the City of Kalamazoo, Kalamazoo County, Comstock, Kalamazoo and Oshtemo Charter Townships, the Road Commission and Kalamazoo Public Schools (and at least one Galesburg meeting). Recent meetings are on its TelVue player; older full meetings are on archive.org (Oshtemo back to December 2018, County to 2020). The one older full meeting checked had no caption file, while newer highlight clips do.
 
+## Sources and transcripts (Kaleb, December 11, 2026)
+
+- **What matters most:** 1. agenda packets (the most important records), 2. video transcripts, 3. minutes (the official record of what was decided, a backstop where there is no video, and a check on votes).
+- **Transcripts no longer have to come from YouTube.** Other governments use other video platforms, so any way of getting a transcript is fine.
+- **Budget: $0.** Plan: free, open-source speech-to-text (Whisper, or the faster `faster-whisper`), run by a GitHub Actions job on GitHub's servers that downloads the audio (for example from archive.org) and saves the transcript to the repo. Nothing runs on Kaleb's computer and nothing is paid. Free public-repo runners are slow and each job is limited to about 6 hours, so thousands of meetings will take weeks to months in the background.
+- **Test first:** transcribe one older County meeting from archive.org and compare it with YouTube captions of a similar meeting before scaling up. Name cleanup is still needed either way.
+- **Order (Kaleb):** finish knowing what exists, government by government (deep dives in `research/`, starting with Kalamazoo County, then the other 23 in the order of `governments.csv` priority), then build the data.
+
 ## Fields this calls for (first list)
 
 - **Grants:** funder, program, award number, amount, match amount, department, application date, acceptance meeting and vote, signer (Commission or City Manager), conditions (one row each, in their own words, with packet pages), `terms_by_reference` (yes or no, with where the terms live), status (applied, accepted, declined, rescinded).
