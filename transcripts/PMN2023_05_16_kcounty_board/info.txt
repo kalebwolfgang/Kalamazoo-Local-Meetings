@@ -1,0 +1,10 @@
+item: PMN2023_05_16_kcounty_board
+label: Kalamazoo County Board of Commissioners, May 16, 2023 (test: compare with the YouTube captions of the same day)
+title: Kalamazoo County - Board of Commissioners - May 16, 2023 Meeting
+file: 2023_05_16_kcounty_board.mp3
+url: https://archive.org/download/PMN2023_05_16_kcounty_board/2023_05_16_kcounty_board.mp3
+model: small (faster-whisper, CPU, int8, beam size 1, VAD on)
+recording length: 1:54:49
+transcribing took: 0:10:35 (0.09 x the recording length)
+segments: 1092
+made on: 2026-12-11 21:08 UTC
