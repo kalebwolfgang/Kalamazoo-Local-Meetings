@@ -15,6 +15,7 @@ This file is a short map for AI tools and new readers. The full guide is [readme
 ## Where to look first
 
 - A question across many meetings (how someone voted, what came up at public comment, which contracts were approved): the yearly files in [combined/](combined/README.md). Each row names the meeting folder it came from.
+- Grants, their conditions, and grants followed across meetings: [blocks/](blocks/README.md) (started December 11, 2026; so far the 2026 City Commission grants, and every condition of the two 2026 U.S. Department of Justice awards in blocks/grant-conditions.csv).
 - What a column means: [columns.csv](columns.csv).
 - One meeting: `kalamazoo-city/city-commission/YEAR/YYYY-MM-DD-type/` (or `kalamazoo-city/civil-rights-board/YEAR/YYYY-MM-DD-regular` or `-special`). Start with `info.txt` (links, notes, anything unusual). The top of `transcript.txt` has a chapter list with the time and video link of each agenda item.
 - Agenda packet documents: the meeting's `packet/index.csv` lists every attachment with its text file and original page numbers.

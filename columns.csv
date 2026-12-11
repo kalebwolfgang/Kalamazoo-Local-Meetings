@@ -177,3 +177,47 @@ rosters/name-pairs-checked.csv,name_b,A similar-looking name.,,
 rosters/name-pairs-checked.csv,decision,Result of the check.,,different
 rosters/name-pairs-checked.csv,checked_on,Date checked.,,
 rosters/name-pairs-checked.csv,note,Why.,,
+blocks/money.csv,money_id,"One ID per grant, donation, loan or other money record: KZO (City of Kalamazoo), MONEY, year first seen, number.",build_blocks.py,
+blocks/money.csv,government,Government the money record belongs to.,build_blocks.py,City of Kalamazoo
+blocks/money.csv,kind,What kind of money record it is.,by hand from the agenda title,grant; grant application; grant amendment; donation; loan; state funds
+blocks/money.csv,direction,Whether the City receives the money or pays or passes it on.,by hand from the agenda title,to the City; from the City
+blocks/money.csv,title,"Short plain name of what the money is for, from the agenda title.",by hand,
+blocks/money.csv,amount (as printed),"Amount as the agenda title prints it, with any split the title gives. Blank when the title gives none.",agenda title,
+blocks/money.csv,from_org,Organization giving the money (an org_id in organizations.csv). Blank when the title does not say.,agenda title or packet,
+blocks/money.csv,to_org,Organization receiving the money when it is not the City (an org_id).,agenda title or packet,
+blocks/money.csv,program,"Grant program name, as printed.",agenda title or packet,
+blocks/money.csv,award_number,"Award, contract or agreement number, as printed.",agenda title or packet,
+blocks/money.csv,matter_id,"The matter (tracker) this record belongs to, in matters.csv.",by hand,
+blocks/money.csv,status,Where the record stands as of the last meeting in appearances.csv.,from the agenda items,applied; accepted; approved; not accepted
+blocks/money.csv,checked,"How far the row has been read: the title only, or the packet too.",by hand,title only; packet (conditions only); packet
+blocks/money.csv,notes,"Anything unusual, with the source.",by hand,
+blocks/appearances.csv,record_id,"A record ID from any block table (money, rules, matters and so on).",build_blocks.py,
+blocks/appearances.csv,government,Government that held the meeting.,build_blocks.py,
+blocks/appearances.csv,board,Board that met.,build_blocks.py,
+blocks/appearances.csv,folder,"Meeting folder (YYYY-MM-DD-type). The outcome, vote, video times and packet pages are in that folder's agenda-items.csv, not copied here.",by hand,
+blocks/appearances.csv,item,Agenda item number in that meeting.,by hand,
+blocks/appearances.csv,role,What happened to the record at that item.,by hand,application; acceptance; amendment; agreement approval; contract approval; reconsideration; statements; and others
+blocks/grant-conditions.csv,money_id,The money record (grant) the condition belongs to.,build_blocks.py,
+blocks/grant-conditions.csv,condition_number,Condition number as printed in the award.,packet text,
+blocks/grant-conditions.csv,opening_words (copied from the award),"The first words of the condition, copied as printed (about 200 characters). The full text is in the packet file at the pages given.",packet text,
+blocks/grant-conditions.csv,folder,Meeting folder whose packet holds the award.,build_blocks.py,
+blocks/grant-conditions.csv,packet_file,Packet text file that holds the condition.,build_blocks.py,
+blocks/grant-conditions.csv,packet_pages,Agenda packet pages the condition is printed on.,packet text,
+blocks/grant-conditions.csv,"keywords found (script, a search aid only)",Words from a fixed list found in the condition's full text by a script. Not a judgment of what the condition is about; read the condition.,build_blocks.py,
+blocks/matters.csv,matter_id,"One ID per tracked matter (a grant, project, ordinance or issue followed across meetings).",build_blocks.py,
+blocks/matters.csv,government,Government the matter belongs to.,build_blocks.py,
+blocks/matters.csv,kind,What kind of matter it is.,by hand,grant; housing project; and others
+blocks/matters.csv,title,Short plain name of the matter.,by hand,
+blocks/matters.csv,status,"Where it stands, as of the last meeting listed for it.",by hand,
+blocks/matters.csv,notes,Records that belong to the matter.,by hand,
+blocks/dates.csv,date_id,One ID per date or deadline.,build_blocks.py,
+blocks/dates.csv,record_id,The record the date belongs to.,by hand,
+blocks/dates.csv,date,"The date, YYYY-MM-DD.",by hand,
+blocks/dates.csv,kind,What the date is.,by hand,acceptance deadline; award approved by the federal agency; and others
+blocks/dates.csv,source,"Where the date comes from (packet page, video time).",by hand,
+blocks/organizations.csv,org_id,"One ID per organization, used by every block table.",build_blocks.py,
+blocks/organizations.csv,name,Name as printed in the records.,by hand,
+blocks/organizations.csv,kind,What kind of organization it is.,by hand,
+blocks/organizations.csv,other_names,"Short names or other spellings seen in the records, separated by ; .",by hand,
+blocks/rules.csv,(all columns),"Set up Dec 11, 2026, not filled yet: ordinances, resolutions, zoning changes and policies, one row each. See data-plan.md.",,
+blocks/places.csv,(all columns),"Set up Dec 11, 2026, not filled yet: addresses and parcels, one row each. See data-plan.md.",,

@@ -75,14 +75,22 @@ Kinds of questions: history ("has the city done this before?"), comparison ("how
 - **Rules:** number, first and second reading meetings, vote, effective date, sections amended.
 - **Matters:** ID, kind, title, first seen, latest status, every linked item.
 
+## Built so far
+
+- December 11, 2026: the `blocks/` folder and `tools/build_blocks.py`. Money (24 records from the 2026 City Commission, from agenda titles), grant conditions (all 91 numbered conditions of the two 2026 U.S. Department of Justice awards), appearances, matters, organizations and dates are started; rules and places are set up with headers only. Votes and people stay in the tables that already hold them. See `blocks/README.md`.
+- Found while building: the 2025 COPS Hiring Program award ($1,250,000) was on the March 2 and April 6, 2026 agendas and removed both times at City Manager Hankins's request (on April 6 Hankins said this means not accepting the grant at this time). Its award package includes Condition 2, "Compliance with 8 U.S.C. § 1373" (immigration status information sharing with DHS; March 2, 2026 packet page 62). So the city has met these conditions twice in 2026: one award not taken, one accepted.
+- Next: read each 2026 grant's packet one meeting date at a time (funder, program, match, conditions, terms by reference), then contracts and purchases, then 2025 and earlier.
+
 ## What the November 2026 grant check showed (December 11, 2026)
 
 - The $490,000 Department of Justice patrol vehicle grant is fully logged: Conditions 51 and 52 are in the full packet text (November 16, 2026 packet pages 63 to 64; November 23, 2026 packet pages 26 to 27), with both meetings' votes and video times. But the conditions are not a field, so question 6 needs a full-text search. This is the gap the grants table fixes.
 - On November 23, 2026 (transcript 0:27:18) the City Attorney said the city accepted three U.S. Department of Transportation grants in 2025 under similar conditions. She did not name them, and no 2025 packet in the archive contains that condition language. Possible matches: the Safe Routes to School grant and the PROTECT grant subrecipient agreement (both October 20, 2025). Likely reasons the terms are missing: terms incorporated by reference, a final award signed after the Commission vote, or terms held in MDOT's pass-through agreement.
 - The August 4, 2025 Business Meeting agenda report for the Miller Canfield legal contract (G2) says new immigration requirements "have been included as part of all federal grant programs."
 
-## Open questions
+## Decisions (Kaleb approved every suggestion, December 11, 2026)
 
-- ID format for matters and grants.
-- Whether to backfill the grants table for all years first, or build it going forward and backfill after.
-- Whether to ask the City Attorney's office (or file a records request) to identify the three 2025 transportation grants.
+Kaleb said yes to every question, building block and field above, and asked not to be asked about each one. These were the open questions; each is now settled as below (judgment calls, labeled so they can be changed later).
+
+- **ID format:** government, kind, year, number. Example: `KZO-GRANT-2026-014` (City of Kalamazoo). Other governments get their own short code when they are added (for example Portage, Oshtemo, Kalamazoo County).
+- **Order:** build the grants table first, since it answers the live question. Start with 2026, then work backward through 2025, 2024 and 2023. Then contracts and purchases, then rules, then matters. Each new meeting gets these tables filled as it is processed.
+- **The three 2025 transportation grants:** worth asking the City Attorney's office which grants were meant, or filing a records request for the full award documents. This is for Kaleb to send; nothing has been sent.

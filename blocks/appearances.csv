@@ -1,0 +1,31 @@
+record_id,government,board,folder,item,role
+KZO-MONEY-2026-001,City of Kalamazoo,City Commission,2026-01-05-business,G5,acceptance
+KZO-MONEY-2026-002,City of Kalamazoo,City Commission,2026-01-05-business,G6,acceptance
+KZO-MONEY-2026-003,City of Kalamazoo,City Commission,2026-02-16-business,G13,acceptance
+KZO-MONEY-2026-004,City of Kalamazoo,City Commission,2026-02-16-business,G14,acceptance
+KZO-MONEY-2026-005,City of Kalamazoo,City Commission,2026-02-16-business,H3,contract approval (withdrawn)
+KZO-MONEY-2026-005,City of Kalamazoo,City Commission,2026-03-16-business,H1,contract approval
+KZO-MONEY-2026-006,City of Kalamazoo,City Commission,2026-03-02-business,H3,acceptance (removed from the agenda)
+KZO-MONEY-2026-006,City of Kalamazoo,City Commission,2026-04-06-business,H3,acceptance (removed from the agenda)
+KZO-MONEY-2026-007,City of Kalamazoo,City Commission,2026-03-16-business,G10,application
+KZO-MONEY-2026-008,City of Kalamazoo,City Commission,2026-04-06-business,G10,agreement addendum
+KZO-MONEY-2026-009,City of Kalamazoo,City Commission,2026-04-06-business,G11,acceptance
+KZO-MONEY-2026-010,City of Kalamazoo,City Commission,2026-04-20-business,H2,acceptance
+KZO-MONEY-2026-011,City of Kalamazoo,City Commission,2026-05-11-business,H2,contract approval
+KZO-MONEY-2026-012,City of Kalamazoo,City Commission,2026-05-11-business,H3,acceptance
+KZO-MONEY-2026-013,City of Kalamazoo,City Commission,2026-06-01-business,G6,amendment
+KZO-MONEY-2026-014,City of Kalamazoo,City Commission,2026-06-01-business,H4,agreement approval
+KZO-MONEY-2026-015,City of Kalamazoo,City Commission,2026-06-15-business,G15,amendment
+KZO-MONEY-2026-016,City of Kalamazoo,City Commission,2026-07-06-business,G16,acceptance
+KZO-MONEY-2026-017,City of Kalamazoo,City Commission,2026-07-06-business,G16,acceptance
+KZO-MONEY-2026-018,City of Kalamazoo,City Commission,2026-07-06-business,G17,agreement approval
+KZO-MONEY-2026-019,City of Kalamazoo,City Commission,2026-08-17-business,H5,contract approval
+KZO-MONEY-2026-020,City of Kalamazoo,City Commission,2026-09-21-business,H2,application
+KZO-MONEY-2026-021,City of Kalamazoo,City Commission,2026-10-05-business,G7,budget amendment
+KZO-MONEY-2026-022,City of Kalamazoo,City Commission,2026-10-19-business,G7,agreement approval
+KZO-MONEY-2026-023,City of Kalamazoo,City Commission,2026-10-19-business,H1,agreement approval
+KZO-MONEY-2026-024,City of Kalamazoo,City Commission,2026-11-16-business,G10,acceptance
+KZO-MONEY-2026-024,City of Kalamazoo,City Commission,2026-11-23-special-business,B,statements
+KZO-MONEY-2026-024,City of Kalamazoo,City Commission,2026-11-23-special-business,D1,reconsideration
+KZO-MONEY-2026-024,City of Kalamazoo,City Commission,2026-11-23-special-business,D2a,motion to deny (failed)
+KZO-MONEY-2026-024,City of Kalamazoo,City Commission,2026-11-23-special-business,D2,acceptance
