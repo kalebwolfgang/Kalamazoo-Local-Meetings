@@ -59,14 +59,40 @@ Kinds of questions: history ("has the city done this before?"), comparison ("how
 6. How many times has the City of Kalamazoo accepted a grant with conditions like the November 2026 Department of Justice immigration conditions, and which other governments accepted similar ones?
 7. Which grants have conditions that live somewhere else (incorporated by reference), so the packet does not show them?
 
+### Money beyond grants (approved December 11, 2026)
+8. How much has the city paid a given vendor over the years, across every contract?
+9. Which contracts were awarded without competitive bidding (sole source, cooperative purchasing)?
+10. Which contracts went over their original amount through change orders or amendments?
+11. How did a department's budget change from year to year?
+12. What did the city spend on outside consultants or lawyers?
+13. Which purchases were approved on the consent agenda without discussion?
+14. How do fees and rates (water, parking and so on) compare with Portage and Oshtemo?
+15. When do major contracts expire or come up for renewal?
+
+The other blocks (rules, places, organizations, dates and deadlines, people, votes) get their own question lists next, aiming for about 10 to 15 questions each.
+
 ### Officials and staff
-8. "I know we did this before, where is it?" Find the exact meeting, item, packet pages and video moment.
-9. Who else (which nearby government) has already done this, and how did their vote go?
+16. "I know we did this before, where is it?" Find the exact meeting, item, packet pages and video moment.
+17. Who else (which nearby government) has already done this, and how did their vote go?
 
 ### Tracking and patterns
-10. Where is each housing project now, when was it first mentioned, and which meetings discussed it?
-11. Is this item routine (same as every year), changed (for example a bigger rate increase than usual), or new?
-12. How has each commissioner voted on similar items?
+18. Where is each housing project now, when was it first mentioned, and which meetings discussed it?
+19. Is this item routine (same as every year), changed (for example a bigger rate increase than usual), or new?
+20. How has each commissioner voted on similar items?
+
+## How questions are used (December 11, 2026)
+
+The question list will never be complete. It is a test set, not the blueprint: the building blocks are the blueprint, and the questions check that they hold up. When someone asks something the tables cannot answer well, it becomes a new question and maybe a new field. The full packet and transcript text stays in the archive, so a new field can always be pulled out of old records later.
+
+## Order of work for every government (Kaleb, December 11, 2026)
+
+- **Oldest first.** For each government, find the oldest point where its records are consistent and start there, adding year by year toward today. Reason: "routine, changed or new" only means something when each meeting is checked against what came before it.
+- **Consistent** means the same for every government: agendas, packets and minutes are all available. Video is a bonus where it exists, since older meetings often have none.
+- **Every new meeting is checked against the log so far** (is this item routine, changed or new).
+- **The first year has no history**, so its items are labeled "not enough history yet", not "new".
+- **Years already logged out of order** (City of Kalamazoo 2023 to 2026) are kept; the routine, changed or new labels are a separate layer and are rerun once the older years are in.
+- **One video for two meetings** (Kalamazoo County streams its Committee of the Whole and Board meeting as one live stream with a break): each meeting stays its own record, both point to the same video, each with its own start and end time. Find the split from the call to order and adjournment lines in the captions and the gap in timestamps.
+- Next research step: list every local government in Kalamazoo County and what each one publishes (agendas, packets, minutes, video, where), to find each one's starting point.
 
 ## Fields this calls for (first list)
 
