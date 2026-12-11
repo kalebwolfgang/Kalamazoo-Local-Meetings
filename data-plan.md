@@ -1,0 +1,88 @@
+# Data plan: how the archive should be organized for AI search
+
+Started December 11, 2026 (Kaleb, in a planning conversation). Nothing here is built yet. This file records what Kaleb decided and what is still open, so the structure can be built the same way for every government. Update it as decisions are made.
+
+## Why
+
+- The archive already holds transcripts, agendas, minutes and full packet text. With years of data across many governments, an AI reading raw text will miss things, misread context or misrepresent them.
+- So the plan is: list what the database must be able to answer, then work backward to the fields that answer it. The AI should look facts up in fields, not hunt through transcripts.
+- The main users are expected to be government officials (finding what they already did, and what nearby governments did) and residents doing research. It is a low-cost nonprofit tool, not a product.
+- For now there is no built-in AI search. People give the archive's link to their own AI with their question. A built-in feature waits until there is funding.
+
+## Rules Kaleb set (December 11, 2026)
+
+1. **Questions first, structure second.** Every field exists because a question needs it.
+2. **Cover as much as possible, not only today's questions.** Other people care about things Kaleb does not, and topics change (the ICE grant conditions are today's issue; another condition will be next).
+3. **Organize around what governments do, not around topics.** Topics change, actions do not. The building blocks below are the same for every government and every year.
+4. **No repeated facts.** Each fact is written once, in one place. Other tables point to it by its ID. Example: a grant is one row in a grants table. The agenda item links to that grant's ID; public comment rows link to the agenda item; a budget line links to the grant's ID. The grant's amount and conditions are not copied into the budget or public comment tables.
+5. **One consistent pattern** for every building block (see "The pattern"). Kaleb cares more that it is consistent than that it is perfect.
+6. **Itemize, categorize and log. Do not summarize.** Objective facts with sources, no AI-picked highlights.
+
+## The building blocks
+
+Almost every agenda item breaks down into these. Each becomes its own table.
+
+| Block | What it covers | Examples of fields |
+|---|---|---|
+| Money | grants, contracts, purchases, budget amendments, loans | type, amount, funder or vendor, program, term, match required, conditions |
+| Rules | ordinances, resolutions, zoning changes, policies | number, readings, effective date, what it amends or repeals |
+| Votes | every motion and how each member voted | already in votes.csv |
+| People | officials, staff, appointees | already in rosters/ |
+| Places | addresses, parcels, neighborhoods, streets | address, parcel number, zoning district |
+| Organizations | vendors, funders, partner agencies, developers | one name per organization, with spelling variants |
+| Dates and deadlines | hearings, effective dates, acceptance deadlines, expirations | date, kind, what it belongs to |
+| Matters (trackers) | one project, grant, ordinance or issue followed across meetings | first seen, latest status, every meeting that touched it |
+
+Public comment and commissioner comments stay as they are (one row per speaker and one row per topic), and link to agenda items or matters by ID instead of repeating their details.
+
+## The pattern (same for every table)
+
+- One row per thing, with a stable ID (format to decide, for example `KZO-GRANT-2026-014`).
+- The same column names in every government's files, so comparing Kalamazoo, Portage and Oshtemo is a filter.
+- Every row carries its sources: meeting folder, packet file and packet pages, minutes page, video link.
+- Lists (grant conditions, contract terms, deadlines) get one row per entry in their own table, linked by ID, never packed into a notes column.
+- Topic tags stay a separate layer that can be redone when categories split (for example housing into three topics), without touching the facts.
+- A short index (`llms.txt`) tells an AI which table answers which kind of question.
+
+## Questions the database must answer
+
+Kaleb approved every question below on December 11, 2026. Add new ones as they come up.
+
+Kinds of questions: history ("has the city done this before?"), comparison ("how did Portage handle it?"), tracking ("where is this housing project?"), patterns ("is this routine, changed or new?"), people ("how has this commissioner voted on similar things?").
+
+### Grants
+1. Which grants did the city accept this year, from which agencies, and for how much?
+2. Which grants came with conditions about immigration, policing or data sharing?
+3. Has the city ever turned down a grant, and why?
+4. How much grant money went to the police department compared with housing over five years?
+5. Which grants need the city to put in matching funds?
+6. How many times has the City of Kalamazoo accepted a grant with conditions like the November 2026 Department of Justice immigration conditions, and which other governments accepted similar ones?
+7. Which grants have conditions that live somewhere else (incorporated by reference), so the packet does not show them?
+
+### Officials and staff
+8. "I know we did this before, where is it?" Find the exact meeting, item, packet pages and video moment.
+9. Who else (which nearby government) has already done this, and how did their vote go?
+
+### Tracking and patterns
+10. Where is each housing project now, when was it first mentioned, and which meetings discussed it?
+11. Is this item routine (same as every year), changed (for example a bigger rate increase than usual), or new?
+12. How has each commissioner voted on similar items?
+
+## Fields this calls for (first list)
+
+- **Grants:** funder, program, award number, amount, match amount, department, application date, acceptance meeting and vote, signer (Commission or City Manager), conditions (one row each, in their own words, with packet pages), `terms_by_reference` (yes or no, with where the terms live), status (applied, accepted, declined, rescinded).
+- **Contracts and purchases:** vendor, amount, term, method (bid, sole source, cooperative purchasing), department, related grant ID.
+- **Rules:** number, first and second reading meetings, vote, effective date, sections amended.
+- **Matters:** ID, kind, title, first seen, latest status, every linked item.
+
+## What the November 2026 grant check showed (December 11, 2026)
+
+- The $490,000 Department of Justice patrol vehicle grant is fully logged: Conditions 51 and 52 are in the full packet text (November 16, 2026 packet pages 63 to 64; November 23, 2026 packet pages 26 to 27), with both meetings' votes and video times. But the conditions are not a field, so question 6 needs a full-text search. This is the gap the grants table fixes.
+- On November 23, 2026 (transcript 0:27:18) the City Attorney said the city accepted three U.S. Department of Transportation grants in 2025 under similar conditions. She did not name them, and no 2025 packet in the archive contains that condition language. Possible matches: the Safe Routes to School grant and the PROTECT grant subrecipient agreement (both October 20, 2025). Likely reasons the terms are missing: terms incorporated by reference, a final award signed after the Commission vote, or terms held in MDOT's pass-through agreement.
+- The August 4, 2025 Business Meeting agenda report for the Miller Canfield legal contract (G2) says new immigration requirements "have been included as part of all federal grant programs."
+
+## Open questions
+
+- ID format for matters and grants.
+- Whether to backfill the grants table for all years first, or build it going forward and backfill after.
+- Whether to ask the City Attorney's office (or file a records request) to identify the three 2025 transportation grants.

@@ -316,6 +316,7 @@ Things to look for:
 - Screener: new agendas, topic alerts, rising topics in public comment, new policies and laws, housing, deadlines and hearings, using transcripts the day after each meeting. Output: a site feed and a weekly digest (recaps, upcoming votes). Public notices only if a reliable source is found.
 - Automation of caption copying is not decided. Do not use GitHub Actions for YouTube captions (see above).
 - Name not chosen yet.
+- Data structure (Kaleb, Dec 11, 2026): `data-plan.md` records how the tables should be organized for AI search (questions first, building blocks like Money, Rules and Matters, one fact in one place linked by ID, one pattern for every table). Nothing there is built yet; read it before adding new tables or columns, and update it as Kaleb decides the open questions.
 
 ## Budgets (started Dec 2, 2026)
 
