@@ -92,7 +92,9 @@ The question list will never be complete. It is a test set, not the blueprint: t
 - **The first year has no history**, so its items are labeled "not enough history yet", not "new".
 - **Years already logged out of order** (City of Kalamazoo 2023 to 2026) are kept; the routine, changed or new labels are a separate layer and are rerun once the older years are in.
 - **One video for two meetings** (Kalamazoo County streams its Committee of the Whole and Board meeting as one live stream with a break): each meeting stays its own record, both point to the same video, each with its own start and end time. Find the split from the call to order and adjournment lines in the captions and the gap in timestamps.
-- Next research step: list every local government in Kalamazoo County and what each one publishes (agendas, packets, minutes, video, where), to find each one's starting point.
+- Research step (first pass done December 11, 2026): `governments.csv` lists all 25 general-purpose governments in Kalamazoo County (the County, 4 cities, 5 villages, 15 townships, 5 of them charter townships) and what each one publishes: agendas, packets, minutes, video, where, the oldest records seen, and whether a transcript is possible. "not checked yet" cells still need a look.
+- What the law requires (Michigan Open Meetings Act, MCL 15.269): minutes must be kept for every meeting, with proposed minutes available for public inspection within 8 business days and approved minutes within 5 business days of approval. The act does not require minutes to be posted online, and it does not require agendas, packets or video. So the "consistent" set differs by government; many small townships post only minutes.
+- Public Media Network records the City of Kalamazoo, Kalamazoo County, Comstock, Kalamazoo and Oshtemo Charter Townships, the Road Commission and Kalamazoo Public Schools (and at least one Galesburg meeting). Recent meetings are on its TelVue player; older full meetings are on archive.org (Oshtemo back to December 2018, County to 2020). The one older full meeting checked had no caption file, while newer highlight clips do.
 
 ## Fields this calls for (first list)
 
