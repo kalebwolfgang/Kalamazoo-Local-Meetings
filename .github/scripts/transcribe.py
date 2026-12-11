@@ -12,7 +12,7 @@ For each row without a finished transcript it:
 Rows stop being processed when the time budget runs low, so the job never hits GitHub's 6-hour limit;
 the next run picks up where this one stopped.
 """
-import csv, json, os, subprocess, sys, tempfile, time, urllib.request
+import csv, json, os, subprocess, sys, tempfile, time, traceback, urllib.request
 
 MODEL = os.environ.get("WHISPER_MODEL", "small")
 BUDGET_MIN = float(os.environ.get("BUDGET_MINUTES", "300"))
@@ -30,7 +30,8 @@ def vtt_time(t):
 
 
 def pick_file(item):
-    with urllib.request.urlopen(f"https://archive.org/metadata/{item}") as r:
+    req = urllib.request.Request(f"https://archive.org/metadata/{item}", headers={"User-Agent": "kalamazoo-local-meetings transcription job"})
+    with urllib.request.urlopen(req, timeout=60) as r:
         meta = json.load(r)
     files = meta.get("files", [])
     for want in (".mp3", ".mp4", ".mpg", ".mpeg"):
@@ -96,7 +97,7 @@ def main():
         try:
             log.append(f"{r['id']}: {transcribe(r['source'], r['id'], r.get('label', ''))}")
         except Exception as e:  # keep going with the next row
-            log.append(f"{r['id']}: FAILED {e}")
+            log.append(f"{r['id']}: FAILED {e!r}\n" + traceback.format_exc())
         print(log[-1], flush=True)
     with open("transcribe-log.txt", "a", encoding="utf-8") as f:
         f.write(f"--- run {time.strftime('%Y-%m-%d %H:%M UTC', time.gmtime())}\n" + "\n".join(log) + "\n")
