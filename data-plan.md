@@ -86,7 +86,9 @@ The question list will never be complete. It is a test set, not the blueprint: t
 
 ## Order of work for every government (Kaleb, December 11, 2026)
 
-- **Oldest first.** For each government, find the oldest point where its records are consistent and start there, adding year by year toward today. Reason: "routine, changed or new" only means something when each meeting is checked against what came before it.
+- **Backlog floor: January 2020** for every government (Kaleb, later on December 11, 2026). Older years add little for most users, the records before 2020 are thin, and governments' online records improved from 2020 on. Anything before 2020 is left as is; a specific year or board can be added later if it turns out to matter, and the routine, changed or new labels are then rerun.
+- **Not only the main council.** For every government the archive adds the main council or board and its relevant important boards too: at least the Planning Commission, the Brownfield Redevelopment Authority and the Zoning Board of Appeals (they hold the development and housing detail), plus others that matter for a given government. Each deep dive in `research/` lists the boards and what each publishes.
+- **Oldest first** (from January 2020). For each government, find the oldest point where its records are consistent and start there, adding year by year toward today. Reason: "routine, changed or new" only means something when each meeting is checked against what came before it.
 - **Consistent** means the same for every government: agendas, packets and minutes are all available. Video is a bonus where it exists, since older meetings often have none.
 - **Every new meeting is checked against the log so far** (is this item routine, changed or new).
 - **The first year has no history**, so its items are labeled "not enough history yet", not "new".
