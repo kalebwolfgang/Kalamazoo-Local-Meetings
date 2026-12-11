@@ -60,7 +60,11 @@ def transcribe(source, item, label):
                                    capture_output=True, text=True).stdout.strip() or 0)
         t0 = time.time()
         model = WhisperModel(MODEL, device="cpu", compute_type="int8")
-        segs, info = model.transcribe(wav, language="en", beam_size=1, vad_filter=True)
+        # Read the 16 kHz mono WAV ourselves (faster-whisper's own reader breaks with newer PyAV versions).
+        import numpy as np, wave
+        with wave.open(wav, "rb") as w:
+            audio = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float32) / 32768.0
+        segs, info = model.transcribe(audio, language="en", beam_size=1, vad_filter=True)
         rows = []
         for s in segs:
             rows.append({"start": round(s.start, 2), "end": round(s.end, 2), "text": s.text.strip()})
