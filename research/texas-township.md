@@ -38,8 +38,10 @@ Most Board and Planning Commission agenda files are over 1 MB (full packets); sm
 |---|---|---|---|
 | Zoom cloud recordings linked on Agenda Center rows | Township Board Nov 23, 2026 (1:45:47) and the joint special meeting Dec 7, 2026 | 2026 only | yes: the Zoom player shows a full transcript; no passcode needed |
 | Public Media Network | none found (archive.org has no Texas Township meetings; its TelVue township series is Kalamazoo Township) | | |
-| YouTube | the site's YouTube icon (texastownship.org/youtube) leads to a social media page with no channel link; no township channel found | | |
+| YouTube | the township's channel @texastownship has 3 short videos (splash pad, new hall construction), no meetings and no live streams; YouTube searches found no Texas Township meetings on any channel | | |
+| Facebook (Charter Township of Texas) | 8 short videos (events, splash pad), no meetings | | |
 
+- Second check (December 11, 2026, Kaleb asked): YouTube channel and searches, Facebook videos, the township home page, a Wayback copy of the Agenda Center, and every Board, Planning Commission, ZBA and DDA row from 2018 to 2025 for outside links. Agendas say "The meeting will be held in person and available via Zoom" (Nov 23, 2026); the Jan 12, 2026 minutes do not mention a recording.
 - Meetings are held with a Zoom option (the Nov 23, 2026 chair invites comments by "raised hand function on Zoom"), but only the two most recent recordings are linked. A Jan 11, 2022 Planning Commission row links to Zoom (likely the meeting join link).
 
 ## Starting point (January 2020 floor)
