@@ -1,0 +1,43 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Special Work Session
+Date: 2020-02-24
+Scheduled start: 6:00 PM
+Called to order: 6:00 PM (per minutes)
+Adjourned: 8:38 PM (per minutes)
+Location: City Commission Chambers, City Hall, 241 West South Street (per minutes; the agenda says the City Hall Community Room)
+
+Video: none found on the City of Kalamazoo YouTube channel (searched for "February 24, 2020", "work session", "Chapter 18" and "housing ordinance", checked 2026-12-12) or by a web search that includes the Public Media Network TelVue player
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/341/files/agenda/545
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/341/files/agenda/546 (same as the agenda, with a "Page 1 of 1" footer; no packet folder)
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/341/files/agenda/646
+Minutes document number: none (the 2020 minutes have no document number; items are numbered 2020-0058 and 2020-0059)
+Minutes approved: 2020-11-16 (consent item F10 at the November 16, 2020 Business Meeting, 7-0, per its minutes)
+
+Files in this folder:
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (22 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (39 rows); no quotes or times, since there is no video
+  agenda-items.csv    one row per agenda item (2 rows): outcome, minutes page
+  attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
+  votes.csv           one row per Commissioner per vote (0 rows), worked out from the counts and names in agenda-items.csv
+  appointments.csv    one row per board appointment or reappointment (0 rows), from the agenda item titles
+  commissioner-comments.csv one row per topic in commissioner comments (13 rows), from the minutes; no quotes or times, since there is no video
+
+Notes:
+  Staff record issue: The posted minutes close with "For City Commission approval on August 3, 2020" and a typed "Dated: August 3, 2020" (page 37), but the Commission approved them on November 16, 2020; the approved copy in the November 16, 2020 agenda packet (pages 100-107) reads "For City Commission approval on November 16, 2020" and "Dated: November 16, 2020". So the posted copy is not the version the Commission approved. The minutes also have the slips "Ed Genesis, City resident a lead organizer" (no comma), "this issue" with no closing period (page 32), "he and described", "Commissioner Urban note", "the past of behavior", "a stake in ground" and "22% of homeless children in the stated" (pages 34-36). Kept as written. Who made it: City Clerk Scott A. Borling (typed name). Who approved it: the City Commission approved them on November 16, 2020 (consent item F10, 7-0, per the November 16, 2020 minutes).
+  Possible staff record issue: The posted minutes are not signed: the City Clerk's name is typed and the Mayor's "Approved by" line is blank. Only possible: a signed copy may be kept on paper. Who made it: City Clerk Scott A. Borling (typed name). Who approved it: the City Commission approved them on November 16, 2020 (consent item F10, 7-0, per the November 16, 2020 minutes).
+  Possible staff record issue: No video of this meeting was found on the City of Kalamazoo YouTube channel (channel searches for "February 24, 2020", "work session", "Chapter 18" and "housing ordinance", checked 2026-12-12) or by a web search that includes the Public Media Network TelVue player. The minutes say the meeting was held in the City Commission Chambers. Two City videos on the Chapter 18 proposal are other events: "Chapter 18 Civil Rights/Housing Equity Ordinance Proposal Presentation" (published March 14, 2020, about 32 minutes) and "Chapter 18 Fair Housing Town Hall" (August 10, 2020). Only possible: the record does not show whether this meeting was recorded. Who made it: the record does not say whether anyone recorded the meeting. Who approved it: not applicable.
+  Possible staff record issue: The agenda gives the place as "City Hall – Community Room – 241 West South Street" (as did the Kalamazoo Community Foundation's copy of the City news release), but the minutes say the work session "was held ... in the City Commission Chambers at City Hall" (page 31). Only possible: the meeting may have been moved to the Chambers for the crowd (22 public comment speakers). Who made it: the agenda does not name its author; the minutes are by City Clerk Scott A. Borling (typed name). Who approved it: the City Commission approved them on November 16, 2020 (consent item F10, 7-0, per the November 16, 2020 minutes).
+  Possible staff record issue: C1: The minutes say a copy of the slides "Fair Chance Ordinance, Monday, February 24, 2020" was filed with the papers for this meeting (page 31), but the slides are not on CivicClerk (the agenda packet is the agenda alone). This is only possible: "filed with the papers" may mean the Clerk's paper file, so it is not clear it was meant to be posted online. Who made it: Vice Mayor Patrese Griffin, Sholanna Lewis (TRHT, Kalamazoo Community Foundation) and Dr. Charlae Davis (ISAAC), who gave the presentation. Who approved it: no approval; the minutes say it was filed.
+  Possible staff record issue: C1: The agenda's only document for C1 is the line "Link to Media Release and Documents", a link to https://www.kalamazoocity.org/news/503-ordinance-proposal-seeks-to-address-structural-racism-and-inequities-in-housing, which no longer loads (checked 2026-12-12), and the agenda packet on CivicClerk is the agenda alone, so the proposed Chapter 18 changes discussed at the meeting are not on CivicClerk. Only possible: the City website has been rebuilt since 2020 and the documents may be posted somewhere else. Who made it: City staff (the agenda does not name the author). Who approved it: not applicable.
+  Possible staff record issue: The minutes give item number 2020-0059 to the plan for dealing with homelessness that Wendy Denning submitted during public comment (page 34), but the plan is not on CivicClerk. Only possible: a document handed in at a meeting may be kept only in the Clerk's paper file. Who made it: Wendy Denning (Troff and Denning Real Estate). Who approved it: no approval; the minutes record it as submitted.
+  CivicClerk gives 1900-01-01 as the publish date of the agenda, packet and minutes, which is not a real date, so the publish dates are left blank (checked 2026-12-12). The agenda packet is the one-page agenda with a "Page 1 of 1" footer, so there is no packet folder. The minutes PDF was created on July 21, 2020 (PDF file information).
+  All 7 Commissioners were present at the roll call (per minutes); Commissioner Knott left at 7:59 p.m. during commissioner comments. No votes were taken. City Manager Jim Ritsema, City Attorney Clyde Robinson and City Clerk Scott Borling were present; Community Planning and Development Director Rebekah Kik answered questions at the end.
+  C1: presentation "Fair Chance Ordinance, Monday, February 24, 2020" by Vice Mayor Griffin, Sholanna Lewis (TRHT, Kalamazoo Community Foundation) and Dr. Charlae Davis (ISAAC), then City Attorney Robinson on the proposed Chapter 18 changes.
+  22 public comment speakers (18 City residents and 4 non-residents, per minutes). Topic tags are AI-assigned: Housing was tagged for 22 of 22 speakers, Civil Rights and Equity for 8, Criminal Justice for 3, and every other topic for 1 or 2.
+  With no video, names, residency, topics and commissioner comments come from the minutes, so there are no quotes or times. Communications (B) is on the agenda but not in the minutes.
+
+Related meeting: 2020-02-17-business (Commissioner Hess mentioned this work session in commissioner comments)

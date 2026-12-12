@@ -12,11 +12,13 @@ Goal: every City of Kalamazoo City Commission meeting back to January 2020. So f
 
 - Done: 115
 - Done, waiting on minutes: 37
+- Partly done: 1
 - Not started: 18
 - Cancelled: 5
 
 ### Still needed
 
+- 2020-02-24 Special Work Session: missing Packet
 - 2023-07-05 Business Meeting: not started
 - 2023-07-17 Business Meeting: not started
 - 2023-07-17 Committee of the Whole: not started
@@ -83,6 +85,7 @@ Goal: every City of Kalamazoo City Commission meeting back to January 2020. So f
 | 2020-02-03 | Business Meeting | Done | yes | yes | yes | yes | yes | yes | CCTA (Metro) presentation on the March 10, 2020 transit millage (B3a); National 2-1-1 Day proclamation; Dorla Bonner introduced as the City's new Diversity, Equity, and Inclusion Director. 12 consent items, 7-0 (Commissioner Praedel abstained on F8): first readings of the 2020 water and wastewater rate ordinances (F6, F7), the Bank Street Farmers' Market design agreement (F2) and the 1157 Bank Street purchase postponed to February 17, 2020 (F12). 5 public comment speakers. CivicClerk shows 1900-01-01 as the publish date for all three files. First pass and second-pass audit done 2026-12-12. See info.txt and audit.csv for staff record issues. |
 | 2020-02-17 | Business Meeting | Done | yes | yes | yes | yes | yes | yes | 2020 water and wastewater rate ordinances adopted (G1, Ordinance 2002, 6-0; G2, Ordinance 2003, 7-0). 13 consent items, 6-0 (Commissioner Praedel abstained on F5, the WMU Heritage Hall liquor license): Zoo North Brownfield Plan (F4), Commission appointee salaries (F6), a $100,000 grant to the Edison Neighborhood Association (F7), SPK Organizing Committee bylaws (F8), Commissioner board assignments (F10) and the 1157 Bank Street purchase (F12). 10 public comment speakers (4 on the anti-blight ordinance). Commissioner Cunningham excused, arrived at 7:29 p.m. CivicClerk shows 1900-01-01 as the publish date for all three files. First pass and second-pass audit done 2026-12-12. See info.txt and audit.csv for staff record issues. |
 | 2020-02-17 | Neighborhood Meeting | Done | no video | yes | none posted | yes | yes | yes | Neighborhood presentations by the Neighborhood Association of Parkview Hills (C1) and the Western Student Association (C2), held at 6:00 p.m. in the City Hall Community Room. No video found. 2 public comment speakers. Commissioners Cunningham and Knott absent (excused). Minutes approved November 16, 2020. CivicClerk shows 1900-01-01 as the publish date for both files. First pass and second-pass audit done 2026-12-12. See info.txt and audit.csv for staff record issues. |
+| 2020-02-24 | Special Work Session | Partly done | no video | yes | **missing** | yes | yes | yes | Special work session on proposed changes to Chapter 18 of the Code of Ordinances to address structural racism and inequality in housing (C1): "Fair Chance Ordinance" presentation by Vice Mayor Griffin, Sholanna Lewis (TRHT) and Dr. Charlae Davis (ISAAC), and City Attorney Robinson on the proposed changes. 22 public comment speakers. No votes. No video found. The agenda says the Community Room; the minutes say the Commission Chambers. Commissioner Knott left at 7:59 p.m. Minutes approved November 16, 2020. CivicClerk shows 1900-01-01 as the publish date for all three files. First pass done 2026-12-12. See info.txt and audit.csv for staff record issues. |
 | 2023-07-05 | Business Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
 | 2023-07-17 | Business Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
 | 2023-07-17 | Committee of the Whole | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
