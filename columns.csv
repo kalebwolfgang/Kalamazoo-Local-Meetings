@@ -245,3 +245,11 @@ research/kalamazoo-township-meetings.csv,files_on_page,How many files are attach
 research/kalamazoo-township-meetings.csv,minutes_found_in,"Where this meeting's minutes were found: a later packet and page, the meeting's own minutes file, or blank.",scan-pdfs job on research-jobs branch,
 research/kalamazoo-township-meetings.csv,minutes_status,"found, not found or cancelled. ""not found"" can still mean the minutes are in a scanned page the job could not read.",scan-pdfs job,found; not found; cancelled
 research/kalamazoo-township-meetings.csv,file_urls,"Links to every file on the meeting page, separated by spaces.",ktwp.org meeting page,
+research/galesburg-council-meetings.csv,date,Meeting date (from the link label or the document; see notes).,galesburgcity.org files opened by the scan job,
+research/galesburg-council-meetings.csv,kind,special or workshop when the document says so; blank for regular meetings; "not a 2021 meeting" or "label only" for links that are not a real meeting.,scan job,
+research/galesburg-council-meetings.csv,agenda,Agenda file(s) posted: format and pages.,scan job,
+research/galesburg-council-meetings.csv,packet,Full agenda packet posted: format and pages.,scan job,
+research/galesburg-council-meetings.csv,minutes,Minutes file posted: format (PDF with text / scanned PDF / Word file) and whether the file name says draft.,scan job,
+research/galesburg-council-meetings.csv,video,Link or source of a recording of the meeting.,"YouTube, archive.org",
+research/galesburg-council-meetings.csv,how_streamed_per_documents,What the minutes or agenda say about how the meeting was broadcast.,scan job (first lines of each file),
+research/galesburg-council-meetings.csv,notes,Link and date problems found by opening the files.,scan job,
