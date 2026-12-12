@@ -30,3 +30,6 @@ Map summaries (added 2026-12-12):
   pages 121, 124, 140 (with the typed-in pages above).
 
 Pages with little text that are complete as they are: 34 and 48 (agenda report pages with only the report header and footer), 93, 117 and 123 (short final pages of agenda reports).
+
+Added in the second-pass audit (2026-12-12):
+  page 118 (F13, license agreement): words printed with wide letter spacing ("L i c e n s e", "A g r e e m e n t", "o n t h e i n s t a l l a t i o n ...") written as normal words; checked against the page image.

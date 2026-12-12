@@ -77,7 +77,7 @@ Goal: every City of Kalamazoo City Commission meeting back to January 2020. So f
 
 | Date | Meeting | Status | Transcript | Agenda | Packet | Minutes | Public comment | Agenda items | Notes |
 |---|---|---|---|---|---|---|---|---|---|
-| 2020-01-06 | Business Meeting | Done | yes | yes | yes | yes | yes | yes | FY2020 budget public hearing (E1, no speakers); 15 consent items approved (Commissioner Praedel abstained on F1); AFSCME labor agreement approved after a closed session (N1a). 4 public comment speakers. CivicClerk shows 1900-01-01 as the publish date for all three files. See info.txt and audit.csv for staff record issues. |
+| 2020-01-06 | Business Meeting | Done | yes | yes | yes | yes | yes | yes | FY2020 budget public hearing (E1, no speakers); 15 consent items approved (Commissioner Praedel abstained on F1); AFSCME labor agreement approved after a closed session (N1a). 4 public comment speakers. CivicClerk shows 1900-01-01 as the publish date for all three files. First pass and second-pass audit done 2026-12-12. See info.txt and audit.csv for staff record issues. |
 | 2023-07-05 | Business Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
 | 2023-07-17 | Committee of the Whole | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
 | 2023-07-17 | Business Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
