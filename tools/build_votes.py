@@ -22,7 +22,7 @@ d = sys.argv[1].rstrip("/")
 folder = os.path.basename(d)
 _ovp = sys.argv[2] if len(sys.argv) > 2 else os.path.join(ROOT, "rosters", "vote-overrides", folder + ".json")
 ov = json.load(open(_ovp)) if os.path.exists(_ovp) else {}
-ORDER = {"committee-of-the-whole": 0, "special-committee-of-the-whole": 1, "retreat": 2, "budget-work-session": 3,
+ORDER = {"committee-of-the-whole": 0, "special-committee-of-the-whole": 1, "retreat": 2, "budget-work-session": 3, "special-work-session": 3,
          "oath-of-office": 4, "special-business": 5, "business": 6}
 def key(f):
     t = f[11:]
