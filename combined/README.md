@@ -41,7 +41,7 @@ Every topic each public comment speaker mentioned, with time and quote.
 
 | File | Meetings from | to | Rows |
 |---|---|---|---|
-| [2020/public-comment-topics.csv](2020/public-comment-topics.csv) | 2020-01-06 | 2020-12-23 | 73 |
+| [2020/public-comment-topics.csv](2020/public-comment-topics.csv) | 2020-01-06 | 2020-12-23 | 75 |
 | [2021/public-comment-topics.csv](2021/public-comment-topics.csv) | 2021-01-06 | 2021-10-06 | 11 |
 | [2022/public-comment-topics.csv](2022/public-comment-topics.csv) | 2022-01-05 | 2022-12-07 | 25 |
 | [2023/public-comment-topics.csv](2023/public-comment-topics.csv) | 2023-12-04 | 2023-12-06 | 67 |

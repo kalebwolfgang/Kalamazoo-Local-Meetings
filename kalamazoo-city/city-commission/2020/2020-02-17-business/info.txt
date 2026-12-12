@@ -21,7 +21,7 @@ Files in this folder:
   agenda.txt      full agenda text
   minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
   public-comment.csv  one row per public comment speaker (10 rows): 1 in agenda item G2 (wastewater rates), 9 in general public comment
-  public-comment-topics.csv  one row per topic each speaker mentioned (26 rows), with time and exact quote
+  public-comment-topics.csv  one row per topic each speaker mentioned (28 rows), with time and exact quote
   agenda-items.csv    one row per agenda item (20 rows): outcome, vote, mover, video times, minutes page, packet pages
   attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
   votes.csv           one row per Commissioner per vote (112 rows), worked out from the counts and names in agenda-items.csv
@@ -56,5 +56,6 @@ Notes:
   10 public comment speakers: 1 on G2 (Martin Klemm) and 9 in general public comment. Topic tags are AI-assigned: by script count, Neighborhoods was tagged for 6 of the 10 speakers, Housing for 5 (4 of them on the anti-blight ordinance), Youth and Education for 3, and every other topic for 1 or 2. Names and residency follow the minutes; caption spellings are in time_note. Nehemiah Scudder gives no name the captions show.
   Commissioner comment rows: the captions name Commissioner Praedel "prisoner cradle", Commissioner Urban "Chris sure yes" and Commissioner Hess "Fischer has", and do not name Mayor Anderson; those names are from the minutes and marked not confirmed. Vice Mayor Griffin is named right after the turn ("Thank You vice mayor Griffin").
   The captions have little punctuation, so many caption lines have their own timestamp.
+  Second-pass audit done 2026-12-12: CivicClerk rechecked (no change; publish dates still 1900-01-01); the agenda, minutes and every packet page compared word for word with the PDF text (only the typed-in, watermark and noted pages differ, as logged in packet/corrections.txt); the posted minutes compared word for word with the approved copy in the November 16, 2020 packet (only the closing dates differ) and the approval checked in the November 16, 2020 agenda (F10) and minutes (Urban moved, Hess seconded, 7-0); every item, vote, mover and time checked against the minutes and captions; every public comment turn read in full (time notes added for 8 speakers who start partway through a caption line, and two topic rows added: Water and Utilities for Stephanie Moore and Arts and Culture for Sarah Ruggles); counts recounted by script.
 
 Related meeting: 2020-02-17-neighborhood-meeting (Neighborhood Meeting the same evening); 2020-02-03-business (first readings of G1 and G2; F12 postponed)
