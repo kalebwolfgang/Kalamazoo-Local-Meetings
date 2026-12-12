@@ -1,0 +1,27 @@
+name: scan-pdfs
+on:
+  push:
+    branches: [research-jobs]
+    paths: [scan-files.csv]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: scan-pdfs
+  cancel-in-progress: false
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install poppler
+        run: sudo apt-get update -q && sudo apt-get install -y -q poppler-utils
+      - name: Scan
+        run: python3 .github/scripts/scan_pdfs.py
+      - name: Save report
+        if: always()
+        run: |
+          git config user.name "scan-bot"; git config user.email "scan-bot@users.noreply.github.com"
+          mkdir -p reports; git add -A reports
+          git commit -qm "Scan report" || echo nothing; git pull --rebase -q; git push
