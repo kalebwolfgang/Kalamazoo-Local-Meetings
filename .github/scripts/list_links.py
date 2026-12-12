@@ -13,6 +13,8 @@ for page in csv.DictReader(open("link-pages.csv", newline="", encoding="utf-8"))
     if r.returncode:
         print("could not read", page["url"], r.stderr[:200]); continue
     doc = r.stdout.decode("utf-8", "replace")
+    b = re.search(r"<base\s[^>]*href=\"([^\"]+)\"", doc, re.I)
+    base = urllib.parse.urljoin(page["url"], b.group(1)) if b else page["url"]
     n = sum(1 for x in rows if x["id"].startswith(page["prefix"] + "-"))
     heading = ""
     for m in re.finditer(r"<(h\d|strong|span class=\"doc_folder_title[^\"]*\")[^>]*>(.*?)</|<a\s[^>]*href=\"([^\"]+)\"[^>]*>(.*?)</a>", doc, re.S | re.I):
@@ -23,7 +25,7 @@ for page in csv.DictReader(open("link-pages.csv", newline="", encoding="utf-8"))
         href, text = m.group(3), html.unescape(re.sub(r"<[^>]+>", " ", m.group(4)))
         if not re.search(r"\.(pdf|docx?)(\?|$)", href, re.I):
             continue
-        url = urllib.parse.urljoin(page["url"], html.unescape(href)).replace(" ", "%20")
+        url = urllib.parse.urljoin(base, html.unescape(href)).replace(" ", "%20")
         if url in have:
             continue
         n += 1; have.add(url)
