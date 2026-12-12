@@ -236,3 +236,12 @@ governments.csv,oldest_video_seen,Oldest video seen.,"research, by hand",
 governments.csv,transcript_possible,Whether a transcript can be had from the video (for example YouTube automatic captions).,"research, by hand",
 governments.csv,notes,"Anything else, with the source.","research, by hand",
 governments.csv,checked_on,Date the row was last checked.,"research, by hand",
+research/kalamazoo-township-meetings.csv,board,"Board: BOT (Board of Trustees, including work sessions and special meetings), PC (Planning Commission) or ZBA (Zoning Board of Appeals).",ktwp.org meeting list,BOT; PC; ZBA
+research/kalamazoo-township-meetings.csv,date,"Meeting date, from the meeting page title.",ktwp.org meeting page,
+research/kalamazoo-township-meetings.csv,meeting_id,The meeting page number on ktwp.org (wp-json meetings ID).,ktwp.org,
+research/kalamazoo-township-meetings.csv,title,Meeting page title as posted.,ktwp.org,
+research/kalamazoo-township-meetings.csv,cancelled,yes when the page or its files say the meeting was cancelled.,ktwp.org meeting page,yes; blank
+research/kalamazoo-township-meetings.csv,files_on_page,How many files are attached to the meeting page.,ktwp.org meeting page,
+research/kalamazoo-township-meetings.csv,minutes_found_in,"Where this meeting's minutes were found: a later packet and page, the meeting's own minutes file, or blank.",scan-pdfs job on research-jobs branch,
+research/kalamazoo-township-meetings.csv,minutes_status,"found, not found or cancelled. ""not found"" can still mean the minutes are in a scanned page the job could not read.",scan-pdfs job,found; not found; cancelled
+research/kalamazoo-township-meetings.csv,file_urls,"Links to every file on the meeting page, separated by spaces.",ktwp.org meeting page,
