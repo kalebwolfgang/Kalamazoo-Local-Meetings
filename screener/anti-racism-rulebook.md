@@ -1,6 +1,6 @@
 # Screener Rulebook: Anti-Racism
 
-> **First draft (December 12, 2026).** These rules will change and get updated as we keep testing the screener on real meetings. Treat every rule here as a starting point, not a final decision.
+> **First draft (December 12, 2026; updated the same day with two items from the gun violence rulebook).** These rules will change and get updated as we keep testing the screener on real meetings. Treat every rule here as a starting point, not a final decision.
 
 This rulebook tells the screener which items in local government meetings to flag for ISAAC under **anti-racism**. It was built by testing made-up situations and real City of Kalamazoo items from 2024 to 2026.
 
@@ -42,6 +42,10 @@ This rulebook tells the screener which items in local government meetings to fla
 - Major rezonings near mostly Black neighborhoods (for example, allowing a warehouse next to the Northside). Also flag under housing.
 - Rental inspection rule changes. Also flag under housing.
 - Plans to add trees or green space in neighborhoods with less tree cover.
+- Street lighting or other safety upgrades in neighborhoods with a lot of shootings. Also flag under gun violence. (Routine infrastructure in the same neighborhoods is still not flagged; see below.)
+
+**Gunshot detection**
+- Gunshot detection systems like ShotSpotter. Also flag under gun violence. (This is a full flag, unlike other new surveillance technology, which gets a soft flag.)
 
 **Public voice and voting**
 - Any change to how the public can take part in meetings (for example, dropping call-in public comment, or stopping the public from pulling items off the consent agenda).
@@ -82,4 +86,4 @@ This rulebook tells the screener which items in local government meetings to fla
 
 - A list of which neighborhoods count as "mostly Black" (the Northside is the clear one so far).
 - Whether flags should eventually say "support" or "oppose" once ISAAC has used the screener for a while.
-- How to handle gun violence as its own screener topic.
+- Gun violence now has its own rulebook: see [gun-violence-rulebook.md](gun-violence-rulebook.md).
