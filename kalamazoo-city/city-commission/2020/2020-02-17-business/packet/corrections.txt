@@ -1,0 +1,29 @@
+Corrections and typed-in pages for the February 17, 2020 Business Meeting agenda packet (212 pages)
+All checks against the page images were done on 2026-12-12.
+
+Scanned pages: pages 16-17 (F4, Brownfield Redevelopment Authority resolution), 27 and 29 (F4, plan title pages), 38 (F4, assessor's affidavit) and 41-46 (F5, liquor license form, WMU letter, statute excerpt and the blank form) are scans whose text came from text recognition; each was read against its page image and corrected (see below). Pages 81 and 83 (F12) are pictures copied from the February 3, 2020 packet checks (see below). Every other page has its own text layer from the original files. Every page image from 1 to 92 was also read with text recognition and compared with the text: no words or numbers were found in the images that the text lacks (differences were only text recognition slips on small table figures, the "2.2..1" style headings that the page prints with two dots, and stamp and signature marks).
+
+Pages typed in by hand or corrected from the page image:
+  pages 16-17 (F4, BRA resolution of January 16, 2020): checked word for word; a closing quote mark put right ("Zoo North Brownfield Plan”") and the signature written as [handwritten signature] over "Jamie McCarthy" (the software read "Qa BA." and "Jamie MgCarthy 4)"). The page's own spellings ("Frtiz Brown", "Kyle Gulua" and "Kyle Gulau") and the skip from recital B to E are kept.
+  pages 27 and 29 (F4, "Table 1" and "Table 2" title pages): scanned title pages; the text was checked.
+  page 38 (F4, Affidavit of City of Kalamazoo Assessor, Aaron P. Powers): typed in from the image; the software text had the numbered list out of order and misread the signatures and the notary stamp. The office phone number on the page is the City Assessor's office number.
+  page 41 (F5, LCC-106 Local Government Approval form, filled in for February 17, 2020): typed in from the image with the printed field labels in brackets and blank fields as ______; the word "council" is circled by hand.
+  page 42 (F5, WMU Office of the General Counsel letter of January 29, 2020): letterhead, the "RECEIVED FEB 03 2020 CITY ATTORNEY'S OFFICE" stamp and the address block typed in from the image; the body checked word for word ("you convenience" is as on the page).
+  page 43 (F5, letter page 2): checked; "[ understand" corrected to "I understand" and the signature over Carrick D. Craig written as [handwritten signature].
+  pages 44-45 (F5, Michigan Liquor Control Code section 436.1513 printout): checked word for word; "(vii) The Mendel Center" corrected to "(viii)" and the browser footer line retyped from the image.
+  page 46 (F5, the blank LCC-106 form with Request ID 1906-10036): typed in from the image like page 41.
+  page 56 (F7, grant agreement signature page): a note added that Tammy Taylor's signature is a handwritten signature in the page image only; the text is from the PDF.
+
+Pages copied from the February 3, 2020 packet (checked there on 2026-12-12): this packet repeats the February 3, 2020 F12 attachments (pages 78-84 = February 3 pages 167-173) and the F6 and F7 water and wastewater rate attachments (G1 pages 93-151 = February 3 pages 18-76; G2 pages 153-212 = February 3 pages 78-137). The text of each page was compared word for word with the February 3 text (page numbers left out) and the page images were compared: they are the same apart from the "Page N of 212" footer. The typed-in pages, watermark fixes and map summaries were copied with tools/copy_typed_pages.py (pages 81-84 and 93, 119-147, 151, 154 and 178-206). The agenda reports (pages 76-77, 91-92 and 152) are new for this meeting; they differ from the February 3 reports only in the date, item number and layout.
+
+Watermark removed (copied from the February 3, 2020 packet): pages 120-143 (G1, water rate report tables) and 179-202 (G2, wastewater rate report tables) are marked PRELIMINARY in large diagonal letters; the letters were taken out of the table text, as in the February 3, 2020 packet.
+
+Blank pages: page 90 (after the February 3, 2020 minutes) and page 151 (after the proposed water rate ordinance) hold only the packet page number.
+
+Pages with little text that are complete as they are: 31 and 33-35, 37 (F4 title pages for Table 3 and Attachments A, B, D and E), 40 and 60 (agenda report pages with empty headings), 57 (the City's blank signature lines of the ENA grant agreement).
+
+Landscape tables with their own text layer: pages 30 and 32 (F4, Tables 2 and 3) were read against the page images and added up by script (Table 1 on page 28 and the yearly rows of Tables 2 and 3; totals match apart from rounding of $1 or $2).
+
+Map summaries (copied from the February 3, 2020 packet): pages 82 and 83.
+
+Tables: the splitting tool made no table files for this packet.

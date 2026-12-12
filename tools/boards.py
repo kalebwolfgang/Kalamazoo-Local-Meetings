@@ -23,8 +23,9 @@ BOARDS = {
                "special-business": ("Special Business Meeting", "5:00 PM"),
                "oath-of-office": ("Business Meeting and Oath of Office Ceremony", "5:00 PM"),
                "budget-work-session": ("Budget Work Session", "5:00 PM"),
-               "special-work-session": ("Special Work Session", "")},  # Kaleb, Dec 12, 2026 (2020 work sessions)
-        order=["committee-of-the-whole", "special-committee-of-the-whole", "retreat", "budget-work-session", "special-work-session",
+               "special-work-session": ("Special Work Session", ""),  # Kaleb, Dec 12, 2026 (2020 work sessions)
+               "neighborhood-meeting": ("Neighborhood Meeting", "6:00 PM")},  # Kaleb, Dec 12, 2026 (2020 neighborhood meetings)
+        order=["committee-of-the-whole", "special-committee-of-the-whole", "retreat", "budget-work-session", "special-work-session", "neighborhood-meeting",
                "oath-of-office", "special-business", "business"],
     ),
     "civil-rights-board": dict(

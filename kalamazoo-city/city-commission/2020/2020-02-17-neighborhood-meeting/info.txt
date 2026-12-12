@@ -1,0 +1,38 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Neighborhood Meeting
+Date: 2020-02-17
+Scheduled start: 6:00 PM
+Called to order: 6:00 PM (per minutes)
+Adjourned: 6:52 PM (per minutes)
+Location: City Hall, Community Room, Second Floor, 241 West South Street
+
+Video: none found on the City of Kalamazoo YouTube channel (searched for "February 17, 2020" and "neighborhood meeting", checked 2026-12-12)
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/32/files/agenda/540
+Agenda packet: none posted
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/32/files/agenda/643
+Minutes document number: none (the 2020 minutes have no document number, and these minutes also have no item numbers)
+Minutes approved: 2020-11-16 (consent item F10 at the November 16, 2020 Business Meeting, 7-0, per its minutes)
+
+Files in this folder:
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (2 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (5 rows); no quotes or times, since there is no video
+  agenda-items.csv    one row per agenda item (4 rows): outcome, vote, mover, minutes page
+  attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
+  votes.csv           one row per Commissioner per vote (7 rows), worked out from the counts and names in agenda-items.csv
+  appointments.csv    one row per board appointment or reappointment (0 rows), from the agenda item titles
+  commissioner-comments.csv one row per topic in commissioner comments (3 rows), from the minutes; no quotes or times, since there is no video
+
+Notes:
+  Staff record issue: The posted minutes close with "For City Commission approval on July 6, 2020" and a typed "Dated: August 3, 2020" (page 24), two different dates, but the Commission approved them on November 16, 2020; the approved copy in the November 16, 2020 agenda packet (pages 90-93) reads "For City Commission approval on November 16, 2020" and "Dated: November 16, 2020". So the posted copy is not the version the Commission approved. Who made it: City Clerk Scott A. Borling (typed name). Who approved it: the City Commission approved them on November 16, 2020 (consent item F10, 7-0, per the November 16, 2020 minutes).
+  Possible staff record issue: The posted minutes are not signed: the City Clerk's name is typed and the Mayor's "Approved by" line is blank. Only possible: a signed copy may be kept on paper. Who made it: City Clerk Scott A. Borling (typed name). Who approved it: the City Commission approved them on November 16, 2020 (consent item F10, 7-0, per the November 16, 2020 minutes).
+  Possible staff record issue: No video of this meeting was found on the City of Kalamazoo YouTube channel (searched for "February 17, 2020" and "neighborhood meeting", checked 2026-12-12); the Business Meeting that evening is on video. The meeting was held in the City Hall Community Room, not in the Commission Chambers. The record does not show whether it was recorded. Who made it: the record does not say whether anyone recorded the meeting. Who approved it: not applicable.
+  CivicClerk gives 1900-01-01 as the publish date of the agenda and minutes, which is not a real date, so the publish dates are left blank (checked 2026-12-12). No agenda packet is posted for this meeting. The minutes PDF was created on July 21, 2020 (PDF file information).
+  Commissioners Cunningham and Knott were absent and excused on a voice vote (Hess moved, Urban seconded, per minutes). Commissioner Knott was present at the Business Meeting at 7:00 p.m.; Commissioner Cunningham arrived there at 7:29 p.m.
+  Neighborhood presentations: the Neighborhood Association of Parkview Hills (C1) and the Western Student Association (C2). The agenda lists Parkview Hills first; the minutes record the Western Student Association first. No votes were taken apart from the excusal.
+  2 general public comment speakers (Nehemiah Scudder, Margaret Wilson); both also spoke at the Business Meeting that evening. With no video, names, residency, topics and commissioner comments come from the minutes, so there are no quotes or times. Topic tags are AI-assigned.
+
+Related meeting: 2020-02-17-business (Business Meeting the same evening)
