@@ -1,0 +1,19 @@
+Corrections and typed-in pages for the March 2, 2020 Business Meeting agenda packet (112 pages)
+All checks against the page images were done on 2026-12-12.
+
+Scanned pages: pages 111-112 (F14, the Kalamazoo County Treasurer's quit claim deed and its attached list of 11 parcels) are scans whose text came from text recognition; both were typed in by hand from the page images (see below). Page 63 (F12) uses a symbol font for its bullets and numbers, so its text also came from text recognition and was checked against the page image.
+
+Pages typed in by hand or corrected from the page image:
+  page 13 (F3, bid results summary) and page 24 (F8, bid results summary): a note added that the signature over Melissa Fuller's name is a handwritten signature in the page image only, written as [handwritten signature]; the text is from the PDF.
+  page 45 (F12, PY2020 Action Plan Draft Budget - Sources and Uses): typed in from the image as a table, one row per line with | between columns. The software text mixed up rows where a cell's words are cut off on the page: the Continuum of Care agency shows only "Corp" on the page (the PDF text holds "Local Initiatives Support Corp") and the $11,280 activity shows only "Loan" (the PDF text holds "Small Business Revolving Loan"); the hidden words are given in brackets. Every total was added up by script and matches its lines.
+  page 46 (F12, Action Plan cover): the logos and the background photo are described in a note; the last words of the disclaimer box ("change upon further review.") are in the PDF text but cut off by the edge of the box on the page, and are marked [hidden: ...].
+  page 47 (F12, table of contents): a note added for the background photo.
+  page 63 (F12, AP-55 estimate of families to be assisted): read by text recognition and checked against the page image; the four bullets and numbers (4, 12, 3 and 138) put back. "80% or area median income" is as on the page.
+  page 111 (F14, quit claim deed of December 30, 2019): typed in from the image; the received stamp, the recording label (2019-039285, December 30, 2019, 04:13:20 PM, Pages: 1 of 2), the Treasurer's and the notary's handwritten signatures and the notary's handwritten county ("Van Buren", acting in Kalamazoo County) and expiration date ("2-11-25") are described in brackets.
+  page 112 (F14, attached list of 11 parcels): typed in from the image; the recording label at the foot of the page (2019-039285, Pages: 2 of 2) is described in brackets (the software read "2019-939285"). The page's own spellings ("OFSECTION") are kept.
+
+Pages with little text that are complete as they are: 6 (calendar page 2), 17 (F5 agenda report page 2), 57-60 (F12, goals table pages, each holding one table row); the text of each was compared with the page image.
+
+Small pictures not typed in: the City seal ("Seal of the Corporation of Kalamazoo, Mich.") on pages 1 and 5 and at the top of each agenda report, the City of Kalamazoo logo on pages 105-107, and the small Strategic Vision goal icons on pages 31, 36, 43, 103 and 109.
+
+Tables: the splitting tool made no table files for this packet.
