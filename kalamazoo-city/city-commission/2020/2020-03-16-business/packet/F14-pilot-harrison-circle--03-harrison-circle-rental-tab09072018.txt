@@ -1,0 +1,119 @@
+# Agenda item F14: Adoption of a RESOLUTION granting a Payment in Lieu of Taxes to Harrison Circle Limited Dividend Housing Association Limited Partnershipfor a proposed Harrison Circle development located at 617 Harrison Street (06-15- 285-103) and 525 E. Ransom Street (06-15 269-352), pursuant to Section 35-4 of the Kalamazoo City Code.
+# Attachment: Harrison_Circle_Rental_Tab09072018
+# Packet pages 168-169 of the March 16, 2020 Business Meeting agenda packet. Full text, not summarized.
+
+--- packet page 168 ---
+
+[scanned page printed sideways (a MSHDA rental income spreadsheet, "Harrison_Circle_Rental_Tab09072018"): the software text was not usable, so the page was turned upright and typed in by hand from the page image at 300 dpi on 2026-12-12, one row per line with | between columns. In each income band, rows D to J hold only 0, 0.0, 0.0% or N/A and are not typed out; the shaded "Current Section 8 Contract Rent" and "Unit Type" cells are blank or 0. The totals were checked by script: the gross rents add to each band total and to 684,074; the units add to 80; the square feet add to 44,300 (35,395 for the tax credit units); 684,074 / 80 / 12 = 713. Gross rent is not always units x 12 x contract rent (30% band row A: 8 x 12 x 313 = 30,048 against 30,084), so the contract rents are probably rounded on the page.]
+
+Development 0 | Financing 0 | MSHDA No. 0 | Step 0 | Date ######## | Type 0 | [button: Instructions]
+
+Income Limits for Kalamazoo County (Effective April 3, 2018)
+ | 1 Person | 2 Person | 3 Person | 4 Person | 5 Person | 6 Person
+30% of area median | 14,460 | 16,530 | 18,600 | 20,640 | 22,320 | 23,970
+40% of area median | 19,280 | 22,040 | 24,800 | 27,520 | 29,760 | 31,960
+50% of area median | 24,100 | 27,550 | 31,000 | 34,400 | 37,200 | 39,950
+60% of area median | 28,920 | 33,060 | 37,200 | 41,280 | 44,640 | 47,940
+
+Rental Income
+Columns: Unit | No. of Units | Unit Type | Bedrooms | Baths | Net Sq. Ft. | Contract Rent | Utilities | Total Housing Expense | Gross Rent | Current Section 8 Contract Rent | % of Gross Rent | % of Total Units | Gross Square Feet | % of Total Square Feet | TC Units Square Feet | Unit Type | Max Allowed Housing Expense | Rent Limited By | Differential: Under/(over) | Differential % | Effective AMI% | Contract Rent/Sq. Foot
+
+30% Area Median Income Units (Tenant AMI Restriction 30%)
+A | 8 | Apartment | 1 | 1.0 | 525 | 313 | 74 | 387 | 30,084 | - | 4.4% | 10.0% | 4,200 | 9.5% | 4,200 | - | 387 | TC Rent | 0 | 0.00% | 30.0% | $0.60
+B | 8 | Apartment | 1 | 1.0 | 560 | 313 | 74 | 387 | 30,084 | - | 4.4% | 10.0% | 4,480 | 10.1% | 4,480 | - | 387 | TC Rent | 0 | 0.00% | 30.0% | $0.56
+C | 0 | Apartment | 2 | 1.5 | 750 | 375 | 90 | 465 | 0 | - | 0.0% | 0.0% | 0 | 0.0% | 0 | - | 465 | TC Rent | 0 | 0.00% | 30.0% | $0.50
+Band total | | | | | | | | | 60,168 | 0 | 8.8% | 20.0% | 8,680 | 19.6% | 8,680
+
+40% Area Median Income Units (Tenant AMI Restriction 40%)
+A | 5 | Apartment | 1 | 1.0 | 525 | 443 | 74 | 517 | 26,550 | 0 | 3.9% | 6.3% | 2,625 | 5.9% | 2,625 | - | 517 | TC Rent | 0 | 0.00% | 40.0% | $0.84
+B | 6 | Apartment | 1 | 1.0 | 560 | 443 | 74 | 517 | 31,860 | 0 | 4.7% | 7.5% | 3,360 | 7.6% | 3,360 | - | 517 | TC Rent | 0 | 0.00% | 40.0% | $0.79
+C | 1 | Apartment | 2 | 1.5 | 750 | 530 | 90 | 620 | 6,360 | 0 | 0.9% | 1.3% | 750 | 1.7% | 750 | - | 620 | TC Rent | 0 | 0.00% | 40.0% | $0.71
+Band total | | | | | | | | | 64,770 | 0 | 9.5% | 15.0% | 6,735 | 15.2% | 6,735
+
+60% Area Median Income Units (Tenant AMI Restriction 60%)
+A | 7 | Apartment | 1 | 1.0 | 525 | 662 | 74 | 736 | 55,609 | 0 | 8.1% | 8.8% | 3,675 | 8.3% | 3,675 | - | 736 | 95% of TC Ren | 0 | 0.00% | 57.0% | $1.26
+B | 8 | Apartment | 1 | 1.0 | 560 | 662 | 74 | 736 | 63,553 | 0 | 9.3% | 10.0% | 4,480 | 10.1% | 4,480 | - | 736 | 95% of TC Ren | 0 | 0.00% | 57.0% | $1.18
+C | 1 | Apartment | 2 | 1.5 | 750 | 794 | 90 | 884 | 9,522 | 0 | 1.4% | 1.3% | 750 | 1.7% | 750 | - | 884 | 95% of TC Ren | 0 | 0.00% | 57.0% | $1.06
+Band total | | | | | | | | | 128,684 | 0 | 18.8% | 20.0% | 8,905 | 20.1% | 8,905
+
+80% Area Median Income Units (Tenant AMI Restriction 80%)
+A | 9 | Apartment | 1 | 1.0 | 525 | 959 | 74 | 1,033 | 103,572 | 0 | 15.1% | 11.3% | 4,725 | 10.7% | 4,725 | - | 1,033 | TC Rent | 0 | 0.00% | 80.0% | $1.83
+B | 10 | Apartment | 1 | 1.0 | 560 | 959 | 74 | 1,033 | 115,080 | 0 | 16.8% | 12.5% | 5,600 | 12.6% | 5,600 | - | 1,033 | TC Rent | 0 | 0.00% | 80.0% | $1.71
+C | 1 | Apartment | 2 | 1.5 | 750 | 1,150 | 90 | 1,240 | 13,800 | 0 | 2.0% | 1.3% | 750 | 1.7% | 750 | - | 1,240 | TC Rent | 0 | 0.00% | 80.0% | $1.53
+Band total | | | | | | | | | 232,452 | 0 | 34.0% | 25.0% | 11,075 | 25.0% | 11,075
+
+Market Rate Units
+A | 7 | Apartment | 1 | 1.0 | 525 | 1,000 | 74 | 1,074 | 84,000 | 0 | 12.3% | 8.8% | 3,675 | 8.3% | 0 | - | N/A | N/A | N/A | N/A | 83.2% | $1.90
+B | 8 | Apartment | 1 | 1.0 | 560 | 1,000 | 74 | 1,074 | 96,000 | 0 | 14.0% | 10.0% | 4,480 | 10.1% | 0 | - | N/A | N/A | N/A | N/A | 83.2% | $1.79
+C | 1 | Apartment | 2 | 1.5 | 750 | 1,500 | 90 | 1,590 | 18,000 | 0 | 2.6% | 1.3% | 750 | 1.7% | 0 | - | N/A | N/A | N/A | N/A | 102.6% | $2.00
+Band total | | | | | | | | | 198,000 | 0 | 28.9% | 20.0% | 8,905 | 20.1% | 0
+All units: Gross Square Feet 44,300 | TC Units Square Feet 35,395
+
+Total Units | 80
+Gross Rent Potential | 684,074
+Average Monthly Rent | 713
+Gross Square Footage | 44,300
+HOME Units SF/Total Units SF | 0.0% | Within Range
+# HOME Units/# Total Units | 0.0% | Within Range
+(a number 0.798984 stands alone at the right)
+
+Utility Allowances (Electricity, A/C, Gas, Water/Sewer, Other, Total, Override): A 74 | 74; B 74 | 74; C 90 | 90; D to H 0 (the amounts are in the Other column)
+
+Annual Non-Rental Income: Misc. and Interest | Laundry | Carports | Other: Commercial | Other: 5,000 sf x $12/sf | 0
+
+Total Income | Annual | Monthly
+Rental Income | 684,074 | 57,006
+Non-Rental Income | 0 | 0
+Total Project Revenue | 684,074 | 57,006
+
+                                                                                                Page 168 of 227
+
+--- packet page 169 ---
+
+[scanned page printed sideways (page 2 of the Harrison Circle rental spreadsheet): the software text was not usable, so the page was turned upright and typed in by hand from the page image on 2026-12-12, one row per line with | between columns. Figures printed in light gray are marked (gray). The totals were checked by script: the unit counts add to 80 (36 small one-bedroom, 40 one-bedroom and 4 two-bedroom units, matching page 168), the income averaging lines add to 64 units and 44.000%, and the utility allowances add to 74, 74 and 90.]
+
+AMI | # of Units | 1 Bedroom small | 1 Bedroom | 2 Bedroom | (gray)
+30 | 16 | - | 16 | 0 | 16
+40 | 12 | (gray: 12) | 11 | 1 | 12
+50 | 0 | - | - | - | -
+60 | 16 | - | 15 | 1 | 16
+80 | 20 | - | 19 | 1 | 20
+Market | 16 | - | 15 | 1 | 16
+Total | 80 | 0 | 76 | 4 | 80
+(gray) Total LIHTC units by size | 0 | 61 | 3
+Total in Building | 36 | 40 | 4
+
+Income Averaging
+1 Bedroom | 16 | 30% | 6.000%
+2 Bedroom | - | 30% | 0.000%
+1 Bedroom | 11 | 40% | 5.500%
+2 Bedroom | 1 | 40% | 0.500%
+1 Bedroom | 15 | 60% | 11.250%
+2 Bedroom | 1 | 60% | 0.750%
+1 Bedroom | 19 | 80% | 19.000%
+2 Bedroom | 1 | 80% | 1.000%
+Total | 64 | | 44.000%
+(gray) + Mkt | 16
+(gray) | 80
+** Cannot excee[d] (cut off at the edge of the cell)
+
+Basis Boost Points for a 9% Deal:
+#2 - project is located in a QCT
+#5 - Projects that receipt points under Developments near Downtowns or Corridors
+#9 - Projects in an Opportunity Zone
+
+Utility Allowance
+ | 1 Bedroom | 1 Bedroom | 2 Bedroom
+Heating | 21 | 21 | 24
+Cooking | 7 | 7 | 10
+Other Electric | 25 | 25 | 35
+A/C | 0 | 0 | 0 | n/a - windows are operable
+Hot Water | 0 | 0 | 0 | n/a - landlord pays
+Water | 0 | 0 | 0 | n/a - landlord pays
+Sewer | 0 | 0 | 0 | n/a - landlord pays
+Trash | 0 | 0 | 0 | n/a - landlord pays
+Natural Gas Svc Chg | 12 | 12 | 12
+Electric Svc Chg | 9 | 9 | 9
+Total | 74 | 74 | 90
+
+                                                                                                Page 169 of 227

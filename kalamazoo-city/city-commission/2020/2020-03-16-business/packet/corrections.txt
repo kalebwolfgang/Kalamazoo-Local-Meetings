@@ -1,0 +1,31 @@
+Corrections and typed-in pages for the March 16, 2020 Business Meeting agenda packet (227 pages)
+All checks against the page images were done on 2026-12-12.
+
+Scanned pages: pages 143, 147 (F13), 158, 161, 163, 167, 168 and 169 (F14), 182 (F16), 186 (F17) and 219-220 (F24) are pictures or scans whose software text was not usable; each was typed in by hand from the page image (see below).
+
+Pages typed in by hand or corrected from the page image:
+  pages 15 (F3) and 23 (F6), bid results summaries: a note added that the signature over Melissa Fuller's name is a handwritten signature in the page image only, written as [handwritten signature]; the text is from the PDF.
+  page 38 (F11, cover of the draft zoning ordinance): the pictures are described in a note.
+  pages 39-121 (F11, draft Chapter 50 Zoning Ordinance, "02/19/20 DRAFT"): the draft prints new wording in red. A copy of tools/redline_text.py set to red (PDF colour with red above 0.8 and green and blue below 0.3) marked it; struck-through text was not looked for, because every "removed" mark the tool gave came from table and drawing lines, and the page images show no struck-through wording. On 31 text pages the red wording is marked [added: ...] in place, with a note at the top of the page. On 20 pages with drawings or tables (43, 62, 68, 75-90 and 113) the text is kept as the PDF gives it and the note lists the red wording. Page 52 (Use Table) was typed cell by cell, with red cells marked; the table's key holds white text that the page does not show, noted on the page. Every red word was checked against the page images.
+  pages 44, 47, 66, 70, 92, 93, 97, 98, 103 and 109 (F11): notes added describing the drawings (and tables) on each page; the drawing labels are in the PDF text.
+  page 42 (F11): a note that the page titled "Figure 1.2-1 Zoning Map." holds no map.
+  page 113 (F11, Figure 7.1-1 Downtown Exempt Parking Map): a map summary added (Kaleb's rule, Nov 30, 2026); its street names are not typed in.
+  page 122 (F11): a note that the page is blank apart from the header and footer.
+  page 143 (F13, cover of the PILOT application): typed in from the image, with the logo and drawing described.
+  pages 144-146 (F13, application narrative, a Word document): the PDF text drops the letters "ti" and "tt" and uses ligature characters for fi, ff and fl; the letters were put back (for example "Estimated timeline", written ",meline" in the PDF text) and checked against the page image.
+  page 147 (F13, plan sheet): the readable labels typed in, with a summary; the square footage in each unit is too blurry to read and is not typed in.
+  pages 155-159, 161, 163 and 167 (F14, NoMi Developers' November 2, 2017 Harrison Circle proposal): typed in by hand from the page images, column by column (cover, narrative, site program, site context plan, site plan diagram, site plan rendering, elevation and back cover); the stall counts on page 159 (26, 29 and 26) and the 18 bike racks on page 161 were read close up. Pages 158, 159 and 161 have map summaries.
+  pages 160, 162 and 164 (F14, renderings): the captions are from the PDF; the drawings are described in a note.
+  pages 168-169 (F14, MSHDA rental income spreadsheet, printed sideways): turned upright and typed in as tables at 300 dpi, one row per line with | between columns. Every total was added up by script and matches (80 units, $684,074, 44,300 square feet).
+  pages 182 (F16) and 186 (F17), State charitable gaming forms: typed in by hand; the printed field labels are in brackets.
+  pages 219-220 (F24, the Kalamazoo County Treasurer's quit claim deed and its list of 11 parcels): the page images are the same as the March 2, 2020 packet pages 111-112 (compared as images), so the typed text was copied from that packet with tools/copy_typed_pages.py (offset 108), which fixed the "Page N of 227" footers.
+
+Pages with little text that are complete as they are: 5 (agenda page 5), 14 (F3 agenda report page 2), 112 (F11), 150 (F13, the last page of the PILOT resolution: a signature line for City Clerk Scott A. Borling and the document number 30072466.2) and 181 (F16 agenda report page 3); the text of each was compared with the page image.
+
+F23 slate package (pages 197-215): the applicants' personal details are blacked out on the pages; the PDF text has no hidden text under the black boxes (checked).
+
+A text recognition pass over every page at 200 dpi (tesseract) found no words missing from the text apart from labels inside drawings and the cut-off line ends of the F11 agenda report (pages 33-35), which are cut off on the page itself.
+
+Small pictures not typed in: the City seal at the top of the agenda and each agenda report, the Strategic Vision goal icons on the agenda reports, the Michigan Lottery logo (pages 182 and 186), and the "imagine kalamazoo 2025" headers and footers of the zoning draft.
+
+Tables: the splitting tool made no table files for this packet.
