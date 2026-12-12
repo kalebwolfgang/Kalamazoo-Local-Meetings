@@ -11,7 +11,7 @@ City Council page (residents/city_council_minutes_and_agendas.php), links read D
 | 2020 | 13 | 0 | 0 | 13 | 0 |
 | 2021 | 18 | 0 | 0 | 18 | 0 |
 | 2022 | 15 | 0 | 0 | 15 | 0 |
-| 2023 | 17 | some | some | 9 | 7 |
+| 2023 | 17 | 6 agenda files | 4 packet files | 9 | 7 |
 | 2024 | 13 | 13 | 0 | 13 | 13 |
 | 2025 | 17 | 9 | 7 | 16 | 16 |
 | 2026 | 14 | 14 | 10 | 12 | 12 |
