@@ -1,16 +1,16 @@
 # Checklist
 
-What has been collected and uploaded for each meeting, and what is still needed. Rebuilt by `tools/build_checklist.py` from `meeting-list.csv` and the meeting folders. Last rebuilt 2026-12-07.
+What has been collected and uploaded for each meeting, and what is still needed. Rebuilt by `tools/build_checklist.py` from `meeting-list.csv` and the meeting folders. Last rebuilt 2026-12-12.
 
 Boards: [City Commission](#city-commission), [Civil Rights Board](#civil-rights-board), [Planning Commission](#planning-commission). Earlier meetings are added to `meeting-list.csv` as we get to them.
 
 ## City Commission
 
-Goal: every City of Kalamazoo City Commission meeting back to January 2020. So far the meeting list covers July 2023 to November 2026.
+Goal: every City of Kalamazoo City Commission meeting back to January 2020. So far the meeting list covers January 2020 to November 2026.
 
 ### Summary
 
-- Done: 109
+- Done: 110
 - Done, waiting on minutes: 37
 - Not started: 18
 - Cancelled: 5
@@ -77,6 +77,7 @@ Goal: every City of Kalamazoo City Commission meeting back to January 2020. So f
 
 | Date | Meeting | Status | Transcript | Agenda | Packet | Minutes | Public comment | Agenda items | Notes |
 |---|---|---|---|---|---|---|---|---|---|
+| 2020-01-06 | Business Meeting | Done | yes | yes | yes | yes | yes | yes | FY2020 budget public hearing (E1, no speakers); 15 consent items approved (Commissioner Praedel abstained on F1); AFSCME labor agreement approved after a closed session (N1a). 4 public comment speakers. CivicClerk shows 1900-01-01 as the publish date for all three files. See info.txt and audit.csv for staff record issues. |
 | 2023-07-05 | Business Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
 | 2023-07-17 | Committee of the Whole | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
 | 2023-07-17 | Business Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |

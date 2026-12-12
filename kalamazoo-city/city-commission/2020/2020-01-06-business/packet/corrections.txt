@@ -1,0 +1,32 @@
+Corrections and typed-in pages for the January 6, 2020 Business Meeting agenda packet (140 pages)
+All checks against the page images were done on 2026-12-12.
+
+Scanned pages read by software, then checked against the page image and fixed:
+  page 52 (F9, Brownfield Redevelopment Authority resolution): a closing quote mark and an en dash read as an em dash fixed. The original letters two recitals "E."; kept.
+  page 53 (F9): "F." lost its period, an en dash, "Act 3871" for Act 381, "Jamig" for Jamie; the hand signature marked.
+  page 134 (F15, purchase agreement): "6th" read as 6", quote marks, a stray dash.
+  page 135 (F15): a doubled quote mark; printed page number 2 added.
+  page 136 (F15): an en dash read as an em dash; printed page number 3 added.
+  page 137 (F15): "Real Estate" read as one word; printed page number 4 added.
+
+Pages typed in by hand from the page image:
+  page 35 (F8, mobile food resolution redline): marks from redline_text.py, four of them corrected by hand.
+  pages 40-43 (F8, mobile food ordinance redline): typed in by hand; the automatic redline reading took underlined text for struck-through text.
+  page 44 (F8): redline reading checked; no changes on the page (the underlined heading is not a change).
+  page 56 (F10, Support Emergency Operations Plan cover): text from the PDF, pictures described.
+  page 57 (F10): blank page (only the packet footer).
+  page 74 (F10): Figure 1, ICS Incident Management Structure, an organization chart typed in.
+  page 121 (F13, canopy permit sketch): labels and full legal description typed in; map summary added; the description closes (checked by calculation).
+  page 124 (F14, landscape curb permit sketch): labels and full legal description typed in; map summary added; the description closes (checked by calculation).
+  page 125 (F14, public right-of-way application form): form and entries typed in, handwriting marked.
+  page 126 (F14, landscape curb detail): labels typed in; summary added.
+  page 127 (F14): blank page (only the packet footer).
+  page 138 (F15, signature page): signature block, City Attorney stamp and handwriting typed in.
+  page 139 (F15, Exhibit A parcel description): checked and typed in; the water tower parcel description closes and its area matches 88,000 square feet.
+  page 140 (F15, Exhibit B survey drawing): labels typed in; map summary added.
+
+Map summaries (added 2026-12-12):
+  page 9 (F1, Western Michigan University proposal, Figure 1 aerial photo).
+  pages 121, 124, 140 (with the typed-in pages above).
+
+Pages with little text that are complete as they are: 34 and 48 (agenda report pages with only the report header and footer), 93, 117 and 123 (short final pages of agenda reports).
