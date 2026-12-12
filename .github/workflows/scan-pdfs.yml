@@ -2,7 +2,7 @@ name: scan-pdfs
 on:
   push:
     branches: [research-jobs]
-    paths: [scan-files.csv]
+    paths: [scan-files.csv, link-pages.csv]
   workflow_dispatch:
 permissions:
   contents: write
@@ -17,11 +17,13 @@ jobs:
       - uses: actions/checkout@v4
       - name: Install poppler
         run: sudo apt-get update -q && sudo apt-get install -y -q poppler-utils
+      - name: List linked files
+        run: if [ -f link-pages.csv ]; then python3 .github/scripts/list_links.py; fi
       - name: Scan
         run: python3 .github/scripts/scan_pdfs.py
       - name: Save report
         if: always()
         run: |
           git config user.name "scan-bot"; git config user.email "scan-bot@users.noreply.github.com"
-          mkdir -p reports; git add -A reports
+          mkdir -p reports; git add -A reports scan-files.csv
           git commit -qm "Scan report" || echo nothing; git pull --rebase -q; git push

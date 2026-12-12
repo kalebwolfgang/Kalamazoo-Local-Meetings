@@ -13,11 +13,11 @@ import csv, os, re, subprocess, sys, tempfile, time
 
 DATE = re.compile(r"(January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{1,2},?\s+(19|20)\d\d"
                   r"|\b\d{1,2}[/-]\d{1,2}[/-](20)?\d\d\b", re.I)
-BOARD = re.compile(r"BOARD OF TRUSTEES|TOWNSHIP BOARD|PLANNING COMMISSION|ZONING BOARD OF APPEALS|BROWNFIELD|WORK SESSION|SPECIAL MEETING", re.I)
+BOARD = re.compile(r"CITY COUNCIL|VILLAGE COUNCIL|CITY COMMISSION|BOARD OF TRUSTEES|TOWNSHIP BOARD|PLANNING COMMISSION|ZONING BOARD OF APPEALS|BROWNFIELD|WORK SESSION|SPECIAL MEETING", re.I)
 ROLL = re.compile(r"\b(present|absent)\b", re.I)
 MOTION = re.compile(r"\b(motion|moved|supported|support|seconded|second)\b", re.I)
 REPORT = "reports/scan.csv"
-FIELDS = ["id", "label", "url", "status", "pages", "pages_with_text", "text_chars", "minutes_found"]
+FIELDS = ["id", "label", "url", "status", "kind", "bytes", "pages", "pages_with_text", "text_chars", "minutes_found", "first_lines"]
 BUDGET = float(os.environ.get("BUDGET_MINUTES", "300"))
 START = time.time()
 
@@ -29,6 +29,22 @@ def scan(row):
                            capture_output=True, text=True)
         if r.returncode:
             return {"status": "download failed: " + r.stderr.strip()[:120]}
+        size = os.path.getsize(pdf)
+        with open(pdf, "rb") as fh:
+            magic = fh.read(5)
+        if magic.startswith(b"PK"):
+            import zipfile, html
+            try:
+                xml = zipfile.ZipFile(pdf).read("word/document.xml").decode("utf-8", "replace")
+            except Exception as e:
+                return {"status": "ok", "kind": "zip (not a Word file?)", "bytes": size}
+            paras = [html.unescape(re.sub(r"<[^>]+>", "", p)) for p in re.split(r"</w:p>", xml)]
+            paras = [p.strip() for p in paras if p.strip()]
+            txt = "\n".join(paras)
+            return {"status": "ok", "kind": "docx", "bytes": size, "text_chars": len(txt),
+                    "first_lines": " / ".join(paras[:6])[:300]}
+        if not magic.startswith(b"%PDF"):
+            return {"status": "ok", "kind": "other: " + magic.decode("latin1"), "bytes": size}
         info = subprocess.run(["pdfinfo", pdf], capture_output=True, text=True).stdout
         pages = int((re.search(r"Pages:\s+(\d+)", info) or [0, 0])[1])
         txt = subprocess.run(["pdftotext", "-layout", pdf, "-"], capture_output=True, text=True).stdout
@@ -50,7 +66,8 @@ def scan(row):
         os.makedirs("reports/headings", exist_ok=True)
         with open(f"reports/headings/{row['id']}.txt", "w", encoding="utf-8") as f:
             f.write("\n".join(heads) + "\n")
-    return {"status": "ok", "pages": pages, "pages_with_text": with_text, "text_chars": len(txt),
+    first = [l.strip() for l in (parts[0] if parts else "").splitlines() if l.strip()]
+    return {"status": "ok", "kind": "pdf", "bytes": size, "first_lines": " / ".join(first[:6])[:300], "pages": pages, "pages_with_text": with_text, "text_chars": len(txt),
             "minutes_found": "; ".join(found)}
 
 
