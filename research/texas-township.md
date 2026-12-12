@@ -47,7 +47,7 @@ Most Board and Planning Commission agenda files are over 1 MB (full packets); sm
 - Township Board: agenda packet and minutes for almost every meeting from 2020 on. No video before Nov 2026.
 - Planning Commission: agenda packet and minutes for almost every meeting from 2020 on, except two 2026 regular meetings so far.
 - ZBA: few meetings (most months cancelled); what was held is posted.
-- DDA: agendas for every meeting; minutes for 57 of 79 held.
+- DDA: agendas for every meeting; minutes for 57 of 77 held.
 
 ## Still to check
 
