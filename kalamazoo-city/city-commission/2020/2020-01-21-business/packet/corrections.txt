@@ -1,0 +1,22 @@
+Corrections and typed-in pages for the January 21, 2020 Business Meeting agenda packet (150 pages)
+All checks against the page images were done on 2026-12-12.
+
+No page in this packet is a scan: every page has its own text layer from the original files. No page holds a picture of text (the only pictures are the City seal, the MHT logo on pages 13-17 and the small Good Governance icons).
+
+Pages copied from the January 6, 2020 packet:
+  pages 145-149 (G3, mobile food ordinance redline): the same pages as the January 6, 2020 packet pages 40-44 (F8). The text layers match word for word and the page images match apart from the packet page footer (compared on 2026-12-12), so the typed and checked text was copied with tools/copy_typed_pages.py.
+  pages 140-143 (G3, final ordinance) are the same as the January 6 packet pages 36-39 (text and images); the text is this packet's own text layer.
+
+Pages typed in by hand from the page image:
+  page 150 (G3, mobile food resolution redline): typed in, starting from the checked text of the same resolution in the January 6, 2020 packet (page 35). This copy differs from that one in three places: the title adds "BUSINESS" in red before a struck-through "VENDOR", and both years now read 2020 in red (2019 in the January 6 copy).
+
+Fixed by hand:
+  pages 135 and 136 (G2g, Parks and Recreation fee schedule): the sheet's own page number ("1", "2") is printed over the packet page number; the footer was split in the text layer and is written out with a note.
+
+Tables:
+  The splitting tool saved the golf rates (pages 120-121) and the Parks and Recreation fee schedule (pages 135-136) as one-column CSV files that did not keep the columns; those CSV files were removed. The text files keep the columns and were read against the page images (pages 120, 121, 124, 135 and 136 at readable size).
+
+Pages with little text that are complete as they are: 12 and 79 (last pages of resolutions, signature lines only), 25 (end of a nomination report), 54 (end of the December 16, 2019 minutes), 114 (DDA budget), 119 (page 2 of the golf agenda report, header and footer only).
+Pages 37, 45 and 55 (in the F4 minutes) read "This page was left blank intentionally." in light gray; the text layer has the line.
+
+Map summaries: none needed (the packet has no maps, site plans or drawings).

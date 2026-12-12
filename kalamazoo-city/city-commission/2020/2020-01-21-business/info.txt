@@ -1,0 +1,60 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Business Meeting
+Date: 2020-01-21
+Scheduled start: 7:00 PM
+Called to order: 7:00 PM (per minutes)
+Adjourned: 8:52 PM (per minutes)
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: https://www.youtube.com/watch?v=Ob6vMrn3h4g
+Note: the meeting starts about 6 minutes and 57 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/304/files/agenda/504
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/304/files/agenda/505
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/304/files/agenda/511
+Minutes document number: none (the 2020 minutes have no document number; items are numbered 2020-0020 to 2020-0028)
+Minutes approved: 2020-02-03 (consent item F11, 2020-0041, at the February 3, 2020 Business Meeting, per its minutes); the posted copy is not signed
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 786 blocks, each sentence timestamped (802 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (7 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (16 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (20 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
+  votes.csv           one row per Commissioner per vote (98 rows), worked out from the counts and names in agenda-items.csv
+  appointments.csv    one row per board appointment or reappointment (8 rows), from the agenda item titles
+  commissioner-comments.csv one row per topic in commissioner comments (18 rows), with time and exact quote
+  packet/         full agenda packet split into 15 agenda items and 46 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Staff record issue: the minutes write "Resolution 1165" and "Section 354" (page 10, F1) where the agenda says Resolution 11-65 and Section 35-4; the page image shows no hyphen either. They also have typos: "expressed great interest in a having a social equity program" (page 14) and "the Consumer's Energy Social Justice Youth Award" a few words after "Consumers Energy" (page 9). Kept as written. Who made it: City Clerk Scott Borling (typed name). Who approved it: the City Commission, 7-0 on the February 3, 2020 consent agenda (F11, 2020-0041).
+  Staff record issue: F2: the clerk's certification on all three nomination reports (packet pages 21, 23 and 25) is signed "Scott A. Borling, Deputy City Clerk", but Scott Borling was City Clerk (the November 11, 2019 to January 6, 2020 minutes in F4 and the F2 agenda report say City Clerk). Who made it: the nomination reports for the Historic District Commission and Historic Preservation Commission. Who approved it: City staff put them in the packet; the Commission approved the appointments 7-0.
+  Staff record issue: G1: the agenda report recommends a grant agreement "of $28,212,628 million" (packet page 60); "million" is extra. Who made it: City Manager James K. Ritsema (prepared by FFE Coordinator Steve Brown, reviewed by Deputy City Manager Laura Lam). Who approved it: City staff put it in the packet; the Commission approved $28,212,628, 7-0.
+  Staff record issue: G2: the agenda report recommends "an interim appropriation for the year 2020" (packet page 64); the agenda, the resolution and the minutes say 2021. Who made it: City Manager James K. Ritsema (prepared by CFO Steve Vicenzi). Who approved it: City staff put it in the packet; the Commission adopted the budget 7-0.
+  Staff record issue: G2: the resolution's legal debt margin table (packet pages 68-69) labels the figures "City's 2017 Ad Valorem SEV" and "Total 2017 SEV Value", while its footnote (3) calls the total the "City's Total 2019 SEV" and the adopted 2020 budget book's copy of the table says 2019. Who made it: City Manager James K. Ritsema (prepared by CFO Steve Vicenzi); the table's source line is the Municipal Advisory Council of Michigan and the City. Who approved it: City staff put it in the packet; the Commission adopted the resolution 7-0.
+  Staff record issue: G2a: the agenda report says total resources for the BRA operating budget are $1,947,033 (packet page 105), but the BRA budget (packet page 107) gives Total Resources of $1,924,285; $1,947,033 is its Total Expenditures. Who made it: City Manager James K. Ritsema (prepared by CFO Steve Vicenzi); the budget was approved by the Brownfield Redevelopment Authority Board. Who approved it: the Commission approved the BRA budget 7-0.
+  Staff record issue: G2d: the DEGA agenda report calls the Downtown Economic Growth Authority budget "the proposed FY 2020 Downtown Development Authority (DEGA) Operating Budget" and says "The total expenses for the DDA equal $1,011,827" (packet page 115). Who made it: City Manager James K. Ritsema (prepared by CFO Steve Vicenzi). Who approved it: City staff put it in the packet; the Commission approved the DEGA budget 7-0.
+  Staff record issue: G2e: the agenda report says the Kalamazoo Municipal Golf Association "generates approximately $1.1 annually in fees collected" (packet page 118), with no unit. Who made it: City Manager James K. Ritsema (prepared by CFO Steve Vicenzi). Who approved it: City staff put it in the packet; the Commission approved the fee schedule 7-0.
+  Staff record issue: G2g: the draft Parks and Recreation fee resolution's certificate (packet page 137) says "a regular meeting held on January 21, 2019"; the meeting was January 21, 2020. Who made it: the resolution form, for City Clerk Scott A. Borling's signature (G2g agenda report prepared by CFO Steve Vicenzi). Who approved it: City staff put it in the packet; the Commission adopted it 7-0.
+  Possible staff record issue: the posted minutes are not signed: the City Clerk's name is typed and the Mayor's "Approved by" line is blank above a typed date of February 3, 2020, although the Commission approved them that day. Only possible: a signed copy may be kept on paper. Who made it: City Clerk Scott Borling (typed name). Who approved it: the City Commission on February 3, 2020 (F11).
+  Possible staff record issue: G2f and G2g: the minutes give both fee resolutions the same number, Resolution 20-04 (page 12), and the next one, the mobile food fee resolution, is 20-05. Only possible: the Clerk may have numbered the two fee resolutions as one document. Who made it: City Clerk Scott Borling (typed name). Who approved it: the City Commission on February 3, 2020 (F11).
+  Possible staff record issue: F1: the agenda title, the minutes and the MHT request (packet page 13) give the address as 2301 Flower Street, but the agenda report and the resolution (packet pages 7-8, 10-11) say 2233 Flower Street, for the same parcel, 06-26-161-100. Only possible: the complex may have more than one address. Who made it: City Manager James K. Ritsema (agenda report; its "Reviewed by" and "Prepared by" lines are blank); MHT Housing, Inc. (request). Who approved it: the Commission adopted Resolution 20-02 7-0.
+  Possible staff record issue: F2: the agenda and minutes call Jeremy Berg and John Mitchell "appointments", but the Historic District Commission report (packet page 20) calls them reappointments of experienced commissioners for "their second full terms through December 31, 2022". Only possible: an earlier partial term may not count as a full term. Who made it: the nomination report for the Historic District Commission (file dated 2020-01-07); the agenda report is from City Clerk Scott A. Borling. Who approved it: the Commission approved the appointments 7-0.
+  Possible staff record issue: G2: footnote (1) of the debt margin table says the revenue sharing line is $9,031,270 divided by the 2018 millage of 13.80 mills, which gives about $654,439,855, not the $678,992,971 in the table (packet page 69; the adopted budget book has the same figures). Only possible: the footnote may describe the method and not the exact figures used. Who made it: City Manager James K. Ritsema (prepared by CFO Steve Vicenzi). Who approved it: the Commission adopted the resolution 7-0.
+  Possible staff record issue: G2: the minutes say the Kalamazoo Downtown Partnership budget presentation slides were filed with the papers and that copies of the proposed KDP budget were handed out, but neither is in the packet or on CivicClerk. This is only possible: "filed with the papers" may mean the Clerk's paper file, so it is not clear it was meant to be posted online. Who made it: the Kalamazoo Downtown Partnership (Andrew Haan and Jennifer Jelenek). Who approved it: no approval; the minutes say it was filed.
+  Possible staff record issue: G2d: the DEGA agenda report says the DEGA is "requesting approval of the two-mill tax levy" (packet page 116), but the two-mill levy is the DDA's (G2c) and the DEGA budget has no levy line. Only possible: the sentence may have been copied from the DDA report. Who made it: City Manager James K. Ritsema (prepared by CFO Steve Vicenzi). Who approved it: the Commission approved the DEGA budget 7-0.
+  Possible staff record issue: G2e: packet page 119 (page 2 of the golf fee agenda report) holds only the report header and footer. Only possible: it may be a page left in on purpose. Who made it: City Manager James K. Ritsema (prepared by CFO Steve Vicenzi). Who approved it: the Commission approved the fee schedule 7-0.
+  Possible staff record issue: G2f: the agenda report and the minutes speak of adopting a RESOLUTION for the 2020 Community Planning and Economic Development fees, but the packet has only the agenda report and the fee schedule, with no resolution text. Only possible: the fee schedule may have been attached to a resolution kept by the Clerk. Who made it: City Manager James K. Ritsema (prepared by CFO Steve Vicenzi). Who approved it: the Commission adopted the fees 7-0.
+  CivicClerk gives 1900-01-01 as the publish date of the agenda, packet and minutes, which is not a real date, so the publish dates are left blank (checked 2026-12-12). The minutes PDF was created on January 30, 2020 (PDF file information).
+  All 7 Commissioners were present (per minutes). This was a Tuesday meeting, the day after Martin Luther King, Jr. Day. No Committee of the Whole was listed on CivicClerk for this date.
+  All four consent items, G1, the 2020 budget (G2 with the component unit budgets and fee schedules G2a to G2g, one motion) and the mobile food ordinance (G3) passed 7-0 on roll call votes (per minutes). No member of the public spoke on G1, G2 or G3.
+  At item C, Commissioner Praedel asked for a correction to the December 16, 2019 minutes; the Commission approved those minutes with the correction in F4.
+  7 general public comment speakers. 5 of 7 were tagged Economic Development; those 5 spoke about adult-use marihuana licensing (per minutes); Food Access and Civil Rights and Equity were tagged for 2 speakers each. Topic tags are AI-assigned. Names and residency follow the minutes; caption spellings are in time_note.
+  Judgment call: the minutes list "Tom Farrell, Sr. and Tom Farrell, Jr." together; one person spoke on video, so the table has one row with both names, as in the minutes.
+  Judgment call: the seven Social Justice Youth Award recipients are named in the minutes but not repeated in agenda-items.csv.
+  Commissioner comment rows: the captions do not name Commissioner Urban or Mayor Anderson for their turns; those names are from the minutes and marked not confirmed.
+  The captions have little punctuation, so many caption lines have their own timestamp. On the G3 roll call the captions do not show Commissioner Knott's "yes"; the minutes say the vote was unanimous.
