@@ -3610,8 +3610,8 @@ Page 160 of 355
 
 --- packet page 161 ---
 
-[map or picture page: the software text was usable only for the title, so the readable labels were typed in by hand from the page image on 2026-12-12. Street names on the map and the sheet index entries are too small to read in the scan and are not typed in.]
-Summary: Sheet 1 of 9 (cover) of the Prein & Newhof plan set for the City of Kalamazoo Department of Public Utilities, Water Treatment Plant Improvements, Air Stripper Media Replacement (project no. 2180635). It shows a street map of part of Kalamazoo with a shaded area labeled PROJECT LOCATION and a north arrow, a small site location map of Michigan with Kalamazoo County boxed, a sheet index table (its entries are not readable at this size; the specifications' table of contents on page 142 lists sheets 1 to 9), and the Prein&Newhof title block.
+[map or picture page: the software text was usable only for the title, so the readable labels were typed in by hand from the page image on 2026-12-12. Street names on the map are too small to read in the scan and are not typed in; the sheet index entries were read close up on 2026-12-12 and are typed below.]
+Summary: Sheet 1 of 9 (cover) of the Prein & Newhof plan set for the City of Kalamazoo Department of Public Utilities, Water Treatment Plant Improvements, Air Stripper Media Replacement (project no. 2180635). It shows a street map of part of Kalamazoo with a shaded area labeled PROJECT LOCATION and a north arrow, a small site location map of Michigan with Kalamazoo County boxed, a sheet index table (read close up: 1 COVER SHEET, 2 1994 FLOOR PLAN, 3 PROCESS PLAN & SECTIONS, 4 FLOW SCHEMATIC, 5 to 9 REFERENCE DRAWING), and the Prein&Newhof title block.
 
 CITY OF KALAMAZOO
 DEPARTMENT OF PUBLIC UTILITIES
@@ -3620,6 +3620,16 @@ AIR STRIPPER MEDIA REPLACEMENT
 PROJECT LOCATION
 SITE LOCATION MAP
 SHEET INDEX
+SHEET No. | DESCRIPTION
+1 | COVER SHEET
+2 | 1994 FLOOR PLAN
+3 | PROCESS PLAN & SECTIONS
+4 | FLOW SCHEMATIC
+5 | REFERENCE DRAWING
+6 | REFERENCE DRAWING
+7 | REFERENCE DRAWING
+8 | REFERENCE DRAWING
+9 | REFERENCE DRAWING
 Prein&Newhof PROJECT NO. 2180635 SHEET NO. 1 of 9
 
 Page 161 of 355
@@ -3729,6 +3739,7 @@ Notes:
 3. Approx. Weight: 150 lbs. per Vessel
 4. Delta P.O. No. 3014-004 Coastal Job No. 94458
 COASTAL TECHNOLOGIES, INC. Delta Environmental, Inc. for Kalamazoo Project Airol(TM) 320 Mist Eliminator Pad
+[title block, read close up on 2026-12-12:] SCALE: As Shown | DATE: 11-18-94 | DWG. No.: 94458-01-00 | revision: Submitted for Customer Approval, 11-21-94
 
 Page 169 of 355
 
@@ -3958,5 +3969,5 @@ Page 178 of 355
 --- packet page 179 ---
 
 [photo page: no printed text; described by hand from the page image on 2026-12-12]
-Photo: the underside of a grid of support beams inside an air stripper, above a curved wall with fittings. The photo has no caption.
+Photo: looking up at the underside of a support grid inside an air stripper, made of long parallel bars with rows of small holes and drips, above the curved vessel wall. The photo has no caption.
 Page 179 of 355
