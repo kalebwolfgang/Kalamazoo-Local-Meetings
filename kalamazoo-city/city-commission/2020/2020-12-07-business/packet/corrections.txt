@@ -26,3 +26,9 @@ Redline marked by hand:
   page 216 (L3, City Attorney's memo, Rule 4A): new wording printed in blue and removed wording in red strikethrough, marked [added: ...] and [removed: ...] from the page image and the PDF word colors; with the marks taken out, the words match the PDF text exactly (checked by script).
 
 Pages with little text that are complete as they are: 96 (Exhibit A cover page, "[See Next Page]"), 195 and 213 (last pages of a nomination report and of the cc list).
+
+Second-pass audit (2026-12-13):
+  The agenda, the minutes (word counts, apart from running headers and page numbers) and every untyped packet page match the PDF text. A fresh 400 dpi reading of pages 98, 100, 201 and 202 found no misreadings in the typed text (its few differences are the reading's own slips, such as "N0" for "N00" and "ACENTRAL"). Every course label typed on the sketches (pages 97 and 99) was compared by script with the descriptions on pages 98 and 100; all match.
+  page 8 (E1, plan cover): the Kalamazoo Downtown Economic Growth Authority logo is a picture; a note was added. The October 26, 2020 copy of this page (page 50) has the same picture without a note.
+  page 99: the map summary now says Parcels "C", "D", "E", "F" and "J" are within the building parcel, Parcels "G", "H" and "I" along its south edge, and Parcel "A" to the west.
+  page 200: the map summary was reread at 220 dpi and now also names the group of dots to the east around Center Street and Sherwood Avenue.
