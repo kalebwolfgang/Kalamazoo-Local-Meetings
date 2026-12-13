@@ -32,3 +32,5 @@ Map summaries (added 2026-12-12 and 2026-12-13, Kaleb's rule of Nov 30, 2026): p
 Dashes: the original prints 23 long dashes (E1 plans, pages 73, 177, 217, 218 and 272; G5 MiDEAL terms, page 315; G16 agreement, pages 417-419; and one on G13 page 403, typed as a hyphen); they are written as " - ".
 
 Small pictures not typed in: the City seal at the top of the agenda and each agenda report, the small Strategic Vision goal icons in the agenda reports, the U.S. Department of Justice seal on the G12 award pages (374-393), and the Michigan Brownfield Redevelopment Program logo on pages 369 and 408.
+
+Second-pass audit (2026-12-13): every text-layer page was word-diffed against the PDF (pdftotext -layout) and matches, apart from the notes and typed-in pages listed above. The map summaries on pages 371 and 410 (lot positions; the inset river is not named on the map) and 458 (the shaded edge-of-water area) were reread at full size and corrected to say only what the maps show, and the page 458 note no longer gives a paper size the page does not show.
