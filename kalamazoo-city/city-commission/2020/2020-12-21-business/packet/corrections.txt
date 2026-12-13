@@ -25,6 +25,8 @@ Notes added (the text is from the PDF):
   page 86 (same letter, page 5): the signature is written as [handwritten signature].
   The City seal on the agenda reports and the nomination report, and the small Strategic Vision icons, are pictures with no text; not noted page by page.
 
-Repeated pages: H1 (pages 113-116) is the December 7, 2020 G5 attachment (pages 75-78) again: the ordinance pages 115-116 are word for word the same, and the agenda report differs only in its date, item letter and added Strategic Vision lines. Those December 7 pages have a text layer and needed no typing.
+Repeated pages: H1 (pages 113-116) is the December 7, 2020 G5 attachment (pages 75-78) again: the ordinance pages 115-116 are word for word the same, and the agenda report differs only in its date, item letter and added Strategic Vision lines. Those December 7 pages have a text layer and needed no typing. Within this packet, the G12 fee summary on pages 99-100 repeats the summary on pages 97-98 (pages 9-10 of the KVIAA agreement) in a slightly different version (see the G12 audit row).
 
 Pages with little text that are complete as they are: 49 (last page of the Planning Commission minutes), 81 (Exhibit A cover table) and 92 (blank signature lines of the KVIAA agreement).
+
+Second-pass audit (2026-12-13): every untyped page matches pdftotext word for word; the 24 scanned G2 pages were compared with a fresh 400 dpi reading (every difference was a misreading in the new reading); the rebuilt G7 pages 41-42 match the PDF text on the page, and the added words are the ones placed past the page edge.
