@@ -1,0 +1,24 @@
+Corrections and typed-in pages for the June 1, 2020 Business Meeting agenda packet (189 pages)
+All checks against the page images were done on 2026-12-12.
+
+The text is from the PDF's text layer except the pages below. A text recognition pass over every page image (200 dpi) was compared with the text layer both ways; apart from the pages listed here, the only differences were words printed white on colored boxes (which the recognition pass misses) and map labels.
+
+Scanned pages, read against the page images:
+  pages 98-99 (G7, ASU Group report #6): checked; logo words typed in, "Ml" read as MI, "asuqroup" as asugroup; the signature on page 99 is noted, not typed.
+  pages 102-108 (G8, Wastewater Service Agreement with the Village of Vicksburg): checked line by line; put back the blank date line, the "2." of section 2, the page numbers 1, 6 and "KWRP." at the end of page 103, and took out stray marks ("©", "|"). The original's own typos are kept ("means a that is controlled", "the s MUNICIPALITY", "employees f any", "claim, find, cost", "upon then (10) days"). Page 108 (signature page) was typed in: the two Village signatures are pictures; the City lines and the date are blank.
+
+Drawing pages typed in:
+  pages 117-121 (G9, MDOT plan sheets for the M-343 (Gull Road) and G Avenue roundabout: sheets 6, 36, 37, 45 and 46): the words are drawn as shapes, so the readable labels were typed in from the page image at 300 dpi, with map summaries. Small labels are not typed in. The title blocks print unfilled placeholders ("$DATE", "$DU", "$TSC", "$CS", "$JN1", "$JN2") and the section labels read T1N and T2N (logged in audit.csv).
+
+Redline pages:
+  pages 93-95 (G6, amended Marihuana Social Equity Policy): new wording in red or dark red marked [added: ...] and struck-through wording [removed: ...], read with a copy of tools/redline_text.py set to red (r over 0.6) and checked against the page images; the effective date was fixed by hand to "[removed: May 18][added: June 1]". Compared word for word with the policy in the May 18, 2020 packet (H2, pages 105-107), this copy also rewrites section A.1 (the May 18 text reads "for either of the following: A sole proprietor ... permit; or") and adds "of a controlled substance" in four places, without marking those changes (logged in audit.csv as possible).
+
+Chart and picture pages:
+  page 130 (H1, Neighborhood Demographics): the four pie charts typed in; the text layer's second, hidden set of chart labels is left out; each chart adds to 100% (checked by script).
+  pages 17, 124, 125, 166 and 187-189: picture notes added (covers, logos, the New York State fertilizer graphic on page 166, typed in).
+
+Map summaries (added 2026-12-12, Kaleb's rule of Nov 30, 2026): pages 117-121 (G9 plan sheets) and the Winchell Neighborhood Plan maps on pages 131, 132, 133, 134, 135, 137, 138, 139, 141, 144, 155, 156, 158, 165, 167 and 178. The street lists for pages 155, 156 and 158 were read from the map pictures at full size.
+
+Dashes: the original prints two long dashes (page 65, between "the City" and "Eastside"; page 98, before "$753.75"); they are written as " - ".
+
+Small pictures not typed in: the City seal at the top of the agenda and each agenda report, and the logos in the Winchell plan's page footers. The Winchell plan prints its own page numbers under the packet's "Page N of 189" stamp, so the two overlap in the page images; the text keeps both. Several Word documents print their bullets as symbols the text carries as private characters.
