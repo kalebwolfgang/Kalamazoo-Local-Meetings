@@ -4,7 +4,7 @@
 
 --- packet page 16 ---
 
-[scanned page, text read by software, then checked against the page image on 2026-12-13; the table is typed as rows with | between columns (blank cells as -); amounts are in millions of dollars as printed; the printed page number 12 at the foot of the page is typed in. Checked by script: every column adds up to its total, but the "Allocated Labor and Engineering" row adds to $52 ($2 + $33 + $17), not the $51 printed, and the yearly totals add to $192 ($19 + $111 + $62 + $0), not the $191 printed; the printed numbers may be rounded.]
+[scanned page, text read by software, then checked against the page image on 2026-12-13; the table is typed as rows with | between columns (blank cells as -); amounts are in millions of dollars as printed; the printed page number 12 at the foot of the page is typed in. Checked by script: every column adds up to its total, but the "Allocated Labor and Engineering" row adds to $52 ($2 + $33 + $17), not the $51 printed, and the yearly totals add to $192 ($19 + $111 + $62 + $0), not the $191 printed; the printed numbers may be rounded. Small triangle marks sit in the corners of the four year-total cells and of the Year 4 heading, as a spreadsheet draws for a formula warning; they are not typed. Reread at full size on 2026-12-13.]
 
 Application for Industrial Facilities Tax Exemption Certificate
 Attachment A

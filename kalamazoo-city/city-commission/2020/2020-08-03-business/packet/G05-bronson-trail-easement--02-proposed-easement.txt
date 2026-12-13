@@ -177,8 +177,8 @@ Page 27 of 42
 
 --- packet page 28 ---
 
-[map or picture page: a plan sheet scanned upside down and printed sideways; the page image was turned to read it, and the labels, legends and title block were typed in by hand from the image on 2026-12-13 at full size. Small numbers (stations, grade percentages, the control point coordinates) are typed only where readable.]
-Summary: Sheet 4 of 5, "North Trail Site Plan", of the KVRT Extension plans by Prein&Newhof for the City of Kalamazoo (project no. 2190061; drawn by B.J.M., December 2019; checked by R.M.R., December 2019; scale 1 inch = 40 feet, contours at one foot intervals). North points to the right of the turned sheet. It shows the proposed trail running from East Walnut Street northeast along Portage Creek through the Bronson Methodist Hospital parcel (-003, 400 E Lovell St, within a "20' NON-MOTORIZED PATH EASEMENT"), crossing Portage Street and continuing along South Town to S Pitcher Street, with nearby parcels labeled by owner and three sidewalk ramp grading details (A, B and C, 1 inch = 10 feet). A pavement legend marks proposed HMA (shaded) and proposed driveway or sidewalk concrete (white); a soil erosion legend marks inlet protection (a hexagon with 29). A label under circled 203 reads "NORTHEAST 1/4, SECTION 22, KALAMAZOO TOWNSHIP, TOWN 2 SOUTH, RANGE 11 WEST". The sheet carries no revisions.
+[map or picture page: a plan sheet scanned upside down and printed sideways; the page image was turned to read it, and the labels, legends and title block were typed in by hand from the image on 2026-12-13 at full size. Small numbers (stations, the ramp grade percentages and the control point coordinates) are not typed in; reread at full size on 2026-12-13.]
+Summary: Sheet 4 of 5, "North Trail Site Plan", of the KVRT Extension plans by Prein&Newhof for the City of Kalamazoo (project no. 2190061; drawn by B.J.M., December 2019; checked by R.M.R., December 2019; scale 1 inch = 40 feet, contours at one foot intervals). North points to the right of the turned sheet. It shows the proposed trail running from East Walnut Street along Portage Creek through the Bronson Methodist Hospital parcel (-003, 400 E Lovell St, within a "20' NON-MOTORIZED PATH EASEMENT"), crossing Portage Street and continuing along South Town to S Pitcher Street, with nearby parcels labeled by owner and three sidewalk ramp grading details (A, B and C, 1 inch = 10 feet). A pavement legend marks proposed HMA (shaded) and proposed driveway or sidewalk concrete (white); a soil erosion legend marks inlet protection (a hexagon with 29). A label under circled 203 reads "NORTHEAST 1/4, SECTION 22, KALAMAZOO TOWNSHIP, TOWN 2 SOUTH, RANGE 11 WEST". The sheet carries no revisions.
 
 [labels on the plan:]
 CONTROL POINT TABLE (POINT No. | NORTHING | EASTING | ELEVATION; points 1, 2, 3, 282 and 283; the figures are too small to read with certainty and are not typed)
@@ -192,7 +192,7 @@ HH, ADJ (twice)
 DR STRUCTURE COVER, ADJ, CASE 1 (three times)
 CURB & GUTTER, CONC. DET F4 (TYP.)
 HAND PATCHING (TYP.)
-HAND PATCHING SHALL BE COMPLETED IN TWO LIFTS OF 36A WITH AN APPLICATION RATE OF 220 LBS/SYD (TYP.)
+HAND PATCHING SHALL BE COMPLETED IN TWO LIFTS OF 36A WITH AN APPLICATION RATE OF 220 LBS/SYD (TYP.) [the "6" in "36A" could also be read as "8"]
 -010 DEGROOT COLLISION CENTER, INC #522
 -001 VFW POST 827 #572
 -002 VFW POST 827 #563 PORTAGE ST
@@ -205,7 +205,7 @@ C. E. STUARTS ADDITION
 -001 AZTECA HOLDING COMPANY, LLC #481 PORTAGE ST
 -002 ZOETIS LLC #438 PORTAGE ST
 S O U T H   T O W N
--003 [PLAZA] STORAGE LLC [address cut off] GIBSON ST
+-003 PLAZA STORAGE LLC #534 GIBSON ST
 -001 ZOETIS LLC #583 GIBSON ST
 204 (circled)
 S PITCHER STREET
@@ -219,9 +219,9 @@ PROPOSED PAVEMENT LEGEND
 SOIL EROSION CONTROL LEGEND
 [hexagon 29] PROPOSED EROSION CONTROL INLET PROTECTION FABRIC DROP
 
-(A) SIDEWALK RAMP GRADING DETAILS  SCALE : 1" = 10'  North (labels: MH, SOUTH TOWN, PORTAGE STREET; grades 5.0%, 0.8%, 7.1%, 1.0%, 1.5%, 1.5%, 1.5%, 7.7%, 0.0%, 5.0%)
-(B) SIDEWALK RAMP GRADING DETAILS  SCALE : 1" = 10'  North (labels: SOUTH TOWN; grades 3.0%, 3.2%, 4.2%, 1.0%, 0.2%, 0.9%, 0.8%, 1.0%, 1.5%, 7.0%, 1.5%, 0.7%, 7.0%)
-(C) SIDEWALK RAMP GRADING DETAILS  SCALE : 1" = 10'  North (labels: SOUTH TOWN, S PITCHER STREET; grades 6.7%, 0.1%, 1.0%, 5.0%)
+(A) SIDEWALK RAMP GRADING DETAILS  SCALE : 1" = 10'  North (labels: MH, PORTAGE STREET, SOUTH TOWN; grade arrows with percentages, not typed in)
+(B) SIDEWALK RAMP GRADING DETAILS  SCALE : 1" = 10'  North (label: SOUTH TOWN; grade arrows with percentages, not typed in)
+(C) SIDEWALK RAMP GRADING DETAILS  SCALE : 1" = 10'  North (labels: SOUTH TOWN, S PITCHER STREET; grade arrows with percentages, not typed in)
 
 [811 logo] Know what's below. Call before you dig.
 UTILITY LOCATIONS ARE DERIVED FROM ACTUAL MEASUREMENTS OR AVAILABLE RECORDS. THEY SHOULD NOT BE INTERPRETED TO BE EXACT LOCATIONS NOR SHOULD IT BE ASSUMED THAT THEY ARE THE ONLY UTILITIES IN THIS AREA.
