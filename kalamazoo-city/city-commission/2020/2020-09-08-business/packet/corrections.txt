@@ -1,0 +1,27 @@
+Corrections and typed-in pages for the September 8, 2020 Business Meeting agenda packet (164 pages)
+All checks against the page images were done on 2026-12-13.
+
+The text is from the PDF's text layer except the pages below. Pages 1-4 are the agenda (see ../agenda.txt).
+Every text-layer page (5-164) was compared with a text reading of its page image (200 dpi): no hidden words were found; the differences are reading slips of the software on small or sideways tables (pages 134-139), yellow-highlighted comments on the routing forms (pages 26, 34, 46 and 53) that the image reading missed, struck-through words (page 162), and words in pictures (letterhead on page 120, signatures), which are given in picture notes.
+
+Pages repeated from the August 17, 2020 packet (compared as text with page numbers removed; every page matched word for word), with the typed pages and map summaries copied by tools/copy_typed_pages.py and then checked against this packet's page images:
+  pages 7-10 (E1 maps: aerial, current zoning, existing land use, future land use) = August 17 pages 40-43 (G6); map labels and summaries copied and checked against the page images.
+  pages 11-20 (Planning Commission minutes of July 29, 2020) = August 17 pages 44-53 (G6).
+  pages 94-104 (Chapter 18 ordinance) = August 17 pages 206-216 (H2); pages 107-115 (Chapter 18A ordinance) = August 17 pages 217-225 (H2).
+  pages 118-164 (GRS valuation of the Postretirement Welfare Benefits Plan and the pension ordinance) = August 17 pages 56-102 (G7); picture notes and the typed divider pages (122, 124, 133, 153) copied and checked against the page images.
+  The agenda reports (pages 5-6, 92-93, 105-106, 116-117) changed (dates, item letters, subject and fiscal impact lines) and were not copied.
+
+Page 23 (E1 "2020-10 Zoning Map-Fellows&BurrOak"): the same image as page 8 apart from the page number (compared as images); the map labels and summary were copied from page 8.
+
+Redline pages (tracked changes), typed by hand from the page images with [added: ...] and [removed: ...] marks:
+  pages 60-61 (G5 "Pension amendments Sept 8 2020"): dark red underlined text is new wording, dark red struck-through text is removed wording; two sentences printed in bright red with no underline or strike are typed plain, as the page note says. The section headings and blue section links are underlined but are not change marks.
+  pages 162-163 (H3 pension ordinance): dark red struck-through text marked [removed: ...] and dark red underlined text marked [added: ...]. The August 17, 2020 copy of these pages (pages 100-101) was not marked.
+  tools/redline_text.py was not used for the result: on these pages it reads the underlined headings and added text as struck through.
+
+Page 62 (G5): blank but for the packet footer; typed as a blank page.
+Page 49 (G3 Solenis bid form, page 1): a scan with no text layer; typed by hand from the page image at 200 dpi, the tables as rows with |; the extended prices were checked by arithmetic.
+Page 50 (G3 bid form, page 2): a scan with its own text layer; the software text was read against the page image and two misreadings were corrected (the signature line and "contra t").
+
+Picture notes added: page 30 (Asana logo), 35 (City logo), 36-38 (ANP logo), 47 (handwritten initials), 57 (signature), 90 (signature).
+
+The H1 item title in the index and headers is written "Non-Discrimination" (the agenda breaks the word over a line as "Non-" / "Discrimination").
