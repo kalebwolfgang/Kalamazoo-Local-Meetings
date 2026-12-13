@@ -4,7 +4,7 @@ had a hearing set or held with no action, or were removed from the agenda, and f
 meeting (within 150 days): first at the date the outcome names ("Postponed to March 18, 2024"), with a title at
 least 50% alike, otherwise the next meeting whose title is at least 85% alike. Both items get a link:
 "later: FOLDER ITEM" on the first and "earlier: FOLDER ITEM" on the second. Links are worked out by title,
-so check new ones. Links stay within one board (fixed Dec 6, 2026: a Civil Rights Board item was linked to a Planning Commission item). Rewrites the column for the whole archive each time."""
+so check new ones. An item offered for first reading is never linked to another first reading, and a "Public hearing" item on the named hearing date needs only 35% alike (Dec 12, 2026, Kaleb's OK). Links stay within one board (fixed Dec 6, 2026: a Civil Rights Board item was linked to a Planning Commission item). Rewrites the column for the whole archive each time."""
 import csv, glob, os, re, sys, difflib, datetime
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import item_fields as I
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
@@ -26,10 +26,16 @@ for f, r in items:
     md = re.search(r"(?:hearing set for|postponed to|moved to the) ([A-Z][a-z]+ \d+, \d{4})", r["outcome"], re.I)
     if md:
         tgt = datetime.datetime.strptime(md.group(1), "%B %d, %Y").date()
+        hearing = "hearing set for" in o
         for g, s in items:
             if D(g) != tgt or s["item"] in ("A", "C") or s.get("board") != r.get("board"): continue
+            # an item offered for first reading or set for a hearing comes back as the hearing or second reading,
+            # never as another first reading (May 4, 2020: April 20 G10 had been linked to the H3b first reading)
+            if ot == "first reading" and I.outcome_type(s["outcome"]) == "first reading": continue
             rt = ratio(r["title"], s["title"])
-            if rt >= 0.5 and (best is None or rt > best[2]): best = (g, s, rt)
+            # a public hearing item on the named date is the same matter even when its title is worded as a hearing
+            ok = rt >= 0.5 or (hearing and s["section"].startswith("Public hearing") and rt >= 0.35)
+            if ok and (best is None or rt > best[2]): best = (g, s, rt)
     if not best:
         for g, s in items:
             if g == f or not (0 < (D(g) - D(f)).days <= 150) or s["item"] in ("A", "C", "B1", "B2", "B3", "B4") or s.get("board") != r.get("board"): continue
