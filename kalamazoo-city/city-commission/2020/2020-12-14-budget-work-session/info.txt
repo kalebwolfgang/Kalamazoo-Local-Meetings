@@ -1,0 +1,45 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Budget Work Session
+Date: 2020-12-14
+Scheduled start: 6:00 PM
+Called to order: 6:01 PM (per minutes)
+Adjourned: 8:38 PM (per minutes)
+Location: Electronic meeting under the Michigan Open Meetings Act as amended by PA 228 of 2020 (per minutes; the agenda says Electronic Meeting)
+
+Video: https://www.youtube.com/watch?v=E7dupHx1yS8
+Note: the meeting starts about 1 minute and 27 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/361/files/agenda/736
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/361/files/agenda/737 (same as the agenda, with a "Page 1 of 1" footer; no packet folder)
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/361/files/agenda/891
+Minutes document number: none (the 2020 minutes have no document number; the item numbers in the margin are left unfinished, "2020-0")
+Minutes approved: 2021-06-21
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 1168 blocks, each sentence timestamped (1170 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (2 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (6 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (4 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
+  votes.csv           one row per Commissioner per vote (0 rows), worked out from the counts and names in agenda-items.csv
+  appointments.csv    one row per board appointment or reappointment (0 rows), from the agenda item titles
+  commissioner-comments.csv one row per topic in commissioner comments (10 rows), with time and exact quote
+
+Notes:
+  Possible staff record issue: The posted minutes are not signed: the City Clerk's name is typed and the Mayor's "Approved by" line, the "For City Commission approval on" line and the "Dated:" line are blank (page 6); they were approved on June 21, 2021, and the posted PDF was created on June 15, 2021. Only possible: a signed copy may be kept on paper. Who made it: City Clerk Scott A. Borling (typed name, "Respectfully submitted"). Who approved it: the City Commission approved the minutes on June 21, 2021 (consent item G16, 7-0, per the June 21, 2021 minutes).
+  Staff record issue: Every item number in the margin is left unfinished: each reads "2020-0" (pages 1-5), in the posted copy and in the approved copy in the June 21, 2021 packet (pages 287-292). Who made it: City Clerk Scott A. Borling (typed name, "Respectfully submitted"). Who approved it: the City Commission approved the minutes on June 21, 2021 (consent item G16, 7-0, per the June 21, 2021 minutes).
+  Staff record issue: Slips in the minutes: the bullet "presented by Director Kik" under Economic Vitality and again under Environmental Sustainability, among the project names (page 2); "the creation and training of Civil Rights Board" and "supporting the external review of KDPS , performing a DEI Assessment" (page 4); "reorganization of Office of Professional Standard" (page 4); "would bring to the Commission and funding changes of 10% or more" and "a framework that would allow the City to moving forward" (page 5). Who made it: City Clerk Scott A. Borling (typed name, "Respectfully submitted"). Who approved it: the City Commission approved the minutes on June 21, 2021 (consent item G16, 7-0, per the June 21, 2021 minutes).
+  Possible staff record issue: C1: The minutes say "A copy of the slides from the presentation was filed with the papers for this meeting" (page 1), for the presentation "City of Kalamazoo 2021 Proposed Budget, December 14, 2020"; the agenda packet is only the agenda, and the slides are not on CivicClerk (checked 2026-12-13). This is only possible: "filed with the papers" may mean the Clerk's paper file, so it is not clear it was meant to be posted online. Who made it: City staff led by City Manager Jim Ritsema (per minutes). Who approved it: no vote; presentation only.
+  Possible staff record issue: C1: The minutes say "A copy of Chief Coakley's statement was filed with the papers for this meeting" (page 4); the statement, read aloud by City Manager Ritsema (video 1:32:54), is not in the agenda packet or on CivicClerk (checked 2026-12-13). This is only possible: "filed with the papers" may mean the Clerk's paper file, so it is not clear it was meant to be posted online. Who made it: Public Safety Chief Vernon Coakley (per minutes). Who approved it: no vote.
+  CivicClerk gives 1900-01-01 as the publish date of the agenda, packet and minutes, which is not a real date, so the publish dates are left blank (checked 2026-12-13). The agenda and packet PDFs carry a creation date of July 23, 2019, from the agenda template; the minutes PDF was created on June 15, 2021. CivicClerk names the event "City Commission Budget Work Session"; the agenda says "City Commission Work Session" and the minutes "A special work session". A second CivicClerk event at the same time, "2021 Budget Work Session" (event 360), has no category and no files.
+  An electronic meeting under the Open Meetings Act as amended by PA 228 of 2020 (per minutes); each member gave a location in Kalamazoo at the roll call (0:01:45 to 0:02:18). The video (E7dupHx1yS8, "Kalamazoo City Commission - December 14, 2020") was streamed live from 6:01 PM Eastern time; Deputy City Manager Chamberlain opens it at 0:00:20, and the Mayor calls the meeting to order at 0:01:27.
+  Attendance: all 7 members present (per minutes and captions). City Manager Ritsema attended (the Mayor: "nice to have you back", 0:02:35); on December 7, 2020 the Mayor had said Ritsema was recovering from surgery.
+  Votes: none (a work session; no motions were made).
+  Item rows: B (no communications), C1 (the budget presentation and discussion), Added (the update on gun violence reduction efforts, which the minutes give its own heading and item number; it is not printed on the agenda) and E (commissioner comments).
+  Public comment was taken by voicemail, played by Deputy City Manager Chamberlain: 2 general public comments (2:22:40 to 2:27:15), matching the minutes' 2 speakers in order. Names, residency and what each spoke about are from the minutes.
+  Commissioner comments (2:27:42 to 2:37:22): Commissioner Urban passed, Commissioner Cunningham, Commissioner Knott passed, Commissioner Praedel, Commissioner Hess, Vice Mayor Griffin and Mayor Anderson; the minutes list the five who spoke, in that order.
+  Agenda packet: the same as the agenda, with a "Page 1 of 1" footer, so there is no packet folder. The agenda's "Link to the Proposed Budget" goes to https://stories.opengov.com/kalamazoocity/published/x1qBWE3uF, the book now titled the 2021 Adopted Budget (kalamazoo-city/budgets/2021/adopted).
+  Minutes: the posted copy is unsigned; the approved copy in the June 21, 2021 packet (pages 287-292) has the same text. minutes.txt is the posted copy.
