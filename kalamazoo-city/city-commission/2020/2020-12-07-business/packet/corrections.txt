@@ -1,0 +1,28 @@
+Corrections and typed-in pages for the December 7, 2020 Business Meeting agenda packet (216 pages)
+All checks against the page images were done on 2026-12-13.
+
+The text is from the PDF's text layer except the pages below. Pages 1-5 are the agenda (see ../agenda.txt).
+Every page not copied or typed (1-7, 64-96, 101-103 and 183-216) was compared with a text reading of its page image (200 dpi), listing words of the text layer that the image reading lacks. No page holds words the page does not show; the differences are the small street labels of the map on page 200 and the struck-through words on page 216 (both noted below).
+The packet's bookmarks also hold four stray entries from the L3 memo's Word headings ("STRATEGIC VISION ALIGNMENT", "INTER-OFFICEMEMO", "To:", "Date: December 1, 2020"); they did not change how the packet was split.
+
+Pages copied from earlier checked packets (copy_typed_pages.py):
+  E1 DEGA Development Plan and Tax Increment Financing Plan, pages 8-63 = October 26, 2020 packet pages 50-105 (G3), offset -42: same text and page images (compared with the packet stamp area cropped off). The checked text of those pages was copied, with its map summaries, picture notes and the notes on the yellow highlighted amendment wording (pages 33-34 here). The agenda report (pages 6-7) and the resolution (pages 64-66) are new.
+  G9 MDOT offers for parcels 778, 782, 783, 839, 840, 841 and 842, pages 104-182 = November 16, 2020 packet pages 206-284 (G11), offset -102: same text and page images. The checked text of all 79 scanned pages was copied, with its map summaries. The agenda report (pages 102-103) is new; it is the November 16 report with the dates and item number changed, "fee tittle" corrected to "fee title" and "within the City" changed to "within the City limits".
+
+Typed in by hand from the page images:
+  pages 97 and 99 (G8, Snowmelt Easement No. 1 and No. 2 sketches by hurley & stewart, scanned sideways): turned upright; title, title block, main labels and every course label typed, with map summaries. Every course label matches the descriptions on pages 98 and 100.
+  pages 98 and 100 (G8, Landtech survey descriptions of Proposed Easements 1 and 2, scans): read with tesseract from the scan enlarged two times and checked against the page images in close-up strips; 20 misreadings put right on page 98 (among them 2.25, 5.93 and 5.12 read as 2.20, 3.93 and 3.12) and 9 on page 100. Both descriptions were worked through by script: Easement 1 closes within 0.02 feet and, counting the curves, encloses about 16,326 square feet; Easement 2 closes within 0.01 feet and encloses about 1,723 square feet (1,724 stated). The Exhibit B description of the building parcel (page 101, text layer) closes within 0.01 feet. The easement's own page numbers "-6-" to "-9-" are in the PDF text below each scan.
+  pages 201-202 (L2, the City Commission's letter to Eagle Creek Renewable Energy, scanned sideways at 600 dpi): read with tesseract at 300 dpi, checked against the page images; the "Date: 12/07/20 Item L2" label is a picture placed over the scan and the letterhead is part of the scan, both typed in. The letter has no signatures.
+
+Picture notes added (the text is from the PDF):
+  page 85 (G6, BRA resolution): the signature above Jamie McCarthy's typed name is a picture, written as [handwritten signature].
+  page 200 (L1, Shooting Victims & Recovered Casings map): the street labels in the text layer come out scattered; a map summary was added.
+  page 203 (L2, EGLE violation notice): the State of Michigan seal and the EGLE logo are pictures, noted.
+  page 206 (L2, EGLE violation notice): the two signatures are pictures, written as [handwritten signature].
+  page 212 (L2, Honigman response letter): the signature above S. Lee Johnson's typed name is a picture, written as [handwritten signature].
+  The City seal on the agenda reports and nomination reports, and the small Strategic Vision icons, are pictures with no text; not noted page by page.
+
+Redline marked by hand:
+  page 216 (L3, City Attorney's memo, Rule 4A): new wording printed in blue and removed wording in red strikethrough, marked [added: ...] and [removed: ...] from the page image and the PDF word colors; with the marks taken out, the words match the PDF text exactly (checked by script).
+
+Pages with little text that are complete as they are: 96 (Exhibit A cover page, "[See Next Page]"), 195 and 213 (last pages of a nomination report and of the cc list).
