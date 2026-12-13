@@ -22,3 +22,6 @@ Other checks:
 Map summaries (added 2026-12-12, Kaleb's rule of Nov 30, 2026): pages 55-58, 60-64, 66 and 67.
 
 Small pictures not typed in: the City seal at the top of the agenda and each agenda report, and the MDOT logo and Michigan outline on the US-131BR slides.
+
+Second-pass audit (2026-12-12): every page text compared word for word with the PDF again (only the typed pages differ); the drawing sheets and slides reread at full size. Map summaries corrected: "in Oshtemo Township" taken out of the sheet summaries (the sheets do not name a township), the source named as the US-131BR / Northside Transportation Connectivity slides, the ramps described as yellow and white lines, the slide crops noted as having no north arrow, "10TH ST" moved to the road labels on sheets 2.2 and 2.3, and the page 66 summary rewritten from the picture at full size (its labels are readable).
+page 61: the PDF text gives the slide title as "WB Business Route to SB US-131", but the words "to SB US-131" lie under the map picture and do not show; they are marked [hidden under the picture: ...] (logged in audit.csv with G5).
