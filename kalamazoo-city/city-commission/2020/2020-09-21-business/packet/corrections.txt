@@ -1,0 +1,26 @@
+Corrections and typed-in pages for the September 21, 2020 Business Meeting agenda packet (108 pages)
+All checks against the page images were done on 2026-12-13.
+
+The text is from the PDF's text layer except the pages below. Pages 1-4 are the agenda (see ../agenda.txt).
+Every page was compared with a text reading of its page image (200 dpi): the only text-layer words the image reading missed are small title block labels on the maps (pages 55-56) and table cells on the impact statement (page 62), which were checked on the page images and are visible. Page 66 holds hidden text, marked on the page (below).
+
+Pages repeated from the August 17, 2020 packet (the page images are the same files, compared by checksum), with the checked text copied by tools/copy_typed_pages.py:
+  page 61 (Capital Investment Detail table, a scan) = August 17 page 7 (itself the same picture as the August 3, 2020 packet page 16).
+  pages 76-90 (local agreement, application and Policy 70.7, scans) = August 17 pages 13-27 (offset 63).
+
+Redline pages, typed by hand from the page images:
+  page 71 (H2 resolution): "(“GPI”)" is printed in red and underlined, marked [added: ...].
+  page 73 (H2 resolution, paragraph 3): red struck-through "twelve (12)" and "2032" marked [removed: ...]; red underlined "six (6)", "2026" and the sentence on the extension marked [added: ...].
+  No other page holds red text (checked by colour with pdfplumber).
+
+Picture pages typed in:
+  page 57 (RK Figure 2 field form) and page 58 (RK Figure 3 field form): stored as pictures with no text layer; typed in at 200 dpi as rows with |.
+  page 75: blank but for a page number "4" and the packet footer; typed as a blank page.
+
+Scanned pages read against the page images: pages 101-103 (CTCL award letter); the letterhead, the blank signature space and the City Attorney's stamp are described in brackets.
+
+Hidden text: page 66 (EGLE FAQ) holds "Michigan Department of Environmental Quality" in its text layer under the header picture; it is marked as hidden text on the page.
+
+Map summaries (added 2026-12-13): pages 55 and 56 (RK Figures 1A and 1B, odor monitoring locations) and page 66 (EGLE location map).
+
+Picture notes added: page 19 (signature), 39 (City logo), 41-44 (slide photos and a screenshot; page 44 also holds the page 43 photo, which does not show), 46 (Graphic Packaging logo), 47 (recycling diagram), 48 and 54 (RK covers), 59-60 (olfactometer drawings), 63 (City logo), 64 (City seal), 66 (EGLE header and map).
