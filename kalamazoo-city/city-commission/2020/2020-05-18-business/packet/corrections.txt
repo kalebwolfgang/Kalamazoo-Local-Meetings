@@ -1,0 +1,24 @@
+Corrections and typed-in pages for the May 18, 2020 Business Meeting agenda packet (109 pages)
+All checks against the page images were done on 2026-12-12.
+
+No page of this packet is a scan; the text is from the PDF's text layer except the pages below.
+
+Repeated attachments (compared word for word with the May 4, 2020 packet, no typed pages to copy):
+  pages 11-22 (E1, Planning Commission draft minutes of April 15, 2020) = May 4, 2020 packet pages 240-251.
+  pages 77-101 (H1, draft Chapter 20B "April 29 (final)") = May 4, 2020 packet pages 254-278.
+  The zoning amendments "Edited 05.13.20" (pages 24-34) and the Social Equity Policy (pages 105-107) are revised versions of the May 4 copies; they print no colored or struck-through wording.
+
+Pages typed in or noted by hand:
+  page 48 (G5 agenda report): the page prints an empty box in place of 8 hyphens ("one-directional", "US-131", "US-131BR") and the PDF text has nothing there; written as hyphens, with a note.
+  pages 55, 57, 60, 62 and 63 (G5, Fishbeck / MDOT drawing sheets 1.1, 1.2, 2.1, 2.2 and 2.3) and page 67 (sheet 3.0): pictures with no usable text; the road labels, callouts and title blocks typed in, with map summaries. Page 67's text layer holds the whole cost table of page 68, hidden behind the drawing; it is left out and noted.
+  pages 56, 58, 61, 64 and 66 (G5 slides with map pictures): map summaries added; the slide text is from the PDF.
+  pages 108-109 (H2, fee resolution): a redline; red wording marked [added: ...] and struck-through words [removed: ...] with a copy of tools/redline_text.py set to red, checked against the page images.
+
+Other checks:
+  page 68 (G5 cost table): the rows add up across and down except the overall project cost: $3,843,000 + $14,389,900 = $18,232,900, printed as $18,232,000 (logged in audit.csv).
+  G3 (pages 39-41): the taxable value difference ($32,370,098), the 1.96% and the revenue increases check out; the General Fund and Solid Waste revenue figures are not the millage times the effective taxable value (logged as possible).
+  A text recognition pass over every page image (200 dpi) found no words missing from the text layer apart from the drawing labels typed in above.
+
+Map summaries (added 2026-12-12, Kaleb's rule of Nov 30, 2026): pages 55-58, 60-64, 66 and 67.
+
+Small pictures not typed in: the City seal at the top of the agenda and each agenda report, and the MDOT logo and Michigan outline on the US-131BR slides.
