@@ -1,0 +1,30 @@
+Corrections and typed-in pages for the December 21, 2020 Business Meeting agenda packet (116 pages)
+All checks against the page images were done on 2026-12-13.
+
+The text is from the PDF's text layer except the pages below. Pages 1-4 are the agenda (see ../agenda.txt).
+Every page with a text layer (1-8 and 33-116) was compared with a text reading of its page image (200 dpi), listing words found in only one of the two. Pages 41, 42, 50, 72, 82 and 95 showed differences; each is dealt with below. No page holds words hidden under a picture.
+
+Scanned pages read against the page images (G2, MDOT contract 20-5434 for the Howard Street pathway, pages 9-32):
+  pages 9-27: read with tesseract when the packet was split, read again at 300 dpi (--psm 4), and each page checked against its image. Put back: lost list numbers and letters ("I." for "1.", "F," for "F.", "I," for "I."), "PART II" (read "PART HU", "PART U", "PART IL"), the Part I footers ("09/06/90 STPLSTAP.FOR 12/1/2020" with the bare page numbers 1-9) and the Part II footers ("03-15-93" with page numbers 1-9), stray marks ("|", "_", "©", a leading "."), and misreadings ("of.any", "for-approval", "for-_payment", "coritrol", "Ifthe"); line breaks the reading had split were joined.
+  page 9 (MDOT cover letter of December 3, 2020): typed in from the image; the State of Michigan seal is a picture.
+  page 17 (signature page): the three signature lines are blank; a small "REVIEWED" stamp sits under the MDOT line, its fine print not readable.
+  page 18 (Exhibit I): typed as rows; $378,600 less $253,000 is $125,600 (checked).
+  pages 28-32 (Appendices A, B and C, Revised June 2011): the words match the same MDOT standard provisions as checked in the June 1, 2026 packet (H4, pages 118-122), compared word by word with the new reading of these page images; the only differences were list numbers and one letter the new reading lost ("ifs" for "its"). The checked text was used, with this packet's page footers.
+  Pages 19-27 are MDOT's "NON CONSTRUCTION" Part II (03-15-93), a different version from the construction Part II checked in 2026 packets, so they were read in full against the images.
+
+Page rebuilt from the PDF text:
+  pages 41-42 (G7 agenda report): the body text runs past the right edge of the printed page, so the ends of 24 lines are cut off on the page. The PDF still holds those words, placed outside the page (out to about 819 points on a 612-point page). The lines were rebuilt with pdfplumber, and the words past the edge are marked [past the right edge of the page: ...].
+
+Typed in by hand from the page image:
+  page 95 (G12, KVIAA Exhibit A example table): the PDF text splits the table words into letter groups ("Excepti ons", "Thres hol d"); the four tables are typed as rows with | between columns. Each TOTAL equals its row (checked by script).
+
+Notes added (the text is from the PDF):
+  page 50 (G8 agenda report): the program table has headings only, and "Program Description" is cut at the page edge.
+  page 72 (G11, EGLE letter of December 3, 2020): seal and EGLE logo are pictures; small capitals joined ("STATE OF MICHIGAN", "LANSING"); the signature is written as [handwritten signature].
+  page 82 (G11 Exhibit A, EGLE letter of April 10, 2020): seal and EGLE logo are pictures; small capitals joined ("STATE OF MICHIGAN", "KALAMAZOO DISTRICT OFFICE").
+  page 86 (same letter, page 5): the signature is written as [handwritten signature].
+  The City seal on the agenda reports and the nomination report, and the small Strategic Vision icons, are pictures with no text; not noted page by page.
+
+Repeated pages: H1 (pages 113-116) is the December 7, 2020 G5 attachment (pages 75-78) again: the ordinance pages 115-116 are word for word the same, and the agenda report differs only in its date, item letter and added Strategic Vision lines. Those December 7 pages have a text layer and needed no typing.
+
+Pages with little text that are complete as they are: 49 (last page of the Planning Commission minutes), 81 (Exhibit A cover table) and 92 (blank signature lines of the KVIAA agreement).
