@@ -1,0 +1,32 @@
+Corrections and typed-in pages for the May 4, 2020 Business Meeting agenda packet (278 pages)
+All checks against the page images were done on 2026-12-12.
+
+Pages copied from earlier packets (the page text was compared with the earlier checked text, and scanned pages with the earlier typed text against the new page images):
+  pages 13-27, 31-54, 57-59, 61-63 and 65-100 (E1, draft Chapter 50 Zoning Ordinance, "02/19/20 DRAFT"), except the pages listed below: the same draft as the April 20, 2020 packet pages 230-314 (G10), with the same words and the same red wording on every page (red characters compared page by page). The checked and marked text (red wording as [added: ...], drawing notes, the use table on page 26, the Figure 1.2-1 note on page 16, the blank page note on page 100) was copied from that packet with tools/copy_typed_pages.py (offsets -218, -216, -215 and -214), which fixed the "Page N of 278" footers.
+  pages 159-162 (G6, Land Bank application and purchase agreement): the same scans as the April 20, 2020 packet pages 348-351 (G16), compared against the new page images (handwriting, signature, the struck-through "2018"); the typed text was copied (offset -189).
+  pages 226-236 (H3, draft zoning amendments "DRAFT APRIL 22, 2020"): word for word the same as the April 27, 2020 packet pages 3-13; copied (offset 223). Nothing on those pages had been typed in.
+
+E1 pages done fresh from this PDF (the April 20 copy's notes were used where the page is the same):
+  pages 28, 35, 40, 43 and 93: red wording marked [added: ...] by a copy of tools/redline_text.py set to red (PDF colour with red above 0.8 and green and blue below 0.3), as for the March 16 and April 20 copies; the PDF text layer of these pages differs from the April 20 copy only in spacing or a doubled period.
+  pages 44, 52, 53, 55, 59, 60, 61 and 67: pages with drawings or tables, text kept as the PDF gives it, with the red wording listed in the page note.
+  pages 12 (cover), 75 and 87 (drawings), 77 (tree list) and 91 (Downtown Exempt Parking Map, with the map summary of the April 20 copy, checked against this page image): text from this PDF with the April 20 notes.
+  page 28: noted that the ordinance page number 17 is not on the page; it is printed alone on page 29.
+  pages 29, 30 and 64: new pages not in the April 20 copy (page 29 holds only the header and the number 17; pages 30 and 64 hold only the packet footer); notes added.
+  page 56: new page not in the April 20 copy: a table heading printed on top of the first of the two Cottage Commercial notes; typed in from the page image with a note. Page 55's note says its "Notes:" line is followed by nothing.
+  page 60: noted that the Lot Coverage rows of the Warehouse table are empty, where the April 20 copy has "Impervious Surface (max) 80%" and "Semi-Impervious Surface 10%".
+
+G3 and G4 (Local Bridge Program applications):
+  pages 113 and 133 (situation maps): scans whose software text was not usable; the readable labels typed in, with map summaries.
+  pages 114 and 134 (detour maps): map summaries added; the route text is from the PDF.
+  pages 115, 116 and 135-138 (photos): each photo described, with its date stamp; the captions on page 116 are typed from the page image (the software text read one date stamp as "08708) 2018").
+  page 119: a blank page (footer only); pages 120, 122, 141 and 143: divider pages with only "APPENDIX A" or "APPENDIX B".
+  pages 121 and 142 (MDOT cost estimate worksheets): the text is from the PDF. The lines add up: Gull Road structure $112,995 and road work $54,036, total $240,000 after contingency, mobilization and inflation (rounded as printed); Inkster Avenue structure $530,443 and road work $59,480, total $849,000. The approach and structure amounts in the applications (pages 118 and 140) are these totals split in proportion.
+
+Other checks:
+  G5: the amendment list (pages 150-151) adds up by fund to the grand total of $5,328,485, and the Foundation for Excellence project report (page 152) adds up within $1 (rounding) by column and section. The capital carryforward list's printed fund totals (pages 153-156) add to $33,018,465, against the printed total of $33,018,464 (a one-dollar rounding difference); its project lines were not added up one by one.
+  H1 and H2: the bond maturities in each notice of sale add up to the amount of the issue ($22,000,000 water, $11,000,000 wastewater), and match the maturities in the ordinances.
+  H3 pages 237-239 (draft social equity policy) carry a large light gray diagonal "DRAFT" mark drawn as shapes, not text.
+
+Map summaries (added 2026-12-12, Kaleb's rule of Nov 30, 2026): pages 91 (E1, from the April 20 copy), 113, 114, 133 and 134.
+
+Small pictures not typed in: the City seal at the top of the agenda and each agenda report, the MDOT logo on the bridge inspection forms (pages 108-112 and 127-132), the Kalamazoo County Land Bank logo (page 159) and the "imagine kalamazoo 2025" headers and footers of the zoning draft.
