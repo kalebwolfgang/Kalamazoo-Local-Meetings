@@ -13,7 +13,7 @@ Every agenda item: outcome, vote, movers, amounts, video times, pages.
 | File | Meetings from | to | Rows |
 |---|---|---|---|
 | [2020/agenda-items-part1.csv](2020/agenda-items-part1.csv) | 2020-01-06 | 2020-10-26 | 394 |
-| [2020/agenda-items-part2.csv](2020/agenda-items-part2.csv) | 2020-11-02 | 2020-12-23 | 40 |
+| [2020/agenda-items-part2.csv](2020/agenda-items-part2.csv) | 2020-11-02 | 2020-12-23 | 56 |
 | [2021/agenda-items.csv](2021/agenda-items.csv) | 2021-01-06 | 2021-10-06 | 109 |
 | [2022/agenda-items.csv](2022/agenda-items.csv) | 2022-01-05 | 2022-12-07 | 103 |
 | [2023/agenda-items.csv](2023/agenda-items.csv) | 2023-12-04 | 2023-12-06 | 138 |
@@ -29,7 +29,7 @@ Every public comment speaker.
 | File | Meetings from | to | Rows |
 |---|---|---|---|
 | [2020/public-comment-part1.csv](2020/public-comment-part1.csv) | 2020-01-06 | 2020-09-08 | 541 |
-| [2020/public-comment-part2.csv](2020/public-comment-part2.csv) | 2020-09-21 | 2020-12-23 | 53 |
+| [2020/public-comment-part2.csv](2020/public-comment-part2.csv) | 2020-09-21 | 2020-12-23 | 56 |
 | [2021/public-comment.csv](2021/public-comment.csv) | 2021-01-06 | 2021-10-06 | 10 |
 | [2022/public-comment.csv](2022/public-comment.csv) | 2022-01-05 | 2022-12-07 | 21 |
 | [2023/public-comment.csv](2023/public-comment.csv) | 2023-12-04 | 2023-12-06 | 43 |
@@ -43,7 +43,7 @@ Every topic each public comment speaker mentioned, with time and quote.
 
 | File | Meetings from | to | Rows |
 |---|---|---|---|
-| [2020/public-comment-topics.csv](2020/public-comment-topics.csv) | 2020-01-06 | 2020-12-23 | 1090 |
+| [2020/public-comment-topics.csv](2020/public-comment-topics.csv) | 2020-01-06 | 2020-12-23 | 1102 |
 | [2021/public-comment-topics.csv](2021/public-comment-topics.csv) | 2021-01-06 | 2021-10-06 | 11 |
 | [2022/public-comment-topics.csv](2022/public-comment-topics.csv) | 2022-01-05 | 2022-12-07 | 25 |
 | [2023/public-comment-topics.csv](2023/public-comment-topics.csv) | 2023-12-04 | 2023-12-06 | 67 |
@@ -58,7 +58,7 @@ Every topic each Commissioner raised in commissioner comments, with time and quo
 
 | File | Meetings from | to | Rows |
 |---|---|---|---|
-| [2020/commissioner-comments.csv](2020/commissioner-comments.csv) | 2020-01-06 | 2020-12-23 | 421 |
+| [2020/commissioner-comments.csv](2020/commissioner-comments.csv) | 2020-01-06 | 2020-12-23 | 440 |
 | [2021/commissioner-comments.csv](2021/commissioner-comments.csv) | 2021-01-06 | 2021-10-06 | 24 |
 | [2022/commissioner-comments.csv](2022/commissioner-comments.csv) | 2022-01-05 | 2022-12-07 | 22 |
 | [2023/commissioner-comments.csv](2023/commissioner-comments.csv) | 2023-12-04 | 2023-12-06 | 47 |
@@ -72,7 +72,7 @@ Every Commissioner's vote on every item.
 
 | File | Meetings from | to | Rows |
 |---|---|---|---|
-| [2020/votes.csv](2020/votes.csv) | 2020-01-06 | 2020-12-23 | 2135 |
+| [2020/votes.csv](2020/votes.csv) | 2020-01-06 | 2020-12-23 | 2219 |
 | [2021/votes.csv](2021/votes.csv) | 2021-01-06 | 2021-10-06 | 163 |
 | [2022/votes.csv](2022/votes.csv) | 2022-01-05 | 2022-12-07 | 127 |
 | [2023/votes.csv](2023/votes.csv) | 2023-12-04 | 2023-12-06 | 340 |
@@ -86,7 +86,7 @@ Every Commissioner at every meeting: present, absent, late or left early.
 
 | File | Meetings from | to | Rows |
 |---|---|---|---|
-| [2020/attendance.csv](2020/attendance.csv) | 2020-01-06 | 2020-12-23 | 189 |
+| [2020/attendance.csv](2020/attendance.csv) | 2020-01-06 | 2020-12-23 | 196 |
 | [2021/attendance.csv](2021/attendance.csv) | 2021-01-06 | 2021-10-06 | 58 |
 | [2022/attendance.csv](2022/attendance.csv) | 2022-01-05 | 2022-12-07 | 42 |
 | [2023/attendance.csv](2023/attendance.csv) | 2023-12-04 | 2023-12-06 | 67 |
