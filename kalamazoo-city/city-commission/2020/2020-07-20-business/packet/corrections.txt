@@ -1,0 +1,22 @@
+Corrections and typed-in pages for the July 20, 2020 Business Meeting agenda packet (43 pages)
+All checks against the page images were done on 2026-12-13.
+
+The text is from the PDF's text layer except the pages below. Pages 1-4 are the agenda (see ../agenda.txt); they match the agenda PDF word for word.
+Every text-layer page (5-13, 22-23, 28-29, 34-35 and 40-43) was compared with a text reading of its page image: no differences beyond stray marks from the logos and icons.
+In the item titles in index.csv and the file headers, the G6 parcel number is written "06-35-228-003" (the agenda PDF splits it over a line as "06-35-228- 003").
+
+Scanned pages (20 pages: 14-21, 24-27, 30-33 and 36-39), every one read against its page image:
+  pages 15-16, 25-26, 31-32 and 37-38 (the four Public Permanent Easement agreements, G3 to G6): checked line by line against the image and against a second text reading at 300 dpi; the lost section numbers and the printed page numbers put back; the handwritten agreement dates typed and marked [handwritten: ...].
+  pages 17, 27, 33 and 39 (Grantor signature and notary pages): typed in by hand, handwriting marked [handwritten: ...]; the signatures are described, not typed. On page 27 the printed grantor name "Donna M. Wilinski" is struck through by hand and "Phi Nguyen" written below it; the notary's commission date is typed as written ("3-2020,15").
+  page 18 (the City's signature page for G3): checked line by line; the blank lines typed as lines.
+  pages 19-21 (G3 Permanent Easement and Temporary Grading Permit Agreement and the two MDOT Waiver of Appraisal forms): checked line by line; the form boxes written as lines; the handwritten dates marked.
+No packet page still says "may contain small errors".
+
+Drawing pages (scanned, typed in by hand with a map summary):
+  page 14 (G3, City of Kalamazoo Engineering Division sketch, Oakland Drive Storm Grading Permit & Permanent Easement, 06/25/2020): labels, title block and both descriptions typed; small labels read at 400 dpi. Checked by script: the permanent easement closes and gives 13,500.0 square feet; the temporary grading permit description gives no distance for its "NORTH 26° 29' 37" WEST" course, and with the drawing's 116.98 feet it closes within 0.01 foot and gives about 49,062 square feet (1.126 acres).
+  pages 24, 30 and 36 (G4 to G6, Wightman easement sketches, Job No. 182017, ESMT-14, -15 and -16, December 11, 2018): labels, title blocks and descriptions typed. On page 30 the aerial photo is placed over part of the description; the covered words were read through the photo at 400 dpi and are marked. Areas checked: 7 x 132 = 924, 7 x 132 = 924 and 7 x 198 = 1,386 square feet.
+
+Picture pages and small pictures on text-layer pages (every picture was listed with pdfimages and looked at):
+  The City logo (pages 1, 5, 7, 12 and 40), the small Strategic Vision goal icons on the second page of the agenda reports (pages 6, 8, 12 and 41) and the logo on the ECC nomination report (page 42) are pictures with no text of their own; nothing to type in.
+
+Map summaries (added 2026-12-13, Kaleb's rule of Nov 30, 2026): pages 14, 24, 30 and 36 (easement sketches).
