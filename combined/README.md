@@ -56,7 +56,7 @@ Every topic each Commissioner raised in commissioner comments, with time and quo
 
 | File | Meetings from | to | Rows |
 |---|---|---|---|
-| [2020/commissioner-comments.csv](2020/commissioner-comments.csv) | 2020-01-06 | 2020-12-23 | 218 |
+| [2020/commissioner-comments.csv](2020/commissioner-comments.csv) | 2020-01-06 | 2020-12-23 | 220 |
 | [2021/commissioner-comments.csv](2021/commissioner-comments.csv) | 2021-01-06 | 2021-10-06 | 24 |
 | [2022/commissioner-comments.csv](2022/commissioner-comments.csv) | 2022-01-05 | 2022-12-07 | 22 |
 | [2023/commissioner-comments.csv](2023/commissioner-comments.csv) | 2023-12-04 | 2023-12-06 | 47 |
