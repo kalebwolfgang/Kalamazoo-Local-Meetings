@@ -1,0 +1,27 @@
+Corrections and typed-in pages for the November 2, 2020 Business Meeting agenda packet (297 pages)
+All checks against the page images were done on 2026-12-13.
+
+The text is from the PDF's text layer except the pages below. Pages 1-4 are the agenda (see ../agenda.txt).
+Every page that is not a copy of the October 26, 2020 packet (pages 5-19, 138-174, 231-235, 237-238 and 247-297) was compared with a text reading of its page image (200 dpi), listing words of the text layer that the image reading lacks. Only page 296 holds words the page does not show ("boxelder, 15% ot", past the printed edge of a spreadsheet; marked on the page). The other differences are reading slips of the image reading (pages 142, 250, 258) or labels on the large map on page 289 (typed in by hand).
+
+Pages copied from the checked October 26, 2020 packet (copy_typed_pages.py):
+  E1 attachments, pages 20-137 = October 26 pages 144-261 (offset -124). Every page has the same text (packet page stamps left out) and the same page image (compared with the stamp area cropped off). The checked text of the 43 pages that were typed in, marked or described on October 26 (pages 22-25, 30, 32-35, 37-40, 43-44, 47-50, 52, 54, 58, 61, 63, 68-72, 74, 76-78, 80, 82, 107 and 117-123: the green-italic redline pages, the map pages with summaries, the caption-only Figure 1.2-1 page and the district description slides with photo descriptions) was copied, with the "Page N of M" footers changed; page 24's footer was fixed by hand ("24 of 297"), and the photo notes on pages 120-122 now point to pages 120 to 122. The other pages keep this packet's own PDF text.
+  G3 DEGA plan, pages 175-230 = October 26 pages 50-105 (offset +125): same text and images; the marked pages 200-201 (the amendment wording highlighted in yellow, quoted in page notes) and the typed map pages 207-210 were copied.
+  G3 DEGA map, page 236 = October 26 page 49 (offset +187): the same picture (only the color profile of the green boundary line differs); its typed text and map summary were copied. The G3 resolution itself (pages 231-235) is a new version and keeps its own text.
+  G4 Scudder Court papers, pages 239-246 = October 26 pages 131-138 (offset +108): same text and images; the typed survey sketch (page 242) was copied. The G4 agenda report (pages 237-238) is new.
+  The E1 agenda report (pages 14-19) is the October 26 H1 report with the dates, item letter and recommendation changed; it keeps its own text.
+
+Pages typed in or marked by hand:
+  page 7 (D1 agenda report page 3): blank apart from the running header and footer; noted.
+  page 8 (FFE memo): the signature is a picture; noted.
+  page 16 (E1 agenda report): the word "here" links to www.imaginekalamazoo.com/projects/downtownzoning; noted in brackets.
+  page 141 (Consumers Energy return checklist): the check boxes are pictures; the two checked boxes (PAYMENT WITH INVOICE STUB, STANDARD LIGHTING CONTRACT) are marked [X].
+  pages 142-143 (Consumers Energy nonenergy invoice, $13,346.00): the labels, boxes and the page 2 payment options are pictures; typed in. The nine line items add to the total (checked by script).
+  pages 153-156 (Consumers Energy construction drawings for Vine Street between John Street and Boerman Avenue, words drawn as lines with no text layer, printed sideways): turned upright and read at 220 dpi; title blocks, notes and main labels typed, with map summaries. Contact phone numbers are left out.
+  pages 250-261 (G5 Kalamazoo County Office of Emergency Management slides): each slide's text is from the PDF; pictures and logos are described in a note on each page. Page 251 (a picture) was typed; page 257 (a picture of a FEMA slide with a bar chart) was typed, with the bar heights read from the chart's scale as approximate values that agree with the printed averages; page 260's population table (a picture) was typed from a 300 dpi image and its map summarized. The table adds to its printed total of 250,331 when the five villages are left out (checked by script).
+  page 289 (G10 Consumers Energy scout map, a 30 by 40 inch drawing whose text layer comes out in pieces): title block, notes, key plan and main labels typed from a 200 dpi image, with a map summary; the many distance labels and pole numbers are not typed.
+  pages 290 and 295 (landscape appraisal): the letterhead and the signature are pictures; noted.
+  page 296 (tree tally spreadsheet): the words "boxelder, 15% ot" are in the PDF text but past the printed edge of the sheet; marked [not shown on the page: ...]. The arithmetic is checked in the page note.
+  page 297 (the right-hand column of the page 296 sheet, a picture): typed, with the row totals checked.
+
+Map summaries (added 2026-12-13): pages 153, 154, 155, 156, 260 and 289 are new; pages 25, 107, 117, 207-210, 236 and 242 keep the October 26 summaries copied with their pages.
