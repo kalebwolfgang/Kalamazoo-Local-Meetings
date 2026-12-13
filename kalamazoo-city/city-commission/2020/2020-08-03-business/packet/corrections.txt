@@ -1,0 +1,25 @@
+Corrections and typed-in pages for the August 3, 2020 Business Meeting agenda packet (42 pages)
+All checks against the page images were done on 2026-12-13.
+
+The text is from the PDF's text layer except the pages below. Pages 1-4 are the agenda (see ../agenda.txt); they match the agenda PDF word for word.
+Every text-layer page (5-15, 17-19, 21-22 and 29-42) was compared with a text reading of its page image: no differences beyond stray marks from the logos and icons, except the page 41 map labels, which are in the map picture (see the map summary).
+
+Scanned pages (8 pages: 16, 20 and 23-28), every one read against its page image:
+  page 16 (G4, Graphic Packaging Capital Investment Detail): checked line by line; the table typed as rows with | between columns; the printed page number 12 put back. Checked by script: the columns add to their totals, but the "Allocated Labor and Engineering" row adds to $52, not the $51 printed, and the yearly totals add to $192, not the $191 printed (the printed figures may be rounded).
+  page 20 (G4, last page of the IDD#3 resolution): only the City Clerk's typed name and the page number "-2-"; checked.
+  pages 23-24 (G5, Public Utility Easement agreement): checked line by line; the lost section numbers 4 to 9 and the printed page numbers put back; the blank date line typed as a line.
+  page 25 (G5, signature and notary page): typed in by hand, handwriting marked [handwritten: ...]; the signatures are described, not typed. The City's signature and notary lines are blank. The legal department's approval stamp is typed.
+No packet page still says "may contain small errors".
+
+Drawing pages (scanned, typed in by hand with a map summary):
+  page 26 (G5, Prein & Newhof Exhibit "A" Easement Sketch, 06/10/2019, project 2190061): labels, title block and the description typed. Checked by script: the thirteen courses close within 0.01 foot and give about 6,449 square feet (0.148 acre); the sketch and description give no area.
+  page 27 (G5, aerial photo with the proposed trail marked): labels typed.
+  page 28 (G5, Prein & Newhof KVRT Extension North Trail Site Plan, sheet 4 of 5): the image is stored upside down and printed sideways; it was turned and read at full size. Labels, legends, notes and title block typed; small stations, grades and control point figures typed only where readable.
+
+Picture pages and small pictures on text-layer pages (every picture was listed with pdfimages and looked at):
+  page 9 (G2 Bid Results Summary): a handwritten signature picture above "Melissa Fuller"; marked in the text.
+  page 41 (H1 Social District map): the map and its logos are pictures; the numbered list is in the text layer. A map summary was added that also lists the street labels in the picture.
+  page 42 (H1 Management and Maintenance Plan): the Kalamazoo Downtown Partnership "K" logo is a picture with no text of its own.
+  The City logo and the small Strategic Vision goal icons on the agenda reports are pictures with no text of their own; nothing to type in.
+
+Map summaries (added 2026-12-13, Kaleb's rule of Nov 30, 2026): pages 26, 27 and 28 (easement sketch, aerial plan, site plan sheet) and page 41 (social district map).
