@@ -21,7 +21,7 @@ topics = {r["topic"] for r in rd("topics.csv")}
 folders = sorted(f for f in glob.glob("kalamazoo-city/*/*/*/") if not f.startswith("kalamazoo-city/budgets/"))  # budgets are not meetings
 names = {os.path.basename(f.rstrip("/")) for f in folders}
 for r in ml:
-    if r["folder"] not in names and "Cancelled" not in r["notes"]:
+    if r["folder"] not in names and "Cancelled" not in r["notes"] and not r["notes"].startswith("Rescheduled"):
         note(f"meeting-list.csv: {r['folder']} has no folder yet (not started)")
 for x in audit:
     if x["folder"].startswith("budgets/"):

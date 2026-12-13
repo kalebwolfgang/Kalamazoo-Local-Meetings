@@ -49,6 +49,9 @@ for bname in board_names:
       if "Cancelled" in r["notes"]:
           status = "Cancelled"
           cells = [NA] * len(COLS)
+      elif r["notes"].startswith("Rescheduled"):
+          status = "Rescheduled"
+          cells = [NA] * len(COLS)
       elif not path or not os.path.isdir(path):
           status = "Not started"
           cells = [NO] * len(COLS)
@@ -88,7 +91,7 @@ for bname in board_names:
   first_month, last_month = _name(_months[0]), _name(_months[-1])
 
   sec = [f"## {bname}", "", f"Goal: {GOALS.get(bname, 'every ' + bname + ' meeting')}. So far the meeting list covers {first_month} to {last_month}.", "", "### Summary", ""]
-  for st in ["Done", "Done, waiting on minutes", "Partly done", "Not started", "Cancelled"]:
+  for st in ["Done", "Done, waiting on minutes", "Partly done", "Not started", "Cancelled", "Rescheduled"]:
       if status_count[st]:
           sec.append(f"- {st}: {status_count[st]}")
   sec += ["", "### Still needed", ""] + (needed or ["- Nothing"]) + [
