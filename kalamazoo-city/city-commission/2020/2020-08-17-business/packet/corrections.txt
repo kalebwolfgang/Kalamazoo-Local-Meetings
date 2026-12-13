@@ -1,0 +1,33 @@
+Corrections and typed-in pages for the August 17, 2020 Business Meeting agenda packet (225 pages)
+All checks against the page images were done on 2026-12-13.
+
+The text is from the PDF's text layer except the pages below. Pages 1-4 are the agenda (see ../agenda.txt).
+Every text-layer page was compared with a text reading of its page image (200 dpi): no differences beyond reading slips of the software and stray marks from logos and icons, except the words in pictures listed below (pages 58, 181-183, 190 and 197), which are now given in picture notes.
+
+Scanned pages (15 pages: 13-27, E1 local agreement, application form and Ex-Offender Purchasing Policy), every one read against its page image and a second reading at 300 dpi:
+  pages 13-17 (local agreement): checked line by line; the printed page numbers 2-5 put back; the item letter "c." (read as "e.") put back on page 16; the jobs table on page 15 typed as rows (new jobs add to 15 and retained jobs to 324, as the text says; checked by script). Spelling kept as in the original ("consequetive", "of-the", "currier").
+  page 18 (signature page): typed by hand; signatures described, not typed; the City's lines are blank.
+  page 19 (Exhibit A heading): typed by hand.
+  pages 20-21 (Michigan Form 1012 application): typed by hand from the page image at 300 dpi; the software read item 10 as "95" where the page shows "25". The preparer's telephone number and e-mail address are not typed. The company officer's signature and date boxes are blank.
+  pages 22-23 (state instructions for Form 1012): page 22 (two columns) typed by hand; page 23 checked line by line, misreadings corrected.
+  page 24 (Attachment A and the capital table): checked; the table typed as rows. The same arithmetic as on page 7 applies (see below).
+  pages 25-27 (Exhibit B and City Commission Policy 70.7): checked line by line; bullets written "- "; "it satisfies" (read as "if") and "June 1, 2016" corrected; "Resolution 16-XX" is as printed.
+Page 7 (Capital Investment Detail) is the same picture file as the August 3, 2020 packet page 16 (checked by md5); its checked text was copied with the footer changed. Checked by script: the "Allocated Labor and Engineering" row adds to $52, not the $51 printed, and the yearly totals add to $192, not the $191 printed.
+No packet page still says "may contain small errors".
+
+Divider and form pages whose text is in pictures, typed in by hand:
+  pages 60, 62, 71 and 91 (GRS actuarial report section dividers) and pages 112, 116, 118 and 120 (brownfield plan dividers): headings typed.
+  page 151 (G10, Private Grant Financial Report form): headings, labels and the certification typed; the blank rows are not.
+  page 179 (H1, Imagine Kalamazoo Strategic Vision Alignment table): the PDF text keeps the dots but not their columns; typed as a table with X for a dot (25 dots, checked against the image).
+
+Map pages (labels typed in by hand, with a map summary):
+  pages 40-43 (G6 rezoning maps: aerial, current zoning, existing land use, future land use): the PDF text splits the words into letters and lines.
+  pages 184 and 192 (H1 Roads & Trails map; Parkview Hills Neighborhoods map): street and area names typed; on page 192 the PDF text also holds the page footer, which the map covers on the page, so it is left out.
+Map summaries added to text-layer pages: pages 113-115 (G8 City web maps of the five brownfield sites) and page 191 (H1 Nearby Organizations map).
+
+Picture notes (every picture was listed with pdfimages and looked at):
+  page 56-59 and 70 (GRS report): logos, the letterhead and footer on page 58 (typed in), and signature pictures on pages 59 and 70.
+  pages 173-198 (Parkview Hills plan): photos, drawings and a phone screenshot described; labels inside the drawings on pages 181, 182 and 197 typed in. Page 176's charts are drawn in the PDF; their figures are in the text (the age bar adds to 101%, checked by script).
+  The City logo and the small icons on the agenda reports are pictures with no text of their own; nothing to type in.
+
+Map summaries (Kaleb's rule of Nov 30, 2026): pages 40-43, 113-115, 184, 191 and 192.
