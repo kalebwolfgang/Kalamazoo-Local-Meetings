@@ -41,7 +41,7 @@ Every topic each public comment speaker mentioned, with time and quote.
 
 | File | Meetings from | to | Rows |
 |---|---|---|---|
-| [2020/public-comment-topics.csv](2020/public-comment-topics.csv) | 2020-01-06 | 2020-12-23 | 426 |
+| [2020/public-comment-topics.csv](2020/public-comment-topics.csv) | 2020-01-06 | 2020-12-23 | 434 |
 | [2021/public-comment-topics.csv](2021/public-comment-topics.csv) | 2021-01-06 | 2021-10-06 | 11 |
 | [2022/public-comment-topics.csv](2022/public-comment-topics.csv) | 2022-01-05 | 2022-12-07 | 25 |
 | [2023/public-comment-topics.csv](2023/public-comment-topics.csv) | 2023-12-04 | 2023-12-06 | 67 |
@@ -56,7 +56,7 @@ Every topic each Commissioner raised in commissioner comments, with time and quo
 
 | File | Meetings from | to | Rows |
 |---|---|---|---|
-| [2020/commissioner-comments.csv](2020/commissioner-comments.csv) | 2020-01-06 | 2020-12-23 | 264 |
+| [2020/commissioner-comments.csv](2020/commissioner-comments.csv) | 2020-01-06 | 2020-12-23 | 265 |
 | [2021/commissioner-comments.csv](2021/commissioner-comments.csv) | 2021-01-06 | 2021-10-06 | 24 |
 | [2022/commissioner-comments.csv](2022/commissioner-comments.csv) | 2022-01-05 | 2022-12-07 | 22 |
 | [2023/commissioner-comments.csv](2023/commissioner-comments.csv) | 2023-12-04 | 2023-12-06 | 47 |
