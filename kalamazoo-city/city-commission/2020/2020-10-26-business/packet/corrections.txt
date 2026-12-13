@@ -1,0 +1,40 @@
+Corrections and typed-in pages for the October 26, 2020 Business Meeting agenda packet (291 pages)
+All checks against the page images were done on 2026-12-13.
+
+The text is from the PDF's text layer except the pages below. Pages 1-4 are the agenda (see ../agenda.txt).
+Every text-layer page (5-27, 38-107, 111, 123-268 and 279-291) was compared with a text reading of its page image (200 dpi), listing words of the text layer that the image reading lacks. Only page 231 holds words the page does not show (the map title "KALAMAZOO DOWNTOWN ECONOMIC GROWTH AUTHORITY (DEGA)", its legend and scale bar, cut off by the figure frame; said in the page's map note). The other differences are reading slips of the image reading: small map and drawing labels (pages 134, 149, 241), table cells (pages 55, 92), highlighted paragraphs (pages 75-76) and the packet's "Page N of 291" stamp printed over the draft's own footer (Chapter 50 draft pages).
+
+Pages copied from the checked October 5, 2020 packet (copy_typed_pages.py, offset +3):
+  pages 28-37 (E3 Zoetis local agreement, application, MEDC chart and affidavit) are the same page images (checksums) and the same text layer as the October 5, 2020 packet pages 25-34; the checked and typed text of those pages was copied, with the "Page N of M" footers changed. Page 23 (the Assessor's impact statement) has a text layer that matches October 5 page 21 word for word.
+
+Scanned pages read against the page images (each page carries its own note):
+  pages 108-110 (G4 public utility easement, Joyce E. Messer): pages 108-109 checked (quotation marks, superscripts, the list numbers 4 to 9 and the page numbers put back); page 110 (signature and notary page) retyped, with handwriting and signatures marked.
+  page 111 (Messer Exhibit A) has its own text layer, checked against the image.
+  pages 113-115 and 118-120 (G4 public utility easements, Liberty Farms, LLC): checked and retyped as for pages 108-110. Page 118 keeps two template instructions in brackets, as printed. On page 120 the day of the acknowledgment is written over and initialed, written here as "1?th".
+  pages 116 and 121 (Liberty Farms Exhibit A descriptions): checked against the images at 300 dpi; every bearing and distance agrees with the drawings, and both descriptions close within 0.01 feet (worked by script).
+  pages 271-275 (H2 "Release Agreement 10-08-20", a scan): a fresh text reading of the images matches the October 2, 2020 attachment on pages 264-268 word for word, so the checked text of those pages is used; the signature page (275) is blank, as on page 268.
+  page 276 (H2 "EXHIBIT A" cover sheet): typed.
+
+Map or drawing pages typed in, with map summaries (added 2026-12-13):
+  page 49 (DEGA boundary map) and pages 82-85 (DEGA plan Exhibits 2, 3, 4A and 4B maps).
+  pages 117 and 122 (G4 Wightman easement drawings for Liberty Farms, LLC): labels typed from the page images at 300 dpi; the drawing on page 117 is headed Exhibit "E".
+  pages 269-270 (H2 Exhibit A, Prein&Newhof Index Sheets for Contracts No. 1 and No. 2, drawn as lines with no text layer and printed sideways): turned upright and read at 400 dpi; street names and work area numbers typed. Page 270 has two red lines drawn over the Glendale Boulevard work area (described).
+  pages 277-278 (the same two sheets in the scanned agreement): typed from the images and compared with pages 269-270.
+
+Map summaries added to text-layer pages (added 2026-12-13):
+  pages 149 (Figure 1.2-2 Street Type Map) and 231 (Figure 7.1-1 Downtown Exempt Parking Map), in the Chapter 50 draft;
+  page 112 (Wightman easement drawing for Joyce Elaine Messer), page 134 (Wightman survey sketch of Scudder Court, sheet 1 of 3) and page 241 (H1 proposed downtown zoning map). The Scudder Court description closes within 0.01 feet and encloses about 16,177 square feet (worked by script).
+
+Photo descriptions added (2026-12-13):
+  pages 242-247 (H1 district description slides): each slide's text is from the PDF; the photos are described in a note at the top of each page.
+
+Page notes added:
+  pages 75-76 (G3 DEGA plan): the plan highlights in yellow two paragraphs on the DEGA forgoing capture so the Brownfield Redevelopment Authority can capture tax increment (the proposed amendment); the highlighted words are quoted in a note on each page.
+  page 148 (Chapter 50 draft): the page has only the caption "Figure 1.2-1 Zoning Map." and no map.
+
+Redline pages (Chapter 50 draft, pages 146-206):
+  the draft prints its October 1, 2020 edits in green italic (and a few words in red or blue italic). On 33 pages (146, 147, 149, 154, 156-159, 161-164, 167, 168, 171-174, 176, 178, 182, 185, 187, 192-196, 198, 200, 202, 204 and 206) the page text was taken again from the PDF with the word colors (a copy of tools/redline_text.py set to these colors) and these words are marked [added: ...]; checked against the page images. No struck-through words were found (two hits were dimension lines through the figure callout "2" on pages 193 and 195 and were left unmarked). The green "EDITS: 10/01" footer and the running header are not marked.
+
+Packet bookmarks: pages 279-280 (the ECC memo and its recommendation) are bookmarked under I1 City Clerk's Report; on video City Clerk Borling reports receiving the recommendation (1:29:03), so they are left under I1. Page 283 repeats the memo under I2a.
+
+Draft footers: the Chapter 50 draft pages up to 208 carry the footer "EDITS: 10/01 OCTOBER 2020"; pages 209-240 (Articles 6 and 7) carry "ZONING ORDINANCE MAY 2020" instead, as printed.
