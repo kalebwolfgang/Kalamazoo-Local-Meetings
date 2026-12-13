@@ -31,3 +31,10 @@ Picture notes (every picture was listed with pdfimages and looked at):
   The City logo and the small icons on the agenda reports are pictures with no text of their own; nothing to type in.
 
 Map summaries (Kaleb's rule of Nov 30, 2026): pages 40-43, 113-115, 184, 191 and 192.
+
+Second-pass audit (2026-12-13):
+  Every text-layer page and the agenda were compared word for word with the PDF again: they match.
+  The 15 scanned pages (13-27) were compared with a fresh 400 dpi reading (a different layout setting): every number matches the typed text, apart from the software's own misreadings and the bare page numbers it does not read.
+  Map summaries reread at full size and corrected: page 40 (the building and car lot next to 110 Burr Oak), page 42 (where the commercial parcels are), page 43 (the block south of Burr Oak is partly R2-Residential), page 114 (the parcel's shape against Wall Street and Park Place), page 113 (S Rose St added to the street labels) and page 184 (the new-trail line is dark, not green; where the two northern trail head rings are).
+  The H1 Planning Commission minutes (pages 163-172) are word for word the same as the G6 copy (pages 44-53), both of July 29, 2020.
+  The GRS actuarial report tables (pages 61-96) were checked with a totals script; every total and the asset and liability figures add up, but two pages' formula labels point at the wrong lines (see audit.csv).
