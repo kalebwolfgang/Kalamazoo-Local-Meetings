@@ -1,0 +1,34 @@
+Corrections and typed-in pages for the June 15, 2020 Business Meeting agenda packet (497 pages)
+All checks against the page images were done on 2026-12-12 and 2026-12-13.
+
+The text is from the PDF's text layer except the pages below. A text recognition pass over every text-layer page image (200 dpi) was compared with the text layer both ways; apart from the pages listed here, the only differences were small map labels (the street names in the inset maps on pages 371 and 410) and the reviewers' comment notes in the PY2020 Action Plan, which the recognition pass reads differently.
+
+Scanned pages (126 pages: 43, 241, 282-285, 288-290, 293-294, 297-298, 301-325, 328-338, 341-343, 347, 403-406 and 417-492), every one read against its page image; a second text reading of each page at 300 dpi with a different layout setting (tesseract --psm 6) was compared with the first, and each difference was checked on the page image. What was done, by item:
+  page 43 and 241 (E1): picture pages; bullets put back.
+  pages 282-285 (G1): checked; page 284 (cost table, adds to $600,000) and page 285 (City cooperative purchasing form) typed in.
+  pages 288-290 (G2): checked; page 288 (bid form) typed in.
+  pages 293-294 (G3): retyped from the page image.
+  pages 297-298 (G4): page 297 (bid form) typed in; the original's own arithmetic slip on line 5 is kept and noted.
+  pages 301-325 (G5): pages 301-304, 306, 321, 324 and 325 typed in; the section numbers 23 to 54 of the MiDEAL terms (pages 310-314) and other lost list numbers put back.
+  pages 328-338 (G6): pages 330-333, 337 and 338 (stored sideways) typed in from the turned page image; pages 334 and 335 typed in; page 336 retyped.
+  pages 341-343 (G7): pages 341-342 (tables) typed in; page 343 retyped.
+  page 347 (G8): resolution form typed in.
+  pages 403-406 (G13): page 403 typed in; the original's "job-related" with a long dash written with a hyphen.
+  pages 417-431 (G16 agreement and Exhibits A and B): checked line by line; pages 425-427 typed in; "9.7" corrected to "9.1" (page 421); the printed page numbers 4, 6, 7 and 8 put back (pages 420 and 422-424); the notice addresses on page 424 set out in columns; the legal descriptions on pages 430-431 close (checked by script).
+  pages 432-454 (G16 Exhibit C, the 2008 maintenance plan): the cover, table of contents (page 434) and text pages checked; the footer "03/19/2008 • DRAFT N" and "[EPI]" read correctly; the blank inspection checklists and maintenance summaries (pages 441-442, 444-446, 448 and 450-451), the appendix and figure title pages (440, 443, 447, 449, 452 and 455) and the two cost tables (pages 453-454; page 453's second subtotal is $5 more than its lines, noted) typed in.
+  pages 456-458 (G16 Figure 1 and Exhibit D, the 2018 ALTA survey): typed in from the page images at 200-400 dpi, with map summaries; the survey's small print is not typed in (said on the page).
+  pages 459-481 (G16 Exhibit E, the 2006 conservation easement and its re-recording): pages 460-470 checked or typed in, with the Register of Deeds recording stamps, handwriting, signatures and notary stamps described; pages 471-480 are the copy recorded again with the Affidavit of Correction: the two page images were compared word for word and match, so the checked text of pages 460-468 was used with each page's second recording stamp added; page 477 (the withdrawn Exhibit A, crossed out by hand) and page 478 (the replacement Exhibit A and Exhibit D) typed in. Both conservation easement descriptions close and give the stated acres (checked by script).
+  pages 482-492 (G16 Exhibits F and G): the legal descriptions (pages 482-483 and 491) checked against the images (each closes, checked by script; the 3.48-acre drainage easement within 0.66 feet); the Wightman sketches (pages 484 and 492), the 2008 EDA drawing (page 485) and the four Fishbeck drawings (pages 486-489) typed in with map summaries.
+No packet page still says "may contain small errors".
+
+Picture and chart pages on text-layer pages (every picture on the text pages was listed with pdfimages and looked at):
+  page 101 (E1, Consolidated Plan): the funnel diagram typed in.
+  page 111 (E1): the HUD income limits table (a picture) typed in.
+  page 157 (E1): the three tables (pictures) typed in; the sums check (by script).
+  pages 24, 82 and 224 (E1 covers): picture notes added; the words "City of Kalamazoo" in the text layer of pages 24 and 82 do not show on the page (marked), and a "0" in the text layer of page 224 that the page does not show was taken out.
+  pages 352, 374, 375 and 376 (G9 and G12): signature pictures noted in the text.
+Map summaries (added 2026-12-12 and 2026-12-13, Kaleb's rule of Nov 30, 2026): page 180 (neighborhood map), pages 371 and 410 (Harrison Circle site map; the two pages hold the same pictures, compared by checksum), and the G16 drawings and surveys on pages 456, 458, 468, 480, 484-489 and 492.
+
+Dashes: the original prints 23 long dashes (E1 plans, pages 73, 177, 217, 218 and 272; G5 MiDEAL terms, page 315; G16 agreement, pages 417-419; and one on G13 page 403, typed as a hyphen); they are written as " - ".
+
+Small pictures not typed in: the City seal at the top of the agenda and each agenda report, the small Strategic Vision goal icons in the agenda reports, the U.S. Department of Justice seal on the G12 award pages (374-393), and the Michigan Brownfield Redevelopment Program logo on pages 369 and 408.
