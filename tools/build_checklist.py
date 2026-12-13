@@ -46,10 +46,11 @@ for bname in board_names:
   for r in rows:
       path = folder_path(r)
       label = f"{r['date']} {r['meeting']}"
-      if "Cancelled" in r["notes"]:
+      held = bool(path) and os.path.isdir(path)  # a meeting with a folder was held, whatever its notes say
+      if not held and "Cancelled" in r["notes"]:
           status = "Cancelled"
           cells = [NA] * len(COLS)
-      elif r["notes"].startswith("Rescheduled"):
+      elif not held and r["notes"].startswith("Rescheduled"):
           status = "Rescheduled"
           cells = [NA] * len(COLS)
       elif not path or not os.path.isdir(path):
