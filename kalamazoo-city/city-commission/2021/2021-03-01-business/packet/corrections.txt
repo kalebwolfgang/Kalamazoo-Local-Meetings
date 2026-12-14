@@ -29,3 +29,8 @@ Repeated text:
 Checks that found no change needed:
   pages 42-44 (Action Plan budget): every subtotal and total adds up (CDBG $1,629,516; program income $120,680; HOME $528,810; total $2,279,006), checked by script.
   pages 26 and 27 (G6): $450,000 + $450,000 + $138,500 = $1,038,500, and three years make $3,115,500.
+
+Second-pass audit (2026-12-13): every page's text was compared word for word with the PDF text again (only the typed pages and the known fixes differ), and the typed pages 19 and 26-32 and the symbol-font page 54 were compared with a fresh 400 dpi text reading (only signatures, bullets and bare page numbers differ). Pages 32 to 34 and 98 to 104 were reread at full size. Changes:
+  page 33: the slide's top band (the City of Kalamazoo logo, and "United Way of the Battle Creek and Kalamazoo Region", "changethestory.org" and the United Way logo) is a picture that the PDF text lacks; the page note now gives its words.
+  pages 98, 100 and 102 (G8 nomination reports): the City seal beside the report title is a picture; a note was added.
+  pages 99, 101 and 104: City Clerk Scott A. Borling's signature is a picture; a note was added.
