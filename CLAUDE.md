@@ -4,7 +4,7 @@ Read this before doing any work here. Add to it whenever you learn something new
 
 ## The goal
 
-A public archive of City of Kalamazoo City Commission meetings, going back to January 2020. Done so far: January 2024 to November 23, 2026 (current as of Nov 30, 2026), plus December 4 (Committee of the Whole), 11 and 18, 2023 (the July to December 2023 backlog is in progress; see Next step), and January 6 to December 21, 2020 (the 2020 backlog, started Dec 12, 2026; every 2020 City Commission meeting on CivicClerk is now in). `checklist.md` shows what is done and what is left; `meeting-list.csv` lists every meeting expected from July 2023 on.
+A public archive of City of Kalamazoo City Commission meetings, going back to January 2020. Done so far: January 2024 to November 23, 2026 (current as of Nov 30, 2026), plus December 4 (Committee of the Whole), 11 and 18, 2023 (the July to December 2023 backlog is in progress; see Next step), and all of 2020 (January 6 to December 21, 2020: 29 meetings on 28 dates, first pass and second-pass audit for each; finished Dec 13, 2026). `checklist.md` shows what is done and what is left; `meeting-list.csv` lists every meeting expected from July 2023 on.
 
 ## How Kaleb wants to work
 
@@ -293,7 +293,9 @@ Things to look for:
 
 - Site-wide audit (Dec 5, 2026, automatic checks): vote math, attendance counts, "N of M" topic counts in meeting-list.csv, posting-date audit rows, residency labels and check_site.py are all clean. To fix, one date at a time, with Kaleb's go: comment labels "K1 public comment" (2025-02-03 Business) and "G5 public comment" (2025-02-17 Business) should be "Agenda item K1 (...)" and "Agenda item G5 (...)"; vague words to replace with counts in 2024-07-15 Business ("mostly about construction detours"), 2024-09-03 Business ("several mistakes"), 2025-03-17 Business ("Several names", "most meetings"), 2026-11-23 special ("most names"), Civil Rights Board 2024-02-07 ("most speakers") and 2022-06-30 ("several speakers"); counts to check by hand in 2024-01-22 Business ("5 of the 10 ... spoke against ARPA funds") and 2024-09-03 CoW ("7 of 8 ... spoke about it"). Wording only: call-in rows in 2026-11-09 and 2026-11-16 Business say "Called in by phone" instead of starting "Called in.". Not checkable by script: picture pages described from contact sheets and minutes typos.
 
-## Next step (updated Dec 1, 2026)
+## Next step (updated Dec 13, 2026)
+
+- 2020 City Commission: finished Dec 13, 2026 (Kaleb's OK). Every 2020 date had a first pass and a second-pass audit, plus a year-end pass that fixed the August 3, August 17, September 8, September 21 and October 26 loose ends. On raw-inputs every 2020 City Commission folder has done.txt; the June 21, 2021 PDFs stay (Kaleb: "we will get to that").
 
 - Civil Rights Board: done from the board's first meeting (Nov 23, 2020) to Oct 7, 2026 (Dec 1, 2026). Keep it current: the Dec 2, 2026 meeting is next (not held yet when the backlog finished). Open question for Kaleb: some 2024 board minutes were posted months after they were approved; they have no "Minutes posting date" rows yet.
 
