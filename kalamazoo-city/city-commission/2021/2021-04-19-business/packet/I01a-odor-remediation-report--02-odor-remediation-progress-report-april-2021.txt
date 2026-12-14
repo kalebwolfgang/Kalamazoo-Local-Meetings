@@ -4,7 +4,7 @@
 
 --- packet page 225 ---
 
-[picture page: report cover, described by hand from the page image on 2026-12-14: an aerial photo of the Kalamazoo Water Reclamation Plant (round clarifier tanks and flat-roofed buildings; the plant is not named on the cover) over a blue band; a white box reads "Quarterly Report 2021-Q1", "APRIL 2021", "Odor Task Force"; the City of Kalamazoo logo is at lower right. The page number "1" in the PDF text is not visible on the page.]
+[picture page: report cover, described by hand from the page image on 2026-12-14: an aerial photo of a treatment plant with round tanks and flat-roofed buildings (the cover does not name the plant) over a blue band; a white box reads "Quarterly Report 2021-Q1", "APRIL 2021", "Odor Task Force"; the City of Kalamazoo logo is at lower right. The page number "1" in the PDF text is not visible on the page.]
 
 Quarterly Report
 2021-Q1
@@ -546,7 +546,7 @@ cc: Mr. Aaron Davenport, Jones & Henry
 --- packet page 242 ---
 
 [map page: the notes and labels below are from the PDF (in drawing order); the aerial photo is a picture. Checked against the page image on 2026-12-14.]
-Summary: a "City of Kalamazoo GIS" map printout (no date or author named; scale 1:1,128, north arrow up, "THIS MAP IS NOT TO BE USED FOR NAVIGATION") over an aerial photo of part of the Kalamazoo Water Reclamation Plant beside the river. Hand-added colored outlines and callouts mark the proposed BioScrubber Media Bed(s) and BioScrubber Equipment Building, a proposed natural gas line, proposed plant water and City water service, a realigned parking lot, a forklift access, electrical feeds and items to remove; a long box at the right lists design notes (media bed 3'-0" above 100 yr flood elevation, sensors, power feeders and others). The legend lists "Street Names - City", "Parcels" and "Floodway" (hatched); the callout colors are not explained.
+Summary: a "City of Kalamazoo GIS" map printout (no date or author named; scale 1:1,128, north arrow up, "THIS MAP IS NOT TO BE USED FOR NAVIGATION") over an aerial photo of buildings, round tanks and a parking lot beside a river (the map does not name the site or the river; the report places the biofilter project at the Kalamazoo Water Reclamation Plant). Hand-added colored outlines and callouts mark the proposed BioScrubber Media Bed(s) and BioScrubber Equipment Building, a proposed natural gas line, proposed plant water and City water service, a realigned parking lot, a forklift access, electrical feeds and items to remove; a long box at the right lists design notes (media bed 3'-0" above 100 yr flood elevation, sensors, power feeders and others). The legend lists "Street Names - City", "Parcels" and "Floodway" (hatched); the callout colors are not explained.
 
                                                                  If elec. is fed from new LC
                                                                                                                                       City of Kalamazoo GIS
@@ -649,7 +649,7 @@ WGS_1984_Web_Mercator_Auxiliary_Sphere                                          
 --- packet page 243 ---
 
 [scanned map page: the page is a picture with no usable PDF text; the readable labels were typed in by hand from the page image (read at 200 dpi) on 2026-12-14.]
-Summary: a black-and-white section of a FEMA flood insurance rate map panel (the panel number is cut off at the top left, "...0179"; no date shows) over an aerial photo of the Kalamazoo River from about Paterson Street north past the Water Reclamation Plant. The river channel is the regulatory floodway (white diagonal hatching on light blue), with "ZONE AE" areas along it and "ZONE X" areas (dotted) beside them; the base flood elevation line "760" crosses the river twice; lettered cross sections G, H, I and J cross the river. A heavy dash-dot line on the east side of the map is labeled as the line between the City of Kalamazoo and the Charter Township of Kalamazoo (community number 260429). The map has no legend on this page.
+Summary: a black-and-white section of a FEMA flood insurance rate map panel (the panel number is cut off at the top left, "...0179"; no date shows) over an aerial photo of the Kalamazoo River from Paterson Street north past Mount Olivet Road. The river channel is drawn with white diagonal hatching on light blue, with areas labeled "ZONE AE" along it and "ZONE X" (dotted) beside them (no legend on this page explains the patterns); a wavy line labeled "760" crosses the river twice; lettered cross sections G, H, I and J cross the river. A heavy dash-dot line on the east side of the map is labeled as the line between the City of Kalamazoo and the Charter Township of Kalamazoo (community number 260429). The map has no legend on this page.
 
 ...0179
 ZONE AE / ZONE X (several)
@@ -844,7 +844,7 @@ Page 248 of 348
 --- packet page 249 ---
 
 [map page: only the two red callouts are in the PDF text; the other labels were typed in by hand from the page image on 2026-12-14.]
-Summary: an aerial photo from an online map (no title, date or author named) of the Kalamazoo Water Reclamation Plant area along the Kalamazoo River, with red boxes and arrows marking the "Biofiltration project site" (by Harrison St east of the plant buildings) and the "Sanitary sewer connection site" (in a truck parking lot along Harrison St to the south). Other labels: Harrison St (several), Kalamazoo River (twice), Riverview Dr, E Paterson St, "City of Kalamazoo - Protect Your Water", "Kalamazoo Township Police Department", "The Dog Dive" and "Open Roads Bike Program".
+Summary: an aerial photo from an online map (no title, date or author named) of the area along Harrison St and the Kalamazoo River, with red boxes and arrows marking the "Biofiltration project site" (beside Harrison St, between buildings and the river) and the "Sanitary sewer connection site" (in a parking lot of truck trailers along Harrison St). Other labels: Harrison St (several), Kalamazoo River (twice), Riverview Dr, E Paterson St, "City of Kalamazoo - Protect Your Water", "Kalamazoo Township Police Department", "The Dog Dive" and "Open Roads Bike Program".
 
         Biofiltration project
         site
