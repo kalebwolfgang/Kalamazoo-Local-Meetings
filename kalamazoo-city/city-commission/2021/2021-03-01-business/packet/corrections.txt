@@ -1,0 +1,31 @@
+Corrections and typed-in pages for the March 1, 2021 Business Meeting agenda packet (104 pages)
+All checks against the page images were done on 2026-12-13.
+
+The text is from the PDF's text layer except the pages below. Pages 1-4 are the agenda (see ../agenda.txt).
+Every page's numbers were compared with a fresh reading of the page image (250 dpi), and every page's words with the same reading, both ways; apart from the pages below, the differences were reading slips, curly apostrophes and the notes added here. No page holds joined-letter characters, soft hyphens, dropped letter pairs or a text layer made from a scan.
+
+Scanned pages, read against the page image and corrected:
+  page 19 (G5, the second page of the Brownfield Redevelopment Authority resolution of January 21, 2021): typed in from the page image; the Recording Secretary's signature is handwritten.
+  pages 26-32 (G6, the United Way services agreement, "Signed Copy"): typed in from the page images at 300 dpi and read against them in full; the agreement's own page numbers (1-7) are kept. Page 32: the City of Kalamazoo signature and date lines are blank; the United Way line is signed by hand and dated "1/15/2021".
+
+  page 54 (G7, Action Plan): the bullets and the four numbers (4, 12, 3, 138) are in a symbol font with no usable text; the splitting tool read the page by text recognition (it read the bullets as "e"). Typed in from the PDF text and the symbol font's character codes, then checked against the page image.
+
+Pages with notes added (described from the page images):
+  page 33 (G6, Small Business Loan Fund slide): the bar chart prints no figures and its slanted labels are scrambled in the PDF text; the labels were typed in the note and the bar heights measured from the drawn bars (pdfplumber) against the chart's scale. The packet footer is printed over the footnote's last words.
+  page 34 (G6, second slide): the sideways side label "Funded Businesses*" is backwards in the PDF text ("*sessenisuB dednuF"); it is written as it reads on the page.
+  page 39 (G7, Action Plan cover): logos are pictures; the text layer holds "00", which the page does not show (left in the text).
+  page 48 (G7): blank apart from the plan's page number "10" and the packet footer; the splitting tool had marked it as a picture page.
+  page 93 (G7, CDAAC Grant Recommendation Form): table checked against the image and by script.
+  page 94 (G7): only the form header (logo and title) and the packet footer.
+
+Pictures not typed (noted here only):
+  the agenda report pages: the City seal beside "City Commission Agenda Report" on each report's first page, and small colored icons beside the strategic goal lines.
+  pages 98, 100 and 102 (G8 nomination reports): the City seal at the top of each report.
+  pages 99, 101 and 104 (G8): the City Clerk's signature over "Scott A. Borling, City Clerk" is a picture; the text layer holds only the signature line.
+
+Repeated text:
+  Much of the draft PY2021 Action Plan (pages 39-92) repeats wording, word for word or nearly, from the 2020 Action Plan drafts in the March 2, June 1 and June 15, 2020 packets (found by word comparison with the committed packet text); the pages here keep this packet's own text layer.
+
+Checks that found no change needed:
+  pages 42-44 (Action Plan budget): every subtotal and total adds up (CDBG $1,629,516; program income $120,680; HOME $528,810; total $2,279,006), checked by script.
+  pages 26 and 27 (G6): $450,000 + $450,000 + $138,500 = $1,038,500, and three years make $3,115,500.
