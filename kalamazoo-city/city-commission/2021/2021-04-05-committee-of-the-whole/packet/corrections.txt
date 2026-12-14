@@ -1,0 +1,22 @@
+Corrections and typed-in pages for the April 5, 2021 Committee of the Whole agenda packet (64 pages)
+All checks against the page images were done on 2026-12-14.
+
+The text is from the PDF's text layer except the pages below. Page 1 is the agenda (see ../agenda.txt).
+The packet holds four attachments to item F1: the staff slides "Economic Development in the City of Kalamazoo" (pages 2-18), a United Way report on the Kalamazoo Small Business Loan Fund as of January 21, 2021 (pages 19-20), the 140 South Edwards Street Request for Developer Qualifications (RFQ, March 2021; pages 21-38) and the slides of the March 26, 2021 "Kalamazoo Site & RFQ Showcase" (pages 39-64). Every page was looked at as an image (200 dpi), and every page's words were compared with a fresh reading of the page image, both ways. No page holds joined-letter characters, dropped letter pairs, soft hyphens or a text layer made from a scan.
+
+Typed in by hand (picture pages or pages whose PDF text was not usable):
+  page 2 (title slide: the PDF text holds five captions hidden under the photos; only the visible captions are typed, and the hidden ones are listed in the page note)
+  page 18 (the "Questions" slide; the software reading was not usable)
+  page 19 (the Loan Fund report page: the PDF text reads the sideways bar labels letter by letter)
+  pages 25 and 32 (RFQ maps and the conceptual site plan: the PDF text breaks the slanted street labels into letters)
+  pages 39, 40, 47-50 and 53-55 (showcase slides stored as pictures)
+  pages 56-59 (the "Economic Development Incentives" table, stored as four pictures: typed as rows with | between columns from a cell-by-cell text reading, checked word by word against the page images)
+
+Map summaries ("Summary:" lines):
+  pages 25, 26, 32, 47 and 48.
+
+Notes added (text layer kept): every other slide and RFQ page (pages 3-17, 20-24, 26-31, 33-38, 41-46, 51-52, 60-64) has a note describing its photos, renderings and logos, and naming words that are pictures (slide headings on pages 61-64, the orange "140 S. Edwards" on page 51), words in the PDF text that do not show on the page (hidden captions on pages 2 and 46, "MEDC : Community Development" on page 60, page footers under photos on pages 41 and 42), and spellings kept as printed.
+
+Checked by script: the Loan Fund percentages (page 19 industry shares add to 100.0%; page 20 gender 100.1% and race/ethnicity 100.0%; 61 of 105 is 58.1% and 44 of 78 is 56.4%), the count of funded businesses listed (56), the page 28 housing shares (100%), and the page 33 parking figures (51 + 30 = 81; 81 + 32 = 113). Found: the page 19 counts (78 + 5 + 10 + 11 = 104 against 105 submitted) and the page 32 surface lot counts (3 + 9 + 35 + 3 = 50 against 51 on page 33); both are audit rows.
+
+Not in the packet: the RFQ says an ALTA survey and a market assessment are "available as appendices to this RFQ" (page 25), and mentions a full market study report (page 28) and a pro forma report (page 34); none is in this packet.

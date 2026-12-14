@@ -1,0 +1,30 @@
+Corrections and typed-in pages for the April 5, 2021 Business Meeting agenda packet (311 pages)
+All checks against the page images were done on 2026-12-14.
+
+The text is from the PDF's text layer except the pages below. Pages 1-5 are the agenda (see ../agenda.txt).
+Every page was rendered at 200 dpi and its words were compared with a fresh reading of the page image, both ways; apart from the pages below, the differences were reading slips, words printed white on colored table headings (the draft Action Plan, pages 85-130), and joined or split words. No page holds joined-letter characters, dropped letter pairs or soft hyphens. Colored text was listed on the Action Plan pages (pdfplumber): apart from the red cover lines (page 79) it is dark blue body text, white table headings and a few colored spaces; the review comments printed in the margins of the March 1, 2021 copy of the plan are not in this copy.
+
+Map, drawing and picture pages (typed in by hand from the page images, with a "Summary:" line):
+  page 28 (G8 Exhibit A, Prein&Newhof project map, with its project description retyped: the PDF text spaces it letter by letter)
+  pages 38-40 and 43 (G10 aerial, current zoning, future land use and rezoning maps for 1014 Ampersee Avenue)
+  pages 56-58 and 61 (G11 maps for 315 E. Frank Street)
+  pages 156 and 178 (G15 and G16 situation maps: pictures; the software reading was not usable)
+  pages 229-233 and 235-243 (G18 innerduct route maps, Attachments A-1 and A-2: pictures)
+
+Map summaries added (text layer kept): pages 157 and 179 (G15 and G16 detour maps).
+
+Blank pages (the splitting tool had marked them as picture pages): page 75 (after the G12 resolution), page 88 (the draft Action Plan's page "10", blank as in the March 1, 2021 copy), and the "APPENDIX A" and "APPENDIX B" cover pages 163, 165, 185 and 187.
+
+Repeated pages:
+  pages 192-202 (G17, the Garden Street vacation resolution, application, Exhibit A survey, petition, plats, affidavit and maps) are the same as the March 15, 2021 packet pages 140-150 (that meeting's G10, postponed to April 5); compared by text and as page images (no pixel differences outside the footer), and the checked and typed text of those pages was copied with tools/copy_typed_pages.py (offset 52). The G17 agenda report (pages 190-191) differs only in its date and item number.
+  pages 62-70 (G11, Planning Commission DRAFT minutes of March 4, 2021) are the same as pages 44-52 (G10).
+  pages 79-130 (G13, draft PY2021 Action Plan) are a revised copy of the March 1, 2021 packet's draft (that packet's pages 39-92): most pages match word for word or nearly so; two March pages (68-69) are not in this copy. Nothing was copied: every page here has its own text layer.
+  The bond counsel letters for H1, H3 and H4 (pages 259-261, 278-280, 297-299) are the same letter.
+
+Notes added (text layer kept):
+  pages 29-32 (G8 cost estimate and cost break-down: the Prein&Newhof logo is a picture; every line, subtotal and total was reworked by script and matches, within $1 of rounding on page 32), page 79 (Action Plan cover), pages 158-160 and 180-182 (bridge photos with camera date stamps), page 251 (Public Media Network logo), pages 255-256 (résumé columns out of order in the PDF text), pages 259, 271, 278, 297 (Miller Canfield letterhead) and 261, 272, 280, 299 (signature pictures).
+
+Checked by script (no change needed): the G15 and G16 bridge cost worksheets (pages 164 and 186: every line, budget, contingency, mobilization and inflation step, rounded as the form rounds; Gull Road $255,000 with a 10% local share of $25,500, Inkster Avenue $880,000 with a 20% local share of $176,000), and the draft Action Plan's budget (pages 82-84: CDBG $1,606,624, program income $120,680, HOME $519,182, total $2,246,486).
+
+Pictures not typed (noted here only):
+  the agenda report pages: the City seal beside "City Commission Agenda Report" on each report's first page, and small colored icons beside the strategic goal lines; thin decorative lines on pages 81, 89 and 112; the City of Kalamazoo logo on the G17 application form.

@@ -1,0 +1,43 @@
+{
+ "items": {
+  "G1": {
+   "absent": [
+    "Knott"
+   ],
+   "abstain": []
+  },
+  "G11": {
+   "absent": [
+    "Knott"
+   ],
+   "abstain": [
+    "Praedel"
+   ],
+   "notes": {
+    "Praedel": "Abstained on video before voting yes on the consent agenda (0:18:54 to 0:19:11): the captions say \"d11\" and name a developer tied to the rezoning who is a director of the board of Commissioner Praedel's employer; the agenda has no D11, so the abstention is taken as G11 (judgment call). The minutes list Commissioner Praedel among the AYES and record no abstention."
+   }
+  },
+  "G12": {
+   "absent": [
+    "Knott"
+   ],
+   "abstain": [
+    "Praedel"
+   ],
+   "notes": {
+    "Praedel": "Abstained on video before voting yes on the consent agenda (0:19:11): G12 and G13 \"both documents reference the organization that's my employer\" (captions). The minutes record no abstention."
+   }
+  },
+  "G13": {
+   "absent": [
+    "Knott"
+   ],
+   "abstain": [
+    "Praedel"
+   ],
+   "notes": {
+    "Praedel": "Abstained on video before voting yes on the consent agenda (0:19:11): G12 and G13 \"both documents reference the organization that's my employer\" (captions). The minutes record no abstention."
+   }
+  }
+ }
+}

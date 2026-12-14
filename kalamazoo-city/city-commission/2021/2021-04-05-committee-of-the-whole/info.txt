@@ -1,0 +1,49 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Committee of the Whole
+Date: 2021-04-05
+Scheduled start: 5:00 PM
+Called to order: 5:00 PM (per minutes)
+Adjourned: 6:30 PM (per minutes)
+Location: Electronic meeting under the Michigan Open Meetings Act as amended by PA 254 of 2020 (per minutes; the agenda says Electronic Meeting)
+
+Video: https://www.youtube.com/watch?v=59k2EwADodw
+Note: the meeting starts about 1 minute and 17 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/485/files/agenda/820
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/485/files/agenda/829
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/485/files/agenda/994
+Minutes document number: none (the 2021 minutes have no document number; the item number in the margin is left unfinished, "2021-00")
+Minutes approved: 2021-09-07 (consent item G10, 6-0, Vice Mayor Griffin abstaining on G10, per the September 7, 2021 minutes)
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 676 blocks, each sentence timestamped (678 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (1 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (3 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (3 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
+  votes.csv           one row per Commissioner per vote (7 rows), worked out from the counts and names in agenda-items.csv
+  appointments.csv    one row per board appointment or reappointment (0 rows), from the agenda item titles
+  commissioner-comments.csv one row per topic in commissioner comments (0 rows), with time and exact quote
+  packet/         full agenda packet split into 1 agenda items and 4 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Staff record issue: The minutes write "Deputy City Mr." for Deputy City Manager six times ("Deputy City Mr. Patsy Moore", "Deputy City Mr. Jeff Chamberlain" and four times "Deputy City Mr. Chamberlain", page 1), and the page headers of pages 2 and 4 read "COMMITTEE OF THE WHOLE MEETING OF APRIL 19, 2021". Other slips: "Eddison Neighborhood Associations", "the money could be invested creative ways" and "Commissioner Cunningham express support" (page 2), "using it as marketing tool" (page 3), and the item number in the margin left unfinished as "2021-00" (pages 1-3). The approved copy in the September 7, 2021 packet has the same text.
+  Possible staff record issue: The posted minutes are not signed: the Deputy City Clerk's name is typed and the Mayor's "Approved by" line is blank (page 3). Only possible: a signed copy may be kept on paper.
+  Possible staff record issue: E1: The minutes say Deputy City Manager Chamberlain reviewed "items on the Regular Agenda for the 7:00 business meeting" and named "the use of federal stimulus funds" among future Committee of the Whole topics (page 1); in the captions (0:04:46 to 0:06:34) the review covers only the April 19 Committee of the Whole and Business Meeting and the May 3 and May 17 Committee of the Whole topics, with neither of those. Only possible: the captions may have missed words.
+  Possible staff record issue: F1: The minutes say Antonio Mitchell, Melody Daacon and Paul Thuringer "delivered a presentation" (page 1); on video Mr. Mitchell gives the whole presentation and says the two new staff members were attending to answer questions (0:08:43). Only possible: the minutes may list the team named on the slides.
+  Possible staff record issue: F1: Figures in the packet that do not agree: the United Way Small Business Loan Fund report (packet page 19) counts 105 businesses submitted, but its approved (78), pending (5), denied (10) and ineligible (11) counts add to 104 (the same report was in the March 1, 2021 packet, G6); the RFQ's conceptual site plan (page 32) marks parking counts of 3, 9, 35 and 3 in the surface lot (50), while page 33 gives "Surface Lot = 51". Only possible: one business may be counted in a status the report does not show, and a space may be unnumbered on the plan.
+  Possible staff record issue: F1: The RFQ (packet pages 21-38) says an ALTA survey and a market assessment are "available as appendices to this RFQ" (page 25) and mentions a full market study report "available as an attachment to this document" (page 28) and a pro forma report (page 34); none is in the packet or on CivicClerk (checked 2026-12-14). Only possible: the packet copy may have been meant to show the RFQ alone.
+  Staff record issue: F1: Typing slips in the packet: "Across South Street is are major employers" (page 29), "the140 S. Edwards" (pages 28 and 34), "a summer Blue's Festival" (page 27), "Michigan Street to the north" for Michigan Avenue (page 31), "55-60%. ." (page 30), "LIVIBILITY" (page 52), "Complete Team Resume'" (page 61), "Live Sciences" (page 57), and "legeally authorized to do business sin Michigan" (page 56).
+  CivicClerk gives 1900-01-01 as the publish date of the agenda and packet, which is not a real date, so those publish dates are left blank; it gives 2021-09-01 at 8:00 AM Eastern time for the minutes (checked 2026-12-14). The agenda PDF carries a creation date of July 23, 2019, the packet PDF April 1, 2021, and the minutes PDF August 31, 2021.
+  An electronic meeting under the Open Meetings Act as amended by PA 254 of 2020 (per minutes; the agenda says Electronic Meeting). The video (59k2EwADodw, "Committee of the Whole - April 5, 2021") was streamed live from 5:00 PM Eastern time; Deputy City Manager Chamberlain welcomed everyone (0:00:13) and the Mayor called the meeting to order (0:01:17).
+  Attendance: 6 present at the roll call (0:01:33 to 0:02:04); Commissioner Knott absent and excused by voice vote (item A, Cunningham, Hess). Deputy City Manager Patsy Moore, Deputy City Manager Jeff Chamberlain, City Attorney Clyde Robinson and Deputy City Clerk Shelby Moss attended (per minutes).
+  Items: A (excusal), E1 (review of upcoming agenda items) and F1 (retreat follow-up: economic development presentation by Community Investment Manager Antonio Mitchell, introduced by Director Rebekah Kik). No communications (0:02:20) and no special agenda items (0:04:38).
+  Public comment: 1 voicemail (Jeff Messer, 0:03:03), played by Deputy City Manager Chamberlain; name, residency and summary from the minutes.
+  Commissioner comments (G): the Mayor asked for comments and saw none (1:29:41 to 1:30:10), so commissioner-comments.csv has headers only. The meeting adjourned at 1:30:27 (6:30 p.m. per minutes).
+  Minutes: pages 1-4; page 4 holds only "This page was left blank intentionally."
+
+Related meeting: 2021-04-05-business (7:00 PM, same day)
