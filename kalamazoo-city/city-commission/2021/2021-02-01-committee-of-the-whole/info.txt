@@ -1,0 +1,47 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Committee of the Whole
+Date: 2021-02-01
+Scheduled start: 5:00 PM
+Called to order: 5:00 PM (per minutes)
+Adjourned: 6:33 PM (per minutes)
+Location: Electronic meeting under the Michigan Open Meetings Act as amended by PA 254 of 2020 (per minutes; the agenda says Electronic Meeting)
+
+Video: https://www.youtube.com/watch?v=-RP_nQrC5Kw
+Note: the meeting starts about 1 minute and 28 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/426/files/agenda/759
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/426/files/agenda/811 (same as the agenda, no attachments; not stored separately)
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/426/files/agenda/812
+Minutes document number: none (the 2021 minutes have no document number; the item number in the margin is left unfinished, "2021-00")
+Minutes approved: 2021-06-21 (consent item G16, 7-0, per the June 21, 2021 minutes)
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 687 blocks, each sentence timestamped (691 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (3 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (7 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (2 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
+  votes.csv           one row per Commissioner per vote (0 rows), worked out from the counts and names in agenda-items.csv
+  appointments.csv    one row per board appointment or reappointment (0 rows), from the agenda item titles
+  commissioner-comments.csv one row per topic in commissioner comments (0 rows), with time and exact quote
+
+Notes:
+  Possible staff record issue: The minutes end "For City Commission approval on April 5, 2021" and, under the blank Mayor's signature line, "Dated: April 5, 2021" (page 2), but the City Commission approved them on June 21, 2021 (G16); the April 5, 2021 Business Meeting agenda (CivicClerk file 827) has no item to approve minutes (checked 2026-12-13). Only possible: the date may record when approval was planned.
+  Possible staff record issue: The posted minutes are not signed: the City Clerk's name is typed and the Mayor's "Approved by" line is blank (page 2); the posted PDF was created on March 15, 2021, before the June 21, 2021 approval. Only possible: a signed copy may be kept on paper.
+  Staff record issue: F1: The item number in the margin is left unfinished: it reads "2021-00" (pages 1-2), in the posted copy and in the approved copy in the June 21, 2021 packet (pages 321-322). Slips in the same minutes: "took a long time put in place", "A copy of the slides from this presentation were filed with the papers" and "thanked City Manager Ritsema for his update and for highlighted the good work" (pages 1-2).
+  Possible staff record issue: F1: The minutes say "A copy of the slides from this presentation were filed with the papers for this meeting" (page 1), but the posted agenda packet is only the one-page agenda, and CivicClerk lists no other file for this meeting (checked 2026-12-13). The Foster Group rate reports are in the Business Meeting packet the same day (G6 and G7), but not the slides. This is only possible: "filed with the papers" may mean the Clerk's paper file, so it is not clear it was meant to be posted online.
+  Possible staff record issue: F1: The minutes say "Director Baker estimated the cost for staffing was approximately 20-25% of the expense to run the water and wastewater utilities" (page 2). On video Director Baker says "i don't have a exact breakdown" (1:15:55) and offers to bring Mr. Foster in; Mr. Foster then gives personnel as about five of the $23 million of water revenue and about seven of the $27 million of wastewater revenue (1:17:10 to 1:17:43; about 22 and 26 percent). Only possible: the captions may have missed part of the answer, and the minutes may sum up both speakers.
+  Possible staff record issue: The minutes say "All members present indicated they were physically located in the City of Kalamazoo" (page 1). In the roll call the captions read "commissioner cunningham here in the great city of columbus" (0:01:36). Only possible: the captions may have misheard the place.
+  CivicClerk gives 1900-01-01 as the publish date of the agenda, packet and minutes, which is not a real date, so those publish dates are left blank (checked 2026-12-13). The agenda and packet PDFs carry a creation date of July 23, 2019; the minutes PDF was created on March 15, 2021.
+  The first Committee of the Whole meeting under the temporary Rule 4a adopted on January 19, 2021 (2021-01-19-business, J1); the Mayor called it "our first official new version". An electronic meeting under the Open Meetings Act as amended by PA 254 of 2020 (per minutes). The video (-RP_nQrC5Kw, "Committee of the Whole Meeting - February 1, 2021") was streamed live from 5:01 PM Eastern time; Deputy City Manager Chamberlain welcomed everyone (0:00:10) and the Mayor called the meeting to order (0:01:28).
+  Attendance: all 7 members present (per minutes; Clerk Borling called the roll, 0:01:36 to 0:01:58).
+  No votes were taken. Item rows: F1 (utility rate presentation) and Added (City Manager's update on homeless encampments, which the minutes put under the F1 heading; judgment call). No communications (0:02:04).
+  Public comment: 3 voicemails played by Deputy City Manager Chamberlain (0:02:28 to 0:07:13), matching the minutes' 3 speakers in order. Names, residency and summaries are from the minutes.
+  Commissioner comments (G) were not called separately; the questions and remarks of Commissioner Praedel, Mayor Anderson, Vice Mayor Griffin and Commissioner Cunningham are in the F1 and Added rows, so commissioner-comments.csv has headers only.
+  Agenda packet: the same as the agenda (one page with a "Page 1 of 1" footer, no attachments). The presentation slides were "filed with the papers" and are not posted.
+  Minutes: the posted copy (pages 1-2, text layer) is unsigned and the same, word for word, as the copy approved on June 21, 2021 (in that meeting's packet, pages 321-322; compared 2026-12-13).
+
+Related meeting: 2021-02-01-business (7:00 PM, same day)
