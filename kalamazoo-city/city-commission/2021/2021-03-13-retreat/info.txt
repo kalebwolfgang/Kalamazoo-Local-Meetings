@@ -1,0 +1,47 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Planning Retreat
+Date: 2021-03-13
+Scheduled start: 10:00 AM
+Called to order: 10:00 AM (per minutes)
+Adjourned: 4:06 PM (per minutes)
+Location: Electronic meeting under the Michigan Open Meetings Act as amended by PA 254 of 2020 (per minutes; the agenda says Electronic Meeting)
+
+Video: https://www.youtube.com/watch?v=6GQOxrRmJLY
+Note: the meeting starts about 1 minute and 11 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/481/files/agenda/798
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/481/files/agenda/799 (same as the agenda, no attachments; not stored separately)
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/481/files/agenda/901
+Minutes document number: none (these minutes have no document number and no item numbers in the margin)
+Minutes approved: 2021-06-21 (consent item G16, 7-0, per the June 21, 2021 minutes)
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 2035 blocks, each sentence timestamped (2042 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (2 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (4 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (6 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
+  votes.csv           one row per Commissioner per vote (0 rows), worked out from the counts and names in agenda-items.csv
+  appointments.csv    one row per board appointment or reappointment (0 rows), from the agenda item titles
+  commissioner-comments.csv one row per topic in commissioner comments (8 rows), with time and exact quote
+
+Notes:
+  Possible staff record issue: The posted minutes are not signed and their approval lines are left blank: the City Clerk's name is typed, the Mayor's "Approved by" line is blank, and "For City Commission approval on" and "Dated:" have no date (page 6). The copy approved on June 21, 2021 (consent item G16; June 21, 2021 packet pages 329-335) leaves the same lines blank and otherwise matches the posted copy word for word (compared 2026-12-13). The posted PDF was created on June 18, 2021. Only possible: a signed copy may be kept on paper.
+  Staff record issue: Slips in the minutes: "Mayor Anderson stated 2021 budget was already in place" and a closing quotation mark with no full stop before "Vice Mayor Griffin stated" (page 1); "the City could depart from that frequency Deputy City Manager Lam stated" with no full stop (page 2); "the City Commission needed to identify its priories" and "the Diversity Equity and Inclusion (DEI) priority" (pages 3 and 4); "Have an internal work session with the commissions" and "this meeting had been good example of transparent government" (page 5).
+  Possible staff record issue: F1b: The minutes list five DEI strategies (page 4). On video facilitator Demarra West read the DEI list back with "understand what housing data matters most to the community" first (moved over from the Housing list at 3:44:44), then the five the minutes give, and said "I said that we had six we actually have five" (4:38:17 to 4:38:49). Only possible: the captions do not show whether the housing data item stayed on the DEI list.
+  Possible staff record issue: F1c: The minutes list five Economic and Business Development strategies (page 5). On video Ms. West read back six, the last "Implement a youth component for business development" (5:24:10 to 5:24:41). Only possible: the captions do not show whether that item was meant to stay on the list.
+  Possible staff record issue: F1: Deputy City Manager Lam's slides (the diagrams "Goal & Actions Analysis 2022" and "Prioritization Process 2022", per minutes page 2; on video 0:10:58 to 0:16:26), the pre-retreat survey results behind the nine goal areas (27 people completed the survey, per Ms. West at 3:35:21) and the strategy spreadsheet shown on screen are not in the posted agenda packet (the agenda page only) or elsewhere on CivicClerk (checked 2026-12-13). Only possible: the minutes do not say any of it was filed with the papers.
+  Meeting name: the agenda is headed "Committee of the Whole Meeting", the Mayor called the "Committee of the whole meeting" to order (0:01:11), and every minutes page is headed "COMMITTEE OF THE WHOLE MEETING OF MARCH 13, 2021", while the minutes' first sentence calls it "A special meeting of the Kalamazoo City Commission", CivicClerk lists it as "City Commission Planning Retreat" (event 481) and the City video is titled "City Commission Retreat - March 13, 2021". The folder uses the retreat type, like the 2024 to 2026 retreats (judgment call). The February 15, 2021 Committee of the Whole preview said a retreat was being planned.
+  Meeting conditions (not a record issue): Commissioner Praedel had internet trouble (on video at 0:32:04 someone told Ms. West that Commissioner Praedel "was having internet issues" and would rejoin from a workplace; the minutes say Commissioner Praedel left at 10:35 a.m. and returned at 10:53 a.m.), and at 1:32:15 a participant's video had been stopped by the host and was restarted.
+  CivicClerk gives 1900-01-01 as the publish date of the agenda, packet and minutes, which is not a real date, so those publish dates are left blank (checked 2026-12-13). The agenda and packet PDFs carry a creation date of July 23, 2019; the minutes PDF was created on June 18, 2021.
+  An electronic meeting under the Open Meetings Act as amended by PA 254 of 2020 (per minutes), on Saturday from 10:00 a.m. The video (6GQOxrRmJLY, "City Commission Retreat - March 13, 2021") was streamed live from 10:03 AM Eastern time and runs 6:03:54 without a break in the stream; Deputy City Manager Chamberlain welcomed everyone (0:00:20) and the Mayor called the meeting to order (0:01:11). Recesses (per minutes): 11:15 to 11:35 a.m., 12:36 to 1:37 p.m. and 2:42 to 2:52 p.m. The meeting adjourned at 4:06 p.m. (per minutes; 6:03:35 on video).
+  Attendance: all 7 present (per minutes); Commissioner Praedel left at 10:35 a.m. and returned at 10:53 a.m. (per minutes; vote override file). No votes were taken: the priorities were narrowed by thumbs-up counts that the minutes record only as "By consensus", so votes.csv has headers only (judgment call).
+  Agenda items: one printed work session item (F1, Discussion of Future Goals and Priorities), split into F1 (opening) and F1a to F1e (the four priorities and the next steps), following the minutes' headings (judgment call). No communications, special agenda items or Committee of the Whole items.
+  Public comment: 2 voicemails played by Deputy City Manager Chamberlain (0:02:10 and 0:03:32), matching the minutes' 2 speakers in order: Mattie Jordan-Woods (City resident) and Robin (a non-resident, per minutes).
+  Commissioner comments: 8 topic rows from Commissioners Praedel, Cunningham and Hess, Vice Mayor Griffin and Mayor Anderson, as the minutes list them; on video these were "next steps" turns that Ms. West asked each Commissioner for (5:54:50 to 6:03:35). Commissioner Knott had none (5:59:05). Commissioner Urban's next-step turn (5:53:45) is not in the minutes' comments and is noted under F1e.
+  Guest: facilitator Demarra West of Change Agent Consulting (per minutes; captions "deara West") was added to the roster.
+  Agenda packet: the same as the agenda (one page with a "Page 1 of 1" footer, no attachments).
+  Minutes: pages 1-7 (text layer); page 7 holds only "This page was left blank intentionally." Approved June 21, 2021 (G16).
