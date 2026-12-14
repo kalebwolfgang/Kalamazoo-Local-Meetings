@@ -2,7 +2,7 @@ Corrections and typed-in pages for the February 1, 2021 Business Meeting agenda 
 All checks against the page images were done on 2026-12-13.
 
 The text is from the PDF's text layer except the pages below. Pages 1-5 are the agenda (see ../agenda.txt).
-Every page was compared with a text reading of its page image (200 dpi), listing words found in only one of the two; apart from the pages below, the differences were reading slips, map and chart labels, and words joined by hyphens. Every page was also checked for lines whose digits are missing from the text layer (none found).
+Every page was compared with a text reading of its page image (200 dpi), listing words found in only one of the two; apart from the pages below, the differences were reading slips, map and chart labels, and words joined by hyphens. Every page was also checked for lines whose digits are missing from the text layer (none found). In the second-pass audit (2026-12-13) every page's text was compared word for word with the PDF text again, and every page's numbers with a fresh reading of the page image (250 dpi); the only numbers missing from the text were misreadings in the fresh reading. The typed-in pages (18, 25, 106, 107, 111) were compared with the fresh reading too.
 
 Scanned pages, read against the page image and corrected:
   pages 18 and 106 (MDOT cover letters of January 4, 2021 for contracts 20-5496 and 20-5471): typed in from the page images, following the checked letter of the same MDOT form in the December 21, 2020 packet (page 9); each has a doubled Kalamazoo City Clerk "RECEIVED" stamp with initials.
@@ -22,7 +22,7 @@ Text layer fixes:
   pages 121 and 123: joined-letter characters ("Oﬃce") written as plain letters so they can be searched. The text layer of page 121 (and the same map on page 123) also holds the letters "ull" and "G" beside the legend, which the page does not show; noted in the map summary and left in the text.
 
 Map summaries (added 2026-12-13):
-  page 121 (PC Case 2021.02 proposed Eastside zoning), page 122 (2025 Master Plan Future Land Use map) and page 123 (the flyer's copy of the page 121 map).
+  page 121 (PC Case 2021.02 proposed Eastside zoning), page 122 (2025 Master Plan Future Land Use map) and page 123 (the flyer's copy of the page 121 map). In the second-pass audit the page 121 and 122 summaries were rewritten from the maps at full size (200 dpi) so they use only the street names the maps show, and the page 122 summary's placement of the R2-Residential, Commercial and Urban Edge areas was corrected.
 
 Picture notes added:
   page 139 (Water rate report cover): the City logo and a blue background picture.
