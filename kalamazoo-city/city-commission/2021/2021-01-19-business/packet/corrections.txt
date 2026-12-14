@@ -1,0 +1,40 @@
+Corrections and typed-in pages for the January 19, 2021 Business Meeting agenda packet (268 pages)
+All checks against the page images were done on 2026-12-13.
+
+The text is from the PDF's text layer except the pages below. Pages 1-5 are the agenda (see ../agenda.txt).
+Every page was compared with a text reading of its page image (200 dpi), listing words found in only one of the two. Apart from the pages below, the differences were misreadings in the new reading, small print the new reading missed (drawing title blocks on pages 150-178, the wind-direction table on page 167, the blue heading bar on page 104), and the cramped closing lines on page 125, which are in the text and on the page. No page holds words hidden under a picture. pdfplumber found characters placed outside the page only on pages 180, 228 and 229, and they are spaces.
+
+Scanned pages, read against the page image and corrected:
+  page 56 (G6 Exhibit A site plan): a low-resolution picture; typed in with a map summary. The acreage figures in the parcel labels are too blurry to read and are not typed in.
+  pages 73-74 (G10 purchase agreement and valuation statement): photographs of paper pages, taken at an angle; typed in from the page images (the software reading was close; line breaks and the table at the foot of page 74 fixed). The figures check: 4,281 square feet at $2.00 is $8,562; $2.00 a square foot is $87,120 an acre; $176,721 over 2.502 acres is $70,631.89 an acre, or $1.62 a square foot (checked by script).
+  pages 238-242 (I1a Attachment, Tree Committee minutes of October 6, 2020): read against the images; put back "ALL TO ORDER" (the original's own spelling), "INTRODUCTION OF GUESTS", "APPROVAL OF MINUTES (September 8 , 2020)", "F. NEW BUSINESS", paragraph breaks, "species", en dashes in the headings, and the handwritten signature lines and dates (12-3-2020 and 12/3/2020) on page 242. The original's own wording is kept ("de-commissions", "orders" for odors, "suggest", "gater bags", "he saw now rot", "Committee Member Committee Nichols").
+  page 243: a blank scanned page with a few specks.
+
+Typed in by hand from the page image:
+  pages 162-163 (RK Figures 2 and 3, blank scentometer field forms stored as pictures): the forms are the same as the September 21, 2020 packet pages 57-58; the typed text was copied from there after every row was checked against these page images.
+  page 136 (Graphic Packaging cover letter): the H2S concentration table at the top is a picture; typed as rows. Its counts add up to the 624 total, which matches the text on page 135.
+  pages 202-210 (RK Odor Characterization sheets): the "Specific Odor Descriptor Histogram" on each sheet has no labels in the PDF text. The descriptor names were typed from the page images (170 dpi), and each bar height was measured from the bars drawn in the PDF (pdfplumber) and matched to the image; every bar is a multiple of 12.5 percent. Pages 209 and 210 repeat the tables and histograms of pages 202 and 203 (see the audit row).
+  pages 227, 230, 233, 237, 244, 249 and 257 (appendix cover pages of the Odor Task Force report): the split marked them as having no text; their text layer holds the heading, a page number and the footer, now written out.
+
+Text layer fixes:
+  pages 22-25 (G4 PGJ Development PILOT proposal): the PDF text drops the letters "ti" (written as "R", or as "," in the bold headings), "tt" (written as "c", in the two web links) and "ft" (written as "k", in "shift"), and uses joined-letter characters for "ff", "fi" and "ffi". All were put back and checked against the page images. Words the original prints that way are kept ("9- -1br", "1 9,000 square foot", "Ignertia").
+  page 264 (J1 City Attorney memo): the letter-spaced header "C i t y of K a l a m a z o o" is written "City of Kalamazoo" so it can be searched.
+  index.csv: the splitting tool's one-column CSV tables for H1e (golf rates) and H1f (CPED fee schedule) were removed, since they do not keep the columns; the text files hold the full tables.
+
+Map summaries (added 2026-12-13):
+  page 56 (G6 site plan), page 60 (G7 NEZ map), page 174 (RK Figure 1, sampling locations), pages 150-151 (RK Figures 1A and 1B in the November 2020 results) and pages 160-161 (RK Figures 1A and 1B in the July 6, 2020 plan; the summaries come from the September 21, 2020 packet pages 55-56 and were checked against these images).
+
+Picture notes added:
+  page 14 (G3 certificate) and page 55 (G6 Honigman letter): handwritten signatures. Page 52: the Honigman letterhead.
+  page 22 (G4 proposal): the PGJ Development logo and a building rendering.
+  page 131 (Odor Task Force report cover), pages 175-179 (sampling site photos), pages 164-165 (olfactometer drawings, the same as the September 21, 2020 packet pages 59-60).
+  pages 138 and 220: PDF file icons for files attached inside the report.
+  pages 172, 181, 225 and 250: handwritten signatures (Darina Demirev, Suresh M. Relwani, John V. Byl and Steven C. Kohl, Michael A. Sanders); page 250 also has the MSU Extension seal and logo.
+  page 259 (City Clerk's Report): the City seal.
+  pages 211-219: note on the "MWRD" client field (see the audit row).
+
+Pages copied from or matching earlier packets:
+  pages 153-165 (RK Odor Investigation Plan, July 6, 2020) are the same document as the September 21, 2020 packet pages 48-60; this packet has its own text layer for them, so only the picture pages (162-165) and the map summaries (160-161) were taken from the earlier packet, after checking.
+  Several pages follow earlier versions of the same documents (the 2020 budget resolution and fee schedules in the January 21, 2020 packet, the 530 S. Rose PILOT resolution in the March 16, 2020 packet); they have their own text layers and were not copied.
+
+Pages with little text that are complete as they are: 4 (end of the agenda), 28, 48, 51, 91 and 268 (resolution certificates and signature lines), 100 and 104 (budget tables), 127, 134 (report divider), 139, 149, 152, 153, 159, 166, 168, 169, 173, 180 and 201 (report and appendix covers).
