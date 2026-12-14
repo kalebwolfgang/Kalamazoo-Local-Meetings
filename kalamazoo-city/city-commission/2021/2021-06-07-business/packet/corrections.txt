@@ -1,0 +1,34 @@
+Corrections and typed-in pages for the June 7, 2021 Business Meeting agenda packet (242 pages)
+All checks against the page images were done on 2026-12-14 unless a page note gives another date.
+
+The text is from the PDF's text layer except the pages below. Pages 1-5 are the agenda (see ../agenda.txt).
+Every page was rendered at 200 dpi and its words and numbers were compared with a fresh reading of the page image. The differences were reading slips (the City seal and letterhead of the agenda reports, table lines, drawing linework), plus the Consumers Energy logos on pages 122, 123, 126, 130 and 133, which are pictures and are now noted on those pages. No page holds joined-letter characters, soft hyphens or a text layer made from a scan (pdffonts).
+The bookmark for G22 is titled "22. 245 N Rose St" (logged as a packet mistake).
+
+G7 Sun Valley conservation easement (pages 22-31):
+  pages 22-27: the EGLE conservation easement form uses fonts with no text mapping, so the PDF text is a string of symbols; the pages were typed in by hand from the page images (read at 200 and 300 dpi), with the filled-in entries and the circled choices marked "circled:".
+  pages 28-31: Exhibits A to D (City Engineering Division sheets) typed with map summaries. The easement area worked out from the sheet 2 corner coordinates is about 17,400 square feet against the 17,856 square feet printed (logged with the 0.356 acre figure as a possible packet mistake).
+
+G10 Harrison Circle PILOT (pages 45-59): the same pages as the March 16, 2020 Business Meeting packet pages 155-169 (compared as text and as page images at 40 and 150 dpi; identical apart from the packet footer). The typed pages, map summaries and page notes were copied with tools/copy_typed_pages.py (offset -110), and page references inside the notes were renumbered.
+
+G13 Echols revocable license (pages 78-80): scanned pages read against the page images; the page 80 exhibit typed with a map summary. The signer's name is noted as read from the signature ("Shenise Whitley", not confirmed).
+
+G14 ACD.net innerduct exchange agreement (pages 83-119): scanned pages. The agreement follows the same form as the 123.Net agreement in the April 5, 2021 packet (G10), so the text read by software was lined up with that checked text and every difference was looked at on the page image; the differences that are in the scan were kept (term lengths, names, routes, signature blocks). The signature blocks, Exhibit D contact page and the exhibit forms (pages 106, 108, 110, 112) were typed in by hand. Maps on pages 107, 109, 111, 113 and 114 were typed with map summaries.
+
+G15 Consumers Energy lighting (pages 122-133): page 123 check boxes marked from the image; page 124 invoice and page 125 payment page typed in (their labels are pictures); page 129 electric construction drawing typed with a map summary (contact phone numbers left out).
+
+G16 snow melt easement (pages 143-149): sketch sheets typed with map summaries (pages 143, 145, 146, 148); page 144 is blank apart from its page number; page 147 description read against the image; page 149 Exhibit B (a small picture of printed text) typed from an enlarged copy. The description on page 147 was worked through by script: it closes, and its area is about 5,403 square feet against the 5,404 printed; the outline before its two exceptions is about 6,318 square feet, the figure on sheet 1. The page 148 description (95 square feet) was checked the same way.
+
+G17 sidewalk easement (pages 156-157): page 156 is the same Exhibit B picture as page 149 (titled EXHIBIT A -- DEVELOPER PROPERTY) and takes its typed text; page 157 sketch typed with a map summary (257 square feet, 0.006 acres; job number read at 400 dpi).
+
+G18 encroachment easement (pages 165-167): page 165 is the same picture as page 149 and takes its typed text; page 166 sketch typed with a map summary (1,585 square feet); page 167 rendering's labels typed in.
+
+G20 and G21 nomination reports (pages 172 and 176): the City seal is a picture; the Clerk's certification signature lines are blank (noted on the pages).
+
+G22 738 Harrison Street purchase agreement (pages 180-186): scanned pages read against the page images; list numbers, quotation marks and the missing paragraph 17 kept as printed.
+
+H2 Chapter 24 redline (pages 193-205 and 213): the same redline pages as the May 17, 2021 G9 packet pages 24-36 and 44 (compared as text and page images); the marked pages were copied with tools/copy_typed_pages.py (offset +169). See the May 17, 2021 corrections.txt for how they were marked.
+
+Other notes: page 68 (G11 Brownfield Redevelopment Authority resolution) carries the Recording Secretary's signature as a picture (noted on the page); page 163 opens with the line "[SIGNATURE AND NOTARY PAGES BELOW.]" as printed.
+
+Map summaries (added 2026-12-14): pages 28-31, 48, 49 and 51 (copied), 80, 107, 109, 111, 113, 114, 129, 143, 145-148, 157, 166 and 167.

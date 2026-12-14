@@ -1,0 +1,43 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Committee of the Whole
+Date: 2021-06-07
+Scheduled start: 5:00 PM
+Called to order: 5:00 PM (per minutes)
+Adjourned: 6:18 PM (per minutes)
+Location: Electronic meeting under the Michigan Open Meetings Act as amended by PA 254 of 2020 (per minutes; the agenda says Electronic Meeting)
+
+Video: https://www.youtube.com/watch?v=Ku4LghA2hO0
+Note: the meeting starts about 1 minute and 16 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/493/files/agenda/878
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/493/files/agenda/879 (same as the agenda, no attachments; not stored separately)
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/493/files/agenda/1081
+Minutes document number: none (the 2021 minutes have no document number; the item number in the margin is left unfinished: it reads "2021-00")
+Minutes approved: 2021-10-18 (item G17, moved from the consent agenda to the regular agenda and approved 7-0, Commissioner Hess and Commissioner Cunningham, per the October 18, 2021 minutes)
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 559 blocks, each sentence timestamped (562 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (1 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (2 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (6 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
+  votes.csv           one row per Commissioner per vote (7 rows), worked out from the counts and names in agenda-items.csv
+  appointments.csv    one row per board appointment or reappointment (0 rows), from the agenda item titles
+  commissioner-comments.csv one row per topic in commissioner comments (0 rows), with time and exact quote
+
+Notes:
+  Possible staff record issue: F1: City Manager Ritsema's and Deputy City Manager Chamberlain's American Rescue Plan slides, which the minutes say were "filed with the papers" (page 1), are not in the packet or on CivicClerk. This is only possible: "filed with the papers" may mean the Clerk's paper file, so it is not clear it was meant to be posted online.
+  Staff record issue: The item number in the margin of the minutes is left unfinished: it reads "2021-00" (pages 1-3), in the posted copy and in the approved copy. Slips in the same minutes: "APR funds" and "APR money" for ARP four times (pages 2-3), "hopeful there would a coordinated effort" (page 2), "thoughout the community" (page 3).
+  Possible staff record issue: The posted minutes are not signed: the Deputy City Clerk's name is typed and the Mayor's "Approved by" line is blank (page 4). Only possible: a signed copy may be kept on paper.
+  CivicClerk gives 1900-01-01 as the publish date of the agenda and packet, which is not a real date, so those publish dates are left blank; the minutes were published 2021-10-15 at 4:35 AM Eastern time (checked 2026-12-14). The minutes PDF records its creation as October 14, 2021.
+  An electronic meeting under the Open Meetings Act as amended by PA 254 of 2020 (per minutes; the agenda says Electronic Meeting). The video (Ku4LghA2hO0, "Committee of the Whole - June 7, 2021", streamed live on the City channel) runs 1:15:29; it opens on talk before the meeting (0:00:00 to 0:00:26), Deputy City Manager Chamberlain welcomed everyone (0:00:26) and the Mayor called the meeting to order (0:01:16).
+  Attendance: 6 present at the roll call (0:01:32 to 0:02:04; the captions do not show Commissioner Knott's answer); Commissioner Cunningham was absent and excused (A, voice vote). City Manager Jim Ritsema, Deputy City Manager Jeff Chamberlain, City Attorney Clyde Robinson and Deputy City Clerk Shelby Moss attended (per minutes); Deputy City Manager Laura Lam and CFO Steve Vicenzi spoke during F1.
+  Items: A (excused absence), B communications (retreat on June 12), C public comments, E1 (review of upcoming agenda items) and F1 (work session on the American Rescue Plan Local Fiscal Recovery Funds, about $38.9 million; the Commission agreed by consensus, with no vote, to a 30-day community survey). No special agenda items.
+  Public comment: 1 voicemail (Jeff Messer, on virtual meetings); name, residency and summary are from the minutes.
+  Commissioner comments (G): none (1:14:56; per minutes), so commissioner-comments.csv has headers only. The meeting adjourned at 1:15:17 (6:18 p.m. per minutes).
+  Minutes: pages 1-4; page 4 holds only the sign-off. The packet (file 879) is the agenda with a "Page 1 of 1" footer and no attachments.
+
+Related meeting: 2021-06-07-business (7:00 PM, same day)

@@ -1,0 +1,61 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Business Meeting
+Date: 2021-06-07
+Scheduled start: 7:00 PM
+Called to order: 7:00 PM (per minutes)
+Adjourned: 8:55 PM (per minutes)
+Location: Electronic meeting under the Michigan Open Meetings Act as amended by PA 254 of 2020 (per minutes; the agenda says Electronic Meeting)
+
+Video: https://www.youtube.com/watch?v=371YJLB6dgU
+Note: the meeting starts about 1 minute and 12 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/367/files/agenda/883
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/367/files/agenda/931
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/367/files/agenda/1005
+Minutes document number: none (the 2021 minutes have no document number; the item numbers in the margin are left unfinished: each reads "2021-00")
+Minutes approved: 2021-09-07 (consent item G10, 6-0 with Vice Mayor Griffin abstaining, per the September 7, 2021 minutes)
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 854 blocks, each sentence timestamped (855 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (8 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (22 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (32 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
+  votes.csv           one row per Commissioner per vote (182 rows), worked out from the counts and names in agenda-items.csv
+  appointments.csv    one row per board appointment or reappointment (5 rows), from the agenda item titles
+  commissioner-comments.csv one row per topic in commissioner comments (16 rows), with time and exact quote
+  packet/         full agenda packet split into 26 agenda items and 51 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Staff record issue: The agenda's printed action line for the consent agenda reads "approve items 1-22, postpone item 23" (agenda page 1), but the agenda lists 22 consent items and G22 is the one postponed; on video the Mayor read it the same way (0:23:11).
+  Staff record issue: G1: the contractor is "Rieth- Riely" in the agenda title and "Rieth-Riely" in the report's recommendation, but "Rieth-Riley" in the report's subject line and background (packet pages 6-7).
+  Staff record issue: G5: the two project amounts in the report ($337,488.91 and $318,052.22) add to $655,541.13, one cent more than the $655,541.12 in the title (packet page 16).
+  Staff record issue: G6: the Sun Valley Drive report says "The Stadium Drive Improvement project is scheduled to commence" (packet page 18); "A green and health City" appears in the G3, G5, G6 and G7 reports.
+  Staff record issue: G7: Exhibit D is numbered "SHEET 2 OF 4", like Exhibit B (packet pages 29 and 31). Possible staff record issue: the agreement gives about 0.356 acre while the exhibits give 17,856 square feet (0.41 acres); the agreement is dated April 30, 2021 but cites a permit issued 05/12/2021, and the State's acknowledgment line is printed for 2019 (packet pages 22-31).
+  Staff record issue: G10: the adopted resolution (21-30) names parcels 06-15-269-351 and 06-15-269-352, while the agenda, report and minutes give 06-15-269-353; the report's "$22,143 x 50 years = $1,107,165" should be $1,107,150 (packet pages 43 and 60). Possible staff record issue: the attachments repeat the 2017 NoMi proposal for 60 units from the March 16, 2020 packet (pages 45-59), the report's "averaging 60% AMI" against a unit list that averages 55%, and "at the City Hall" in the resolution for an electronic meeting.
+  Staff record issue: G11: the City resolution's certificate says "adopted by at a regular meeting held on September 8, 2020", the Authority resolution calls its May 20, 2021 meeting regular and special, and both spell "NINETH" (packet pages 65-68). Possible staff record issue: "315 E. Frank Streets" in the agenda against "316 E North Street" in the report (packet page 64); the G11 and G12 plan amendments themselves are not in the packet (Not posted).
+  Staff record issue: G12: the report says the plan was "amended in December 2021" (packet page 69). Possible staff record issue: the title's "eleven parcels" against eight parcels named and seven homes in the report.
+  Possible staff record issue: G13: the license exhibit carries no date though the license cites one dated March 2, 2021; the Echols notary line is printed 2020 beside a handwritten 4/21/21 (packet pages 78-80).
+  Possible staff record issue: G14: Exhibit A-2's route text (S. Drake Rd. from W. Michigan Ave. to KL Ave.) does not match its map, and Exhibit A-4 says Oakland Dr. and then Oakland Ave. (packet pages 106-114).
+  Possible staff record issue: G16: sheet 1 labels the snow melt easement 6,318 square feet against 5,404 in the description; sheet 2 is cut off; page 144 is blank; the sketches name a different client from the agreement (packet pages 138, 143-148).
+  Possible staff record issue: G18: the rendering labels a 1,630 square foot easement "FROM OWNER TO CITY" against 1,585 square feet granted by the City in Exhibit B (packet pages 160-167).
+  Staff record issue: G20: the nomination report gives Steve Walsh a term to December 31, 2022, the agenda, report and minutes January 1, 2022 (packet pages 170 and 172).
+  Staff record issue: G21: the nomination report gives the term end as both March 31, 2025 and March 19, 2025 (packet page 176).
+  Staff record issue: G22: the agenda report's page 2 header and the packet bookmark name "245 N Rose St" for the 738 Harrison Street sale, and the purchase agreement skips paragraph 17 (packet pages 179 and 184).
+  Possible staff record issue: H1: Chief Coakley's slides, "filed with the papers" per the minutes, are not posted. K2: Commissioner Hess's presentation notes, "filed with the papers", are not posted; the minutes say Commissioner Knott moved and Commissioner Urban seconded, while the captions name Commissioner Urban first (1:34:47).
+  Possible staff record issue: Public comment: the minutes call Ashante Collin Co-Chair of the ISAAC Anti-Racism Task Force; the captions read "the intern of isis anti-racism task force" (0:14:27, not confirmed), and the May 3, 2021 minutes call the same caller an intern for the task force.
+  Staff record issue: The item numbers in the margin of the minutes are left unfinished ("2021-00", pages 4-6) and every page header prints "Page" with no number; the minutes also carry slips such as "Painting & Mailing Services", "AACD.net", "Water Systems Advisory Council" and "ISSAC" (see audit.csv).
+  Possible staff record issue: The posted minutes are not signed: the Deputy City Clerk's name is typed and the Mayor's "Approved by" line is blank (page 9). Only possible: a signed copy may be kept on paper.
+  CivicClerk gives 1900-01-01 as the publish date of the agenda and packet, which is not a real date, so those publish dates are left blank; the minutes were published 2021-09-02 at 11:18 AM Eastern time (checked 2026-12-14). The packet PDF records its creation as August 2, 2021, after the meeting.
+  An electronic meeting under the Open Meetings Act as amended by PA 254 of 2020 (per minutes; the agenda says Electronic Meeting). The video (371YJLB6dgU, streamed live on the City channel) runs 1:53:55; Deputy City Manager Chamberlain welcomed everyone (0:00:22) and the Mayor called the meeting to order (0:01:12).
+  Attendance: all 7 present at the roll call (0:01:28 to 0:02:00). City Manager Jim Ritsema, City Attorney Clyde Robinson and Deputy City Clerk Shelby Moss attended (per minutes); Public Services Director James Baker spoke on G3 and Public Safety Chief Vernon Coakley presented H1.
+  Items: invocation by Pastor Kenny Bryant; no guests and no proclamations. C: G3 (Kalamazoo Oil biodiesel pilot) moved to the regular agenda at Commissioner Urban's request; D: City Manager Ritsema announced the June 12, 2021 retreat. Consent G1, G2 and G4 to G21 approved 7-0 and G22 (738 Harrison Street sale) postponed to June 21, 2021, one roll call; G3 approved 7-0; H1 Victim Advocate-Social Services Coordinator position 7-0; H2 Chapter 24 pawnbroker ordinance adopted (Ordinance 2031) 7-0; K1 For the People Act resolution (21-33) 7-0; K2 resolution opposing Senate Bill 218 (21-34) 7-0. No hearings; the City Manager had no report.
+  Public comment: 8 voicemails (Mark Sloan, Jeremy Terpening, Dick Shultz, Al Dixon, Maggie Adams, Jeff Messer, Ashante Collin, Shona Espinoza); names, residency and summaries are from the minutes. Every one of the 8 was played as general public comment.
+  Commissioner comments: Commissioner Urban and Commissioner Cunningham had none; Commissioner Knott, Commissioner Praedel, Commissioner Hess, Vice Mayor Griffin and the Mayor spoke. The Mayor's account of a recent shooting is not quoted. The meeting adjourned at 1:53:55 (8:55 p.m. per minutes).
+  Minutes: pages 1-9 (counted; the page headers print no numbers).
+
+Related meeting: 2021-06-07-committee-of-the-whole (5:00 PM, same day)
