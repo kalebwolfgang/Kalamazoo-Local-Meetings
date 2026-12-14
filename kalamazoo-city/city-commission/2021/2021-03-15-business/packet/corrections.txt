@@ -1,0 +1,23 @@
+Corrections and typed-in pages for the March 15, 2021 Business Meeting agenda packet (176 pages)
+All checks against the page images were done on 2026-12-13.
+
+The text is from the PDF's text layer except the pages below. Pages 1-6 are the agenda (see ../agenda.txt).
+Every page's words and numbers were compared with a fresh reading of the page image (250 dpi), both ways; apart from the pages below, the differences were reading slips, words printed white on colored table headings (pages 55-64), and the sideways column headings of page 126. No page holds joined-letter characters, dropped letter pairs, soft hyphens or a text layer made from a scan. Words in color were listed on every page (pdfplumber): blue links (pages 6, 155), blue table headings and figures, the blue edit on page 98 (noted there) and colored letterheads; none marks a redline.
+
+Scanned pages, read against the page image and typed in:
+  pages 74-78 and 81-85 (G5, the township and village resolutions approving the Water Services Agreement): typed in from the page images, with handwritten entries in [handwritten: ...] marks and signatures as [signed]. One handwritten "aye" name on page 81 is not clearly readable and is typed as it looks.
+  page 52 (G5, the "Appendix A" cover): checked; it holds only the heading and a document number.
+  pages 143, 145 and 148 (G10, the vacation application, petition and affidavit): typed in from the page images.
+
+Map, drawing and picture pages (labels typed in by hand, with a "Summary:" line):
+  page 21 (G4 neighborhood context map), page 53 (G5 Appendix A water service area map), pages 113, 114 and 116 (G7 Google Earth screenshot and two AFRY drawings, stored sideways; read turned upright), page 115 (G7, blank but for the "ROUGH DRAFT" mark and the page number), page 144 (G10 survey sheet and legal description), pages 146 and 147 (G10 scanned plats; the handwritten certificates are only partly readable and are not typed in).
+
+Map summaries added (text layer kept):
+  pages 94 and 95 (G6 lease exhibit drawings A-1/A and A-2/A), pages 149 and 150 (G10 aerial and zoning maps).
+
+Repeated pages:
+  pages 7-10 (E1) are the same as the March 1, 2021 packet pages 11-14 (G4) apart from the item letter and dates; nothing there was typed in.
+  pages 157-170 (H2) are the same as the March 15, 2021 Committee of the Whole packet pages 2-15 apart from the item label (D.1. there, H.2. here); the checked text of page 158 (four words cut off on the printed page by the edge of their text box, given in [cut off on the page: ...] marks) was copied with tools/copy_typed_pages.py.
+
+Notes added (text layer kept):
+  pages 73, 79, 80, 119, 123, 126, 127, 131-136 and 98: pictures in the PDF (law firm logo, signatures, the Kalamazoo Community Foundation letterhead, which is missing from the PDF text and is typed in the note, City seals and the City Clerk's signature), the "ROUGH DRAFT" mark and margin comments of the G7 easement draft, and the layout of the two Foundation for Excellence tables.

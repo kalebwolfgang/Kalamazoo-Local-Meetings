@@ -1,0 +1,11 @@
+Corrections and typed-in pages for the March 15, 2021 Committee of the Whole agenda packet (15 pages)
+All checks against the page images were done on 2026-12-13.
+
+The text is from the PDF's text layer. Page 1 is the agenda (see ../agenda.txt).
+Every page's words were compared with a fresh reading of the page image (300 dpi), both ways; apart from page 3 below, the differences were reading slips. No page holds joined-letter characters, dropped letter pairs, scanned pages or a text layer made from a scan. No page was typed in by hand.
+
+Notes added:
+  page 3 (D1 agenda report, page 2): four words are cut off on the printed page by the edge of their text box (the page shows "provi", "be", "proje" and "we"); the PDF text holds the whole words, and the hidden letters are given in [cut off on the page: ...] marks.
+
+Other:
+  The packet bookmark for attachment 2 reads "Chapter 12 Emergency Mangement Ordinance", as printed; the attachment file name keeps that spelling.

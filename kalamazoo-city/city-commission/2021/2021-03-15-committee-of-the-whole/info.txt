@@ -1,0 +1,49 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Committee of the Whole
+Date: 2021-03-15
+Scheduled start: 5:00 PM
+Called to order: 5:00 PM (per minutes)
+Adjourned: 6:26 PM (per minutes)
+Location: Electronic meeting under the Michigan Open Meetings Act as amended by PA 254 of 2020 (per minutes; the agenda says Electronic Meeting)
+
+Video: https://www.youtube.com/watch?v=H9LVCtiR2Ao
+Note: the meeting starts about 1 minute and 39 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/455/files/agenda/800
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/455/files/agenda/801
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/455/files/agenda/1112
+Minutes document number: none (the 2021 minutes have no document number; the item number in the margin is left unfinished, "2021-00")
+Minutes approved: not recorded (the minutes say "For City Commission approval on May 3, 2021"; the May 3, 2021 consent item G8 approved minutes of "March 15", but its packet holds only the Business Meeting minutes for that date; no later Business Meeting agenda through January 3, 2022 lists these minutes; checked 2026-12-13)
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 648 blocks, each sentence timestamped (650 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (1 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (2 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (3 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
+  votes.csv           one row per Commissioner per vote (7 rows), worked out from the counts and names in agenda-items.csv
+  appointments.csv    one row per board appointment or reappointment (0 rows), from the agenda item titles
+  commissioner-comments.csv one row per topic in commissioner comments (0 rows), with time and exact quote
+  packet/         full agenda packet split into 1 agenda items and 2 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Possible staff record issue: The record does not show that these minutes were approved. They end "For City Commission approval on May 3, 2021" and "Dated: May 3, 2021" (page 5), and the May 3, 2021 consent item G8 approved "the minutes from the City Commission meetings on February 15, March 1, March 15, and April 19, 2021" (7-0), but the May 3, 2021 agenda packet holds only the March 15, 2021 Business Meeting minutes for that date (pages 64-73), not these. The posted PDF was created and published on November 1, 2021, and no later Business Meeting agenda from May 17, 2021 to January 3, 2022 lists these minutes for approval (the November 8, 2021 item B1 approves Committee of the Whole minutes from June to October 2021 only; checked 2026-12-13). Only possible: G8 names "March 15" without saying which of the two meetings that day it covers.
+  Possible staff record issue: The posted minutes are not signed: the City Clerk's name is typed and the Mayor's "Approved by" line is blank (page 5). Only possible: a signed copy may be kept on paper.
+  Staff record issue: D1: The item number in the margin is left unfinished: it reads "2021-00" (pages 1-3). Slips in the same minutes: "City Manager indicated other potential CoW topics" with no name (page 3), and a comma where a sentence ends after "Texas Township" (page 3).
+  Staff record issue: D1: The ordinance in the packet (pages 4-15) has typing slips: "MANAGEMENT COODINATOR" in its title (page 4), "The COVOD-19 virus" and "has the issued Emergency Orders" (page 4), "the exercise the authority" (page 5), "series or attacks" (page 5), "who shall is an individual" (page 9), "widespread of severe damage injury" (page 10), "recission" (page 11) and "the purposes states in the provision" (page 15). The agenda report (pages 2-3) has "provide authority for the Mayor may issue a declaration" (page 2) and "used as templates and well as a model ordinance" (page 3). The packet bookmark for the ordinance reads "Chapter 12 Emergency Mangement Ordinance".
+  Staff record issue: D1: Two sections of the ordinance are numbered 12-16: "§12-16 Liability" (page 14) and "§ 12-16 Interfering with or impersonation of civil defense personnel; disobeying emergency rules" (page 15).
+  Possible staff record issue: D1: The ordinance's section numbers skip from "§ 12-6" (page 9) to "§12-10" (page 10); there are no sections 12-7 to 12-9. Only possible: the numbers may have been left open on purpose.
+  Staff record issue: D1: On packet page 3 (the agenda report's second page) four words are cut off on the printed page by the edge of their text box: the page shows "provi", "be", "proje" and "we" for "provide", "best", "project." and "were"; the PDF text holds the whole words.
+  CivicClerk gives 1900-01-01 as the publish date of the agenda and packet, which is not a real date, so those publish dates are left blank; it gives 2021-11-01 for the minutes (checked 2026-12-13). The agenda PDF carries a creation date of July 23, 2019, the packet PDF March 11, 2021, and the minutes PDF November 1, 2021.
+  An electronic meeting under the Open Meetings Act as amended by PA 254 of 2020 (per minutes; the agenda says Electronic Meeting). The video (H9LVCtiR2Ao, "Committee of the Whole - March 15, 2021") was streamed live from 5:00 PM Eastern time; Deputy City Manager Chamberlain welcomed everyone (0:00:33) and the Mayor called the meeting to order (0:01:39).
+  Attendance: all 7 present at the roll call (0:01:39 to 0:02:04, every answer heard in the captions). Deputy City Attorney Richard Cherry attended in place of City Attorney Robinson, who had a family emergency (0:05:36).
+  Items: D1 (first reading of the Chapter 12 emergency management ordinance, 7-0 roll call), E1 (review of upcoming agenda items and Committee of the Whole topics) and F1 (Area-Wide Water Services Agreement presentation). No communications (the Mayor went from the roll call to public comment, 0:02:11).
+  Public comment: 1 voicemail (Jeff Messer, 0:02:38), played by Deputy City Manager Chamberlain; name, residency and summary from the minutes.
+  Commissioner comments (G): the Mayor asked for comments and saw none (1:25:35 to 1:25:52), so commissioner-comments.csv has headers only.
+  Minutes: pages 1-6; page 6 holds only "This page was left blank intentionally." See the first note on approval.
+
+Related meeting: 2021-03-15-business (7:00 PM, same day)
