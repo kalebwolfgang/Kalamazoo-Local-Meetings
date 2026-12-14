@@ -1,0 +1,31 @@
+Corrections and typed-in pages for the February 15, 2021 Business Meeting agenda packet (339 pages)
+All checks against the page images were done on 2026-12-13.
+
+The text is from the PDF's text layer except the pages below. Pages 1-4 are the agenda (see ../agenda.txt). Soft hyphens in the text layer were written as plain hyphens (also in index.csv).
+Every page's numbers were compared with a fresh reading of the page image (250 dpi), and every page's words with the same reading, both ways; apart from the pages below, the differences were reading slips, map and chart labels, curly apostrophes, and the notes added here. The flagged table figures on pages 119, 132 and 135 were checked on the page image: the text layer is right and the fresh reading was wrong.
+
+Pages repeated from the February 1, 2021 packet (compared page by page: text with page numbers taken out, and the page images; typed pages, notes and map summaries copied with tools/copy_typed_pages.py, which fixes the "Page N of M" footers):
+  pages 9-24 (E1 attachments: zoning maps, flyer, KLB letter of support, ordinance, zoning table, Planning Commission draft minutes) = February 1 pages 121-136. The map summaries on pages 9, 10 and 11 and the blank-page note on page 13 come from that packet (the summaries were rewritten in its audit). The flyer summary's page reference was changed from page 121 to page 9.
+  pages 240-304 (H2 water rate report and ordinance) = February 1 pages 138-202, and pages 306-339 (H3 wastewater rate report and ordinance) = February 1 pages 204-237. The picture pages 267 and 314 ("Report Tables") come from that packet; as there, the City logo and background picture on page 241 and the Foster Group logo and Bart Foster's signature on page 242 are pictures (not typed). The Foster Group report tables were checked in the February 1 audit.
+  The agenda reports were not repeated word for word: E1 (pages 5-8) was revised from the February 1 G5 report (dates, "adopt", one RD19 bullet moved), and H2 and H3 (pages 239 and 305) differ only in their item label and date.
+
+Scanned pages, read against the page image and corrected:
+  pages 87-89 (G11, Irving S. Gilmore Foundation grant letter 2021-038, DocuSign envelope F07BB55B-EBFA-4618-BC64-DABAF8C51D89): typed in from the page images; the Foundation logo, signature and date "1/29/2021" (Richard M. Hughey, Jr.) are marked; the grantee signature line is blank. $622,350 + $65,470 = $687,820, the amount in the agenda title.
+  pages 94-95 (G13 purchase agreement): photographs of paper pages taken at an angle; they are new photographs of the same pages as the January 19, 2021 packet pages 73-74, so the text checked for that packet was used, with this packet's notes and footers, after a check against these images.
+  pages 96-97 (G13, DLZ Exhibit, sheets 2 of 2 and 1 of 2, dated Aug. 10, 2020): new in this packet; photographs of a drawing sheet taken at an angle; the description (page 96) and the drawing's labels (page 97) typed in from the page images, with a map summary on page 97. The description closes within 0.01 foot and gives about 4,282 square feet against the 4,281 in the title (worked by script).
+  pages 166-167 (H1, a blank survey form): typed in from the page images.
+
+Typed in by hand from the page image:
+  page 152 (H1, Table 2: Gender): the chart figures (Total 690, Not Reported 17, Other 4, Male 223, Female 446) are pictures; typed in the page note.
+  page 238 (H1): blank apart from the packet footer; the text layer was empty.
+
+Map summaries (added 2026-12-13, from the maps read at 200 dpi):
+  page 228 ("Loans Originated - City of Kalamazoo View"), page 229 ("Loans Originated - Kalamazoo County View"), page 235 (case map k1800133CD) and page 236 (case maps k1800133EF and k1800133UV), all in the Fair Housing Center of Southwest Michigan testing report inside H1.
+
+Picture notes added (photos and logos described from the page images at 100 dpi; the logo words are not in the PDF text):
+  pages 146, 147, 168, 169 and 220 (logos of Truth, Racial Healing & Transformation Kalamazoo, the City, the Fair Housing Center of Southwest Michigan, MDCR and ISAAC); pages 148, 150, 155, 157, 162 and 165 (photos in the survey supplement).
+
+Checks that found no change needed:
+  page 157 (Table 7a): each of the nine bar sets adds to 99.9% or 100% (checked by script).
+  page 162 (Table 11) and page 152 (Tables 2 and 4): checked against the page images and by script; the figures that do not add up are in the page notes and in audit.csv.
+  The packet text was searched for joined-letter characters (fi, ff, fl), soft hyphens and dropped letter pairs ("ti", "tt"): none left.

@@ -1,0 +1,45 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Committee of the Whole
+Date: 2021-02-15
+Scheduled start: 5:00 PM
+Called to order: 5:00 PM (per minutes)
+Adjourned: 5:51 PM (per minutes)
+Location: Electronic meeting under the Michigan Open Meetings Act as amended by PA 254 of 2020 (per minutes; the agenda says Electronic Meeting)
+
+Video: https://www.youtube.com/watch?v=U0kneb-gf4w
+Note: the meeting starts about 1 minute and 4 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/428/files/agenda/767
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/428/files/agenda/773 (same as the agenda, no attachments; not stored separately)
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/428/files/agenda/810
+Minutes document number: none (the 2021 minutes have no document number; the item number in the margin is left unfinished, "2021-00")
+Minutes approved: 2021-05-03 (consent item G8, 7-0, per the May 3, 2021 minutes)
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 366 blocks, each sentence timestamped (368 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (1 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (3 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (3 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
+  votes.csv           one row per Commissioner per vote (7 rows), worked out from the counts and names in agenda-items.csv
+  appointments.csv    one row per board appointment or reappointment (0 rows), from the agenda item titles
+  commissioner-comments.csv one row per topic in commissioner comments (0 rows), with time and exact quote
+
+Notes:
+  Staff record issue: The posted minutes are not the copy the City Commission approved: they end "For City Commission approval on April 5, 2021" and, under the blank Mayor's signature line, "Dated: April 5, 2021" (page 3), but the Commission approved the minutes on May 3, 2021 (consent item G8, 7-0), and the approved copy in the May 3, 2021 agenda packet (pages 44-47) reads "May 3, 2021" in both lines; otherwise the two copies match word for word (compared 2026-12-13). The April 5, 2021 Business Meeting agenda (CivicClerk file 827) has no item to approve minutes (checked 2026-12-13).
+  Possible staff record issue: The posted minutes are not signed: the City Clerk's name is typed and the Mayor's "Approved by" line is blank (page 3); the posted PDF was created on March 15, 2021, before the May 3, 2021 approval. Only possible: a signed copy may be kept on paper.
+  Staff record issue: F1: The item number in the margin is left unfinished: it reads "2021-00" (pages 1-2), in the posted copy and in the approved copy. Slips in the same minutes: "**Commission Cunningham arrived at 5:04 p.m.", "There we no objections" and "In response to a question from Commissioner Hess Ms. Fullerton stated" (pages 1-2).
+  Possible staff record issue: E1: Deputy City Manager Chamberlain previewed the Business Meeting agenda from slides (0:32:46 to 0:43:21) and said the slides would be made available to the public beforehand next time (0:33:02). The slides are not in the posted agenda packet, which is only the agenda, and CivicClerk lists no other file for this meeting (checked 2026-12-13). This is only possible: the minutes do not say the slides were filed with the papers, and the slides were mostly the Business Meeting agenda.
+  CivicClerk gives 1900-01-01 as the publish date of the agenda, packet and minutes, which is not a real date, so those publish dates are left blank (checked 2026-12-13). The agenda and packet PDFs carry a creation date of July 23, 2019; the minutes PDF was created on March 15, 2021.
+  An electronic meeting under the Open Meetings Act as amended by PA 254 of 2020 (per minutes). The video (U0kneb-gf4w, "Committee of the Whole Meeting - February 15, 2021") was streamed live from 5:01 PM Eastern time; Deputy City Manager Chamberlain welcomed everyone (0:00:10) and the Mayor called the meeting to order (0:01:04).
+  Attendance: 5 members present at the roll call (0:01:11 to 0:01:36); Commissioner Urban arrived at 5:03 p.m. and Commissioner Cunningham at 5:04 p.m. (per minutes; the captions do not show when they joined; Commissioner Cunningham first speaks at 0:22:03). Item A, the motion to excuse their absences (Hess/Praedel, voice vote), counts both as absent (vote override file).
+  Items: A (excusal), F1 (accessible public meetings, taken first at the Mayor's request) and E1 (review of the Business Meeting agenda and upcoming meetings). No votes besides the excusal. No communications (0:02:16).
+  Public comment: 1 voicemail (Jeff Messer, 0:02:55), played by Deputy City Manager Chamberlain; name, residency and summary from the minutes.
+  Commissioner comments (G): the Mayor asked for comments and saw none (0:48:37 to 0:48:54), so commissioner-comments.csv has headers only.
+  Agenda packet: the same as the agenda (one page with a "Page 1 of 1" footer, no attachments).
+  Minutes: pages 1-4; page 4 holds only "This page was left blank intentionally." Approved May 3, 2021 (G8); see the first note for how the posted copy differs from the approved copy.
+
+Related meeting: 2021-02-15-business (7:00 PM, same day)
