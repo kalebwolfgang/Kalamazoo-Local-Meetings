@@ -1,0 +1,25 @@
+Corrections and typed-in pages for the June 21, 2021 Business Meeting agenda packet (340 pages)
+All checks against the page images were done on 2026-12-14 unless a page note gives another date.
+
+The text is from the PDF's text layer except the pages below. Pages 1-5 are the agenda (see ../agenda.txt).
+Every page was rendered at 200 dpi and its words and numbers were compared with a fresh reading of the page image, both ways. Apart from the pages below, the differences were reading slips (letterheads, table lines, map labels, drawing linework and the dotted leader lines of the plan's contents). No page holds joined-letter characters, soft hyphens, or the dropped "ti", "tt" and "ft" letters of Word text layers.
+
+E1 DWRF project plan (pages 8-52): the same pages as the April 19, 2021 packet pages 7-51 (that meeting's E1), compared by text and as page images (no differences outside the footer). The checked and typed pages, map summaries and picture notes were copied with tools/copy_typed_pages.py (offset 1), and page references inside the notes were renumbered. New on 2026-12-14: the plan's section numbers (1.1, 1.1.1, 1.5.7.2 and so on) are part of the Word heading style and are missing from the PDF text on pages 9-21, both in the contents (pages 9-10) and in the headings (pages 11-21); they were put back from the page image and noted on each page. (The April 19, 2021 copy of these pages lacks them too.)
+
+G7 Northside rezoning (pages 65-81): page 68 (Brownfield Redevelopment Authority letter) has its seal, signature and City logo band noted; page 71 (the second page of the Northside flier, with a zoning map) and page 81 (the proposed zoning map) have map summaries; the text layer holds their labels.
+
+G8 Wall Street rezoning (pages 82-101): the three Wightman survey sheets (pages 96-98) have text layers; sheets 1 and 2 have map summaries. The four legal descriptions (the remainder of 1100 S. Rose Street and Parcels A, B and C) were worked through by script: each closes within 0.02 foot and encloses about 1.36, 0.115, 0.115 and 0.121 acre, matching the areas printed. Pages 99-101 (aerial, current zoning, future land use) have map summaries.
+
+G9 First Baptist Church historic district (pages 102-139): page 106 (the 1831 plat map) and page 108 (Plates I and II) have summaries of the pictures; page 126 (Appendix A maps) has a map summary; pages 127-130 (Appendix B photos) have descriptions of the photos written from the page images (300 dpi for the page 129 caption); page 133 has its City logo noted. Pages 131 and 132 are scans (the KNAC letter of July 17, 2020 and the First Baptist Church letter of June 1, 2020) and were read against the page images; page 131's text layer holds scrambled letters (a font with no text meaning) and was replaced.
+
+G10 Vine NEZ applications (pages 145-174): all 30 pages are scans with no text layer apart from the page number. Each was read by software and then checked against the page image line by line: the five assessor memos (pages 145, 154, 159, 165, 170; every figure checked, and the land and house amounts add to the NEZ totals), the State forms 2704B (pages 146-147, 155-156, 166-167, 171-172) and 4776 (pages 160-161), the legal description (page 162) and the deeds with their exhibits (pages 148-153, 157-158, 163-164, 168-169, 173-174). Handwriting is marked "handwritten:" and signatures "[signature]"; the applicants' telephone numbers and e-mail addresses are left out. Unclear handwriting is said to be unclear (the first digit of the date on page 155, the year on page 173, a scribbled-over line on page 155). The figures written at the top left of three recorded deeds (1182.50, 576.20 and about 1075) are the county and state transfer taxes added together, which the page notes show.
+
+G11 School Resource Officer agreement (pages 177-183): scanned pages read against the page images; list numbers, bullets, section numbers (as printed, VI then XII, XIV twice) and printed page numbers were put back.
+
+G13 Sun Valley conservation easement (pages 188-197): the same form and exhibits as the June 7, 2021 packet pages 22-31 (G7), compared as page images; the typed pages and map summaries were copied with tools/copy_typed_pages.py (offset 166). Page 188 differs from the June 7 copy in one entry, the area: "0.508" acre where June 7 has "0.356"; it was changed to match this page image. Pages 190 and 193 use fonts with no text meaning in the PDF (as on June 7).
+
+G14 738 Harrison Street purchase agreement (pages 200-206): the same scans as the June 7, 2021 packet pages 180-186 (G22), compared as page images; the checked text was copied (offset 20), with paragraph 17 still missing as printed.
+
+G15 nomination report (pages 209-210): the City seal is a picture; the Clerk's certification signature line is blank.
+
+Map summaries (added 2026-12-14): pages 71, 81, 96, 97, 99, 100, 101, 106, 108 and 126; copied from April 19 and June 7: pages 23, 24, 25, 38-45, 50, 51 and 194-197.
