@@ -15,7 +15,7 @@ staff,Charlie Bear,Assistant City Attorney,2026-01-05,2026-01-26,Attorney|Charli
 staff,Nolan Bergstrom,Community Planner,2026-01-05,2026-01-05,Nolan|Planner,Burkstrom,2026-01-05 minutes,
 staff,Dennis Randolph,Public Works Division Manager,2023-12-18,2026-03-02,Dennis,Randall,2026-01-05 minutes,
 staff,Bobby Durkee,Assistant City Planner,2025-05-19,2026-10-05,Bobby|Planner|Mr.,Jerky|Derky|Durkey|Turkey|Durst,2026-01-05 minutes,"Transcript also had ""Puppy jerky"""
-staff,Sharilyn Parsons,Community Development Manager,2024-10-21,2026-09-21,Sharilyn|Cherylyn|Manager,,2026-02-02 minutes,"Transcripts say ""Cherylyn""; the first name is not fixed automatically"
+staff,Sharilyn Parsons,Community Development Manager,2021-04-19,2026-09-21,Sharilyn|Cherylyn|Manager,,2026-02-02 minutes,"Transcripts say ""Cherylyn""; the first name is not fixed automatically"
 staff,David Boysen,Public Safety Chief,2020-08-03,2026-11-09,Chief,Boyce|Boyison|Boyon|Boyson|Boyn|Boyan|Boise|Boisen,2026-02-02 minutes,Assistant Public Safety Chief in August 2020 (per the 2020-08-03 minutes); Public Safety Chief later
 guest,Ryan Kilpatrick,"Founder and CEO, Flywheel Companies",2026-02-02,2026-02-02,Ryan|Mr.,,2026-02-02 minutes,Outside consultant who presented the Housing Corridor study
 staff,Sarah Van Hyfte,Assistant City Attorney,2025-04-21,2026-02-16,Attorney|Sarah,,2026-02-16 minutes,
@@ -63,13 +63,13 @@ staff,Tanya Hewitt-Smith,"Diversity, Equity, and Inclusion (DEI) Director",2025-
 staff,Jeff Chamberlain,Deputy City Manager,2020-01-13,2024-11-18,Manager|Deputy City Manager|DCM,,2024-10-07 packet (G13 resolution),
 staff,PJ Thuringer,Economic Development Supervisor,2024-06-17,2024-06-17,,,2024-06-17 minutes,
 staff,Luis Pena,Historic Preservation Coordinator,2024-06-17,2024-06-17,,,2024-06-17 minutes,
-member,Patrese Griffin,Vice Mayor,2020-01-06,2021-04-05,Vice Mayor|Commissioner,,2020-01-06 minutes,Vice Mayor in January 2020 (minutes). The 2025 guest row for Patrese Griffin is kept separate.
-member,Eric Cunningham,Commissioner,2020-01-06,2021-04-05,Commissioner,,2020-01-06 minutes,
-member,Erin Knott,Commissioner,2020-01-06,2021-04-05,Commissioner,Not,2020-01-06 minutes,
-member,Jack Urban,Commissioner,2020-01-06,2021-04-05,Commissioner,,2020-01-06 minutes,
-staff,Clyde Robinson,City Attorney,2020-01-06,2021-04-05,Attorney|City Attorney,,2020-01-06 minutes,
+member,Patrese Griffin,Vice Mayor,2020-01-06,2021-04-19,Vice Mayor|Commissioner,,2020-01-06 minutes,Vice Mayor in January 2020 (minutes). The 2025 guest row for Patrese Griffin is kept separate.
+member,Eric Cunningham,Commissioner,2020-01-06,2021-04-19,Commissioner,,2020-01-06 minutes,
+member,Erin Knott,Commissioner,2020-01-06,2021-04-19,Commissioner,Not,2020-01-06 minutes,
+member,Jack Urban,Commissioner,2020-01-06,2021-04-19,Commissioner,,2020-01-06 minutes,
+staff,Clyde Robinson,City Attorney,2020-01-06,2021-04-19,Attorney|City Attorney,,2020-01-06 minutes,
 staff,Jeff VanderWiere,Assistant Public Safety Chief,2020-01-06,2020-03-16,Chief,,2020-01-06 minutes,
-staff,Dorla Bonner,"Diversity, Equity, and Inclusion Director",2020-02-03,2021-03-13,Director|Dorla,,2020-02-03 minutes,Introduced as the new DEI Director on 2020-02-03 (minutes).
+staff,Dorla Bonner,"Diversity, Equity, and Inclusion Director",2020-02-03,2021-04-19,Director|Dorla,,2020-02-03 minutes,Introduced as the new DEI Director on 2020-02-03 (minutes).
 staff,Karianne Thomas,Public Safety Chief,2020-06-01,2020-09-08,Chief,,2020-06-01 minutes,Public Safety Chief in 2020 (per 2020 agenda reports and minutes)
 staff,Katie Reilly,Neighborhood Activator,2020-06-01,2020-08-17,,,2020-06-01 minutes,Neighborhood Activator in June 2020 (per minutes)
 staff,Ryan Tibbets,Deputy Public Safety Chief,2020-06-15,2020-06-15,Chief|Deputy Chief,,2020-06-15 minutes,Deputy Public Safety Chief in June 2020 (per the 2020-06-15 minutes)
@@ -91,6 +91,8 @@ guest,Erika Brown,Open Doors Kalamazoo,2021-03-15,2021-03-15,,,2021-03-15 minute
 guest,Abby Finn,"Operations Manager, Senior Services",2021-03-15,2021-03-15,,,2021-03-15 minutes,Received the March for Meals proclamation (2021-03-15 business minutes).
 guest,Addis Moore,Mt. Zion Baptist Church,2021-03-15,2021-03-15,,,2021-03-15 minutes,Invocation (2021-03-15 business minutes).
 staff,Melody Daacon,Neighborhood Business and Special Projects Coordinator,2021-04-05,2021-04-05,,,2021-04-05 minutes,Spelling per the 2021-04-05 Committee of the Whole minutes.
-staff,Paul Thuringer,Development Project Coordinator,2021-04-05,2021-04-05,,,2021-04-05 minutes,Name and title per the 2021-04-05 Committee of the Whole minutes. A PJ Thuringer (Economic Development Supervisor) is in the 2024-06-17 minutes; not merged.
+staff,Paul Thuringer,Development Project Coordinator,2021-04-05,2021-04-19,,,2021-04-05 minutes,Name and title per the 2021-04-05 Committee of the Whole minutes. A PJ Thuringer (Economic Development Supervisor) is in the 2024-06-17 minutes; not merged.
 guest,Howard Robinson,"Elder, Faith Temple Church of God",2021-04-05,2021-04-05,,,2021-04-05 minutes,Invocation (2021-04-05 business minutes).
+staff,Chris Raschke,Community Development Compliance Specialist,2021-04-19,2021-04-19,,,2021-04-19 minutes,Name and title per the 2021-04-19 Committee of the Whole minutes
+guest,Jason Olson,"Pastor, Centerpoint Church",2021-04-19,2021-04-19,,,2021-04-19 minutes,Invocation (2021-04-19 business minutes).
 place,Kalamazoo,,,,,Kalazoo|Calazoo|Kamazoo|Calamazoo|Kelzoo|Kelmsu|Kalum Zoo|Cattle mazoo|Count Mazoo|Count Mazou|Cal Mazoo|Kal Mazoo,,"""Kazoo"" is left alone because speakers may really be saying the nickname ""K-zoo"""

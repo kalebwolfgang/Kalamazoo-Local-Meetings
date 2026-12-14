@@ -1,0 +1,51 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Business Meeting
+Date: 2021-04-19
+Scheduled start: 7:00 PM
+Called to order: 7:00 PM (per minutes)
+Adjourned: 8:22 PM (per minutes)
+Location: Electronic meeting under the Michigan Open Meetings Act as amended by PA 254 of 2020 (per minutes; the agenda says Electronic Meeting)
+
+Video: https://www.youtube.com/watch?v=Nzt8t84meEw
+Note: the meeting starts about 1 minute and 20 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/377/files/agenda/843
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/377/files/agenda/845
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/377/files/agenda/852
+Minutes document number: none (the 2021 minutes have no document number; the item numbers in the margin are left unfinished: each reads "2021-00")
+Minutes approved: 2021-05-03 (consent item G8, 7-0, per the May 3, 2021 minutes)
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 608 blocks, each sentence timestamped (611 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (6 rows): 1 in public hearing E4 (Analysis of Impediments), 5 in general public comment
+  public-comment-topics.csv  one row per topic each speaker mentioned (14 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (23 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
+  votes.csv           one row per Commissioner per vote (112 rows), worked out from the counts and names in agenda-items.csv
+  appointments.csv    one row per board appointment or reappointment (0 rows), from the agenda item titles
+  commissioner-comments.csv one row per topic in commissioner comments (15 rows), with time and exact quote
+  packet/         full agenda packet split into 17 agenda items and 39 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Staff record issue: G7: The agenda report's recommendation gives $456,955.00, but its fiscal impact says "There is adequate budget available to fund the cost of this $456,995 contract" (packet pages 205-206). The agenda title, the report and the minutes also read "sanitary manhole sewer rehabilitation by in the amount" (agenda page 3; packet page 205; minutes page 5), with a word missing.
+  Staff record issue: G11: In the 2020 to 2021 Capital Project Carryforwards schedule (packet pages 216-219) the CIP Fund contingency reserves row gives a $82,104.55 carryforward but only $41,817.43 under Reserves, so the Total CIP sources add to $6,638,425.65 against $6,678,712.77; two water rows (Cooper Township Water Main, $15,447.30, and Glendale Blvd Water Main Replacement, $838,200.00) list the full amount under both Outside Funding and Reserves, and the Total Water CIP sources ($8,786,519.59 and $20,223,460.51) do not equal the sums of their rows ($9,070,149.01 and $20,501,019.14) or the $28,717,520.85 total; the grand total's sources add to $52,153,880.50 against $51,901,708.37 (checked by script). The operational amendments schedule labels fund 590 Wastewater Fund "Water" and fund 591 Water Fund "Wastewater" (page 221). In the Foundation for Excellence report the Environmental Responsibility 2021 budget lines add to $115,200 against a $92,000 total, which leaves out the $23,200 Green Neighborhoods-Garden Kits line (page 223).
+  Staff record issue: E1: The Appendix F flood map in the DWRF project plan (packet page 49) is a picture printed sideways that is cut off at both ends: only "...OD MAP" of its title shows, and its legend is cut off partway through each line.
+  Possible staff record issue: E1: In the Orbis cultural resources desktop review (packet pages 28-42) the letter counts "52 adjacent resources" (page 28), but Table 1 lists 51 (pages 32-35); the text cites "Hastings Banner 1909" for site 20KZ69 (page 29) where Table 2 gives "Banner 1901" (page 36); after listing four archaeological surveys the text says "The fourth involved an architectural survey" (page 29); and the job number is #2009016 on the report pages and Figures 1a, 1c and 1d but #2009015 on Figures 1b, 1e and 1f (pages 37-42). Only possible: Table 1 may leave out a resource on purpose, and the job numbers may cover two parts of one job.
+  Possible staff record issue: E4: The Analysis of Impediments in the packet, file "__FINAL AIH_04152021", still opens with "Disclaimer: This document is a draft and provided as a courtesy. This document is not to be considered the final Analysis of Impediments" (packet page 91), and the agenda title, the report's recommendation and the minutes name a "2019-2021" Analysis while the cover says 2019-2022 (agenda page 2; packet pages 88 and 91; minutes page 3). Only possible: the recommendation itself asks the Commission to approve "the draft".
+  Possible staff record issue: E5: The adopted PY2021 Action Plan keeps the figures that disagreed in the April 5, 2021 draft (G13): the Crime Prevention project summary gives "CDBG: $207,572" (packet page 160) where the budget table gives $150,000 (page 143); the Neighborhood Enhancement project summary gives "HOME: $189,259" (page 166) where the budget and goals tables list $189,259 under CDBG (pages 144 and 151); and the City population is given as approximately 75,984 (page 158) and 75,548 (pages 163 and 168). The CDBG-CV table gives 0.00 for the 2019-2022 Annual Allocation, Prior Year Resources and Total while the three lines under it add to $1,441,519 (page 147). Only possible: a project may draw on more than one budget line.
+  Staff record issue: E2 and E3: The repeated April 5, 2021 pages keep the slips logged then: the "Zoning" legends on the rezoning maps (packet pages 60 and 78) do not list RMU, CMU, LW-1 or LW-2, the districts the maps label and the rezonings name; "from from Residential" (E2 report, page 52); "A green and health City" (E2 and E3 reports, pages 54 and 71).
+  Staff record issue: The running headers on the second pages of 15 of the 16 agenda reports that have a second page are cut off, for example "Resolution Adopting a Project Plan for Water Syste" (E1, page 6), "Ordinance Rezoning 1014 Ampersee Avenue from Resid" (E2, pages 53-54) and "Approval of Budget Amendments and Informational Re" (G11, page 214); only the G10 header is whole.
+  Staff record issue: The item numbers in the margin of the minutes are left unfinished: each reads "2021-00" (pages 1-6), in the posted copy and in the approved copy. Slips in the same minutes: "principle forgiveness" (page 1), "how the City's had to switch" (page 3), "spoke the connection" (page 5), "approve a contract supplemental" (page 5), "to purse that interest" (page 7), "Paul Thuringa" and "Sherilyn Parsons" for the new staff named Paul Thuringer and Sharilyn Parsons in the April 5 and April 19, 2021 Committee of the Whole slides (page 7), the odd page headers "REGULAR BUSINESS MEETING OF APRIL 19 2021" with no comma (pages 1, 3, 5 and 7), and a stray "t" just outside the left edge of page 6. The Ordinance 2030 heading appears only as "(cont'd)" at the top of page 3.
+  Possible staff record issue: The posted minutes are not signed: the City Clerk's name is typed and the Mayor's "Approved by" line is blank (page 7). Only possible: a signed copy may be kept on paper.
+  CivicClerk gives 1900-01-01 as the publish date of the agenda, packet and minutes, which is not a real date, so those publish dates are left blank (checked 2026-12-14). The agenda PDF carries a creation date of July 23, 2019, the packet PDF April 16, 2021, and the minutes PDF April 30, 2021.
+  An electronic meeting under the Open Meetings Act as amended by PA 254 of 2020 (per minutes; the agenda says Electronic Meeting). The video (Nzt8t84meEw, "Kalamazoo City Commission - April 19, 2021") was streamed live from 7:01 PM Eastern time; Deputy City Manager Chamberlain welcomed everyone (0:00:10) and the Mayor called the meeting to order (0:01:20). The video ends at 1:21:00.
+  Attendance: all 7 present at the roll call (0:01:35 to 0:02:05). City Manager Jim Ritsema, Deputy City Manager Jeff Chamberlain, City Attorney Clyde Robinson and City Clerk Scott Borling attended (per minutes).
+  Items: B1 invocation by Pastor Jason Olson of Centerpoint Church (the agenda lists Pastor Jeff Porte); proclamations B3b Earth Week (Commissioner Hess, read first) and B3a Arbor Day (Commissioner Urban). Five public hearings: E1 Resolution 21-26 (DWRF project plan, 7-0), E2 Ordinance 2029 (1014 Ampersee Avenue rezoning, 7-0), E3 Ordinance 2030 (315 E. Frank Street rezoning), E4 Analysis of Impediments to Fair Housing and E5 PY2021 Action Plan (each 6-0, Commissioner Praedel abstaining). Consent G1 to G11 on one roll call, 7-0. I1a Odor Task Force quarterly report (2021-Q1) by Director Baker.
+  Public comment: 6 voicemails, played by Deputy City Manager Chamberlain: 1 at the E4 hearing (Ben) and 5 general (Rosemary, Tina McClinton, an unnamed caller, Dorothy Appleyard, Joe Byers); names, residency and summaries from the minutes.
+  Minutes: pages 1-8; page 8 holds only "This page was left blank intentionally."
+
+Related meeting: 2021-04-19-committee-of-the-whole (5:00 PM, same day)

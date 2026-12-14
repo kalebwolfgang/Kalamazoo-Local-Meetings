@@ -1,0 +1,31 @@
+{
+ "items": {
+  "E3": {
+   "absent": [],
+   "abstain": [
+    "Praedel"
+   ],
+   "notes": {
+    "Praedel": "Abstained (minutes and captions, 0:25:07): Mr. Bogan, the developer, is on the board of directors of Commissioner Praedel's employer (0:24:41)."
+   }
+  },
+  "E4": {
+   "absent": [],
+   "abstain": [
+    "Praedel"
+   ],
+   "notes": {
+    "Praedel": "Abstained (minutes and captions, 0:37:12); no reason given at this item."
+   }
+  },
+  "E5": {
+   "absent": [],
+   "abstain": [
+    "Praedel"
+   ],
+   "notes": {
+    "Praedel": "Abstained (minutes; captions \"commissioner prada attention on this one as well\", 0:40:22)."
+   }
+  }
+ }
+}

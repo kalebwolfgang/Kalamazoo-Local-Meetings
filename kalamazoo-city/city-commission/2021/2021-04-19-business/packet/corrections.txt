@@ -1,0 +1,25 @@
+Corrections and typed-in pages for the April 19, 2021 Business Meeting agenda packet (348 pages)
+All checks against the page images were done on 2026-12-14.
+
+The text is from the PDF's text layer except the pages below. Pages 1-4 are the agenda (see ../agenda.txt).
+Every page was rendered at 200 dpi and its words were compared with a fresh reading of the page image, both ways; apart from the pages below, the differences were reading slips, words in colored table cells, and joined or split words. No agenda report or table has text outside the page edges.
+
+Map, drawing and picture pages typed in by hand from the page images (each with a "Summary:" line where it is a map):
+  page 24 (E1 Figure 3, "Lead Service Line Replacement" fact sheet: the PDF text holds every label twice, out of order)
+  pages 43 and 44 (E1 State of Michigan "Environmental Mapper" printouts: pictures with no text)
+  page 49 (E1 Appendix F flood map: a picture printed sideways, cut off at both ends)
+  page 243 (I1a, section of a FEMA flood insurance rate map: a scan)
+  pages 247 and 248 (I1a, FEMA flood profiles 26P and 27P: scans printed sideways)
+  pages 342-345 and 347-348 (I1a Appendices H and I, printouts of two EGLE web pages: the PDF text uses fonts with no text meaning; read by software from the page image and checked word by word)
+
+Map summaries added (text layer kept): pages 22 and 23 (E1 Figures 1 and 2), 37-42 (E1 Orbis cultural resources maps, Figures 1a-1f), 50 (E1 non-copper service map), 242 (I1a City GIS biofilter site plan) and 249 (I1a aerial of the biofiltration and sewer connection sites, with its picture labels typed in).
+
+Picture notes added (logos, seals, signatures, photos and covers that are pictures): pages 8-21, 25, 27, 45-48 (the Prein&Newhof footer logo), 28-36 (Orbis logos), 140 (E5 Action Plan cover; the PDF text also holds "00", which the page does not show, marked [hidden: 00]), 224, 225 (odor report cover), 231, 240, 241, 244, 251, 252, 254, 255, 339 and 340.
+
+Appendix cover pages (the splitting tool had marked them as picture pages): pages 233, 236, 239, 250, 253, 256, 338, 341 and 346.
+
+Repeated pages:
+  pages 52-87 (E2 and E3, the 1014 Ampersee Avenue and 315 E. Frank Street rezonings) repeat the April 5, 2021 packet pages 35-70 (that meeting's G10 and G11 first readings); compared by text and as page images (no pixel differences outside the footer except the agenda reports' first pages 52 and 70, whose date, item number and recommendation changed, and pages 53-54, whose running header changed). The checked and typed map pages 55, 56, 57, 60, 73, 74, 75 and 78 were copied with tools/copy_typed_pages.py (offset 17).
+  pages 257-337 (I1a Appendix F, the RK & Associates odor investigation report of November 3, 2020) repeat the January 19, 2021 packet pages 139-219 (that meeting's I1a); the January 19 packet was fetched again to raw-inputs and every page compared as an image (no pixel differences outside the footer) and by text (the same). The checked and typed pages 268, 269, 278-283, 290, 292-297, 299 and 320-337 were copied with tools/copy_typed_pages.py (offset 118), and the page numbers inside their notes were changed to this packet's numbers (pages 320-328).
+  pages 92-136 (E4 Analysis of Impediments) are a later version of the draft in the February 15, 2021 packet (pages 103-147): the text differs on many pages (layout, a new "Rentable Pilot Program" effort on page 103, figures such as "2022-2030", "80-110" and "400" on page 102), so nothing was copied; the text is this PDF's own.
+  pages 140-191 (E5 PY2021 Action Plan) are a later version of the draft in the April 5, 2021 packet (pages 79-130): the text differs on pages 140-152 (cover, tables 1 and 2, budget tables), the rest matches word for word; nothing was copied.
