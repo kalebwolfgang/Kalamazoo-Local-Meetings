@@ -33,3 +33,5 @@ Checks that found no change needed:
   pages 47-103 (G3 MDOT bid tabulation, text layer): for each of the 5 columns (the engineer's estimate and 4 bids), every one of the 188 lines' quantity times unit price equals its amount, and the lines add up to the column's total (checked by script).
   pages 166-199 and 213-231 (Foster Group report tables): every total line was checked against the lines above it with tools/pdfbudget_blocks.py and the lines it could not match were checked by hand; one pattern is logged in audit.csv (Table 1, page 166).
   pages 15-17: an earlier draft of the G3 agenda report (labeled "Item: F.15.") inside the contract attachment; compared word by word with the report on pages 11-13 (differences logged in audit.csv).
+
+Picture notes (added 2026-12-13, Kaleb's OK, after the March 1, 2021 audit): on the G9 and G10 nomination reports the City seal beside each report title is a picture (pages 244, 246, 248, 252, 255, 257 and 259), noted on each page. The City Clerk's certification signature lines on pages 245, 247, 249, 254, 256, 258 and 260 are blank (no signature, checked against the page images), noted on each page.
