@@ -14,7 +14,7 @@ Every agenda item: outcome, vote, movers, amounts, video times, pages.
 |---|---|---|---|
 | [2020/agenda-items-part1.csv](2020/agenda-items-part1.csv) | 2020-01-06 | 2020-10-26 | 394 |
 | [2020/agenda-items-part2.csv](2020/agenda-items-part2.csv) | 2020-11-02 | 2020-12-23 | 104 |
-| [2021/agenda-items.csv](2021/agenda-items.csv) | 2021-01-04 | 2021-10-06 | 378 |
+| [2021/agenda-items.csv](2021/agenda-items.csv) | 2021-01-04 | 2021-10-06 | 390 |
 | [2022/agenda-items.csv](2022/agenda-items.csv) | 2022-01-05 | 2022-12-07 | 103 |
 | [2023/agenda-items.csv](2023/agenda-items.csv) | 2023-12-04 | 2023-12-06 | 138 |
 | [2024/agenda-items.csv](2024/agenda-items.csv) | 2024-01-02 | 2024-12-04 | 603 |
@@ -59,7 +59,7 @@ Every topic each Commissioner raised in commissioner comments, with time and quo
 | File | Meetings from | to | Rows |
 |---|---|---|---|
 | [2020/commissioner-comments.csv](2020/commissioner-comments.csv) | 2020-01-06 | 2020-12-23 | 500 |
-| [2021/commissioner-comments.csv](2021/commissioner-comments.csv) | 2021-01-04 | 2021-10-06 | 238 |
+| [2021/commissioner-comments.csv](2021/commissioner-comments.csv) | 2021-01-04 | 2021-10-06 | 240 |
 | [2022/commissioner-comments.csv](2022/commissioner-comments.csv) | 2022-01-05 | 2022-12-07 | 22 |
 | [2023/commissioner-comments.csv](2023/commissioner-comments.csv) | 2023-12-04 | 2023-12-06 | 47 |
 | [2024/commissioner-comments.csv](2024/commissioner-comments.csv) | 2024-01-02 | 2024-12-04 | 336 |
@@ -73,7 +73,7 @@ Every Commissioner's vote on every item.
 | File | Meetings from | to | Rows |
 |---|---|---|---|
 | [2020/votes.csv](2020/votes.csv) | 2020-01-06 | 2020-12-23 | 2436 |
-| [2021/votes.csv](2021/votes.csv) | 2021-01-04 | 2021-10-06 | 1388 |
+| [2021/votes.csv](2021/votes.csv) | 2021-01-04 | 2021-10-06 | 1395 |
 | [2022/votes.csv](2022/votes.csv) | 2022-01-05 | 2022-12-07 | 127 |
 | [2023/votes.csv](2023/votes.csv) | 2023-12-04 | 2023-12-06 | 340 |
 | [2024/votes.csv](2024/votes.csv) | 2024-01-02 | 2024-12-04 | 3100 |
@@ -87,7 +87,7 @@ Every Commissioner at every meeting: present, absent, late or left early.
 | File | Meetings from | to | Rows |
 |---|---|---|---|
 | [2020/attendance.csv](2020/attendance.csv) | 2020-01-06 | 2020-12-23 | 217 |
-| [2021/attendance.csv](2021/attendance.csv) | 2021-01-04 | 2021-10-06 | 198 |
+| [2021/attendance.csv](2021/attendance.csv) | 2021-01-04 | 2021-10-06 | 205 |
 | [2022/attendance.csv](2022/attendance.csv) | 2022-01-05 | 2022-12-07 | 42 |
 | [2023/attendance.csv](2023/attendance.csv) | 2023-12-04 | 2023-12-06 | 67 |
 | [2024/attendance.csv](2024/attendance.csv) | 2024-01-02 | 2024-12-04 | 361 |
