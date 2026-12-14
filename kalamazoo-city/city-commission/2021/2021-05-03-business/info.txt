@@ -1,0 +1,54 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Business Meeting
+Date: 2021-05-03
+Scheduled start: 7:00 PM
+Called to order: 7:00 PM (per minutes)
+Adjourned: 8:03 PM (per minutes)
+Location: Electronic meeting under the Michigan Open Meetings Act as amended by PA 254 of 2020 (per minutes; the agenda says Electronic Meeting)
+
+Video: https://www.youtube.com/watch?v=NSfmcO3Lnoc
+Note: the meeting starts about 1 minute and 28 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/366/files/agenda/854
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/366/files/agenda/856
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/366/files/agenda/952
+Minutes document number: none (the 2021 minutes have no document number; the item numbers in the margin are left unfinished: each reads "2021-00")
+Minutes approved: 2021-09-07 (consent item G10, 6-0 with Vice Mayor Griffin abstaining, per the September 7, 2021 minutes)
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 448 blocks, each sentence timestamped (452 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (7 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (17 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (16 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
+  votes.csv           one row per Commissioner per vote (70 rows), worked out from the counts and names in agenda-items.csv
+  appointments.csv    one row per board appointment or reappointment (0 rows), from the agenda item titles
+  commissioner-comments.csv one row per topic in commissioner comments (23 rows), with time and exact quote
+  packet/         full agenda packet split into 8 agenda items and 17 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Staff record issue: E1: The agenda report repeats the background paragraph of the April 5, 2021 G14 report, saying the action "recommended before the City Commission" is to approve the project area and district boundaries, appoint 2 special directors and set a public hearing (packet page 5); the Commission took those actions on April 5, 2021. The report also opens "FROM: From: Clyde J. Robinson".
+  Possible staff record issue: E1: The project plan says the applicant had neither entered into binding commitments nor expended funds to be repaid with the bonds before February 26, 2020 (page 19), but also says the aquatic center was built from November 2018 to July 2019 with bank debt to be refinanced with the bonds (page 13). Only possible: refinancing may not count as funds expended under the Act.
+  Possible staff record issue: E1: The minutes call Tom Colis "legal counsel for Friendship Village" and Betsy Bale "CEO"; on video Mr. Colis says the role is bond counsel to the Economic Development Corporation (0:11:03) and introduces Ms. Bale as executive director (0:13:02), as the project plan names Ms. Bale (pages 16 and 20).
+  Staff record issue: G1: The packet holds no agenda report or attachment for G1 (Stockbridge Avenue Pavement Replacement); its bookmark points to page 1 of the agenda.
+  Staff record issue: G4: The agenda report prints the leftover words "pet here]" (packet page 29).
+  Possible staff record issue: G4: The report says the City was awarded "two grants" (page 28), then that the project is partially funded with "a Michigan DNR grant" (page 29).
+  Possible staff record issue: G4: John Hilliard's correspondence in support of G4, reported by the Mayor (minutes page 4; video 0:40:15), is not in the packet or on CivicClerk. Only possible: correspondence kept in the Clerk's record may not have been meant to be posted online.
+  Possible staff record issue: G7: The easement drawing (page 43) is titled for "5140 EAST ML AVENUE" and labels the quarter line "R11W", where the easement says 5100 East ML Avenue and Range 10 West; worked out from the distances, the easement runs about 394 feet south of the quarter line, while the Exhibit A parcels reach 330 feet south (5100 East ML Avenue) and start 629.48 feet south (2595 South Sprinkle Road).
+  Possible staff record issue: G7: The agenda report says the City pays "$100 for consideration" (page 36); the easement says "less than One Hundred Dollars ($100.00)" (page 37).
+  Staff record issue: Slips in the agenda reports ("operationgs", "2-way conversation phasing", "this projects", "it's age", "oversite") and cut-off running headers on 4 of the 7 two-page reports (G3 to G6).
+  Staff record issue: The item numbers in the margin of the minutes are left unfinished: each reads "2021-00" (pages 1-3), in the posted copy and in the approved copy. Slips in the same minutes: "Vice Mayor Griffin Mayor Anderson" (page 2), "Latinex Communities" (page 2) and "and the Energy (EGLE)" (page 4).
+  Possible staff record issue: The posted minutes are not signed: the City Clerk's name is typed and the Mayor's "Approved by" line is blank (page 5). Only possible: a signed copy may be kept on paper.
+  CivicClerk gives 1900-01-01 as the publish date of the agenda, packet and minutes, which is not a real date, so those publish dates are left blank (checked 2026-12-14). The packet PDF carries a creation date of April 30, 2021 and the minutes PDF August 13, 2021.
+  An electronic meeting under the Open Meetings Act as amended by PA 254 of 2020 (per minutes; the agenda says Electronic Meeting). The video (NSfmcO3Lnoc, "Kalamazoo City Commission - May 3, 2021", found by a YouTube search) runs 1:00:56; Deputy City Manager Chamberlain welcomed everyone (0:00:22) and the Mayor called the meeting to order (0:01:28).
+  Attendance: 6 present at the roll call (0:01:37 to 0:02:22); Commissioner Urban was excused (A, voice vote) and arrived at 7:19 p.m. (per minutes), voting on E1 and the consent agenda. City Manager Jim Ritsema, Deputy City Manager Jeff Chamberlain, Deputy City Attorney Richard Cherry and City Clerk Scott Borling attended (per minutes).
+  Items: no invocation (the agenda lists Bishop Daniel Cunningham of The Empowerment Center; the Mayor asked for a moment of reflection); B3a Public Services Week proclamation (Commissioner Hess; Director Baker received it). E1 Friendship Village EDC bond project plan hearing and Resolution 21-27 (7-0; the April 5, 2021 G14 resolution set this hearing). Consent G1 to G8 7-0 (G8 approved the February 15, March 1, March 15 Business and April 19, 2021 minutes). No communications, regular agenda items or City Manager's report.
+  Public comment: 7 voicemails from 6 people (Charlae Davis left two), played by Deputy City Manager Chamberlain; the first two (Alan Dixon, Ashante Collins) were played during the E1 hearing and recorded under general comments, and Alan Dixon's message was played twice. Names, residency and summaries from the minutes, which give a residency for 3 of the 7 comments.
+  Commissioner comments: Commissioner Urban had nothing (0:41:06; not in the minutes); Commissioners Cunningham, Knott, Praedel and Hess, Vice Mayor Griffin and the Mayor spoke; City Manager Ritsema answered Commissioner Praedel's question about stimulus fund ideas (0:48:48; not a commissioner, so it is in the M note). The meeting adjourned at 1:00:39 (8:03 p.m. per minutes).
+  Minutes: pages 1-6; page 6 holds only "This page was left blank intentionally."
+
+Related meeting: 2021-05-03-committee-of-the-whole (5:00 PM, same day)

@@ -1,0 +1,44 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Committee of the Whole
+Date: 2021-05-03
+Scheduled start: 5:00 PM
+Called to order: 5:00 PM (per minutes)
+Adjourned: 6:46 PM (per minutes)
+Location: Electronic meeting under the Michigan Open Meetings Act as amended by PA 254 of 2020 (per minutes; the agenda says Electronic Meeting)
+
+Video: https://www.youtube.com/watch?v=uxGr1ev8tyE
+Note: the meeting starts about 1 minute and 21 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/487/files/agenda/851
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/487/files/agenda/853 (same as the agenda, no attachments; not stored separately)
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/487/files/agenda/1001
+Minutes document number: none (the 2021 minutes have no document number; the item numbers in the margin are left unfinished: each reads "2021-00")
+Minutes approved: 2021-09-07 (consent item G10, 6-0 with Vice Mayor Griffin abstaining, per the September 7, 2021 minutes)
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 779 blocks, each sentence timestamped (782 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (0 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (0 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (2 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
+  votes.csv           one row per Commissioner per vote (0 rows), worked out from the counts and names in agenda-items.csv
+  appointments.csv    one row per board appointment or reappointment (0 rows), from the agenda item titles
+  commissioner-comments.csv one row per topic in commissioner comments (0 rows), with time and exact quote
+
+Notes:
+  Possible staff record issue: F1: The GVI slides and Deputy City Manager Lam's Friday email update, which the minutes say were "filed with the papers" (pages 1 and 3), are not in the packet or on CivicClerk. This is only possible: "filed with the papers" may mean the Clerk's paper file, so it is not clear it was meant to be posted online.
+  Possible staff record issue: E1: The minutes list elections, diversity, equity and inclusion, federal stimulus funds and KDPS as future Committee of the Whole topics; on video Deputy City Manager Chamberlain names only voting accessibility (May 17) and the stimulus funds (June 7) (0:02:37 to 0:03:16).
+  Staff record issue: The item number in the margin of the minutes is left unfinished: it reads "2021-00" (pages 1-3), in the posted copy and in the approved copy. Slips in the same minutes: "Group Violence Intervention and ongoing gun." (page 1), "are were looking" and "not let people to take up" (page 2), "Vice Mayor Griffin state" and "would go still go out" (page 3).
+  Possible staff record issue: The posted minutes are not signed: the City Clerk's name is typed and the Mayor's "Approved by" line is blank (page 3). Only possible: a signed copy may be kept on paper.
+  CivicClerk gives 1900-01-01 as the publish date of the agenda and packet, which is not a real date, so those publish dates are left blank; the minutes were published 2021-09-02 at 9:12 AM Eastern time (checked 2026-12-14). The minutes PDF records its creation as September 1, 2021.
+  An electronic meeting under the Open Meetings Act as amended by PA 254 of 2020 (per minutes; the agenda says Electronic Meeting). The video (uxGr1ev8tyE, "Committee of the Whole - May 3, 2021") runs 1:45:13; Deputy City Manager Chamberlain welcomed everyone (0:00:21) and the Mayor called the meeting to order (0:01:21).
+  Attendance: all 7 present at the roll call (0:01:30 to 0:02:03), per the minutes; the captions garble Commissioner Knott's and Commissioner Urban's answers. City Manager Jim Ritsema, Deputy City Manager Jeff Chamberlain, City Attorney Clyde Robinson and City Clerk Scott Borling attended (per minutes); presenters and speakers are listed in the F1 row.
+  Items: E1 (review of upcoming agenda items) and F1 (work session on Public Safety and Group Violence Intervention: data on shootings and guns by Deputy Chief Boysen, GVI Coordinator Michael Wilder and three GVI participants, questions and comments, and Deputy City Manager Lam's update on the gun violence pilot programs). No communications, no public comments (0:02:13) and no special agenda items. The agenda packet is the agenda with a page footer (same as the agenda, no attachments).
+  Public comment: none, so public-comment.csv and public-comment-topics.csv have headers only.
+  Commissioner comments (G): none (1:44:29; per minutes), so commissioner-comments.csv has headers only; the commissioners' remarks during F1 are in the F1 note. The meeting adjourned at 1:44:55 (6:46 p.m. per minutes).
+  Minutes: pages 1-4; page 4 holds only "This page was left blank intentionally."
+
+Related meeting: 2021-05-03-business (7:00 PM, same day)
