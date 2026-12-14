@@ -1,0 +1,47 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Business Meeting
+Date: 2021-05-17
+Scheduled start: 7:00 PM
+Called to order: 7:00 PM (per minutes)
+Adjourned: 8:47 PM (per minutes)
+Location: Electronic meeting under the Michigan Open Meetings Act as amended by PA 254 of 2020 (per minutes; the agenda says Electronic Meeting)
+
+Video: https://www.youtube.com/watch?v=LzPuVK80lks
+Note: the meeting starts about 1 minute and 8 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/378/files/agenda/865
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/378/files/agenda/866
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/378/files/agenda/954
+Minutes document number: none (the 2021 minutes have no document number; the item numbers in the margin are left unfinished: each reads "2021-00")
+Minutes approved: 2021-09-07 (consent item G10, 6-0 with Vice Mayor Griffin abstaining, per the September 7, 2021 minutes)
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 794 blocks, each sentence timestamped (798 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (3 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (6 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (19 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
+  votes.csv           one row per Commissioner per vote (77 rows), worked out from the counts and names in agenda-items.csv
+  appointments.csv    one row per board appointment or reappointment (4 rows), from the agenda item titles
+  commissioner-comments.csv one row per topic in commissioner comments (23 rows), with time and exact quote
+  packet/         full agenda packet split into 11 agenda items and 14 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Possible staff record issue: G9: In the Chapter 24 redline, the drafter's note on § 24-1 Definitions says "[Previously 23-3 with the added definition of pawnbroker]" (packet page 24); every other note cites a Chapter 24 section (24-1, 24-2, 24-4, 24-6 and so on), so "23-3" may be meant as 24-3. Only possible: the definitions may have come from another chapter.
+  Staff record issue: Slips in the consent agenda reports: "Oversight and implentation" (G2, page 7), "procurement memos for all department" (G5, page 13), "grouped based location" (G6, page 15), the account "591-562-07-100-980.000" under Funding and "591-562-07-100-980.00" under Costs (G6, page 16), "During the contract, period over 17,300" (G7, page 17) and "the 2021 Wastwater operating budget" (G8, page 20). The running headers on the later pages of 9 of the 11 agenda reports (G1 to G9) cut the subject off partway through a word ("Park Im", "Peerless Midwe", "LL", "Repla", "Michig", "Se").
+  Staff record issue: The item numbers in the margin of the minutes are left unfinished: each reads "2021-00" (pages 1-4), in the posted copy and in the approved copy. Slips in the same minutes: "Keven Ford" (page 3; the agenda report says Kevin Ford), "Mr. Wood’s concerns" (page 4; the speaker is Greg Woods) and "the need for the City use its federal stimulus funds well" (page 5).
+  Possible staff record issue: The minutes say "Commissioner Cunningham invited men to attend the weekly Run This Town events at Mayors’ Riverfront Park" (page 4); on video Commissioner Cunningham calls it "an opportunity for individuals from all fitness levels to essentially walk jog or run this town" (1:30:21) and does not limit it to men.
+  Possible staff record issue: The posted minutes are not signed: the City Clerk's name is typed and the Mayor's "Approved by" line is blank (page 5). Only possible: a signed copy may be kept on paper.
+  CivicClerk gives 1900-01-01 as the publish date of the agenda, packet and minutes, which is not a real date, so those publish dates are left blank (checked 2026-12-14). The packet PDF carries a creation date of May 14, 2021 and the minutes PDF August 13, 2021.
+  An electronic meeting under the Open Meetings Act as amended by PA 254 of 2020 (per minutes; the agenda says Electronic Meeting). The video (LzPuVK80lks, "Kalamazoo City Commission - May 17, 2021", found by a YouTube search) runs 1:46:18; Deputy City Manager Chamberlain welcomed everyone (0:00:14) and the Mayor called the meeting to order (0:01:08).
+  Attendance: all 7 present at the roll call (0:01:16 to 0:01:40). City Manager Jim Ritsema, Deputy City Manager Jeff Chamberlain, Deputy City Attorney Richard Cherry and City Clerk Scott Borling attended (per minutes); City Attorney Clyde Robinson spoke on G9 on video (0:32:29), though the minutes list Deputy City Attorney Cherry. Deputy City Manager Patsy Moore spoke in I1.
+  Items: invocation by Michele Gossman (Congregation of St. Joseph); proclamations read in the order B3b Talking is Teaching City (Commissioner Hess), B3c National Gun Violence Awareness Day (Commissioner Cunningham) and B3a J.A.B.S. Awareness Month (Commissioner Praedel). Consent G1 to G8 and G10 7-0; G9 (first reading of the Chapter 24 pawnbroker ordinance) moved to the regular agenda at Jeff Messer's request and offered for first reading 7-0; H1 Shared Prosperity Kalamazoo High Impact Fund recommendations ($839,905) approved 6-0, 1 abstaining (Commissioner Praedel); I1 City Manager's report and Deputy City Manager Moore's farewell. No communications, no hearings.
+  Public comment: 3 voicemails (Greg Woods, Jeff Messer, Shardae Chambers); names, residency and summaries are from the minutes. The first caller's phone number and business address, given on video, are not recorded.
+  Commissioner comments: all 7 spoke (Commissioner Urban, Commissioner Cunningham, Commissioner Knott, Commissioner Praedel, Vice Mayor Griffin, Commissioner Hess and the Mayor). The meeting adjourned at 1:46:03 (8:47 p.m. per minutes).
+  Minutes: pages 1-6; page 6 holds only "This page was left blank intentionally."
+
+Related meeting: 2021-05-17-committee-of-the-whole (5:00 PM, same day)

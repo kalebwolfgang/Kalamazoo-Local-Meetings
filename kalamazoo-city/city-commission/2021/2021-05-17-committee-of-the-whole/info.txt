@@ -1,0 +1,43 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Committee of the Whole
+Date: 2021-05-17
+Scheduled start: 5:00 PM
+Called to order: 5:00 PM (per minutes)
+Adjourned: 5:43 PM (per minutes)
+Location: Electronic meeting under the Michigan Open Meetings Act as amended by PA 254 of 2020 (per minutes; the agenda says Electronic Meeting)
+
+Video: https://www.youtube.com/watch?v=n6l23PKxuyQ
+Note: the meeting starts about 1 minute and 26 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/488/files/agenda/863
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/488/files/agenda/864 (same as the agenda, no attachments; not stored separately)
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/488/files/agenda/1002
+Minutes document number: none (the 2021 minutes have no document number; the item number in the margin is left unfinished: it reads "2021-00")
+Minutes approved: 2021-09-07 (consent item G10, 6-0 with Vice Mayor Griffin abstaining, per the September 7, 2021 minutes)
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 313 blocks, each sentence timestamped (316 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (2 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (4 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (5 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
+  votes.csv           one row per Commissioner per vote (7 rows), worked out from the counts and names in agenda-items.csv
+  appointments.csv    one row per board appointment or reappointment (0 rows), from the agenda item titles
+  commissioner-comments.csv one row per topic in commissioner comments (0 rows), with time and exact quote
+
+Notes:
+  Possible staff record issue: F1: City Clerk Borling's slides, which the minutes say were "filed with the papers" (page 1), are not in the packet or on CivicClerk. This is only possible: "filed with the papers" may mean the Clerk's paper file, so it is not clear it was meant to be posted online.
+  Staff record issue: The item number in the margin of the minutes is left unfinished: it reads "2021-00" (pages 1-2), in the posted copy and in the approved copy. Slip in the same minutes: "staring with the November election" (page 1).
+  Possible staff record issue: The posted minutes are not signed: the City Clerk's name is typed and the Mayor's "Approved by" line is blank (page 2). Only possible: a signed copy may be kept on paper.
+  CivicClerk gives 1900-01-01 as the publish date of the agenda and packet, which is not a real date, so those publish dates are left blank; the minutes were published 2021-09-02 at 9:13 AM Eastern time (checked 2026-12-14). The minutes PDF records its creation as September 2, 2021.
+  An electronic meeting under the Open Meetings Act as amended by PA 254 of 2020 (per minutes; the agenda says Electronic Meeting). The video (n6l23PKxuyQ, "Committee of the whole - May 17, 2021") runs 43:00; Deputy City Manager Chamberlain welcomed everyone (0:00:26) and the Mayor called the meeting to order (0:01:26).
+  Attendance: 6 present at the roll call (0:01:33 to 0:01:57); Commissioner Cunningham was absent and excused (A, voice vote). City Manager Jim Ritsema, Deputy City Manager Jeff Chamberlain, City Attorney Clyde Robinson and City Clerk Scott Borling attended (per minutes).
+  Items: A (excused absence), C public comments, E1 (review of upcoming agenda items) and F1 (work session: City Clerk Borling's presentation on inclusive election services, with questions from the Mayor and Commissioner Praedel). No communications and no special agenda items.
+  Public comment: 2 voicemails (Denise Keele, Wendy Fields), both on voting services; names, residency and summaries are from the minutes.
+  Commissioner comments (G): none (0:41:34; per minutes), so commissioner-comments.csv has headers only. The meeting adjourned at 0:42:16 (5:43 p.m. per minutes).
+  Minutes: pages 1-2. The packet (file 864) is the agenda with a "Page 1 of 1" footer and no attachments.
+
+Related meeting: 2021-05-17-business (7:00 PM, same day)

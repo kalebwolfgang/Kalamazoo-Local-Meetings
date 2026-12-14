@@ -1,0 +1,18 @@
+Corrections and typed-in pages for the May 17, 2021 Business Meeting agenda packet (87 pages)
+All checks against the page images were done on 2026-12-14.
+
+The text is from the PDF's text layer except the pages below. Pages 1-4 are the agenda (see ../agenda.txt).
+Every page was rendered at 250 dpi and its words and numbers were compared with a fresh reading of the page image, both ways; the only differences were reading slips (the City seal and the letterhead of the agenda reports, the table lines of pages 70 and 85, the colored gears of page 79). No page holds joined-letter characters, soft hyphens or a text layer made from a scan.
+The bookmarks for the invocation, guests and the three proclamations point to page 1 of the agenda; the packet holds no proclamation copies.
+
+Redline pages marked by hand (G9, Chapter 24 redline, pages 24-36 and 44):
+  The draft prints new wording in red (some of it also underlined) and removed wording in black with a line through it; the drafter's notes in square brackets are printed in blue. The PDF text loses these marks. Each page was marked from the PDF's text colors and strike-through lines with a copy of tools/redline_text.py that does not take underlines for strike-throughs (the tool as saved read the red underlined text as removed), then checked against the page image: three marks were moved by hand where a line runs through only part of a word ("as amended)," page 24; "dealer’s" page 27, where only "’s" is struck; "warrant," page 32). The words of every marked page match the PDF text. Pages 37-43 and 45 (the existing recycling dealer article) have no color or strike-through marks and keep the PDF text; the clean copy (pages 46-66) has none either.
+
+Slide pages typed in or noted by hand (H1, May 2021 SPK High Impact Fund Recommendations, pages 75-87):
+  page 75 (title slide: the background photo and the City logo are noted, not typed)
+  pages 76, 81, 84 and 87 (section title slides; their words are in the PDF text and match the image)
+  page 77 ("2 Gen Continuum", an Ascend at the Aspen Institute graphic whose words are in the picture only; typed in)
+  page 79 ("2 Gen Components", six gears whose headings and lists are in the picture only; typed in)
+  The recommendation table on page 85 matches the agenda report table on page 70; the eight amounts add up to the $775,500 subtotal and the total is $839,905 (checked).
+
+No map pages, so no map summaries.
