@@ -4,57 +4,42 @@
 
 --- packet page 77 ---
 
-  8.00 - Summary of Expenditures
-  All Funds
+[picture page: the table's figures are not in the PDF text (its text layer holds only the commas, because the digits use a font with no text mapping), so the page was typed in by hand from the page image (read at 300 dpi) on 2026-12-13. The table is typed as rows with | between columns. Each subtotal and total matches its lines within $1 (rounding; checked by script). The packet's page footer "Page 77 of 268" is printed over the 2021 Budget total, which is still readable. The 2019 Actual, 2020 Adopted Budget and 2021 Budget columns match the 2021 Adopted Budget book as saved in kalamazoo-city/budgets/2021/adopted (table 7.1); its 2020 Amended Budget column shows later amendments.]
 
-  This page provides the summary of all expenditures for all funds budgeted by the City of Kalamazoo.
-  This information can be used to understand the total amount budgeted in 2021 for each fund as a
-  comparison to 2019 Actual Expenses and the 2020 Budget.
+8.00 - Summary of Expenditures
+All Funds
 
-  Further information on these funds are included within this budget document within these links:
-     Revenues and Expenses by Type - All Funds
-     General Fund
-     Special Revenue Funds
-     Grants and Donations
-     Enterprise Funds
+This page provides the summary of all expenditures for all funds budgeted by the City of Kalamazoo.
+This information can be used to understand the total amount budgeted in 2021 for each fund as a
+comparison to 2019 Actual Expenses and the 2020 Budget.
 
-                                       Summary of Expenditures - All Funds
+Further information on these funds are included within this budget document within these links:
+   Revenues and Expenses by Type - All Funds
+   General Fund
+   Special Revenue Funds
+   Grants and Donations
+   Enterprise Funds
 
-Collapse All                                        2019 Actual   2020 Adopted Budget   2020 Amended Budget    2021 Budget
+Summary of Expenditures - All Funds
 
- Governmental                                        ,   ,                  ,   ,                 ,   ,          ,    ,
+Collapse All | 2019 Actual | 2020 Adopted Budget | 2020 Amended Budget | 2021 Budget
+Governmental | $ 106,073,074 | $ 114,686,514 | $ 142,732,870 | $ 116,119,168
+  General | 64,292,687 | 67,603,465 | 68,113,174 | 68,301,378
+  Special Revenue | 19,499,862 | 23,006,592 | 30,247,342 | 24,154,315
+    Major Streets | 9,156,277 | 13,475,098 | 19,550,095 | 14,105,440
+    Local Streets | 4,508,673 | 4,475,004 | 5,261,316 | 4,708,973
+    Solid Waste | 2,565,854 | 2,766,372 | 3,145,814 | 3,069,720
+    Other Special Revenue | 3,269,058 | 2,290,117 | 2,290,117 | 2,270,183
+  Grants & Donations | 13,986,655 | 11,864,636 | 29,135,475 | 12,585,129
+    FFE Aspirational Projects | 7,486,656 | 8,268,530 | 16,885,572 | 8,539,090
+    General Grants and Donations | 3,730,361 | 2,588,466 | 6,878,918 | 1,308,532
+    Neighborhood and Community Development | 1,976,076 | 757,640 | 4,227,326 | 442,507
+    Economic Development Programs | 793,562 | 250,000 | 1,143,658 | 2,295,000
+  Capital Improvement | 8,293,870 | 12,211,820 | 15,236,878 | 11,078,346
+Enterprise | 60,926,710 | 88,451,817 | 121,821,651 | 97,772,883
+  Enterprise | 60,926,710 | 88,451,817 | 121,821,651 | 97,772,883
+    Water | 30,102,393 | 50,481,668 | 74,708,686 | 59,628,536
+    Wastewater | 30,824,316 | 37,970,149 | 47,112,965 | 38,144,347
+Total | $ 166,999,784 | $ 203,138,331 | $ 264,554,520 | $ 213,892,050
 
-    General                                           ,   ,                  ,   ,                 ,   ,          ,    ,
-
-   Special Revenue                                   ,   ,                  ,   ,                 ,   ,          ,    ,
-
-        Major Streets                                 ,   ,                  ,   ,                 ,   ,          ,    ,
-
-        Local Streets                                 ,   ,                  ,   ,                 ,   ,          ,    ,
-
-        Solid Waste                                   ,   ,                  ,   ,                 ,   ,          ,    ,
-
-       Other Special Revenue                         ,   ,                  ,   ,                 ,   ,          ,    ,
-
-   Grants & Donations                                ,   ,                  ,   ,                 ,   ,          ,    ,
-
-       FFE Aspirational Projects                     ,   ,                  ,   ,                 ,   ,          ,    ,
-
-       General Grants and Donations                  ,   ,                  ,   ,                 ,   ,          ,    ,
-
-       Neighborhood and Community Development        ,   ,                      ,                 ,   ,               ,
-
-       Economic Development Programs                     ,                      ,                 ,   ,          ,    ,
-
-   Capital Improvement                               ,   ,                  ,   ,                 ,   ,          ,    ,
-
- Enterprise                                          ,   ,                  ,   ,                 ,   ,          ,    ,
-
-   Enterprise                                        ,   ,                  ,   ,                 ,   ,          ,    ,
-
-        Water                                         ,   ,                  ,   ,                 ,   ,          ,    ,
-
-        Wastewater                                    ,   ,                  ,   ,                 ,   ,          ,    ,
-
-Total                                                 ,   ,                  ,   ,                 ,   ,          ,    ,
-                                                                                                              Page 77 of 268
+Page 77 of 268

@@ -2,7 +2,7 @@ Corrections and typed-in pages for the January 19, 2021 Business Meeting agenda 
 All checks against the page images were done on 2026-12-13.
 
 The text is from the PDF's text layer except the pages below. Pages 1-5 are the agenda (see ../agenda.txt).
-Every page was compared with a text reading of its page image (200 dpi), listing words found in only one of the two. Apart from the pages below, the differences were misreadings in the new reading, small print the new reading missed (drawing title blocks on pages 150-178, the wind-direction table on page 167, the blue heading bar on page 104), and the cramped closing lines on page 125, which are in the text and on the page. No page holds words hidden under a picture. pdfplumber found characters placed outside the page only on pages 180, 228 and 229, and they are spaces.
+Every page was compared with a text reading of its page image (200 dpi), listing words found in only one of the two; in the second-pass audit every page's numbers were also compared with a second reading (250 dpi). Apart from the pages below, the differences were misreadings in the new reading, small print the new reading missed (drawing title blocks on pages 150-178, the wind-direction table on page 167, the blue heading bar on page 104), and the cramped closing lines on page 125, which are in the text and on the page. No page holds words hidden under a picture. pdfplumber found characters placed outside the page only on pages 180, 228 and 229, and they are spaces.
 
 Scanned pages, read against the page image and corrected:
   page 56 (G6 Exhibit A site plan): a low-resolution picture; typed in with a map summary. The acreage figures in the parcel labels are too blurry to read and are not typed in.
@@ -11,6 +11,7 @@ Scanned pages, read against the page image and corrected:
   page 243: a blank scanned page with a few specks.
 
 Typed in by hand from the page image:
+  page 77 (H1 attachment, OpenGov "Summary of Expenditures - All Funds"): the PDF text holds only the commas of the table, because the digits use a font with no text mapping; typed as rows from the page image at 300 dpi (found in the second-pass audit on 2026-12-13, when every page's numbers were compared with a fresh text reading). Each subtotal and total matches its lines within $1. The packet footer is printed over the 2021 total.
   pages 162-163 (RK Figures 2 and 3, blank scentometer field forms stored as pictures): the forms are the same as the September 21, 2020 packet pages 57-58; the typed text was copied from there after every row was checked against these page images.
   page 136 (Graphic Packaging cover letter): the H2S concentration table at the top is a picture; typed as rows. Its counts add up to the 624 total, which matches the text on page 135.
   pages 202-210 (RK Odor Characterization sheets): the "Specific Odor Descriptor Histogram" on each sheet has no labels in the PDF text. The descriptor names were typed from the page images (170 dpi), and each bar height was measured from the bars drawn in the PDF (pdfplumber) and matched to the image; every bar is a multiple of 12.5 percent. Pages 209 and 210 repeat the tables and histograms of pages 202 and 203 (see the audit row).
