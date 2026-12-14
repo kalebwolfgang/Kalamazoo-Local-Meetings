@@ -1,0 +1,27 @@
+Corrections and typed-in pages for the January 4, 2021 Business Meeting agenda packet (54 pages)
+All checks against the page images were done on 2026-12-13.
+
+The text is from the PDF's text layer except the pages below. Pages 1-4 are the agenda (see ../agenda.txt). The packet has no scanned pages: every page has a text layer, and its only pictures are the City seal and small icons, the EGLE logo (page 36) and one signature (page 32).
+Every page (5-54) was compared with a text reading of its page image (200 dpi), listing words found in only one of the two. The only differences were misreadings in the new reading ("sharea", "asummary", "witl", "sate"), the line-break hyphens of "Live-Work", "Sub-Committee" and "non-violent", the "KVHH" table cell (page 14), the cut-off lines of pages 15-16 (below) and the signature on page 32 (below). No page holds words hidden under a picture. pdfplumber found words placed outside the page only on pages 15 and 16 (page 19 has seven spaces there). The blue words on pages 16, 44, 45 and 53 are links and are in the text; the yellow and gray table fills on pages 12-14 carry no words of their own.
+
+Pages copied from earlier packets (compared word by word with the committed text):
+  pages 10-14 (E2 summary of amendments and 2019 amended budget) have the same words as the December 21, 2020 packet pages 57-61 (G9); only the table text comes out in a different order. Pages 7-9 (E2 agenda report) differ from the December 21 G9 report only in the date, item letter and recommendation.
+  pages 17-23 (E3 ordinance and Planning Commission minutes) are the December 21, 2020 packet pages 43-49 (G7) word for word, apart from the "Page N of M" footers.
+  pages 29-32 (G2 resolutions) follow the December 7, 2020 packet pages 82-85 (G6, 266 E. Michigan Avenue) closely; they were read in full, since the names, dates and plan names changed.
+
+Pages rebuilt from the PDF text:
+  pages 15-16 (E3 agenda report): the body text runs past the right edge of the printed page, so the ends of 24 lines are cut off on the page (14 on page 15, 10 on page 16). The PDF still holds those words, placed outside the page. The lines were rebuilt with pdfplumber, and the words past the edge are marked [past the right edge of the page: ...]. These are the same 24 lines as the December 21, 2020 G7 report (pages 41-42); only the header, the date and the recommendation changed. The bullets on page 16 are a symbol font character in the PDF; they are written as "•".
+
+Typed in by hand from the page image:
+  pages 48-49 (H2 Attachment A, Sub Committee Meetings and Outcomes): the PDF text reads the three table columns side by side, so the rows and dates ran together. Typed as rows with | between columns; the two Desired Outcomes cells that span several dates (8/20/20 to 8/28/20, and 11/18/20 to 12/9/20) are given once, with their dates. Every word of the PDF text is in the typed rows (checked by script).
+
+Small fixes:
+  page 42 (H2 memo): the letter-spaced heading "C i t y o f K a l a m a z o o" is written "City of Kalamazoo" so it can be searched.
+  index.csv and the file headers: the E2 title's "2019- 2023" (a line break in the agenda) is written "2019-2023".
+
+Picture notes added:
+  page 32 (G2, Brownfield Redevelopment Authority resolution certificate): the handwritten signature "Beth Cheeseman" above the typed name Elizabeth Cheeseman is a picture.
+  page 36 (G3 grant amendment): the EGLE logo is a picture.
+  page 37 (G3 grant amendment signature page): the signature and date lines are blank on the page.
+
+Pages with little text that are complete as they are: 6 (end of the E1 report), 23 (last page of the Planning Commission minutes), 35 (end of the G3 report), 37 (signature page) and 54 (H2 Attachment C).
