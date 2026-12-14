@@ -15,6 +15,8 @@ Scanned pages, read against the page image and corrected:
   pages 96-97 (G13, DLZ Exhibit, sheets 2 of 2 and 1 of 2, dated Aug. 10, 2020): new in this packet; photographs of a drawing sheet taken at an angle; the description (page 96) and the drawing's labels (page 97) typed in from the page images, with a map summary on page 97. The description closes within 0.01 foot and gives about 4,282 square feet against the 4,281 in the title (worked by script).
   pages 166-167 (H1, a blank survey form): typed in from the page images.
 
+Second-pass audit (2026-12-13): every page's text was compared word for word with the PDF text again. Page 305 (the first page of the H3 agenda report) had been copied by mistake from the February 1, 2021 packet with the copied H3 attachments; it was restored from this packet's PDF ("Date: 2/15/2021", "Item: H.3.", "DATE: February 15, 2021"). The page 238 note now says that the text layer holds a "DRAFT" the page does not show. All other differences were the typed and noted pages listed here.
+
 Typed in by hand from the page image:
   page 152 (H1, Table 2: Gender): the chart figures (Total 690, Not Reported 17, Other 4, Male 223, Female 446) are pictures; typed in the page note.
   page 238 (H1): blank apart from the packet footer; the text layer was empty.
@@ -28,4 +30,4 @@ Picture notes added (photos and logos described from the page images at 100 dpi;
 Checks that found no change needed:
   page 157 (Table 7a): each of the nine bar sets adds to 99.9% or 100% (checked by script).
   page 162 (Table 11) and page 152 (Tables 2 and 4): checked against the page images and by script; the figures that do not add up are in the page notes and in audit.csv.
-  The packet text was searched for joined-letter characters (fi, ff, fl), soft hyphens and dropped letter pairs ("ti", "tt"): none left.
+  The packet text was searched for joined-letter characters (fi, ff, fl), soft hyphens and dropped letter pairs ("ti", "tt"): none left. On pages 9 and 11 the text layer's joined letters in "Oﬃce" were written as plain letters (as in the February 1, 2021 packet).

@@ -26,7 +26,7 @@ Files in this folder:
   attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
   votes.csv           one row per Commissioner per vote (133 rows), worked out from the counts and names in agenda-items.csv
   appointments.csv    one row per board appointment or reappointment (0 rows), from the agenda item titles
-  commissioner-comments.csv one row per topic in commissioner comments (17 rows), with time and exact quote
+  commissioner-comments.csv one row per topic in commissioner comments (18 rows), with time and exact quote
   packet/         full agenda packet split into 18 agenda items and 40 attachments; see packet/index.csv
                   packet/corrections.txt lists pages whose text was typed in or fixed by hand
 
@@ -48,7 +48,7 @@ Notes:
   Votes: E1 (Ordinance 2022), the consent agenda G1 to G14 (G8 Resolution 21-14; G9 6-0 with Commissioner Praedel abstaining, vote override file), H1, H2 (Ordinance 2023), H3 (Ordinance 2024) and L1 (withdrawal from the Southwest Michigan First Council of 100) were all roll calls, 7-0 per minutes. The captions show every answer except Vice Mayor Griffin's and Commissioner Knott's on H2 (1:55:41 to 1:56:03) and Vice Mayor Griffin's on L1 (2:45:27); those votes follow the minutes.
   Items added at the adoption of the agenda (C): L1 (Commissioner Knott) and L2 (Commissioner Praedel), both under New Business. G13 was postponed from January 19, 2021 "to February 1, 2021" but was not on the February 1 agenda; it was approved here.
   Public comment: 8 voicemails, all general public comment, played by Deputy City Manager Chamberlain (1:04:53 to 1:16:25). 7 match the minutes' 7 speakers in order; names, residency and summaries are from the minutes. The sixth message (1:13:43), a short message from an unnamed City resident about the newly added Southwest Michigan First item, is not in the minutes (spoke_about left blank). No public comment was received for the E1 hearing (1:01:53).
-  Commissioner comments: 17 topic rows from Commissioners Cunningham, Knott, Praedel and Hess, Vice Mayor Griffin and Mayor Anderson; Commissioner Urban had none (2:51:57). The meeting adjourned at 3:11:09 on video (10:12 p.m., per minutes).
+  Commissioner comments: 18 topic rows from Commissioners Cunningham, Knott, Praedel and Hess, Vice Mayor Griffin and Mayor Anderson; Commissioner Urban had none (2:51:57). The meeting adjourned at 3:11:09 on video (10:12 p.m., per minutes).
   Agenda packet: 339 pages. E1 attachments (pages 9-24) and the H2 and H3 reports and ordinances (pages 240-304 and 306-339) repeat the February 1, 2021 packet; the G13 DLZ Exhibit (pages 96-97) is new and answers the January 19, 2021 "no Exhibit A" row. See packet/corrections.txt.
   Minutes: pages 1-12 (text layer); page 12 holds only "This page was left blank intentionally." Approved May 3, 2021 (G8); see the first note for how the posted copy differs from the approved copy.
 
