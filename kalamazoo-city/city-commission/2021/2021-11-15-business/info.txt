@@ -1,0 +1,58 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Business Meeting
+Date: 2021-11-15
+Scheduled start: 7:00 PM
+Called to order: 7:00 PM (per minutes)
+Adjourned: 8:33 PM (per minutes)
+Location: Electronic meeting under the Michigan Open Meetings Act as amended by PA 254 of 2020 (per minutes; the agenda says Electronic Meeting)
+
+Video: https://www.youtube.com/watch?v=1KBODtJt3V8
+Note: the meeting starts about 1 minute and 30 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/384/files/agenda/1125
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/384/files/agenda/1126
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/384/files/agenda/1137
+Minutes document number: none (the 2021 minutes have no document number; the item numbers in the margin are left unfinished: each reads "2021-00")
+Minutes approved: 2021-12-06 (G16, per the December 6, 2021 minutes)
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 686 blocks, each sentence timestamped (686 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (11 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (28 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (24 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
+  votes.csv           one row per Commissioner per vote (98 rows), worked out from the counts and names in agenda-items.csv
+  appointments.csv    one row per board appointment or reappointment (0 rows), from the agenda item titles
+  commissioner-comments.csv one row per topic in commissioner comments (18 rows), with time and exact quote
+  packet/         full agenda packet split into 16 agenda items and 28 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Staff record issue: The minutes were approved on December 6, 2021 (consent item G16, 7-0), but the only copy posted on CivicClerk is the unsigned DRAFT, stamped "Draft" on every page, with a blank approval line (checked 2026-12-20).
+  Staff record issue: The item numbers in the margin of the minutes are left unfinished: each reads "2021-00" (pages 1-7), in the posted copy and in the approved copy in the December 6, 2021 packet (pages 159-166). The minutes spell the late Millwood Neighborhood Association president "John Hillard" twice (pages 6 and 7) and "John Hilliard" once (page 7).
+  Staff record issue: Every agenda report in the packet (G1 to G16) is addressed to "Mayor Anderson, Vice Mayor Griffin, and City Commissioners", but Don Cooney became Vice Mayor on November 8, 2021, when Patrese Griffin left the Commission.
+  Staff record issue: The G8 agenda title spells the vendor "Spartarn Emergency Response" (agenda page 2); the agenda report and the minutes write Spartan.
+  Staff record issue: The bond counsel letter for G9 and G10 (packet pages 23-24, repeated as pages 30-31) heads its Re: line "$24,000,000 Water Supply System Revenue Bonds" and "$37,000,000 Wastewater System Revenue Bonds", the reverse of the letter's own text, the resolutions and the agenda ($37,000,000 water, $24,000,000 wastewater).
+  Staff record issue: The G12 agenda report (packet pages 48-49) has a FISCAL IMPACT heading with nothing under it (page 49), calls the OIR Group report the "ORI report" (page 48), and writes both "Citizens-Public Safety Review and Appeal Board" and "Citizen-Public Safety Review and Appeal Board" (page 48).
+  Staff record issue: The G16 Land Bank purchase agreement writes the price as "Three Thousand Five and 00/100 Dollars ($3,500.00)" (packet page 98), and its Exhibit A is headed "1802 East Main Street" (page 102), an address that is not one of the seven parcels it lists.
+  Staff record issue: The G15 purchase agreement's first page is footed "Page 9 of 11" (packet page 84); its ninth page (page 92) is also "Page 9 of 11". Slips in the same agreement: the City's address "Kalamazoo Michigan 49008" (pages 84 and 90) and "241 South Street" (page 92), "Revokable Trust" (page 84), "Convenient Deed" and closing deliveries lettered (a), (b), (e), (f) (page 86), "wave and relinquish" (page 89) and "PUCHASER" (page 91).
+  Possible staff record issue: G15 lists 11 parcels in the agenda title, the report and the minutes, among them "812 N. Rose (pending titlework)", but the purchase agreement's Exhibit A (pages 93-94) and the report's list of tax effects (pages 81-82) name only the other 10. Only possible: the report says 812 N. Rose was pending title work.
+  Possible staff record issue: The G2 report gives the "proposed three-year" contract as "August 1, 2020 - July 31, 2024" and splits the $114,000 as 2021 $14,000, 2022 $50,000 and 2023 $50,000, and calls the firm CDI though Passport Labs bought it in 2019 (page 8). Only possible: the period may be a typing slip for August 1, 2021.
+  Possible staff record issue: The G7 report lists the yearly costs as 2021 setup $101,000 and service fees for 2021 to 2024 ($128,357, $146,747, $156,415, $162,120), which add to $694,639, not the $853,682 five-year total, and name only four years (page 18). Only possible: the fifth year's fee ($159,043 by subtraction) may simply be missing from the list.
+  Possible staff record issue: The G11 item is for "the W. Michigan Avenue/Howard Street intersection" (agenda, report, resolution), but the Consumers Energy change form lists 9 cobraheads at "W KL AVE & S DRAKE RD" and three post-top lights at the Miller Point substation entrance and on W Michigan Ave at Westfall and Farrell (page 46), and the drawing (page 47, "SHEET 1 OF 3") shows the corner of S Drake Rd and W KL Ave; sheets 2 and 3 are not in the packet. Only possible: the drawing's job purpose reads "STREETLIGHT UPGRADE ALONG W MICHIGAN AVE FROM S DRAKE RD TO HOWARD ST", so the name may cover a stretch of road.
+  Possible staff record issue: The minutes say the agenda was adopted with two changes (the New Business item and G12, page 1) and list G7 under the regular agenda (page 4) without saying how it got there; on video the Mayor said after public comment that G7 would also be moved (0:28:39). Only possible: the move is implied by where the minutes list G7.
+  Possible staff record issue: The minutes name a caller "Mr. Collins, a Kalamazoo County resident" (page 2); on video the caller gives the name "winter collins" (captions, not confirmed, 0:19:15).
+  CivicClerk gives the agenda and packet publish time as 2021-11-12 at 3:54 PM Eastern time and the minutes as 2021-11-30 at 11:01 AM Eastern time (checked 2026-12-20). CivicClerk labels its times UTC, but they read as Eastern time here: it gives this meeting's start as 19:00, the 7:00 PM start, and the packet PDF records its creation on November 12, 2021 at 3:53 PM (-05:00), about a minute before; read as UTC the packet time would be 10:54 AM, before the file was made (judgment call, Kaleb's rule of Dec 20, 2026). The minutes PDF records its creation on November 30, 2021 at 10:17 AM. An electronic meeting notice (file 1123) is posted with a publish time of 2021-11-12 at 11:47 AM.
+  An electronic meeting under the Open Meetings Act as amended by PA 254 of 2020 (per minutes; the agenda says Electronic Meeting). The video (1KBODtJt3V8, "Kalamazoo City Commission - November 15, 2021", on the City channel, 1:32:22) runs to the adjournment at 1:32:03; Deputy City Manager Chamberlain welcomed everyone (0:00:19) and the Mayor called the meeting to order (0:01:30).
+  Attendance: all 7 present (roll call 0:01:37 to 0:02:19; all in the City of Kalamazoo). City Manager Jim Ritsema, Deputy City Manager Jeff Chamberlain, City Attorney Clyde Robinson and City Clerk Scott Borling attended (per minutes). Public Safety Chief Vernon Coakley, Captain Christopher Franks and Information Technology Director Tim DuBois spoke on G7. The Mayor called it the 54th Commission's first official business meeting.
+  Items: B1 invocation by Pastor Bret Laird of Calvary Bible Church; B3a Small Business Saturday proclamation (Commissioner Decker); B3b Transgender Day of Remembrance proclamation (Commissioner Hess; not on the printed agenda; received by Amy Hunter of OutFront Kalamazoo); C agenda adopted by unanimous consent with a New Business item on in-person meetings and G12 moved to the regular agenda; after public comment the Mayor moved G7 too. Consent G1 to G6, G8 to G11, G13 and G14 approved 7-0 (Hess/Praedel; G9 Resolution 21-62, G10 Resolution 21-63, G11 Resolution 21-64); G15 and G16 postponed to December 6, 2021. G7 NICE digital evidence system and $140,000 budget amendment approved 7-0 (Cooney/Hess). G12 Dannison settlement ($32,000 in attorney fees) approved 7-0 (Juarez/Decker). I1 no reports. Added: return to in-person meetings, by consensus action items to come December 6, 2021; no vote.
+  Judgment calls: the Transgender Day of Remembrance proclamation, read under B3 though not printed on the agenda, is numbered B3b; the in-person meetings discussion is an "Added" row under New business.
+  Public comment: 11 voicemails (0:13:33 to 0:28:14), all general public comment; names, residency and summaries are from the minutes, in video order (the minutes list them in the same order). Residency "Kalamazoo resident" (Taylor, Kay) and "Kalamazoo County resident" (Mr. Collins) is copied as the minutes write it. Counted by script from the AI-assigned topic tags: 7 of 11 speakers were tagged Homelessness and 6 of 11 Elected Official Conduct. The second caller (Alex, per the minutes) is garbled in the captions; the name is not heard.
+  Commissioner comments (M): Commissioners Juarez, Hess, Praedel, Decker and Hoffman, Vice Mayor Cooney and the Mayor (1:04:01 to 1:32:03). The meeting adjourned at 1:32:03 (8:33 p.m. per minutes).
+  Minutes: pages 1-8; page 8 holds only "This page was left blank intentionally." The approved copy in the December 6, 2021 packet (pages 159-166) matches the posted copy word for word.
+  Packet: 102 pages. The G12 settlement agreement and draft complaint (pages 50-71), the G15 purchase agreement and Exhibit A (pages 84-94) and page 43 are scans, read against the page images and typed; the G11 invoice (page 42) and the G15 and G16 parcel maps (pages 83 and 97, the same picture) were typed from the images. The private street address of the G15 vendor trusts is not typed in. The November 8, 2021 minutes in G14 (pages 74-79) are the copy whose wrong opening date is logged under that meeting.
+
+Related meeting: 2021-11-15-committee-of-the-whole (5:00 PM, same day)

@@ -1,0 +1,47 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Committee of the Whole
+Date: 2021-11-15
+Scheduled start: 5:00 PM
+Called to order: 5:00 PM (per minutes)
+Adjourned: 6:29 PM (per minutes)
+Location: Electronic meeting under the Michigan Open Meetings Act as amended by PA 254 of 2020 (per minutes; the agenda says Electronic Meeting)
+
+Video: https://www.youtube.com/watch?v=ySHGABUerB0
+Note: the meeting starts about 1 minute and 32 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/516/files/agenda/1119
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/516/files/agenda/1120
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/516/files/agenda/1135
+Minutes document number: none (the 2021 minutes have no document number; the item numbers in the margin are left unfinished: each reads "2021-00")
+Minutes approved: 2021-12-06 (G16, per the December 6, 2021 minutes)
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 653 blocks, each sentence timestamped (654 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (1 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (1 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (4 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
+  votes.csv           one row per Commissioner per vote (0 rows), worked out from the counts and names in agenda-items.csv
+  appointments.csv    one row per board appointment or reappointment (0 rows), from the agenda item titles
+  commissioner-comments.csv one row per topic in commissioner comments (2 rows), with time and exact quote
+  packet/         full agenda packet split into 1 agenda items and 2 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Staff record issue: The minutes were approved on December 6, 2021 (consent item G16, 7-0), but the only copy posted on CivicClerk is the unsigned DRAFT, stamped "Draft" on every page, with a blank approval line (checked 2026-12-20).
+  Staff record issue: The item numbers in the margin of the minutes are left unfinished: each reads "2021-00" (pages 1-4), in the posted copy and in the approved copy in the December 6, 2021 packet (pages 155-158).
+  Possible staff record issue: The minutes say a copy of the slides from Director Kik's presentation "Emergency Housing Ordinance" was filed with the papers for this meeting (page 1); they are not in the agenda packet or elsewhere on CivicClerk (checked 2026-12-20). Only possible: "filed with the papers" may mean the Clerk's paper file.
+  Possible staff record issue: The F1 application form (packet pages 8-9) is marked "Rev. 1/16", names "Community Planning and Development & Department of Public Safety Fire Marshal", and asks the applicant to attest to "the installation of temporary structures at the stated event & location"; it reads like an older temporary event form, not one made for the draft emergency housing ordinance. Only possible: the City may have meant to reuse the form.
+  CivicClerk gives the agenda and packet publish time as 2021-11-12 at 3:48 PM Eastern time and the minutes as 2021-11-30 at 10:11 AM Eastern time (checked 2026-12-20). CivicClerk labels its times UTC, but they read as Eastern time here: it gives this meeting's start as 17:00, the 5:00 PM start, and the minutes PDF records its creation on November 30, 2021 at 9:45 AM (-05:00), shortly before; read as UTC the minutes time would be 5:11 AM, before the file was made (judgment call, Kaleb's rule of Dec 20, 2026). The packet PDF records its creation on November 12, 2021 at 10:47 AM. An electronic meeting notice (file 1124) is posted with a publish time of 2021-11-12 at 11:48 AM.
+  An electronic meeting under the Open Meetings Act as amended by PA 254 of 2020 (per minutes; the agenda says Electronic Meeting). The video (ySHGABUerB0, "Committee of the Whole - November 15, 2021", on the City channel, 1:28:09) runs to the adjournment at 1:27:59; Deputy City Manager Chamberlain welcomed everyone (0:00:33) and the Mayor called the meeting to order (0:01:32).
+  Attendance: all 7 present (roll call 0:01:39 to 0:02:12; all in the City of Kalamazoo). City Manager Jim Ritsema, Deputy City Manager Jeff Chamberlain, City Attorney Clyde Robinson and City Clerk Scott Borling attended (per minutes). Community Planning and Economic Development Director Rebekah Kik presented.
+  Items: no communications (B); C public comments; D no special items; E1 review of the Business Meeting agenda; F1 the draft emergency temporary housing ordinance (Director Kik, City Attorney Robinson), to come back for action on December 6, 2021; no votes.
+  Public comment: 1 voicemail (Alfonso Harris); name, residency and summary are from the minutes. The minutes spell the deputy "Ryan Proxmire, a Kalamazoo County Sherriff’s Deputy"; the captions say "ryan coxmeyer".
+  Commissioner comments (G): Commissioner Praedel and Commissioner Decker, per the minutes and on video (1:25:44 to 1:27:43). The meeting adjourned at 1:27:59 (6:29 p.m. per minutes).
+  Minutes: pages 1-4. The approved copy in the December 6, 2021 packet (pages 155-158) matches the posted copy word for word.
+  Packet: 9 pages: the agenda (page 1), the draft Chapter 9 Article VIII "Emergency Housing" ordinance (pages 2-7, each marked DRAFT) and the Temporary Emergency Housing Application (pages 8-9); all text layer.
+
+Related meeting: 2021-11-15-business (7:00 PM, same day)
