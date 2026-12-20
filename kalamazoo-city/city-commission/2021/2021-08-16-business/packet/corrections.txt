@@ -19,3 +19,11 @@ Typed in or described by hand:
 
 Arithmetic checked by script: G4 $55,335 (2021) + $110,670 (2022) = $166,005, the contract amount; G5 allocations $191,938 + $96,865.50 + $326,831.50 = $615,635, the contract amount, and the funding sources $75,000 + $116,938 + $163,415.75 + $260,281.25 = $615,635; the Solid Waste share works out to $260,281.25, and the requested Solid Waste amendment is $260,300. The G5 report gives no figures that add up to the $206,000 Wastewater amendment.
 Kept as printed: "MI-Deal" (page 212; MIDEAL elsewhere), "throiugh" and "provide the appropriate for the Fund's share" (page 221), "Morris Rose Lift Station: 191,938" with no dollar sign (page 221), "14 - 21 / 21" with the age repeated (page 230), "can proposed an amendment" (page 95) and "INTER-OFFICEMEMO" (page 95).
+
+Second-pass audit (2026-12-20):
+- Every packet page's text was compared word by word with the PDF text (redline marks counted as text), and every page's numbers and words with a fresh text reading of the page image (250 dpi, tesseract), both ways.
+- Pages 94 and 211 (the Environment Kalamazoo letter of July 25, 2021, the same page twice): the PDF text drops the joined letters "ff" and "fi" and puts them on stray lines at the foot of the page, so "a ecting", "rst", "o er" and "Je A Spoelstra" stood in the text. The letters were put back from the page image ("affecting", "first", "offer", "Jeff") and the stray lines taken out; a note on each page says so. No other page in the packet has these stray lines.
+- Pages 17, 28, 31 and 33 (redline pages copied from August 2): five words the redline reading had run together were split as the PDF text and the page image show them ("E. Natural Feature Standards", "F. Natural Feature Standards", "non-invasive species", "duration of", "reduced by").
+- Every page repeated from the August 2, 2021 packet was compared again with the audited August 2 text: all match apart from the intended page 102 note.
+- Page 233 (123.Net letter) was read again against the page image at 150 dpi: the typed text matches.
+- The page 95 heading "INTER-OFFICEMEMO" is the memo template's design (the word MEMO in italics set against INTER-OFFICE), kept as printed.
