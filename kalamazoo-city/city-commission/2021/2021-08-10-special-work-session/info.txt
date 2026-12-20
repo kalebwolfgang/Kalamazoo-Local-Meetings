@@ -1,0 +1,50 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Special Work Session
+Date: 2021-08-10
+Scheduled start: 6:00 PM
+Called to order: 6:00 PM (per minutes)
+Adjourned: 9:00 PM (per minutes)
+Location: Electronic meeting under the Michigan Open Meetings Act as amended by PA 254 of 2020 (per minutes; the agenda says Electronic Meeting)
+
+Video: https://www.youtube.com/watch?v=VAabsz8TSGo
+Note: the meeting starts about 1 minute and 27 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/504/files/agenda/948
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/504/files/agenda/949
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/504/files/agenda/1095
+Minutes document number: none (the 2021 minutes have no document number; the item number in the margin is left unfinished: it reads "2021-00")
+Minutes approved: 2021-11-08 (item B1, 7-0 on a roll call, per the November 8, 2021 minutes)
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 1312 blocks, each sentence timestamped (1319 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (5 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (14 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (4 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
+  votes.csv           one row per Commissioner per vote (0 rows), worked out from the counts and names in agenda-items.csv
+  appointments.csv    one row per board appointment or reappointment (0 rows), from the agenda item titles
+  commissioner-comments.csv one row per topic in commissioner comments (4 rows), with time and exact quote
+  packet/         full agenda packet split into 1 agenda items and 2 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Staff record issue: The item number in the margin of the minutes is left unfinished: it reads "2021-00" (pages 2-5), in the posted copy and in the approved copy. Slips in the same minutes: "A copy of the slides from this presentation were filed with the paper" (page 2), "Chairman Payne" beside "Chairperson Payne", "Commissioner Urban called-out the phrase" (page 3), "the big timely information versus accurate information was the big question" (page 4) and a question left as a sentence on page 5.
+  Staff record issue: The agenda letters skip D (A, B, C, then E, F, G), and the packet's bookmarks follow a different, standard layout (F. Work Session holding the OIR item) after three stray bookmarks.
+  Staff record issue: In the OIR Group report, the table "KDPS Arrests by Charge: August 15, 2020" lists counts that add to 14 under "TOTAL* 13", and its footnote says nine people were arrested "on 13 separate offenses" (packet page 55).
+  Possible staff record issue: The posted minutes are not signed: the City Clerk's name is typed and the Mayor's "Approved by" line is blank (page 6). Only possible: a signed copy may be kept on paper.
+  Possible staff record issue: The minutes say a copy of the OIR Group's slides was filed with the paper for this meeting (page 2), but the slides are not in the packet or elsewhere on CivicClerk (checked 2026-12-19). This is only possible: "filed with the papers" may mean the Clerk's paper file, so it is not clear it was meant to be posted online.
+  Possible staff record issue: The records give this meeting four names: "Joint City Commission/Citizen Public Safety Review and Appeal Board Meeting" (CivicClerk), "Joint Meeting of the City Commission and the Citizens Public Safety Review and Appeal Board" (agenda), "SPECIAL WORK SESSION" (minutes) and a "Committee of the Whole" meeting (the November 8, 2021 approval, and the Mayor on video at 0:01:44). Only possible: a joint special meeting can fairly be called by more than one name.
+  Possible staff record issue: Appendix A of the OIR Group report words 4 of its 40 recommendations differently from the body of the report; Recommendation 39 adds "within the statute of limitations" in Appendix A (packet pages 107 and 115).
+  Possible staff record issue: The YouTube title is cut off at "August 1...", so it does not give the full date. Only possible: the title is exactly 100 characters, YouTube's limit.
+  CivicClerk gives 1900-01-01 as the publish date of the agenda and packet, which is not a real date, so those publish dates are left blank; the minutes were published 2021-10-20 at 10:36 AM Eastern time (checked 2026-12-19). The minutes PDF records its creation as October 20, 2021 at 2:35 PM (-04:00), later than the publish time CivicClerk gives; the agenda PDF records its creation as August 6, 2021 at 10:59 AM and the packet PDF as August 6, 2021 at 11:00 AM Eastern time. The cover memo is dated August 5, 2021.
+  Folder type: special-work-session (judgment call), after the minutes' own heading, "SPECIAL WORK SESSION OF AUGUST 10, 2021"; the agenda calls it a joint meeting of the City Commission and the Citizens Public Safety Review and Appeal Board (CPSRAB), and the November 8, 2021 approval calls it a Committee of the Whole meeting.
+  An electronic meeting under the Open Meetings Act as amended by PA 254 of 2020 (per minutes; the agenda says Electronic Meeting), scheduled for Tuesday, August 10, 2021 at 6:00 p.m. The video (VAabsz8TSGo, "City Commission / Citizens Public Safety Review and Appeal Board Special Joint Meeting - August 1...", streamed live on the City channel from 6:01 PM Eastern time) runs 2:58:43; Deputy City Manager Chamberlain welcomed everyone (0:00:26) and the Mayor called the joint meeting to order (0:01:27).
+  Attendance: all 7 City Commissioners present at the roll call (0:02:58 to 0:03:30; all in the City of Kalamazoo). City Manager Jim Ritsema, Deputy City Manager Jeff Chamberlain, City Attorney Clyde Robinson and City Clerk Scott Borling attended (per minutes); Public Safety Chief Vernon Coakley also spoke (1:42:14). CPSRAB (not seated on the City Commission, so not in attendance.csv or votes.csv): the minutes give no CPSRAB roll call. In the captions (0:04:19 to 0:05:18, not confirmed) Luis Garcia, Curtis Gardner, Oliver Howell, Barbara Miller, Vernon Payne, Jacquis Robertson (who said "i'm actually portage"), Susan Stapleton and Larry Tolbert answered; no answer is heard for Christopher Caldwell, and Danielle Hamilton was said to have technical difficulties and to be joining shortly.
+  Items: B public comments, C1 (presentation and discussion of the OIR Group's independent review of KDPS in the May 30 to June 2 and August 15, 2020 events), E CPSRAB member comments and F City Commissioner comments. The agenda has no item D. No motions or votes.
+  Public comment: 5 voicemails (Shardae Chambers, TC Custard, Zachary Lassiter, Jacob Johnson, Will Baker); names, residency and summaries are from the minutes. 5 of 5 speakers were tagged Policing and 4 of 5 Budget and Taxes (topic tags are AI-assigned).
+  CPSRAB member questions and comments are in the C1 and E notes, not in commissioner-comments.csv (judgment call: CPSRAB members do not hold City Commission seats).
+  Commissioner comments (F): the Mayor only. The meeting ended at 2:58:25 (adjourned at 9:00 p.m. per minutes).
+  Minutes: pages 1-6. The packet (file 949, 117 pages) is described in packet/corrections.txt.

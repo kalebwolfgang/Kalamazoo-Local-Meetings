@@ -1,0 +1,17 @@
+Corrections and notes for the August 10, 2021 Special Work Session agenda packet (CivicClerk file 949, 117 pages; the PDF records its creation as August 6, 2021 at 11:00 AM Eastern time).
+
+Bookmarks: the packet's own bookmarks do not match the agenda. They begin with three stray bookmarks (E. CPSRAB MEMBER COMMENTS, F. CITY COMMISSIONER COMMENTS, G. ADJOURNMENT, all pointing at page 1), then follow a standard City Commission layout (A. Call to Order/Roll Call, B. Communications, C. Public Comments, D. Special Agenda Items, E. Committee of the Whole, F. Work Session, G. Commissioner Comments, H. Adjournment), with the OIR item under "F. WORK SESSION". The agenda prints it as C1. The split used a working copy whose bookmarks were rebuilt (pypdf) as C. DISCUSSION ITEMS > 1. Presentation ... > Cover Memo (page 2) and the OIR Group report (pages 3-117); the original PDF was not changed. See audit.csv (agenda letters and bookmarks).
+
+Pages 1 (agenda), 2 (cover memo) and 3-117 (OIR Group report) have a text layer; no page is a scan.
+
+Every page was compared with a fresh text reading of its page image (250 dpi, tesseract): no number in the images is missing from the text, apart from footnote numbers the reading misread (pages 39, 40, 54, 61, 75, 93, 96, 98, 101), the dotted contents leaders (pages 5 and 6) and the flyer picture on page 32.
+
+Typed in or described by hand (2026-12-19):
+- Page 2 (cover memo): pictures noted (the City seal and the Citizens Public Safety Review and Appeal Board logo).
+- Page 3 (report cover): its text layer holds a stray "e" between "City" and "of Kalamazoo"; the cover text was typed in from the page image, and the OIR GROUP logo noted.
+- Page 4: the OIR GROUP logo noted.
+- Page 32: the flyer picture ("AMERICANS AGAINST ANTIFA ...") typed in.
+
+Text printed white on dark blue (visible on the page): the table headings on pages 55 and 78.
+
+Checked by script: the 40 recommendations in the body match the 40 in Appendix A (pages 111-115) apart from hyphens and 4 wording differences (Recommendations 2, 3, 6 and 39; see audit.csv); the use of force table on page 78 adds up across and down (45); the arrest table on page 55 does not (rows add to 14, total 13; see audit.csv). The contents page numbers match the report's printed page numbers (printed page = packet page minus 6).
