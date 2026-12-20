@@ -27,3 +27,16 @@ Picture, chart and map notes added (G5 Transportation Asset Management Plan, pag
 Other picture notes: page 278 (H2 "QCTs and Neighborhoods" map, with a map summary), pages 90 and 92 (letterhead logos and signatures). The agenda reports carry the City seal and the strategic vision icons as pictures (pages 1, 5, 6, 45, 47, 48, 74, 75, 76, 84, 85, 94, 113, 114, 268-271, 285, 286 and 291); these are not noted page by page.
 
 Not typed in: the I1 evaluation forms' blank "Mayor Signature" and "Human Resources Director Signature" lines are typed as they appear (blank).
+
+Second-pass audit (2026-12-20):
+- Every page's text was compared word for word with the PDF text layer, and the scanned and picture pages (81, 91, 93, 227-233, 292-296, 337-341, 383-390, 435-439) with a fresh 400 dpi text reading of the page images; the numbers that differ on the Roadsoft pages are misreadings in the fresh reading (the typed figures add up to their totals and match their costs per lane mile).
+- Pages 124, 131, 136 and 139 (section title pages with a photo): the page note said the PDF text follows, but it had been dropped; the PDF text (section title, page number and footer) was put back.
+- Page 125 (Figure 1) map summary: it had said state roads are drawn in dark gray; the caption does not explain the dark gray roads, so the summary now says so.
+- Page 89 (Winchell Avenue map) summary: the page is an upright landscape page, not printed sideways; the teal New Sidewalk lines (on Rambling and near Waite) were added.
+- Page 127 (Figure 3): the bars were measured from the picture at 300 dpi and the measures added to the note (see audit.csv).
+- Pages 128 and 175 (Figure 4): the chart has two dotted trendlines, not one.
+- Page 193 (Figure 15): the axis title reads only "lane".
+- Page 210 (Figure 42): the note had said the chart looks the same as the page 232 chart; it does not (Poor falls to about 42 to 43% by 2023, against about 60% on page 232 and in Figure 34); the note now describes it.
+- Page 267: the two signatures are pictures with no printed names; the note now says the names are a reading of the signatures.
+- The typed chart lines on the G5 chart pages ended with a stray "]"; removed.
+- Map summaries on pages 130, 132, 146, 187, 195, 213 and 278 were reread from the pictures enlarged two times and found right; pages 187 and 213 are the same pictures as pages 125 and 146 (checksums), and the page 175 charts the same pictures as Figures 3 and 4.
