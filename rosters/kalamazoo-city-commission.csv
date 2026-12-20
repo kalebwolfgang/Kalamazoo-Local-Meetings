@@ -12,7 +12,7 @@ staff,Scott Borling,City Clerk,2020-01-06,2026-11-16,Clerk|City Clerk,Bowling|Bo
 staff,Steve Vicenzi,Chief Financial Officer,2020-01-06,2026-11-23,CFO|Steve,Vicencies|Vasensei|Vensei|Vencies,2026-01-05 minutes,Also Management Services Director
 staff,Christina Anderson,Deputy Director of Community Planning and Economic Development,2020-04-27,2026-11-16,Christina|Christine|Planner|Director,,2026-01-05 minutes,"Transcripts often say ""Christine"""
 staff,Charlie Bear,Assistant City Attorney,2026-01-05,2026-01-26,Attorney|Charlie|Charles,Bearer,2026-01-05 minutes,
-staff,Nolan Bergstrom,Community Planner,2026-01-05,2026-01-05,Nolan|Planner,Burkstrom,2026-01-05 minutes,
+staff,Nolan Bergstrom,Community Planner,2021-12-06,2026-01-05,Nolan|Planner,Burkstrom,2026-01-05 minutes,
 staff,Dennis Randolph,Public Works Division Manager,2023-12-18,2026-03-02,Dennis,Randall,2026-01-05 minutes,
 staff,Bobby Durkee,Assistant City Planner,2025-05-19,2026-10-05,Bobby|Planner|Mr.,Jerky|Derky|Durkey|Turkey|Durst,2026-01-05 minutes,"Transcript also had ""Puppy jerky"""
 staff,Sharilyn Parsons,Community Development Manager,2021-04-19,2026-09-21,Sharilyn|Cherylyn|Manager,,2026-02-02 minutes,"Transcripts say ""Cherylyn""; the first name is not fixed automatically"
@@ -67,7 +67,7 @@ member,Patrese Griffin,Vice Mayor,2020-01-06,2021-11-08,Vice Mayor|Commissioner,
 member,Eric Cunningham,Commissioner,2020-01-06,2021-11-08,Commissioner,,2020-01-06 minutes,
 member,Erin Knott,Commissioner,2020-01-06,2021-11-08,Commissioner,Not,2020-01-06 minutes,
 member,Jack Urban,Commissioner,2020-01-06,2021-11-08,Commissioner,,2020-01-06 minutes,
-staff,Clyde Robinson,City Attorney,2020-01-06,2021-11-15,Attorney|City Attorney,,2020-01-06 minutes,
+staff,Clyde Robinson,City Attorney,2020-01-06,2021-12-06,Attorney|City Attorney,,2020-01-06 minutes,
 staff,Jeff VanderWiere,Assistant Public Safety Chief,2020-01-06,2020-03-16,Chief,,2020-01-06 minutes,
 staff,Dorla Bonner,"Diversity, Equity, and Inclusion Director",2020-02-03,2021-10-18,Director|Dorla,,2020-02-03 minutes,Introduced as the new DEI Director on 2020-02-03 (minutes).
 staff,Karianne Thomas,Public Safety Chief,2020-06-01,2020-09-08,Chief,,2020-06-01 minutes,Public Safety Chief in 2020 (per 2020 agenda reports and minutes)
@@ -143,9 +143,13 @@ guest,Sonya Hollins,"Founder and Executive Director, Merze Tate Explorers",2021-
 guest,Edwin Martini,"Dean, Western Michigan University",2021-10-18,2021-10-18,,,2021-10-18 business minutes,Received the Dr. Vernie Merze Tate proclamation (2021-10-18 business minutes).
 guest,Deveta R. Gardner,"Associate Dean, Western Michigan University",2021-10-18,2021-10-18,,,2021-10-18 business minutes,Received the Dr. Vernie Merze Tate proclamation (2021-10-18 business minutes). Not the same person as CPSRAB member Curtis Gardner.
 guest,Meg Blinkiewicz,"Executive Director, Kalamazoo Youth Development Network (KYDNet)",2021-10-18,2021-10-18,,,2021-10-18 business minutes,Received the Lights On Afterschool proclamation (2021-10-18 business minutes).
-member,Esteven Juarez,Commissioner,2021-11-08,2021-11-15,Commissioner,,2021-11-08 minutes,"54th Commission from 2021-11-08 (minutes; elected November 2, 2021)."
+member,Esteven Juarez,Commissioner,2021-11-08,2021-12-06,Commissioner,,2021-11-08 minutes,"54th Commission from 2021-11-08 (minutes; elected November 2, 2021)."
 staff,Tim DuBois,Information Technology Director,2021-11-15,2021-11-15,Director|Tim,du bois,2021-11-15 minutes,Information Technology Director (2021-11-15 business minutes).
 staff,Christopher Franks,Public Safety Captain,2021-11-15,2021-11-15,Captain,,2021-11-15 minutes,Public Safety Captain (2021-11-15 business minutes).
 guest,Bret Laird,"Pastor, Calvary Bible Church",2021-11-15,2021-11-15,Pastor,Brett Lard|Lard,2021-11-15 minutes,Invocation (2021-11-15 business minutes).
 guest,Amy Hunter,"Executive Director, OutFront Kalamazoo",2021-11-15,2021-11-15,,,2021-11-15 minutes,Received the Transgender Day of Remembrance proclamation (2021-11-15 business minutes).
+guest,Vern Johnson,"Environmental Health Director, Kalamazoo County",2021-12-06,2021-12-06,,,2021-12-06 committee-of-the-whole minutes,Presented Drinking Water Quality and Testing with Director Baker (2021-12-06 committee-of-the-whole minutes).
+guest,James Harris Sr.,"Pastor, Trenches Community Church",2021-12-06,2021-12-06,Pastor,,2021-12-06 business minutes,"Invocation (2021-12-06 business minutes; the minutes write Pastor James Harris, Sr.)."
+guest,Tammy Taylor,"Executive Director, Edison Neighborhood Association",2021-12-06,2021-12-06,,,2021-12-06 business minutes,Received the proclamation Celebrating 21 Years of Service of Tammy Taylor (2021-12-06 business minutes; title from the proclamation as read on video).
+guest,Kristyn Buhl-Lepisto,"Executive Director, KC Ready 4s",2021-12-06,2021-12-06,,,2021-12-06 business minutes,Received the Kalamazoo County Ready 4s 10th Anniversary proclamation (2021-12-06 business minutes).
 place,Kalamazoo,,,,,Kalazoo|Calazoo|Kamazoo|Calamazoo|Kelzoo|Kelmsu|Kalum Zoo|Cattle mazoo|Count Mazoo|Count Mazou|Cal Mazoo|Kal Mazoo,,"""Kazoo"" is left alone because speakers may really be saying the nickname ""K-zoo"""

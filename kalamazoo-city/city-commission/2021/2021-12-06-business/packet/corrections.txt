@@ -1,0 +1,32 @@
+Corrections and hand-typed pages: Kalamazoo City Commission, Business Meeting, December 6, 2021 agenda packet (274 pages)
+
+Checked on 2026-12-20. Every page was rendered and looked at; every page holding a large picture was read against its image.
+
+Pages copied from the November 15, 2021 Business Meeting packet (checked pages, offset +41):
+- G13 pages 124-135 = November 15 pages 83-94 (the parcel map and the 1802 East Main Street purchase agreement and Exhibit A for the Borsos trusts) and G14 pages 138-143 = November 15 pages 97-102 (the parcel map and the KCLBA purchase agreement). The page images match apart from the page footer, so the checked text, notes and map summaries were copied with tools/copy_typed_pages.py. The agenda reports (pages 121-123 and 136-137) are new versions (new date, item number and "Vice Mayor Cooney") and were not copied.
+
+Scanned pages (no text layer), read by software at 300 dpi and checked against the page image, corrected by hand:
+- Page 15 (G4): the rezoning application form. The applicant's phone number and email address are not typed in. The office-use "Completed Review Sheet" box is unchecked.
+- Pages 19-20 (G4): the consent letter and the support letter. Phone numbers and a home address are not typed in.
+- Pages 42-43 (G6): a faxed copy of the June 19, 2003 PILOT resolution (Resolution 03-48), with its fax header lines.
+- Page 52 (G7): the Edison Neighborhood Association (KENA) letter to the Commissioners.
+- Pages 65-73 (G9): the 2003 HOME subrecipient agreement with Trinity Village Non-Profit Housing Corporation.
+- Pages 80-92 (G12): the 2018 private restrictive covenant draft (RC-RRD-213-18-096) and consent of easement holders, with the survey drawing (page 87, typed with a map summary; the legal description was worked through by script and closes within 0.009 feet), the GES maps (pages 88 and 91) and signature pages.
+- Pages 93-105 (G12): the 2018 GES letter, the EQP 4506 form and the GES Figures 1 to 7 (site maps and cross sections). The data boxes on the cross sections (sample results in small print) are not typed in; each cross section has a summary.
+- Pages 113-114 (G12): the heading page and the survey drawing (the same survey as page 87).
+- Page 172 (G17): Exhibit 1, an aerial picture of 440 and 426 South Burdick Street (summary). Page 173 is blank.
+- Page 183 (G17): the signed signature page of the purchase agreement.
+- Pages 188-193 (G18): the signed 478 Reed Avenue purchase agreement. The buyers' home street address is not typed in. The em dash in heading 13 is written as " - " (this archive uses no em dashes).
+- Pages 206-238 (I2): the Fraternity Village Drive petitions. Page 206 is the cover letter (the writer's email address and phone number are not typed in). The petitions are 8 sets of 4 pages (starting on pages 207, 211, 215, 219, 223, 227, 231 and 235): the petition form front and back, then the two printed pages of safety changes. The group name written on each form, the printed words and the handwritten request are typed in; the names and addresses of the people who signed, and the contact person's phone number and email address, are not. The back pages 208, 220, 228 and 236 have no names filled in. The 8 copies of the safety changes pages are the same printed pages (compared by text reading and page image).
+
+Text pages:
+- Pages 116-117 (G12): map summaries added to the GES figures inside the 2021 restrictive covenant (page 116 is the same as page 99; page 117 is page 104 without its data boxes).
+- Pages 58-59 (G8): map summaries added to the two Wood figures (sediment remediation areas and the Verburg Park staging and access area).
+- Page 185 (G17): summary added for the aerial picture under the Exhibit A legal description.
+- Page 171 (G17): letter-spaced words joined.
+- Page 38 (G6): the end of a line runs past the right edge of the page; the PDF keeps the letters, marked [past the right edge of the page: eeds].
+- Pages 244-259 (K1): the redline City Commission Rules (new wording in red underlined text, removed wording in red struck-through text) marked [added: ...] and [removed: ...], worked out from the text colors and strike lines and checked against the page images of pages 246 and 247. The clean copy (pages 260-274) is as the PDF gives it.
+
+Picture notes added: pages 17-18 (City logo), 111 (signature), 120 (notary seal and signature), 147, 149, 151, 153 and 205 (City seal), 152 and 154 (City Clerk's signature); pages 148 and 150 note that the City Clerk's certification line is blank.
+
+Packet pages 1-6 are the agenda (see ../agenda.txt). Pictures on text pages that are not noted: the City logo in the agenda header and the Kalamazoo City Manager's Office report header icons.

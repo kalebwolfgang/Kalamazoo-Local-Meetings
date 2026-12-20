@@ -1,0 +1,5 @@
+{"items": {"G1": {"absent": [], "abstain": []},
+ "G5": {"absent": [], "abstain": ["Praedel"], "notes": {"Praedel": "abstained on G5 (per minutes; on video \"i'll abstain on item g5\", 1:09:50)"}},
+ "G7": {"absent": [], "abstain": ["Decker"], "notes": {"Decker": "abstained on G7, G13 and G14, citing conflicts of interest (per minutes; on video 1:10:10)"}},
+ "G13": {"absent": [], "abstain": ["Decker"], "notes": {"Decker": "abstained on G7, G13 and G14, citing conflicts of interest (per minutes; on video 1:10:10)"}},
+ "G14": {"absent": [], "abstain": ["Decker"], "notes": {"Decker": "abstained on G7, G13 and G14, citing conflicts of interest (per minutes; on video 1:10:10)"}}}}
