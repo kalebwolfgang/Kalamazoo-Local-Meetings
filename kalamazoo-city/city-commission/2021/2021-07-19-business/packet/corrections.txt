@@ -20,3 +20,5 @@ Repeated pages (text layer; the PDF text is used as is):
 
 Arithmetic checked by script: G1 $58,300 + $81,620 = $139,920; G6 $66,000 + $176,525 + $110,525 = $353,050; G8 two-year column adds to $480,791.70 (the agenda amount), one-year column to $240,377.85 (see the audit rows); G9 $344,017 + $200,000 + $100,000 + $862,910 = $1,506,927; G10 $1,000,000 + $725,300 + $41,500 = $1,766,800; G13 $67,468 + $20,031 = $87,499; H1 $13,500,000 + $4,000,000 = $17,500,000.
 No ligature characters, no words outside the page and no white text were found.
+
+Second-pass audit (2026-12-19): every packet text file was compared word by word with the PDF page by page (pdftotext -layout); the only differences are the typed pages 37-38 and the page notes. Pages 37-38 were compared with a fresh 400 dpi reading (the body matches word for word; the letterhead was checked by eye), and the page 45 letterhead was checked by eye at 200 dpi. Bracketed words that are part of the original ("[Inform (one-way conversation) ...", page 26; "[Insert Term Bond redemption provisions, if necessary.]", page 69) are kept as printed.

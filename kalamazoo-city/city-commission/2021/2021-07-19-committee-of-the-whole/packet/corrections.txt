@@ -9,3 +9,5 @@ Every slide page was looked at as a page image (110 dpi). The text is from the P
 - Pages 11 and 12: the bars are drawn in the PDF; values worked out from the bar heights and typed in, checked against the page images. Each page also holds a small hidden copy of the chart legend in its text layer (noted on the page).
 - Page 13: the bars are a picture; values typed in from the page image. Its text layer also holds a hidden small legend (noted on the page).
 No ligature characters, no words outside the page and no white text were found.
+
+Second-pass audit (2026-12-19): every page's text was compared word by word with the PDF (the only differences are the typed chart values on pages 11-13), and the chart pages 8 and 13 were looked at again at 110 dpi; every typed value matches.
