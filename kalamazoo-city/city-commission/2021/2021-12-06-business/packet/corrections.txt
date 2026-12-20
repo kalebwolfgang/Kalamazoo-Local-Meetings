@@ -1,6 +1,6 @@
 Corrections and hand-typed pages: Kalamazoo City Commission, Business Meeting, December 6, 2021 agenda packet (274 pages)
 
-Checked on 2026-12-20. Every page was rendered and looked at; every page holding a large picture was read against its image.
+Checked on 2026-12-20 (first pass and second-pass audit). Every page was rendered and looked at; every page holding a large picture was read against its image.
 
 Pages copied from the November 15, 2021 Business Meeting packet (checked pages, offset +41):
 - G13 pages 124-135 = November 15 pages 83-94 (the parcel map and the 1802 East Main Street purchase agreement and Exhibit A for the Borsos trusts) and G14 pages 138-143 = November 15 pages 97-102 (the parcel map and the KCLBA purchase agreement). The page images match apart from the page footer, so the checked text, notes and map summaries were copied with tools/copy_typed_pages.py. The agenda reports (pages 121-123 and 136-137) are new versions (new date, item number and "Vice Mayor Cooney") and were not copied.
@@ -25,8 +25,10 @@ Text pages:
 - Page 185 (G17): summary added for the aerial picture under the Exhibit A legal description.
 - Page 171 (G17): letter-spaced words joined.
 - Page 38 (G6): the end of a line runs past the right edge of the page; the PDF keeps the letters, marked [past the right edge of the page: eeds].
-- Pages 244-259 (K1): the redline City Commission Rules (new wording in red underlined text, removed wording in red struck-through text) marked [added: ...] and [removed: ...], worked out from the text colors and strike lines and checked against the page images of pages 246 and 247. The clean copy (pages 260-274) is as the PDF gives it.
+- Pages 244-259 (K1): the redline City Commission Rules (new wording in red underlined text, removed wording in red struck-through text) marked [added: ...] and [removed: ...], worked out from the text colors and strike lines and checked against the page images of pages 245, 246, 247 and 250. With the added wording kept and the removed wording dropped, the words match the clean copy (pages 260-274), which is as the PDF gives it.
 
 Picture notes added: pages 17-18 (City logo), 111 (signature), 120 (notary seal and signature), 147, 149, 151, 153 and 205 (City seal), 152 and 154 (City Clerk's signature); pages 148 and 150 note that the City Clerk's certification line is blank.
 
 Packet pages 1-6 are the agenda (see ../agenda.txt). Pictures on text pages that are not noted: the City logo in the agenda header and the Kalamazoo City Manager's Office report header icons.
+
+Second-pass audit (2026-12-20): every page's text was compared with the PDF text layer, and every typed page with a fresh 400 dpi reading of its image (numbers and words both ways); no misreadings were found. The four G4 map summaries (pages 21-24) were rewritten from full-size images: the first pass had named Douglas on the zoning map, which does not label it, called pages 22 and 24 the same area as page 21, and misplaced the CN-1 areas and the parcels' extent.
