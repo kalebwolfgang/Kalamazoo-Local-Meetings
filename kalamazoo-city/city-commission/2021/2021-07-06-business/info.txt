@@ -1,0 +1,54 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Business Meeting
+Date: 2021-07-06
+Scheduled start: 7:00 PM
+Called to order: 7:00 PM (per minutes)
+Adjourned: 10:00 PM (per minutes)
+Location: Electronic meeting under the Michigan Open Meetings Act as amended by PA 254 of 2020 (per minutes; the agenda says Electronic Meeting)
+
+Video: https://www.youtube.com/watch?v=hx_KZdi4nWg
+Note: the meeting starts about 1 minute and 22 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/368/files/agenda/911
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/368/files/agenda/914
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/368/files/agenda/1079
+Minutes document number: none (the 2021 minutes have no document number; the item numbers in the margin are left unfinished: they read "2021-00")
+Minutes approved: 2021-10-18 (item G17, moved from the consent agenda to the regular agenda and approved 7-0 on a roll call, Commissioner Hess and Commissioner Cunningham, per the October 18, 2021 minutes)
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 1328 blocks, each sentence timestamped (1330 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (16 rows): 4 in public hearing E1 (Northside rezoning), 2 in public hearing E2 (Wall Street rezoning), 2 in public hearing E3 (First Baptist Church historic district), 8 in general public comment
+  public-comment-topics.csv  one row per topic each speaker mentioned (33 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (23 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
+  votes.csv           one row per Commissioner per vote (105 rows), worked out from the counts and names in agenda-items.csv
+  appointments.csv    one row per board appointment or reappointment (0 rows), from the agenda item titles
+  commissioner-comments.csv one row per topic in commissioner comments (22 rows), with time and exact quote
+  packet/         full agenda packet split into 16 agenda items and 42 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Staff record issue: The item numbers in the margin of the minutes are left unfinished: each reads "2021-00" (pages 1-8), and every page header reads "Page" with no number after it (all 10 pages), in the posted copy and in the approved copy. Slips in the same minutes: "moved to adopt and ORDINANCE", "live Work 1 (LW1)" and "limited Manufacturing (M1)" (page 2), "Knott Praedel" with no comma in all five AYES lists (pages 2, 3, 5 and 6), "Kyd Network" (page 1), "Sheath Berry" where the agenda, the agenda report and the resolution say "Sherah Berry" (page 5), "twenty-four-months" (page 5), the G4 contract listed without the agenda's "one-year" (page 5), "the instillation of a backflow preventors" (page 6), "Student Resource Officer" for School Resource Officer in the J1 paragraph and its margin heading (page 6), "a report from staff reading the changes" (page 7) and "about guardian attorney" (page 8).
+  Possible staff record issue: The posted minutes are not signed: the Deputy City Clerk's name is typed and the Mayor's "Approved by" line is blank (page 9). Only possible: a signed copy may be kept on paper.
+  Staff record issue: The J1 agenda report says "KPS will reimburse the City of Kalamazoo $71,000 for the 2020-2021 school year" (packet page 163), while the item is for the 2021-2022 school year; the report and agreement pages repeat the June 21, 2021 G11 pages, where the same mistakes were logged (agreement section numbers, "Subrecipient" label, the liaison's e-mail, KDPS indemnifying "KPS", unsigned KDPS line; pages 164-167).
+  Possible staff record issue: City Attorney Robinson said on June 21, 2021 that the version reviewed was a three-party agreement; the agreement in this packet is still the two-party KDPS and Loy Norrix High School agreement (pages 164-167), with the unsigned three-party memorandum after it (pages 168-170). Only possible: the minutes do not say which document was approved.
+  Staff record issue: The G9 resolution says "WHEREAS, on December 19, 2021, the City of Kalamazoo Community Planning and Economic Development (CPED) ... recommended" the sale, months after this meeting, and its title reads "A RESOLUTION TO FOR THE APPROVAL OF THE SALE OF 510 PHELPS ST." (packet page 151), as on June 21, 2021.
+  Staff record issue: The G6 draft ordinance amends "Section 15-30 of Chapter 15" but prints the amended section as "§ 25-30 Fireworks Prohibitions" (packet page 94); the attachment is named "Fireworks 2019".
+  Possible staff record issue: The G7 attachment (packet page 99) is the text of a section headed "§ 22-59 Off-road vehicles. [Amended 10-21-1991 by Ord. No. 1519]", not an ordinance with a number, an enacting clause or a repeal, while the agenda report says the amendment "would repeal the existing ordinance ... and move the language to the Traffic Code". Only possible: the page may be the proposed new wording, with the old heading left on it.
+  Staff record issue: Slips in the G8 resolutions and plan: the BRA resolution's "It meets all requirements of Section 13 of Act 38 The proposed method of financing" (point a runs into point b, page 105) and "RESOLUTION DECLARED." (pages 105 and 135); the City Commission resolution's certificate "a resolution adopted by at a regular meeting" (pages 103 and 137); a stray "Ronick510" on the Building Department form (page 148); and Table 2's "Estimated Total Years of Plan:" box left empty (page 130).
+  Staff record issue: Slips in the agenda reports and bid sheets: "It is recommend" (E1, page 5), "rpoposed" and "who's boundary" (E1, page 7), "GHD (formally CRA)" (G4, page 87), "A green and health City" (E3 page 42, G4 page 88, G5 page 89), the G5 bid number "59575-29.0" in the report (page 89) against "59575-029.0" on the bid summary (page 91), "Complete Neighbhorhoods" (G5, page 90), "Grand, Rapids, MI" (G5 bid summary, page 91), and "onl July 17th" with the insurance sentence printed twice (G11, page 160).
+  Staff record issue: The K1 draft resolution reads "thereby providing a path to and pandemic" (page 173), "the first and 3rd Monday's of the month" and "through December 31, 2121" (page 174). City Attorney Robinson corrected the first two on video (1:47:52 to 1:48:58; minutes page 7); the year 2121 was not mentioned. The resolution was not adopted at this meeting.
+  Possible staff record issue: In the E3 study committee report, a photo whose own printed caption reads "DEDICATION OF THE SANCTUARY, DECEMBER 30, 1951" is labeled "1952" (packet page 69), as logged for the same page on June 21, 2021 (page 129). Only possible: the photo may have been printed or catalogued in 1952.
+  CivicClerk gives 1900-01-01 as the publish date of the agenda and packet, which is not a real date, so those publish dates are left blank; the minutes were published 2021-10-15 at 4:33 AM Eastern time (checked 2026-12-19). The packet PDF records its creation as July 6, 2021 at 3:32 PM (-04:00), the meeting day; the minutes PDF as October 15, 2021 at 8:30 AM; the agenda PDF's own creation date reads July 23, 2019.
+  An electronic meeting under the Open Meetings Act as amended by PA 254 of 2020 (per minutes; the agenda says Electronic Meeting), on a Tuesday, the day after the Independence Day holiday. The video (hx_KZdi4nWg, "Kalamazoo City Commission - July 6, 2021", streamed live on the City channel from 7:01 PM Eastern time) runs 2:59:00; Deputy City Manager Chamberlain welcomed everyone (0:00:14) and the Mayor called the meeting to order (0:01:22).
+  Attendance: all 7 present (roll call 0:01:30 to 0:02:13; Commissioner Hess in South Haven, the others in the City of Kalamazoo). City Manager Jim Ritsema, Deputy City Manager Jeff Chamberlain, City Attorney Clyde Robinson and Deputy City Clerk Shelby Moss attended (per minutes).
+  Invocation: none; the agenda lists Pastor Jason Olson of CenterPoint Church, and the Mayor asked for a moment of silence for those who have suffered from gun violence (0:02:13 to 0:03:16), as the minutes record.
+  Items: two proclamations (B3a, B3b); three hearings, all adopted 7-0 (E1 Northside rezoning, Ordinance 2032; E2 Wall Street rezoning, Ordinance 2033; E3 First Baptist Church historic district, Ordinance 2034); consent G1 to G11 7-0 on one roll call (G6 and G7 first readings; G8 Resolution 21-37; G9 Resolution 21-38); I1 Public Services Director Baker on stormwater and flooding; J1 School Resource Officer agreement 7-0 (postponed from June 21, 2021); K1 return to in-person meetings discussed with no motion (consensus to take it up at the July 19, 2021 Committee of the Whole). The Mayor called J1 "item g1" and K1 "item l1"; City Manager Ritsema read them as J1 and K1.
+  Public comment: 8 general voicemails and 8 hearing comments (6 voicemails and 2 live speakers on E3); names, residency and summaries are from the minutes. Two hearing voicemails were not about their hearing: the first E1 message (Abby Ryan) was about comments by a guardian ad litem, and the anonymous E2 message was about the School Resource Officer item; they are listed under their hearings, as the minutes list them. The general voicemail the minutes give as "Princess" gives the name "francis vicioso" in the captions (not confirmed).
+  Commissioner comments (M): Commissioner Urban announced not seeking re-election; all 7 spoke. The meeting adjourned at 2:58:29 (10:00 p.m. per minutes).
+  Minutes: pages 1-10; page 10 holds only "This page was left blank intentionally." The packet (file 914, 179 pages) repeats several June 21, 2021 attachments (E1, E2, E3, G9 and J1 pages; see packet/corrections.txt).
+
+Related meeting: 2021-07-06-committee-of-the-whole (5:00 PM, same day)

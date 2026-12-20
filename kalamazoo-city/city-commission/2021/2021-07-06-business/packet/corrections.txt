@@ -1,0 +1,19 @@
+Corrections and typed-in pages for the July 6, 2021 Business Meeting agenda packet (179 pages)
+All checks against the page images were done on 2026-12-19 unless a page note gives another date.
+
+The text is from the PDF's text layer except the pages below. Pages 1-4 are the agenda (see ../agenda.txt).
+Every new page (pages 5, 22, 23, 42, 43, 80-150 and 154-179) was rendered at 250 dpi and its numbers and words were compared with a fresh reading of the page image; apart from the pages below, the differences were reading slips (table lines, map labels, logos). No new page holds joined-letter characters, white text, soft hyphens, text outside the page, or the dropped "ti", "tt" and "ft" letters of Word text layers.
+
+Repeated from the June 21, 2021 packet (compared by text with page footers removed and as page images at 50 dpi; no differences outside the footer): E1 pages 6-21 = June 21 pages 66-81 (G7), E2 pages 24-41 = June 21 pages 84-101 (G8), E3 pages 44-79 = June 21 pages 104-139 (G9), G9 pages 151-153 = June 21 pages 338-340 (G17) and J1 pages 164-170 = June 21 pages 177-183 (G11, scans, compared as images at 60 dpi). The checked and typed pages, map summaries and picture notes were copied with tools/copy_typed_pages.py (offsets -60, -187 and -13). The agenda reports for these items (pages 5, 22-23, 42-43, 149-150 and 162-163) changed (new dates, item letters and recommendations to adopt) and were not copied.
+
+G2 and G5 bid summaries (pages 84 and 91): the signature of Melissa Fuller is a picture, noted on each page.
+G8 BRA resolution (page 105): the signature of Jamie McCarthy is a picture, noted on the page.
+G8 Revised Brownfield Plan (pages 106-148):
+- Pages 113, 126, 129 and 131 (divider pages): the splitting tool had read them with text recognition; their text layer is complete and was used.
+- Pages 114-125: twelve City of Kalamazoo GIS maps, one for each site. The street and address labels are in the map pictures, not in the PDF text; each page has a map summary naming the marked parcel and the readable labels.
+- Pages 127-128 (Table 1): every subtotal and the total were added up by script and match (total $330,326).
+- Pages 130 and 132 (Tables 2 and 3): each row's yearly figures were added up by script against its total; the differences are 1 or 2 dollars of rounding, and the Tax Reverted Property Specific Tax rows (5 years, $38,008 each) and the Local Total ($471,431) match. The "Estimated Total Years of Plan:" box on page 130 is empty.
+- Pages 134-135: the same December 17, 2020 BRA resolution as the January 4, 2021 packet pages 31-32 (same text); the signature "Beth Cheeseman" on page 135 is a picture, noted on the page.
+- Pages 143, 146 and 148: City logos noted; page 148's shaded check boxes are described in its page note.
+- Page 145: a screenshot of the City's Building Department .Net record for 124 Burr Oak St, with no text layer; typed in from the page image.
+Map summaries (added 2026-12-19): pages 114-125; copied from June 21, 2021: pages 11, 21, 36, 37, 39, 40, 41, 46, 48 and 66 (the June 21 page numbers less 60).

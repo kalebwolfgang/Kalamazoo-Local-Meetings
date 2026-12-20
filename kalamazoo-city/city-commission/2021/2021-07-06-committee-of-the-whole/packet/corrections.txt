@@ -1,0 +1,11 @@
+Corrections and typed-in pages for the July 6, 2021 Committee of the Whole agenda packet (30 pages)
+All checks against the page images were done on 2026-12-19.
+
+Page 1 is the agenda (see ../agenda.txt). Pages 2-30 are the 29 slides of the Kalamazoo Public Schools presentation "KPS partnership with KTPD (Kalamazoo Township Police Department) and KDPS (Kalamazoo Department of Public Safety)" (F1). Every slide carries the Kalamazoo Public Schools logo picture at the top left. Every page was rendered at 90 dpi (the chart pages also at 200 dpi) and read against its text.
+
+Typed in from the page image (the charts are pictures): page 13 (bar chart of KPS student expulsions, 2013-14 to 2019-20) and pages 22-29 (student and staff survey charts: pie charts on pages 22, 28 and 29, stacked bar charts on pages 23-27). Each chart's values were added up: the pie charts add to 100.0% or 100.1%, and the bars to 99%, 100% or 101% (rounding).
+Pages 5, 11 and 15-20: the splitting tool had read them with text recognition and marked them "may contain small errors", but their PDF text layer is complete; the PDF text was used, checked against the page images.
+Picture notes added to every other slide (pages 2-4, 6-10, 12, 14, 21 and 30), including the photos on pages 14-17 and 21.
+Page 28: the PDF text holds "5%" and "6%" in white under the Kalamazoo Central chart, which the page does not show; marked [white text the page does not show: ...].
+Ligatures: the PDF text writes "fi" and "fl" as single characters (for example "Ofﬁcers", "beneﬁcial", "conﬂicts"); they are written here as plain letters so the words can be searched.
+Slide numbers: most slides print the slide number in white after the page footer ("Page 12 of 30" then "11"), so the text joins them ("Page 12 of 3011"); left as the PDF text has it.
