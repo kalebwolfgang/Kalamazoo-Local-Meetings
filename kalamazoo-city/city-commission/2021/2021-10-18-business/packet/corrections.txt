@@ -1,0 +1,31 @@
+Corrections and hand-typed pages: Kalamazoo City Commission, Business Meeting, October 18, 2021 agenda packet (255 pages)
+
+Checked on 2026-12-20. The packet is a PDF with a text layer on most pages. Every page holding a picture, and every page with few words, was rendered and looked at; scans were read at 300 dpi against their software reading. The text layer of the agenda reports and resolutions was compared with a fresh text reading of the page images both ways; the only differences were reading slips, a page 52 line cut off at its text box (marked), and the gray "Item" box at the top of each report.
+
+Packet pages 1-5 are the agenda word for word (apart from the "Page N of 255" footers), so they are not stored again; see ../agenda.txt.
+
+Pages repeated from earlier packets (compared as page images and by text with page numbers removed on 2026-12-20, then the checked text and notes copied with tools/copy_typed_pages.py; page references inside the copied notes were renumbered for this packet):
+- G15 pages 99-116 = the April 5, 2021 Committee of the Whole packet pages 21-38 (140 S. Edwards Street Request for Qualifications, with its map summaries and picture notes). The April 5, 2021 packet was fetched again to raw-inputs for the comparison.
+- J1 pages 231-248 = the September 20, 2021 Business Meeting packet pages 49-66 (EHAC odor mitigation slides, odor mitigation summaries and the Graphic Packaging August 2021 update), and page 251 = page 69 (IFT impact statement). The September 20, 2021 packet was fetched again to raw-inputs for the comparison.
+- Not copied, because they changed: page 249 (First Addendum; it now reads "June 29, 2000" where the September 20 copy reads "June 29, 2020"), page 250 (same text, different page image) and pages 252-255 (the approval resolution, a new version for this meeting with no paragraph 5).
+- The E1 roll (pages 8-14) matches the September 20, 2021 G4 roll text; it has a text layer and was not copied.
+- G17 pages 162-213 are the minutes approved at this meeting (June 7, July 6, September 27 Committee of the Whole; July 6, July 19, September 7, September 20 and October 4 Business). They have a text layer; each was compared word for word with the posted minutes when that meeting was added to the archive (see each meeting's minutes.txt header).
+
+Typed in by hand from the page image:
+- Pages 15-17 (E1 Response Cards, scans of six "Opinion Survey Cards" from Arcadia Condominiums owners): the printed card text, the marked choices and the one remark are typed; signatures are only noted. Each handwritten address is the property address printed on the card. The scan of page 15 cuts off the right edge of both cards.
+- Pages 34 and 40 (G7 and G9 Liquor Control Commission local approval forms, scans): typed from the images; the vote and signature lines are blank.
+- Pages 41-50 (G9 Assessor's Affidavit, scans on yellow paper): the affidavit, the summary table and the eight public and private investment tables typed as rows with |. Every year's rows add up to its Total, and the summary to $149,109,057 (checked by script; the 2018 and 2020 public rows are within $2 of their Totals because of rounding). The affidavit cites "MCL 436.152a(1)" (see audit.csv). Two rows appear twice (2017, 316 and 346 S Kalamazoo Mall; 2018, 383 S Pitcher St; see audit.csv).
+- Page 57 (G10 resolution end): text page with one line; the splitting tool had marked it scanned.
+- Page 59 (G11 report): the Total Unit Mix and Proforma Rent Roll tables are pictures; typed in and checked by script.
+- Page 79 (G13 Exhibit A): the page holds only the heading and a page number; noted (see audit.csv).
+- Page 121 (G15 "YOUR TEAM" title page): picture page; described.
+- Pages 160-161 (G16 Gilmore Foundation grant letter, scans): typed from the images; the grantee signature line is blank.
+
+Picture notes added:
+- G14 pages 83-96 (United Way loan fund and micro-enterprise grant infographics): logos, icons, pie charts and lists described; every table and chart was added up by script (see the page notes; page 89 gives two shares 0.1 point higher than its table).
+- G15 pages 117-148 (PlazaCorp proposal): photos, renderings, head-and-shoulders photos and drawings described; page 145's parking figures checked; the proposal's unit counts differ between pages 119, 144 and 145 (see audit.csv).
+- G15 pages 149-157 (MEDC draft grant agreement): the diagonal "DRAFT" watermark (drawn shapes, not in the PDF text) and the yellow highlights on pages 149 and 157 noted.
+- J1 pages 219, 220, 227, 228, 230, 249 and 250: cover photo, logos, blank pages and the date in the addendum noted.
+- Page 52 (G10 report): a line cut off at its text box marked [cut off on the page: ...].
+
+The agenda reports carry the City seal and the strategic vision icons as pictures, and the agenda (page 1) the City logo; these are not noted page by page. Page 64 holds a document number ("MJ_DMS 33403796v1") placed below the bottom of the page, outside what the page shows; the text files leave it out.

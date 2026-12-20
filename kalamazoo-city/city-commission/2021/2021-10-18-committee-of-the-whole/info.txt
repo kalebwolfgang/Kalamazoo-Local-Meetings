@@ -1,0 +1,44 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Committee of the Whole
+Date: 2021-10-18
+Scheduled start: 5:00 PM
+Called to order: 5:00 PM (per minutes)
+Adjourned: 6:51 PM (per minutes)
+Location: Electronic meeting under the Michigan Open Meetings Act as amended by PA 254 of 2020 (per minutes; the agenda says Electronic Meeting)
+
+Video: https://www.youtube.com/watch?v=R6vHYb4GIfo
+Note: the meeting starts about 1 minute and 9 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/517/files/agenda/1088
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/517/files/agenda/1089 (same as the agenda, no attachments; not stored separately)
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/517/files/agenda/1100
+Minutes document number: none (the 2021 minutes have no document number; the item numbers in the margin are left unfinished: each reads "2021-00")
+Minutes approved: 2021-11-08 (B1, per the November 8, 2021 minutes)
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 823 blocks, each sentence timestamped (825 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (6 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (13 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (6 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
+  votes.csv           one row per Commissioner per vote (0 rows), worked out from the counts and names in agenda-items.csv
+  appointments.csv    one row per board appointment or reappointment (0 rows), from the agenda item titles
+  commissioner-comments.csv one row per topic in commissioner comments (0 rows), with time and exact quote
+
+Notes:
+  Staff record issue: The item numbers in the margin of the minutes are left unfinished: each reads "2021-00" (pages 2-3), in the posted copy and in the approved copy. Slips in the same minutes: "City Manager Ritsema stated the FFE Budget presentation to be moved to the Communications section" (page 2) and "MPHI could help build City’s capacity" (page 2).
+  Possible staff record issue: The posted minutes are not signed: the City Clerk's name is typed and the Mayor's "Approved by" line is blank (page 3). Only possible: a signed copy may be kept on paper.
+  Possible staff record issue: The minutes say a copy of the slides "The City of Kalamazoo Diversity, Equity, and Inclusion Assessment" was filed with the papers for this meeting (page 2), but they are not in the agenda packet (the agenda only) or elsewhere on CivicClerk (checked 2026-12-20). Only possible: "filed with the papers" may mean the Clerk's paper file; City Manager Ritsema said the report and the presentation would be posted on the City's DEI web page (0:34:54).
+  Possible staff record issue: The minutes list "Ashante Collins, non-resident" (page 1); on video the caller gives the name as "nicholas collins" (captions, not confirmed) and says "i am a resident of kalamazoo city" (captions, 0:07:29). Only possible: the captions may have misheard the name, and the minutes may follow another record.
+  CivicClerk gives the agenda and packet publish time as 2021-10-15 at 11:35 AM Eastern time and the minutes as 2021-10-25 at 1:35 PM Eastern time (checked 2026-12-20). CivicClerk labels its times UTC, but they read as Eastern time here: it gives this meeting's start as 17:00, the 5:00 PM start, and the packet PDF records its creation on October 15, 2021 at 11:34 AM (-04:00), less than a minute before; read as UTC the packet time would be 7:35 AM, before the file was made (judgment call, Kaleb's rule of Dec 20, 2026). The minutes PDF records its creation on October 20, 2021 at 8:16 PM. The agenda PDF's own creation date reads July 23, 2019. CivicClerk names the event "Committee of the Whole Meeting". CivicClerk also lists an "Electronic Meeting Notice" (file 1090, published 2021-10-15 at 11:36 AM Eastern time); read with a web reading tool on 2026-12-20, it announces the Committee of the Whole at 5:00 p.m., held electronically under PA 254 of 2020 and Resolution 21-17, with call-in comments from 4:30 p.m., and says it was posted by Deputy City Clerk Shelby Moss on October 13, 2021 at 12:00 p.m.
+  An electronic meeting under the Open Meetings Act as amended by PA 254 of 2020 (per minutes; the agenda says Electronic Meeting). The video (R6vHYb4GIfo, on the City channel) runs at least to the adjournment at 1:51:02; Deputy City Manager Chamberlain welcomed everyone (0:00:12) and the Mayor called the meeting to order (0:01:09).
+  Attendance: all 7 present (roll call 0:01:26 to 0:01:50; all in the City of Kalamazoo). City Manager Jim Ritsema, Deputy City Manager Jeff Chamberlain, City Attorney Clyde Robinson and City Clerk Scott Borling attended (per minutes). Greg Rosine (Chair of the Kalamazoo County and Central County Transportation Authorities), Metro Executive Director Sean McBride, DEI Director Dorla Bonner and Ryan Rowe, Kaylyn Williams, Karie Morgan and Darnell Blackburn of the Michigan Public Health Institute presented.
+  Items: no communications (B); C public comments; E1 review of the Business Meeting agenda (G10 to be removed, G12 moved to the regular agenda); F1 Metro transit update; F2 the City's DEI assessment by MPHI; F3 the Foundation for Excellence 2022 budget, not taken up and moved to the Business Meeting's Communications (D there); no votes.
+  Public comment: 6 voicemails (Dorothy Appleyard, Shardae Chambers, Meg Adams, Leander Rabe, Ashante Collins, Carly Walter); names, residency and summaries are from the minutes. 2 of the 6 (Adams, Collins) asked for the DEI report to be released, and 2 (Rabe, Walter) spoke against the City's response to the homeless encampments (topics AI-assigned, counted by script).
+  Commissioner comments (G): none, per the minutes and on video (1:50:35 to 1:50:53). The meeting adjourned at 1:51:02 (6:51 p.m. per minutes).
+  Minutes: pages 1-4; page 4 holds only "This page was left blank intentionally." The approved copy in the November 8, 2021 packet (pages 38-41) matches the posted copy word for word. The packet (file 1089, 1 page) is the agenda with a "Page 1 of 1" footer, so there is no packet folder.
+
+Related meeting: 2021-10-18-business (7:00 PM, same day)
