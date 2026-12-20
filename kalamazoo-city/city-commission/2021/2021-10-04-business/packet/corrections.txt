@@ -1,0 +1,17 @@
+Corrections and hand-typed pages: Kalamazoo City Commission, Business Meeting, October 4, 2021 agenda packet (16 pages)
+
+Checked on 2026-12-20. The packet is a PDF with a text layer on pages 1-12 and 14. Every page holding a picture, and every page with few words, was rendered and looked at; the handwritten pages were read at 300 dpi.
+
+Packet pages 1-3 are the agenda word for word (apart from the "Page N of 16" footers), so they are not stored again; see ../agenda.txt.
+
+Typed in by hand from the page image:
+- Pages 15-16 (I1 "Wahmhoff Request", a handwritten letter scanned as two pages): the software reading was not usable, so the letter was typed in from the page images, keeping the writer's spelling ("abetment", "pubicized", "Publc act", "remainigg", "commision", "tonights"; an unclear word on page 16 is typed as "belive"). A crossed-out word is marked [crossed out]. The writer's home street address under the name is left out (private address); the city line is typed.
+
+Picture notes added:
+- Page 13 (G4 "Exterior Rendering"): a picture page with no text; described (a rendering of the new Station 2 with "STATION 2" on the front; the fire truck's lettering is mirror-reversed in the picture). It has no title, date or maker's name.
+- Page 14 (I1 City Clerk's Report): the City seal at the top left is a picture; noted.
+
+The agenda reports (pages 4, 6, 8 and 10) carry the City seal and the strategic vision icons as pictures, and the agenda (page 1) the City logo; these are not noted page by page.
+
+Checked and found right:
+- Page 12 (G4 Bid Results Summary): the PDF text matches the page image. The $9,460,470 in the agenda title equals the Owen-Ames-Kimball base bid ($9,426,850.00) plus Alternate No. 3 ($33,620.00) (checked by script).

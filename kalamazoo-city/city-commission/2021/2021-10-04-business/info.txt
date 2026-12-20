@@ -1,0 +1,48 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Business Meeting
+Date: 2021-10-04
+Scheduled start: 7:00 PM
+Called to order: 7:00 PM (per minutes)
+Adjourned: 7:25 PM (per minutes)
+Location: Electronic meeting under the Michigan Open Meetings Act as amended by PA 254 of 2020 (per minutes; the agenda says Electronic Meeting)
+
+Video: https://www.youtube.com/watch?v=Ze1LlQ9r7oo
+Note: the meeting starts about 1 minute and 7 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/371/files/agenda/1069
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/371/files/agenda/1070
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/371/files/agenda/1073
+Minutes document number: none (the 2021 minutes have no document number; the item numbers in the margin are left unfinished: each reads "2021-00")
+Minutes approved: 2021-10-18 (G17, moved from the consent agenda to the regular agenda, 7-0, per the October 18, 2021 minutes)
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 181 blocks, each sentence timestamped (181 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (5 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (18 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (11 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
+  votes.csv           one row per Commissioner per vote (35 rows), worked out from the counts and names in agenda-items.csv
+  appointments.csv    one row per board appointment or reappointment (0 rows), from the agenda item titles
+  commissioner-comments.csv one row per topic in commissioner comments (3 rows), with time and exact quote
+  packet/         full agenda packet split into 5 agenda items and 8 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Staff record issue: The item numbers in the margin of the minutes are left unfinished: each reads "2021-00" (pages 1-2), in the posted copy and in the approved copy.
+  Possible staff record issue: The posted minutes are not signed: the City Clerk's name is typed and the Mayor's "Approved by" line is blank (page 3). Only possible: a signed copy may be kept on paper.
+  Possible staff record issue: The minutes say that "Prior to a vote on the motion, Mayor Anderson announced the City Commission would not return to open session following the closed session" (page 2); on video the Mayor said so after announcing that the motion had passed (0:24:01). Only possible: the minutes may summarize the order loosely.
+  Staff record issue: Slips in the agenda reports, as printed: the G1 report's running header is cut short at "Approve a Cooperative National IPA contract with C" (packet page 5), and the G3 report's running header reads only "Commission Agenda Report –" with no title (page 9); the G1 report calls the method both "Cured in Place Pipe (CIPP) lining" and "cast in place pipe lining" (page 4); the G3 report says "This will also be utilized in tight working conditions such as single lane closers and ally ways" after "when other utility services are in the area, This" (page 8).
+  Possible staff record issue: The G3 agenda report gives the bid reference as "Bid Ref#00000-00-021.126" (packet page 8; also in the packet bookmark), a number with a run of zeros where the other reports give a full reference (G1 91389-002.1, G2 907-79-005.2, G4 90900-009.0). Only possible: the purchase was made through the MIDEAL cooperative contract, so the City may have had no bid of its own to number.
+  Possible staff record issue: The G4 contract amount, $9,460,470, equals the Owen-Ames-Kimball base bid of $9,426,850.00 plus Alternate No. 3 ($33,620.00) on the bid summary (packet page 12, worked out by script), but neither the agenda report nor the bid summary says which alternates were accepted or what the alternates are (pages 10-12). Only possible: the contract documents may say so.
+  CivicClerk gives the agenda and packet publish time as 2021-10-01 at 3:50 PM Eastern time and the minutes as 2021-10-05 at 5:24 PM Eastern time (checked 2026-12-20). CivicClerk labels its times UTC, but they read as Eastern time here: it gives this meeting's start as 19:00, the 7:00 PM start, and the packet and minutes PDFs record their creation before these times (October 1, 2021 at 2:30 PM and October 5, 2021 at 5:22 PM, -04:00); read as UTC they would be 11:50 AM and 1:24 PM, before the files were made (judgment call, Kaleb's rule of Dec 20, 2026). The agenda PDF's own creation date reads July 23, 2019. CivicClerk also lists an "Electronic Meeting Notice" (file 1056, published 2021-09-30 at 11:57 AM Eastern time) for this meeting.
+  An electronic meeting under the Open Meetings Act as amended by PA 254 of 2020 (per minutes; the agenda says Electronic Meeting). The video (Ze1LlQ9r7oo, "Kalamazoo City Commission - October 4, 2021" with an en dash in the title, found by a YouTube search, streamed live on the City channel from 7:01 PM Eastern time) runs 24:39; Deputy City Manager Chamberlain welcomed everyone (0:00:00) and the Mayor called the meeting to order (0:01:07).
+  Attendance: all 7 present (roll call 0:01:16 to 0:01:47; all in the City of Kalamazoo). Deputy City Manager Jeff Chamberlain, City Attorney Clyde Robinson and City Clerk Scott Borling attended (per minutes; City Manager Ritsema is not listed). Pastor Mark Morris of Centerpoint Church gave the invocation; the agenda lists Pastor Josh White of Discovery Church.
+  Items: B1 invocation; C agenda adopted as presented; no communications or public hearings; F public comments; consent G1 to G4 approved 7-0 on one roll call (Cunningham/Hess): G1 Corby Energy Services sewer lining ($645,310.50), G2 Wightman surveying extension ($185,580), G3 compact excavator ($120,181.24), G4 Owen-Ames-Kimball contract for the new Public Safety Station #2 ($9,460,470); I1 City Clerk's report (Chris Wahmhoff's request for a rule on agendas, packet pages 14-16; no action); I2 Deputy City Manager Chamberlain on Station #2 (LEED certified); M Commissioner Urban's comment on the closed sessions; N1 closed session on collective bargaining negotiation strategy, 7-0 (Urban/Cunningham), with no return to open session. Every roll call answer is in the captions.
+  Public comment: 5 voicemails (Karen McDonald, Meg Adams, Brandi Crawford-Johnson, Karri Porco, Wendy Fields); names, residency, affiliations and summaries are from the minutes. 3 of the 5 speakers (McDonald, Adams, Fields) spoke about the closed collective bargaining sessions and transparency (topic Public Access and Transparency, AI-assigned, counted by script).
+  Minutes: pages 1-4; page 4 holds only "This page was left blank intentionally." The approved copy in the October 18, 2021 packet (pages 210-213) matches the posted copy word for word.
+  Packet: 16 pages; pages 1-3 are the agenda. The handwritten request (pages 15-16) was typed from the page images, without the writer's home street address; see packet/corrections.txt.
+
+Related meeting: 2021-10-04-committee-of-the-whole (5:00 PM, same day)
