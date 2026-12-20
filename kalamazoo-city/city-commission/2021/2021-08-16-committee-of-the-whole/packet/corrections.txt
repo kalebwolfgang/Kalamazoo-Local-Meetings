@@ -1,0 +1,10 @@
+Corrections and typed-in pages for the August 16, 2021 Committee of the Whole agenda packet (14 pages)
+All checks against the page images were done on 2026-12-19.
+
+Page 1 is the agenda (see ../agenda.txt). Pages 2-14 are the 13 slides of the presentation "American Rescue Plan (ARP) Phase I Allocation Process Proposal" (F1; bookmark "2021-08-16 ARP COW FINAL"). The packet PDF records its creation as August 30, 2021 at 1:28 PM (-04:00), and CivicClerk gives its publish time as 2021-08-30 at 9:28 AM Eastern time, two weeks after the meeting (see ../info.txt).
+Every slide was rendered at 110 dpi and read against its text, and each slide's PDF text was compared with a fresh text reading of the page image at 250 dpi (words in one and not the other): nothing is hidden or missing apart from the logo lettering on page 2, which is a picture.
+
+Typed in from the page image: page 6 (bar chart "ARP Community Survey Results": the bars carry no value labels, so their lengths were measured from the drawn bars against the axis marks; the chart has no axis title) and page 14 (the "Discussion" slide, which has no text layer).
+Picture notes added to every other slide (pages 2-5 and 7-13): the City of Kalamazoo logo (page 2), the Foundation for Excellence logo, whose top edge is cut off on the slide (page 4), and the line icons beside the headings.
+Tables (pages 9 and 10): every Total Score was worked out by script. Page 9's totals are each score times its rating factor of 25. Page 10's "Total Score" adds the page 9 community priority score to the weighted program quality score (Project A 175 + 330 = 505, Project B 175 + 370 = 545, Project C 50 + 165 = 215); the slide does not say so, but Grants Specialist Williams said on video that the scores are added (0:22:27).
+Kept as printed: "equtable access" (page 10) and "since the pandemic begin" (page 11).

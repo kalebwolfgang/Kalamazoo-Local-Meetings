@@ -1,0 +1,52 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Business Meeting
+Date: 2021-08-16
+Scheduled start: 7:00 PM
+Called to order: 7:00 PM (per minutes)
+Adjourned: 8:33 PM (per minutes)
+Location: Electronic meeting under the Michigan Open Meetings Act as amended by PA 254 of 2020 (per minutes; the agenda says Electronic Meeting)
+
+Video: https://www.youtube.com/watch?v=K5G-pR_K_dI
+Note: the meeting starts about 1 minute and 4 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/381/files/agenda/955
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/381/files/agenda/958
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/381/files/agenda/1016
+Minutes document number: none (the 2021 minutes have no document number; the item numbers in the margin are left unfinished: they read "2021-00")
+Minutes approved: 2021-09-07 (consent item G10, 6-0 on a roll call with Vice Mayor Griffin abstaining, per the September 7, 2021 minutes)
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 674 blocks, each sentence timestamped (674 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (19 rows): 16 in public hearings E1 and E2 (natural features protection ordinances), 3 in general public comment
+  public-comment-topics.csv  one row per topic each speaker mentioned (33 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (17 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
+  votes.csv           one row per Commissioner per vote (84 rows), worked out from the counts and names in agenda-items.csv
+  appointments.csv    one row per board appointment or reappointment (0 rows), from the agenda item titles
+  commissioner-comments.csv one row per topic in commissioner comments (24 rows), with time and exact quote
+  packet/         full agenda packet split into 11 agenda items and 27 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Staff record issue: The item numbers in the margin of the minutes are left unfinished: each reads "2021-00" (pages 1-5). Slips in the same minutes: "Vice Mayor Griffin Mayor Anderson" with no comma in three AYES lines (pages 2-3), "City Manger Ritsema" (page 5), "upon the withdraw of the U.S. military" and "the NFP Review Committee" (page 6), and "Sister Betsy Meager" (pages 1 and 6), where the agenda spells Meagher.
+  Staff record issue: The posted minutes differ from the copy the City Commission approved on September 7, 2021 (packet pages 157-164): the approved copy's even-numbered pages (2, 4, 6 and 8) carry the header "REGULAR BUSINESS MEETING OF JUNE 21, 2021", and it numbers the polling place resolution (G6) "Resolution 21-45", a number the August 2, 2021 minutes already gave to K1; the posted copy has August 16 and "Resolution 21-46". The record shows no correction.
+  Staff record issue: The packet repeats four issues from the August 2, 2021 first readings and H1: the E2 parcel list (pages 103-151) has 1,877 rows for 1,870 parcel numbers; Exhibit A of the H1 purchase agreement lists parcel 06-22-465-001 twice (page 244). Possible: the agenda reports' parcel counts (376 now, 24 to be removed) differ from the map legend (352 and 26, page 102); the agreement names "Louis J. Eyde Family, LLC" at "2947 Louis J. Eyde Family, LLC Parkway" (pages 237 and 242), where the agenda title says "Louis J. Eyde Family Trust".
+  Staff record issue: Slips in the packet: "City Commission can proposed an amendment" (E1 memo, page 95), "throiugh" and "provide the appropriate for the Fund's share" (G5, page 221), and "the ages of 14 - 21 / 21" with the age repeated (G7 memorandum, page 230).
+  Possible staff record issue: The posted minutes are not signed: the City Clerk's name is typed and the Mayor's "Approved by" line is blank (page 7). Only possible: a signed copy may be kept on paper.
+  Possible staff record issue: The minutes say Commissioner Praedel noted that with Phase II the overlay "would include over 1,500 parcels" (page 3); in the captions Commissioner Praedel said "over 1800 parcels" (0:49:53), and the E1 and E2 agenda reports say "just over 1,800 parcels" (packet pages 6 and 98) and the Planning Commission minutes 1,865 in total (page 155). Only possible: the map legend counts 1,508 parcels in "Amended NFP - Phase II" (page 102), which the minutes may have used.
+  Possible staff record issue: The minutes say Ms. McCarthy's slides "Natural Features Protection: Phase 2" were filed with the papers (page 1) and that the Environmental Concerns Committee letter Commissioner Hess read was included with the papers (page 2); neither is in the agenda packet or elsewhere on CivicClerk (checked 2026-12-19). Only possible: "filed with the papers" may mean the Clerk's paper file.
+  Possible staff record issue: The G6 resolution's Clerk's certificate says the meeting followed the Open Meetings Act "as temporarily modified by Governor Whitmer's Executive Order No. 2020-129" (packet page 227); the minutes say the meeting was held under the Act as amended by PA 254 of 2020, and the August 2, 2021 polling place certificate cites the Act "as amended". Only possible: the certificate may be an older template.
+  Possible staff record issue: The G7 agenda report says K-RESA/YOU "will hire approximately 180 youth" (packet page 228); the memorandum says "approximately 200 youth" (page 230). Only possible: both are estimates, and the memorandum is dated June 2021. The memorandum sets youth employment from June 21 to August 6, 2021 and a first payment "on or before August 7", before the City Commission approved it on August 16.
+  Possible staff record issue: The G8 agenda report describes underground fiber optic cable but says the City's METRO Act payment would rise "due to the installation of the poles and equipment" (packet pages 231-232); and the 123.Net cover letter encloses the permit application, the required documents and three copies of the proposed permit (page 233), which the report says accompany the request but which are not in the packet. Only possible: the report may reuse wording from another permit, and the application may not have been meant for posting.
+  CivicClerk gives 1900-01-01 as the publish date of the agenda and packet, which is not a real date, so those publish dates are left blank; the minutes were published 2021-09-07 at 5:23 AM Eastern time (checked 2026-12-19). The packet PDF records its creation as August 16, 2021 at 10:17 AM (-04:00), the day of the meeting, and the minutes PDF as September 7, 2021 at 8:53 AM, later than the publish time CivicClerk gives. The agenda PDF's own creation date reads July 23, 2019. CivicClerk names the event "City Commission Business Meeting".
+  An electronic meeting under the Open Meetings Act as amended by PA 254 of 2020 (per minutes; the agenda says Electronic Meeting). The video (K5G-pR_K_dI, "Kalamazoo City Commission - August 16, 2021", streamed live on the City channel from 7:01 PM Eastern time) runs 1:32:10; Deputy City Manager Chamberlain welcomed everyone (0:00:19) and the Mayor opened the meeting (0:01:04). Vice Mayor Griffin took part by phone because of internet problems (0:01:20).
+  Attendance: all 7 present (roll call 0:01:37 to 0:02:08; all in the City of Kalamazoo). City Manager Jim Ritsema, Deputy City Manager Jeff Chamberlain, Assistant City Attorney Marcia Jones and City Clerk Scott Borling attended (per minutes); Director Kik, Ms. McCarthy, Chief Coakley and Director Baker were also there (on video).
+  Items: B1 (moment of silence for Kalamazoo County Sheriff's Deputy Ryan Proxmire and the invocation by Sister Betsy Meagher), C (agenda adopted as presented), no communications, E1 and E2 (one public hearing on the natural features protection ordinances; E1 split into E1a, the "Disturbance" amendment, and E1b, Ordinance 2037 as amended; E2 Ordinance 2038), consent G1 to G8 on one roll call (G6 Resolution 21-46), H1 (purchase of 322 E. Stockbridge Avenue and 216 and 218 E. Emerson Street, postponed from August 2), I1 (City Manager's report on the OIR Group report). Every vote was 7-0 and every answer is in the captions. No B2 guests or B3 proclamations; no J, K or L items.
+  Public comment: 16 hearing voicemails for E1 and E2 (all in support; Diana Morton-Thompson left two, one for the Oakland Drive Winchell Neighborhood Association board, and the minutes list both) and 3 general voicemails (Chris Glasser, Wendy Fields, Casey Coker); names, residency and summaries are from the minutes, in video order. Two hearing callers gave street addresses, which are not recorded.
+  Commissioner comments (M): Commissioner Urban, Commissioner Cunningham, Commissioner Knott, Commissioner Praedel, Commissioner Hess, Vice Mayor Griffin and the Mayor. The meeting adjourned at 1:32:01 (8:33 p.m. per minutes).
+  Minutes: pages 1-8; page 7 holds only the closing lines and page 8 "This page was left blank intentionally."
+
+Related meeting: 2021-08-16-committee-of-the-whole (5:00 PM, same day)

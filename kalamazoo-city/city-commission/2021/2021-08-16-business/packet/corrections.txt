@@ -1,0 +1,21 @@
+Corrections and typed-in pages for the August 16, 2021 Business Meeting agenda packet (246 pages)
+All checks against the page images were done on 2026-12-19.
+
+Pages 1-4 are the agenda (see ../agenda.txt). The packet's bookmarks were used as they are; nothing else was changed. The packet PDF records its creation as August 16, 2021 at 10:17 AM (-04:00), the morning of the meeting; CivicClerk gives no real publish date (1900-01-01).
+
+Repeated pages (copied with copy_typed_pages.py after comparing the page text, with page numbers removed, and the page images, footer cropped, with the August 2, 2021 Business Meeting packet):
+- E1 pages 9-94 repeat the August 2 G2 pages 12-97 (text amendment ordinance, ordinance attachment, Planning Commission minutes of July 1, 2021 and the compiled public comments); offset -3. This brings over the redline marks on pages 14, 17, 19-23, 27-29, 31 and 33 ([added: ...] and [removed: ...], worked out from the text colors and strike-through lines on August 2), the blank page 26, and the picture notes on pages 46 (Asylum Lake Policy and Management Council logo) and 84 (temperature stripe graphic).
+- E2 pages 100-151 repeat the August 2 G3 pages 103-154 (map ordinance, the map and the parcel list); offset -3. Page 102 is the NFP map (about 24 by 36 inches, no text layer); its typed title, legend and summary were copied. Its note now points to the E1 and E2 agenda reports.
+- E2 pages 152-211 repeat the August 2 G2 pages 38-97, which are also E1 pages 35-94 here; offset +114.
+- H1 pages 235-246 repeat the August 2 H1 pages 335-346 (purchase agreement, aerial and zoning maps); offset -100. Page 243 (agreement page 7) is blank apart from its footer.
+- H1 page 234 (the first page of the agenda report) is the August 2 page 334 with the new date ("8/16/2021", "August 16, 2021"); its text is from this PDF.
+Not repeated: the E1 and E2 agenda reports (pages 5-8 and 97-99) are new City Commission reports; the August 2 versions were Planning Commission staff reports. Page 95-96 (E1 memo of August 11, 2021 on the definition of "Disturbance") and the consent items G1 to G8 (pages 212-233) are new.
+
+Every new page (5-8, 95-99, 212-232 and 234) was compared with a fresh text reading of its page image (250 dpi, tesseract): no word or number in the images is missing from the text apart from the City seal and split numbers.
+
+Typed in or described by hand:
+- Page 233 (G8, 123.Net cover letter of July 12, 2021): a scan, stored sideways in the PDF; typed in from the page image, with the logo, the City Attorney's Office received stamp and the signature noted. The letter says the METRO Act permit application, the required documents and three copies of the proposed permit were enclosed; they are not in the packet (see audit.csv).
+- Pictures noted on their pages: the City seal (pages 5, 97, 212, 214, 216, 218, 220, 223, 228, 231 and 234) and Strategic Vision goal icons (pages 6, 98, 212, 216, 218, 224 and 231).
+
+Arithmetic checked by script: G4 $55,335 (2021) + $110,670 (2022) = $166,005, the contract amount; G5 allocations $191,938 + $96,865.50 + $326,831.50 = $615,635, the contract amount, and the funding sources $75,000 + $116,938 + $163,415.75 + $260,281.25 = $615,635; the Solid Waste share works out to $260,281.25, and the requested Solid Waste amendment is $260,300. The G5 report gives no figures that add up to the $206,000 Wastewater amendment.
+Kept as printed: "MI-Deal" (page 212; MIDEAL elsewhere), "throiugh" and "provide the appropriate for the Fund's share" (page 221), "Morris Rose Lift Station: 191,938" with no dollar sign (page 221), "14 - 21 / 21" with the age repeated (page 230), "can proposed an amendment" (page 95) and "INTER-OFFICEMEMO" (page 95).

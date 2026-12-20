@@ -1,0 +1,45 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Committee of the Whole
+Date: 2021-08-16
+Scheduled start: 5:00 PM
+Called to order: 5:00 PM (per minutes)
+Adjourned: 6:13 PM (per minutes)
+Location: Electronic meeting under the Michigan Open Meetings Act as amended by PA 254 of 2020 (per minutes; the agenda says Electronic Meeting)
+
+Video: https://www.youtube.com/watch?v=mdnNsJSBZOg
+Note: the meeting starts about 1 minute and 10 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/503/files/agenda/950
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/503/files/agenda/989
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/503/files/agenda/988
+Minutes document number: none (the 2021 minutes have no document number; the item number in the margin is left unfinished: it reads "2021-00")
+Minutes approved: 2021-09-07 (consent item G10, 6-0 on a roll call with Vice Mayor Griffin abstaining, per the September 7, 2021 minutes)
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 529 blocks, each sentence timestamped (530 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (1 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (4 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (5 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
+  votes.csv           one row per Commissioner per vote (7 rows), worked out from the counts and names in agenda-items.csv
+  appointments.csv    one row per board appointment or reappointment (0 rows), from the agenda item titles
+  commissioner-comments.csv one row per topic in commissioner comments (5 rows), with time and exact quote
+  packet/         full agenda packet split into 1 agenda items and 1 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Staff record issue: The item number in the margin of the minutes is left unfinished: it reads "2021-00" (pages 1-3), in the posted copy and in the approved copy. A slip in the same minutes: "include ARP funding from the state" for "including" (page 3).
+  Possible staff record issue: The posted minutes are not signed: the City Clerk's name is typed and the Mayor's "Approved by" line is blank (page 4). Only possible: a signed copy may be kept on paper.
+  Possible staff record issue: The minutes say about 300 of the roughly 1,500 ARP survey responses came "from people who were not City residents" (page 3); on video Deputy City Manager Lam said about 300 "indicated they didn't live in the city or declined to answer" (1:00:22). Only possible: the minutes summarize, and the captions may have missed words.
+  CivicClerk gives 1900-01-01 as the publish date of the agenda, which is not a real date, so it is left blank. The agenda packet (file 989, 14 pages: the agenda and the 13 ARP slides) was published 2021-08-30 at 9:28 AM Eastern time, two weeks after the meeting, and the PDF records its creation as August 30, 2021 at 1:28 PM (-04:00), later than that publish time; the minutes were published 2021-08-30 at 9:24 AM Eastern time (checked 2026-12-19). The record does not show whether an earlier packet was posted before the meeting and replaced. The agenda PDF's own creation date reads July 23, 2019. CivicClerk names the event "Committee of the Whole Meeting".
+  An electronic meeting under the Open Meetings Act as amended by PA 254 of 2020 (per minutes; the agenda says Electronic Meeting). The video (mdnNsJSBZOg, "Committee of the Whole - August 16, 2021", streamed live on the City channel from 5:01 PM Eastern time) runs 1:12:05; Deputy City Manager Chamberlain welcomed everyone (0:00:13) and the Mayor called the meeting to order (0:01:10).
+  Attendance: 6 present at the roll call (0:01:16 to 0:01:49; all in the City of Kalamazoo); Commissioner Hess was absent and excused (A, voice vote) and arrived at 5:03 p.m. (per minutes). Vice Mayor Griffin had technology issues at various points (per minutes); on video the Vice Mayor's audio dropped at 1:01:25 and an unnamed speaker said the Vice Mayor had no more comments (1:02:09). City Manager Jim Ritsema, Deputy City Manager Jeff Chamberlain, Assistant City Attorney Marcia Jones and City Clerk Scott Borling attended (per minutes).
+  Items: A (excused absence), no communications (B, 0:02:22), C public comments, E1 (review of upcoming agenda items) and F1 (work session on the proposed prioritization process for American Rescue Plan funds: slides by Deputy City Manager Lam, CFO Vicenzi and Grants Specialist Kerry Lyn Williams, packet pages 2-14; no vote). No special agenda items. The minutes call the child care proposal raised by Commissioner Urban "Hiring Bonuses for Educators"; on video Commissioner Urban described hiring bonuses for child care centers (0:27:53).
+  Public comment: 1 voicemail (Dorothy Appleyard); name, residency and summary are from the minutes. The recording ended partway through a quotation (0:04:35).
+  Commissioner comments (G): Commissioner Urban, Commissioner Praedel, Commissioner Hess and the Mayor; City Manager Ritsema answered Commissioner Urban and, per the minutes, Commissioner Praedel. The meeting adjourned at 1:11:54 (6:13 p.m. per minutes).
+  Minutes: pages 1-4, with no blank page. The approved copy in the September 7, 2021 packet (pages 153-156) matches the posted copy word for word.
+
+Related meeting: 2021-08-16-business (7:00 PM, same day)
