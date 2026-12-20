@@ -1,0 +1,42 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Committee of the Whole
+Date: 2021-12-20
+Scheduled start: 5:00 PM
+Called to order: 5:00 PM (per minutes)
+Adjourned: 6:31 PM (per minutes)
+Location: Electronic meeting under the Michigan Open Meetings Act as amended by PA 254 of 2020 (per minutes; the agenda says Electronic Meeting)
+
+Video: https://www.youtube.com/watch?v=IozzKM2kg-k
+Note: the meeting starts about 1 minute and 13 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/562/files/agenda/1171
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/562/files/agenda/1172 (same as the agenda, no attachments; not stored separately)
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/562/files/agenda/1349
+Minutes document number: none (the 2021 minutes have no document number; the item numbers in the margin are left unfinished: each reads "2021-00")
+Minutes approved: 2022-08-01 (G12, per the August 1, 2022 minutes)
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 662 blocks, each sentence timestamped (664 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (0 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (0 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (4 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
+  votes.csv           one row per Commissioner per vote (0 rows), worked out from the counts and names in agenda-items.csv
+  appointments.csv    one row per board appointment or reappointment (0 rows), from the agenda item titles
+  commissioner-comments.csv one row per topic in commissioner comments (1 rows), with time and exact quote
+
+Notes:
+  Staff record issue: The minutes were approved on August 1, 2022 (consent item G12, Hoffman/Hess, 7-0, per the August 1, 2022 minutes), but the only copy posted on CivicClerk is the unsigned DRAFT, stamped "DRAFT" on every page, with a blank approval line (checked 2026-12-20).
+  Staff record issue: The item number in the margin of the minutes is left unfinished: it reads "2021-00" (pages 1-2), in the posted copy and in the approved copy in the August 1, 2022 packet (pages 97-98).
+  Possible staff record issue: The minutes name Public Safety Chief Vernon Coakley among the presenters of the Imagine Kalamazoo update (page 1); on video City Planner Anderson introduces only Director Kik, Mr. Ladd and Mr. Bergstrom as presenters (0:09:45 to 0:10:00), and the captions never name the Chief or show the Chief speaking. Only possible: the captions are automatic and are not confirmed.
+  Possible staff record issue: The minutes say a copy of the slides from the presentation "Imagine Kalamazoo Acts: Celebrating 4 Years of Progress" was filed with the papers for this meeting (page 1); they are not in the agenda packet (the agenda only) or elsewhere on CivicClerk (checked 2026-12-20). Only possible: "filed with the papers" may mean the Clerk's paper file.
+  CivicClerk gives the agenda and packet publish time as 2021-12-17 at 6:02 PM Eastern time and the minutes as 2022-05-25 at 1:10 PM Eastern time (checked 2026-12-20). CivicClerk labels its times UTC, but they read as Eastern time here: it gives this meeting's start as 17:00, the 5:00 PM start; the packet PDF records its creation on December 17, 2021 at 6:01 PM (-05:00), a minute before, and the minutes PDF on May 25, 2022 at 1:08 PM (-04:00) (judgment call, Kaleb's rule of Dec 20, 2026). The agenda PDF's own creation date reads July 23, 2019. CivicClerk names the event "Committee of the Whole Meeting". An electronic meeting notice (file 1173) is posted with a publish time of 2021-12-17 at 6:04 PM Eastern time; read with a web reading tool on 2026-12-20, it announces the Committee of the Whole on Monday, December 20, 2021 at 5:00 p.m. as an electronic meeting and cites Resolutions 21-17 and 21-45; it does not say who posted it or when.
+  An electronic meeting under the Open Meetings Act as amended by PA 254 of 2020 (per minutes; the agenda says Electronic Meeting). The video (IozzKM2kg-k, "Committee of the Whole - December 20, 2021", streamed live on the City channel from 5:02 PM Eastern time) runs 1:29:54, to the adjournment at 1:29:36; Deputy City Manager Chamberlain welcomed everyone (0:00:25) and the Mayor called the meeting to order (0:01:13).
+  Attendance: all 7 present (roll call 0:01:39 to 0:02:11, each in the City of Kalamazoo). City Manager Jim Ritsema, Deputy City Manager Jeff Chamberlain, City Attorney Clyde Robinson and City Clerk Scott Borling attended (per minutes).
+  Items: no communications (0:02:11); C public comments (none); E1 review of the Business Meeting agenda, with City Attorney Robinson on the national opioid settlement item to be added; F1 "Imagine Kalamazoo Acts: Celebrating 4 Years of Progress" (no vote). No special agenda items.
+  Public comment: none (per minutes and on video, 0:02:19 to 0:02:27); public-comment.csv and public-comment-topics.csv are headers only.
+  Commissioner comments (G): Commissioner Praedel only, per the minutes and on video (1:28:42 to 1:29:13). The statements of Commissioner Juarez, Commissioner Hess, Commissioner Praedel and the Mayor that the minutes put under the presentation stay in the F1 notes (judgment call, as on December 13, 2021). The meeting adjourned at 1:29:36 (6:31 p.m. per minutes).
+  Minutes: pages 1-2. The approved copy in the August 1, 2022 packet (pages 97-98) matches the posted copy word for word.

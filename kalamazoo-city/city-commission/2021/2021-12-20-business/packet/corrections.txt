@@ -1,0 +1,23 @@
+Corrections and hand-typed pages: Kalamazoo City Commission, Business Meeting, December 20, 2021 agenda packet (134 pages)
+
+Checked on 2026-12-20 (first pass). Every page holding a large picture and every page with fewer than about 60 words was looked at against its image.
+
+Bookmarks: the packet's bookmarks use the older agenda letters ("F. CONSENT AGENDA", "G. REGULAR AGENDA", "H. REPORTS AND LEGISLATION", "J. POLICY ITEMS", "L. CITIZEN COMMENTS", with no "F. PUBLIC COMMENTS"), while the printed agenda numbers the same sections G, H, I and K. The packet was split from a working copy with only those section bookmarks relabeled to match the agenda (consent G1 to G13, regular H1, reports I2, policy K1); the original PDF is unchanged. The agenda reports' own "Item:" labels (F.1. to F.13., G.1., J.1.) are kept as printed. See audit.csv.
+
+Pages copied from the December 6, 2021 Business Meeting packet (same page images, compared with the footer cropped; checked text, notes and map summaries copied with tools/copy_typed_pages.py):
+- E1 pages 9, 11-18 = December 6 pages 15, 17-24 (G4, the first reading of the same rezoning; offset -6): the application, the review sheet (City logo notes), the consent and support letters, and the zoning, existing land use, future land use and aerial maps with their summaries. Pages 10 and 19-26 (narrative and the October 7, 2021 Planning Commission draft minutes) are text pages that also match.
+- G11 pages 72-74, 84 and 86 = December 6 pages 171-173, 183 and 185 (G17; offset -99): the joined letter-spaced words, the Exhibit 1 aerial picture and the blank page, the signed signature page, and the aerial picture under the Exhibit A legal description. The agenda report (pages 68-69) is a new version (new date and item label) and was not copied.
+- G12 pages 89-94 = December 6 pages 188-193 (G18): the signed 478 Reed Avenue purchase agreement (the buyers' home street address is not typed in).
+- I2 pages 109-110: the two printed pages of safety changes, the same printed pages as with the 8 petitions in the December 6 packet (pages 209-210 there); text copied after a word check against fresh readings of these page images.
+
+Scanned pages, typed in or checked against the page image by hand:
+- Page 53 (G9): the Aloha Kalamazoo release of claims, with its handwritten changes (19 Props, LLC written in as successor to Shakespeare L.L.C., the owner's street struck through and replaced) and two signatures; the City's signature line is blank.
+- Page 54 (G9): the Auto-Owners Insurance release of claims (signed December 16, 2021); the City's signature line is blank.
+- Page 106 (I2): Carol Mullen's December 6, 2021 cover letter for the AZD sorority petition (the writer's phone number and email address are not typed in).
+- Pages 107-108 (I2): the AZD petition form, front and back; the printed words and the handwritten request are typed in; the 43 handwritten names and addresses (lines 1 to 43) and the contact person's phone number are not.
+
+Text pages:
+- Page 103 (H1): Section 1 says the amendment adds "the underlined text"; the underlined sentences are marked [added (underlined): ...], found from the underline drawn under each line (pdfplumber) and checked against the page image. The same page is in the December 6, 2021 packet (page 35, G5), where the underline is not marked.
+- Page 111 (I2): the LOCC report's letter-spaced banner words are joined, and its five em dashes are written as " - " (this archive uses no em dashes).
+
+Picture notes added: page 55 (Auto-Owners Insurance logo), page 59 (The Recycling Partnership logo), page 105 (City seal), page 111 (City seal behind the text).
