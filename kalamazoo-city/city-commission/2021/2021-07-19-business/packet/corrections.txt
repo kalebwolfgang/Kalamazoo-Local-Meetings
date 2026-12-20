@@ -1,0 +1,22 @@
+Corrections and typed-in pages for the July 19, 2021 Business Meeting agenda packet (114 pages)
+All checks against the page images were done on 2026-12-19.
+
+Pages 1-5 are the agenda (see ../agenda.txt). The packet's first bookmark ("Reviewed By: James J. Baker...", pointing at page 81) is a stray bookmark with no item; the split used a working copy without it (pypdf). Nothing else was changed.
+
+Every page was compared with a fresh text reading of its page image (250 dpi, tesseract): no number or word in the images is missing from the text, apart from the pages below.
+- Pages 37-38 (G12, letter from Public Services Director James J. Baker to Charleston Township, May 13, 2021): scanned, with no text layer. Typed in from the page images; letters showing through from the back of the paper are not typed. Page 38 carries a handwritten signature.
+- Page 45 (G14, the attachment the packet calls "Award Letter"; it is a June 14, 2021 letter of congratulations from State Representative Julie M. Rogers): the letterhead is a picture; its words (Michigan House of Representatives, 60th District, address, phone, fax and e-mail) were typed in on the page. The signature, the union mark and the "Recycled Paper" mark are noted.
+- Page 46 (G14 grant agreement): the EGLE logo is a picture and the "E-SIGNED" stamps carry a round mark behind them, noted on the page.
+- Pages 10, 13 and 29 (bid results summaries): the purchasing signature (Melissa Fuller) is a picture, noted on each page.
+- Pages 58 and 60 (G15 nomination reports): the City seal is a picture, noted. Pages 59 and 61: the City Clerk's certification signature lines are blank (no signature picture), noted.
+- Page 81 (I1a agenda report): the City seal is a picture, noted; the report links to the Q2 2021 report on the City website (https://www.kalamazoocity.org/odortaskforce/q2-2021-report), which could not be opened on 2026-12-19.
+- Page 82: the report cover photo is described on the page.
+- Page 88: the "Graphic Packaging International (GPI) Update" section has a heading and nothing under it (noted).
+- Pages 89-110: each page holds only an appendix title ("Appendix A" to "Appendix V") and no appendix; the splitting tool marked them as picture pages, and the PDF text (the titles) was put back.
+
+Repeated pages (text layer; the PDF text is used as is):
+- H2 pages 73-75 repeat the July 6, 2021 G7 pages 97-99 (off-road vehicle ordinance).
+- H3 pages 76-80 repeat the July 6, 2021 G6 pages 92-96 (Juneteenth fireworks ordinance).
+
+Arithmetic checked by script: G1 $58,300 + $81,620 = $139,920; G6 $66,000 + $176,525 + $110,525 = $353,050; G8 two-year column adds to $480,791.70 (the agenda amount), one-year column to $240,377.85 (see the audit rows); G9 $344,017 + $200,000 + $100,000 + $862,910 = $1,506,927; G10 $1,000,000 + $725,300 + $41,500 = $1,766,800; G13 $67,468 + $20,031 = $87,499; H1 $13,500,000 + $4,000,000 = $17,500,000.
+No ligature characters, no words outside the page and no white text were found.

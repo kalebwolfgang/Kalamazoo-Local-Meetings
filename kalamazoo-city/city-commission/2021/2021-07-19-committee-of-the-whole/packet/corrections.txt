@@ -1,0 +1,11 @@
+Corrections and typed-in pages for the July 19, 2021 Committee of the Whole agenda packet (16 pages)
+All checks against the page images were done on 2026-12-19.
+
+Page 1 is the agenda (see ../agenda.txt). Pages 2-16 are the Business Development Fund slides (F1). The slides for F2 (Return to In-Person Meetings) are not in the packet.
+Every slide page was looked at as a page image (110 dpi). The text is from the PDF's text layer, with a note at the top of each page describing the photos and charts.
+- Page 5: the splitting tool marked it as having no text; the PDF text holds the slide's two lines, now given.
+- Page 16: the splitting tool read the full-page photo with text recognition (unusable letters); replaced by the PDF text ("Questions").
+- Pages 7 and 8: the bar chart values are in the PDF text; each chart was added up (page 7: $663,493; page 8: $631,994, the "Approved to Date" figure).
+- Pages 11 and 12: the bars are drawn in the PDF; values worked out from the bar heights and typed in, checked against the page images. Each page also holds a small hidden copy of the chart legend in its text layer (noted on the page).
+- Page 13: the bars are a picture; values typed in from the page image. Its text layer also holds a hidden small legend (noted on the page).
+No ligature characters, no words outside the page and no white text were found.
