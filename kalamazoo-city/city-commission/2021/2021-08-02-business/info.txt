@@ -1,0 +1,55 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Business Meeting
+Date: 2021-08-02
+Scheduled start: 7:00 PM
+Called to order: 7:00 PM (per minutes)
+Adjourned: 9:32 PM (per minutes)
+Location: Electronic meeting under the Michigan Open Meetings Act as amended by PA 254 of 2020 (per minutes; the agenda says Electronic Meeting)
+
+Video: https://www.youtube.com/watch?v=9dksAYvHYaQ
+Note: the meeting starts about 1 minute and 6 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/369/files/agenda/927
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/369/files/agenda/928
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/369/files/agenda/967
+Minutes document number: none (the 2021 minutes have no document number; the item numbers in the margin are left unfinished: they read "2021-00")
+Minutes approved: 2021-09-07 (consent item G10, 6-0 on a roll call with Vice Mayor Griffin abstaining, per the September 7, 2021 minutes)
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 1133 blocks, each sentence timestamped (1138 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (14 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (28 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (17 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
+  votes.csv           one row per Commissioner per vote (70 rows), worked out from the counts and names in agenda-items.csv
+  appointments.csv    one row per board appointment or reappointment (1 rows), from the agenda item titles
+  commissioner-comments.csv one row per topic in commissioner comments (14 rows), with time and exact quote
+  packet/         full agenda packet split into 10 agenda items and 30 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Staff record issue: The item numbers in the margin of the minutes are left unfinished: each reads "2021-00" (pages 3-8), in the posted copy and in the approved copy. Slips in the same minutes: "spoke about problem of gun violence" (page 2), "filed with the paper" (page 3), "Army Corp of Engineers" (page 4), "Commission Cunningham" (page 5), "Mr. Mitchel" (page 6), "the importance young people" (page 7) and "COVID19" (page 8).
+  Possible staff record issue: The posted minutes are not signed: the City Clerk's name is typed and the Mayor's "Approved by" line is blank (page 9). Only possible: a signed copy may be kept on paper.
+  Possible staff record issue: The minutes say a copy of Director Kik's slides "Property Acquisition Consideration: 322 E. Stockbridge, 216 E. Emerson, & 218 E. Emerson" (H1) was filed with the paper for this meeting (page 3), but the slides are not in the packet or elsewhere on CivicClerk (checked 2026-12-19). This is only possible: "filed with the papers" may mean the Clerk's paper file, so it is not clear it was meant to be posted online.
+  Possible staff record issue: The minutes list Maricela Alcala as a non-resident (page 2); on the voicemail the speaker says "i live within the city of limits" (0:16:37, captions). Only possible: captions can misread words.
+  Staff record issue: The G2 and G3 agenda reports are headed "Planning Commission Staff Report" and addressed "TO: City of Kalamazoo Planning Commission" (packet pages 7 and 98), though they are dated August 2, 2021 and numbered as City Commission items G.2 and G.3.
+  Staff record issue: The G3 parcel list (packet pages 106-154) lists 6 parcel numbers more than once with the same address: 06-19-201-001 (3900 Arboretum Pkwy) three times, and 06-20-281-001, 06-21-473-004, 06-27-464-001, 06-31-243-001 and 06-31-249-001 twice each (1,877 rows for 1,870 parcel numbers, counted by script).
+  Possible staff record issue: The G2 and G3 agenda reports say Phase 1 of the overlay was approved in June 2019, that the district now has approximately 376 parcels and that 24 parcels are recommended to be removed (packet pages 7 and 98); the G3 map legend says Phase I was approved April 2019, with 352 parcels now and 26 to be removed (page 105). Only possible: the map counts parcel numbers (PINs) and the report may count parcels another way, and the dates may refer to different steps.
+  Staff record issue: In the G4 easement sketch for the Waste Not site (Attachment D-12a, Ingersoll, Watson & McMachen, January 12, 2021), the curve along the railroad line is labeled ARC=100.07' and CHORD=110.07' (packet page 225), a chord longer than its arc, which cannot be; the description on the next sheet gives the reverse, 110.07 feet along the arc with a chord of 100.07' (page 226), while its central angle of 1°05'28" gives an arc of about 110.06 feet and the easement only closes with a chord of about 100.07 feet (worked out by script).
+  Staff record issue: Slips in the G4 County attachments: the County GIS map is titled "Waste No, LLC project, Kalamazoo County" for Waste Not Recycling, LLC (page 227), and the DEQ FAQ running header reads "FAQ: Solid Waste Manament Plan Amendment" (pages 254-258, repeated in G5 pages 294-298).
+  Possible staff record issue: In the G5 attachments the map is titled "Best Way Disposal 2600 Miller Rd site" (page 269), while the Best Way letter and the County slides give the site as 2606 Miller Road (pages 246, 266 and 271); the Best Way letterhead gives "5300 MILLER ROAD" (page 270) where the same letter gives the corporate office as "5300 E ML Avenue" (page 271). Only possible: 2600 may be an address of one of the two parcels.
+  Staff record issue: The G8 nomination report's City Clerk's certification is signed by Scott A. Borling as "Deputy City Clerk" (packet page 333); the minutes of this meeting list Scott Borling as City Clerk. The heading "Contribution to Diversity" on the same page has nothing under it.
+  Staff record issue: Exhibit A of the H1 purchase agreement lists parcel 06-22-465-001 twice with the same description (packet page 344).
+  Possible staff record issue: The H1 agenda title and the minutes name the seller as the "Louis J. Eyde Family Trust", while the purchase agreement names "Louis J. Eyde Family, LLC" and gives its address as "2947 Louis J. Eyde Family, LLC Parkway, East Lansing" (packet pages 337 and 342). Page 7 of the agreement (packet page 343) is blank apart from its footer. Only possible: the trust and the LLC may be related owners, and the address looks like a find-and-replace slip but the record does not show the intended street name.
+  CivicClerk gives 1900-01-01 as the publish date of the agenda and packet, which is not a real date, so those publish dates are left blank; the minutes were published 2021-08-25 at 10:55 AM Eastern time (checked 2026-12-19). The packet PDF records its creation as July 30, 2021 at 5:38 PM (-04:00); the minutes PDF as August 25, 2021 at 2:51 PM, later than the publish time CivicClerk gives.
+  An electronic meeting under the Open Meetings Act as amended by PA 254 of 2020 (per minutes; the agenda says Electronic Meeting). The video (9dksAYvHYaQ, "Kalamazoo City Commission - August 2, 2021", streamed live on the City channel from 7:01 PM Eastern time) runs 2:31:57; Deputy City Manager Chamberlain welcomed everyone (0:00:16) and the Mayor called the meeting to order (0:01:06).
+  Attendance: all 7 present at the roll call (0:01:27 to 0:01:51; all in the City of Kalamazoo). City Manager Jim Ritsema, Deputy City Manager Jeff Chamberlain, City Attorney Clyde Robinson and City Clerk Scott Borling attended (per minutes).
+  Items: B1 invocation, B3a proclamation, C adoption of the agenda, D communications (Foundation for Excellence statement; OIR Group report and the August 10 joint meeting), F public comments, consent G1 to G8 (7-0; G2 and G3 first readings with hearings set for August 16, 2021; G4 Resolution 21-42, G5 Resolution 21-43, G6 Resolution 21-44), H1 Stockbridge purchase postponed to August 16, 2021 (7-0), I1 City Manager's report (Graphic Packaging tax abatement; gun violence update), K1 Resolution 21-45 (7-0), M commissioner comments. No public hearings, unfinished business, new business or closed session.
+  Public comment: 14 voicemails; names, residency and summaries are from the minutes. 7 of the 14 speakers are listed by the minutes in one group on gun violence; 7 of 14 speakers were tagged Policing (topic tags are AI-assigned).
+  Commissioner comments (M): Commissioner Cunningham, Commissioner Knott, Commissioner Praedel, Commissioner Hess, Vice Mayor Griffin and the Mayor; Commissioner Urban passed. The meeting adjourned at 2:31:44 (9:32 p.m. per minutes).
+  Minutes: pages 1-10; page 10 holds only "This page was left blank intentionally." The packet (file 928, 350 pages) is described in packet/corrections.txt.
+
+Related meeting: 2021-08-02-committee-of-the-whole (5:00 PM, same day)

@@ -1,0 +1,44 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Committee of the Whole
+Date: 2021-08-02
+Scheduled start: 5:00 PM
+Called to order: 5:00 PM (per minutes)
+Adjourned: 6:13 PM (per minutes)
+Location: Electronic meeting under the Michigan Open Meetings Act as amended by PA 254 of 2020 (per minutes; the agenda says Electronic Meeting)
+
+Video: https://www.youtube.com/watch?v=lOx-5QWWTa0
+Note: the meeting starts about 1 minute and 9 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/502/files/agenda/925
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/502/files/agenda/926 (same as the agenda, no attachments; not stored separately)
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/502/files/agenda/987
+Minutes document number: none (the 2021 minutes have no document number; the item numbers in the margin are left unfinished: they read "2021-00")
+Minutes approved: 2021-09-07 (consent item G10, 6-0 on a roll call with Vice Mayor Griffin abstaining, per the September 7, 2021 minutes)
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 532 blocks, each sentence timestamped (534 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (3 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (5 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (5 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
+  votes.csv           one row per Commissioner per vote (7 rows), worked out from the counts and names in agenda-items.csv
+  appointments.csv    one row per board appointment or reappointment (0 rows), from the agenda item titles
+  commissioner-comments.csv one row per topic in commissioner comments (4 rows), with time and exact quote
+
+Notes:
+  Staff record issue: The item numbers in the margin of the minutes are left unfinished: each reads "2021-00" (pages 1-4), in the posted copy and in the approved copy. Slips in the same minutes: "the easiest way handle remote participation" (page 3), "Commissioner stated he supported the Vice Mayor's recommendation" with no name, "the phone lined be open", "queue the play the recordings" and "a dedicated email addresses" (page 4).
+  Possible staff record issue: The posted minutes are not signed: the City Clerk's name is typed and the Mayor's "Approved by" line is blank (page 5). Only possible: a signed copy may be kept on paper.
+  Possible staff record issue: The minutes say a copy of the slides "Return to In-Person Meetings: Discussion" (F1) was filed with the papers from this meeting (page 2), but the slides are not in the packet (the agenda only) or elsewhere on CivicClerk (checked 2026-12-19). This is only possible: "filed with the papers" may mean the Clerk's paper file, so it is not clear it was meant to be posted online.
+  Possible staff record issue: The minutes list the Zoning Board of Appeals among the boards in Commissioner Urban's second proposal (page 4); in the captions Commissioner Urban named the Planning Commission, the Brownfield Redevelopment Authority, the Economic Development Corporation and "maybe the shared prosperity advisory board" (1:00:21 to 1:01:01), and the ZBA is named only by the Mayor, as an example of a decision-making board (0:59:24). Only possible: the captions may have missed words.
+  CivicClerk gives 1900-01-01 as the publish date of the agenda and packet, which is not a real date, so those publish dates are left blank; the minutes were published 2021-08-30 at 9:18 AM Eastern time (checked 2026-12-19). The minutes PDF records its creation as August 30, 2021 at 1:13 PM (-04:00), later than the publish time CivicClerk gives; the agenda PDF's own creation date reads July 23, 2019. CivicClerk names the event "Committee of the Whole Meeting".
+  An electronic meeting under the Open Meetings Act as amended by PA 254 of 2020 (per minutes; the agenda says Electronic Meeting). The video (lOx-5QWWTa0, "Committee of the Whole - August 2, 2021", streamed live on the City channel from 5:01 PM Eastern time) runs 1:12:31; Deputy City Manager Chamberlain welcomed everyone (0:00:18) and the Mayor called the meeting to order (0:01:09).
+  Attendance: 6 present at the roll call (0:01:27 to 0:01:50; all in the City of Kalamazoo); Commissioner Urban was absent and excused (A, voice vote) and arrived at 5:06 p.m. (per minutes); the Mayor first names Commissioner Urban at 0:11:40. City Manager Jim Ritsema, Deputy City Manager Jeff Chamberlain, City Attorney Clyde Robinson and City Clerk Scott Borling attended (per minutes).
+  Items: A (excused absence), no communications (B, 0:02:19), C public comments, E1 (review of upcoming agenda items) and F1 (return to in-person meetings: three decision points; by consensus meetings stay virtual for now, with input from the County Health Department, and are live-streamed with call-in comments, per minutes). No special agenda items.
+  Public comment: 3 voicemails (Scott "Rusty" Ernstes, Elizabeth Kimball, Jeff Messer); names, residency and summaries are from the minutes.
+  Commissioner comments (G): Commissioner Praedel and Vice Mayor Griffin. The meeting adjourned at 1:12:21 (6:13 p.m. per minutes).
+  Minutes: pages 1-6; page 6 holds only "This page was left blank intentionally." The packet (file 926, 1 page) is the agenda with a "Page 1 of 1" footer, so there is no packet folder.
+
+Related meeting: 2021-08-02-business (7:00 PM, same day)

@@ -1,0 +1,28 @@
+Corrections and typed-in pages for the August 2, 2021 Business Meeting agenda packet (350 pages)
+All checks against the page images were done on 2026-12-19.
+
+Pages 1-4 are the agenda (see ../agenda.txt). The packet's bookmarks were used as they are; nothing else was changed.
+
+Every page was compared with a fresh text reading of its page image (250 dpi, tesseract): no number in the images is missing from the text, apart from the pages below and reading slips on the drawings. Page 19 prints "ten (1o) percent" with the letter o, as the text has it.
+
+Typed in or described by hand:
+- Pages 14-37 (G2 ordinance attachment, Chapter 50 Article 6): a redline. New wording is red and underlined (changed section letters J., K., L. and M. are green and underlined) and removed wording is red and struck through; these marks are lost in the PDF text, so pages 17, 20, 22-26, 30-32, 34 and 36 are given with [added: ...] and [removed: ...] marks, worked out from the text colors and strike-through lines (pdfplumber, only lines through the middle of a word count as strikes) and checked against the page images. Gray-shaded table rows on pages 22 (Ash, Beech, Fir, Fir, Douglas) and 23 (Poplar) are noted; the shading is not explained. Page 29 is blank.
+- Page 105 (G3 map, about 24 by 36 inches, no text layer): title, legend and summary typed in.
+- Pages 217 and 263 (County letters of June 7, 2021, scanned at 96 dpi and placed at about 26.5 by 36.5 inches): typed in from the page images.
+- Pages 224-226 (G4 Attachment D-12a, Ingersoll, Watson & McMachen survey and easement sketch): drawing labels typed in with summaries; page 226 (descriptions) typed in, since its text layer holds only the boxed note. The easement description was worked through by script: it closes within 0.33 foot only with a chord of about 100.07 feet (see the G4 audit row).
+- Page 227 (County GIS map) and page 232 (applicant's general site plan): labels typed in with summaries.
+- Pages 233-252 (County slides of May 18, 2021): the slide titles and the first slide are pictures; typed in. Pages 244 and 251 are map slides (summaries typed in).
+- Page 258 (DEQ FAQ, "Amendment Approval Process" flowchart, a picture): typed in box by box.
+- Page 268 (G5 Attachment D-8a, Exhibit C, a 1983 Gove Associates site survey, scanned, sideways and blurred): title block and readable labels typed in with a summary; most dimensions are not readable.
+- Page 269 (City GIS map of the Best Way site): summary written.
+- Pages 270-272 (Best Way Disposal letter of December 2, 2020, scanned): typed in; a second reading at 400 dpi agrees.
+- Page 317 (G7 Exhibit C, hurley & stewart easement exhibit, a picture): typed in. Pages 319 and 321-329 (G7 Exhibits D and E, plan sheets as pictures shrunk to letter size at 220 dpi): titles, readable labels and summaries typed in; small notes, tables and dimensions are not readable. Page 328 is another version of the page 319 trestle drawing. Page 320 (Exhibit E cover) was checked against the image.
+- Page 343 (H1 agreement page 7): blank apart from its footer. Pages 345-346 (H1 aerial and zoning maps): summaries written and zoning labels typed in.
+- Pictures noted on their pages: City seals (pages 5, 215, 260, 300, 305, 330, 332, 334, 347), the City logo (pages 7 and 98), Strategic Vision goal icons (pages 8, 99, 216, 261, 301, 306, 330, 335), the City Clerk's signature (page 333), the Miller Johnson logo and a signature (pages 228 and 231), the DEQ logo (page 253), the Asylum Lake Policy and Management Council logo (page 49) and a temperature stripe graphic in an e-mail (page 87).
+
+Repeated pages (copied with copy_typed_pages.py after comparing the page text and page images):
+- G3 pages 155-214 repeat the G2 pages 38-97 (Planning Commission minutes of July 1, 2021 and the compiled public comments); offset +117.
+- G5 pages 273-298 repeat the G4 pages 233-258 (County slides and the DEQ FAQ); offset +40.
+
+Arithmetic checked by script: G3 parcel list 1,877 rows for 1,870 parcel numbers (see audit.csv); G4 Attachment D-12a parcel of about 5.27 acres from its description with the railroad line taken as straight (the drawing gives 5.19 acres; the curve makes the area slightly smaller); G5 parcels 2.08 + 7.43 = 9.51 acres; G7 easement 20.00 x 66.01 feet = about 1,320 square feet (0.03 acre), as stated.
+No ligature characters and no words outside the page were found; the white text on pages 16, 22-26 and 32 is table headings printed white on blue, visible on the page.
