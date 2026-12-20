@@ -1,0 +1,13 @@
+Corrections and hand-typed pages: Kalamazoo City Commission, Business Meeting and Oath of Office Ceremony, November 8, 2021 agenda packet (60 pages)
+
+Checked on 2026-12-20. The packet is a PDF with a text layer on pages 1-57; pages 58-60 are scans with no text layer. Every page holding a picture, and every page with few words (19, 29, 33, 37, 41 and 58-60), was rendered and looked at; pages 19, 29, 33, 37 and 41 are the closing pages of minutes (the Clerk's typed name and the approval lines) and their text is right.
+
+Packet pages 1-3 are the agenda word for word (apart from the "Page N of 60" footers), so they are not stored again; see ../agenda.txt. The agenda (page 1) carries the City logo as a picture; not noted page by page.
+
+Pages 4-57 (B1) are the copies of eight sets of minutes put before the Commission for approval. Each was compared word for word with the posted minutes when that meeting was processed (see the minutes.txt header of the June 12, July 19, August 10, September 7, September 20, October 4 and October 18, 2021 Committee of the Whole meetings and the October 18, 2021 Business Meeting).
+
+Typed in by hand from the page image:
+- Pages 58-60 (D1 Board of Canvassers report, scans): the software reading was checked against the page images (200 dpi) and typed in. Page 59 holds two vote tables, typed as rows with | between the columns; both totals add up (checked by script). Page 60 is the certificate, with the County seal and handwritten signatures noted (the Clerk's signature reads "Meredith Place"; the other signatures have no printed names, so they are not named). The software had read "Gianna Decker" for "Qianna Decker" on page 60; corrected.
+
+Packet mistakes noted (see audit.csv):
+- The packet bookmark for D1 reads "November 11, 2021 Board of Canvassers Report", but the certificate is dated November 5, 2021 and the PDF was made on November 5, 2021 at 4:51 PM.
