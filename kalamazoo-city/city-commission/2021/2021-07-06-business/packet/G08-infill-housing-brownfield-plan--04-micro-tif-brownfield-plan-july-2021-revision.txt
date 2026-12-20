@@ -359,7 +359,7 @@ WGS_1984_Web_Mercator_Auxiliary_Sphere                                          
 
 [map page: the summary below was written by hand from the page image; the text after it is from the PDF.]
 
-Summary: A City of Kalamazoo web map printout headed "City of Kalamazoo GIS" (no date shown; north arrow at the lower right, a scale bar of 0.02 mile, City logo at the lower right; the legend at the right lists City Boundary, Parcels, Parcel Addresses and Polygons). Parcel lines are red and buildings gray; a light blue fill with a blue outline (not explained in the legend) marks the parcel labeled 1015 ALBERT AVE, on the west side of Albert Ave north of Center St, with a building shown on it. Other labels: Trimble Ave (1002 to 1016 and 1106 Trimble Ave), 1011 Albert Ave, 1002 to 1016 Albert Ave, 1813 and 1825 Center St, 1913 Center St, and 939 and 940 Albert and Trimble Ave south of Center St. A railroad line runs along the right edge.
+Summary: A City of Kalamazoo web map printout headed "City of Kalamazoo GIS" (no date shown; north arrow at the lower right, a scale bar of 0.02 mile, City logo at the lower right; the legend at the right lists City Boundary, Parcels, Parcel Addresses and Polygons). Parcel lines are red and buildings gray; a light blue fill with a blue outline (not explained in the legend) marks the parcel labeled 1015 ALBERT AVE, on the west side of Albert Ave north of Center St, with a building shown on it. Other labels: Trimble Ave (1002 to 1016 and 1106 Trimble Ave), 1011 Albert Ave, 1002 to 1016 Albert Ave, 1813 and 1825 Center St, 1913 Center St, and 939 and 940 Albert and Trimble Ave south of Center St, 939 Trimble Ave and 1910 Center St (cut off at the bottom edge). A dark dashed line (not explained in the legend) runs along the right edge.
 
                                                                                                                                                          Legend
                                              City of Kalamazoo GIS                                                                                                City Boundary
@@ -379,7 +379,7 @@ WGS_1984_Web_Mercator_Auxiliary_Sphere                                          
 
 [map page: the summary below was written by hand from the page image; the text after it is from the PDF.]
 
-Summary: A City of Kalamazoo web map printout headed "City of Kalamazoo GIS" (no date shown; north arrow at the lower right, a scale bar of 0.04 mile, City logo at the lower right; the legend at the right lists City Boundary, Parcels, Parcel Addresses and Polygons). Parcel lines are red and buildings gray; a light blue fill with a blue outline (not explained in the legend) marks the parcel labeled 1100 S ROSE ST, an L-shaped parcel on the west side of S Rose St south of Wall St, reaching west toward S Park St, with two buildings shown on it. South of it is a light blue area at 1200 S ROSE ST that the map does not label as water or explain. Other labels: S Park St, Wall St, Burr Oak St, S Burdick St and W Crosstown Pkwy, with their addresses, among them 1107 to 1147 S Rose St, 1141 S Rose St Units 1 to 7, 128 Vander Salm Ct and 150 W Crosstown Pkwy.
+Summary: A City of Kalamazoo web map printout headed "City of Kalamazoo GIS" (no date shown; north arrow at the lower right, a scale bar of 0.04 mile, City logo at the lower right; the legend at the right lists City Boundary, Parcels, Parcel Addresses and Polygons). Parcel lines are red and buildings gray; a light blue fill with a blue outline (not explained in the legend) marks the parcel labeled 1100 S ROSE ST, an L-shaped parcel on the west side of S Rose St south of Wall St, reaching west to S Park St, with two buildings shown on it. South of it is a light blue area at 1200 S ROSE ST that the map does not label as water or explain. Other labels: S Park St, Wall St, Burr Oak St, S Burdick St and W Crosstown Pkwy, with their addresses, among them 1107 to 1147 S Rose St, 1141 S Rose St Units 1 to 7, 128 Vander Salm Ct and 150 W Crosstown Pkwy.
 
                                                                                                                                                          Legend
                                              City of Kalamazoo GIS                                                                                                City Boundary
@@ -439,7 +439,7 @@ WGS_1984_Web_Mercator_Auxiliary_Sphere                                          
 
 [map page: the summary below was written by hand from the page image; the text after it is from the PDF.]
 
-Summary: A City of Kalamazoo web map printout headed "City of Kalamazoo GIS" (no date shown; north arrow at the lower right, a scale bar of 0.02 mile, City logo at the lower right; the legend at the right lists City Boundary, Parcels, Parcel Addresses and Polygons). Parcel lines are red and buildings gray; a light blue fill with a blue outline (not explained in the legend) marks the parcel labeled 538 W PATERSON ST, on the north side of W Paterson St east of Holland Ave, between 602 and 532 W Paterson St. The marked parcel shows no building. Other labels: Harding Pl (513 to 603), Holland Ave (1315 and 1321), N Westnedge Ave (1301 to 1323), 508 to 618 W Paterson St, and on the south side 513 to 535 W Paterson St; 535 W Paterson St is shaded light green (not explained).
+Summary: A City of Kalamazoo web map printout headed "City of Kalamazoo GIS" (no date shown; north arrow at the lower right, a scale bar of 0.02 mile, City logo at the lower right; the legend at the right lists City Boundary, Parcels, Parcel Addresses and Polygons). Parcel lines are red and buildings gray; a light blue fill with a blue outline (not explained in the legend) marks the parcel labeled 538 W PATERSON ST, on the north side of W Paterson St east of Holland Ave, between 602 and 532 W Paterson St. The marked parcel shows no building. Other labels: Harding Pl (513 to 603), Holland Ave (1315 and 1321), N Westnedge Ave (1301 to 1323), 508 to 616 W Paterson St, and on the south side 513 to 535 W Paterson St; 535 W Paterson St is shaded light green (not explained).
 
                                                                                                                                                          Legend
                                              City of Kalamazoo GIS                                                                                                City Boundary
@@ -459,7 +459,7 @@ WGS_1984_Web_Mercator_Auxiliary_Sphere                                          
 
 [map page: the summary below was written by hand from the page image; the text after it is from the PDF.]
 
-Summary: A City of Kalamazoo web map printout headed "City of Kalamazoo GIS" (no date shown; north arrow at the lower right, a scale bar of 0.02 mile, City logo at the lower right; the legend at the right lists City Boundary, Parcels, Parcel Addresses and Polygons). Parcel lines are red and buildings gray; a light blue fill with a blue outline (not explained in the legend) marks the parcel labeled 114 BURR OAK ST, on the north side of Burr Oak St west of S Burdick St, between 120 and 110 Burr Oak St, with a building shown on it. Other labels: 901 and 905 S Rose St, 903, 905 and 907 Rose Ct, 904, 908 and 914 S Burdick St, 820 John St, 110 Heilman Ct, Fellows Ave and its addresses, 915 to 927 S Rose St, 124 and 128 Burr Oak St, 913 to 928 S Burdick St, 1000 S Burdick St and 131 and 135 Burr Oak St.
+Summary: A City of Kalamazoo web map printout headed "City of Kalamazoo GIS" (no date shown; north arrow at the lower right, a scale bar of 0.02 mile, City logo at the lower right; the legend at the right lists City Boundary, Parcels, Parcel Addresses and Polygons). Parcel lines are red and buildings gray; a light blue fill with a blue outline (not explained in the legend) marks the parcel labeled 114 BURR OAK ST, on the north side of Burr Oak St west of S Burdick St, between 120 and 110 Burr Oak St, with a building shown on it. Other labels: 901 and 905 S Rose St, 903, 905 and 907 Rose Ct, 904, 907, 908 and 914 S Burdick St, 820 John St, 110 Heilman Ct, Fellows Ave and its addresses, 915 to 927 S Rose St, 124 and 128 Burr Oak St, 913 to 928 S Burdick St, 1000 S Burdick St and 131 and 135 Burr Oak St.
 
                                                                                                                                                          Legend
                                              City of Kalamazoo GIS                                                                                                City Boundary
@@ -1118,7 +1118,7 @@ INSPECTOR COMMENTS: Property suffered a major fire.
 
 --- packet page 145 ---
 
-[picture page: a screenshot of the City's Building Department .Net program with no text layer apart from the page footer; the readable text was typed in by hand from the page image (read at 250 dpi) on 2026-12-19. Icons and empty fields are left out.]
+[picture page: a screenshot of the City's Building Department .Net program with no text layer apart from the page footer; the readable text was typed in by hand from the page image (read at 250 dpi) on 2026-12-19. Icons are left out.]
 
 Building Department .Net   User: MCCARTHYJA   DB: Kzoo   Group: Kalamazoo   Version: 08/05/2020
 File  View  Navigation  Tasks  Reports  Utilities  Help  Full Screen
@@ -1160,7 +1160,7 @@ Application Views
   Certificates of Occupancy
   Inspection Groups
 Quick Search: Property Address F6 | Property Name F7 | Parcel Number F8
-Property Summary: View import names...
+Property Summary: View import names...   Amount Due: $0.00 (cut off at the bottom of the panel)
 
 Property Information
   Address: 124 BURR OAK ST, KALAMAZOO   Parcel Number: 06-22-195-003
@@ -1169,8 +1169,10 @@ Violation Information
   Filed As: CONDEMN
   Type: HOUSING   [checked] Corrected
   Date Found: 11/01/2011   Date Corrected: 06/06/2013
+  Building: (empty)   Unit: (empty, grayed out)
   Area: ATTENTION
-  Violation: 17-8A PT 1: The city has authority to condemn any dweling that is unfit for human habitation/constitutes a nuisance. A notice of condemnation shall be posted on property and written notice shall be mailed to property owner.
+  Area Description: (empty)   Quick Entry
+  Violation: 17-8A PT 1: The city has authority to condemn any dwelling that is unfit for human habitation/constitutes a nuisance. A notice of condemnation shall be posted on property and written notice shall be mailed to property owner.
   INSPECTOR COMMENTS:
   1) Significant structural failure of west foundation and wall, significantly impacting entire structure: roof has separation at the ridge, ridge failure: saddle-back sag, rafter failure at mid-point on west side; uneven settling, pressure on both east and west walls causing significant deflection.
   2) Significant roof deterioration, deteriorated asphalt shingles.

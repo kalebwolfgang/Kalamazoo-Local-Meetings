@@ -9,3 +9,5 @@ Picture notes added to every other slide (pages 2-4, 6-10, 12, 14, 21 and 30), i
 Page 28: the PDF text holds "5%" and "6%" in white under the Kalamazoo Central chart, which the page does not show; marked [white text the page does not show: ...].
 Ligatures: the PDF text writes "fi" and "fl" as single characters (for example "Ofﬁcers", "beneﬁcial", "conﬂicts"); they are written here as plain letters so the words can be searched.
 Slide numbers: most slides print the slide number in white after the page footer ("Page 12 of 30" then "11"), so the text joins them ("Page 12 of 3011"); left as the PDF text has it.
+
+Second-pass audit (2026-12-19): the packet text was compared word by word with the PDF again (only the typed chart pages differ), and the charts on pages 13 and 22-29 were read again against the page images: every typed value matches, and the student and staff counts behind each pie chart work out to the printed percentages.
