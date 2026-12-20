@@ -1,0 +1,61 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Business Meeting
+Date: 2021-09-20
+Scheduled start: 7:00 PM
+Called to order: 7:00 PM (per minutes)
+Adjourned: 10:56 PM (per minutes)
+Location: Electronic meeting under the Michigan Open Meetings Act as amended by PA 254 of 2020 (per minutes; the agenda says Electronic Meeting)
+
+Video: https://www.youtube.com/watch?v=TQcSfH93k1M
+Note: the meeting starts about 1 minute and 30 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/382/files/agenda/1045
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/382/files/agenda/1049
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/382/files/agenda/1053
+Minutes document number: none (the 2021 minutes have no document number; the item numbers in the margin are left unfinished: each reads "2021-00")
+Minutes approved: 2021-10-18 (G17, per the October 18, 2021 minutes)
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 1687 blocks, each sentence timestamped (1692 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (39 rows): 3 in public hearing E1 (333 E. Alcott Street rezoning), 22 in public hearing E2 (Graphic Packaging tax abatement extension), 14 in general public comment
+  public-comment-topics.csv  one row per topic each speaker mentioned (76 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (18 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
+  votes.csv           one row per Commissioner per vote (77 rows), worked out from the counts and names in agenda-items.csv
+  appointments.csv    one row per board appointment or reappointment (0 rows), from the agenda item titles
+  commissioner-comments.csv one row per topic in commissioner comments (15 rows), with time and exact quote
+  packet/         full agenda packet split into 11 agenda items and 52 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Staff record issue: The item numbers in the margin of the minutes are left unfinished ("2021-00", pages 1-10); slips in the minutes are listed in audit.csv.
+  Staff record issue: The posted minutes end "For City Commission approval on October 4, 2021" and "Dated: October 4, 2021" (page 12); the October 4, 2021 agenda does not list them, and the Commission approved them on October 18, 2021 (G17), whose packet copy reads "October 18, 2021".
+  Staff record issue: The G5 Transportation Asset Management Plan holds template text and spreadsheet leftovers: "COK collects <#YOUR CONTENT HERE> percent" (packet page 182), tables titled "for 's Road Assets" with rows "[Treatment 6]" to "[Treatment 8]" (pages 205-206), an unnumbered chart titled "Chart Title" with axis titles "Axis Title" (page 207), and "0" and "#N/A" columns on Figures 19 and 21a (pages 196 and 198).
+  Staff record issue: The G5 plan's text says the statewide paved city major network has 70 percent good, 15 percent fair and 15 percent poor and the city minor network 35, 40 and 25 percent (page 191), but Figure 14, which the text cites, shows 21, 40 and 39 percent (Statewide FA) and 16, 30 and 54 percent (Statewide NFA) (page 192).
+  Staff record issue: The G5 plan's text refers to "Table 4" for the city major model inputs and "Table 5" for the city minor inputs (pages 204 and 206), but the tables are numbered Table 2 and Table 3.
+  Staff record issue: Slips in other packet documents (the G1 amount "$453.602.73", the G2 and E1 agenda reports, the H3 title "Coronovirus"); see audit.csv.
+  Staff record issue: The E2 resolution (packet pages 70-73) repeats the 2020 resolution with its slips and adds new ones: it says the abatement was approved "by Resolution 20-50 adopted on September 20, 2020" (the City Commission adopted Resolution 20-50 on September 21, 2020), skips finding (e), cites "l98 PA l974", gives the SEV effect as "approximately 3.9%" where the impact statement on page 69 gives 3.1%, names the applicant "INC." where the agenda says LLC, and prints "THELOCAL"; the impact statement is the July 27, 2020 one ("losted").
+  Possible staff record issue: The G5 plan's figures for the current condition of the networks differ between its sections (Figure 13B on page 191, Figure 21b on page 198 and the Roadsoft initial values on pages 229 and 232, which also use different lane-mile totals), and Figure 4 (page 128) has no 2019 or 2021 bars though the text says it shows the historical and current condition.
+  Possible staff record issue: The I1 evaluations do not match the September 7, 2021 ratings summary in one place: the Mayor's City Attorney form marks Satisfied, Satisfied and Very Satisfied under Ethics and Integrity (packet page 295), while the summary gives the Mayor's Ethics and Integrity rating for Clyde Robinson as 3 (September 7, 2021 packet page 78).
+  Possible staff record issue: The minutes record 7 yes votes on the consent agenda; the captions begin the roll call with "commissioner urban no" (2:57:42) and then show 6 yes answers. The vote follows the minutes.
+  Possible staff record issue: The Graphic Packaging slides ("Expansion Project and Nuisance Odor: 2021 Update") were "filed with the papers" (minutes page 4) but are not posted. Only possible: "filed with the papers" may mean the Clerk's paper file.
+  Possible staff record issue: The minutes do not name City Planner Christina Anderson, who answered a question on video during the E1 hearing (0:15:34 to 0:16:22).
+  Possible staff record issue: Every 2020 evaluation form in the I1 packet has blank "Mayor Signature" and "Human Resources Director Signature" lines, under the instruction "Complete all signatures, provide a copy to the appointee, and forward to Human Resources for filing." Only possible: signed copies may be kept on paper.
+  Possible staff record issue: The posted minutes are not signed (page 12). Only possible: a signed copy may be kept on paper.
+  CivicClerk gives the agenda and packet publish time as 2021-09-17 at 3:53 PM Eastern time and the minutes as 2021-09-28 at 7:12 PM Eastern time (checked 2026-12-20). CivicClerk labels its times UTC, but they read as Eastern time here: it gives this meeting's start as 19:00, the 7:00 PM start, and the packet and minutes PDFs record their creation minutes before these times (September 17, 2021 at 3:44 PM and September 28, 2021 at 7:08 PM, -04:00); read as UTC they would be 11:53 AM and 3:12 PM, before the files were made (judgment call, Kaleb's rule of Dec 20, 2026). The agenda PDF's own creation date reads July 23, 2019. CivicClerk also lists an "Electronic Meeting Notice" (file 1026) for this meeting.
+  An electronic meeting under the Open Meetings Act as amended by PA 254 of 2020 (per minutes). The video (TQcSfH93k1M, streamed live on the City channel from 7:01 PM to 10:57 PM Eastern time) runs 3:56:18; Deputy City Manager Chamberlain welcomed everyone (0:00:20) and the Mayor called the meeting to order (0:01:30).
+  Attendance: all 7 present (roll call 0:01:39 to 0:02:03; all in the City of Kalamazoo). City Manager Jim Ritsema, Deputy City Manager Jeff Chamberlain, City Attorney Clyde Robinson and City Clerk Scott Borling attended (per minutes).
+  Items: E1 333 E. Alcott Street rezoning adopted (Ordinance 2039, 7-0); E2 Graphic Packaging IFEC extension: hearing held, then the pending motion to adopt (Urban/Cunningham) was postponed to October 18, 2021 on Commissioner Knott's motion (7-0). Consent G1 to G5 7-0 (G2 Resolution 21-49, G3 Resolution 21-50, G4 Resolutions 21-51 to 21-53); Commissioner Urban's motion to move G3 to the regular agenda failed for lack of a second (row "Added"). H1 SLFRF acceptance 7-0; H2 $1,100,000 to the United Way 7-0; H3 Resolution 21-54 (gun violence a public health crisis) 7-0. I1 the 2020 appointee evaluations (packet pages 291-472); I2 the encampment closing. N1 closed session (7-0); the open meeting adjourned at 10:56 p.m. (per minutes). Every roll call answer is in the captions except the consent vote (see above).
+  Judgment call: E2 has one row with outcome "Postponed to October 18, 2021" and the 7-0 vote on the motion to postpone, with Commissioner Knott as mover and Commissioner Cunningham as supporter (per minutes); the motion to adopt it postponed (Urban/Cunningham) is described in the note.
+  Judgment call: the minutes' item numbers are unfinished ("2021-00"), so the minutes_document column says "2021-00" as printed.
+  Public comment: 39 voicemails played by Deputy City Manager Chamberlain: 3 at the E1 hearing, 22 at the E2 hearing and 14 in general public comment; names, residency and summaries are from the minutes. 18 of the 22 E2 callers are listed in the minutes' group that "expressed opposition to the extension of the tax abatement" (the 4 others are listed separately); the AI-assigned topic tags give Economic Development for 18 of the 22. 6 of the 14 general comments are tagged Homelessness. Callers' street addresses, ages and health details are not recorded.
+  Judgment call: the minutes list Chris Wahmhoff and Zachary Lassiter after the group of 18; on video they came between Adrian Johnson and David Benac, so the table follows the video order and the minutes' page.
+  Commissioner comments: Commissioner Urban had none; Commissioners Cunningham, Knott, Praedel and Hess, Vice Mayor Griffin and the Mayor spoke (3:38:56 to 3:54:27).
+  The I1 evaluations: Commissioners Cunningham, Hess, Praedel and Urban and the Mayor filled in forms for the City Attorney, City Clerk and Internal Auditor; the City Manager forms are from Commissioners Hess, Praedel and Urban and the Mayor only, which matches the September 7, 2021 ratings summary (no rating from Commissioner Cunningham for the City Manager). There are no forms from Vice Mayor Griffin or Commissioner Knott, and the summary has no ratings from them either. The Mayor's forms are handwritten scans; on the City Clerk, City Manager and Internal Auditor forms the Mayor wrote "DAVID ANDERSON" in the Name field (the appointee's name) and "MAYOR" in the Mayor/Vice-Mayor/Commissioner field.
+  Minutes: pages 1-12. The approved copy in the October 18, 2021 packet (pages 196-207) matches the posted copy word for word apart from the closing dates.
+  Packet: 472 pages; see packet/corrections.txt. E1 pages 10-44 and E2 pages 49-66 repeat the September 7, 2021 packet.
+
+Related meeting: 2021-09-20-committee-of-the-whole (5:00 PM, same day)

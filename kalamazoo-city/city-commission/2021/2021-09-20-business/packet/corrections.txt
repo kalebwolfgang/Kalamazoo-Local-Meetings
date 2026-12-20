@@ -1,0 +1,29 @@
+Corrections and hand-typed pages: Kalamazoo City Commission, Business Meeting, September 20, 2021 agenda packet (472 pages)
+
+Checked on 2026-12-20. The packet is a PDF with a text layer on most pages. Every page holding a picture, and every page with few words, was rendered and looked at; maps, charts, forms and scans were read at 150 to 300 dpi (the Roadsoft report pictures at twice their stored size) against their text.
+
+Pages repeated from the September 7, 2021 packet (compared as page images on 2026-12-20; the checked text, map summaries and notes were copied with tools/copy_typed_pages.py):
+- E1 pages 12-44 = September 7 pages 20-52 (G7 papers: application, narrative, review sheet, Brownfield letter, 2018 Planning Commission minutes, City maps, August 9, 2021 draft Planning Commission minutes). The E1 agenda report (pages 5-7) and the ordinance (pages 8-9) are new versions and were not copied.
+- E1 pages 10-11 (the survey and its legal description) are the same page images as September 7 pages 24-25, but this copy has a readable text layer for the titles and title block; the bearings and distances typed from the September 7 page were copied and checked against this page's text. Pages 16-17 are a second copy of the same survey with the shifted font, as on September 7.
+- E2 pages 49-66 = September 7 pages 58-75 (EHAC slides, odor mitigation pages and the Graphic Packaging update).
+
+Typed in by hand from the page image:
+- Page 81 (G2 Consumers Energy construction drawing, Sheet B, a scan): labels, notes, contacts and title block typed in, with a map summary.
+- Pages 91 and 93 (G3 letters from Winchell Elementary and the Vine Neighborhood Association, scans): read against the images; "| " misread as "I" put back, the signatures and the Vine letterhead logo noted.
+- Page 89 (G3 "Winchell Avenue Traffic Calming" map): the PDF text holds the labels split letter by letter; title, map key, callouts and street labels typed in, with a map summary.
+- Pages 227-233 (G5 Appendix E, Roadsoft "Strategy Comprehensive Report" for City Major and Local Streets, 2022-2026): pictures with only the page number in the PDF text; every table, setting and chart label typed in. The cost and lane-mile tables add up to their totals (to within $1 of rounding) and the PASER tables add up to 299.802 and 380.040 lane miles in every year (checked by script).
+- Pages 292-296, 337-341, 383-390 and 435-439 (I1, the Mayor's handwritten 2020 evaluations of the City Attorney, City Clerk, City Manager and Internal Auditor, scans): the printed form wording typed from the page images (checked against the typed copies of the same forms), each blacked-out box marked [checked], and the handwriting typed in brackets. On page 293 the two handwritten comment lines are very faint in the scan; only "Robinson", "large number" and "initiatives" can be read. The typed statements on pages 296, 341, 389, 390 and 439 were read by software and checked against the images (misread "|" for "I", "Professional!", "Overa]!" and stray marks fixed).
+- Pages 300, 309, 345, 354, 391, 422, 443 and 450 (I1 typed evaluation forms): the splitting tool had read these as scans; they have a full text layer, which is used.
+
+Choices marked on the typed evaluation forms (I1):
+- 52 pages show the commissioner's choices in bold type (Commissioner Cunningham's forms, pages 297-300, 342-345, 440-443) or highlighted in yellow (Commissioners Hess and Praedel, pages 307-322, 352-366, 391-412, 448-460). The PDF text does not carry bold or highlighting, so the chosen options are marked [checked], worked out from the fonts (bold) and from the yellow pixels of the page images (highlights), and checked against the page images. On page 396 item 5a has two choices highlighted (Satisfied and Neutral); both are marked. Commissioner Urban's forms (pages 328-336, 373-382, 422-434, 465-472) mark choices with a typed "X", which the PDF text already holds. Vice Mayor Griffin and Commissioner Knott have no forms in the packet.
+
+Picture, chart and map notes added (G5 Transportation Asset Management Plan, pages 115-267):
+- Charts typed in (titles, axes, legends and printed values; values not printed on a chart are not typed in): pages 126-128, 175-176, 188-194, 196-201, 205, 207, 210 and 222. Page 207 holds an unnumbered chart titled "Chart Title" with axis titles "Axis Title".
+- Map summaries: pages 125, 130, 132, 146, 187, 195 and 213 (City street maps with condition colors, planned projects, bridge locations and key links). The bridge map (page 132) uses blue circles and purple squares with no legend.
+- Photo and picture notes: pages 115, 124, 131, 136, 139, 153, 155, 166, 181-184, 204, 206, 236, 245-256 and 267. Pages 204 and 206 are Roadsoft screenshots too small to read in full; the same figures are in Appendix E.
+- Blank pages (apart from a page number): 116, 118, 122, 167, 169, 172 and 235. Page 175's software text was replaced with its page number "vi".
+
+Other picture notes: page 278 (H2 "QCTs and Neighborhoods" map, with a map summary), pages 90 and 92 (letterhead logos and signatures). The agenda reports carry the City seal and the strategic vision icons as pictures (pages 1, 5, 6, 45, 47, 48, 74, 75, 76, 84, 85, 94, 113, 114, 268-271, 285, 286 and 291); these are not noted page by page.
+
+Not typed in: the I1 evaluation forms' blank "Mayor Signature" and "Human Resources Director Signature" lines are typed as they appear (blank).

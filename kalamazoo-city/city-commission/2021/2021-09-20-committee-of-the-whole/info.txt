@@ -1,0 +1,43 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Committee of the Whole
+Date: 2021-09-20
+Scheduled start: 5:00 PM
+Called to order: 5:00 PM (per minutes)
+Adjourned: 6:16 PM (per minutes)
+Location: Electronic meeting under the Michigan Open Meetings Act as amended by PA 254 of 2020 (per minutes; the agenda says Electronic Meeting)
+
+Video: https://www.youtube.com/watch?v=GEcxuQWOY_o
+Note: the meeting starts about 1 minute and 27 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/508/files/agenda/1046
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/508/files/agenda/1047 (same as the agenda, no attachments; not stored separately)
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/508/files/agenda/1097
+Minutes document number: none (the 2021 minutes have no document number; the item number in the margin is left unfinished: it reads "2021-00")
+Minutes approved: 2021-11-08 (B1, per the November 8, 2021 minutes)
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 556 blocks, each sentence timestamped (557 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (3 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (6 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (4 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
+  votes.csv           one row per Commissioner per vote (0 rows), worked out from the counts and names in agenda-items.csv
+  appointments.csv    one row per board appointment or reappointment (0 rows), from the agenda item titles
+  commissioner-comments.csv one row per topic in commissioner comments (5 rows), with time and exact quote
+
+Notes:
+  Staff record issue: The item number in the margin of the minutes is left unfinished: it reads "2021-00" (pages 1-2), in the posted copy and in the approved copy. Slips in the same minutes: "Commission Cunningham stated the City needed to start with young people" (page 2), "City Manager Ritsema agreed with Commission Urban" and "Commission Cunningham asked for an explanation" (page 3).
+  Possible staff record issue: The posted minutes are not signed: the City Clerk's name is typed and the Mayor's "Approved by" line is blank (page 3). Only possible: a signed copy may be kept on paper.
+  Possible staff record issue: The minutes say a copy of the slides "Youth Development, Monday, September 20, 2021" was filed with the papers for this meeting (page 1), but they are not in the agenda packet (the agenda only) or elsewhere on CivicClerk (checked 2026-12-20). Only possible: "filed with the papers" may mean the Clerk's paper file.
+  CivicClerk gives the agenda and packet publish time as 2021-09-17 at 3:20 PM Eastern time and the minutes as 2021-10-20 at 6:21 PM Eastern time (checked 2026-12-20). CivicClerk labels its times UTC, but they read as Eastern time here: it gives this meeting's start as 17:00, the 5:00 PM start, and the packet and minutes PDFs record their creation a minute or two before these times (September 17, 2021 at 3:19 PM and October 20, 2021 at 6:19 PM, -04:00); read as UTC they would be 11:20 AM and 2:21 PM, before the files were made (judgment call, Kaleb's rule of Dec 20, 2026). The agenda PDF's own creation date reads July 23, 2019. CivicClerk names the event "Committee of the Whole Meeting". CivicClerk also lists an "Electronic Meeting Notice" (file 1027, published 2021-09-10 at 12:08 PM Eastern time) for this meeting.
+  An electronic meeting under the Open Meetings Act as amended by PA 254 of 2020 (per minutes; the agenda says Electronic Meeting). The video (GEcxuQWOY_o, "Committee of the Whole - September 20, 2021", streamed live on the City channel from 5:01 PM Eastern time) runs 1:15:45; Deputy City Manager Chamberlain welcomed everyone (0:00:22) and the Mayor called the meeting to order (0:01:27).
+  Attendance: all 7 present (roll call 0:01:27 to 0:01:59; all in the City of Kalamazoo). City Manager Jim Ritsema, Deputy City Manager Jeff Chamberlain, City Attorney Clyde Robinson and City Clerk Scott Borling attended (per minutes); Parks and Recreation Director Sean Fletcher, Youth Development Coordinator Chad Wendt and Program Coordinator Pete Aerts presented.
+  Items: no communications (B, 0:02:09), C public comments, E1 (review of upcoming agenda items) and F1 (work session on the City's youth programs; no vote). No special agenda items.
+  Public comment: 3 voicemails (Roxanna Maier, Catherine Neima, Dick Shiltz), all on the homeless encampment to be cleared on September 29; names, residency and summaries are from the minutes. One caller gave a street address outside the city, which is not recorded.
+  Commissioner comments (G): the minutes list Commissioner Urban, Commissioner Cunningham and the Mayor, with City Manager Ritsema and City Attorney Robinson answering; on video these remarks came at the end of the work session, and no one spoke when the Mayor then called for commissioner comments (1:14:51). The meeting adjourned at 1:15:31 (6:16 p.m. per minutes).
+  Minutes: pages 1-4; page 4 holds only "This page was left blank intentionally." The approved copy in the November 8, 2021 packet (pages 30-33) matches the posted copy word for word. The packet (file 1047, 1 page) is the agenda with a "Page 1 of 1" footer, so there is no packet folder.
+
+Related meeting: 2021-09-20-business (7:00 PM, same day)
