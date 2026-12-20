@@ -1,6 +1,6 @@
 # Checklist
 
-What has been collected and uploaded for each meeting, and what is still needed. Rebuilt by `tools/build_checklist.py` from `meeting-list.csv` and the meeting folders. Last rebuilt 2026-12-19.
+What has been collected and uploaded for each meeting, and what is still needed. Rebuilt by `tools/build_checklist.py` from `meeting-list.csv` and the meeting folders. Last rebuilt 2026-12-20.
 
 Boards: [City Commission](#city-commission), [Civil Rights Board](#civil-rights-board), [Planning Commission](#planning-commission). Earlier meetings are added to `meeting-list.csv` as we get to them.
 
@@ -10,7 +10,7 @@ Goal: every City of Kalamazoo City Commission meeting back to January 2020. So f
 
 ### Summary
 
-- Done: 170
+- Done: 172
 - Done, waiting on minutes: 37
 - Not started: 18
 - Cancelled: 7
@@ -142,6 +142,8 @@ Goal: every City of Kalamazoo City Commission meeting back to January 2020. So f
 | 2021-08-10 | Special Work Session | Done | yes | yes | yes | yes | yes | yes | Special Work Session (joint meeting of the City Commission and the Citizens Public Safety Review and Appeal Board), electronic; all 7 Commissioners present; no motions or votes. B 5 voicemails on the OIR Group report; C1 OIR Group presentation of its independent review of KDPS in the May 30 to June 2 and August 15, 2020 events (report in the packet, 40 recommendations; slides not posted), then questions from CPSRAB members and Commissioners; E CPSRAB member comments; F the Mayor. Minutes approved November 8, 2021 (B1), which calls this a Committee of the Whole meeting. See info.txt and audit.csv for staff record issues. |
 | 2021-08-16 | Committee of the Whole | Done | yes | yes | yes | yes | yes | yes | Committee of the Whole, electronic; Commissioner Hess excused (A), arrived 5:03 p.m.; Vice Mayor Griffin had connection problems. E1 upcoming items; F1 work session on the proposed prioritization process for American Rescue Plan funds (13 slides by Deputy City Manager Lam, CFO Vicenzi and Grants Specialist Kerry Lyn Williams; packet published August 30, 2021, after the meeting); no vote. 1 voicemail. Minutes approved September 7, 2021 (G10). See info.txt and audit.csv for staff record issues. |
 | 2021-08-16 | Business Meeting | Done | yes | yes | yes | yes | yes | yes | Business Meeting, electronic; all 7 present, every vote 7-0. Moment of silence for Sheriff's Deputy Ryan Proxmire; invocation by Sister Betsy Meagher. One public hearing on the natural features protection ordinances (16 voicemails, all in support): E1a amendment to the definition of "Disturbance", E1b Ordinance 2037 (text), E2 Ordinance 2038 (map). Consent G1 to G8 (three Ford F-550 trucks, Republic Services, Balkema Excavating, G6 Resolution 21-46 Precinct 17 polling place, Summer Youth Employment Program, 123.Net METRO Act permit). H1 purchase of 322 E. Stockbridge Avenue and 216 and 218 E. Emerson Street ($2,000,000) approved; I1 City Manager report on the OIR Group report. 3 general voicemails. Minutes approved September 7, 2021 (G10); the posted copy differs from the approved copy. See info.txt and audit.csv for staff record issues. |
+| 2021-09-07 | Committee of the Whole | Done | yes | yes | same as agenda | yes | yes | yes | Committee of the Whole, electronic (Tuesday, after Labor Day); Commissioner Cunningham excused (A) and absent. E1 upcoming items; F1 KDPS response to the OIR Group report: Chief Coakley's implementation plan and tracking spreadsheet (slides and spreadsheet filed with the papers, not posted); no vote. 4 voicemails. Minutes approved November 8, 2021 (B1); the approved copy matches. Meeting conditions (not a record issue): the stream was not live at first ("practice session"). See info.txt and audit.csv for staff record issues. |
+| 2021-09-07 | Business Meeting | Done | yes | yes | yes | yes | yes | yes | Business Meeting, electronic (Tuesday, after Labor Day); all 7 present. B3a Kalamazoo Attainable Homes Partnership proclamation; D storm update. G8 (Graphic Packaging IFEC hearing set for September 20, Resolution 21-47, 7-0) and G9 (appointee salaries, Resolution 21-48, 5-0 with Knott and Griffin abstaining; City Manager declined the raise) moved to the regular agenda. Consent G1 to G7 and G10 7-0 (G10 minutes approval 6-0, Griffin abstaining); G7 333 E. Alcott Street rezoning first reading, hearing September 20. 6 voicemails. I1 Northside flooding petition. Minutes approved October 18, 2021 (G17); the approved copy matches. Meeting conditions (not a record issue): storms; the City Attorney dropped off during G9. See info.txt and audit.csv for staff record issues. |
 | 2023-07-05 | Business Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
 | 2023-07-17 | Business Meeting | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |
 | 2023-07-17 | Committee of the Whole | Not started | **missing** | **missing** | **missing** | **missing** | **missing** | **missing** |  |

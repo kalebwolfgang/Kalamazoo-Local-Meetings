@@ -1,0 +1,60 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Business Meeting
+Date: 2021-09-07
+Scheduled start: 7:00 PM
+Called to order: 7:00 PM (per minutes)
+Adjourned: 9:46 PM (per minutes)
+Location: Electronic meeting under the Michigan Open Meetings Act as amended (per minutes; the agenda says Electronic Meeting)
+
+Video: https://www.youtube.com/watch?v=qYF1MFpSc8c
+Note: the meeting starts about 1 minute and 8 seconds into the video.
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/370/files/agenda/1009
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/370/files/agenda/1011
+Minutes: https://kalamazoomi.portal.civicclerk.com/event/370/files/agenda/1077
+Minutes document number: none (the 2021 minutes have no document number; the item numbers in the margin are left unfinished: they read "2021-00")
+Minutes approved: 2021-10-18 (G17, moved from the consent agenda to the regular agenda, 7-0, per the October 18, 2021 minutes)
+
+Files in this folder:
+  transcript.txt  cleaned YouTube automatic captions; 1227 blocks, each sentence timestamped (1229 timestamps)
+  agenda.txt      full agenda text
+  minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
+  public-comment.csv  one row per public comment speaker (6 rows)
+  public-comment-topics.csv  one row per topic each speaker mentioned (17 rows), with time and exact quote
+  agenda-items.csv    one row per agenda item (18 rows): outcome, vote, mover, video times, minutes page, packet pages
+  attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
+  votes.csv           one row per Commissioner per vote (70 rows), worked out from the counts and names in agenda-items.csv
+  appointments.csv    one row per board appointment or reappointment (0 rows), from the agenda item titles
+  commissioner-comments.csv one row per topic in commissioner comments (25 rows), with time and exact quote
+  packet/         full agenda packet split into 11 agenda items and 41 attachments; see packet/index.csv
+                  packet/corrections.txt lists pages whose text was typed in or fixed by hand
+
+Notes:
+  Staff record issue: The G5 agenda title names the firm "Previn & Newhof"; the agenda report and the minutes say Prein & Newhof.
+  Staff record issue: The G7 agenda report says the Planning Commission "unanimously approved" its recommendation on August 9, 2021 (packet page 18); the draft Planning Commission minutes in the same packet record a 6-1 roll call, Commissioner Chambers voting no (packet page 51). Dorothy Appleyard pointed this out in public comment.
+  Staff record issue: The G8 resolution gives the hearing date as September 20, 2021 in one paragraph and "September 20, 2020" in the notice paragraph (packet pages 56-57), and names Graphic Packaging International, Inc. where the agenda and report say LLC.
+  Staff record issue: The G8 agenda report lists the Local Agreement between the City and Graphic Packaging as an attached file (packet page 54); it is not in the packet.
+  Staff record issue: The G9 evaluation sheets (packet pages 79-84) carry the running header "2016 City Appointee Performance Evaluation Feedback" on 2020 evaluations.
+  Staff record issue: Slips in packet documents (agenda reports, Planning Commission minutes, the G9 sheet); see audit.csv.
+  Staff record issue: The item numbers in the margin of the minutes are left unfinished ("2021-00", pages 1-6); slips in the minutes are listed in audit.csv.
+  Possible staff record issue: The G7 report's account of the 2018 request (50 apartments; "this corner of Reed Street and Belford Street") differs from the 2018 minutes (a 51-unit complex; 2.6 acres of the east-central portion) and the applicant's letter in the same packet.
+  Possible staff record issue: The applicant's G7 papers disagree with each other (a 3-acre portion on the application against 6.64 acres elsewhere; homes to the "North and West"; survey sheets "1 OF 1" and "2 OF 2").
+  Possible staff record issue: The Edison Neighborhood Association letter of support named in the August 9, 2021 Planning Commission minutes is not in the packet.
+  Possible staff record issue: The G4 report calls the agreement two years, while its fiscal table runs from August 2021 to March 2023.
+  Possible staff record issue: Figures in the G8 papers disagree (tons and share of North American production, job counts, the Nuisance Minimization Plan date, the share of odor readings, when the carbon scrubbers became operational, and the odor task force link).
+  Possible staff record issue: On video Commissioner Praedel said the G9 evaluation comments in the packet were excerpts, and Director Dusek (by text, read by Commissioner Cunningham) said the comments were not supposed to be in the packet; the ratings averages are rounded unevenly.
+  Possible staff record issue: The posted minutes are not signed (page 8). Only possible: a signed copy may be kept on paper.
+  Possible staff record issue: The minutes give Commissioner Hess as the G8 seconder, which the captions do not show, and say Commissioner Cunningham suggested 5 years in place of 11; on video Commissioner Cunningham suggested a five-year and then a six-year check-in.
+  Possible staff record issue: The minutes list Mary Ellen Parmenter as a non-resident; on video the caller says "I do live in the city of Kalamazoo" (captions, 0:29:07). The table follows the minutes.
+  Possible staff record issue: Jeff Messer's written remarks were "filed with the papers" (minutes page 1) but are not posted. Only possible: "filed with the papers" may mean the Clerk's paper file.
+  Meeting conditions (not a record issue): storms moved through the city a few hours before the meeting; Director Baker gave an update under Communications (0:17:32), homeowner Latoya Swindle took part with the power out (0:11:25), and City Attorney Robinson dropped off the meeting during G9; the Mayor wondered whether the City Attorney had lost power (2:10:15 and 2:16:18), so there was no City Attorney's report.
+  CivicClerk gives the agenda and packet publish time as 2021-09-03 at 4:18 AM Eastern time and the minutes as 2021-10-08 at 12:00 PM Eastern time (converted from UTC; checked 2026-12-20). The packet PDF records its creation as September 3, 2021 at 8:12 AM (-04:00) and the minutes PDF as October 8, 2021 at 3:58 PM (-04:00), both later than the publish times CivicClerk gives, so CivicClerk's values may be local times. The agenda PDF's own creation date reads July 23, 2019 (modified February 11, 2021).
+  An electronic meeting under the Open Meetings Act as amended (per minutes; held on Tuesday because of Labor Day). The video (qYF1MFpSc8c, streamed live on the City channel from 7:01 PM Eastern time) runs 2:45:04; the Mayor called the meeting to order at 0:01:08.
+  Attendance: all 7 present (per minutes; the captions show 6 roll call answers, each in the City of Kalamazoo, and none for Commissioner Cunningham, who spoke later in the meeting). City Manager Jim Ritsema, Deputy City Manager Jeff Chamberlain, City Attorney Clyde Robinson and City Clerk Scott Borling attended (per minutes).
+  Items moved: G8 (Graphic Packaging hearing, Commissioner Cunningham) and G9 (appointee salaries, Vice Mayor Griffin) were moved from the consent agenda to the regular agenda. Consent G1 to G7 and G10 7-0, except G10 6-0 with Vice Mayor Griffin abstaining (had not finished reading the minutes). G8 Resolution 21-47, 7-0. G9 Resolution 21-48, 5-0 with Commissioner Knott and Vice Mayor Griffin abstaining. Every roll call answer is in the captions.
+  Judgment call: the minutes' item numbers are unfinished ("2021-00"), so the minutes_document column says "2021-00" as printed.
+  Public comment: 6 voicemails (Jeff Messer, Dorothy Appleyard, TC Custard, Tobi Hanna-Davies, Mary Ellen Parmenter, Aaron Wright); names, residency and summaries are from the minutes. Aaron Wright's message was cut off at the time limit.
+  Minutes: pages 1-8; page 8 holds only the approval lines. The approved copy in the October 18, 2021 packet (pages 188-195) matches the posted copy word for word.
+
+Related meeting: 2021-09-07-committee-of-the-whole (5:00 PM, same day)
