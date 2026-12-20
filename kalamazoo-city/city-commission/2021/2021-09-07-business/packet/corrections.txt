@@ -5,7 +5,6 @@ Checked on 2026-12-20. The packet is a PDF with a text layer on every page excep
 Typed in by hand from the page image:
 - Page 24 (G7 Plat of Survey, Driesenga & Associates): the PDF text uses a font whose letters are shifted and holds no numbers; the labels, bearings, distances, legend, seal and title block were typed in, with a map summary. The bearings and distances close and enclose about 289,216 square feet (289,210± on the drawing), checked by script.
 - Page 25 (G7 legal description): the description is PDF text; the title, seal and title block (same shifted font) were typed in. The drawing on page 24 says "SHEET 1 OF 1" and this page "SHEET 2 OF 2".
-- Page 28 (G7 Brownfield Redevelopment Authority letter of July 15, 2021): a picture page; typed in.
 - Pages 41-44 (G7 City GIS maps: aerial, current zoning, existing land use, future land use): street names and legends typed in, with map summaries; scattered parcel address numbers in the PDF text left out.
 - Pages 166-167 (I1 Northside petition, handwritten): the printed headings and the handwritten request typed in; the names and home addresses of the 33 signers are not typed in.
 - Page 168 (I1 e-mail of July 20, 2021, scanned): typed in; the writer's home street address is left out.
@@ -17,3 +16,11 @@ Text-layer fixes:
 - Pages 68-75 (G8 Graphic Packaging update): the PDF text splits some words around the letter f ("f or", "f acts", "inf ormation", "manuf acturing", "f uture", "f indings", "Clarif ier"); 9 such words were joined. The page images show the words whole.
 
 Repeated pages: the G10 minutes (pages 87-164) are the approval copies of minutes already in the archive; they were not compared again here (each was compared with its posted copy when that meeting was processed).
+
+Second-pass audit (2026-12-20):
+- Every page's text was word-compared with the PDF text (pdftotext) and with a fresh text reading of the page image at 250 dpi (numbers and words both ways).
+- Page 28 (G7 Brownfield Redevelopment Authority letter of July 15, 2021): the first pass typed it in as a picture page, but the page has a full text layer (the splitting tool had kept only its first line). It now holds the PDF text, with a note on the pictures (a round blue logo and the City logo).
+- Page 72 (G8 Graphic Packaging update): the H2S table is a picture with no text layer; typed in (rows add to the 624 total).
+- Picture notes added on pages 40 (a handwritten signature above Christina Anderson's typed name), 68 (the Graphic Packaging International logo) and 165 (the City seal).
+- Page 42 map summary rewritten: the first pass named Vernon and Portage Streets, which that map does not label, and placed the RM-15 blocks wrongly.
+- Page 24 survey labels were checked against the page image at 300 dpi (all match), and the photo and signature notes on pages 20 and 23 were reworded to say only what the pages show.

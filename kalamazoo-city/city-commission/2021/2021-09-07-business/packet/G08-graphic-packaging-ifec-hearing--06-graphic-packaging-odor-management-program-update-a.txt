@@ -4,6 +4,8 @@
 
 --- packet page 68 ---
 
+[Pictures: the Graphic Packaging International logo (a leaf mark with the words "Graphic Packaging International") at the top left; it is not in the PDF text. Checked against the page image on 2026-12-20.]
+
                                                                                       Thomas J. Olstad
                                                                                   Kalamazoo Board Mill
                                                                                  Resident Mill Manager
@@ -218,6 +220,17 @@ Those measurements were taken from five locations on the perimeter of Graphic Pa
 locations throughout the community/neighborhood. The monitoring locations were approved by EGLE.
 The table below summarizes the number of odor readings which fall within various H2S concentration
 ranges during the study period:
+
+[table picture, typed in by hand from the page image (200 dpi) on 2026-12-20; the rows add to the 624 total, and the first two rows add to the 580 readings below 0.002 PPM in the text above.]
+H2S Concentration Range (ppm) | Number of Odor Readings
+0 | 368
+>0 and <=0.002 | 212
+>0.002 and <=0.004 | 25
+>0.004 and <=0.006 | 12
+>0.006 and <=0.008 | 5
+>0.008 and <=0.010 | 2
+>0.010 | 0
+- | 624
 
 Odor Threshold Measurements
 
