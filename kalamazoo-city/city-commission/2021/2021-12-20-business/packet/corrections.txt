@@ -17,8 +17,8 @@ Scanned pages, typed in or checked against the page image by hand:
 - Pages 107-108 (I2): the AZD petition form, front and back; the printed words and the handwritten request are typed in; the 43 handwritten names and addresses (lines 1 to 43) and the contact person's phone number are not.
 
 Text pages:
-- Page 103 (H1): Section 1 says the amendment adds "the underlined text"; the underlined sentences are marked [added (underlined): ...], found from the underline drawn under each line (pdfplumber) and checked against the page image. The same page is in the December 6, 2021 packet (page 35, G5), where the underline is not marked.
-- Page 70 (G11): the letter-spaced date "D e c e m b e r _ _ , 2 0 2 1" is written joined (audit). The December 6, 2021 copy of this page (page 169 there) still has it letter-spaced.
+- Page 103 (H1): Section 1 says the amendment adds "the underlined text"; the underlined sentences are marked [added (underlined): ...], found from the underline drawn under each line (pdfplumber) and checked against the page image. The same page is in the December 6, 2021 packet (page 35, G5), where it was marked the same way on 2026-12-20.
+- Page 70 (G11): the letter-spaced date "D e c e m b e r _ _ , 2 0 2 1" is written joined (audit). The December 6, 2021 copy of this page (page 169 there) was fixed the same way the same day.
 - Page 111 (I2): the LOCC report's letter-spaced banner words are joined, and its five em dashes are written as " - " (this archive uses no em dashes).
 
 Picture notes added: page 55 (Auto-Owners Insurance logo), page 59 (The Recycling Partnership logo), page 105 (City seal), page 111 (City seal behind the text).
