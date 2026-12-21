@@ -1,0 +1,31 @@
+December 21, 2026 Business Meeting packet: corrections and typed-in pages
+
+The packet came from CivicClerk in one file (256 pages, 31 attachments). The splitting tool found 130 scanned pages (most of them in the G15 file, which holds the draft lease, Comstock Township's Wellhead Protection Ordinance No. 535 and its Performance Standards manual with attachments).
+Every scanned page, every page holding a large picture and every page with fewer than 60 words of text was looked at against its page image on 2026-12-21. Fresh text readings of every scanned page (400 dpi, tesseract --psm 4) and of every text-layer page (250 dpi) were compared word by word with the final text.
+
+Scanned pages read by software, then checked against the page image (list numbers, page numbers, symbols and misread words put back; the originals' own typos kept):
+- G12-dega-holiday-decor: pages 34-35
+- G13-westnedge-clinic-lease: pages 39-40
+- G15-pollard-farm-lease: pages 50-54, 56-59, 61-66, 70-73, 75-126, 130, 133, 136-139, 144
+- G16-kalrecovery-easement: pages 153-155
+- G17-gamble-easement: pages 167-169
+
+Scanned pages, maps, drawings and form pages typed in by hand from the page image:
+- G13-westnedge-clinic-lease: page 41
+- G15-pollard-farm-lease: pages 55, 60, 67-69, 74, 107, 127-129, 131-132, 134-135, 140-143, 145-150
+- G16-kalrecovery-easement: pages 156-158, 160-161
+- G17-gamble-easement: pages 164-166, 170-175
+
+Copied from the December 7, 2026 Business Meeting packet (G31, first reading of the same purchase):
+- H02-7855-gull-road: pages 182-256 repeat the December 7 pages 452-526 (offset -270). The page images (footer cut off) and the PDF text layers were compared page by page and are the same, so the checked December 7 text, page notes and map summaries were copied with tools/copy_typed_pages.py. The agenda report's first page (181) differs only in its date (12/21/2026), item label (H.2.) and date line, and was not copied.
+
+Map summaries (added 2026-12-21): pages 47, 55, 130 and 160 (pages 172 and 174 have the summary in their typed note; the H2 maps came with the December 7 copy).
+
+Other changes:
+- G15 Performance Standards: the tables (Tables 1 to 5), the State well isolation distance table (Attachment 1, pages 134-135), the Chemical Inventory and Storage Form (pages 142-148) and the two inspection report forms (pages 149-150) were typed as rows with | between columns or as labels with [blank] and [ ] boxes; pages 147-148 are printed sideways. The web addresses in the references (pages 127-128) were typed from the image because the software dropped their underscores.
+- G15 Figures 2 and 3 (pages 131-132) are detail drawings; their labels were typed in. Figure 1 (page 130) is a Township map printed sideways; its title, legend and main street names were typed in.
+- G16 Exhibit A (page 159) and Exhibit B (pages 160-161), and the G17 Exhibit A (page 172), were worked through by script: Exhibit A closes within 0.004 feet and comes to about 6.64 acres (289,216 square feet), matching "6.64± ACRES (289,210 SQ. FT.)"; the G17 easement closes within 0.003 feet and comes to about 121 square feet, matching "±121 SQ. FT."; the G16 watermain centerline courses add to 777.49 feet (see the page 161 note).
+- G17 page 174 is a blurry copy of a road plan; only its highlighted legend labels could be read.
+- Signatures, handwritten dates and stamps are marked [signature], [handwritten:] and [stamp:]; blacked-out text (the seller's address and email on page 253) is marked [blacked out].
+- Em dashes in typed pages are written as en dashes or " - ".
+- needs-review.txt was deleted after the checks above.

@@ -60,7 +60,11 @@ for f in folders:
         for r in rd(p):
             for k, v in r.items():
                 if k and v and ("note" in k): pronouns(f"{n} {os.path.basename(p)}", v)
+    # a meeting not held yet (meeting-list.csv notes start "Not held yet") needs only info.txt and agenda.txt (Kaleb, Dec 21, 2026)
+    notheld = m["notes"].startswith("Not held yet")
+    if notheld and "Not held yet" not in (open(f + "info.txt", encoding="utf-8").read() if os.path.exists(f + "info.txt") else ""): bad(f"{n}: meeting-list.csv says not held yet, but info.txt does not")
     for need in ("info.txt", "agenda.txt", "transcript.txt", "public-comment.csv", "public-comment-topics.csv", "agenda-items.csv", "attendance.csv", "votes.csv", "appointments.csv"):
+        if notheld and need not in ("info.txt", "agenda.txt"): continue
         if need == "transcript.txt" and not m.get("video_id") and os.path.exists(f + "info.txt") and "Video: none found" in open(f + "info.txt", encoding="utf-8").read(): continue  # no video exists for this meeting
         if not os.path.exists(f + need): bad(f"{n}: missing {need}")
     if not os.path.exists(f + "info.txt"): continue

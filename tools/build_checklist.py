@@ -74,11 +74,16 @@ for bname in board_names:
                   cells.append("no video")
               else:
                   cells.append(YES if os.path.exists(f"{path}/{f}") else NO)
+          if r["notes"].startswith("Not held yet"):  # agenda and packet added before the meeting (Kaleb, Dec 21, 2026)
+              cells = [c if name in ("Agenda", "Packet") else "not held yet" for (name, _), c in zip(COLS, cells)]
           missing = [n for (n, _), c in zip(COLS, cells) if c == NO]
           waiting = [n for (n, _), c in zip(COLS, cells) if c == "not posted yet"]
           if missing:
               status = "Partly done"
               needed.append(f"- {label}: missing {', '.join(missing)}")
+          elif r["notes"].startswith("Not held yet"):
+              status = "Not held yet"
+              needed.append(f"- {label}: meeting not held yet; process it once the video is posted")
           elif waiting:
               status = "Done, waiting on minutes"
               needed.append(f"- {label}: add minutes once the city posts them")
@@ -92,7 +97,7 @@ for bname in board_names:
   first_month, last_month = _name(_months[0]), _name(_months[-1])
 
   sec = [f"## {bname}", "", f"Goal: {GOALS.get(bname, 'every ' + bname + ' meeting')}. So far the meeting list covers {first_month} to {last_month}.", "", "### Summary", ""]
-  for st in ["Done", "Done, waiting on minutes", "Partly done", "Not started", "Cancelled", "Rescheduled"]:
+  for st in ["Done", "Done, waiting on minutes", "Not held yet", "Partly done", "Not started", "Cancelled", "Rescheduled"]:
       if status_count[st]:
           sec.append(f"- {st}: {status_count[st]}")
   sec += ["", "### Still needed", ""] + (needed or ["- Nothing"]) + [

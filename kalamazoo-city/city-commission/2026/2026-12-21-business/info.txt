@@ -1,0 +1,26 @@
+Government: City of Kalamazoo
+Board: City Commission
+Meeting: Business Meeting
+Date: 2026-12-21
+Scheduled start: 7:00 PM
+Called to order: not held yet
+Adjourned: not held yet
+Location: City Commission Chambers, City Hall, 241 West South Street
+
+Video: not posted yet (the meeting has not been held yet, checked 2026-12-21)
+
+Agenda: https://kalamazoomi.portal.civicclerk.com/event/2565/files/agenda/5724
+Agenda packet: https://kalamazoomi.portal.civicclerk.com/event/2565/files/agenda/5725
+Minutes: not posted (the meeting has not been held yet, checked 2026-12-21).
+
+Files in this folder:
+  agenda.txt      full agenda text
+  packet/         agenda packet split by agenda item: one text file per attachment (256 pages, 31 attachments), index.csv, corrections.txt
+
+Notes:
+  Not held yet: the agenda and agenda packet were added before the meeting (Kaleb, Dec 21, 2026). The transcript, public comment, agenda items, attendance and votes will be added once the meeting video is posted. Problems found in the packet will be logged as record issues (info.txt and audit.csv) at that time.
+  CivicClerk gives the agenda and the agenda packet a publish time of 2026-12-18 at 4:58 PM (checked 2026-12-21). CivicClerk labels its times UTC, but they read as Eastern time here: the agenda PDF records its last change on December 18, 2026 at 4:55 PM and the packet PDF its creation at 4:56 PM (both -05:00), two to three minutes before (judgment call, Kaleb's rule of Dec 20, 2026).
+  Agenda: 18 consent items (G1 to G18), 2 regular items (H1 Xylem Vue contract extension, $1,660,944.41; H2 purchase of 7855 Gull Road, $180,000), the City Manager's Report (I1) and a discussion of 2027 Committee of the Whole topics (L1). No public hearings and no approval of earlier minutes are on the agenda.
+  Packet: 130 of the 256 pages are scans, all checked against their page images (see packet/corrections.txt). The H2 pages 182-256 are the same as the December 7, 2026 packet (G31, first reading of the same purchase).
+
+Related meeting: 2026-12-21-committee-of-the-whole (5:00 PM, same day)
