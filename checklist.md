@@ -1,19 +1,19 @@
 # Checklist
 
-What has been collected and uploaded for each meeting, and what is still needed. Rebuilt by `tools/build_checklist.py` from `meeting-list.csv` and the meeting folders. Last rebuilt 2026-12-20.
+What has been collected and uploaded for each meeting, and what is still needed. Rebuilt by `tools/build_checklist.py` from `meeting-list.csv` and the meeting folders. Last rebuilt 2026-12-21.
 
 Boards: [City Commission](#city-commission), [Civil Rights Board](#civil-rights-board), [Planning Commission](#planning-commission). Earlier meetings are added to `meeting-list.csv` as we get to them.
 
 ## City Commission
 
-Goal: every City of Kalamazoo City Commission meeting back to January 2020. So far the meeting list covers January 2020 to November 2026.
+Goal: every City of Kalamazoo City Commission meeting back to January 2020. So far the meeting list covers January 2020 to December 2026.
 
 ### Summary
 
 - Done: 187
-- Done, waiting on minutes: 37
+- Done, waiting on minutes: 39
 - Not started: 18
-- Cancelled: 7
+- Cancelled: 8
 - Rescheduled: 1
 
 ### Still needed
@@ -73,6 +73,8 @@ Goal: every City of Kalamazoo City Commission meeting back to January 2020. So f
 - 2026-11-16 Business Meeting: add minutes once the city posts them
 - 2026-11-16 Committee of the Whole: add minutes once the city posts them
 - 2026-11-23 Special Business Meeting: add minutes once the city posts them
+- 2026-12-07 Business Meeting: add minutes once the city posts them
+- 2026-12-07 Committee of the Whole: add minutes once the city posts them
 
 ### Every meeting
 
@@ -328,6 +330,9 @@ Goal: every City of Kalamazoo City Commission meeting back to January 2020. So f
 | 2026-11-16 | Business Meeting | Done, waiting on minutes | yes | yes | yes | not posted yet | yes | yes | Minutes not posted on CivicClerk and not yet on any agenda for approval (checked 2026-12-05). See info.txt and audit.csv for staff record issues. |
 | 2026-11-16 | Committee of the Whole | Done, waiting on minutes | yes | yes | same as agenda | not posted yet | yes | yes | Minutes not posted on CivicClerk and not yet on any agenda for approval (checked 2026-12-05). See info.txt and audit.csv for staff record issues. |
 | 2026-11-23 | Special Business Meeting | Done, waiting on minutes | yes | yes | yes | not posted yet | yes | yes | Minutes not posted on CivicClerk yet (checked 2026-12-05); no meeting has been held since. See info.txt and audit.csv for staff record issues. |
+| 2026-12-07 | Business Meeting | Done, waiting on minutes | yes | yes | yes | not posted yet | yes | yes | All 7 present at the roll call; Commissioner Hoffman left during the break after H7. Consent G1 to G31 approved 7-0 (Mayor Anderson abstaining on G24). H1 400 Rose Phase 3 Housing Development Fund loan, H6 and H7 2027 water and wastewater rates, H8 2027 Foundation for Excellence grant (4-1, 1 abstaining, 1 absent), H9 FFE support services, H10 2027 budget with the H10a to H10i budgets and fee schedules (one motion, 6-0); Added: the December 14, 2026 Committee of the Whole cancelled (6-0). 23 public comment speakers (14 of 23 tagged Immigration; topic tags are AI-assigned). Packet came from CivicClerk in two parts (718 pages). Minutes not posted on CivicClerk and not yet on any agenda for approval (checked 2026-12-21). First pass done 2026-12-21. See info.txt and audit.csv for staff record issues. |
+| 2026-12-07 | Committee of the Whole | Done, waiting on minutes | yes | yes | same as agenda | not posted yet | yes | yes | All 7 present (video). F1 Economic Development Update (Economic Development Supervisor Bobby Boyd) and F2 Sustainability Update (Sustainability Planner Justin Gish); no votes. 1 public comment speaker (unnamed). Agenda packet is the agenda only; slides not posted. Minutes not posted on CivicClerk and not yet on any agenda for approval (checked 2026-12-21). First pass done 2026-12-21. See info.txt and audit.csv for staff record issues. |
+| 2026-12-14 | Committee of the Whole | Cancelled | n/a | n/a | n/a | n/a | n/a | n/a | Cancelled: the notice on CivicClerk (file 5671, posted by City Clerk Scott Borling on 12/8/2026 at 10:15 AM) says the City Commission Committee of the Whole meeting of Monday, December 14, 2026 at 5:00 PM "has been CANCELLED due to the lack of agenda items"; the CivicClerk event is named "City Commission Budget Work Session - CANCELLED" (event 2581). On December 7, 2026 the Commission voted 6-0 to cancel it (Business Meeting, row Added). Labeled Committee of the Whole as the notice names it (judgment call). Checked 2026-12-21. |
 
 ## Civil Rights Board
 

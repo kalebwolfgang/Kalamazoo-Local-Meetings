@@ -1,0 +1,56 @@
+December 7, 2026 Business Meeting packet: corrections and typed-in pages
+
+The packet came from CivicClerk in two parts (the PDF is over 95 MB); the parts were joined with qpdf and the bookmarks rebuilt with tools/merge_outline.py before splitting (718 pages, 95 attachments).
+Every page holding a large picture, every page with fewer than 60 words of text, and every scanned page was looked at against its page image on 2026-12-20. Fresh text readings of every formerly scanned page (400 dpi, tesseract --psm 6) were compared word by word with the final text.
+
+Scanned pages read by software, then checked against the page image (list numbers, page numbers, superscripts and misread words put back; the originals' own typos kept):
+- G19-mdot-26-5463-pedestrian: pages 63-90
+- G21-scattered-site-brownfield: pages 107, 129, 132, 134, 137-142, 144-158, 160-161, 166-167, 173, 188-189, 191-193, 195-198, 200-202, 205-206
+- G23-kzoo-soccer: pages 245-254, 258
+- G25-land-bank-rehab: pages 271-281
+- G26-land-bank-portage-jackson: pages 285-291
+- G27-ksrr-easement: pages 297, 299-301, 303-305, 307-309, 311-314, 318
+- G28-comensoli-arcadia: pages 324-327, 330-331, 337, 341-348
+- G29-k-college-easements: pages 357-360, 363, 366, 372, 375, 381, 384, 390, 393, 399, 402, 408, 411, 417-418, 421, 427, 430, 436
+- G30-comensoli-west-main: pages 443-446, 449
+- G31-7855-gull-road: pages 523-526
+- H01-400-rose-phase-3: pages 529-540, 542-544, 546-550, 553-555
+- H08-ffe-grant-2027: pages 638-642
+- H09-ffe-support-services: pages 646-650
+
+Scanned pages, survey drawings, plan sheets and form pages typed in by hand from the page image:
+- G21-scattered-site-brownfield: pages 159, 165, 182-187, 190, 194, 199, 203-204, 207-230
+- G23-kzoo-soccer: pages 255, 257
+- G25-land-bank-rehab: pages 282
+- G26-land-bank-portage-jackson: pages 292
+- G27-ksrr-easement: pages 298, 302, 306, 310, 315-317, 319
+- G28-comensoli-arcadia: pages 322-323, 328-329, 332-336, 338-340
+- G29-k-college-easements: pages 352-356, 361-362, 364-365, 367-371, 373-374, 376-380, 382-383, 385-389, 391-392, 394-398, 400-401, 403-407, 409-410, 412-416, 419-420, 422-426, 428-429, 431-435, 437
+- G30-comensoli-west-main: pages 440-442, 447-448, 450
+- G31-7855-gull-road: pages 511, 513
+- H01-400-rose-phase-3: pages 541, 545, 551, 556-557
+- H08-ffe-grant-2027: pages 643
+- H09-ffe-support-services: pages 651
+
+Map pages with a typed map summary:
+- G21-scattered-site-brownfield: pages 108-128
+- G23-kzoo-soccer: pages 256
+- G26-land-bank-portage-jackson: pages 293
+- G28-comensoli-arcadia: pages 349
+- G31-7855-gull-road: pages 455, 468, 472, 482-486, 494-495
+
+Exhibits and charts stored as pictures, typed in from the page image:
+- H07-wastewater-rates: pages 584-590
+
+Picture notes (photos, logos, DocuSign signatures):
+- G24-isk-home-arp: pages 262, 265-266, 268
+- G26-land-bank-portage-jackson: pages 294
+- G31-7855-gull-road: pages 453-454, 487-488, 518-522
+
+Other changes:
+- Survey and easement legal descriptions in G27 (page 317), G28 (sheets 17 and 18), G29 (Exhibit A for easements 6 and 8) and H1 (parcels 001 to 003) were worked through by script (bearings and distances); each closes, and differences from the stated areas are in the page notes and audit.csv.
+- G29: the easement body pages of the nine agreements repeat one form; the first copy (pages 358-360) was checked against its image and the others were compared word by word with fresh readings of their own images before the checked text was used.
+- G21: the BS&A tax capture tables (pages 225-230) were typed in as rows with | between columns.
+- Em dashes in typed pages are written as en dashes or " - ".
+- The splitting tool saved six fee and rate tables as CSV files (H7 wastewater rates, H10f KMGA daily and membership rates, H10g CPED fees, H10h Parks and Recreation fees, H10i cemetery fees). Their columns were merged or split wrongly, so they were removed; the page text in the .txt files keeps the tables as laid out on the page (checked against the page images).
+- needs-review.txt was deleted after the checks above.

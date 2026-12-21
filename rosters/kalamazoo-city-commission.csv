@@ -1,16 +1,16 @@
 type,official_name,title,first_seen,last_seen,fix_only_after,wrong_spellings,verified_from,notes
-member,David Anderson,Mayor,2020-01-06,2026-11-23,Mayor,,2026-01-05 minutes,Not the same person as Christina Anderson (staff)
-member,Drew Duncan,Vice Mayor,2025-11-17,2026-11-23,Vice Mayor|Commissioner,Beckin,2026-01-05 minutes,"Vice Mayor from 2025-11-17. A different Drew Duncan, a city resident, spoke at public comment on 2025-11-17."
-member,Jeanne Hess,Commissioner,2020-01-06,2026-11-23,Vice Mayor|Commissioner,Hes|Hus|Hessa,2026-01-05 minutes,"""Commissioner H"" is left alone because it could be Hess or Hoffman Vice Mayor until 2025-11-17 (55th Commission)"
-member,Stephanie Hoffman,Commissioner,2021-11-08,2026-11-23,Commissioner,Huffman,2026-01-05 minutes,
-member,Chris Praedel,Commissioner,2020-01-06,2026-11-23,Commissioner,Pradle|Pradell|Prao|Pradoor|Prado|Ple|Bra|Po|Pedle|Prle|Fredo|Cradle|Pral|Poo|Prel|Pradal|Preto|Prato|Predo|Pedal|Pridal,2026-01-05 minutes,
-member,Jacqueline Slaby,Commissioner,2025-11-17,2026-11-23,Commissioner,Sley|Slay|Slayby|Slaybe|Slayy|Sllayy|Slavy|Slavey|Slave|Sbe|Sy|Slabby|Slavyy|Slate|Sleepy|Slatey|Slobby|Slopy,2026-01-05 minutes,
-member,Alonzo Wilson,Commissioner,2023-12-04,2026-11-23,Commissioner,,2026-01-05 minutes,
-staff,Malcolm Hankins,City Manager,2026-01-05,2026-11-23,Manager|City Manager|Mr.|Malcolm,Henkins|Hengins|Henens|Higgins|Hanken|Hen|Hanks,2026-01-05 minutes,Started as City Manager 2026-01-05
-staff,Aaron Leal,City Attorney,2023-12-04,2026-11-23,Attorney|City Attorney,Leo|Leel|Le|Leon|Lielle,2026-01-05 minutes,
-staff,Scott Borling,City Clerk,2020-01-06,2026-11-16,Clerk|City Clerk,Bowling|Boling|Boring|Booring|Boing|Borley|Berling|Barley|Borland|Florane|Porley|Bing|Burling|Burley|Bierlein|Boertman|Boor|Orlan|Bolene|Boley|Boiling|Beurling,2026-01-05 minutes,
-staff,Steve Vicenzi,Chief Financial Officer,2020-01-06,2026-11-23,CFO|Steve,Vicencies|Vasensei|Vensei|Vencies|Asensi|Viscency,2026-01-05 minutes,Also Management Services Director
-staff,Christina Anderson,Deputy Director of Community Planning and Economic Development,2020-04-27,2026-11-16,Christina|Christine|Planner|Director,,2026-01-05 minutes,"Transcripts often say ""Christine"""
+member,David Anderson,Mayor,2020-01-06,2026-12-07,Mayor,,2026-01-05 minutes,Not the same person as Christina Anderson (staff)
+member,Drew Duncan,Vice Mayor,2025-11-17,2026-12-07,Vice Mayor|Commissioner,Beckin,2026-01-05 minutes,"Vice Mayor from 2025-11-17. A different Drew Duncan, a city resident, spoke at public comment on 2025-11-17."
+member,Jeanne Hess,Commissioner,2020-01-06,2026-12-07,Vice Mayor|Commissioner,Hes|Hus|Hessa,2026-01-05 minutes,"""Commissioner H"" is left alone because it could be Hess or Hoffman Vice Mayor until 2025-11-17 (55th Commission)"
+member,Stephanie Hoffman,Commissioner,2021-11-08,2026-12-07,Commissioner,Huffman,2026-01-05 minutes,
+member,Chris Praedel,Commissioner,2020-01-06,2026-12-07,Commissioner,Pradle|Pradell|Prao|Pradoor|Prado|Ple|Bra|Po|Pedle|Prle|Fredo|Cradle|Pral|Poo|Prel|Pradal|Preto|Prato|Predo|Pedal|Pridal,2026-01-05 minutes,
+member,Jacqueline Slaby,Commissioner,2025-11-17,2026-12-07,Commissioner,Sley|Slay|Slayby|Slaybe|Slayy|Sllayy|Slavy|Slavey|Slave|Sbe|Sy|Slabby|Slavyy|Slate|Sleepy|Slatey|Slobby|Slopy,2026-01-05 minutes,
+member,Alonzo Wilson,Commissioner,2023-12-04,2026-12-07,Commissioner,,2026-01-05 minutes,
+staff,Malcolm Hankins,City Manager,2026-01-05,2026-12-07,Manager|City Manager|Mr.|Malcolm,Henkins|Hengins|Henens|Higgins|Hanken|Hen|Hanks,2026-01-05 minutes,Started as City Manager 2026-01-05
+staff,Aaron Leal,City Attorney,2023-12-04,2026-12-07,Attorney|City Attorney,Leo|Leel|Le|Leon|Lielle,2026-01-05 minutes,
+staff,Scott Borling,City Clerk,2020-01-06,2026-12-07,Clerk|City Clerk,Bowling|Boling|Boring|Booring|Boing|Borley|Berling|Barley|Borland|Florane|Porley|Bing|Burling|Burley|Bierlein|Boertman|Boor|Orlan|Bolene|Boley|Boiling|Beurling,2026-01-05 minutes,
+staff,Steve Vicenzi,Chief Financial Officer,2020-01-06,2026-12-07,CFO|Steve,Vicencies|Vasensei|Vensei|Vencies|Asensi|Viscency,2026-01-05 minutes,Also Management Services Director
+staff,Christina Anderson,Deputy Director of Community Planning and Economic Development,2020-04-27,2026-12-07,Christina|Christine|Planner|Director,,2026-01-05 minutes,"Transcripts often say ""Christine"""
 staff,Charlie Bear,Assistant City Attorney,2026-01-05,2026-01-26,Attorney|Charlie|Charles,Bearer,2026-01-05 minutes,
 staff,Nolan Bergstrom,Community Planner,2021-12-06,2026-01-05,Nolan|Planner,Burkstrom,2026-01-05 minutes,
 staff,Dennis Randolph,Public Works Division Manager,2023-12-18,2026-03-02,Dennis,Randall,2026-01-05 minutes,
@@ -20,10 +20,10 @@ staff,David Boysen,Public Safety Chief,2020-08-03,2026-11-09,Chief,Boyce|Boyison
 guest,Ryan Kilpatrick,"Founder and CEO, Flywheel Companies",2026-02-02,2026-02-02,Ryan|Mr.,,2026-02-02 minutes,Outside consultant who presented the Housing Corridor study
 staff,Sarah Van Hyfte,Assistant City Attorney,2025-04-21,2026-02-16,Attorney|Sarah,,2026-02-16 minutes,
 staff,Jamie McCarthy,Development Manager,2020-10-26,2026-09-08,Manager|Jamie,,2026-02-16 minutes,
-staff,Justin Gish,Sustainability Planner,2025-04-07,2026-04-20,Planner|Justin,,2026-02-16 minutes,
+staff,Justin Gish,Sustainability Planner,2025-04-07,2026-12-07,Planner|Justin,,2026-02-16 minutes,
 staff,Chris Broadbent,Solid Waste Coordinator,2026-02-16,2026-02-16,Coordinator|Chris,,2026-02-16 minutes,
-staff,James Baker,Public Services Director,2020-01-13,2026-11-16,Director|James,Bicker|Maker,2026-02-16 minutes,
-staff,Bobby Boyd,Economic Development Supervisor,2025-12-01,2026-07-20,Supervisor|Bobby,,2026-03-02 minutes,
+staff,James Baker,Public Services Director,2020-01-13,2026-12-07,Director|James,Bicker|Maker,2026-02-16 minutes,
+staff,Bobby Boyd,Economic Development Supervisor,2025-12-01,2026-12-07,Supervisor|Bobby,,2026-03-02 minutes,
 staff,Shelby Moss,Deputy City Clerk,2020-06-15,2026-07-06,Clerk|Deputy Clerk|Shelby,,2026-04-06 minutes,
 staff,Julie Johnston,Compliance Specialist,2024-10-21,2026-09-21,,,2026-04-20 minutes,
 staff,Laura Lam,Chief Operating Officer,2020-01-21,2026-11-16,COO|Chief Operating Officer|Officer,Lamb|Lamp,2026-04-20 minutes,Deputy City Manager in January 2020 (2020-01-21 minutes)
@@ -75,7 +75,7 @@ staff,Katie Reilly,Neighborhood Activator,2020-06-01,2020-08-17,,,2020-06-01 min
 staff,Ryan Tibbets,Deputy Public Safety Chief,2020-06-15,2020-06-15,Chief|Deputy Chief,,2020-06-15 minutes,Deputy Public Safety Chief in June 2020 (per the 2020-06-15 minutes)
 staff,Vanessa Collins-Smith,Compliance Specialist,2020-06-15,2021-01-04,Specialist,,2020-06-15 minutes,Compliance Specialist per the 2020-06-15 minutes; the June 2020 agenda reports and the Zoom name tile spell the first name Venessa
 staff,Steven Brown,Foundation for Excellence Coordinator,2020-06-15,2020-06-15,Coordinator,,2020-06-15 minutes,Foundation for Excellence Coordinator per the 2020-06-15 minutes
-staff,Steve Brown,Foundation for Excellence Manager,2020-09-21,2021-12-13,,,2020-09-21 minutes,
+staff,Steve Brown,Foundation for Excellence Manager,2020-09-21,2026-12-07,,,2020-09-21 minutes,
 staff,Vernon Coakley,Public Safety Chief,2020-10-26,2021-12-20,Chief,Copely|Coakly,2020-10-26 minutes,"Public Safety Chief from October 1, 2020 (sworn in that week; per the October 5, 2020 commissioner comments)"
 staff,Sean Fletcher,Parks and Recreation Director,2020-12-07,2021-12-13,,,2020-12-07 minutes,
 staff,Victor Green,Assistant Public Safety Chief,2020-12-14,2021-01-04,,,2020-12-14 minutes,
