@@ -1,0 +1,16 @@
+caption lines: 2452
+paragraphs: 1253
+lines with unexpected format: 0
+
+name fixes (19):
+    4  Commissioner sleepy  ->  Commissioner Slaby
+    3  clerk boiling  ->  clerk Borling
+    2  Commissioner slabby  ->  Commissioner Slaby
+    2  Commissioner Slavey  ->  Commissioner Slaby
+    2  Commissioner Preto  ->  Commissioner Praedel
+    1  Clerk, barley  ->  Clerk Borling
+    1  Commissioner slate  ->  Commissioner Slaby
+    1  clerk, boing  ->  clerk Borling
+    1  clerk, Burling  ->  clerk Borling
+    1  clerk, barley  ->  clerk Borling
+    1  Clerk Boertman  ->  Clerk Borling
