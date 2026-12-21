@@ -1,6 +1,6 @@
 Corrections and hand-typed pages: Kalamazoo City Commission, Business Meeting, December 20, 2021 agenda packet (134 pages)
 
-Checked on 2026-12-20 (first pass). Every page holding a large picture and every page with fewer than about 60 words was looked at against its image.
+Checked on 2026-12-20 (first pass and second-pass audit). The audit compared every page with the PDF text layer and with a fresh 250 dpi text reading of the page image. Every page holding a large picture and every page with fewer than about 60 words was looked at against its image.
 
 Bookmarks: the packet's bookmarks use the older agenda letters ("F. CONSENT AGENDA", "G. REGULAR AGENDA", "H. REPORTS AND LEGISLATION", "J. POLICY ITEMS", "L. CITIZEN COMMENTS", with no "F. PUBLIC COMMENTS"), while the printed agenda numbers the same sections G, H, I and K. The packet was split from a working copy with only those section bookmarks relabeled to match the agenda (consent G1 to G13, regular H1, reports I2, policy K1); the original PDF is unchanged. The agenda reports' own "Item:" labels (F.1. to F.13., G.1., J.1.) are kept as printed. See audit.csv.
 
@@ -11,13 +11,14 @@ Pages copied from the December 6, 2021 Business Meeting packet (same page images
 - I2 pages 109-110: the two printed pages of safety changes, the same printed pages as with the 8 petitions in the December 6 packet (pages 209-210 there); text copied after a word check against fresh readings of these page images.
 
 Scanned pages, typed in or checked against the page image by hand:
-- Page 53 (G9): the Aloha Kalamazoo release of claims, with its handwritten changes (19 Props, LLC written in as successor to Shakespeare L.L.C., the owner's street struck through and replaced) and two signatures; the City's signature line is blank.
+- Page 53 (G9): the Aloha Kalamazoo release of claims (the audit removed a line that repeated the handwritten insertion above the text), with its handwritten changes (19 Props, LLC written in as successor to Shakespeare L.L.C., the owner's street struck through and replaced) and two signatures; the City's signature line is blank.
 - Page 54 (G9): the Auto-Owners Insurance release of claims (signed December 16, 2021); the City's signature line is blank.
 - Page 106 (I2): Carol Mullen's December 6, 2021 cover letter for the AZD sorority petition (the writer's phone number and email address are not typed in).
 - Pages 107-108 (I2): the AZD petition form, front and back; the printed words and the handwritten request are typed in; the 43 handwritten names and addresses (lines 1 to 43) and the contact person's phone number are not.
 
 Text pages:
 - Page 103 (H1): Section 1 says the amendment adds "the underlined text"; the underlined sentences are marked [added (underlined): ...], found from the underline drawn under each line (pdfplumber) and checked against the page image. The same page is in the December 6, 2021 packet (page 35, G5), where the underline is not marked.
+- Page 70 (G11): the letter-spaced date "D e c e m b e r _ _ , 2 0 2 1" is written joined (audit). The December 6, 2021 copy of this page (page 169 there) still has it letter-spaced.
 - Page 111 (I2): the LOCC report's letter-spaced banner words are joined, and its five em dashes are written as " - " (this archive uses no em dashes).
 
 Picture notes added: page 55 (Auto-Owners Insurance logo), page 59 (The Recycling Partnership logo), page 105 (City seal), page 111 (City seal behind the text).

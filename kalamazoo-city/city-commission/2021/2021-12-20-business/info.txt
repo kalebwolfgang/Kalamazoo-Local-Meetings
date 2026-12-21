@@ -23,12 +23,12 @@ Files in this folder:
   agenda.txt      full agenda text
   minutes.txt     full minutes text (from the PDF's text layer, checked against the page images)
   public-comment.csv  one row per public comment speaker (6 rows): 1 in public hearing E1 (Denner Street and Alamo Avenue rezoning), 5 in general public comment
-  public-comment-topics.csv  one row per topic each speaker mentioned (19 rows), with time and exact quote
+  public-comment-topics.csv  one row per topic each speaker mentioned (21 rows), with time and exact quote
   agenda-items.csv    one row per agenda item (31 rows): outcome, vote, mover, video times, minutes page, packet pages
   attendance.csv      one row per Commissioner (7 rows): present, absent, arrived late or left early
   votes.csv           one row per Commissioner per vote (147 rows), worked out from the counts and names in agenda-items.csv
   appointments.csv    one row per board appointment or reappointment (0 rows), from the agenda item titles
-  commissioner-comments.csv one row per topic in commissioner comments (9 rows), with time and exact quote
+  commissioner-comments.csv one row per topic in commissioner comments (10 rows), with time and exact quote
   packet/         full agenda packet split into 17 agenda items and 45 attachments; see packet/index.csv
                   packet/corrections.txt lists pages whose text was typed in or fixed by hand
 
@@ -42,7 +42,7 @@ Notes:
   Staff record issue (G10): The grant agreement lists an Attachment B (the Grantee's Work Plan with the project budget, page 59) that is not in the packet; it also refers to "the City Council of the Grantee" (page 61).
   Staff record issue (H1): The ordinance title amends "SECTION 2-84" while its Section 1 amends "§2-83 Duties" (page 103); "PRESEVATION" (page 103) and "creae" (report, page 101).
   Staff record issue (K1): The agenda report's Community Engagement and Fiscal Impact sections are empty (page 116), as in the December 6, 2021 packet.
-  Staff record issue (E1): The agenda report says Fairmont Park is zoned RM-15 (pages 5-6) and, a paragraph later, that it is in the RD-19 District (page 6; Assistant City Planner Eldridge on video: RD-19, 0:32:23); it calls the properties "1011 and 1029 Denner Avenue", and the ordinance heads a parcel "(1405 Alamo Street)" (page 7).
+  Staff record issue (E1): The agenda report says Fairmont Park is zoned RM-15 (pages 5-6) and, a paragraph later, that it is in the RD-19 District (page 6; Assistant City Planner Eldridge on video: RD-19, 0:32:23); it calls the properties "1011 and 1029 Denner Avenue", and the ordinance heads a parcel "(1405 Alamo Street)" (page 7). The same report was in the December 6, 2021 packet (G4, pages 13-14), where these points were not logged.
   Staff record issue (G13): The NCBDA draft minutes say the meeting was held "Thursday, November 22" (page 97); November 22, 2021 was a Monday.
   Staff record issue: Typing slips in the packet (G1 "initial term of term" twice; G11 "FROM: FROM:"; G10 "specific, targeting"; the Auto-Owners letter's "Shakespear's Pub"; the LOCC chart's "Mayor Pro Team", "increse" twice, "on FY22" and "Pat-time"; cut-off report running headers); see audit.csv.
   Possible staff record issue (M): The minutes' Commissioner Comments list only Commissioner Decker, Commissioner Hoffman, Vice Mayor Cooney and the Mayor (page 9); on video Commissioner Juarez (2:38:33), Commissioner Hess (2:39:30) and Commissioner Praedel (2:42:09) also spoke. Only possible: the captions are automatic and are not confirmed.
