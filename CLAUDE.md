@@ -296,6 +296,8 @@ Things to look for:
 
 ## Next step (updated Dec 13, 2026)
 
+- PAUSED (Dec 20, 2026, Kaleb asked): the December 2026 City Commission meetings (Dec 7 both, Dec 14 cancelled, Dec 21) were started but not committed. The scratch work and the steps left are saved on the branch `wip-2026-12-07` (read its PAUSED.md first). Nothing for December 2026 is on main yet.
+
 - 2020 City Commission: finished Dec 13, 2026 (Kaleb's OK). Every 2020 date had a first pass and a second-pass audit, plus a year-end pass that fixed the August 3, August 17, September 8, September 21 and October 26 loose ends. On raw-inputs every 2020 City Commission folder has done.txt; the June 21, 2021 PDFs stay (Kaleb: "we will get to that").
 
 - Civil Rights Board: done from the board's first meeting (Nov 23, 2020) to Oct 7, 2026 (Dec 1, 2026). Keep it current: the Dec 2, 2026 meeting is next (not held yet when the backlog finished). Open question for Kaleb: some 2024 board minutes were posted months after they were approved; they have no "Minutes posting date" rows yet.
